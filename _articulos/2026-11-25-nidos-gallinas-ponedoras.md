@@ -5,9 +5,10 @@ descripcion: "Medidas del nido ideal, cuántos poner por gallina, qué cama usar
 categoria: ponedoras
 fecha: 2026-11-25
 borrador: false
-imagen: "img/blog/construir-gallinero-casero.webp"
-imagen_og: "img/blog/construir-gallinero-casero-og.webp"
-imagen_alt: "Interior de un gallinero de madera con nidos laterales y cama limpia donde ponen las gallinas"
+imagen: "img/blog/nidos-gallinas-ponedoras-envato.webp"
+imagen_og: "img/blog/nidos-gallinas-ponedoras-envato-og.webp"
+imagen_alt: "Una persona recoge huevos en una cesta junto a varios nidales de madera."
+imagen_credito: "Fotografía: Image-Source / Envato Elements."
 relacionados:
   - por-que-mis-gallinas-no-ponen-huevos
   - problemas-gallinero-picaje-huevos-rotos-humedad

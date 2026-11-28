@@ -5,9 +5,10 @@ descripcion: "Cómo calcular los pollos por metro cuadrado según el peso final,
 categoria: engorde
 fecha: 2026-11-24
 borrador: false
-imagen: "img/blog/alimentacion-pollos-engorde-fases.webp"
-imagen_og: "img/blog/alimentacion-pollos-engorde-fases-og.webp"
-imagen_alt: "Lote de pollos de engorde blancos repartidos sobre cama seca, con comederos lineales al fondo"
+imagen: "img/blog/densidad-pollos-engorde-metro-envato.webp"
+imagen_og: "img/blog/densidad-pollos-engorde-metro-envato-og.webp"
+imagen_alt: "Aves jóvenes sobre la cama de una nave avícola, entre dos líneas de equipos."
+imagen_credito: "Fotografía: gpointstudio / Envato Elements. Imagen ilustrativa; no indica una densidad recomendada."
 relacionados:
   - alimentacion-pollos-engorde-fases
   - conversion-alimenticia-pollos-engorde
