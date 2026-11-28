@@ -5,9 +5,10 @@ descripcion: "Cada cuántas horas voltear los huevos en incubadora, en qué áng
 categoria: incubacion
 fecha: 2026-11-24
 borrador: false
-imagen: "img/blog/temperatura-humedad-incubar.webp"
-imagen_og: "img/blog/temperatura-humedad-incubar-og.webp"
-imagen_alt: "Huevos fértiles de gallina colocados en la bandeja de una incubadora automática durante el volteo"
+imagen: "img/blog/volteo-huevos-incubadora-envato.webp"
+imagen_og: "img/blog/volteo-huevos-incubadora-envato-og.webp"
+imagen_alt: "Una mano sostiene un huevo sobre una bandeja con otros huevos dentro de una incubadora."
+imagen_credito: "Fotograma: AndreyMelnichenko / Envato Elements."
 relacionados:
   - temperatura-humedad-incubar
   - ovoscopia-huevos-fertilizados
