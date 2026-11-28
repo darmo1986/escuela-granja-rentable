@@ -363,17 +363,28 @@ def data_q(p):
     return esc(" ".join(indice))
 
 
-def figura_imagen(p, raiz):
-    if not p.get("imagen"):
+def figura_imagen(p, raiz, movil=False):
+    imagen = p.get("imagen")
+    if not imagen:
         return ""
-    pie = "Foto del producto" if p["imagen"].startswith("img/productos/amazon/") else "Ilustración generada con IA"
-    if p["imagen"].startswith("img/productos/referencias/"):
+    pie = "Foto del producto" if imagen.startswith("img/productos/amazon/") else "Ilustración generada con IA"
+    if imagen.startswith("img/productos/referencias/"):
         pie = "Ilustración de uso generada con IA. Consulta el modelo exacto en Amazon."
-    return (
-        f'<figure class="t-foto"><img src="{raiz}{esc(p["imagen"])}" '
+    foto = (
+        f'<img src="{raiz}{esc(imagen)}" '
         f'alt="{esc(p.get("imagen_alt") or p["titulo"])}" loading="lazy" width="800" height="600" decoding="async">'
-        f"<figcaption>{pie}</figcaption></figure>"
     )
+    if movil and imagen.endswith(".webp"):
+        # Solo los destacados. Si cambia una foto y faltan sus versiones,
+        # conserva el original: nunca generes referencias a archivos ausentes.
+        variantes = [(imagen[:-5] + f"-movil-{w}.webp", w) for w in (416, 704)]
+        if all((RAIZ / ruta).is_file() for ruta, _ in variantes):
+            srcset = ", ".join(f"{raiz}{esc(ruta)} {w}w" for ruta, w in variantes)
+            foto = (
+                f'<picture><source data-t-foto-movil media="(max-width: 719px)" type="image/webp" '
+                f'srcset="{srcset}" sizes="calc(100vw - 4rem)">{foto}</picture>'
+            )
+    return f'<figure class="t-foto">{foto}<figcaption>{pie}</figcaption></figure>'
 
 
 def tarjeta(p, raiz, nivel):
@@ -402,7 +413,7 @@ def tarjeta_destacada(p, raiz):
     """
     href = f"{raiz}tienda/p/{p['slug']}/"
     cat_href = f"{raiz}tienda/c/{p['categoria_slug']}/"
-    foto = figura_imagen(p, raiz)
+    foto = figura_imagen(p, raiz, movil=True)
     foto = f"{foto}\n" if foto else ""
     return f'''<article class="t-card" data-t-destacado data-sec="{esc(p["seccion_id"])}">
 <div class="t-marca"><span>{esc(p["categoria"])}</span></div>
@@ -560,7 +571,7 @@ def pagina(rel, titulo, descripcion, canonical, cuerpo, datos_ld, con_stripe=Fal
 <script src="{raiz}js/app.js?v=20261110d"></script>
 <script src="{raiz}js/site.js?v=20261120-idioma"></script>
 <script defer src="{raiz}tienda/tienda.js?v={VERSION_BUSCADOR}"></script>
-{f'<script defer src="{raiz}tienda/imagenes-respaldo.js?v=20261120"></script>' if rel == "tienda/index.html" else ""}
+{f'<script defer src="{raiz}tienda/imagenes-respaldo.js?v=20261128-movil"></script>' if rel == "tienda/index.html" else ""}
 </body>
 </html>
 '''
