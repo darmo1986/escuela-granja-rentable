@@ -1,7 +1,7 @@
 ---
 titulo: Utrerana: la andaluza negra y perdiz
 titulo_seo: Utrerana: la ponedora tradicional andaluza | Granja Rentable
-descripcion: La Utrerana es la gallina autóctona de Utrera (Sevilla): elegante, de cresta grande y ponedora de huevo blanco. Pone 180–200 huevos al año.
+descripcion: La Utrerana es la gallina autóctona de Utrera (Sevilla): elegante, de cresta grande y ponedora de huevo blanco.
 categoria: razas
 fecha: 2026-11-27
 borrador: false
@@ -26,9 +26,13 @@ La Utrerana es la gallina autóctona de Utrera (Sevilla), creada a principios de
 
 El estándar reconoce cuatro variedades: negra (negro intenso con reflejos verdes, la más conocida), perdiz (pardo con dibujo de perdiz, la de la gallina de la foto principal), franciscana (blanca con el cuello y la cola listados) y blanca. Todas comparten la misma estructura elegante y la cresta grande.
 
-## Puesta
+## Puesta anual
 
-Es una de las mejores ponedoras entre las razas autóctonas españolas: en torno a 180–200 huevos al año, de color blanco y buen tamaño, que era justo lo que buscaba Joaquín del Castillo. Pone con regularidad y con buena persistencia, y su huevo blanco es su seña comercial frente a los huevos morenos de otras razas españolas.
+Unos 120–180 huevos anuales según el programa oficial de cría; el catálogo del MAPA recoge 180. La puesta real depende de la explotación y del manejo.
+
+## Color del huevo
+
+Blanco. El programa oficial de cría sitúa el peso medio del huevo de las gallinas adultas en 60–62 g.
 
 ## Carácter
 
@@ -55,3 +59,5 @@ Se conoce el nombre de su creador, Joaquín del Castillo, y la finca donde naci�
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Utrerana — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/utrerana/datos_morfologicos).
 2. La recuperación de la raza la lleva la Asociación Nacional de Criadores de Gallinas Utreranas (ANCGU), que mantiene el libro genealógico y organiza el concurso morfológico de la raza.
+3. [Programa oficial de cría, apartados 1.3 y 2.2](https://www.mapa.gob.es/gl/ganaderia/temas/zootecnia/pc_utreranaanexoresol_tcm37-523214.pdf).
+4. [Datos productivos del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/utrerana/datos_productivos).

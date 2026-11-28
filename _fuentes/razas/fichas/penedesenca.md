@@ -1,7 +1,7 @@
 ---
 titulo: Penedesenca: la negra catalana de la Fira del Gall
 titulo_seo: Gallina Penedesenca: huevos morenos y cresta en clavel | Granja Rentable
-descripcion: La Penedesenca es la gallina autóctona del Penedès: pone unos 160 huevos morenos al año, tiene la cresta en clavel y es la protagonista de la Fira del Gall de Vilafranca.
+descripcion: La Penedesenca es la gallina autóctona del Penedès: pone huevos de cáscara marrón rojizo oscuro, tiene la cresta en clavel y es la protagonista de la Fira del Gall de Vilafranca.
 categoria: razas
 fecha: 2026-11-27
 borrador: false
@@ -26,9 +26,13 @@ La Penedesenca es la gallina autóctona del Penedès, en Cataluña, con centro e
 
 La variedad clásica y más conocida es la negra, la del gallo de la Fira del Gall. El estándar reconoce además la barrada, la perdiz y la trigueña (y en algunos criaderos la blanca), todas con la misma estructura y la misma cresta en clavel. En el corral de una granja rentable, la negra es la que mejor se reconoce y la que más se pide, porque es la imagen de la raza.
 
-## Puesta
+## Puesta anual
 
-La Penedesenca pone en torno a 160 huevos al año, de color marrón muy oscuro, casi rojizo, uno de los huevos más oscuros de las razas españolas y su gran seña de identidad en el mercado: el huevo moreno del Penedès se vende como producto diferenciado. Los huevos son de tamaño mediano (unos 60 g). La puesta es estacional: fuerte en primavera y verano, con un parón en la muda de otoño y un descanso invernal si no se suplementa luz.
+El catálogo del MAPA recoge 150 huevos al año para las condiciones descritas. El programa oficial espera unos 180 al final del primer año de puesta y alrededor de 200 al año en la variedad negra mejorada por el IRTA. Las cifras no son una garantía.
+
+## Color del huevo
+
+Marrón rojizo oscuro. La intensidad de la cáscara varía; el programa de cría sitúa el peso del huevo en torno a 60 g en el primer año.
 
 ## Carácter
 
@@ -55,3 +59,5 @@ El huevo de Penedesenca es tan oscuro que en las catas a ciegas se distingue por
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Penedesenca — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/penedesenca/datos_morfologicos).
 2. La raza la mantiene la Associació de Criadors de la Raça de Gallines Penedesenca, que gestiona el libro genealógico y el estándar.
+3. [Datos productivos del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/penedesenca/datos_productivos).
+4. [Programa oficial de cría, apartado 3](https://servicio.mapa.gob.es/es/ganaderia/temas/zootecnia/es_programadecriadelaraadegallinespenedesenca_tcm30-553530.pdf).
