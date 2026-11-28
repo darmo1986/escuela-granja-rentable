@@ -287,7 +287,7 @@ La rentabilidad debe estudiarse con datos propios.
 
 ### Paso 1. Registra la producción
 
-Anota a diario los huevos recogidos.
+Anota a diario los huevos recogidos. La [app de registro de codornices para huevos](../app-codornices/huevos/) te ayuda a guardar la puesta, el pienso, los gastos y las ventas en el navegador.
 
 Después separa los destinados a venta, autoconsumo, descarte y existencias.
 

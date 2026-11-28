@@ -210,20 +210,50 @@ function listarNotasArbol(){$("notasArbol").innerHTML=(DB.notasArbol||[]).map((n
 function addNotaArbol(){const t=$("nuevaNotaArbol").value.trim();if(!t)return;DB.notasArbol=DB.notasArbol||[];DB.notasArbol.push({f:hoyISO(),t});$("nuevaNotaArbol").value="";guardar();listarNotasArbol();}
 
 /* ---------- cría ---------- */
-function antepasados(id,gen){const a=ave(id);if(!a)return new Set();const s=new Set();
-  [a.padre,a.madre].forEach(p=>{if(p){s.add(p);if(gen>1)antepasados(p,gen-1).forEach(x=>s.add(x));}});return s;}
-function parentesco(g1,g2){const A=ave(g1),B=ave(g2);if(!A||!B)return {mal:true,txt:"Elige gallo y gallina."};
-  if(g1===g2)return {mal:true,txt:"Es la misma ave."};
-  if(A.padre===g2||A.madre===g2||B.padre===g1||B.madre===g1)return {mal:true,txt:"⛔ Uno es padre/madre del otro. NO recomendado: cruce entre padre e hija (o madre e hijo)."};
-  const hp=A.padre&&A.padre===B.padre;
-  if(hp&&(A.madre&&A.madre===B.madre))return {mal:true,txt:"⛔ Son hermanos (mismo padre y madre). NO recomendado: consanguinidad alta."};
-  if((A.padre&&A.padre===B.padre)||(A.madre&&A.madre===B.madre))return {mal:true,txt:"⛔ Son medios hermanos (comparten padre o madre). NO recomendado."};
-  const a1=antepasados(g1,2),a2=antepasados(g2,2);const com=[...a1].filter(x=>a2.has(x));
-  if(com.length){const n=com.map(x=>{const v=ave(x);return v?"Nº "+v.numero:"?";}).join(", ");
-    return {mal:true,txt:"⛔ Tienen abuelos en común ("+esc(n)+"). NO recomendado: son primos o parientes cercanos."};}
-  return {mal:false,txt:"✅ Sin parentesco cercano: padres, hermanos ni abuelos en común. Cruce aceptable."};}
-function probarCruce(){const r=parentesco($("c-gallo").value,$("c-gallina").value);
-  $("resCruce").innerHTML='<div class="'+(r.mal?"peligro":"ok")+'">'+r.txt+"</div>";}
+function ascendenciaCruce(id){
+  const distancias=new Map();
+  let completa=true,incoherente=false;
+  function recorrer(actual,nivel,ruta){
+    if(ruta.has(actual)){incoherente=true;return;}
+    const a=ave(actual);
+    if(!a){completa=false;return;}
+    if(nivel===2)return;
+    if(a.padre&&a.padre===a.madre){incoherente=true;}
+    const siguiente=new Set([...ruta,actual]);
+    for(const p of [a.padre,a.madre]){
+      if(!p){completa=false;continue;}
+      distancias.set(p,Math.min(distancias.get(p)??Infinity,nivel+1));
+      recorrer(p,nivel+1,siguiente);
+    }
+  }
+  recorrer(id,0,new Set());
+  return {distancias,completa,incoherente};
+}
+function parentesco(g1,g2){
+  const resultado=(estado,txt)=>({estado,txt});
+  const A=ave(g1),B=ave(g2);
+  if(!A||!B)return resultado("datos","Elige un gallo y una gallina.");
+  if(g1===g2)return resultado("riesgo","Has elegido la misma ave.");
+  const a1=ascendenciaCruce(g1),a2=ascendenciaCruce(g2);
+  const directa=Math.min(a1.distancias.get(g2)??Infinity,a2.distancias.get(g1)??Infinity);
+  if(directa===1)return resultado("riesgo","Uno es padre o madre del otro. No se recomienda el cruce.");
+  if(directa===2)return resultado("riesgo","Uno es abuelo o abuela del otro. No se recomienda el cruce.");
+  const comunes=[...a1.distancias.keys()].filter(id=>a2.distancias.has(id));
+  const padresComunes=comunes.filter(id=>a1.distancias.get(id)===1&&a2.distancias.get(id)===1);
+  if(padresComunes.length===2)return resultado("riesgo","Comparten padre y madre. No se recomienda el cruce.");
+  if(padresComunes.length)return resultado("riesgo","Comparten al menos un progenitor. No se recomienda el cruce.");
+  if(comunes.length)return resultado("riesgo","Tienen ascendientes en común entre padres y abuelos. No se recomienda el cruce.");
+  if(a1.incoherente||a2.incoherente)return resultado("datos","Datos insuficientes: hay relaciones incoherentes en el árbol. Revísalo antes de cruzar.");
+  if(!a1.completa||!a2.completa)return resultado("datos","Datos insuficientes: faltan padres o abuelos registrados. La app no puede descartar parentesco.");
+  return resultado("sin-coincidencias","No se detectó parentesco hasta los abuelos en los registros. No descarta parentesco más lejano ni garantiza el cruce.");
+}
+function probarCruce(){
+  const r=parentesco($("c-gallo").value,$("c-gallina").value);
+  const aviso=document.createElement("div");
+  aviso.className=r.estado==="riesgo"?"peligro":r.estado==="datos"?"aviso-cruce":"ok";
+  aviso.textContent=r.txt;
+  $("resCruce").replaceChildren(aviso);
+}
 function criaRankings(){
   const ini=new Date();ini.setDate(ini.getDate()-90);const iniS=fechaLocal(ini);
   const gs=DB.aves.filter(a=>a.sexo==="gallina").map(a=>{const h=huevosAve(a.id,iniS,null);const esp=mediaRaza(a.raza)*90/365;

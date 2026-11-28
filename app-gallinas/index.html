@@ -31,6 +31,7 @@ button.btn.dan{background:#fff;color:var(--rojo);border:1.5px solid var(--rojo)}
 button.btn.peq{padding:6px 10px;font-size:14px;margin:4px 4px 4px 0}
 .aviso{background:#fff8e1;border-left:5px solid var(--av);padding:10px;border-radius:8px;margin:8px 0}
 .peligro{background:#ffebee;border-left:5px solid var(--rojo);padding:10px;border-radius:8px;margin:8px 0}
+.aviso-cruce{background:#fff5d7;border-left:5px solid #986600;padding:10px;border-radius:8px;margin:8px 0}
 .ok{background:var(--claro);border-left:5px solid var(--v);padding:10px;border-radius:8px;margin:8px 0}
 .ficha{border:1.5px solid #cfd8cc;border-radius:12px;padding:12px;margin:10px 0;background:#fff}
 .ficha .num{font-size:22px;font-weight:800}
@@ -125,8 +126,8 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 
 <section id="s-cria" class="sec"><h2>🐣 Elegir las mejores para criar</h2>
 <div class="card"><h3>Probar un cruce: ¿son parientes?</h3>
-<div class="row"><div><label>Gallo</label><select id="c-gallo"></select></div><div><label>Gallina</label><select id="c-gallina"></select></div></div>
-<button class="btn" onclick="probarCruce()">🔍 Comprobar cruce</button><div id="resCruce"></div></div>
+<div class="row"><div><label>Gallo</label><select id="c-gallo" onchange="document.getElementById('resCruce').replaceChildren()"></select></div><div><label>Gallina</label><select id="c-gallina" onchange="document.getElementById('resCruce').replaceChildren()"></select></div></div>
+<button class="btn" onclick="probarCruce()">🔍 Comprobar cruce</button><div id="resCruce" role="status"></div></div>
 <div class="card"><h3>⭐ Mejores gallinas para criar (por puesta y salud)</h3><div id="topGallinas"></div></div>
 <div class="card"><h3>⭐ Mejores gallos (por la puesta de su línea)</h3><div id="topGallos"></div></div>
 </section>
@@ -158,7 +159,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <li><b>Aves:</b> rellena el formulario «Añadir ave nueva» y pulsa «Guardar ave». El <b>número identifica al ave</b> (Ej.: la 12). Elige su <b>línea</b> y el color de anilla se pone solo. Apunta raza, fecha de nacimiento y, si los sabes, padre y madre. Saca una <b>foto</b> para reconocerla. En «Nota» escribe lo que quieras recordar (enfermedades con fecha, carácter…).</li>
 <li><b>Puesta:</b> cada día entra en 🥚, escribe los huevos de cada gallina y pulsa «Guardar huevos de hoy». La app suma el mes y el año, por gallina y de todo el gallinero.</li>
 <li><b>Árbol:</b> elige un ave y verás el dibujo con padres, abuelos, hijos y nietos. Con «Añadir parientes» puedes ponerle padres o crearle un hijo. En «Notas del árbol» apunta cosas de la familia.</li>
-<li><b>Cría:</b> antes de juntar un gallo y una gallina, pulsa «Comprobar cruce»: si son parientes cercanos (padres, hermanos o abuelos comunes) te avisa y <b>no lo recomienda</b>. Mira también las listas de mejores.</li>
+<li><b>Cría:</b> antes de juntar un gallo y una gallina, pulsa «Comprobar cruce»: revisa padres y abuelos registrados, y te avisa si detecta un parentesco cercano. Si faltan datos, no da el cruce por bueno. Mira también las listas de mejores.</li>
 <li><b>Gestión:</b> apunta el pienso, los gastos (vacunas, anillas…) y los ingresos (huevos vendidos). Arriba verás el <b>coste por huevo</b> y si el gallinero se paga solo.</li>
 <li><b>Avisos:</b> apunta vacunas y desparasitaciones con su próxima fecha. La app te avisa de lo que toca y de qué <b>pollitas empiezan a poner</b> pronto.</li>
 <li><b>Copia de seguridad:</b> tus datos están en este navegador. En «Aves», «Descargar copia (JSON)» guarda un archivo; guárdalo a salvo. Para pasarlo a otro móvil, abre la app allí y usa «Recuperar copia». Si ya tienes datos en ese navegador, descarga una copia antes de reemplazarlos.</li>
@@ -172,7 +173,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 </main>
 <footer>Granja Rentable · App de gestión de gallinas · tus datos están en tu navegador</footer>
 <script src="razas.js"></script>
-<script src="app.js?v=20261125-puesta-validada&amp;gr=ff455"></script>
+<script src="app.js?v=20261128-parentesco"></script>
 <script>
 (function () {
   function abrirGuia() {
