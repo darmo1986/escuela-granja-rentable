@@ -28,7 +28,15 @@
     var img = foto.querySelector("img");
     if (!img) { mostrarAviso(foto, null); return; }
     img.decoding = "async";
-    img.addEventListener("error", function () { mostrarAviso(foto, img); }, { once: true });
-    if (img.complete && img.naturalWidth === 0) mostrarAviso(foto, img);
+    function recuperarFoto() {
+      var variante = foto.querySelector("[data-t-foto-movil]");
+      if (variante && img.currentSrc && img.currentSrc !== img.src) {
+        variante.remove();
+        return; // El navegador vuelve al src original del <img>.
+      }
+      mostrarAviso(foto, img);
+    }
+    img.addEventListener("error", recuperarFoto);
+    if (img.complete && img.naturalWidth === 0) recuperarFoto();
   });
 })();

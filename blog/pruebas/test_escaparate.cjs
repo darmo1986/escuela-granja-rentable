@@ -44,5 +44,21 @@ assert.ok(read('js/config.js').includes('activo: false'), 'Adsterra desactivado'
 assert.ok(!read('js/app.js').includes('bauval.org'), 'sin script Adsterra');
 assert.ok(read('js/site.js').includes('searchParams.set("language", "es_US")'));
 assert.ok(read('tienda/imagenes-respaldo.js').includes('t-foto-vacia'));
+const destacados = [...shop.matchAll(/<article class="t-card" data-t-destacado[^>]*>[\s\S]*?<\/article>/g)];
+assert.equal(destacados.length, 14);
+assert.equal([...shop.matchAll(/<source data-t-foto-movil /g)].length, 14, 'solo los destacados tienen versiones móviles');
+for (const [card] of destacados) {
+  assert.match(card, /<picture><source data-t-foto-movil media="\(max-width: 719px\)" type="image\/webp"/);
+  const foto = card.match(/<img src="\.\.\/([^"]+\.webp)"/)?.[1];
+  assert.ok(foto && fs.existsSync(path.join(root, foto)));
+  const base = foto.slice(0, -5);
+  for (const ancho of [416, 704]) {
+    const variante = base + '-movil-' + ancho + '.webp';
+    assert.ok(card.includes('../' + variante + ' ' + ancho + 'w'));
+    assert.ok(fs.statSync(path.join(root, variante)).size < fs.statSync(path.join(root, foto)).size,
+      'variante más ligera: ' + variante);
+  }
+}
+
 assert.ok(read('js/banners-ventas.js').includes('gr-venta-sin-foto'));
 console.log('Escaparate: 7 Amazon por página, 4 ebooks en portada y 3 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
