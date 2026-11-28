@@ -1,7 +1,7 @@
 ---
 titulo: Delaware: la blanca americana
 titulo_seo: Delaware: la blanca americana de doble propósito | Granja Rentable
-descripcion: La Delaware es la raza americana de doble aptitud: blanca con el cuello y la cola barrados en negro. Pone 200–280 huevos marrones grandes al año y es una de las razas más dóciles.
+descripcion: La Delaware es la raza americana de doble aptitud: blanca con el cuello y la cola barrados en negro. Pone huevos marrones grandes y tiene fama de dócil.
 categoria: razas
 fecha: 2026-11-27
 borrador: false
@@ -10,7 +10,7 @@ slug: "delaware"
 
 # Delaware
 
-La Delaware es una de las razas americanas de doble aptitud más valoradas. Blanca con la esclavina y la cola barradas en negro, es una gallina dócil y tranquila, con una de las puestas más altas entre las razas tradicionales: de 200 a 280 huevos marrones grandes al año.
+La Delaware es una de las razas americanas de doble aptitud más valoradas. Blanca con la esclavina y la cola barradas en negro, es una gallina dócil y tranquila que pone huevos marrones grandes.
 
 ## Origen e historia
 
@@ -26,9 +26,13 @@ La Delaware nació en 1940 en el estado de Delaware (Estados Unidos), de la mano
 
 Solo hay una variedad reconocida: la blanca barrada. El plumaje es blanco en el cuerpo, con la esclavina y la cola barradas en negro; es ese barrado lo que distingue a la Delaware de otras gallinas blancas.
 
-## Puesta
+## Puesta anual
 
-La Delaware pone entre 200 y 280 huevos al año, unos 4 a la semana, de color marrón y tamaño grande. Es una buena ponedora para una raza de doble propósito, y mantiene la puesta de forma regular con buena alimentación y luz suficiente.
+Hasta 200 huevos al año según The Livestock Conservancy. La puesta real depende de la línea y del manejo.
+
+## Color del huevo
+
+Marrón, habitualmente claro. Los huevos suelen ser grandes o extragrandes.
 
 ## Carácter
 

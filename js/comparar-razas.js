@@ -50,4 +50,13 @@
   first.addEventListener("change", reset);
   second.addEventListener("change", reset);
   panel.hidden = false;
+  function openFromLink() {
+    if (window.location.hash !== "#" + panel.id) return;
+    panel.open = true;
+    window.requestAnimationFrame(function () {
+      if (window.location.hash === "#" + panel.id) panel.scrollIntoView({ block: "start" });
+    });
+  }
+  window.addEventListener("hashchange", openFromLink);
+  openFromLink();
 })();

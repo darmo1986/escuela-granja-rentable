@@ -1,7 +1,7 @@
 ---
 titulo: Cornish: la robusta de carne, en versión Dark
 titulo_seo: Cornish: la raza inglesa de carne (Dark Cornish) | Granja Rentable
-descripcion: La Cornish, o Indian Game, es la raza inglesa de carne: cuerpo ancho y musculoso en forma de corazón, cresta de guisante y variedad Dark. Pone 160–180 huevos al año.
+descripcion: La Cornish, o Indian Game, es la raza inglesa de carne: cuerpo ancho y musculoso en forma de corazón, cresta de guisante y variedad Dark. No es una raza especializada en puesta.
 categoria: razas
 fecha: 2026-11-27
 borrador: false
@@ -26,9 +26,13 @@ La Cornish, llamada también Indian Game (Combatiente Indio), es una raza ingles
 
 La más conocida es la Dark Cornish (oscura): plumaje negro con el borde de las plumas en tonos rojizos y verdosos, y el gallo con la esclavina y el manto de color rojo oscuro brillante. Existen además la White (blanca), la Buff (leonada) y la Jubilee (moteada de blanco), entre otras. La Dark es la variedad de exposición clásica y la que se ve en la foto de esta ficha.
 
-## Puesta
+## Puesta anual
 
-Pone en torno a 160–180 huevos al año, de color marrón claro y tamaño medio. No es una gran ponedora, y además es muy clueca: la gallina se echa con facilidad y se queda en el nido semanas, lo que corta la puesta pero la convierte en una madre excelente. Los huevos son de cáscara fuerte.
+Menos de 160 huevos al año según The Livestock Conservancy. No es una raza especializada en puesta.
+
+## Color del huevo
+
+Crema o marrón claro. El tamaño suele ser pequeño o mediano.
 
 ## Carácter
 

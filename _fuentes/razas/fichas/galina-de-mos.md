@@ -1,7 +1,7 @@
 ---
 titulo: Galiña de Mos: la rubia gallega de Fontefiz
 titulo_seo: Galiña de Mos: la rubia gallega de Fontefiz | Granja Rentable
-descripcion: La Galiña de Mos es la gallina autóctona de Galicia: robusta, de plumaje pardo rojizo, con el gallo rojo dorado. Pone 150–180 huevos grandes al año y es una de las razas españolas más dóciles.
+descripcion: La Galiña de Mos es la gallina autóctona de Galicia: robusta, de plumaje pardo rojizo, con el gallo rojo dorado. Pone huevos de cáscara marrón claro.
 categoria: razas
 fecha: 2026-11-27
 borrador: false
@@ -26,9 +26,13 @@ La Galiña de Mos es la gallina autóctona de Galicia, originaria del municipio 
 
 La raza se presenta en una única capa clásica, la rubia o roxa: gallina parda rojiza y gallo rojo dorado con cola negra. No hay variedades de color separadas como en otras razas; la selección se centra en mantener la intensidad del rojo del gallo y la uniformidad del pardo de la gallina, sin manchas blancas.
 
-## Puesta
+## Puesta anual
 
-Pone en torno a 150–180 huevos al año, de color marrón claro y tamaño grande. Es una puesta moderada pero constante, con buena persistencia en invierno para una raza campera. La gallina es buena clueca y buena madre: saca adelante a sus pollitos sin ayuda y los defiende con decisión.
+El catálogo del MAPA registra 192 huevos al año en su referencia de producción. La cifra no es una garantía y depende de la línea y del manejo.
+
+## Color del huevo
+
+Marrón claro. El patrón racial de Galicia establece un peso mínimo de 55 g.
 
 ## Carácter
 
@@ -55,3 +59,5 @@ La raza toma el nombre de Mos, el pueblo pontevedrés donde se conservaron los �
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Galiña de Mos — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/galina-mos/datos_morfologicos).
 2. La recuperación de la raza la impulsan la Xunta de Galicia, desde el Centro de Recursos Zooxenéticos de Galicia en el Pazo de Fontefiz, y la Asociación de Avicultores de Raza Galiña de Mos (AVIMOS).
+3. [Datos productivos del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/galina-mos/datos_productivos).
+4. [Patrón racial de Galicia (Decreto 149/2011)](https://www.lex.gal/normativa/detalle/1664?mod=false).

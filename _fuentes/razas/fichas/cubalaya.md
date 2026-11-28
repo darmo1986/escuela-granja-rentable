@@ -1,7 +1,7 @@
 ---
 titulo: Cubalaya: la cubana de cola larga y muchos colores
 titulo_seo: Cubalaya: la raza cubana de cola descendente | Granja Rentable
-descripcion: La Cubalaya es la gallina autóctona de Cuba: porte erguido, cola larga y baja, y muchos colores. Pone unos 150 huevos pequeños al año y es una de las razas más vistosas del corral.
+descripcion: La Cubalaya es la gallina autóctona de Cuba: porte erguido, cola larga y baja, y muchos colores. Pone huevos pequeños o medianos y es una de las razas más vistosas del corral.
 categoria: razas
 fecha: 2026-11-27
 borrador: false
@@ -26,9 +26,13 @@ La Cubalaya es la gallina autóctona de Cuba, creada en el siglo XIX a partir de
 
 Es una de las razas con más colores de este catálogo: blanca, negra, azul-canela (plumaje azul grisáceo con tonos canela, la de la gallina joven de la foto de esta ficha), roja, trigueña y moteadas. Cada variedad tiene sus criadores, y en un mismo corral se pueden ver gallos rojos y negros con gallinas blancas y azul-canela, como en la foto de grupo de esta ficha.
 
-## Puesta
+## Puesta anual
 
-Pone en torno a 150 huevos al año, de color blanco o crema y tamaño pequeño. Es una puesta modesta: la Cubalaya no es una ponedora, y su huevo es más pequeño que el de las razas de puesta. La gallina es clueca con frecuencia y buena madre.
+Unos 125–175 huevos al año según The Livestock Conservancy. Es una referencia, no una garantía para cada ave.
+
+## Color del huevo
+
+De blanco a ligeramente teñido. El huevo suele ser pequeño o mediano.
 
 ## Carácter
 

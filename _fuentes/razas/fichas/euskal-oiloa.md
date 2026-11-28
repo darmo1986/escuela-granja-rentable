@@ -1,7 +1,7 @@
 ---
 titulo: Euskal Oiloa: la gallina vasca, en rojo, blanco y negro
 titulo_seo: Euskal Oiloa: la gallina autóctona vasca | Granja Rentable
-descripcion: La Euskal Oiloa es la gallina autóctona del País Vasco: rústica, con cinco variedades (gorria, zilarra, beltza, marraduna y lepasoila) y unas 200 puestas al año.
+descripcion: La Euskal Oiloa es la gallina autóctona del País Vasco: rústica, con cinco variedades (gorria, zilarra, beltza, marraduna y lepasoila) y huevos de cáscara morena.
 categoria: razas
 fecha: 2026-11-27
 borrador: false
@@ -26,9 +26,13 @@ La Euskal Oiloa es la gallina autóctona del País Vasco, una de las razas espa�
 
 Es la raza con más variedades de color de este catálogo, y todas se reconocen por su nombre en euskera: gorria (roja), la más típica, con gallina de color rojo caoba y gallo de rojo intenso; zilarra (plateada o blanca), de plumaje blanco con reflejos; beltza (negra), negra con brillo verde; marraduna (barrada), de plumaje listado; y lepasoila (de cuello amarillo), con el cuello dorado. Cada variedad tiene su afición y sus criadores, y todas comparten la misma estructura.
 
-## Puesta
+## Puesta anual
 
-Es una de las mejores ponedoras camperas de España: en torno a 200 huevos al año, de color marrón claro, a veces rosado, y de buen tamaño. Pone con regularidad durante todo el año, con un parón corto en la muda, y mantiene la puesta en invierno mejor que la mayoría de razas autóctonas. Las gallinas son buenas cluecas si se les deja, aunque en puesta comercial se les retira el nido.
+El catálogo del MAPA registra 218 huevos al año en su referencia de producción. La cifra no es una garantía y depende de la línea y del manejo.
+
+## Color del huevo
+
+Moreno. El Gobierno Vasco describe ese color de cáscara en las variedades de la raza.
 
 ## Carácter
 
@@ -44,7 +48,7 @@ Doble aptitud con acento en el huevo: es la ponedora campera por excelencia entr
 
 ## Curiosidades
 
-«Euskal Oiloa» significa, sencillamente, «gallina vasca»; sus variedades se nombran en euskera —gorria, zilarra, beltza— y cada una tiene sus concursos en las ferias vascas; es la única raza de este catálogo que llega a las 200 puestas al año sin ser una estirpe industrial; y la foto de grupo de esta ficha, con un gallo rojo y cinco gallinas bajo un árbol, es la foto de grupo más limpia de todo el lote.
+«Euskal Oiloa» significa, sencillamente, «gallina vasca»; sus variedades se nombran en euskera —gorria, zilarra, beltza— y cada una tiene sus concursos en las ferias vascas; y la foto de grupo de esta ficha, con un gallo rojo y cinco gallinas bajo un árbol, es la foto de grupo más limpia de todo el lote.
 
 ## Fotos
 
@@ -54,3 +58,5 @@ Doble aptitud con acento en el huevo: es la ponedora campera por excelencia entr
 ## Fuentes
 
 1. Datos raciales contrastados con la información de la raza: [Euskal Oiloa gorria (Euskal Abereak)](https://www.euskalabereak.eus/euskal-oiloa-gorria/).
+2. [Datos productivos del MAPA](https://www.mapa.gob.es/ca/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/euskal-oiloa/datos_productivos).
+3. [Euskal Oiloa y sus variedades (Gobierno Vasco)](https://www.euskadi.eus/contenidos/informacion/pnegras/es_def/adjuntos/24.pdf).
