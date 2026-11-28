@@ -387,10 +387,10 @@ def figura_imagen(p, raiz, movil=False):
     return f'<figure class="t-foto">{foto}<figcaption>{pie}</figcaption></figure>'
 
 
-def tarjeta(p, raiz, nivel):
+def tarjeta(p, raiz, nivel, movil=False):
     href = f"{raiz}tienda/p/{p['slug']}/"
     cat_href = f"{raiz}tienda/c/{p['categoria_slug']}/"
-    foto = figura_imagen(p, raiz)
+    foto = figura_imagen(p, raiz, movil=movil)
     foto = f"{foto}\n" if foto else ""
     return f'''<article class="t-card" data-t-card data-cat="{esc(p["categoria_slug"])}" data-sec="{esc(p["seccion_id"])}" data-q="{data_q(p)}">
 <div class="t-marca"><span>{esc(p["categoria"])}</span></div>
@@ -588,6 +588,7 @@ def recortar(texto, limite=158):
 
 
 def cuerpo_portada(productos, raiz):
+    fotos_destacadas = {p.get("imagen") for p in productos if p["asin"] in PRIORITARIOS and p.get("imagen")}
     opciones = ['<option value="todas">Todas las categorías</option>']
     por_sec = defaultdict(list)
     for p in productos:
@@ -618,7 +619,7 @@ def cuerpo_portada(productos, raiz):
         for cat_csv, grupo in grupos:
             cat = nombre_cat(cat_csv)
             cslug = slugify(cat)
-            cards = [tarjeta(p, raiz, "h3") for p in grupo]
+            cards = [tarjeta(p, raiz, "h3", movil=p.get("imagen") in fotos_destacadas) for p in grupo]
             # Conserva los enlaces antiguos a una categoría, sobre su primera ficha.
             cards[0] = cards[0].replace('class="t-card"', f'class="t-card" id="c-{esc(cslug)}"', 1)
             partes.extend(cards)

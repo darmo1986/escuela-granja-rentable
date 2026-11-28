@@ -46,7 +46,23 @@ assert.ok(read('js/site.js').includes('searchParams.set("language", "es_US")'));
 assert.ok(read('tienda/imagenes-respaldo.js').includes('t-foto-vacia'));
 const destacados = [...shop.matchAll(/<article class="t-card" data-t-destacado[^>]*>[\s\S]*?<\/article>/g)];
 assert.equal(destacados.length, 14);
-assert.equal([...shop.matchAll(/<source data-t-foto-movil /g)].length, 14, 'solo los destacados tienen versiones móviles');
+const porFoto = new Map();
+const catCards = [...shop.matchAll(/<article class="t-card"(?:\s+id="[^"]+")?\s+data-t-card\b[^>]*>[\s\S]*?<\/article>/g)];
+assert.equal(catCards.length, catalogSize);
+for (const [card] of destacados) {
+  const img = card.match(/<img src="([^"]+)"/)?.[1];
+  const src = card.match(/<source data-t-foto-movil [^>]+>/)?.[0];
+  assert.ok(img && src);
+  porFoto.set(img, src);
+}
+let repetidas = 0;
+for (const [card] of catCards) {
+  const img = card.match(/<img src="([^"]+)"/)?.[1];
+  const src = card.match(/<source data-t-foto-movil [^>]+>/)?.[0];
+  assert.equal(src, porFoto.get(img), 'mismo srcset móvil al repetirse la foto, sin cambiar el original');
+  if (src) repetidas++;
+}
+assert.equal(repetidas, 14, '14 coincidencias del catálogo reutilizan la foto móvil');
 for (const [card] of destacados) {
   assert.match(card, /<picture><source data-t-foto-movil media="\(max-width: 719px\)" type="image\/webp"/);
   const foto = card.match(/<img src="\.\.\/([^"]+\.webp)"/)?.[1];
