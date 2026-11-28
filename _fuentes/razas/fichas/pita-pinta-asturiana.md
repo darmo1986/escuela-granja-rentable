@@ -1,7 +1,7 @@
 ---
 titulo: Pita Pinta Asturiana: la moteada de Asturias
 titulo_seo: Pita Pinta Asturiana: la moteada de Asturias | Granja Rentable
-descripcion: La Pita Pinta Asturiana es la gallina autóctona de Asturias: grande, de plumaje negro moteado de blanco, buena madre y ponedora de huevo blanco. Pone 150–170 huevos al año.
+descripcion: Gallina autóctona de Asturias, de doble aptitud y con huevos de cáscara crema tostado. El MAPA indica 160 huevos al año con manejo semiintensivo.
 categoria: razas
 fecha: 2026-11-27
 borrador: false
@@ -10,7 +10,7 @@ slug: "pita-pinta-asturiana"
 
 # Pita Pinta Asturiana
 
-La Pita Pinta Asturiana es la gallina autóctona de Asturias, de origen antiguo y ligada a los pueblos y aldeas del Principado, donde cada casa tenía sus «pites pintes» sueltas por el corral y la caleya (el camino). Su nombre lo dice todo: «pita» es gallina en asturiano y «pinta» es moteada. Hoy está catalogada como raza autóctona en peligro y es uno de los símbolos de la ganadería tradicional asturiana, presente en ferias como la de la Ascensión de Oviedo.
+Gallina autóctona de Asturias, de doble aptitud y con huevos de cáscara crema tostado.
 
 ## Origen e historia
 
@@ -26,9 +26,15 @@ La Pita Pinta Asturiana es la gallina autóctona de Asturias, de origen antiguo 
 
 La variedad clásica es la pinta negra (negro moteado de blanco). Existe también la pinta roxa (moteado sobre fondo rojizo), menos extendida y mantenida por algunos criadores. El estándar exige el moteado repartido de forma uniforme por todo el cuerpo, sin zonas blancas grandes ni zonas negras sin motear.
 
-## Puesta
+## Puesta anual
 
-Pone en torno a 150–170 huevos al año, de color blanco o crema muy claro —es una de las pocas razas españolas de huevo blanco— y de buen tamaño. La puesta es regular en primavera y verano y baja en invierno. Es una gallina muy clueca y una madre excelente: saca y cría a sus pollitos con gran dedicación, y por eso en Asturias se la ha usado tradicionalmente también como nodriza de otras razas.
+El MAPA recoge 160 huevos al año en manejo semiintensivo. Es una referencia, no una garantía: la puesta depende de la línea y del manejo.
+
+En el estudio anual del programa de cría, los lotes de pinta negra y pinta roxa pusieron más entre diciembre y mayo. Es una gallina muy clueca y una madre excelente: saca y cría a sus pollitos con gran dedicación, y por eso en Asturias se la ha usado tradicionalmente también como nodriza de otras razas.
+
+## Color del huevo
+
+Crema tostado. El programa oficial de cría describe huevos de 60 a 65 g.
 
 ## Carácter
 
@@ -40,7 +46,7 @@ Es una raza grande y rústica, hecha para el clima húmedo y fresco de Asturias:
 
 ## Para qué sirve
 
-Doble aptitud con acento en la carne y la cría: es un ave grande de crecimiento lento y carne excelente —el «pitu caleya» es plato tradicional asturiano—, buena ponedora de huevo blanco y una de las mejores madres entre las razas españolas. También tiene valor ornamental: su moteado es único y se reconoce a distancia.
+Doble aptitud con acento en la carne y la cría: es un ave grande de crecimiento lento y carne excelente —el «pitu caleya» es plato tradicional asturiano—, ponedora de huevo crema tostado y una de las mejores madres entre las razas españolas. También tiene valor ornamental: su moteado es único y se reconoce a distancia.
 
 ## Curiosidades
 
@@ -55,3 +61,5 @@ En asturiano, «pitu caleya» es el gallo de corral, y la expresión se usa tamb
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Pita Pinta — datos morfológicos (MAPA)](https://www.mapa.gob.es/eu/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/pita-pinta/datos_morfologicos).
 2. La raza la mantiene la Asociación de Criadores de Pita Pinta Asturiana (ACPPA), que gestiona el estándar y organiza concursos.
+3. [Programa oficial de cría de la Pita Pinta Asturiana](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/bopapitapinta__tcm30-693174.pdf#page=6), apartados 3.2 y 4.
+4. [Pita Pinta: datos productivos del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/pita-pinta/datos_productivos).
