@@ -57,6 +57,39 @@ En asturiano, «pitu caleya» es el gallo de corral, y la expresión se usa tamb
 - Pareja de Pita Pinta Asturiana: gallina delante y gallo detrás, moteados de negro y blanco. Foto: Hector, CC BY-SA 4.0 (23-10-2014). Foto provisional por su resolución (800 × 534): se usa sin ampliar; hay una verja verde al fondo.
 - Foto de gallina pendiente: la foto de gallina que circulaba como Pita Pinta no se usa en esta ficha: su descripción original la identifica como gallina andaluza pinta. Se pedirá una foto verificada a la Asociación de Criadores de Pita Pinta Asturiana (ACPPA).
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+Mansa, tranquila y confiada: la Pita Pinta es una gallina de trato fácil, que se deja coger, convive bien con otras aves y se adapta a la vida de corral familiar. El gallo, que en asturiano se llama «pitu caleya», es protector y cantarín, pero de carácter noble. Es una raza ideal para granjas familiares y para quien quiere gallinas con presencia y sin complicaciones.
+
+### Aspecto físico
+
+**La gallina:** ave grande, de unos 3 a 3,5 kg, de cuerpo ancho y redondeado, con el pecho prominente y la cola de tamaño medio. Su plumaje es el rasgo inconfundible de la raza: negro moteado de blanco, con cada pluma terminada en una mancha blanca, como si la gallina estuviera salpicada de pintura. La cresta es sencilla, de tamaño mediano, con puntas bien definidas, y las orejillas son rojas. Las patas son amarillas, sin plumas.
+
+**El gallo:** mayor, de 4 a 4,5 kg, con el mismo dibujo moteado que la gallina —algo poco habitual, porque en muchas razas gallo y gallina tienen capas distintas—, esclavina moteada, hoces negras con puntas blancas y una cresta sencilla grande y roja. Es un gallo imponente por su tamaño y por el contraste del moteado.
+
+La variedad clásica es la pinta negra (negro moteado de blanco). Existe también la pinta roxa (moteado sobre fondo rojizo), menos extendida y mantenida por algunos criadores. El estándar exige el moteado repartido de forma uniforme por todo el cuerpo, sin zonas blancas grandes ni zonas negras sin motear.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Doble aptitud con acento en la carne y la cría: es un ave grande de crecimiento lento y carne excelente —el «pitu caleya» es plato tradicional asturiano—, ponedora de huevo crema tostado y una de las mejores madres entre las razas españolas. También tiene valor ornamental: su moteado es único y se reconoce a distancia.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Es una raza grande y rústica, hecha para el clima húmedo y fresco de Asturias: aguanta bien el frío y la lluvia, pero necesita un gallinero seco y con cama limpia, porque su tamaño y su plumaje abundante la hacen sensible a la humedad constante en las patas. Necesita espacio —5 m² de prado por ave— y un gallinero con perchas fuertes (pesa mucho) y nidales amplios y bajos, porque a la gallina grande le cuesta subir a nidales altos. Come pienso de puesta, grano (maíz y trigo) y forraje; aprovecha el prado asturiano y los restos de huerta, y en invierno agradece un suplemento de maíz. Como es muy clueca, hay que retirarle los huevos con frecuencia si se quiere mantener la puesta.
+
 ## Fuentes
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Pita Pinta — datos morfológicos (MAPA)](https://www.mapa.gob.es/eu/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/pita-pinta/datos_morfologicos).

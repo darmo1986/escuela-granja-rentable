@@ -32,6 +32,35 @@ Es activa, explora el terreno y puede volar. Dale un recinto seguro y espacio pa
 
 No hay un plumaje único que demuestre el origen. Antes de comprar huevos fértiles o reproductores, pide información del linaje y de cómo se ha mantenido el lote.
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Doble propósito: huevos y carne en un corral familiar, con interés especial para la conservación. No conviene elegirla por un único color ni presentarla como una línea industrial de alto rendimiento.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Es activa, explora el terreno y puede volar. Dale un recinto seguro y espacio para buscar alimento sin depender de que se abastezca sola. Si buscas mantener la población, prioriza la procedencia y evita cruces sin documentar.
+
 ## Fuentes
 
 - The Livestock Conservancy, ficha de Gallina islandesa: https://livestockconservancy.org/icelandic-chicken/

@@ -32,6 +32,35 @@ Suele describirse como tranquila y adaptable. Algunas líneas incuban con más f
 
 Comparte las barras del plumaje con la Plymouth Rock barrada. Antes de comprar mira la cresta y confirma la procedencia; una foto lateral por sí sola no demuestra la raza.
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Doble propósito, con tradición de buena puesta. También aporta carne a escala familiar, sin ser equivalente a un pollo comercial de engorde.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Suele describirse como tranquila y adaptable. Algunas líneas incuban con más facilidad que otras. Si quieres renovar el lote con tus propias aves, pregunta por el comportamiento de las hembras adultas de esa línea.
+
 ## Fuentes
 
 - The Livestock Conservancy, ficha de Dominique: https://livestockconservancy.org/dominique-chicken/

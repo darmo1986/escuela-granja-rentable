@@ -55,6 +55,39 @@ Doble aptitud con acento en el huevo: es la ponedora campera por excelencia entr
 - Gallina Euskal Oiloa de la variedad gorria (roja), de cuerpo completo en la hierba. Foto: Jose Maria Plazaola Erostarbe, CC BY-SA 3.0 (2004).
 - Gallo Euskal Oiloa de la variedad zilarra (blanca), de cuerpo completo en la hierba. Foto: Jose Maria Plazaola Erostarbe, CC BY-SA 3.0 (2004).
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+Rústica, tranquila y muy adaptable: es una gallina de caserío que se mueve bien en libertad, picotea sin alejarse demasiado y vuelve sola al gallinero al atardecer. Es mansa con el cuidador y sociable con otras aves, y el gallo es protector sin ser pendenciero. Es la raza recomendada para quien empieza con gallinas autóctonas.
+
+### Aspecto físico
+
+**La gallina:** ave de tamaño medio-grande, de unos 2,5 kg, de cuerpo redondeado y compacto, con el pecho ancho y la cola de tamaño medio, llevada en ángulo de unos 45 grados. Su cresta es sencilla y de tamaño mediano, con cinco puntas, y las orejillas son rojas. Las patas son amarillas, limpias y fuertes.
+
+**El gallo:** de 3,5 a 4 kg, de porte erguido y orgulloso, con esclavina y manto de color intenso según la variedad, hoces largas y brillantes, y una cresta sencilla grande y bien dentada. Es un gallo vistoso y de movimientos pausados, que domina el corral sin aspavientos.
+
+Es la raza con más variedades de color de este catálogo, y todas se reconocen por su nombre en euskera: gorria (roja), la más típica, con gallina de color rojo caoba y gallo de rojo intenso; zilarra (plateada o blanca), de plumaje blanco con reflejos; beltza (negra), negra con brillo verde; marraduna (barrada), de plumaje listado; y lepasoila (de cuello amarillo), con el cuello dorado. Cada variedad tiene su afición y sus criadores, y todas comparten la misma estructura.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Doble aptitud con acento en el huevo: es la ponedora campera por excelencia entre las razas vascas, y su pollo, de crecimiento medio y carne sabrosa, es el pollo de caserío tradicional. Su variedad de colores la hace también atractiva como raza ornamental de corral, y su nombre en euskera es un argumento de venta para el producto local.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Necesita lo que necesita cualquier gallina de caserío, bien hecho: un gallinero seco, ventilado y sin corrientes, con perchas y nidales (uno por cada 4 gallinas), y un buen prado para campear —4–5 m² por ave como mínimo. Es muy resistente al frío y a la lluvia del Cantábrico, pero sufre con el calor extremo, por lo que conviene sombra y agua fresca en verano. Come pienso de puesta, grano y forraje; aprovecha muy bien el pasto y los restos de huerta, y con una dieta variada mantiene la puesta sin suplementos caros. Es una raza longeva para una ponedora: una gallina bien cuidada pone bien durante tres años.
+
 ## Fuentes
 
 1. Datos raciales contrastados con la información de la raza: [Euskal Oiloa gorria (Euskal Abereak)](https://www.euskalabereak.eus/euskal-oiloa-gorria/).

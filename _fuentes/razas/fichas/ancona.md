@@ -32,6 +32,35 @@ Es activa y aprovecha un parque exterior seguro. Si la eliges por su carácter e
 
 Si quieres huevos blancos, compárala con la Leghorn. Si lo que te atrae es el dibujo del plumaje, fíjate en que los puntos blancos pueden hacerse más visibles con la edad.
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Huevo. Es una opción para quien busca puesta de cáscara blanca y un ave ligera, no una raza pesada orientada a carne.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Es activa y aprovecha un parque exterior seguro. Si la eliges por su carácter explorador, piensa primero en el cerramiento y en cómo volverás a reunir al lote. Pregunta al criador por el comportamiento de sus aves y por el registro real de puesta.
+
 ## Fuentes
 
 - The Livestock Conservancy, ficha de Ancona: https://livestockconservancy.org/ancona-chicken/

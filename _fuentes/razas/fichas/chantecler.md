@@ -32,6 +32,35 @@ Tiene una cresta de cojín y barbillas reducidas. Aun así, un invierno bien man
 
 Compárala con Buckeye si buscas una raza para zonas frías. En ambos casos pide al criador datos de su propio lote en invierno, no solo una ficha general.
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Doble propósito: puesta y carne. Encaja mejor en una granja que necesita un ave para clima frío que en un gallinero que pasa gran parte del año con calor.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Tiene una cresta de cojín y barbillas reducidas. Aun así, un invierno bien manejado requiere un refugio seco y ventilado. En verano observa cómo responde cada ave al calor y prioriza sombra y agua.
+
 ## Fuentes
 
 - The Livestock Conservancy, ficha de Chantecler: https://livestockconservancy.org/chantecler-chicken/

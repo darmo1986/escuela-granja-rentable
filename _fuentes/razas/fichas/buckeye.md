@@ -32,6 +32,35 @@ La cresta pequeña y baja es una característica útil en inviernos fríos. Es u
 
 Si estás comparando Buckeye y Rhode Island Red, no te quedes con el color rojizo. Busca el patrón de plumaje, la forma de la cresta y una procedencia documentada.
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Doble propósito: huevos y carne. Las líneas seleccionadas para poner no representan a todos los lotes, y no conviene elegirla pensando únicamente en un número de huevos.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+La cresta pequeña y baja es una característica útil en inviernos fríos. Es un ave activa; dale espacio para moverse y observa cómo encaja cada ejemplar con el resto del lote. Algunas hembras se encluecan.
+
 ## Fuentes
 
 - The Livestock Conservancy, ficha de Buckeye: https://livestockconservancy.org/buckeye-chicken/

@@ -34,6 +34,35 @@ Pide fotos de hembras y machos adultos, la variedad que crían y un ejemplo del 
 
 Lee también la guía para comparar huevos azules y verdes: https://granjarentable.com/blog/huevos-azules-verdes-razas.html
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+El estándar describe cresta de guisante, barba y patillas de plumas, además de cola. Los mechones de la Araucana estadounidense son un rasgo distinto. «Easter Egger» se usa para aves de huevo de color que no cumplen el estándar de una raza reconocida; «Americana» en un anuncio tampoco acredita el origen.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Huevo. Interesa para diversificar el color de la cesta y mantener una raza identificada. No conviene comprarla esperando la producción de una línea comercial intensiva.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+La ficha no detalla desventajas de manejo.
+
 ## Fuentes
 
 - Ameraucana Breeders Club, historia de la raza: https://ameraucanabreedersclub.org/history.html

@@ -114,6 +114,40 @@ class RazasFichas(unittest.TestCase):
         self.assertGreaterEqual(hub.count("Uikitireza"), 2)
         self.assertGreaterEqual(hub.count("File:Poule araucana blanc.jpg"), 2)
 
+    def test_houdan_y_pita_usan_las_fotos_aptas(self):
+        houdan = (ROOT / "razas/houdan.html").read_text(encoding="utf-8")
+        pie = houdan.split("<figcaption>", 1)[1].split("</figcaption>", 1)[0]
+        self.assertIn("Daderot", pie)
+        self.assertIn("publicdomain/zero/1.0", pie)
+        self.assertIn("Willowbank", pie)
+        self.assertIn("No se ha recortado.", pie)
+        self.assertNotIn("P8016370", houdan)
+        pita = (ROOT / "razas/pita-pinta-asturiana.html").read_text(encoding="utf-8")
+        pie = pita.split("<figcaption>", 1)[1].split("</figcaption>", 1)[0]
+        self.assertIn("Hector (Hectorpulliu)", pie)
+        self.assertIn("File:2602_Pitapinta.JPG", pita)
+        self.assertIn("sin ampliar ni recortar", pie)
+        self.assertIn('width="800"', pita)
+        self.assertNotIn("NO-APTO", pita)
+        self.assertNotIn("Pitu_caleya", pita)
+
+    def test_diecisiete_fichas_tienen_los_seis_apartados(self):
+        slugs = [
+            "ameraucana", "ancona", "buckeye", "chantecler", "cornish", "cubalaya",
+            "delaware", "dominique", "dorking", "euskal-oiloa", "galina-de-mos",
+            "houdan", "islandesa", "penedesenca", "pita-pinta-asturiana", "polaca", "utrerana",
+        ]
+        titulos = [
+            "Carácter", "Aspecto físico", "Sensibilidad a enfermedades",
+            "Para qué tipo de granjas se usa más", "Ventajas de criarla", "Desventajas o cuidados",
+        ]
+        self.assertEqual(len(slugs), 17)
+        for slug in slugs:
+            html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            for titulo in titulos:
+                self.assertIn(f"<h3>{titulo}</h3>", html, slug)
+            self.assertIn("no atribuye a la raza una enfermedad concreta", html)
+
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
         self.assertIn("flex-wrap:nowrap", css)

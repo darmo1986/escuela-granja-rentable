@@ -55,6 +55,39 @@ La raza toma el nombre de Mos, el pueblo pontevedrés donde se conservaron los �
 - Gallina de Mos de plumaje pardo rojizo, de cuerpo completo en la hierba. Foto: Lala Lugo, CC BY-SA 3.0. Foto provisional por su baja resolución (438 × 426): se usa sin ampliar.
 - Foto de grupo pendiente: no existe ninguna foto de grupo de Galiña de Mos con licencia comercial; hay que pedirla a la Asociación de Avicultores de Raza Galiña de Mos (AVIMOS).
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+Tranquila, mansa y confiada: es una de las razas españolas más dóciles, se acostumbra al cuidador y se deja coger sin demasiado esfuerzo. El gallo es protector pero no agresivo, y canta con un timbre grave. Es una gallina de aldea, hecha para vivir suelta alrededor de la casa, y se adapta bien a la presencia de niños y de otras aves.
+
+### Aspecto físico
+
+**La gallina:** ave grande y robusta, de unos 2,5 a 3 kg, de plumaje pardo rojizo, más oscuro en el cuello y la cola, con el pecho de color canela. Tiene el cuerpo ancho, el dorso recto y la cola de tamaño medio. Su cresta es sencilla, de tamaño mediano, con cinco o seis puntas bien marcadas, y las orejillas son rojas. Las patas son amarillas y fuertes, sin plumas, hechas para caminar por el monte.
+
+**El gallo:** mayor, de 3,5 a 4 kg, de un rojo vivo espectacular: esclavina y manto de color rojo dorado intenso, pecho y vientre más oscuros, y hoces de la cola negras con reflejos verdes. Su cresta sencilla es grande y roja, y su porte es erguido y vigilante. Es uno de los gallos más vistosos de las razas españolas.
+
+La raza se presenta en una única capa clásica, la rubia o roxa: gallina parda rojiza y gallo rojo dorado con cola negra. No hay variedades de color separadas como en otras razas; la selección se centra en mantener la intensidad del rojo del gallo y la uniformidad del pardo de la gallina, sin manchas blancas.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Es una raza de doble aptitud: se cría por sus huevos grandes y por su carne, un pollo de crecimiento lento y sabor excelente, muy valorado en la cocina gallega (el tradicional «pollo de Mos» o «galo de curral»). También es una raza de conservación: criar Mos es mantener vivo un patrimonio genético gallego, y su imagen es un atractivo para granjas de turismo rural y venta directa.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Es una raza rústica de clima atlántico: soporta bien la lluvia y el frío húmedo de Galicia, pero necesita un gallinero seco donde refugiarse, con buena ventilación para que no se condense la humedad. Como es grande y campera, necesita mucho espacio —al menos 5 m² de prado por ave— y agradece árboles o arbustos donde cobijarse. Come pienso de puesta, grano y lo que encuentre en el campo: hierba, lombrices, castañas caídas y restos de huerta. Es una gran aprovechadora del terreno, ideal para sistemas de pastoreo con frutales o viña. Conviene vigilar la muda de otoño, en la que pierde puesta y necesita más proteína.
+
 ## Fuentes
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Galiña de Mos — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/galina-mos/datos_morfologicos).

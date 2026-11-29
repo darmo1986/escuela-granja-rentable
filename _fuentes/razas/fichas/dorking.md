@@ -32,6 +32,35 @@ Suele describirse como tranquila y con buenas madres. Algunas variedades de cres
 
 Compárala con Sussex si buscas una raza inglesa de uso mixto. Los cinco dedos son un rasgo útil para reconocerla, pero no sustituyen la información de origen del criador.
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Doble propósito, principalmente carne, y también huevo. Su interés para una granja familiar está en combinar una raza de mesa con una puesta útil, no en igualar la velocidad de una línea industrial.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Suele describirse como tranquila y con buenas madres. Algunas variedades de cresta simple necesitan especial atención cuando hiela; prioriza un refugio seco y revisa el espacio disponible para un ave pesada.
+
 ## Fuentes
 
 - The Livestock Conservancy, ficha de Dorking: https://livestockconservancy.org/dorking-chicken/
