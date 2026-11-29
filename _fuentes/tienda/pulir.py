@@ -351,11 +351,11 @@ OVERRIDES = {
     },
     "B01N5HJ4JM": {
         "explicacion": [
-            "Grit de Manna Pro para pollitos, en bolsa de 5 libras, con probióticos en la fórmula.",
+            "Grit de Manna Pro para aves adultas, en bolsa de 5 libras, con probióticos en la fórmula.",
             "Es un grit insoluble, no un medicamento.",
         ],
         "recomendacion": [
-            "Lo enlazamos como grit de arranque de Manna Pro.",
+            "Lo enlazamos como grit para aves adultas de Manna Pro.",
             "La bolsa indica la forma de ofrecerlo.",
         ],
     },
