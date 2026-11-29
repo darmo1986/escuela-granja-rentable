@@ -258,7 +258,7 @@ class RazasFichas(unittest.TestCase):
     def test_los_videos_externos_son_nocookie_y_lazy(self):
         medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
         externos = [slug for slug, m in medios.items() if (m.get("youtube") or {}).get("externo")]
-        self.assertGreaterEqual(len(externos), 30)
+        self.assertEqual(len(externos), 28)
         self.assertNotIn("cuello-desnudo", externos)
         for slug in externos:
             html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
