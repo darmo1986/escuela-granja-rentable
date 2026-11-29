@@ -925,14 +925,18 @@
     return (n < 0 ? "-" : "") + partes.join(",");
   }
 
+  // Referencia de merchandising: BCE, 27-11-2026, cotizaciones por euro.
+  // No es el cambio que aplica la plataforma de pago; conservar la fecha visible.
+  var fxMerch = { MXN: 21.3794 / 1.0957, EUR: 1 / 1.0957, fecha: "27 de noviembre de 2026" };
+
   function textoEquivalenteUsd(usd, esMerch) {
-    var fx = GR.fx || {};
+    var fx = esMerch ? fxMerch : (GR.fx || {});
     var mxn = Number(fx.MXN);
     var eur = Number(fx.EUR);
     if (!(usd > 0) || !(mxn > 0) || !(eur > 0)) return "";
     var fecha = fx.fecha ? " Tipo de cambio del " + fx.fecha + "." : "";
     return "Unos " + formatoEs(usd * mxn, 0) + " MXN · " + formatoEs(usd * eur, 2) + " €." + fecha + (esMerch
-      ? " Consulta el precio final, la moneda, los impuestos y el envío en Fourthwall."
+      ? " Referencia sin envío ni impuestos."
       : " El cargo sigue en USD.");
   }
 
