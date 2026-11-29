@@ -32,6 +32,35 @@ Avísale con la voz antes de acercarte si el copete le tapa parte de la visión.
 
 Una Polaca y una Houdan pueden parecerse por el copete. Compara también los dedos y el resto de rasgos de la ficha, y pide información de procedencia al criador.
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Ponedora de huevo blanco, con valor ornamental. La variedad negra de copete blanco es un ejemplo: no todas las Polacas tienen ese mismo patrón.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Avísale con la voz antes de acercarte si el copete le tapa parte de la visión. Vigila que pueda acceder al agua y al comedero sin quedar desplazada por otras aves, y usa un parque seguro.
+
 ## Fuentes
 
 - The Livestock Conservancy, ficha de Polaca (Polish): https://livestockconservancy.org/polish-chicken/

@@ -32,6 +32,35 @@ Revisa que el copete no limite la visión ni quede húmedo durante periodos frí
 
 Frente a la Polaca, la Houdan también tiene copete, pero destaca por la barba y los cinco dedos. No confíes solo en una foto frontal para distinguirlas.
 
+## Seis apartados de la raza
+
+> Las características son tendencias de raza, no garantías para cada ave.
+
+### Carácter
+
+La ficha no describe el carácter en un apartado propio.
+
+### Aspecto físico
+
+La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+
+### Sensibilidad a enfermedades
+
+La ficha no atribuye a la raza una enfermedad concreta. Ante un problema de salud, consulta a un veterinario.
+
+### Para qué tipo de granjas se usa más
+
+Doble propósito: carne y huevo. El aspecto ornamental no borra su uso productivo tradicional; si compras para puesta, busca una línea con registros y no solo ejemplares de exposición.
+
+### Ventajas de criarla
+
+La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+
+
+### Desventajas o cuidados
+
+Revisa que el copete no limite la visión ni quede húmedo durante periodos fríos. Un corral protegido y una zona seca facilitan su manejo. En lotes mixtos, observa que las aves más dominantes no le impidan comer.
+
 ## Fuentes
 
 - The Livestock Conservancy, ficha de Houdan: https://livestockconservancy.org/houdan-chicken/

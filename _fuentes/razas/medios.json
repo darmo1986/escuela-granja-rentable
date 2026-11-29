@@ -372,18 +372,18 @@
  },
  "pita-pinta-asturiana": {
   "nombre": "Pita Pinta Asturiana",
-  "alt": "Gallo Pita Pinta Asturiana moteado de negro y blanco en el campo (pitu caleya)",
+  "alt": "Pareja de Pita Pinta Asturiana moteada de negro y blanco, con tarsos amarillos",
   "credito": {
-   "autor": "Hector",
+   "autor": "Hector (Hectorpulliu)",
    "licencia": "CC BY-SA 4.0",
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Pitu_caleya.jpg",
-   "nota": "foto provisional por su resolución (600 × 680 px)"
+   "fuente": "https://commons.wikimedia.org/wiki/File:2602_Pitapinta.JPG",
+   "nota": "File:2602 Pitapinta.JPG. Se conserva a 800×534 px, sin ampliar ni recortar"
   },
   "h1": "Pita Pinta Asturiana: la moteada de Asturias",
   "titulo": "Pita Pinta Asturiana: la moteada de Asturias | Granja Rentable",
   "headline": "Pita Pinta Asturiana: la moteada de Asturias",
-  "foto": "pita-pinta-gallo.webp"
+  "foto": "pita-pinta-asturiana.webp"
  },
  "plymouth-rock": {
   "nombre": "Plymouth Rock",
@@ -565,13 +565,13 @@
   "nombre": "Houdan",
   "h1": "Gallina Houdan",
   "titulo": "Gallina Houdan: origen, puesta y cuidados | Granja Rentable",
-  "alt": "Gallina Houdan moteada en negro y blanco, con copete y barba muy visibles",
+  "alt": "Gallo Houdan moteado de cuerpo entero, con moño, barba y tarsos claros",
   "credito": {
-   "autor": "karen johns",
-   "licencia": "CC BY-SA 2.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:2018-07-22_Houdan_hen.jpg",
-   "nota": "Tamaño adaptado y convertido a WebP",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+   "autor": "Daderot",
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Houdan_chicken_-_Willowbank_Wildlife_Reserve_-_Christchurch,_NZ_-_DSC01705.jpg",
+   "nota": "File:Houdan chicken - Willowbank Wildlife Reserve - Christchurch, NZ - DSC01705.jpg. Redimensionada de 2261×2200 px a 1600×1557 px. No se ha recortado"
   }
  },
  "polaca": {

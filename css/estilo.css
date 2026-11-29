@@ -414,6 +414,11 @@ label.check input { width: 22px; height: 22px; min-height: 22px; margin-top: 2px
   width: 56px; height: 56px; border-radius: 50%; background: #25d366;
   align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(0,0,0,.25);
 }
+@media (max-width: 599px) {
+  .raza-foto figcaption { padding-right: 4.75rem; padding-bottom: 5.5rem; }
+  body:has(.wa-float) { scroll-padding-bottom: 88px; }
+  .raza-ficha { padding-bottom: 5.5rem; }
+}
 
 #cookie-banner {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
