@@ -21,13 +21,13 @@
 <script src="js/boot.js?v=20261117-anuncios-arriba"></script>
 </head>
 <body>
-<a class="skip" href="#contenido">Saltar al contenido</a>
+<a class="skip" id="salto-404" href="#contenido">Saltar al contenido</a>
 <header class="top">
 <div class="bar wrap">
 <a class="brand" href="index.html"><span class="brand-mark"><img class="logo-for-dark" src="img/logo-claro.svg" alt="" width="44" height="44"><img class="logo-for-light" src="img/logo-oscuro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
 </div>
 </header>
-<main id="contenido">
+<main id="contenido" tabindex="-1">
 <section class="hero home-hero">
 <p class="eyebrow">Error 404</p>
 <h1>No encontramos esta página</h1>
@@ -47,10 +47,14 @@
 <li><a href="curso.html">Curso gratuito de avicultura</a>: empieza por las lecciones y sus ejercicios.</li>
 <li><a href="calculadoras.html">Calculadoras</a>: consulta las herramientas para organizar tus cuentas.</li>
 <li><a href="tienda/">Tienda de material avícola</a>: busca por nombre o categoría.</li>
-<li><a href="app-gallinas/">Cuaderno de aves</a>: registra el peso y los huevos de tu lote.</li>
+<li><a href="app.html">Aplicaciones de Granja Rentable</a>: elige la herramienta para gestionar gallinas, pollos o codornices.</li>
 <li><a href="contacto.html">Contacto</a>: escríbenos si necesitas ayuda para encontrar una página.</li>
 </ul>
 </section>
 </main>
+<script>
+// Con <base>, una ancla sola apuntaría a la portada, no a esta página 404.
+document.getElementById("salto-404").href = location.pathname + location.search + "#contenido";
+</script>
 </body>
 </html>

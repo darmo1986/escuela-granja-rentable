@@ -167,4 +167,64 @@ assert.match(ledgerCaso(120,0,90)[0], /ningún gasto/);
 assert.match(ledgerCaso(120,90,90)[0], /se igualan/);
 assert.match(ledgerCaso(120,100,90)[0], /gastos anotados superan/);
 assert.match(ledgerCaso(120,90,100)[0], /ingresos anotados superan/);
+const directoryMarkup = read('criaderos.html');
+const directoryScript = [...directoryMarkup.matchAll(/<script>([\s\S]*?)<\/script>/g)]
+  .map(m => m[1]).find(s => s.includes('function renderDirectory'));
+assert.ok(directoryScript);
+const events = {};
+const directoryNodes = new Map();
+function mockDirectoryNode() {
+  return { value: '', hidden: false, attrs: {}, events: {}, classList: { add() {} },
+    setAttribute(k, v) { this.attrs[k] = v; }, removeAttribute(k) { delete this.attrs[k]; },
+    addEventListener(k, fn) { this.events[k] = fn; } };
+}
+for (const id of ['buscar','selector-pais','resultados','limpiar-busqueda']) directoryNodes.set(id, mockDirectoryNode());
+const foo = directoryNodes.get('buscar');
+foo.focus = () => { foo.focused = true; };
+directoryNodes.get('selector-pais').add = () => {};
+const cardsForTest = ['Codornices de crianza', 'Pollitas rústicas'];
+const cardElements = cardsForTest.map(textContent => ({ hidden: false, querySelectorAll() { return [{textContent}]; } }));
+['pais-0','pais-3'].forEach((id, i) => directoryNodes.set(id, {hidden: false, querySelectorAll() { return [cardElements[i]]; }}));
+const linksForTest = ['México','España'].map((textContent,i) => Object.assign(mockDirectoryNode(),{textContent,hash:i ? '#pais-3' : '#pais-0'}));
+const allForTest = Object.assign(mockDirectoryNode(),{hash:'#directorio'});
+let directoryUrl = new URL('https://granjarentable.com/criaderos.html?q=codorniz&ref=menu#pais-0');
+vm.runInNewContext(directoryScript, {
+  URL, Option: function () {},
+  document: {
+    getElementById(id) { return directoryNodes.get(id); },
+    querySelector(sel) { return sel === '.tablon' ? mockDirectoryNode() : allForTest; },
+    querySelectorAll() { return linksForTest; }
+  },
+  history: {state:null, replaceState(_state, _title, url) { directoryUrl = new URL(url); }},
+  location: { get href() { return directoryUrl.href; }, get hash() { return directoryUrl.hash; },
+    set hash(value) { directoryUrl.hash = value; } },
+  window: { addEventListener(event, fn) { events[event] = fn; } }
+});
+assert.equal(foo.value, 'codorniz');
+assert.equal(directoryNodes.get('resultados').textContent, '1 ficha en México');
+assert.equal(directoryNodes.get('limpiar-busqueda').hidden, false);
+foo.value = 'pollitas'; foo.events.input();
+assert.equal(directoryUrl.searchParams.get('q'), 'pollitas');
+assert.equal(directoryUrl.searchParams.get('ref'), 'menu');
+assert.equal(directoryUrl.hash, '#pais-0');
+assert.match(directoryNodes.get('resultados').textContent, /Sin resultados en México/);
+directoryNodes.get('selector-pais').value = '#pais-3'; directoryNodes.get('selector-pais').events.change();
+assert.equal(directoryUrl.hash, '#pais-3');
+assert.equal(directoryNodes.get('resultados').textContent, '1 ficha en España');
+directoryNodes.get('limpiar-busqueda').events.click();
+assert.equal(directoryUrl.searchParams.has('q'), false);
+assert.equal(directoryUrl.hash, '#pais-3');
+assert.equal(foo.focused, true);
+directoryUrl = new URL('https://granjarentable.com/criaderos.html?q=codorniz#pais-0');
+events.popstate();
+assert.equal(foo.value, 'codorniz');
+assert.equal(directoryNodes.get('resultados').textContent, '1 ficha en México');
+
+const notFound = read('404.html');
+const notFoundScript = [...notFound.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).find(s => s.includes('salto-404'));
+assert.ok(notFoundScript);
+const skip404 = {};
+vm.runInNewContext(notFoundScript,{location:{pathname:'/enlace/antiguo',search:'?ref=guia'},document:{getElementById: () => skip404}});
+assert.equal(skip404.href,'/enlace/antiguo?ref=guia#contenido');
+assert.ok(notFound.includes('href="app.html">Aplicaciones de Granja Rentable'));
 console.log('Escaparate: 7 Amazon por página, 4 ebooks en portada y 3 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
