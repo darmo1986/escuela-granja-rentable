@@ -270,6 +270,55 @@ class RazasFichas(unittest.TestCase):
         sin_video = (ROOT / "razas/cuello-desnudo.html").read_text(encoding="utf-8")
         self.assertNotIn("youtube-nocookie.com", sin_video)
 
+    def test_seo_faq_cta_e_imagenes(self):
+        import json as jsonlib
+        titulos = []
+        descripciones = []
+        faq = {"leghorn", "rhode-island-red", "sussex", "australorp", "plymouth-rock", "orpington", "brahma", "marans", "araucana", "castellana-negra"}
+        for ruta in (ROOT / "razas").glob("*.html"):
+            if ruta.name == "huevos-por-color.html":
+                continue
+            html = ruta.read_text(encoding="utf-8")
+            titulo = re.search(r"<title>(.*?)</title>", html).group(1)
+            desc = re.search(r'<meta name="description" content="(.*?)"', html).group(1)
+            self.assertLessEqual(len(titulo), 60, ruta.name)
+            self.assertLessEqual(len(desc), 155, ruta.name)
+            self.assertIn(f"https://granjarentable.com/razas/{ruta.name}", html)
+            self.assertIn('property="og:image"', html)
+            self.assertIn('name="twitter:card" content="summary_large_image"', html)
+            self.assertIn('"name": "Razas"', html)
+            for bloque in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
+                jsonlib.loads(bloque)
+            imgs = re.findall(r"<img\b[^>]*>", html)
+            for img in imgs:
+                self.assertIn("width=", img)
+                self.assertIn("height=", img)
+            hero = re.search(r'<figure class="enf-fig raza-foto">\s*<img\b[^>]*>', html)
+            self.assertIsNotNone(hero, ruta.name)
+            self.assertNotIn('loading="lazy"', hero.group(0), ruta.name)
+            self.assertIn('fetchpriority="high"', hero.group(0), ruta.name)
+            self.assertIn('decoding="async"', hero.group(0), ruta.name)
+            for img in imgs:
+                if 'fetchpriority="high"' in img or img == imgs[0] or "logo-" in img:
+                    continue
+                self.assertIn('loading="lazy"', img, ruta.name)
+            self.assertIn("utm_source=web&amp;utm_medium=ficha&amp;utm_campaign=razas", html)
+            parecidas = html.split("<h2>Razas parecidas</h2>", 1)[1].split("</ul>", 1)[0]
+            self.assertEqual(parecidas.count("<li>"), 3, ruta.name)
+            if ruta.stem in faq:
+                self.assertIn('"@type": "FAQPage"', html)
+                self.assertIn("<h2>Preguntas frecuentes</h2>", html)
+            titulos.append(titulo)
+            descripciones.append(desc)
+        self.assertEqual(len(titulos), len(set(titulos)))
+        self.assertEqual(len(descripciones), len(set(descripciones)))
+        sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
+        self.assertIn("https://granjarentable.com/razas/leghorn.html", sitemap)
+        self.assertIn("https://granjarentable.com/razas/huevos-por-color.html", sitemap)
+        self.assertIn("<lastmod>2026-11-29</lastmod>", sitemap)
+        robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
+        self.assertIn("Sitemap: https://granjarentable.com/sitemap.xml", robots)
+
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
         self.assertIn("flex-wrap:nowrap", css)

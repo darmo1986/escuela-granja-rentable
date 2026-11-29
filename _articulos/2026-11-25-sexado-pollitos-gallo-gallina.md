@@ -39,7 +39,7 @@ El método más fiable para un criador casero no se hace mirando al pollito, sin
 
 Desde el punto de vista genético, este método es prácticamente seguro cuando el cruce está bien hecho, porque el color viene determinado por los cromosomas sexuales. Es la forma en que muchas granjas venden pollitas con seguridad el primer día.
 
-También hay razas puras con marcas orientativas al nacer, como la mancha clara de la cabeza en la Plymouth Rock barrada, que rondó el 80 % de aciertos en los ensayos clásicos: una pista útil, con margen de error real.
+También hay razas puras con marcas orientativas al nacer, como la mancha clara de la cabeza en la [Plymouth Rock](../razas/plymouth-rock.html) barrada, que rondó el 80 % de aciertos en los ensayos clásicos: una pista útil, con margen de error real.
 
 ## Sexado por cloaca: solo profesionales, nunca en casa
 

@@ -1,5 +1,5 @@
 ---
-titulo: "Cuánto cuesta producir una docena de huevos: fórmula y costes"
+titulo: "Coste de producir una docena de huevos"
 titulo_seo: "Cuánto cuesta producir una docena de huevos: fórmula y costes"
 descripcion: "Calcula cuánto cuesta producir una docena de huevos con tus datos reales. Incluye fórmulas de pienso, gastos, ventas, beneficio y punto de equilibrio."
 categoria: ponedoras

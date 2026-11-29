@@ -1,0 +1,62 @@
+{
+  "leghorn": [
+    ["¿Para qué se cría la Leghorn?", "La ficha la clasifica como raza de huevo. Es una ponedora ligera de huevo blanco y la base de muchas líneas comerciales de huevo blanco. Una Leghorn de raza no equivale a una híbrida comercial."],
+    ["¿Cuántos huevos pone?", "La ficha da entre 150 y 320 huevos al año, según la estirpe y el manejo. Oklahoma habla de unos 200 o más, y la Extensión de Maryland de unos 200. La cifra alta corresponde a estirpes muy seleccionadas."],
+    ["¿Cuánto pesa?", "El estándar estadounidense (APA) que cita la ficha da unos 2,7 kg en el gallo y unos 2,0 kg en la gallina."],
+    ["¿Cómo es su carácter?", "La ficha la describe como muy activa, nerviosa, voladora y ruidosa. Se asusta con facilidad, suele evitar el contacto y casi nunca se pone clueca."]
+  ],
+  "rhode-island-red": [
+    ["¿Para qué se cría la Rhode Island Red?", "La ficha la da como doble propósito: huevo y carne. Sirve para pequeñas granjas y familias que quieren huevos marrones y carne de una sola raza."],
+    ["¿Cuántos huevos pone?", "La ficha da entre 150 y 300 huevos al año. The Livestock Conservancy da de 200 a 300, Oklahoma de 150 a 200, y Maryland unos 200."],
+    ["¿De qué color es el huevo?", "Marrón y grande, según la ficha."],
+    ["¿Cuánto pesa?", "La ficha da de 3,6 a 3,9 kg en el gallo y de 2,7 a 3,0 kg en la gallina, según las fuentes que compara (Livestock Conservancy, APA y estándar británico)."]
+  ],
+  "sussex": [
+    ["¿Para qué se cría la Sussex?", "La ficha la da como doble propósito, carne y huevo, y como una de las mejores para carne dentro de ese grupo. También la recomienda para principiantes y familias con niños."],
+    ["¿Cuántos huevos pone?", "Entre 200 y 250 huevos al año, de regular a buena. La ficha añade que pone mejor si no engorda demasiado."],
+    ["¿De qué color es el huevo?", "De crema a marrón, y grande."],
+    ["¿Cómo lleva el clima?", "La ficha dice que lleva bien el invierno y que no le gusta el calor. La tabla de la Universidad de Nebraska la marca como resistente al frío."]
+  ],
+  "australorp": [
+    ["¿Para qué se cría la Australorp?", "La ficha la da como doble propósito: sobre todo huevo, y también carne. Va bien para quien quiere mucha puesta con una gallina tranquila."],
+    ["¿Cuántos huevos pone?", "Más de 250 huevos al año en patio, según la ficha. El récord de 364 huevos en 365 días es una marca de concurso en Australia, no lo que se espera en casa."],
+    ["¿De qué color es el huevo?", "De crema a marrón claro, mediano a grande. Oklahoma lo da como marrón."],
+    ["¿Cuánto pesa?", "El estándar APA que cita la ficha da unos 3,9 kg en el gallo y unos 2,9 kg en la gallina."]
+  ],
+  "plymouth-rock": [
+    ["¿Para qué se cría la Plymouth Rock?", "La ficha la da como doble propósito: huevo y carne. La recomienda para principiantes, familias con niños y patios."],
+    ["¿Cuántos huevos pone?", "Unos 200 huevos al año. La ficha dice que pone fuerte los primeros años y que después baja poco a poco."],
+    ["¿De qué color es el huevo?", "Marrón y grande."],
+    ["¿Cómo es su carácter?", "Tranquila y dócil, tanto el gallo como la gallina. Se lleva bien con otras razas y con los niños, suele ser buena clueca y no vuela."]
+  ],
+  "orpington": [
+    ["¿Para qué se cría la Orpington?", "La ficha la da como doble propósito, carne y huevo. Las líneas de exposición se seleccionaron sobre todo por tamaño. También se usa como clueca para incubar."],
+    ["¿Cuántos huevos pone?", "Entre 100 y 200 huevos al año, según la variedad y la estirpe. Oklahoma da de 100 a 150 según el color, con unos 160 en la blanca."],
+    ["¿De qué color es el huevo?", "Marrón, de claro a oscuro, y grande."],
+    ["¿Cuánto pesa?", "La ficha da unos 4,5 kg en el gallo y unos 3,6 kg en la gallina, tanto en el estándar APA como en el británico. La pluma suelta hace que parezca más grande."]
+  ],
+  "brahma": [
+    ["¿Para qué se cría la Brahma?", "La ficha la da como doble propósito, sobre todo carne (pollo grande para asar y capón). También pone huevos."],
+    ["¿Cuántos huevos pone?", "Entre 150 y 200 huevos al año. The Livestock Conservancy dice hasta 200, y Oklahoma de 150 a 180 según el color. En el hemisferio norte pone sobre todo de octubre a mayo."],
+    ["¿Cuánto pesa?", "En la variedad clara, la ficha da unos 5,4 kg en el gallo y de 4,3 a 4,5 kg en la gallina. En oscura y leonada, unos 5,0 kg y unos 3,9 kg."],
+    ["¿Cómo lleva el clima?", "Resiste muy bien el frío por la cresta en guisante y la pluma densa. Lleva mal el calor: necesita mucha sombra y agua."]
+  ],
+  "marans": [
+    ["¿Para qué se cría la Marans?", "La ficha la da como doble propósito, con fama de buena clueca. Oklahoma dice que se cría sobre todo por la puesta."],
+    ["¿De qué color es el huevo?", "Marrón oscuro, descrito como chocolate. Los mejores huevos son muy grandes: unos 65 g en pollas y de 70 a 80 g en gallinas adultas."],
+    ["¿Cuántos huevos pone?", "La ficha da unos 3 huevos grandes por semana. No publica una cifra anual porque no encontró una fuente fiable."],
+    ["¿Cómo es su carácter?", "No es especialmente mansa, aunque incuba bien. El carácter varía mucho entre aves y estirpes."]
+  ],
+  "araucana": [
+    ["¿Para qué se cría la Araucana?", "La ficha la clasifica como raza de huevo, para quien quiere huevo azul y aves tranquilas."],
+    ["¿De qué color es el huevo?", "Azul, de mediano a grande. El Poultry Club británico habla de huevo azul o verde, de cáscara fuerte."],
+    ["¿Cuántos huevos pone?", "Entre 150 y 200 huevos al año en su mejor época."],
+    ["¿Cuánto pesa?", "The Livestock Conservancy, citada en la ficha, da unos 2,3 kg en el gallo y unos 1,8 kg en la gallina."]
+  ],
+  "castellana-negra": [
+    ["¿Para qué se cría la Castellana negra?", "La ficha la da como raza de huevo y dice que no se considera buena para carne. Sirve para corrales de huevo blanco y para conservar una raza española amenazada."],
+    ["¿Cuántos huevos pone?", "Entre 110 y 140 huevos al año en los lotes estudiados hoy. En concursos de puesta de los años veinte, algunas estirpes llegaron a 220–225 huevos."],
+    ["¿De qué color es el huevo?", "Blanco puro, con la cáscara dura. Pesa 60 g como mínimo y, en las gallinas seleccionadas, unos 64 g de media."],
+    ["¿Cuánto pesa?", "La ficha da de 2,8 a 3,0 kg en el gallo y unos 2,3 kg en la gallina, según MAPA y RFEAGAS."]
+  ]
+}
