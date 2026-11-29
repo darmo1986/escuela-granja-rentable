@@ -93,4 +93,4 @@ Es una raza rústica, hecha para el campo mediterráneo: soporta bien el calor y
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Penedesenca — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/penedesenca/datos_morfologicos).
 2. La raza la mantiene la Associació de Criadors de la Raça de Gallines Penedesenca, que gestiona el libro genealógico y el estándar.
 3. [Datos productivos del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/penedesenca/datos_productivos).
-4. [Programa oficial de cría, apartado 3](https://servicio.mapa.gob.es/es/ganaderia/temas/zootecnia/es_programadecriadelaraadegallinespenedesenca_tcm30-553530.pdf).
+4. [Programa oficial de cría, apartado 3](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/catalogo/raza-autoctona-en-peligro-de-extincion/aviar/penedesenca/documentacion/es_programadecriadelaraadegallinespenedesenca.pdf).
