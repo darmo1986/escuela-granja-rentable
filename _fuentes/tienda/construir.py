@@ -210,7 +210,8 @@ def armar(filas):
         recomendacion = sin_valoracion(texto["recomendacion"])
         fallos.extend(problemas_de_texto(
             asin, texto["titulo"], explicacion, recomendacion, vet))
-        base = slugify(texto["titulo"])
+        # Conserva el enlace publicado al corregir la etapa de uso del grit Manna Pro.
+        base = "grit-para-pollitos-manna-pro-con-probioticos-5-lb" if asin == "B01N5HJ4JM" else slugify(texto["titulo"])
         slug = base
         n = 2
         while slug in slugs:
