@@ -19,17 +19,56 @@ SITIO = "https://granjarentable.com"
 PLANTILLA = RAIZ / "enfermedades" / "coriza.html"
 PROHIBIDO = re.compile(r"\b(dosis|mg/kg|ml/l|antibi[oó]tico|inyect)", re.I)
 FECHA_DEFECTO = "2026-11-10"  # fecha de publicación de las 20 fichas originales
-FECHA_HUB = "2026-11-28"  # última actualización de razas.html (47 fichas)
-# Banner del ebook que llevan las fichas publicadas tras el H1 (antes solo a mano).
-BANNER_EBOOK = ('<div class="anuncios-arriba" data-anuncios-arriba>\n'
-    '<aside class="banner-ebook banner-compacto" data-banner-ebook data-banner="ebook-empezar" data-banner-puesto="compacto"><a class="banner-ebook-ficha" href="../ebooks/?utm_source=granjarentable&amp;utm_medium=banner&amp;utm_campaign=ebook-empezar#guia-empezar"><div class="banner-ebook-marca"><img src="../img/logo-oscuro.svg" alt="" width="36" height="36" loading="lazy" decoding="async"><span>Granja Rentable</span></div><img class="banner-ebook-ilustracion" src="../img/banners/banner-empezar.webp" srcset="../img/banners/banner-empezar-360.webp 360w, ../img/banners/banner-empezar-720.webp 720w, ../img/banners/banner-empezar-1200.webp 1200w" sizes="96px" alt="Ilustración: granjero echando grano a gallinas y pollitos delante de un gallinero de madera" width="600" height="469" fetchpriority="high" decoding="async"><div class="banner-ebook-texto"><p class="banner-ebook-titulo">Empieza tu granja con buen pie</p><p class="banner-ebook-guia">Ebook en PDF: Guía para empezar tu granja</p><p class="banner-ebook-precio">3 USD</p><span class="banner-ebook-cta">Compra ya</span></div></a></aside>\n'
-    '</div>')
-BANNER_BLOQUE = BANNER_EBOOK + "\n" * 9  # 8 líneas en blanco tras el banner, como en las fichas publicadas
+FECHA_HUB = "2026-11-29"  # última actualización de razas.html (47 fichas)
+GUIAS = {
+    "alimenta": ("../ebooks/#alimenta-ponedoras", "Alimenta bien a tus ponedoras"),
+    "elegir": ("../ebooks/#pienso-elegir", "Cómo elegir el pienso"),
+    "hacer": ("../ebooks/#pienso-hacer", "Cómo hacer tu propio pienso"),
+    "empezar": ("../ebooks/#guia-empezar", "Guía para empezar tu granja"),
+}
+ALT_EBOOK = "Guías de Granja Rentable: pienso propio, ponedoras y cómo empezar, a 3 USD cada una"
+ALT_YOUTUBE = "Mira el vídeo de esta raza en el canal de YouTube de Granja Rentable"
+ALT_PREMIUM = "Asesoramiento Premium de Granja Rentable: 29 euros, 10 consultas por escrito en un mes"
+ALT_RAZA = "Elige tu raza: compara las fichas de gallinas de Granja Rentable"
+
+
+def archivo_foto(medio, slug):
+    """Archivo real de la foto. Si «foto» ya acaba en .webp, no se añade otra vez."""
+    nombre = medio.get("foto") or f"{slug}.webp"
+    if not nombre.lower().endswith(".webp"):
+        nombre += ".webp"
+    return nombre
 
 
 def foto_nombre(medio, slug):
-    """Nombre del archivo de la foto principal: el campo "foto" de medios.json o <slug>.webp."""
-    return medio.get("foto", f"{slug}.webp")
+    return archivo_foto(medio, slug)
+
+
+def banner_foto(archivo, alt, href):
+    return (f'<p class="gr-banner-foto"><a href="{href}"><img src="../img/banners/razas/{archivo}" '
+            f'alt="{esc(alt)}" width="1200" height="300" loading="lazy" decoding="async"></a></p>')
+
+
+def guia_de(etiquetas):
+    tags = set(etiquetas)
+    if "puesta" in tags and "doble" not in tags and "carne" not in tags:
+        return "alimenta"
+    if "carne" in tags and "doble" not in tags:
+        return "elegir"
+    if "doble" in tags:
+        return "hacer"
+    return "empezar"
+
+
+def cta_guia(etiquetas):
+    clave = guia_de(etiquetas)
+    href, nombre = GUIAS[clave]
+    extra = ""
+    if clave != "empezar":
+        extra = f' La <a href="../ebooks/#guia-empezar">guía para empezar</a> queda como opción genérica.'
+    return (f'<p class="gr-cta-guia">Para esta aptitud, la guía es <a href="{href}">{esc(nombre)}</a>, '
+            f'a 3,00 USD en la página de ebooks.{extra}</p>\n'
+            + banner_foto("banner-ebooks-1200x300.webp", ALT_EBOOK, "../ebooks/"))
 
 
 def esc(t):
@@ -54,6 +93,12 @@ def en_linea(t):
     t = re.sub(r"(https?://[^\s<]+?)(?=[\s<]|$|\s:)",
                lambda m: f'<a href="{m.group(1)}" rel="nofollow noopener">{m.group(1)}</a>', t)
     return t
+
+
+def sin_notas_de_foto(cuerpo):
+    """Quita las líneas que piden una foto que aún no está. No inventa otra imagen."""
+    lineas = [ln for ln in cuerpo.splitlines() if not re.search(r"pendiente|Pendientes:", ln, re.I)]
+    return "\n".join(lineas)
 
 
 def md_a_html(cuerpo):
@@ -146,7 +191,7 @@ def piezas_plantilla():
     return head_fijo, cabecera, pie
 
 
-def pagina(slug, datos, cuerpo, medio, dims, piezas):
+def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     head_fijo, cabecera, pie = piezas
     nombre = medio["nombre"]
     # h1/titulo/headline pueden sobreescribirse en medios.json (p. ej. New Hampshire,
@@ -156,7 +201,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas):
     titulo = medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable"
     fecha = datos.get("fecha") or FECHA_DEFECTO
     desc = meta_desc(intro(cuerpo))
-    img_abs = f"{SITIO}/img/razas/{foto_nombre(medio, slug)}.webp"
+    img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
     w, h = dims
     ld = {
         "@context": "https://schema.org", "@type": "Article",
@@ -170,7 +215,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas):
         {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
         {"@type": "ListItem", "position": 2, "name": "Razas de gallinas", "item": SITIO + "/razas.html"},
         {"@type": "ListItem", "position": 3, "name": nombre, "item": url}]}
-    foto = (f'<figure class="enf-fig raza-foto">\n<img src="../img/razas/{foto_nombre(medio, slug)}.webp" width="{w}" height="{h}" '
+    foto = (f'<figure class="enf-fig raza-foto">\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
             f'alt="{esc(medio["alt"])}" fetchpriority="high" style="width:100%;height:auto;border-radius:12px">\n'
             f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>')
     video = ""
@@ -181,7 +226,13 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas):
                  f'style="width:100%;height:auto;border-radius:12px;background:#000">\n'
                  f'<source src="../img/razas/{slug}.mp4" type="video/mp4">\n</video>\n'
                  f'<figcaption>{esc(medio["video_alt"])}. {credito_html(medio["video_credito"], "Vídeo")}</figcaption>\n</figure>')
-    texto = md_a_html(cuerpo)
+    texto = md_a_html(sin_notas_de_foto(cuerpo))
+    texto = re.sub(
+        r"<h2>Fotos</h2>\n(?=<h2>)",
+        '<h2>Fotos</h2>\n<div class="raza-hueco" aria-hidden="true"></div>\n',
+        texto,
+        count=1,
+    )
     # Anuncio antes de «Aptitud», como en las fichas publicadas.
     texto = texto.replace("<h2>Aptitud</h2>",
         "\n\n\n\n\n" + '<div class="anuncio-tercio" data-anuncio-tercio></div><h2>Aptitud</h2>', 1)
@@ -203,6 +254,16 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas):
             bloque_video = f'<h2>Vídeo de la {esc(corto)}</h2>\n' + yt
     if bloque_video:
         texto = texto.replace(marca, bloque_video + "\n" + marca, 1) if marca in texto else texto + "\n" + bloque_video
+    segundo = ""
+    if medio.get("youtube"):
+        y = medio["youtube"]
+        segundo = banner_foto("banner-youtube-1200x300.webp", ALT_YOUTUBE, f'https://www.youtube.com/watch?v={y["id"]}')
+    else:
+        segundo = banner_foto("banner-premium-1200x300.webp", ALT_PREMIUM, "../premium.html")
+    relacionadas = ""
+    if parecidas:
+        items = "".join(f'<li><a href="{esc(otro)}.html">{esc(nombre)}</a></li>' for otro, nombre in parecidas)
+        relacionadas = f'<h2>Razas parecidas</h2>\n<p>Comparten aptitud o color de huevo con esta ficha. El dato sale de sus propias fichas.</p>\n<ul>\n{items}\n</ul>'
     botones = '<a class="btn sec" href="../criaderos.html">Dónde conseguirla</a> <a class="btn sec" href="../razas.html">Ver todas las razas</a>'
     if medio.get("test"):
         botones += ' <a class="btn sec" href="../test-razas.html">Hacer el test</a>'
@@ -245,8 +306,11 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas):
 </ol></nav>
 <article class="enf-lectura raza-ficha">
 <h1>{esc(h1)}</h1>
-{BANNER_BLOQUE}{foto}
+{cta_guia(etiquetas)}
+{segundo}
+{foto}
 {texto}
+{relacionadas}
 <section class="panel" aria-labelledby="prepara-tu-lote">
 <h2 id="prepara-tu-lote">Prepara tu lote antes de comprar aves</h2>
 <p>Después de comparar la raza, organiza la instalación y el manejo de tu granja.</p>
@@ -266,7 +330,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas):
         '<script defer src="../js/ofertas.js?v=20261117banners"></script>\n<script defer src="../js/registro-banners.js?v=20261117banners"></script>\n</body>', 1)
 
 
-FILTRO_RAZAS = [["puesta","Con aptitud de puesta"],["carne","Orientadas a carne"],["doble","Doble propósito"],["color","Huevos azules o verdes"],["video","Con vídeo"],["ornamental","Con aptitud ornamental"],["marron-oscuro","Huevos marrón oscuro destacados"]]
+FILTRO_RAZAS = [["puesta","Con aptitud de puesta"],["carne","Orientadas a carne"],["doble","Doble propósito"],["color","Huevos azules o verdes"],["video","Con vídeo"],["ornamental","Con aptitud ornamental"],["marron-oscuro","Huevos marrón oscuro destacados"],["espanola","Razas españolas y autóctonas"]]
 
 def datos_catalogo(cuerpo, con_video, uso_ornamental=False, huevo_marron_oscuro=False):
     partes = dict(re.findall(r"^## ([^\n]+)\n+([^\n]+)", cuerpo, re.M))
@@ -291,6 +355,8 @@ def datos_catalogo(cuerpo, con_video, uso_ornamental=False, huevo_marron_oscuro=
         tags.add("ornamental")
     if huevo_marron_oscuro:
         tags.add("marron-oscuro")
+    if raza_espanola(origen):
+        tags.add("espanola")
     return " ".join(texto.split()), [tag for tag, _ in FILTRO_RAZAS if tag in tags]
 
 
@@ -346,30 +412,157 @@ def comparador_html(fichas, medios):
 """
 
 
+def raza_espanola(origen):
+    """Solo si el origen de la ficha sitúa la raza en España o en el catálogo del MAPA."""
+    t = origen.lower()
+    if re.search(r"autóctona de cuba", t):
+        return False
+    if re.search(r"ministerio de agricultura|\bmapa\b|catálogo oficial de razas|gallina española|razas españolas", t):
+        return True
+    if re.search(r"autóctona", t) and re.search(
+        r"país vasco|galicia|cataluña|asturias|sevilla|utrera|penedès|pontevedra|mallorca|menorca|ibiza|eivissa|murcia|sobrarbe|andaluc",
+        t,
+    ):
+        return True
+    return bool(re.match(r"\s*españa\b", t))
+
+
+def seccion(cuerpo, nombres):
+    for nombre in nombres:
+        m = re.search(rf"^## {re.escape(nombre)}\n+(.+?)(?=\n## |\Z)", cuerpo, re.S | re.M)
+        if m:
+            return m.group(1).strip()
+    return ""
+
+
+def resumen(texto, n=120):
+    if not texto:
+        return "—"
+    t = re.sub(r"\[\d+\]", "", texto)
+    t = re.sub(r"^[-*]\s+", "", t, flags=re.M)
+    t = " ".join(t.split())
+    if not t:
+        return "—"
+    corte = re.match(r".{12,}?[.!?](?:\s|$)", t)
+    s = corte.group(0).strip() if corte else t
+    if len(s) > n:
+        s = s[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return s
+
+
+def celda_peso(texto):
+    if not texto:
+        return "—"
+    limpio = re.sub(r"\[\d+\]", "", texto)
+    lineas = [re.sub(r"^[-*]\s+", "", ln).strip() for ln in limpio.splitlines() if ln.strip()]
+    utiles = [ln for ln in lineas if re.search(r"gallina|gallo|\d", ln, re.I)]
+    if not utiles:
+        return resumen(limpio)
+    return resumen(" ".join(utiles[:2]), 140)
+
+
+def tabla_catalogo(fichas, medios):
+    filas = []
+    for slug, _, cuerpo in sorted(fichas, key=lambda f: medios[f[0]]["nombre"].lower()):
+        color = resumen(seccion(cuerpo, ["Color del huevo"]))
+        peso = celda_peso(seccion(cuerpo, ["Peso"]))
+        caracter = resumen(seccion(cuerpo, ["Temperamento", "Carácter"]))
+        clima = resumen(seccion(cuerpo, ["Clima"]))
+        aptitud = resumen(seccion(cuerpo, ["Aptitud", "Para qué sirve"]))
+        filas.append(
+            "<tr>"
+            f'<th scope="row"><a href="razas/{slug}.html">{esc(medios[slug]["nombre"])}</a></th>'
+            f"<td>{esc(color)}</td><td>{esc(peso)}</td><td>{esc(caracter)}</td>"
+            f"<td>{esc(clima)}</td><td>{esc(aptitud)}</td></tr>"
+        )
+    return (
+        '<div class="razas-tabla-wrap" id="comparar-catalogo">\n'
+        '<h2>Comparar todo el catálogo</h2>\n'
+        '<p>Color del huevo, peso, carácter, clima y aptitud, copiados de cada ficha. Donde la ficha no lo dice, la celda queda en «—».</p>\n'
+        '<table class="razas-tabla">\n<thead><tr><th>Raza</th><th>Color del huevo</th><th>Peso</th><th>Carácter</th><th>Clima</th><th>Aptitud</th></tr></thead>\n'
+        "<tbody>\n" + "\n".join(filas) + "\n</tbody>\n</table>\n</div>\n"
+        '<aside class="gr-oferta-texto" aria-label="Guías y Premium">\n'
+        '<p><strong>Guías en PDF, 3 USD cada una.</strong> Pienso propio, ponedoras y cómo empezar.</p>\n'
+        '<p><a class="btn gold" href="/ebooks/">Ver las guías</a></p>\n'
+        '<p><strong>Asesoramiento Premium, 29 €.</strong> Un mes y 10 consultas por escrito. No sustituye al veterinario.</p>\n'
+        '<p><a class="btn sec" href="/ebooks/#asesoramiento">Ver el Premium</a></p>\n'
+        "</aside>\n"
+    )
+
+
+def perfil_test(slug, medio, cuerpo, etiquetas):
+    clima = seccion(cuerpo, ["Clima"]).lower()
+    temper = seccion(cuerpo, ["Temperamento", "Carácter"]).lower()
+    peso = seccion(cuerpo, ["Peso"])
+    kg = None
+    m = re.search(r"gallina[^.]{0,80}?(\d+(?:[.,]\d+)?)\s*kg", peso, re.I)
+    if m:
+        kg = float(m.group(1).replace(",", "."))
+    calor = frio = None
+    if clima:
+        no_calor = bool(re.search(r"no (?:aguanta|destaca|conviene).{0,30}calor|mal el calor", clima))
+        no_frio = bool(re.search(r"no (?:aguanta|destaca|conviene).{0,30}fr[ií]o|mal el fr[ií]o", clima))
+        calor = bool(re.search(r"calor", clima)) and not no_calor
+        frio = bool(re.search(r"fr[ií]o|invierno", clima)) and not no_frio
+    return {
+        "id": slug,
+        "n": medio["nombre"],
+        "u": f"razas/{slug}.html",
+        "d": meta_desc(intro(cuerpo), 160),
+        "tags": etiquetas,
+        "calor": calor,
+        "frio": frio,
+        "mansa": bool(re.search(r"mansa|tranquila|d[oó]cil|apacible", temper)) if temper else None,
+        "nerviosa": bool(re.search(r"nerviosa|voladora", temper)) if temper else None,
+        "pesada": None if kg is None else kg >= 2.5,
+    }
+
+
+def parecidas_de(fichas, medios):
+    info = {}
+    for slug, _, cuerpo in fichas:
+        _, etiquetas = datos_catalogo(cuerpo, False)
+        info[slug] = set(etiquetas) - {"video", "espanola"}
+    salida = {}
+    for slug, tags in info.items():
+        if not tags:
+            salida[slug] = []
+            continue
+        orden = sorted(
+            ((len(tags & otras), otro) for otro, otras in info.items() if otro != slug and tags & otras),
+            key=lambda x: (-x[0], medios[x[1]]["nombre"].lower()),
+        )
+        salida[slug] = [(otro, medios[otro]["nombre"]) for _, otro in orden[:3]]
+    return salida
+
+
 def bloque_hub(fichas, medios, dims):
     tarjetas = []
     recuentos = {valor: 0 for valor, _ in FILTRO_RAZAS}
     for slug, datos, cuerpo in sorted(fichas, key=lambda f: medios[f[0]]["nombre"].lower()):
         m = medios[slug]
         w, h = dims[slug]
-        extra = " · con vídeo" if m.get("video") else ""
-        texto, etiquetas = datos_catalogo(cuerpo, m.get("video"), m.get("uso_ornamental"), m.get("huevo_marron_oscuro"))
+        extra = " · con vídeo" if m.get("video") or m.get("youtube") else ""
+        texto, etiquetas = datos_catalogo(cuerpo, bool(m.get("video") or m.get("youtube")), m.get("uso_ornamental"), m.get("huevo_marron_oscuro"))
         for categoria in etiquetas:
             recuentos[categoria] += 1
         clases = " ".join(etiquetas)
+        marca = '<p class="raza-etiqueta">Raza española y autóctona</p>\n' if "espanola" in etiquetas else ""
         tarjetas.append(
             f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media"><figure>\n'
-            f'<a href="razas/{slug}.html"><img src="img/razas/{foto_nombre(m, slug)}.webp" width="{w}" height="{h}" loading="lazy" alt="{esc(m["alt"])}"></a>\n'
+            f'<a href="razas/{slug}.html"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" alt="{esc(m["alt"])}"></a>\n'
             f'<figcaption>{credito_html(m["credito"])}</figcaption>\n</figure></div>\n'
-            f'<div class="raza-body">\n<h3><a href="razas/{slug}.html">{esc(m["nombre"])}</a></h3>\n'
+            f'<div class="raza-body">\n<h3><a href="razas/{slug}.html">{esc(m["nombre"])}</a></h3>\n{marca}'
             f'<p>{en_linea(meta_desc(intro(cuerpo), 140))}</p>\n'
             f'<p class="fine"><a href="razas/{slug}.html">Ver la ficha{extra}</a></p>\n</div>\n</article>')
     return ('<!-- razas:inicio -->\n<section id="razas-gallinas">\n\n\n\n\n\n<div class="anuncio-tercio" data-anuncio-tercio></div>'
             f'<h2>Razas de gallinas: {len(fichas)} fichas</h2>\n'
             '<p>Origen, aptitud, peso, puesta, color del huevo, carácter y clima de cada raza, con sus fuentes. '
             'Las características son tendencias de raza, no garantías para cada ave. Una misma raza puede aparecer en varios filtros si tiene más de un uso.</p>\n'
+            + '<p class="gr-banner-foto"><a href="razas.html"><img src="img/banners/razas/banner-raza-1200x300.webp" alt="' + esc(ALT_RAZA) + '" width="1200" height="300" loading="lazy" decoding="async"></a></p>\n'
             + buscador_y_indice([(f"razas/{slug}.html", medios[slug]["nombre"]) for slug, _, _ in sorted(fichas, key=lambda f: medios[f[0]]["nombre"].lower())], "doble propósito", "Ir directamente a una raza", recuentos)
             + comparador_html(fichas, medios)
+            + tabla_catalogo(fichas, medios)
             + '<div id="lista-fichas" class="raza-grid" data-fichas-lista>\n' + "\n".join(tarjetas) + '\n</div>\n</section>\n<!-- razas:fin -->')
 
 
@@ -396,11 +589,18 @@ def main():
         fichas.append((slug, datos, cuerpo))
     if errores:
         print("\n".join(errores)); sys.exit(1)
-    dims = {s: Image.open(RAIZ / "img" / "razas" / foto_nombre(medios[s], s)).size for s, _, _ in fichas}
+    dims = {s: Image.open(RAIZ / "img" / "razas" / archivo_foto(medios[s], s)).size for s, _, _ in fichas}
     piezas = piezas_plantilla()
+    relacionadas = parecidas_de(fichas, medios)
+    perfiles = []
     (RAIZ / "razas").mkdir(exist_ok=True)
     for slug, datos, cuerpo in fichas:
-        (RAIZ / "razas" / f"{slug}.html").write_text(pagina(slug, datos, cuerpo, medios[slug], dims[slug], piezas), encoding="utf-8")
+        _, etiquetas = datos_catalogo(cuerpo, bool(medios[slug].get("video") or medios[slug].get("youtube")), medios[slug].get("uso_ornamental"), medios[slug].get("huevo_marron_oscuro"))
+        perfiles.append(perfil_test(slug, medios[slug], cuerpo, etiquetas))
+        (RAIZ / "razas" / f"{slug}.html").write_text(
+            pagina(slug, datos, cuerpo, medios[slug], dims[slug], piezas, etiquetas, relacionadas[slug]), encoding="utf-8")
+    (RAIZ / "js" / "test-razas-datos.js").write_text(
+        "window.GR_TEST_RAZAS = " + json.dumps(perfiles, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     hub = RAIZ / "razas.html"
     t = hub.read_text(encoding="utf-8")
     for patron in (
