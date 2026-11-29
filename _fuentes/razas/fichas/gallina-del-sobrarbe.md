@@ -51,7 +51,7 @@ Para quien cría en montaña o en clima frío y húmedo y quiere conservar una r
 
 Es una raza escasa: compra aves de procedencia contrastada y pregunta por el programa de cría de la raza antes de comprar. [1][3]
 
-## Seis apartados de la raza
+## Cómo es la Gallina del Sobrarbe
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

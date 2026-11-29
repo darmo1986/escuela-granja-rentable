@@ -52,7 +52,7 @@ Para quien quiere huevo azul de verdad y aves tranquilas. También para criadore
 
 Compra a criadores de raza pura. Muchas aves que ponen huevo azul son cruces, y como el huevo azul, los mechones de las orejas y la falta de cola son genes dominantes, es difícil distinguirlas. [1]
 
-## Seis apartados de la raza
+## Cómo es la Araucana
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

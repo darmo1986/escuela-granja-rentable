@@ -55,7 +55,7 @@ Su cola se lleva tan baja que en los gallos viejos casi roza el suelo; es la ún
 - Gallina joven Cubalaya azul-canela (Junghenne), de cuerpo completo. Foto: Kruppert, CC BY-SA 3.0 (27-11-2011). Advertencia: está dentro de una jaula de exposición.
 - Gallo Cubalaya blanco en primer plano; detrás hay una gallina blanca picoteando. Foto: Kruppert, CC BY-SA 3.0 (16-04-2009). Advertencia: la cola del gallo queda cortada por el borde izquierdo.
 
-## Seis apartados de la raza
+## Cómo es la Cubalaya
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

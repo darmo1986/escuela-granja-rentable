@@ -55,7 +55,7 @@ Se conoce el nombre de su creador, Joaquín del Castillo, y la finca donde naci�
 - Gallo Utrerana negro con cresta grande y hoces, visto desde arriba picoteando. Foto: El Pantera, CC BY-SA 3.0 (16-02-2014). Foto provisional por el ángulo cenital poco favorecedor; hay otro ejemplar recortado en el borde derecho y el suelo es de barro.
 - Foto de grupo pendiente: hay que pedirla a la Asociación Nacional de Criadores de Gallinas Utreranas (ANCGU), junto con un gallo negro de perfil.
 
-## Seis apartados de la raza
+## Cómo es la Utrerana
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

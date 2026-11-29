@@ -51,7 +51,7 @@ Para quien quiere conservar una raza mallorquina y criar en extensivo con gallin
 
 Aprovéchala como clueca: tiene tendencia a incubar y es buena madre. Es una raza escasa: busca aves de procedencia contrastada. [1]
 
-## Seis apartados de la raza
+## Cómo es la Mallorquina
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

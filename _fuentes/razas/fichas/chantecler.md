@@ -32,7 +32,7 @@ Tiene una cresta de cojín y barbillas reducidas. Aun así, un invierno bien man
 
 Compárala con Buckeye si buscas una raza para zonas frías. En ambos casos pide al criador datos de su propio lote en invierno, no solo una ficha general.
 
-## Seis apartados de la raza
+## Cómo es la Chantecler
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

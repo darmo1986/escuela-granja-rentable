@@ -52,7 +52,7 @@ Para quien quiere huevo azul y sexar los pollitos al nacer, para no criar machos
 Al nacer, las hembras tienen rayas oscuras y claras muy marcadas en el lomo. Los machos son más claros y tienen una mancha clara en la cabeza. [2][3]
 Compra a criadores serios: muchas aves vendidas como Cream Legbar no cumplen el estándar porque han perdido el gen del color crema. [3]
 
-## Seis apartados de la raza
+## Cómo es la Cream Legbar
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

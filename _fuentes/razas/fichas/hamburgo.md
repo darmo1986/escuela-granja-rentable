@@ -51,7 +51,7 @@ Para quien quiere muchos huevos blancos y tiene espacio para que busquen comida.
 
 Ponle una valla alta o un techo de malla: vuela bien y le gusta salir a buscar comida. [1][3]
 
-## Seis apartados de la raza
+## Cómo es la Hamburgo
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

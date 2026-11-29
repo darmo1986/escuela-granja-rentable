@@ -34,7 +34,7 @@ Pide fotos de hembras y machos adultos, la variedad que crían y un ejemplo del 
 
 Lee también la guía para comparar huevos azules y verdes: https://granjarentable.com/blog/huevos-azules-verdes-razas.html
 
-## Seis apartados de la raza
+## Cómo es la Ameraucana
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

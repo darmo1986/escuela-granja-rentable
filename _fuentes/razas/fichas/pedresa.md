@@ -51,7 +51,7 @@ Para quien cría en el norte húmedo y quiere una ponedora autóctona en recuper
 
 Fíjate en el barrado: debe ser irregular, no las rayas limpias de la Plymouth Rock, con la que se cruzó en el pasado y de la que salieron mestizos más grandes. Si el ave pesa mucho más de lo que dice el estándar, duda. [4]
 
-## Seis apartados de la raza
+## Cómo es la Pedresa
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

@@ -54,7 +54,7 @@ No es para niños ni para quien busca una gallina mascota, ni para barrios donde
 
 Dales espacio y algo que hacer. Encerradas en poco sitio se aburren, y como vuelan, el corral necesita una valla alta o un techo de malla. [1][2]
 
-## Seis apartados de la raza
+## Cómo es la Leghorn
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

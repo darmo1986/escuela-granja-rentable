@@ -51,7 +51,7 @@ Para quien quiere conservar una raza balear y criar en extensivo en clima medite
 
 Es una raza escasa: busca aves de procedencia contrastada y pregunta por la asociación de la raza en Baleares antes de comprar. [1]
 
-## Seis apartados de la raza
+## Cómo es la Eivissenca
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

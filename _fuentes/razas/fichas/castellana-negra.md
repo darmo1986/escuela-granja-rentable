@@ -53,7 +53,7 @@ Para quien quiere conservar una raza española amenazada, y para corrales de hue
 
 Si quieres gallinas inscritas en el Libro Genealógico, compra a criadores de la asociación de la raza (GANECA). En lotes de cría, las aves con plumas que no sean negras, las patas con plumas o la cola demasiado caída son defectos que las descalifican. [3][4]
 
-## Seis apartados de la raza
+## Cómo es la Castellana negra
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

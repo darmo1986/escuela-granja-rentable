@@ -51,7 +51,7 @@ Para quien quiere una gallina mansa, ornamental y una clueca de confianza. Va bi
 
 Si la quieres para incubar, déjale huevos de otras aves: es la mejor nodriza que hay. En invierno, mantén el corral seco: el barro y las patas emplumadas no se llevan bien. [1][3]
 
-## Seis apartados de la raza
+## Cómo es la Cochinchina
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

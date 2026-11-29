@@ -51,7 +51,7 @@ Para quien quiere una ponedora dócil de doble propósito con un aspecto distint
 
 Revisa que tenga cinco dedos y las patas emplumadas: son las marcas de la raza. Dale espacio para buscar comida: es buena buscadora y no le gusta el encierro. [1][2]
 
-## Seis apartados de la raza
+## Cómo es la Faverolles
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

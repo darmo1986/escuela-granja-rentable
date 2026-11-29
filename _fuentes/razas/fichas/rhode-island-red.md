@@ -52,7 +52,7 @@ Para pequeñas granjas y familias que quieren huevos marrones y carne de una sol
 
 Si buscas huevos, pide al criador una estirpe de puesta. Si quieres que incuben, busca el tipo antiguo, más oscuro y más clueco. [1]
 
-## Seis apartados de la raza
+## Cómo es la Rhode Island Red
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

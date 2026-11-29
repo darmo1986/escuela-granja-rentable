@@ -32,7 +32,7 @@ Suele describirse como tranquila y adaptable. Algunas líneas incuban con más f
 
 Comparte las barras del plumaje con la Plymouth Rock barrada. Antes de comprar mira la cresta y confirma la procedencia; una foto lateral por sí sola no demuestra la raza.
 
-## Seis apartados de la raza
+## Cómo es la Dominique
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

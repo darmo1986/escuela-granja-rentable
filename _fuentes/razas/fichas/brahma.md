@@ -58,7 +58,7 @@ Para zonas frías, para quien quiere huevos en invierno o aves grandes para carn
 Mantén el suelo del corral seco y limpio, porque el barro se le pega a las patas. [1]
 Cuenta con que come mucho por su tamaño. [1] Si incuba, vigila a los pollitos: una gallina tan grande puede pisarlos. [1]
 
-## Seis apartados de la raza
+## Cómo es la Brahma
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

@@ -56,7 +56,7 @@ Para patios y pequeñas granjas en zonas cálidas o tropicales, como buena parte
 Si vives en una zona fría, protégela del frío extremo con un gallinero resguardado: tiene mucho menos aislamiento que una gallina con todas sus plumas. [2]
 Que la piel del cuello se ponga roja con el sol es propio de la raza. [2]
 
-## Seis apartados de la raza
+## Cómo es la Cuello desnudo
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

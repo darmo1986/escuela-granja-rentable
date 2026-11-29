@@ -90,8 +90,12 @@ def en_linea(t):
     t = esc(t)
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
-    t = re.sub(r"(https?://[^\s<]+?)(?=[\s<]|$|\s:)",
-               lambda m: f'<a href="{m.group(1)}" rel="nofollow noopener">{m.group(1)}</a>', t)
+    def enlace(texto, url):
+        return f'<a href="{url}" rel="nofollow noopener">{texto}</a>'
+    t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
+               lambda m: enlace(m.group(1), m.group(2)), t)
+    t = re.sub(r'(?<!href=")(https?://[^\s<)"]+)',
+               lambda m: enlace(m.group(1), m.group(1)), t)
     return t
 
 
@@ -239,7 +243,9 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     texto = re.sub(r"(<h2>Aptitud</h2>\n<p>.*?</p>)", r"\1\n\n\n", texto, count=1, flags=re.S)
     # el vídeo va justo antes de «Seis apartados» (o antes de Fuentes si no existe);
     # el enlace a YouTube va justo después del vídeo (o con su propio H2 si no hay vídeo local)
-    marca = "<h2>Seis apartados de la raza</h2>"
+    titulo_apartados = f"<h2>Cómo es la {esc(nombre)}</h2>"
+    texto = texto.replace("<h2>Seis apartados de la raza</h2>", titulo_apartados, 1)
+    marca = titulo_apartados if titulo_apartados in texto else "<h2>Seis apartados de la raza</h2>"
     bloque_video = ""
     if video:
         bloque_video = video

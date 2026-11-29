@@ -53,7 +53,7 @@ Para aficionados a las razas españolas y para quien quiere huevo blanco muy gra
 
 Déjala salir a buscar comida: soporta el encierro, pero no le gusta. Como vuela y se escapa con facilidad de los depredadores, el corral necesita una valla alta o un techo de malla. [3]
 
-## Seis apartados de la raza
+## Cómo es la Menorquina
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

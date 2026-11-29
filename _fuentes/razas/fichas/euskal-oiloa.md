@@ -55,7 +55,7 @@ Doble aptitud con acento en el huevo: es la ponedora campera por excelencia entr
 - Gallina Euskal Oiloa de la variedad gorria (roja), de cuerpo completo en la hierba. Foto: Jose Maria Plazaola Erostarbe, CC BY-SA 3.0 (2004).
 - Gallo Euskal Oiloa de la variedad zilarra (blanca), de cuerpo completo en la hierba. Foto: Jose Maria Plazaola Erostarbe, CC BY-SA 3.0 (2004).
 
-## Seis apartados de la raza
+## Cómo es la Euskal Oiloa
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

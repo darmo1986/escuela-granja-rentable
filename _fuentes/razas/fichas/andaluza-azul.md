@@ -53,7 +53,7 @@ Para aficionados a las razas españolas y para quien quiere huevo blanco grande 
 Dale espacio. Encerrada en poco sitio se lleva mal con otras aves y tiende a picarse las plumas. [5]
 Si cruzas dos azules, no todos los pollitos salen azules: de media, uno sale negro, dos azules y uno blanco. [6]
 
-## Seis apartados de la raza
+## Cómo es la Andaluza azul
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

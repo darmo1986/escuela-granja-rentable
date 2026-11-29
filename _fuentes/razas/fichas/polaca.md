@@ -32,7 +32,7 @@ Avísale con la voz antes de acercarte si el copete le tapa parte de la visión.
 
 Una Polaca y una Houdan pueden parecerse por el copete. Compara también los dedos y el resto de rasgos de la ficha, y pide información de procedencia al criador.
 
-## Seis apartados de la raza
+## Cómo es la Polaca (Polish)
 
 > Las características son tendencias de raza, no garantías para cada ave.
 
