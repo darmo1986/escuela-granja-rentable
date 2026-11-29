@@ -51,11 +51,15 @@ Para comprobar el resultado de ese periodo, resta todos esos costes a los ingres
 
 Usa nuestra [guía de coste por docena](cuanto-cuesta-producir-docena-huevos.html) para preparar el registro. Cuando baje la producción o suba el alimento, vuelve a calcular con tus datos; no sustituyas esa cuenta por una cifra de catálogo de la raza.
 
+Para comprobar cuánto te cuesta solo el alimento, abre la [calculadora de pienso por docena](../calculadoras.html#coste-docena).
+
 ## Construye una oferta que facilite repetir
 
 Un pedido recurrente necesita una cantidad y un día acordados. Conserva una lista de clientes confirmados y otra de interesados ocasionales. Avisa pronto si habrá menos disponibilidad; prometer más de lo que puedes entregar deteriora la confianza.
 
 Describe únicamente características que puedas demostrar. El color de la cáscara no acredita por sí solo un sistema de cría, y no debes atribuir certificaciones a huevos que no las tienen. Muestra el manejo real y explica el origen sin exagerar ventajas nutricionales.
+
+**Vídeo de Granja Rentable:** [12 ideas para vender tus huevos a mejor precio](https://www.youtube.com/watch?v=akW7OZj-L6U) (9 min).
 
 ## Una prueba pequeña antes de crecer
 
