@@ -171,11 +171,62 @@
     var n = parseFloat(s);
     return isFinite(n) ? n : 0;
   }
-  function numOrNull(v) {
-    if (v == null) return null;
-    if (typeof v === "string" && v.trim() === "") return null;
-    return num(v);
+  function importe(v) {
+    if (v == null || String(v).trim() === "") return { valor: null };
+    if (typeof v === "number") return isFinite(v) && v >= 0 ? { valor: v } : { error: "formato" };
+    var s = String(v).trim();
+    if (/^[1-9]\d{0,2}[.,]\d{3}$/.test(s)) return { error: "ambiguo" };
+    if (/^\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:[.,]\d+)?$/.test(s)) {
+      s = s.replace(/[ \u00a0\u202f]/g, "").replace(",", ".");
+    } else if (/^\d{1,3}(?:\.\d{3})+,\d+$/.test(s)) {
+      s = s.replace(/\./g, "").replace(",", ".");
+    } else if (/^\d{1,3}(?:,\d{3})+\.\d+$/.test(s)) {
+      s = s.replace(/,/g, "");
+    } else if (/^\d{1,3}(?:\.\d{3}){2,}$/.test(s)) {
+      s = s.replace(/\./g, "");
+    } else if (/^\d{1,3}(?:,\d{3}){2,}$/.test(s)) {
+      s = s.replace(/,/g, "");
+    } else if (/^(?:\d+(?:[.,]\d+)?|[.,]\d+)$/.test(s)) {
+      s = s.replace(",", ".");
+    } else {
+      return { error: "formato" };
+    }
+    var n = Number(s);
+    return isFinite(n) && n >= 0 ? { valor: n } : { error: "formato" };
   }
+
+  function leerImportes(state, planActivo) {
+    var campos = [
+      ["precio-ave", "Precio de la pollita o el pollito", state.precioAve],
+      ["precio-pienso", "Precio del pienso por kg", state.precioPienso],
+      ["instalacion", "Inversión en instalaciones", state.instalacion],
+      ["otros", "Otros costes al mes", state.otrosMes],
+      ["precio-venta", "Precio de venta del ave", state.precioVenta]
+    ];
+    if (planActivo.huevos) campos.push(["precio-huevo", "Precio de venta del huevo", state.precioHuevo]);
+    if (state.manoModo === "horas") campos.push(["precio-hora", "Precio por hora", state.precioHora]);
+    else campos.push(["mano-mes", "Mano de obra al mes", state.manoMes]);
+    var porEtapa = { arranque: "arranque", recria: "recria", puesta: "puesta", engordeInicio: "einicio", engordeFinal: "efinal" };
+    planActivo.segs.forEach(function (seg) {
+      campos.push(["p-" + porEtapa[seg.id], "Precio del pienso de " + (ETAPA_UI[seg.id] || seg.id).toLowerCase(),
+        state.precioEtapa && state.precioEtapa[seg.id], seg.id]);
+    });
+    var valores = { etapas: {} };
+    for (var i = 0; i < campos.length; i++) {
+      var campo = campos[i];
+      var validado = importe(campo[2]);
+      if (validado.error) {
+        var consejo = validado.error === "ambiguo"
+          ? "El separador es ambiguo. Para mil quinientos, escribe 1500. Si son decimales, usa cuatro cifras decimales, por ejemplo 1,5000."
+          : "Escribe un número mayor o igual que cero, sin letras ni símbolo de moneda. Ejemplos: 1500 o 0,52.";
+        return { ok: false, campo: campo[0], error: campo[1] + ": " + consejo, luz: "" };
+      }
+      if (campo[3]) valores.etapas[campo[3]] = validado.valor;
+      else valores[campo[0]] = validado.valor == null ? 0 : validado.valor;
+    }
+    return { ok: true, valores: valores };
+  }
+
   function fmt(n, dec) {
     if (!isFinite(n)) return "—";
     var sign = n < 0 ? "−" : "";
@@ -327,11 +378,6 @@
     };
   }
 
-  function precioDe(state, id) {
-    var propio = state.precioEtapa ? numOrNull(state.precioEtapa[id]) : null;
-    return propio == null ? num(state.precioPienso) : propio;
-  }
-
   function calcular(state) {
     var avesPedidas = Math.max(0, num(state.aves, true));
     var aves = avesPedidas;
@@ -346,20 +392,10 @@
     if (!(aves > 0) || !(meses > 0)) {
       return { ok: false, error: "Escribe el número de aves y los meses del ciclo.", luz: "" };
     }
-    var preciosPienso = [state.precioPienso].concat(pl.segs.map(function (seg) {
-      return state.precioEtapa && state.precioEtapa[seg.id];
-    }));
-    var precioInvalido = preciosPienso.some(function (valor) {
-      if (valor == null || String(valor).trim() === "") return false;
-      if (typeof valor === "number") return !isFinite(valor) || valor < 0;
-      var texto = String(valor).trim();
-      if (/^\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:[.,]\d+)?$/.test(texto)) texto = texto.replace(/\s/g, "");
-      return !/^(?:\d+(?:[.,]\d+)?|\d{1,3}(?:\.\d{3})+(?:,\d+)?|\d{1,3}(?:,\d{3})+\.\d+|[.,]\d+)$/.test(texto) || !isFinite(Number(texto.replace(/[.,]/g, "")));
-    });
-    if (precioInvalido) {
-      return { ok: false, error: "Revisa los precios del pienso. Escribe un importe positivo o cero, sin letras ni símbolo de moneda.", luz: "" };
-    }
-    if (num(state.instalacion) > 0 && !(num(state.anios) > 0)) {
+    var importes = leerImportes(state, pl);
+    if (!importes.ok) return importes;
+    var precio = importes.valores;
+    if (precio.instalacion > 0 && !(num(state.anios) > 0)) {
       return { ok: false, error: "Indica en cuántos años amortizas la inversión en instalaciones.", luz: "" };
     }
     var etapas = [];
@@ -372,25 +408,26 @@
       var t1 = seg.to / pl.diasBase;
       var birds = aves * (1 - mort * (t0 + t1) / 2);
       var gramos = num(state.gramos && state.gramos[seg.id]);
-      var precio = precioDe(state, seg.id);
+      var propio = precio.etapas[seg.id];
+      var precioKg = propio == null ? precio["precio-pienso"] : propio;
       var kgSeg = birds * (gramos / 1000) * len * pl.nLots;
-      var coste = kgSeg * precio;
+      var coste = kgSeg * precioKg;
       kg += kgSeg;
       costePienso += coste;
-      etapas.push({ id: seg.id, dias: len, aves: birds, gramos: gramos, kg: kgSeg, coste: coste, precio: precio });
+      etapas.push({ id: seg.id, dias: len, aves: birds, gramos: gramos, kg: kgSeg, coste: coste, precio: precioKg });
     });
-    var costeAves = aves * pl.nLots * num(state.precioAve);
+    var costeAves = aves * pl.nLots * precio["precio-ave"];
     var anios = num(state.anios);
-    var costeInst = anios > 0 ? num(state.instalacion) * (meses / 12) / anios : 0;
+    var costeInst = anios > 0 ? precio.instalacion * (meses / 12) / anios : 0;
     var costeMano = state.manoModo === "horas"
-      ? num(state.horasDia) * num(state.precioHora) * meses * DIAS_MES
-      : num(state.manoMes) * meses;
-    var costeOtros = num(state.otrosMes) * meses;
+      ? num(state.horasDia) * precio["precio-hora"] * meses * DIAS_MES
+      : precio["mano-mes"] * meses;
+    var costeOtros = precio.otros * meses;
     var manoCero = state.manoModo === "horas"
-      ? !(num(state.horasDia) > 0 && num(state.precioHora) > 0)
-      : !(num(state.manoMes) > 0);
-    var raro = aves === 1 && num(state.otrosMes) >= 100
-      ? "Revisa la cifra: 1 ave con otros costes muy altos. Si querías miles, 1.000 se lee como mil."
+      ? !(num(state.horasDia) > 0 && precio["precio-hora"] > 0)
+      : !(precio["mano-mes"] > 0);
+    var raro = aves === 1 && precio.otros >= 100
+      ? "Revisa la cifra: 1 ave con otros costes muy altos. Si querías mil, escribe 1000."
       : "";
     var costes = costePienso + costeAves + costeInst + costeMano + costeOtros;
     var huevosProd = 0;
@@ -406,14 +443,14 @@
     }
     var vend = Math.min(100, Math.max(0, num(state.vendibles))) / 100;
     var huevosVend = huevosProd * vend;
-    var precioUnidad = state.huevoModo === "docena" ? num(state.precioHuevo) / 12 : num(state.precioHuevo);
+    var precioUnidad = state.huevoModo === "docena" ? (precio["precio-huevo"] || 0) / 12 : (precio["precio-huevo"] || 0);
     var ingresoHuevos = huevosVend * precioUnidad;
     var vivos = aves * (1 - mort) * pl.nLots;
     var porcentajeVenta = state.porcentajeVenta == null ? 100 : Math.min(100, Math.max(0, num(state.porcentajeVenta)));
     var avesVendidas = vivos * porcentajeVenta / 100;
     var ingresoAves = state.ventaModo === "kg"
-      ? avesVendidas * num(state.pesoKg) * num(state.precioVenta)
-      : avesVendidas * num(state.precioVenta);
+      ? avesVendidas * num(state.pesoKg) * precio["precio-venta"]
+      : avesVendidas * precio["precio-venta"];
     var ingresos = ingresoHuevos + ingresoAves;
     var beneficio = ingresos - costes;
     var margen = null;
@@ -422,7 +459,7 @@
     var costeDocena = costeHuevo == null ? null : costeHuevo * 12;
     var minDocena = huevosVend > 0 ? Math.max(0, costes - ingresoAves) * 12 / huevosVend : null;
     var minAve = avesVendidas > 0 ? Math.max(0, costes - ingresoHuevos) / avesVendidas : null;
-    var hayPrecio = num(state.precioPienso) > 0 || num(state.precioHuevo) > 0 || num(state.precioVenta) > 0 || num(state.precioAve) > 0;
+    var hayPrecio = precio["precio-pienso"] > 0 || (precio["precio-huevo"] || 0) > 0 || precio["precio-venta"] > 0 || precio["precio-ave"] > 0;
     if (!hayPrecio && costes === 0 && ingresos === 0) {
       return { ok: false, vacio: true, error: "Escribe los precios", luz: "" };
     }
@@ -934,7 +971,23 @@
   function refrescar() {
     var st = estado();
     syncCampos(st);
-    pintar(calcular(st));
+    var resultado = calcular(st);
+    document.querySelectorAll("[data-c-importe][aria-invalid]").forEach(function (el) {
+      el.removeAttribute("aria-invalid");
+      el.setAttribute("aria-describedby", "ayuda-importes");
+    });
+    var avisoImporte = $("error-importe");
+    var inputImporte = resultado.campo && $("c-" + resultado.campo);
+    if (avisoImporte) avisoImporte.hidden = !inputImporte;
+    if (inputImporte) {
+      inputImporte.setAttribute("aria-invalid", "true");
+      if (avisoImporte) {
+        inputImporte.setAttribute("aria-describedby", "ayuda-importes error-importe");
+        avisoImporte.textContent = resultado.error;
+        (inputImporte.closest("label") || inputImporte).insertAdjacentElement("afterend", avisoImporte);
+      }
+    }
+    pintar(resultado);
     pintarComedero();
     guardar();
   }

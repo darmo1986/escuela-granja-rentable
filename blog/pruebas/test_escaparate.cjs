@@ -97,4 +97,48 @@ for (const html of [shop, read('tienda/c/huevos-y-venta/index.html')]) {
     assert.ok(['b09jrgnfss', 'b0dxhlz2zv', 'b0fjrkm9lp'].every(a => !resultados.includes(a)), 'no devuelve el diario ni las etiquetas');
   }
 }
+const vm = require('node:vm');
+const calcSource = read('js/calculadora.js');
+const testSource = calcSource.replace(
+  '  if (document.readyState === "loading")',
+  '  globalThis.probarImporte = importe; globalThis.probarCalculo = calcular;\n  if (document.readyState === "loading")'
+);
+const calcBox = { document: { readyState: 'loading', addEventListener() {} } };
+vm.runInNewContext(testSource, calcBox);
+for (const [raw, expected] of [
+  ['1500', 1500], ['1,500.00', 1500], ['1.500,00', 1500], ['1 500', 1500],
+  ['1\u202f500,50', 1500.5], ['0,52', 0.52], ['0.525', 0.525], ['1,5000', 1.5], ['0', 0], ['', null]
+]) assert.equal(calcBox.probarImporte(raw).valor, expected, raw);
+for (const raw of ['1,500', '1.500', 'MXN 1500', '0,52 USD', '12 34', '3.4.5', '-5', '1e3']) {
+  assert.ok(calcBox.probarImporte(raw).error, raw);
+}
+const granjaPrueba = {
+  clase: 'ponedora', huevosAplica: true, objetivo: 'huevo', inicio: 'pollita', aves: '100',
+  mortalidad: '5', meses: '12', precioAve: '7', precioPienso: '0,52',
+  precioEtapa: { puesta: '' }, gramos: { puesta: '116' }, huevosAnio: '280',
+  instalacion: '1500', anios: '5', manoModo: 'mes', manoMes: '150', otrosMes: '95',
+  huevoModo: 'docena', precioHuevo: '2,80', vendibles: '95',
+  ventaModo: 'unidad', porcentajeVenta: '0', precioVenta: '0'
+};
+const calculoBase = calcBox.probarCalculo(granjaPrueba);
+assert.equal(calculoBase.ok, true);
+assert.equal(calculoBase.costeInst, 300, 'amortización de 1500 durante cinco años');
+assert.ok(calculoBase.beneficio < 0, 'la prueba base da pérdidas');
+for (const raw of ['1,500.00', '1.500,00', '1 500']) {
+  const calculo = calcBox.probarCalculo({ ...granjaPrueba, instalacion: raw });
+  assert.equal(calculo.beneficio, calculoBase.beneficio, raw);
+}
+for (const raw of ['1,500', '1.500', 'MXN 1500']) {
+  const calculo = calcBox.probarCalculo({ ...granjaPrueba, instalacion: raw });
+  assert.equal(calculo.ok, false);
+  assert.equal(calculo.campo, 'instalacion');
+}
+assert.equal(calcBox.probarCalculo({ ...granjaPrueba, otrosMes: '$95' }).campo, 'otros');
+assert.equal(calcBox.probarCalculo({ ...granjaPrueba, precioEtapa: { puesta: '0,52 USD' } }).campo, 'p-puesta');
+assert.equal(calcBox.probarCalculo({ ...granjaPrueba, precioEtapa: { puesta: '0' } }).costePienso, 0, 'cero explícito no hereda el precio base');
+assert.equal(calcBox.probarCalculo({ ...granjaPrueba, precioHora: 'sin usar', precioEtapa: { puesta: '', arranque: 'sin usar' } }).beneficio, calculoBase.beneficio, 'los importes ocultos no impiden calcular');
+assert.ok(calcBox.probarCalculo({ ...granjaPrueba, vendibles: '75' }).costeDocena > calculoBase.costeDocena);
+const calcMarkup = read('calculadora.html');
+assert.equal((calcMarkup.match(/data-c-importe aria-describedby="ayuda-importes"/g) || []).length, 13);
+assert.ok(calcMarkup.includes('id="error-importe"'));
 console.log('Escaparate: 7 Amazon por página, 4 ebooks en portada y 3 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
