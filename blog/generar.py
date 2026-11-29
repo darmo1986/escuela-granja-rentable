@@ -18,6 +18,7 @@ import sys
 import unicodedata
 from datetime import date
 from html import unescape
+from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -1959,6 +1960,41 @@ def paginas_html(raiz):
         yield rel, ruta
 
 
+GUIAS_HTML_SITEMAP = (
+    "blog/comprar-huevos-fertiles-envio.html",
+    "blog/cuantos-nidales-para-gallinas.html",
+)
+
+
+class MetadatosSitemap(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.canonicals = []
+        self.noindex = False
+
+    def handle_starttag(self, tag, attrs):
+        datos = {k: v or "" for k, v in attrs}
+        if tag == "link" and "canonical" in datos.get("rel", "").lower().split():
+            self.canonicals.append(datos.get("href", ""))
+        elif tag == "meta" and datos.get("name", "").lower() in {"robots", "googlebot"}:
+            self.noindex |= bool(set(re.split(r"[\s,]+", datos.get("content", "").lower())) & {"noindex", "none"})
+
+
+def entradas_guias_html(raiz, generadas):
+    # Solo guías editoriales que viven directamente en HTML. No sumar duplicados,
+    # páginas redirigidas ni documentos que excluyan a los buscadores.
+    for rel in GUIAS_HTML_SITEMAP:
+        ruta = raiz / rel
+        if rel in generadas or not ruta.is_file():
+            continue
+        url = SITIO + "/" + rel
+        meta = MetadatosSitemap()
+        meta.feed(ruta.read_text(encoding="utf-8"))
+        meta.close()
+        if meta.canonicals == [url] and not meta.noindex:
+            yield url, None
+
+
 def actualizar_sitemap(texto, entradas):
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
     # La tienda de afiliados (/tienda/ y sus fichas) se conserva.
@@ -2136,6 +2172,7 @@ def planificar(raiz, incluir_borradores=False):
         if post.get("noindex"):
             continue
         entradas.append((SITIO + "/blog/" + post["slug"] + ".html", post["actualizado"].isoformat()))
+    entradas.extend(entradas_guias_html(raiz, archivos))
     sitemap = raiz / "sitemap.xml"
     if sitemap.is_file():
         archivos["sitemap.xml"] = actualizar_sitemap(sitemap.read_text(encoding="utf-8"), entradas)

@@ -181,6 +181,37 @@ class Generador(unittest.TestCase):
         self.assertIn(">Artículos<", (self.tmp / "index.html").read_text(encoding="utf-8"))
         self.assertIn("https://granjarentable.com/blog/", (self.tmp / "sitemap.xml").read_text(encoding="utf-8"))
 
+    def test_sitemap_conserva_guias_html_durante_dos_builds(self):
+        rutas = generar.GUIAS_HTML_SITEMAP
+        base = "https://granjarentable.com/"
+        for rel in rutas:
+            (self.tmp / rel).write_text(
+                f'<html><head><link href="{base}{rel}" rel="canonical">'
+                '<meta name="robots" content="index,follow"></head></html>',
+                encoding="utf-8")
+        (self.tmp / "blog" / "archivo-privado.html").write_text(
+            f'<link rel="canonical" href="{base}blog/archivo-privado.html">', encoding="utf-8")
+        sm = self.tmp / "sitemap.xml"
+        raza = base + "razas/penedesenca.html"
+        xml = sm.read_text(encoding="utf-8").replace(
+            "</urlset>", f"<url><loc>{raza}</loc></url></urlset>")
+        sm.write_text(xml, encoding="utf-8")
+        for _ in range(2):
+            self.assertEqual(generar.generar(self.tmp), [])
+            contenido = sm.read_text(encoding="utf-8")
+            for url in [base + rel for rel in rutas] + [raza]:
+                self.assertEqual(contenido.count(f"<loc>{url}</loc>"), 1)
+            self.assertNotIn("archivo-privado", contenido)
+        (self.tmp / rutas[0]).write_text(
+            f'<link rel="canonical" href="{base}{rutas[0]}">'
+            '<meta content="noindex, follow" name="googlebot">', encoding="utf-8")
+        (self.tmp / rutas[1]).write_text(
+            f'<link rel="canonical" href="{base}blog/otro.html">', encoding="utf-8")
+        self.assertEqual(generar.generar(self.tmp), [])
+        contenido = sm.read_text(encoding="utf-8")
+        for rel in rutas:
+            self.assertNotIn(rel, contenido)
+
     def test_sitemap_conserva_la_tienda_y_quita_producto_fisico(self):
         self.tmp.joinpath("sitemap.xml").write_text(
             "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
