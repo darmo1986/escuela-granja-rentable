@@ -463,7 +463,7 @@ body:has(#cookie-banner) .wa-float { bottom: 104px; }
 .huevo-color img,.raza-galeria img{max-width:100%;height:auto;border-radius:12px}
 .raza-galeria{display:grid;gap:1rem;margin:1rem 0;min-width:0}
 .raza-galeria figure{margin:0;min-width:0}
-.raza-galeria img{display:block;width:100%}
+.raza-galeria img{display:block;width:auto;max-width:100%}
 .raza-galeria figcaption{font-size:.875rem;line-height:1.45;overflow-wrap:anywhere}
 .huevo-color figcaption{font-size:.875rem;line-height:1.45}
 .gr-miembro {  margin: 28px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px;
