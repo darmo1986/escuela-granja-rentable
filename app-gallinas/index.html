@@ -133,7 +133,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 </section>
 
 <section id="s-gestion" class="sec"><h2>💰 Pienso, gastos e ingresos</h2>
-<div class="card"><h3>¿Se paga solo el gallinero?</h3><div class="kpi" id="kpiCoste"></div><div id="txtCoste"></div></div>
+<div class="card"><h3>Balance de todos tus apuntes</h3><p>El coste por huevo puesto divide todos los gastos anotados entre todos los huevos anotados en la puesta. No es el coste por huevo vendido. <a href="../blog/negocio-venta-huevos-consumo.html#apartado-calcula-un-coste-por-docena-que-puedas-defender">Cómo calcular el coste por docena vendida</a>.</p><div class="kpi" id="kpiCoste"></div><div id="txtCoste"></div></div>
 <div class="card"><h3>Apuntar pienso</h3>
 <div class="row"><div><label>Fecha</label><input id="p-fecha" type="date"></div><div><label>Kilos</label><input id="p-kg" type="number" min="0" step="0.5"></div><div><label>Coste (€)</label><input id="p-coste" type="number" min="0" step="0.01"></div></div>
 <label>Nota</label><input id="p-nota" placeholder="Ej: saco de 20 kg mezcla ponedoras">
@@ -160,7 +160,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <li><b>Puesta:</b> cada día entra en 🥚, escribe los huevos de cada gallina y pulsa «Guardar huevos de hoy». La app suma el mes y el año, por gallina y de todo el gallinero.</li>
 <li><b>Árbol:</b> elige un ave y verás el dibujo con padres, abuelos, hijos y nietos. Con «Añadir parientes» puedes ponerle padres o crearle un hijo. En «Notas del árbol» apunta cosas de la familia.</li>
 <li><b>Cría:</b> antes de juntar un gallo y una gallina, pulsa «Comprobar cruce»: revisa padres y abuelos registrados, y te avisa si detecta un parentesco cercano. Si faltan datos, no da el cruce por bueno. Mira también las listas de mejores.</li>
-<li><b>Gestión:</b> apunta el pienso, los gastos (vacunas, anillas…) y los ingresos (huevos vendidos). Arriba verás el <b>coste por huevo</b> y si el gallinero se paga solo.</li>
+<li><b>Gestión:</b> apunta el pienso, los gastos (vacunas, anillas…) y los ingresos (huevos vendidos). Verás el <b>coste por huevo puesto</b> y el balance de todos los gastos e ingresos que hayas anotado.</li>
 <li><b>Avisos:</b> apunta vacunas y desparasitaciones con su próxima fecha. La app te avisa de lo que toca y de qué <b>pollitas empiezan a poner</b> pronto.</li>
 <li><b>Copia de seguridad:</b> tus datos están en este navegador. En «Aves», «Descargar copia (JSON)» guarda un archivo; guárdalo a salvo. Para pasarlo a otro móvil, abre la app allí y usa «Recuperar copia». Si ya tienes datos en ese navegador, descarga una copia antes de reemplazarlos.</li>
 </ol>
@@ -173,7 +173,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 </main>
 <footer>Granja Rentable · App de gestión de gallinas · tus datos están en tu navegador</footer>
 <script src="razas.js"></script>
-<script src="app.js?v=20261128-parentesco"></script>
+<script src="app.js?v=20261129-balance"></script>
 <script>
 (function () {
   function abrirGuia() {
