@@ -163,6 +163,30 @@ def cargar():
     return quedan, excluidos, por_cat
 
 
+def claves_especificas(cat, titulo, nombre):
+    """Sinónimos de búsqueda inferidos del nombre del artículo, no de su categoría."""
+    palabras = normalizar(titulo)
+    nombre_completo = normalizar(f"{titulo} {nombre}")
+    claves = []
+    if cat == "Comederos":
+        if re.search(r"\b(bucket|pail)\b", nombre_completo):
+            claves.append("cubo")
+        if re.search(r"\btreadle\b", nombre_completo):
+            claves.append("pedal")
+        if re.search(r"\b(?:rat|rodent)[ -]proof\b", nombre_completo):
+            claves.append("antirratas")
+    elif cat == "Huevos y venta":
+        if (
+            re.search(r"\b(?:carton(?:es|s)?|hueveras?|estuches?|envases?)\b", palabras)
+            and not re.search(r"\betiquetas?\b", palabras.split(",")[0])
+            and not re.match(r"etiquetas?\b", palabras)
+        ):
+            claves.append("huevera")
+        if re.search(r"\b(?:para|de|capacidad de) (?:una )?(?:docena|doce|12)\b", palabras) and not re.search(r"\b(?:media docena|codorniz)\b", palabras):
+            claves.append("docena")
+    return claves
+
+
 def armar(filas):
     secciones = {cat: (sid, titulo) for sid, titulo, cats in SECCIONES for cat in cats}
     if set(secciones) != set(CLAVES):
@@ -221,7 +245,10 @@ def armar(filas):
             "imagen": imagen,
             "imagen_alt": fila.get("imagen_alt") or texto["titulo"],
             "origen": texto["origen"],
-            "claves": (CLAVES[cat_csv] + " " + CLAVES.get(origen, "")).strip(),
+            "claves": " ".join(sorted(set(
+                CLAVES[cat_csv].split() + CLAVES.get(origen, "").split()
+                + claves_especificas(cat_csv, texto["titulo"], fila["nombre"])
+            ))) if cat_csv in {"Comederos", "Huevos y venta"} else (CLAVES[cat_csv] + " " + CLAVES.get(origen, "")).strip(),
             "unico_42": asin in SOLO_SI_UNICOS,
             "vet": vet,
             "aviso_vet": vet or asin in AVISO_FICHA,
@@ -346,10 +373,11 @@ def ps(frases_lista):
 
 
 def data_q(p):
-    blob = " ".join([
-        p["titulo"], p["categoria"], p["nombre"], p["claves"], p["asin"],
-        " ".join(p["explicacion"]), " ".join(p["recomendacion"]),
-    ])
+    campos = [p["titulo"], p["categoria"], p["nombre"], p["claves"], p["asin"]]
+    # Los consejos de compra pueden mencionar formatos ajenos a la ficha.
+    if p["categoria_csv"] not in {"Comederos", "Huevos y venta"}:
+        campos.extend((" ".join(p["explicacion"]), " ".join(p["recomendacion"])))
+    blob = " ".join(campos)
     # El buscador trabaja con palabras sueltas: conservar cada palabra una vez
     # elimina repeticiones del HTML sin perder coincidencias por término.
     omitidas = {"de", "del", "la", "el", "los", "las", "para", "con", "y", "en", "un", "una"}

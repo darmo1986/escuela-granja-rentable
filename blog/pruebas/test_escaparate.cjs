@@ -77,4 +77,24 @@ for (const [card] of destacados) {
 }
 
 assert.ok(read('js/banners-ventas.js').includes('gr-venta-sin-foto'));
+function enlacesDeBusqueda(html, cat, consulta) {
+  return [...html.matchAll(/<article\b[^<>]*data-cat="([^"]+)"[^<>]*data-q="([^"]+)"/g)]
+    .filter(([, categoria, indice]) => categoria === cat && consulta.every(p => indice.includes(p)))
+    .map(([, , indice]) => indice.match(/\b[b0][a-z0-9]{9}\b/g)?.at(-1));
+}
+for (const html of [shop, read('tienda/c/comederos/index.html')]) {
+  const pedal = enlacesDeBusqueda(html, 'comederos', ['pedal', 'antirratas']);
+  const cubo = enlacesDeBusqueda(html, 'comederos', ['cubo']);
+  assert.ok(pedal.includes('b00txw0uqk') && !pedal.includes('b006zunir6'), 'pedal antirratas no devuelve los comederos colgantes');
+  assert.ok(cubo.includes('b09bdb4dns') && !cubo.includes('b006zunir6'), 'cubo preserva los kits de cubo');
+  assert.deepEqual(enlacesDeBusqueda(html, 'comederos', ['harris']), ['b006zunir6']);
+  assert.deepEqual(enlacesDeBusqueda(html, 'comederos', ['b0fk27d1g7']), ['b0fk27d1g7']);
+}
+for (const html of [shop, read('tienda/c/huevos-y-venta/index.html')]) {
+  for (const termino of ['carton', 'huevera']) {
+    const resultados = enlacesDeBusqueda(html, 'huevos-y-venta', [termino, 'docena']);
+    assert.ok(resultados.includes('b08y5pbz1w') && resultados.includes('b0d324nfv4'), 'la búsqueda encuentra ambas cajas de doce');
+    assert.ok(['b09jrgnfss', 'b0dxhlz2zv', 'b0fjrkm9lp'].every(a => !resultados.includes(a)), 'no devuelve el diario ni las etiquetas');
+  }
+}
 console.log('Escaparate: 7 Amazon por página, 4 ebooks en portada y 3 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');

@@ -1179,9 +1179,6 @@
       "Útil si haces la recogida caminando entre varios corrales. Antes de cargarla entera, comprueba cómo quedan sujetos los huevos de mayor tamaño."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -1213,9 +1210,6 @@
       "La separación ayuda a organizar una ronda corta. Prueba el ajuste de un huevo real en cada bolsillo antes de cargar la bolsa."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -1562,8 +1556,6 @@
       "Interesan si preparas entregas con frecuencia y quieres ver la mercancía al clasificarla. Mide el hueco de almacenamiento para el lote completo."
     ],
     "claves": [
-      "carton",
-      "docena",
       "huevera",
       "huevo",
       "venta"
@@ -1596,7 +1588,6 @@
       "Pueden servir a quien etiqueta y entrega la producción semanal. Prueba la altura interior con los huevos mayores y el espacio para la fecha."
     ],
     "claves": [
-      "carton",
       "docena",
       "huevera",
       "huevo",
@@ -1630,9 +1621,6 @@
       "Puede encajar en el mostrador de un puesto de granja. Comprueba que queda espacio arriba para retirar la tapa sin golpear los huevos."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -1664,9 +1652,6 @@
       "Encaja cuando alternas entre recoger y apoyar la cesta para clasificar. Revisa cómo retirar y limpiar la base después de cada jornada."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -1698,9 +1683,6 @@
       "El tamaño encaja en entradas o recorridos cortos. Comprueba el texto impreso en inglés y si se entiende desde la distancia a la que pasan tus compradores."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -1804,13 +1786,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -1842,13 +1820,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -1882,11 +1856,9 @@
       "alimento",
       "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
       "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -1920,11 +1892,9 @@
       "alimento",
       "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
       "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -1958,11 +1928,9 @@
       "alimento",
       "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
       "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -1993,13 +1961,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2100,13 +2064,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2137,13 +2097,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2174,13 +2130,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2211,13 +2163,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2248,13 +2196,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2285,13 +2229,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2322,13 +2262,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2395,13 +2331,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2579,16 +2511,12 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "bebedero",
       "comedero",
-      "cubo",
       "gallinas",
       "galon",
       "juego",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -2899,13 +2827,10 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
       "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -3423,11 +3348,8 @@
       "Puede encajar si quieres organizar registros, envases o presentación y sabes qué función debe cumplir el producto."
     ],
     "claves": [
-      "carton",
       "cuaderno",
       "diario",
-      "docena",
-      "huevera",
       "huevo",
       "huevos",
       "lote",
@@ -3535,9 +3457,6 @@
       "Interesa si quieres mantener un orden de salida. Comprueba la altura del estante y prueba el recorrido con huevos de distintos tamaños."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -3569,8 +3488,6 @@
       "Buen formato para muestras y pequeños lotes. Comprueba el espacio útil de la tapa si ya tienes etiquetas impresas."
     ],
     "claves": [
-      "carton",
-      "docena",
       "huevera",
       "huevo",
       "venta"
@@ -3674,8 +3591,6 @@
       "Encajan si tus clientes compran pocas unidades. Calcula el coste por media docena entregada y reserva un lugar seco para las cajas."
     ],
     "claves": [
-      "carton",
-      "docena",
       "huevera",
       "huevo",
       "venta"
@@ -3778,7 +3693,6 @@
       "Pueden encajar en entregas pequeñas. Comprueba el tamaño de los huevos y las opciones de gestión del envase disponibles en tu localidad."
     ],
     "claves": [
-      "carton",
       "docena",
       "huevera",
       "huevo",
@@ -3812,8 +3726,6 @@
       "Encajan en una pequeña ruta de reparto. Prueba los huevos de pato de tu lote, ya que el tamaño puede variar bastante."
     ],
     "claves": [
-      "carton",
-      "docena",
       "huevera",
       "huevo",
       "venta"
@@ -3846,8 +3758,6 @@
       "Prácticos para muestras y pequeños obsequios. Comprueba cuánto cuesta entregar dos huevos con su envase antes de elegir este formato para la venta diaria."
     ],
     "claves": [
-      "carton",
-      "docena",
       "huevera",
       "huevo",
       "venta"
@@ -3880,8 +3790,6 @@
       "Una opción para entregar docenas pequeñas bien separadas. Revisa que las cavidades sujeten los huevos más pequeños de tu lote."
     ],
     "claves": [
-      "carton",
-      "docena",
       "huevera",
       "huevo",
       "venta"
@@ -3914,7 +3822,6 @@
       "Útiles para pequeñas entregas semanales. Prueba el cierre con tu huevo de mayor tamaño antes de preparar todas las docenas."
     ],
     "claves": [
-      "carton",
       "docena",
       "huevera",
       "huevo",
@@ -3948,7 +3855,6 @@
       "Una alternativa para lotes cuya puesta sobresale en las cajas estándar. Comprueba el cierre con una docena real de tus huevos más grandes."
     ],
     "claves": [
-      "carton",
       "docena",
       "huevera",
       "huevo",
@@ -3982,8 +3888,6 @@
       "Puede encajar en una venta regular. La compatibilidad anunciada abarca distintos huevos, por lo que la profundidad de cada cavidad merece comprobarse primero."
     ],
     "claves": [
-      "carton",
-      "docena",
       "huevera",
       "huevo",
       "venta"
@@ -4016,7 +3920,6 @@
       "Interesan a quien utiliza etiquetas propias. Comprueba el espacio plano disponible para tu etiqueta y el tamaño del cierre."
     ],
     "claves": [
-      "carton",
       "docena",
       "huevera",
       "huevo",
@@ -4050,9 +3953,7 @@
       "Encajan si quieres fechar cada docena al prepararla. La ficha menciona huevos medianos, así que conviene probar los más grandes antes de cerrar la tapa."
     ],
     "claves": [
-      "carton",
       "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -4085,9 +3986,6 @@
       "Puede encajar si quieres organizar registros, envases o presentación y sabes qué función debe cumplir el producto."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -4120,9 +4018,6 @@
       "Puede encajar si quieres organizar registros, envases o presentación y sabes qué función debe cumplir el producto."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -4154,9 +4049,6 @@
       "Encaja si haces recogidas pequeñas y frecuentes. Prueba la pendiente con distintos tamaños para comprobar que ruedan sin atascarse."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -5079,7 +4971,6 @@
       "Puede encajar si quieres organizar registros, envases o presentación y sabes qué función debe cumplir el producto."
     ],
     "claves": [
-      "carton",
       "docena",
       "huevera",
       "huevo",
@@ -5113,9 +5004,6 @@
       "Puede encajar si quieres organizar registros, envases o presentación y sabes qué función debe cumplir el producto."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -5492,16 +5380,12 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "bebedero",
       "comedero",
-      "cubo",
       "gallinas",
       "galon",
       "juego",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -5532,16 +5416,12 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "bebedero",
       "comedero",
-      "cubo",
       "gallinas",
       "galon",
       "juego",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -5609,13 +5489,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -5647,13 +5523,9 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "comedero",
-      "cubo",
       "gallinas",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -5684,16 +5556,12 @@
     ],
     "claves": [
       "alimento",
-      "antirratas",
       "bebedero",
       "comedero",
-      "cubo",
       "gallinas",
       "galon",
       "juego",
-      "pedal",
-      "pienso",
-      "tolva"
+      "pienso"
     ],
     "encaje": "Puede encajar si buscas un formato de alimentación que puedas instalar y adaptar al tamaño de tus aves.",
     "comprobar_compra": [
@@ -6734,9 +6602,6 @@
       "Útil para separar recogidas dentro de la nevera. Mide también cuánto espacio necesitas delante para extraer los cajones."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -6768,9 +6633,6 @@
       "Puede facilitar la separación de las recogidas por lote. Define una etiqueta para cada sección y deja margen para acceder a la fila posterior."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
@@ -8917,9 +8779,6 @@
       "Interesa si separas las recogidas por fecha o corral. Mide la superficie de apoyo y comprueba el diámetro del alojamiento para tu producción."
     ],
     "claves": [
-      "carton",
-      "docena",
-      "huevera",
       "huevo",
       "venta"
     ],
