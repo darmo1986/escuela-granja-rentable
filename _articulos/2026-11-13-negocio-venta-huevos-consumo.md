@@ -51,7 +51,7 @@ Para comprobar el resultado de ese periodo, resta todos esos costes a los ingres
 
 Usa nuestra [guía de coste por docena](cuanto-cuesta-producir-docena-huevos.html) para preparar el registro. Cuando baje la producción o suba el alimento, vuelve a calcular con tus datos; no sustituyas esa cuenta por una cifra de catálogo de la raza.
 
-Para comprobar cuánto te cuesta solo el alimento, abre la [calculadora de pienso por docena](../calculadoras.html#coste-docena).
+Para estimar el **coste total por docena vendida**, usa la [calculadora de rentabilidad](../calculadora.html#calc-form) e indica qué porcentaje de los huevos prevés vender. Si solo quieres medir el alimento, abre la [calculadora de pienso por docena](../calculadoras.html#coste-docena).
 
 ## Construye una oferta que facilite repetir
 
