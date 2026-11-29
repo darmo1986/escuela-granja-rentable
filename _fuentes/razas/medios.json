@@ -13,12 +13,13 @@
  },
  "araucana": {
   "nombre": "Araucana",
-  "alt": "Cabeza de gallo Araucana con los mechones de plumas junto a las orejas",
+  "alt": "Gallina Araucana blanca sin cola, con penachos en las orejas, en una jaula de exposición",
   "credito": {
-   "autor": "LeGrkery",
-   "licencia": "CC BY-SA 3.0",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Kopstudie_araucana_toeven.JPG"
+   "autor": "Uikitireza",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Poule_araucana_blanc.jpg",
+   "nota": "File:Poule araucana blanc.jpg. Redimensionada de 1969×1855 px a 1600×1507 px. No se ha recortado"
   },
   "test": true,
   "youtube": {
@@ -45,12 +46,13 @@
  },
  "ayam-cemani": {
   "nombre": "Ayam Cemani",
-  "alt": "Gallo y gallina Ayam Cemani negros en un corral del zoo de Dresde",
+  "alt": "Gallos Ayam Cemani de plumaje, cara y tarsos negros, al aire libre",
   "credito": {
-   "autor": "Fiver, der Hellseher",
+   "autor": "Aktron",
    "licencia": "CC BY-SA 4.0",
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Ayam_Cemani_(Zoo_Dresden).jpg"
+   "fuente": "https://commons.wikimedia.org/wiki/File:T%C5%99ebechovice_pod_Orebem,_kohout_cemansk%C3%BD_08.jpg",
+   "nota": "File:Třebechovice pod Orebem, kohout cemanský 08.jpg. Redimensionada de 4722×3142 px a 1600×1065 px. No se ha recortado"
   },
   "video": true,
   "video_alt": "Gallo y gallina Ayam Cemani negros en el zoo de Dresde",
@@ -118,17 +120,17 @@
  },
  "cornish": {
   "nombre": "Cornish",
-  "alt": "Gallina Dark Cornish de plumaje oscuro con dibujos marrones, sobre hojas",
+  "alt": "Gallina Dark Cornish de encaje negro y castaño, cresta de guisante y tarsos amarillos",
   "credito": {
-   "autor": "Misty Lundberg",
-   "licencia": "Dominio público",
-   "fuente": "https://commons.wikimedia.org/wiki/File:DkCornishHen.jpg",
-   "nota": "foto provisional por su resolución (800 × 599 px)"
+   "autor": "Danbomaverick",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Indian_Game_hen.png",
+   "nota": "File:Indian Game hen.png. Redimensionada de 2048×1399 px a 1600×1093 px. No se ha recortado"
   },
   "h1": "Cornish: la robusta de carne, en versión Dark",
   "titulo": "Cornish: la raza inglesa de carne (Dark Cornish) | Granja Rentable",
-  "headline": "Cornish: la robusta de carne, en versión Dark",
-  "foto": "cornish-gallina.webp"
+  "headline": "Cornish: la robusta de carne, en versión Dark"
  },
  "cream-legbar": {
   "nombre": "Cream Legbar",
@@ -407,9 +409,13 @@
  },
  "rhode-island-red": {
   "nombre": "Rhode Island Red",
-  "alt": "Gallina Rhode Island Red de plumaje rojo oscuro sobre la hierba",
+  "alt": "Gallo Rhode Island Red caoba, de cresta sencilla, cola negra y tarsos amarillos",
   "credito": {
-   "envato": true
+   "autor": "Dictouray at the English-language Wikipedia",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Rhode_Island_Red_rooster.jpg",
+   "nota": "File:Rhode Island Red rooster.jpg. Redimensionada de 2816×2112 px a 1600×1200 px. No se ha recortado"
   },
   "test": true,
   "youtube": {
@@ -466,12 +472,13 @@
  },
  "welsummer": {
   "nombre": "Welsummer",
-  "alt": "Gallina Welsummer de plumaje marrón rojizo dentro de un gallinero",
+  "alt": "Gallina Welsummer perdiz, de pecho salmón y tarsos amarillos, picando trébol",
   "credito": {
-   "autor": "Uikitireza",
-   "licencia": "CC BY-SA 4.0",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Poule_Welsumer_dor%C3%A9_rouill%C3%A9.jpg"
+   "autor": "Josh Larios",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Welsummer_hen.jpg",
+   "nota": "File:Welsummer hen.jpg. Redimensionada de 2048×1365 px a 1600×1066 px. No se ha recortado"
   },
   "huevo_marron_oscuro": true
  },
@@ -494,26 +501,26 @@
   "nombre": "Ancona",
   "h1": "Gallina Ancona",
   "titulo": "Gallina Ancona: origen, puesta y cuidados | Granja Rentable",
-  "alt": "Gallina Ancona de plumaje negro moteado de blanco, sobre hierba",
+  "alt": "Gallinas y gallo Ancona negros moteados de blanco, en una jaula de exposición",
   "credito": {
-   "autor": "Festina lente",
-   "licencia": "CC BY-SA 3.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Ancona_chicken.jpg",
-   "nota": "Tamaño adaptado y convertido a WebP",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+   "autor": "Uikitireza",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Poule_Anc%C3%B4ne_noir_caillout%C3%A9_blanc_GR.jpg",
+   "nota": "File:Poule Ancône noir caillouté blanc GR.jpg. Redimensionada de 2633×1977 px a 1600×1201 px. No se ha recortado"
   }
  },
  "buckeye": {
   "nombre": "Buckeye",
   "h1": "Gallina Buckeye",
   "titulo": "Gallina Buckeye: origen, puesta y cuidados | Granja Rentable",
-  "alt": "Gallo Buckeye de plumaje caoba y cola oscura",
+  "alt": "Gallo Buckeye caoba, de cresta de guisante y cola oscura",
   "credito": {
    "autor": "Melinda Sayler",
    "licencia": "CC BY-SA 3.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Walter%2C_Buckeye_Rooster.jpg",
-   "nota": "Tamaño adaptado y convertido a WebP",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Walter,_Buckeye_Rooster.jpg",
+   "nota": "File:Walter, Buckeye Rooster.jpg. Redimensionada de 1872×1944 px a 1600×1662 px. No se ha recortado"
   }
  },
  "chantecler": {
@@ -532,26 +539,26 @@
   "nombre": "Dominique",
   "h1": "Gallina Dominique",
   "titulo": "Gallina Dominique: origen, puesta y cuidados | Granja Rentable",
-  "alt": "Gallina Dominique de plumaje barrado en blanco y negro, sobre suelo de corral",
+  "alt": "Gallina Dominique barrada, de cresta de rosa y tarsos amarillos, sobre nieve",
   "credito": {
-   "autor": "gunthercox",
-   "licencia": "CC0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Dominique_chicken.JPG",
-   "nota": "Tamaño adaptado y convertido a WebP",
-   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+   "autor": "JapanBreakfast at English Wikipedia",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:DominiqueHenSweetie.JPG",
+   "nota": "File:DominiqueHenSweetie.JPG. Redimensionada de 2816×2112 px a 1600×1200 px. No se ha recortado"
   }
  },
  "dorking": {
   "nombre": "Dorking",
   "h1": "Gallina Dorking",
   "titulo": "Gallina Dorking: origen, puesta y cuidados | Granja Rentable",
-  "alt": "Gallina Dorking de variedad roja, de pie sobre hierba",
+  "alt": "Gallina Dorking gris plateada, con el quinto dedo visible en la pata levantada",
   "credito": {
-   "autor": "Tunderaos",
-   "licencia": "CC BY-SA 4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Red_dorking_hen.jpg",
-   "nota": "Tamaño adaptado y convertido a WebP",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   "autor": "3268zauber",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Dorking_Henne.JPG",
+   "nota": "File:Dorking Henne.JPG. Redimensionada de 3456×2592 px a 1600×1200 px. No se ha recortado"
   }
  },
  "houdan": {
@@ -571,13 +578,13 @@
   "nombre": "Polaca (Polish)",
   "h1": "Gallina polaca (Polish)",
   "titulo": "Gallina polaca (Polish): origen, puesta y cuidados | Granja Rentable",
-  "alt": "Gallina Polaca negra con copete blanco, de pie sobre hierba",
+  "alt": "Gallo Polaca de moño blanco y negro, barba y plumaje negro",
   "credito": {
-   "autor": "MikaelLindmark",
-   "licencia": "CC BY-SA 3.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:White-Crested_Black_Polish_hen-20080728.jpg",
-   "nota": "Tamaño adaptado y convertido a WebP",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+   "autor": "Peter Trimming",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:%22Like_my_hairdo%22_-_geograph.org.uk_-_3185450.jpg",
+   "nota": "File:\"Like my hairdo\" - geograph.org.uk - 3185450.jpg. Redimensionada de 4641×3072 px a 1600×1059 px. No se ha recortado"
   },
   "uso_ornamental": true
  },
@@ -585,26 +592,26 @@
   "nombre": "Gallina islandesa",
   "h1": "Gallina islandesa",
   "titulo": "Gallina islandesa: origen, puesta y cuidados | Granja Rentable",
-  "alt": "Gallina islandesa de plumaje blanco con salpicaduras azuladas y patas azul gris",
+  "alt": "Gallo de gallina islandesa de pecho moteado y cresta sencilla, en un prado",
   "credito": {
-   "autor": "Landnamshaenan",
+   "autor": "Hetti2021",
    "licencia": "CC BY-SA 4.0",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Icelandic_Chicken_hen%2C_age_12_months.jpg",
-   "nota": "Tamaño adaptado y convertido a WebP",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Isl%C3%A4ndisches_Landnahmehuhnpaar_auf_der_Wiese.jpg",
+   "nota": "File:Isländisches Landnahmehuhnpaar auf der Wiese.jpg. Redimensionada de 4032×3024 px a 1600×1200 px. No se ha recortado"
   }
  },
  "ameraucana": {
   "nombre": "Ameraucana",
   "h1": "Gallina Ameraucana",
   "titulo": "Gallina Ameraucana: huevos azules y cómo distinguirla | Granja Rentable",
-  "alt": "Gallina Ameraucana de plumaje gris azulado ribeteado y barba oscura",
+  "alt": "Gallo Ameraucana negro con barba, patillas y cresta de guisante",
   "credito": {
-   "autor": "J. Tönz",
+   "autor": "Stevemneumann",
    "licencia": "CC BY-SA 4.0",
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Ameraucana.jpg",
-   "nota": "Tamaño adaptado y convertido a WebP"
+   "fuente": "https://commons.wikimedia.org/wiki/File:Black_Ameraucana_Cockerel_from_Neumann_Farms.jpg",
+   "nota": "File:Black Ameraucana Cockerel from Neumann Farms.jpg. Redimensionada de 2476×2772 px a 1600×1791 px. No se ha recortado"
   },
   "youtube": {
    "id": "p7WlrffBT0o",
