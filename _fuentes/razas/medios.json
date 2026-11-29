@@ -155,7 +155,31 @@
   "titulo": "Cubalaya: la raza cubana de cola descendente | Granja Rentable",
   "headline": "Cubalaya: la cubana de cola larga y muchos colores",
   "foto": "cubalaya-grupo.webp",
-  "uso_ornamental": true
+  "uso_ornamental": true,
+  "galeria": [
+   {
+    "archivo": "cubalaya-gallina.webp",
+    "alt": "Gallina joven Cubalaya azul-canela de cuerpo completo, en una jaula de exposición",
+    "credito": {
+     "autor": "Kruppert",
+     "licencia": "CC BY-SA 3.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Kruppert_Cubalaya-Junghenne,_blau-zimtfarbig_cropped.JPG",
+     "nota": "File:Kruppert Cubalaya-Junghenne, blau-zimtfarbig cropped.JPG. Redimensionada de 2132×2665 px a 1920×2400 px. No se ha recortado. Está en una jaula de exposición"
+    }
+   },
+   {
+    "archivo": "cubalaya-gallo.webp",
+    "alt": "Gallo Cubalaya blanco en primer plano, con una gallina blanca detrás",
+    "credito": {
+     "autor": "Kruppert",
+     "licencia": "CC BY-SA 3.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Kruppert_Cubalaya,_wei%C3%9F.jpg",
+     "nota": "File:Kruppert Cubalaya, weiß.jpg. Recortada y redimensionada de 1704×2272 px a 1271×1694 px. La cola queda cortada en el original"
+    }
+   }
+  ]
  },
  "cuello-desnudo": {
   "nombre": "Cuello desnudo",
@@ -177,7 +201,20 @@
   "h1": "Delaware: la blanca americana",
   "titulo": "Delaware: la blanca americana de doble propósito | Granja Rentable",
   "headline": "Delaware: la blanca americana",
-  "foto": "delaware-gallina-adulta.webp"
+  "foto": "delaware-gallina-adulta.webp",
+  "galeria": [
+   {
+    "archivo": "delaware-pollita.webp",
+    "alt": "Pollita Delaware joven en primer plano, con otra ave desenfocada detrás",
+    "credito": {
+     "autor": "Josh Larios",
+     "licencia": "CC BY-SA 2.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Delaware_pullet_in_foreground.jpg",
+     "nota": "File:Delaware pullet in foreground.jpg. Se publica a 934×1246 px, sin ampliar ni recortar"
+    }
+   }
+  ]
  },
  "eivissenca": {
   "nombre": "Eivissenca",
@@ -202,7 +239,31 @@
   "h1": "Euskal Oiloa: la gallina vasca, en rojo, blanco y negro",
   "titulo": "Euskal Oiloa: la gallina autóctona vasca | Granja Rentable",
   "headline": "Euskal Oiloa: la gallina vasca, en rojo, blanco y negro",
-  "foto": "euskal-oiloa-grupo.webp"
+  "foto": "euskal-oiloa-grupo.webp",
+  "galeria": [
+   {
+    "archivo": "euskal-oiloa-gallina.webp",
+    "alt": "Gallina Euskal Oiloa de la variedad gorria, de cuerpo completo en la hierba",
+    "credito": {
+     "autor": "Jose Maria Plazaola",
+     "licencia": "CC BY-SA 3.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Euskal_oiloa_GORRIA_barietateko_OILOA.jpg",
+     "nota": "File:Euskal oiloa GORRIA barietateko OILOA.jpg. Redimensionada de 3072×2304 px a 1920×1440 px. No se ha recortado"
+    }
+   },
+   {
+    "archivo": "euskal-oiloa-gallo.webp",
+    "alt": "Gallo Euskal Oiloa de la variedad zilarra, de cuerpo completo en la hierba",
+    "credito": {
+     "autor": "Jose Maria Plazaola",
+     "licencia": "CC BY-SA 3.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Euskal_oiloa_ZILARRA_barietateko_OILARRA.jpg",
+     "nota": "File:Euskal oiloa ZILARRA barietateko OILARRA.jpg. Redimensionada de 3072×2304 px a 1920×1440 px. No se ha recortado"
+    }
+   }
+  ]
  },
  "faverolles": {
   "nombre": "Faverolles",
@@ -227,7 +288,20 @@
   "h1": "Galiña de Mos: la rubia gallega de Fontefiz",
   "titulo": "Galiña de Mos: la rubia gallega de Fontefiz | Granja Rentable",
   "headline": "Galiña de Mos: la rubia gallega de Fontefiz",
-  "foto": "mos-gallo.webp"
+  "foto": "mos-gallo.webp",
+  "galeria": [
+   {
+    "archivo": "mos-gallina.webp",
+    "alt": "Gallina de Mos de plumaje pardo rojizo, de cuerpo completo en la hierba",
+    "credito": {
+     "autor": "Lala Lugo",
+     "licencia": "CC BY-SA 3.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Gali%C3%B1a_de_Mos.JPG",
+     "nota": "File:Galiña de Mos.JPG. Se conserva a 438×426 px, sin ampliar ni recortar"
+    }
+   }
+  ]
  },
  "gallina-del-sobrarbe": {
   "nombre": "Gallina del Sobrarbe",
@@ -368,7 +442,20 @@
   "titulo": "Gallina Penedesenca: huevos morenos y cresta en clavel | Granja Rentable",
   "headline": "Penedesenca: la negra catalana de la Fira del Gall",
   "foto": "penedesenca-gallina.webp",
-  "huevo_marron_oscuro": true
+  "huevo_marron_oscuro": true,
+  "galeria": [
+   {
+    "archivo": "penedesenca-grupo.webp",
+    "alt": "Grupo de Penedesencas negras bajo un olivo",
+    "credito": {
+     "autor": "Maria Antònia Udina Castell",
+     "licencia": "CC BY-SA 3.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Galls_del_Pened%C3%A8s.jpg",
+     "nota": "File:Galls del Penedès.jpg. Se conserva a 1144×858 px, sin ampliar ni recortar"
+    }
+   }
+  ]
  },
  "pita-pinta-asturiana": {
   "nombre": "Pita Pinta Asturiana",
@@ -468,7 +555,20 @@
   "h1": "Utrerana: la andaluza negra y perdiz",
   "titulo": "Utrerana: la ponedora tradicional andaluza | Granja Rentable",
   "headline": "Utrerana: la andaluza negra y perdiz",
-  "foto": "utrerana-gallina.webp"
+  "foto": "utrerana-gallina.webp",
+  "galeria": [
+   {
+    "archivo": "utrerana-gallo.webp",
+    "alt": "Gallo Utrerana negro visto desde arriba, picoteando en suelo de barro",
+    "credito": {
+     "autor": "El Pantera",
+     "licencia": "CC BY-SA 3.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Gallina_de_Utrera_(cropped).jpg",
+     "nota": "File:Gallina de Utrera (cropped).jpg. Se conserva a 832×1096 px, sin ampliar. El ángulo es cenital"
+    }
+   }
+  ]
  },
  "welsummer": {
   "nombre": "Welsummer",
