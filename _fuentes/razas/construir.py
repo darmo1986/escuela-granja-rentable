@@ -284,9 +284,11 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     else:
         segundo = banner_foto("banner-premium-1200x300.webp", ALT_PREMIUM, "../premium.html")
     relacionadas = ""
+    if seccion(cuerpo, ["Color del huevo"]):
+        relacionadas = '<p><a href="huevos-por-color.html">Esta raza en la guía Huevos por color</a>.</p>\n'
     if parecidas:
         items = "".join(f'<li><a href="{esc(otro)}.html">{esc(nombre)}</a></li>' for otro, nombre in parecidas)
-        relacionadas = f'<h2>Razas parecidas</h2>\n<p>Comparten aptitud o color de huevo con esta ficha. El dato sale de sus propias fichas.</p>\n<ul>\n{items}\n</ul>'
+        relacionadas += f'<h2>Razas parecidas</h2>\n<p>Comparten aptitud o color de huevo con esta ficha. El dato sale de sus propias fichas.</p>\n<ul>\n{items}\n</ul>'
     botones = '<a class="btn sec" href="../criaderos.html">Dónde conseguirla</a> <a class="btn sec" href="../razas.html">Ver todas las razas</a>'
     if medio.get("test"):
         botones += ' <a class="btn sec" href="../test-razas.html">Hacer el test</a>'
@@ -559,6 +561,181 @@ def parecidas_de(fichas, medios):
     return salida
 
 
+def frase_color(texto):
+    t = re.sub(r"\[\d+\]", "", texto)
+    t = " ".join(t.split())
+    partes = re.findall(r".+?[.!?](?:\s|$)", t)
+    if not partes:
+        return t[:200]
+    elegido = partes[0]
+    if len(partes) > 1 and len(elegido) + len(partes[1]) <= 220:
+        elegido += partes[1]
+    return elegido.strip()
+
+
+def grupos_de_color(texto):
+    """Clasifica solo con las palabras de la sección «Color del huevo»."""
+    t = texto.lower()
+    grupos = []
+    if re.search(r"azul|verde|\boliva\b", t):
+        grupos.append("azul")
+    if re.search(r"marr[oó]n (?:muy )?oscuro|chocolate|rojizo oscuro", t):
+        grupos.append("oscuro")
+    sin_oscuro = re.sub(r"marr[oó]n (?:muy )?oscuro|marr[oó]n rojizo oscuro", "", t)
+    if re.search(r"marr[oó]n|moreno", sin_oscuro):
+        grupos.append("marron")
+    if re.search(r"crema|ocre|cremos", t):
+        grupos.append("crema")
+    sin_cremoso = re.sub(r"blanc[oa]s? cremos", "", t)
+    if re.search(r"\bblanc[oa]s?\b", sin_cremoso):
+        grupos.append("blanco")
+    return grupos
+
+
+GRUPOS_COLOR = (
+    ("azul", "Azul o verde", "La ficha habla de cáscara azul, verde u oliva."),
+    ("oscuro", "Marrón oscuro", "La ficha habla de marrón oscuro, chocolate o rojizo oscuro."),
+    ("marron", "Marrón", "La ficha habla de marrón, marrón claro o moreno."),
+    ("crema", "Crema", "La ficha habla de crema, ocre, rosado o blanco cremoso."),
+    ("blanco", "Blanco", "La ficha habla de cáscara blanca."),
+)
+
+
+def bloque_latam(fichas, medios):
+    """Solo razas cuyo texto ya publicado habla de Latinoamérica, y países que ya tienen sección."""
+    cuerpos = {slug: cuerpo for slug, _, cuerpo in fichas}
+    entradas = (
+        ("araucana", ("Chile.",), "La ficha sitúa el origen en Chile.", ("criaderos.html#chile", "Criaderos publicados en Chile")),
+        ("cubalaya", ("autóctona de Cuba",), "La ficha la describe como la gallina autóctona de Cuba.", None),
+        ("prat", ("América Latina", "América Central y del Sur"), "La ficha dice que se extendió por América Central, América del Sur y América Latina.", ("criaderos.html", "Directorio de criaderos por país")),
+        ("cuello-desnudo", ("América Latina", "México"), "La ficha habla de gallinas criollas de cuello desnudo en México y de su interés en América Latina.", ("criaderos.html#pais-0", "Criaderos publicados en México")),
+    )
+    items = []
+    for slug, exigencias, frase, enlace in entradas:
+        cuerpo = cuerpos[slug]
+        for exigencia in exigencias:
+            if exigencia not in cuerpo:
+                raise SystemExit(f"latam: {slug} ya no contiene «{exigencia}»")
+        nombre = medios[slug]["nombre"]
+        extra = (
+            f' <a href="{enlace[0]}">{esc(enlace[1])}</a>.'
+            if enlace else
+            " El directorio de criaderos no tiene una sección de Cuba."
+        )
+        items.append(f'<li><a href="razas/{slug}.html">{esc(nombre)}</a>. {esc(frase)}{extra}</li>')
+    return (
+        '<section id="latinoamerica">\n'
+        '<h2>Razas de interés en Latinoamérica</h2>\n'
+        '<p>Solo entran razas que ya tienen ficha y cuyo texto habla de Latinoamérica. '
+        'Los enlaces de país llevan al directorio ya publicado. No se añaden criaderos ni datos.</p>\n'
+        '<ul>\n' + "\n".join(items) + "\n</ul>\n</section>\n"
+    )
+
+
+def pagina_colores(fichas, medios, dims, piezas):
+    head_fijo, cabecera, pie = piezas
+    url = f"{SITIO}/razas/huevos-por-color.html"
+    titulo = "Huevos por color: razas de gallina | Granja Rentable"
+    desc = "Razas según el color de huevo de su ficha: azul o verde, marrón oscuro, marrón, crema y blanco. El tono varía."
+    clasificadas = {clave: [] for clave, _, _ in GRUPOS_COLOR}
+    orden = []
+    for slug, _, cuerpo in fichas:
+        color = seccion(cuerpo, ["Color del huevo"])
+        if not color:
+            raise SystemExit(f"{slug}: sin sección Color del huevo")
+        grupos = grupos_de_color(color)
+        if not grupos:
+            raise SystemExit(f"{slug}: el color del huevo no entra en ningún grupo: {color[:80]}")
+        frase = frase_color(color)
+        for grupo in grupos:
+            clasificadas[grupo].append((slug, frase))
+        orden.append((medios[slug]["nombre"].lower(), slug, medios[slug]["nombre"]))
+    secciones = []
+    fotos_usadas = set()
+    for clave, nombre, nota in GRUPOS_COLOR:
+        filas = sorted(clasificadas[clave], key=lambda x: medios[x[0]]["nombre"].lower())
+        items = "\n".join(
+            f'<li><a href="{esc(slug)}.html">{esc(medios[slug]["nombre"])}</a>. {esc(frase)}</li>'
+            for slug, frase in filas
+        )
+        foto = ""
+        for slug, _ in filas:
+            if slug in fotos_usadas:
+                continue
+            fotos_usadas.add(slug)
+            w, h = dims[slug]
+            medio = medios[slug]
+            foto = (
+                f'<figure>\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
+                f'alt="{esc(medio["alt"])}" loading="lazy" decoding="async">\n'
+                f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>\n'
+            )
+            break
+        extra = ""
+        if clave == "azul":
+            extra = '<p>Más contexto en el artículo <a href="../blog/huevos-azules-verdes-razas.html">Gallinas que ponen huevos azules y verdes</a>.</p>\n'
+        secciones.append(
+            f'<section id="color-{clave}">\n<h2>{esc(nombre)}</h2>\n<p>{esc(nota)}</p>\n{extra}{foto}<ul>\n{items}\n</ul>\n</section>'
+        )
+    elementos = [
+        {"@type": "ListItem", "position": i, "name": nombre, "url": f"{SITIO}/razas/{slug}.html"}
+        for i, (_, slug, nombre) in enumerate(sorted(orden), start=1)
+    ]
+    ld = {
+        "@context": "https://schema.org", "@type": "ItemList",
+        "name": "Razas según el color del huevo que dice su ficha",
+        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "numberOfItems": len(elementos),
+        "itemListElement": elementos,
+    }
+    migas = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
+        {"@type": "ListItem", "position": 2, "name": "Razas de gallinas", "item": SITIO + "/razas.html"},
+        {"@type": "ListItem", "position": 3, "name": "Huevos por color", "item": url},
+    ]}
+    cuerpo = "\n".join(secciones)
+    return f"""<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(titulo)}</title>
+<meta name="description" content="{esc(desc)}">
+<link rel="canonical" href="{url}">
+<meta name="robots" content="index,follow">
+<meta property="og:url" content="{url}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{esc(titulo)}">
+<meta property="og:description" content="{esc(desc)}">
+<meta property="og:image" content="{SITIO}/img/og-default.jpg">
+<meta property="og:locale" content="es_419">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(titulo)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{SITIO}/img/og-default.jpg">
+{head_fijo}<script type="application/ld+json">
+{json.dumps(ld, ensure_ascii=False)}
+</script>
+<script type="application/ld+json">
+{json.dumps(migas, ensure_ascii=False)}
+</script>
+<link rel="stylesheet" href="../css/ofertas.css?v=20261112">
+</head>
+{cabecera}<main id="contenido" class="huevo-color">
+<nav class="enf-migas" aria-label="Ruta"><ol>
+<li><a href="../index.html">Inicio</a></li>
+<li><a href="../razas.html">Razas</a></li>
+<li aria-current="page">Huevos por color</li>
+</ol></nav>
+<h1>Huevos por color</h1>
+<p>Cada raza aparece con el color que dice su propia ficha. Una misma raza puede salir en más de un apartado cuando la ficha describe una gama.</p>
+<p class="fine">El tono varía según la línea, la edad y la época de puesta. El color de la ficha es una tendencia, no el color de cada huevo.</p>
+<p class="gr-cta-guia">Para cuidar la puesta, la guía es <a href="../ebooks/#alimenta-ponedoras">Alimenta bien a tus ponedoras</a>, a 3,00 USD en la página de ebooks.</p>
+{cuerpo}
+</main>
+{pie}"""
+
+
 def bloque_hub(fichas, medios, dims):
     tarjetas = []
     recuentos = {valor: 0 for valor, _ in FILTRO_RAZAS}
@@ -582,6 +759,8 @@ def bloque_hub(fichas, medios, dims):
             f'<h2>Razas de gallinas: {len(fichas)} fichas</h2>\n'
             '<p>Origen, aptitud, peso, puesta, color del huevo, carácter y clima de cada raza, con sus fuentes. '
             'Las características son tendencias de raza, no garantías para cada ave. Una misma raza puede aparecer en varios filtros si tiene más de un uso.</p>\n'
+            '<p><a href="razas/huevos-por-color.html">Guía de huevos por color</a>: azul o verde, marrón oscuro, marrón, crema y blanco, según lo que dice cada ficha.</p>\n'
+            + bloque_latam(fichas, medios)
             + '<p class="gr-banner-foto"><a href="razas.html"><img src="img/banners/razas/banner-raza-1200x300.webp" alt="' + esc(ALT_RAZA) + '" width="1200" height="300" loading="lazy" decoding="async"></a></p>\n'
             + buscador_y_indice([(f"razas/{slug}.html", medios[slug]["nombre"]) for slug, _, _ in sorted(fichas, key=lambda f: medios[f[0]]["nombre"].lower())], "doble propósito", "Ir directamente a una raza", recuentos)
             + comparador_html(fichas, medios)
@@ -622,6 +801,8 @@ def main():
         perfiles.append(perfil_test(slug, medios[slug], cuerpo, etiquetas))
         (RAIZ / "razas" / f"{slug}.html").write_text(
             pagina(slug, datos, cuerpo, medios[slug], dims[slug], piezas, etiquetas, relacionadas[slug]), encoding="utf-8")
+    (RAIZ / "razas" / "huevos-por-color.html").write_text(
+        pagina_colores(fichas, medios, dims, piezas), encoding="utf-8")
     (RAIZ / "js" / "test-razas-datos.js").write_text(
         "window.GR_TEST_RAZAS = " + json.dumps(perfiles, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
     hub = RAIZ / "razas.html"
@@ -644,6 +825,7 @@ def main():
     s = sm.read_text(encoding="utf-8")
     s = re.sub(r"\s*<url><loc>https://granjarentable.com/razas/[^<]*</loc>.*?</url>", "", s)
     nuevas = "\n".join(f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{datos.get('fecha') or FECHA_DEFECTO}</lastmod></url>" for slug, datos, _ in fichas)
+    nuevas = f"<url><loc>{SITIO}/razas/huevos-por-color.html</loc><lastmod>{FECHA_HUB}</lastmod></url>\n" + nuevas
     s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc><lastmod>)[^<]*(</lastmod></url>)",
                rf"\g<1>{FECHA_HUB}\g<2>", s, count=1)
     s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc>.*?</url>)", lambda m: m.group(1) + "\n" + nuevas, s, count=1)

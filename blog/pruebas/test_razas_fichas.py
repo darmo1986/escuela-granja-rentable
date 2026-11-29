@@ -60,6 +60,8 @@ class RazasFichas(unittest.TestCase):
 
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
+            if ruta.name == "huevos-por-color.html":
+                continue
             html = ruta.read_text(encoding="utf-8")
             self.assertLessEqual(html.count("gr-banner-foto"), 2, ruta.name)
             self.assertIn("banner-ebooks-1200x300.webp", html)
@@ -151,6 +153,8 @@ class RazasFichas(unittest.TestCase):
     def test_las_fuentes_son_enlaces_limpios(self):
         rotas = []
         for ruta in (ROOT / "razas").glob("*.html"):
+            if ruta.name == "huevos-por-color.html":
+                continue
             html = ruta.read_text(encoding="utf-8")
             if "](<a href=" in html or "[texto](" in html:
                 rotas.append(ruta.name)
@@ -174,6 +178,38 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("<h2>Cómo es la gallina de Hamburgo</h2>", (ROOT / "razas/hamburgo.html").read_text(encoding="utf-8"))
         self.assertIn("<h2>Cómo es la gallina New Hampshire</h2>", (ROOT / "razas/new-hampshire.html").read_text(encoding="utf-8"))
         self.assertIn("<h2>Cómo es la gallina islandesa</h2>", (ROOT / "razas/islandesa.html").read_text(encoding="utf-8"))
+
+    def test_latam_y_huevos_por_color_solo_usan_lo_publicado(self):
+        hub = (ROOT / "razas.html").read_text(encoding="utf-8")
+        bloque = hub.split('id="latinoamerica"', 1)[1].split("</section>", 1)[0]
+        self.assertIn('href="razas/araucana.html"', bloque)
+        self.assertIn('href="razas/cubalaya.html"', bloque)
+        self.assertIn('href="criaderos.html#chile"', bloque)
+        self.assertIn('href="criaderos.html#pais-0"', bloque)
+        self.assertIn('href="criaderos.html"', bloque)
+        self.assertIn("no tiene una sección de Cuba", bloque)
+        self.assertNotIn("criadero de Araucana", bloque)
+        self.assertIn('href="razas/huevos-por-color.html"', hub)
+        guia = (ROOT / "razas/huevos-por-color.html").read_text(encoding="utf-8")
+        self.assertIn("<title>Huevos por color: razas de gallina | Granja Rentable</title>", guia)
+        self.assertIn('meta name="description"', guia)
+        self.assertIn('"@type": "ItemList"', guia)
+        self.assertIn("El tono varía", guia)
+        self.assertIn("../ebooks/#alimenta-ponedoras", guia)
+        self.assertIn("../blog/huevos-azules-verdes-razas.html", guia)
+        self.assertEqual(guia.count("<h2>"), 5)
+        self.assertIn(">Ameraucana</a>", guia)
+        self.assertIn(">Marans</a>", guia)
+        self.assertNotIn("inteligencia artificial", guia.lower())
+        for src in re.findall(r'src="(?:\.\./)?(img/[^"]+)"', guia):
+            self.assertTrue((ROOT / src).is_file(), src)
+        self.assertIn("Wikimedia Commons", guia)
+        self.assertIn("<figcaption>", guia)
+        self.assertIn("huevos-por-color.html", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
+        for ruta in (ROOT / "razas").glob("*.html"):
+            if ruta.name == "huevos-por-color.html":
+                continue
+            self.assertIn('href="huevos-por-color.html"', ruta.read_text(encoding="utf-8"), ruta.name)
 
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
