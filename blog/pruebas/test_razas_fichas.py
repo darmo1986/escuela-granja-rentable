@@ -99,6 +99,21 @@ class RazasFichas(unittest.TestCase):
             self.assertIn(f'content="https://granjarentable.com/img/razas/{slug}.webp"', html)
             self.assertTrue((ROOT / "img/razas" / f"{slug}.webp").is_file())
 
+    def test_el_catalogo_no_deja_el_credito_viejo_de_araucana(self):
+        hub = (ROOT / "razas.html").read_text(encoding="utf-8")
+        self.assertNotIn("LeGrkery", hub)
+        self.assertNotIn("Kopstudie_araucana_toeven", hub)
+        self.assertNotIn('width="1285" height="964"', hub)
+        usos = list(re.finditer(
+            r'<img src="img/razas/araucana\.webp" width="(\d+)" height="(\d+)"',
+            hub,
+        ))
+        self.assertGreaterEqual(len(usos), 2)
+        for uso in usos:
+            self.assertEqual((uso.group(1), uso.group(2)), ("1600", "1507"))
+        self.assertGreaterEqual(hub.count("Uikitireza"), 2)
+        self.assertGreaterEqual(hub.count("File:Poule araucana blanc.jpg"), 2)
+
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
         self.assertIn("flex-wrap:nowrap", css)
