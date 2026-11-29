@@ -196,9 +196,9 @@ OVERRIDES = {
         "vet": True,
     },
     "B01L0068NG": {
-        "titulo": "Amprolio Durvet AmproMed 9,6 %, genérico de Corid, 1 galón",
+        "titulo": "Bimeda AmproMed P para aves, solución al 9,6 %, 1 galón",
         "explicacion": [
-            "Concentrado líquido Durvet AmproMed, con amprolio al 9,6 %, presentado como genérico de Corid.",
+            "Solución oral de amprolio al 9,6 % de Bimeda, referencia 1AMP024.",
             "El envase es de 1 galón. Es un producto zoosanitario, no un accesorio del gallinero.",
         ],
         "recomendacion": [

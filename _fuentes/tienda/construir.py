@@ -210,8 +210,11 @@ def armar(filas):
         recomendacion = sin_valoracion(texto["recomendacion"])
         fallos.extend(problemas_de_texto(
             asin, texto["titulo"], explicacion, recomendacion, vet))
-        # Conserva el enlace publicado al corregir la etapa de uso del grit Manna Pro.
-        base = "grit-para-pollitos-manna-pro-con-probioticos-5-lb" if asin == "B01N5HJ4JM" else slugify(texto["titulo"])
+        # Mantén las URL de las fichas cuyo título comercial ha cambiado.
+        base = {
+            "B01N5HJ4JM": "grit-para-pollitos-manna-pro-con-probioticos-5-lb",
+            "B01L0068NG": "amprolio-durvet-ampromed-9-6-generico-de-corid-1-galon",
+        }.get(asin, slugify(texto["titulo"]))
         slug = base
         n = 2
         while slug in slugs:
