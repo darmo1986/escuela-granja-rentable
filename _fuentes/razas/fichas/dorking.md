@@ -32,7 +32,7 @@ Suele describirse como tranquila y con buenas madres. Algunas variedades de cres
 
 Compárala con Sussex si buscas una raza inglesa de uso mixto. Los cinco dedos son un rasgo útil para reconocerla, pero no sustituyen la información de origen del criador.
 
-## Seis apartados de la raza
+## Cómo es la Dorking
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

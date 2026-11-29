@@ -57,7 +57,7 @@ En asturiano, «pitu caleya» es el gallo de corral, y la expresión se usa tamb
 - Pareja de Pita Pinta Asturiana: gallina delante y gallo detrás, moteados de negro y blanco. Foto: Hector, CC BY-SA 4.0 (23-10-2014). Foto provisional por su resolución (800 × 534): se usa sin ampliar; hay una verja verde al fondo.
 - Foto de gallina pendiente: la foto de gallina que circulaba como Pita Pinta no se usa en esta ficha: su descripción original la identifica como gallina andaluza pinta. Se pedirá una foto verificada a la Asociación de Criadores de Pita Pinta Asturiana (ACPPA).
 
-## Seis apartados de la raza
+## Cómo es la Pita Pinta Asturiana
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

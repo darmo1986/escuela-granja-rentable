@@ -53,7 +53,7 @@ No es para quien quiere muchos huevos. [3][4]
 Dale un gallinero y un corral techados, para que no se moje. [4]
 Si la quieres para incubar, aprovéchalo: cuando se pone clueca, casi nada la saca del nido hasta que nacen los pollitos. [3]
 
-## Seis apartados de la raza
+## Cómo es la Sedosa (Silkie)
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

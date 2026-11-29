@@ -32,7 +32,7 @@ Es activa, explora el terreno y puede volar. Dale un recinto seguro y espacio pa
 
 No hay un plumaje único que demuestre el origen. Antes de comprar huevos fértiles o reproductores, pide información del linaje y de cómo se ha mantenido el lote.
 
-## Seis apartados de la raza
+## Cómo es la Gallina islandesa
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

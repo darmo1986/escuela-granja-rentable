@@ -52,7 +52,7 @@ Para quien quiere huevos grandes y de color oscuro, y una gallina vistosa que pu
 
 No esperes que el huevo sea siempre igual de oscuro: se aclara en las épocas de más puesta. [4]
 
-## Seis apartados de la raza
+## Cómo es la Welsummer
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

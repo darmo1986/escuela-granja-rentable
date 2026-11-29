@@ -51,7 +51,7 @@ Para quien quiere huevo marrón oscuro y una gallina tranquila de doble propósi
 
 Hoy la raza se cría sobre todo como ave ornamental [1]. Si la quieres por el huevo, pregunta al criador por la puesta y el color de la cáscara de sus gallinas antes de comprar.
 
-## Seis apartados de la raza
+## Cómo es la Barnevelder
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

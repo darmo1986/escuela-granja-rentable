@@ -51,7 +51,7 @@ Para quien busca una raza ornamental rara y está dispuesto a pagar por ella. No
 
 Compra solo a criadores que garanticen la fibromelanosis completa, con la lengua negra incluida: hay aves mestizas con manchas claras que se venden como cemani. Y no pagues extra por «huevos negros»: no existen. [1][2]
 
-## Seis apartados de la raza
+## Cómo es la Ayam Cemani
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

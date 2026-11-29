@@ -32,7 +32,7 @@ Es activa y aprovecha un parque exterior seguro. Si la eliges por su carácter e
 
 Si quieres huevos blancos, compárala con la Leghorn. Si lo que te atrae es el dibujo del plumaje, fíjate en que los puntos blancos pueden hacerse más visibles con la edad.
 
-## Seis apartados de la raza
+## Cómo es la Ancona
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

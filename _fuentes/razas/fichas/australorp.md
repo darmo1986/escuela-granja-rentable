@@ -52,7 +52,7 @@ Para quien quiere mucha puesta con una gallina tranquila. Va bien con niños. [1
 
 Déjala buscar comida aunque viva en un corral: si solo está encerrada, tiende a engordar. [1] En verano, pon sombra en el corral. [1]
 
-## Seis apartados de la raza
+## Cómo es la Australorp
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

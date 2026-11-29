@@ -148,6 +148,21 @@ class RazasFichas(unittest.TestCase):
                 self.assertIn(f"<h3>{titulo}</h3>", html, slug)
             self.assertIn("no atribuye a la raza una enfermedad concreta", html)
 
+    def test_las_fuentes_son_enlaces_limpios(self):
+        rotas = []
+        for ruta in (ROOT / "razas").glob("*.html"):
+            html = ruta.read_text(encoding="utf-8")
+            if "](<a href=" in html or "[texto](" in html:
+                rotas.append(ruta.name)
+            self.assertNotIn("<h2>Seis apartados de la raza</h2>", html)
+            self.assertIn("<h2>Cómo es la ", html)
+        self.assertEqual(rotas, [])
+        utrerana = (ROOT / "razas/utrerana.html").read_text(encoding="utf-8")
+        self.assertIn(
+            '<a href="https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/utrerana/datos_morfologicos" rel="nofollow noopener">Utrerana — datos morfológicos (MAPA)</a>',
+            utrerana,
+        )
+
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
         self.assertIn("flex-wrap:nowrap", css)

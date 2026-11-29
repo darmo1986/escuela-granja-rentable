@@ -51,7 +51,7 @@ Para quien quiere conservar una raza murciana en peligro y criar en clima cálid
 
 Es una raza con muy pocos ejemplares: compra solo a criadores de la asociación (AGAMUR) y pregunta por el Libro Genealógico. [2][3]
 
-## Seis apartados de la raza
+## Cómo es la Murciana
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

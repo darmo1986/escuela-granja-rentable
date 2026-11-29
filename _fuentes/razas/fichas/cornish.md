@@ -55,7 +55,7 @@ La Cornish es la madre del pollo broiler que se come en todo el mundo: sin ella 
 - Foto de gallo pendiente: no se usa como foto representativa la foto del gallo que circula como Cornish, porque pertenece a la variedad enana (Indische Zwerg-Kämpfer, exposición de Frankenthal 2014) y no representa a la Cornish estándar.
 - Foto de pareja moderna pendiente. Existe además una diapositiva histórica coloreada a mano (Canadá, c. 1920), solo como documento histórico, no como foto moderna.
 
-## Seis apartados de la raza
+## Cómo es la Cornish
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

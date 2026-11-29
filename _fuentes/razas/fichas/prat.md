@@ -55,7 +55,7 @@ Para quien quiere carne de calidad tradicional, sobre todo capones, y para criad
 
 Críala con salida al exterior. El MAPA la describe en cría al aire libre, y la IGP exige suelo con salida y como máximo 8 aves por m² de interior. Para el pollo de IGP, la edad mínima de sacrificio es de 90 días, y para el capón, de 182 días. [1][2]
 
-## Seis apartados de la raza
+## Cómo es la Gallina del Prat
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

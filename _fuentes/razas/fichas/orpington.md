@@ -52,7 +52,7 @@ Para familias, principiantes y patios con gallinas tranquilas. También para qui
 
 No la juntes con razas dominantes: por su carácter manso, pueden acosarla. [2]
 
-## Seis apartados de la raza
+## Cómo es la Orpington
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

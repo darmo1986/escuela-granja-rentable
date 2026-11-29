@@ -52,7 +52,7 @@ Para quien quiere huevo grande de color oscuro, para vender o por gusto, y acept
 
 Si buscas huevo oscuro, compra a criadores que seleccionen por color. El color de la cáscara es lo que más valor tiene en esta raza. [3][4]
 
-## Seis apartados de la raza
+## Cómo es la Marans
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

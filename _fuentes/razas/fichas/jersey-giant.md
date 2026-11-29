@@ -51,7 +51,7 @@ Para quien quiere carne y huevos con aves muy grandes y tiene espacio y pienso p
 
 Ten paciencia: tarda de 8 a 9 meses en llegar a tamaño de aprovechamiento y come mucho para lo que crece; no es una raza para engordar rápido. [1]
 
-## Seis apartados de la raza
+## Cómo es la Jersey Giant
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

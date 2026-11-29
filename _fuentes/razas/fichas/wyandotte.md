@@ -51,7 +51,7 @@ Para pequeños gallineros familiares en zonas frías o duras, y para aficionados
 
 Si vas a criar, no uses como reproductores los hijos que salgan con cresta sencilla. Es frecuente que aparezcan y no son del tipo de la raza. [2]
 
-## Seis apartados de la raza
+## Cómo es la Wyandotte
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

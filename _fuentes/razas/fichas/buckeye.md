@@ -32,7 +32,7 @@ La cresta pequeña y baja es una característica útil en inviernos fríos. Es u
 
 Si estás comparando Buckeye y Rhode Island Red, no te quedes con el color rojizo. Busca el patrón de plumaje, la forma de la cresta y una procedencia documentada.
 
-## Seis apartados de la raza
+## Cómo es la Buckeye
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

@@ -32,7 +32,7 @@ Revisa que el copete no limite la visión ni quede húmedo durante periodos frí
 
 Frente a la Polaca, la Houdan también tiene copete, pero destaca por la barba y los cinco dedos. No confíes solo en una foto frontal para distinguirlas.
 
-## Seis apartados de la raza
+## Cómo es la Houdan
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

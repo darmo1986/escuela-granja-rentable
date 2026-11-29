@@ -7,12 +7,15 @@ const changed=["cornish","cubalaya","delaware","euskal-oiloa","galina-de-mos","p
 assert.equal(Object.keys(entries).length,47);
 for(const key of Object.keys(entries)){if(changed.includes(key)){assert(entries[key][3]);assert(entries[key][4]);}}
 function setup(hash){
-  const handlers={},pages={},jobs=[],form={addEventListener:(e,f)=>handlers[e]=f};
-  function el(){return {children:[],listeners:{},addEventListener(e,f){this.listeners[e]=f},append(...items){this.children.push(...items)},replaceChildren(...items){this.children=items}};}
+  const handlers={},pages={},jobs=[];
+  function el(){return {children:[],listeners:{},style:{removeProperty(prop){delete this[prop];}},hidden:false,focus(){},addEventListener(e,f){this.listeners[e]=f},append(...items){this.children.push(...items)},replaceChildren(...items){this.children=items},after(node){this.next=node}};}
+  const submit=el();
+  const form={addEventListener:(e,f)=>handlers[e]=f,querySelector:(sel)=>sel==='button[type=submit]'?submit:null};
   const selects=[el(),el()],result=el(),status=el();
+  const location={href:'https://granjarentable.com/razas.html',hash};
   const panel={id:'comparar-razas',open:false,hidden:true,scrolls:0,scrollIntoView(){this.scrolls++},querySelector:s=>({'form':form,'#comparar-primera':selects[0],'#comparar-segunda':selects[1],'[data-comparar-resultados]':result,'[data-comparar-estado]':status,'[data-comparar-datos]':{textContent:JSON.stringify(entries)}})[s]};
-  const window={location:{hash},addEventListener:(e,f)=>pages[e]=f,requestAnimationFrame:f=>jobs.push(f)};
-  vm.runInNewContext(script,{window,document:{querySelector:()=>panel,createElement:el}});
+  const window={location,history:{state:null,replaceState(_state,_title,url){location.href=String(url);}},addEventListener:(e,f)=>pages[e]=f,requestAnimationFrame:f=>jobs.push(f),prompt(){return '';}};
+  vm.runInNewContext(script,{URL,window,navigator:{clipboard:{writeText:async()=>{}}},document:{querySelector:()=>panel,createElement:el}});
   return {panel,window,handlers,pages,selects,result,flush:()=>jobs.splice(0).forEach(f=>f())};
 }
 const v=setup('#comparar-razas');assert.equal(v.panel.hidden,false);assert.equal(v.panel.open,true);v.flush();assert.equal(v.panel.scrolls,1);

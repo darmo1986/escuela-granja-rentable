@@ -51,7 +51,7 @@ Para pequeñas granjas y para principiantes. También es buena para familias con
 
 Controla la comida: engorda con facilidad y, si se pasa de peso, pone menos. [1] Si la juntas con razas más dominantes, vigila que no la acosen. [1]
 
-## Seis apartados de la raza
+## Cómo es la Sussex
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

@@ -51,7 +51,7 @@ Para principiantes y familias con niños, y para quien quiere huevo y carne en u
 
 Tolera el encierro si tiene sitio, pero prefiere salir a buscar comida. Si vas a criar, no elijas reproductores pequeños o estrechos: es un defecto común en la raza. [1][2]
 
-## Seis apartados de la raza
+## Cómo es la Plymouth Rock
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

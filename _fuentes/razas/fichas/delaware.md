@@ -57,7 +57,7 @@ La Delaware es una raza de doble aptitud, útil tanto para carne como para huevo
 - Foto secundaria: pollita Delaware joven en primer plano, con una Buff Orpington desenfocada detrás (Josh Larios, CC BY-SA 2.0, 2008).
 - Pendientes: foto de gallo Delaware adulto y foto de grupo. No hay ninguna con licencia de uso comercial en Wikimedia Commons ni en Flickr.
 
-## Seis apartados de la raza
+## Cómo es la Delaware
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

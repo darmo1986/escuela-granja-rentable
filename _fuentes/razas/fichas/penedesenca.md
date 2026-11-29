@@ -55,7 +55,7 @@ El huevo de Penedesenca es tan oscuro que en las catas a ciegas se distingue por
 - Grupo de Penedesencas negras bajo un olivo. Foto: Maria Antònia Udina Castell, CC BY-SA 3.0. Imagen de 1144 × 858: se usa sin ampliar.
 - Gallo Penedesenca negro en la Fira del Gall. Foto: Angela Llop, CC BY 3.0. Advertencia: el gallo va sujeto boca abajo por una persona en la feria; no es una pose libre ni un fondo natural.
 
-## Seis apartados de la raza
+## Cómo es la Penedesenca
 
 > Las características son tendencias de raza, no garantías para cada ave.
 
