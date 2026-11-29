@@ -188,7 +188,8 @@ class RazasFichas(unittest.TestCase):
         self.assertNotIn('href="razas/prat.html"', bloque)
         self.assertNotIn('Gallina del Prat', bloque)
         self.assertIn('href="criaderos.html#chile"', bloque)
-        self.assertIn('href="criaderos.html#pais-0"', bloque)
+        self.assertIn('href="criaderos.html#mexico"', bloque)
+        self.assertNotIn("pais-0", bloque)
         self.assertIn("no tiene una sección de Cuba", bloque)
         self.assertNotIn("criadero de Araucana", bloque)
         self.assertIn('href="razas/huevos-por-color.html"', hub)
@@ -202,6 +203,24 @@ class RazasFichas(unittest.TestCase):
         self.assertEqual(guia.count("<h2>"), 5)
         self.assertIn(">Ameraucana</a>", guia)
         self.assertIn(">Marans</a>", guia)
+        oscuro = guia.split('id="color-oscuro"', 1)[1].split("</section>", 1)[0]
+        marron = guia.split('id="color-marron"', 1)[1].split("</section>", 1)[0]
+        crema = guia.split('id="color-crema"', 1)[1].split("</section>", 1)[0]
+        self.assertIn(">Orpington</a>", oscuro)
+        self.assertIn("de claro a oscuro", oscuro)
+        self.assertIn(">Jersey Giant</a>", marron)
+        self.assertIn("De marrón oscuro a crema claro", marron)
+        self.assertIn(">Chantecler</a>", crema)
+        self.assertIn("matiz rosado", crema)
+        criaderos = (ROOT / "criaderos.html").read_text(encoding="utf-8")
+        for ancla in ("mexico", "argentina", "estados-unidos", "espana"):
+            self.assertIn(f'id="{ancla}"', criaderos)
+            self.assertIn(f'href="#{ancla}"', criaderos)
+        self.assertNotIn('id="pais-0"', criaderos)
+        self.assertNotIn('href="#pais-0"', criaderos)
+        css = (ROOT / "css/estilo.css").read_text(encoding="utf-8")
+        self.assertIn(".razas-tabla-wrap{display:block;overflow-x:auto", css)
+        self.assertIn("contain:inline-size", css)
         self.assertNotIn("inteligencia artificial", guia.lower())
         for src in re.findall(r'src="(?:\.\./)?(img/[^"]+)"', guia):
             self.assertTrue((ROOT / src).is_file(), src)

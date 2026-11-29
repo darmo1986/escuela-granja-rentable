@@ -184,10 +184,10 @@ foo.focus = () => { foo.focused = true; };
 directoryNodes.get('selector-pais').add = () => {};
 const cardsForTest = ['Codornices de crianza', 'Pollitas rústicas'];
 const cardElements = cardsForTest.map(textContent => ({ hidden: false, querySelectorAll() { return [{textContent}]; } }));
-['pais-0','pais-3'].forEach((id, i) => directoryNodes.set(id, {hidden: false, querySelectorAll() { return [cardElements[i]]; }}));
-const linksForTest = ['México','España'].map((textContent,i) => Object.assign(mockDirectoryNode(),{textContent,hash:i ? '#pais-3' : '#pais-0'}));
+['mexico','espana'].forEach((id, i) => directoryNodes.set(id, {hidden: false, querySelectorAll() { return [cardElements[i]]; }}));
+const linksForTest = ['México','España'].map((textContent,i) => Object.assign(mockDirectoryNode(),{textContent,hash:i ? '#espana' : '#mexico'}));
 const allForTest = Object.assign(mockDirectoryNode(),{hash:'#directorio'});
-let directoryUrl = new URL('https://granjarentable.com/criaderos.html?q=codorniz&ref=menu#pais-0');
+let directoryUrl = new URL('https://granjarentable.com/criaderos.html?q=codorniz&ref=menu#mexico');
 vm.runInNewContext(directoryScript, {
   URL, Option: function () {},
   document: {
@@ -206,16 +206,16 @@ assert.equal(directoryNodes.get('limpiar-busqueda').hidden, false);
 foo.value = 'pollitas'; foo.events.input();
 assert.equal(directoryUrl.searchParams.get('q'), 'pollitas');
 assert.equal(directoryUrl.searchParams.get('ref'), 'menu');
-assert.equal(directoryUrl.hash, '#pais-0');
+assert.equal(directoryUrl.hash, '#mexico');
 assert.match(directoryNodes.get('resultados').textContent, /Sin resultados en México/);
-directoryNodes.get('selector-pais').value = '#pais-3'; directoryNodes.get('selector-pais').events.change();
-assert.equal(directoryUrl.hash, '#pais-3');
+directoryNodes.get('selector-pais').value = '#espana'; directoryNodes.get('selector-pais').events.change();
+assert.equal(directoryUrl.hash, '#espana');
 assert.equal(directoryNodes.get('resultados').textContent, '1 ficha en España');
 directoryNodes.get('limpiar-busqueda').events.click();
 assert.equal(directoryUrl.searchParams.has('q'), false);
-assert.equal(directoryUrl.hash, '#pais-3');
+assert.equal(directoryUrl.hash, '#espana');
 assert.equal(foo.focused, true);
-directoryUrl = new URL('https://granjarentable.com/criaderos.html?q=codorniz#pais-0');
+directoryUrl = new URL('https://granjarentable.com/criaderos.html?q=codorniz#mexico');
 events.popstate();
 assert.equal(foo.value, 'codorniz');
 assert.equal(directoryNodes.get('resultados').textContent, '1 ficha en México');

@@ -579,12 +579,12 @@ def grupos_de_color(texto):
     grupos = []
     if re.search(r"azul|verde|\boliva\b", t):
         grupos.append("azul")
-    if re.search(r"marr[oó]n (?:muy )?oscuro|chocolate|rojizo oscuro", t):
+    if re.search(r"marr[oó]n (?:muy )?oscuro|chocolate|rojizo oscuro|de claro a oscuro", t):
         grupos.append("oscuro")
     sin_oscuro = re.sub(r"marr[oó]n (?:muy )?oscuro|marr[oó]n rojizo oscuro", "", t)
-    if re.search(r"marr[oó]n|moreno", sin_oscuro):
+    if re.search(r"marr[oó]n|moreno", sin_oscuro) or re.search(r"de marr[oó]n oscuro a ", t):
         grupos.append("marron")
-    if re.search(r"crema|ocre|cremos", t):
+    if re.search(r"crema|ocre|cremos|rosad", t):
         grupos.append("crema")
     sin_cremoso = re.sub(r"blanc[oa]s? cremos", "", t)
     if re.search(r"\bblanc[oa]s?\b", sin_cremoso):
@@ -594,9 +594,9 @@ def grupos_de_color(texto):
 
 GRUPOS_COLOR = (
     ("azul", "Azul o verde", "La ficha habla de cáscara azul, verde u oliva."),
-    ("oscuro", "Marrón oscuro", "La ficha habla de marrón oscuro, chocolate o rojizo oscuro."),
-    ("marron", "Marrón", "La ficha habla de marrón, marrón claro o moreno."),
-    ("crema", "Crema", "La ficha habla de crema, ocre, rosado o blanco cremoso."),
+    ("oscuro", "Marrón oscuro", "La ficha habla de marrón oscuro, chocolate, rojizo oscuro o de un marrón de claro a oscuro."),
+    ("marron", "Marrón", "La ficha habla de marrón, marrón claro, moreno, o de una gama que sale del marrón oscuro hacia un tono más claro."),
+    ("crema", "Crema", "La ficha habla de crema, ocre, rosado, matiz rosado o blanco cremoso."),
     ("blanco", "Blanco", "La ficha habla de cáscara blanca."),
 )
 
@@ -607,7 +607,7 @@ def bloque_latam(fichas, medios):
     entradas = (
         ("araucana", ("Chile.",), "La ficha sitúa el origen en Chile.", ("criaderos.html#chile", "Criaderos publicados en Chile")),
         ("cubalaya", ("autóctona de Cuba",), "La ficha la describe como la gallina autóctona de Cuba.", None),
-        ("cuello-desnudo", ("América Latina", "México"), "La ficha habla de gallinas criollas de cuello desnudo en México y de su interés en América Latina.", ("criaderos.html#pais-0", "Criaderos publicados en México")),
+        ("cuello-desnudo", ("América Latina", "México"), "La ficha habla de gallinas criollas de cuello desnudo en México y de su interés en América Latina.", ("criaderos.html#mexico", "Criaderos publicados en México")),
     )
     items = []
     for slug, exigencias, frase, enlace in entradas:
