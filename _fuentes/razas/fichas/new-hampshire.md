@@ -51,7 +51,7 @@ Para producción en pastoreo y para quien quiere huevo y carne de una sola raza.
 
 Pregunta al criador qué tiene su estirpe: crecimiento, puesta o tendencia a incubar. Las tres cosas no suelen ir juntas. [1] Maneja a menudo a los pollitos para que se acostumbren a la gente, y en época de cría mantén a los niños lejos de los gallos agresivos. [1]
 
-## Cómo es la New Hampshire
+## Cómo es la gallina New Hampshire
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

@@ -55,7 +55,7 @@ La raza toma el nombre de Mos, el pueblo pontevedrés donde se conservaron los �
 - Gallina de Mos de plumaje pardo rojizo, de cuerpo completo en la hierba. Foto: Lala Lugo, CC BY-SA 3.0. Foto provisional por su baja resolución (438 × 426): se usa sin ampliar.
 - Foto de grupo pendiente: no existe ninguna foto de grupo de Galiña de Mos con licencia comercial; hay que pedirla a la Asociación de Avicultores de Raza Galiña de Mos (AVIMOS).
 
-## Cómo es la Galiña de Mos
+## Cómo es la gallina de Mos
 
 > Las características son tendencias de raza, no garantías para cada ave.
 

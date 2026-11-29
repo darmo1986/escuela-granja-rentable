@@ -32,6 +32,22 @@ ALT_PREMIUM = "Asesoramiento Premium de Granja Rentable: 29 euros, 10 consultas 
 ALT_RAZA = "Elige tu raza: compara las fichas de gallinas de Granja Rentable"
 
 
+# Títulos que «Cómo es la {nombre}» deja raros: falta el sustantivo, el nombre es plural
+# o masculino, o «Galiña» ya significa gallina.
+TITULOS_COMO = {
+    "cuello-desnudo": "Cómo es la gallina Cuello desnudo",
+    "galina-de-mos": "Cómo es la gallina de Mos",
+    "faverolles": "Cómo es la gallina Faverolles",
+    "hamburgo": "Cómo es la gallina de Hamburgo",
+    "new-hampshire": "Cómo es la gallina New Hampshire",
+    "islandesa": "Cómo es la gallina islandesa",
+}
+
+
+def titulo_como_es(slug, nombre):
+    return TITULOS_COMO.get(slug, f"Cómo es la {nombre}")
+
+
 def archivo_foto(medio, slug):
     """Archivo real de la foto. Si «foto» ya acaba en .webp, no se añade otra vez."""
     nombre = medio.get("foto") or f"{slug}.webp"
@@ -243,7 +259,8 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     texto = re.sub(r"(<h2>Aptitud</h2>\n<p>.*?</p>)", r"\1\n\n\n", texto, count=1, flags=re.S)
     # el vídeo va justo antes de «Seis apartados» (o antes de Fuentes si no existe);
     # el enlace a YouTube va justo después del vídeo (o con su propio H2 si no hay vídeo local)
-    titulo_apartados = f"<h2>Cómo es la {esc(nombre)}</h2>"
+    titulo_apartados = f"<h2>{esc(titulo_como_es(slug, nombre))}</h2>"
+    texto = re.sub(r"<h2>Cómo es la [^<]+</h2>", titulo_apartados, texto, count=1)
     texto = texto.replace("<h2>Seis apartados de la raza</h2>", titulo_apartados, 1)
     marca = titulo_apartados if titulo_apartados in texto else "<h2>Seis apartados de la raza</h2>"
     bloque_video = ""

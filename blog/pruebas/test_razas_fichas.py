@@ -162,6 +162,18 @@ class RazasFichas(unittest.TestCase):
             '<a href="https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/utrerana/datos_morfologicos" rel="nofollow noopener">Utrerana — datos morfológicos (MAPA)</a>',
             utrerana,
         )
+        penedesenca = (ROOT / "razas/penedesenca.html").read_text(encoding="utf-8")
+        self.assertIn(
+            "https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/catalogo/raza-autoctona-en-peligro-de-extincion/aviar/penedesenca/documentacion/es_programadecriadelaraadegallinespenedesenca.pdf",
+            penedesenca,
+        )
+        self.assertNotIn("tcm30-553530", penedesenca)
+        self.assertIn("<h2>Cómo es la gallina Cuello desnudo</h2>", (ROOT / "razas/cuello-desnudo.html").read_text(encoding="utf-8"))
+        self.assertIn("<h2>Cómo es la gallina de Mos</h2>", (ROOT / "razas/galina-de-mos.html").read_text(encoding="utf-8"))
+        self.assertIn("<h2>Cómo es la gallina Faverolles</h2>", (ROOT / "razas/faverolles.html").read_text(encoding="utf-8"))
+        self.assertIn("<h2>Cómo es la gallina de Hamburgo</h2>", (ROOT / "razas/hamburgo.html").read_text(encoding="utf-8"))
+        self.assertIn("<h2>Cómo es la gallina New Hampshire</h2>", (ROOT / "razas/new-hampshire.html").read_text(encoding="utf-8"))
+        self.assertIn("<h2>Cómo es la gallina islandesa</h2>", (ROOT / "razas/islandesa.html").read_text(encoding="utf-8"))
 
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
