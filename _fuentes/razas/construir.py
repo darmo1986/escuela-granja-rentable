@@ -213,6 +213,15 @@ def intro(cuerpo):
     return ""
 
 
+def sin_marcado(texto):
+    """Quita énfasis de Markdown para no publicarlo en títulos o descriptions."""
+    t = re.sub(r"\*\*([^*]+)\*\*", r"\1", texto)
+    t = re.sub(r"__([^_]+)__", r"\1", t)
+    t = re.sub(r"(?<!\w)\*([^*]+)\*(?!\w)", r"\1", t)
+    t = re.sub(r"(?<!\w)_([^_]+)_(?!\w)", r"\1", t)
+    return t
+
+
 def meta_desc(texto, maximo=155):
     if len(texto) <= maximo:
         return texto
@@ -241,9 +250,12 @@ def cta_contextual(etiquetas):
     if "puesta" in tags and "carne" not in tags and "doble" not in tags:
         href, nombre = f"../ebooks/?{utm}#alimenta-ponedoras", "Alimenta bien a tus ponedoras"
         frase = "Para la puesta, sigue con"
-    else:
+    elif "carne" in tags or "doble" in tags:
         href, nombre = f"../ebooks/?{utm}#guia-empezar", "Guía para empezar tu granja"
         frase = "Para carne o doble propósito, sigue con la"
+    else:
+        href, nombre = f"../ebooks/?{utm}#guia-empezar", "Guía para empezar tu granja"
+        frase = "Para esta raza, sigue con la"
     return f'<p class="gr-cta-guia">{frase} <a href="{esc(href)}">{esc(nombre)}</a>.</p>\n'
 
 
@@ -293,7 +305,9 @@ def normalizar_imgs(html):
             raise SystemExit("img sin medidas: " + etiqueta[:120])
         if "decoding=" not in etiqueta:
             etiqueta = etiqueta[:-1] + ' decoding="async">'
-        if i == 0:
+        if 'fetchpriority="high"' in etiqueta:
+            etiqueta = re.sub(r"\sloading=\"lazy\"", "", etiqueta)
+        elif i == 0:
             etiqueta = re.sub(r"\sloading=\"lazy\"", "", etiqueta)
         elif "loading=" not in etiqueta:
             etiqueta = etiqueta[:-1] + ' loading="lazy">'
@@ -322,7 +336,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     url = f"{SITIO}/razas/{slug}.html"
     titulo = titulo_seo(medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable")
     fecha = datos.get("fecha") or FECHA_DEFECTO
-    desc = meta_desc(intro(cuerpo))
+    desc = meta_desc(sin_marcado(intro(cuerpo)))
     img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
     w, h = dims
     ld = {
@@ -653,7 +667,7 @@ def perfil_test(slug, medio, cuerpo, etiquetas):
         "id": slug,
         "n": medio["nombre"],
         "u": f"razas/{slug}.html",
-        "d": meta_desc(intro(cuerpo), 160),
+        "d": meta_desc(sin_marcado(intro(cuerpo)), 160),
         "tags": etiquetas,
         "calor": calor,
         "frio": frio,

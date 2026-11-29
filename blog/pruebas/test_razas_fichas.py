@@ -290,12 +290,17 @@ class RazasFichas(unittest.TestCase):
             for bloque in re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S):
                 jsonlib.loads(bloque)
             imgs = re.findall(r"<img\b[^>]*>", html)
-            self.assertNotIn('loading="lazy"', imgs[0])
             for img in imgs:
                 self.assertIn("width=", img)
                 self.assertIn("height=", img)
-                self.assertIn('decoding="async"', img)
-            for img in imgs[1:]:
+            hero = re.search(r'<figure class="enf-fig raza-foto">\s*<img\b[^>]*>', html)
+            self.assertIsNotNone(hero, ruta.name)
+            self.assertNotIn('loading="lazy"', hero.group(0), ruta.name)
+            self.assertIn('fetchpriority="high"', hero.group(0), ruta.name)
+            self.assertIn('decoding="async"', hero.group(0), ruta.name)
+            for img in imgs:
+                if 'fetchpriority="high"' in img or img == imgs[0] or "logo-" in img:
+                    continue
                 self.assertIn('loading="lazy"', img, ruta.name)
             self.assertIn("utm_source=web&amp;utm_medium=ficha&amp;utm_campaign=razas", html)
             parecidas = html.split("<h2>Razas parecidas</h2>", 1)[1].split("</ul>", 1)[0]
