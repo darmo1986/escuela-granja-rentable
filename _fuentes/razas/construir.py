@@ -20,12 +20,6 @@ PLANTILLA = RAIZ / "enfermedades" / "coriza.html"
 PROHIBIDO = re.compile(r"\b(dosis|mg/kg|ml/l|antibi[oó]tico|inyect)", re.I)
 FECHA_DEFECTO = "2026-11-10"  # fecha de publicación de las 20 fichas originales
 FECHA_HUB = "2026-11-29"  # última actualización de razas.html (47 fichas)
-GUIAS = {
-    "alimenta": ("../ebooks/#alimenta-ponedoras", "Alimenta bien a tus ponedoras"),
-    "elegir": ("../ebooks/#pienso-elegir", "Cómo elegir el pienso"),
-    "hacer": ("../ebooks/#pienso-hacer", "Cómo hacer tu propio pienso"),
-    "empezar": ("../ebooks/#guia-empezar", "Guía para empezar tu granja"),
-}
 ALT_EBOOK = "Guías de Granja Rentable: pienso propio, ponedoras y cómo empezar, a 3 USD cada una"
 ALT_YOUTUBE = "Mira el vídeo de esta raza en el canal de YouTube de Granja Rentable"
 ALT_PREMIUM = "Asesoramiento Premium de Granja Rentable: 29 euros, 10 consultas por escrito en un mes"
@@ -61,30 +55,36 @@ def foto_nombre(medio, slug):
 
 
 def banner_foto(archivo, alt, href):
-    return (f'<p class="gr-banner-foto"><a href="{href}"><img src="../img/banners/razas/{archivo}" '
+    return (f'<p class="gr-banner-foto"><a href="{esc(href)}"><img src="../img/banners/razas/{archivo}" '
             f'alt="{esc(alt)}" width="1200" height="300" loading="lazy" decoding="async"></a></p>')
 
 
-def guia_de(etiquetas):
+def destino_guia(etiquetas):
+    """Mismo reparto arriba y abajo: ponedoras, carne o doble propósito, y el resto."""
     tags = set(etiquetas)
-    if "puesta" in tags and "doble" not in tags and "carne" not in tags:
-        return "alimenta"
-    if "carne" in tags and "doble" not in tags:
-        return "elegir"
-    if "doble" in tags:
-        return "hacer"
-    return "empezar"
+    if "puesta" in tags and "carne" not in tags and "doble" not in tags:
+        return "alimenta-ponedoras", "Alimenta bien a tus ponedoras", "Para la puesta, la guía es"
+    if "carne" in tags or "doble" in tags:
+        return "guia-empezar", "Guía para empezar tu granja", "Para carne o doble propósito, la guía es"
+    return "guia-empezar", "Guía para empezar tu granja", "Para esta raza, la guía es"
+
+
+def enlace_guia(etiquetas, contenido):
+    ancla, nombre, _ = destino_guia(etiquetas)
+    href = ("../ebooks/?utm_source=web&utm_medium=ficha&utm_campaign=razas"
+            f"&utm_content={contenido}#{ancla}")
+    return f'<a href="{esc(href)}">{esc(nombre)}</a>'
 
 
 def cta_guia(etiquetas):
-    clave = guia_de(etiquetas)
-    href, nombre = GUIAS[clave]
-    extra = ""
-    if clave != "empezar":
-        extra = f' La <a href="../ebooks/#guia-empezar">guía para empezar</a> queda como opción genérica.'
-    return (f'<p class="gr-cta-guia">Para esta aptitud, la guía es <a href="{href}">{esc(nombre)}</a>, '
-            f'a 3,00 USD en la página de ebooks.{extra}</p>\n'
-            + banner_foto("banner-ebooks-1200x300.webp", ALT_EBOOK, "../ebooks/"))
+    _, _, frase = destino_guia(etiquetas)
+    ancla, _, _ = destino_guia(etiquetas)
+    enlace = enlace_guia(etiquetas, "arriba")
+    banner = ("../ebooks/?utm_source=web&utm_medium=ficha&utm_campaign=razas"
+              f"&utm_content=arriba#{ancla}")
+    return (f'<p class="gr-cta-guia">{frase} {enlace}, '
+            f'a 3,00 USD en la página de ebooks.</p>\n'
+            + banner_foto("banner-ebooks-1200x300.webp", ALT_EBOOK, banner))
 
 
 def esc(t):
@@ -244,19 +244,15 @@ def titulo_seo(texto):
 
 
 def cta_contextual(etiquetas):
-    """Ponedoras a la guía de alimentación; carne y doble propósito, a la de empezar."""
-    utm = "utm_source=web&utm_medium=ficha&utm_campaign=razas"
-    tags = set(etiquetas)
-    if "puesta" in tags and "carne" not in tags and "doble" not in tags:
-        href, nombre = f"../ebooks/?{utm}#alimenta-ponedoras", "Alimenta bien a tus ponedoras"
+    """El mismo destino que el CTA de arriba, medido con utm_content=abajo."""
+    _, nombre, frase_arriba = destino_guia(etiquetas)
+    if nombre.startswith("Alimenta"):
         frase = "Para la puesta, sigue con"
-    elif "carne" in tags or "doble" in tags:
-        href, nombre = f"../ebooks/?{utm}#guia-empezar", "Guía para empezar tu granja"
+    elif frase_arriba.startswith("Para carne"):
         frase = "Para carne o doble propósito, sigue con la"
     else:
-        href, nombre = f"../ebooks/?{utm}#guia-empezar", "Guía para empezar tu granja"
         frase = "Para esta raza, sigue con la"
-    return f'<p class="gr-cta-guia">{frase} <a href="{esc(href)}">{esc(nombre)}</a>.</p>\n'
+    return f'<p class="gr-cta-guia">{frase} {enlace_guia(etiquetas, "abajo")}.</p>\n'
 
 
 def insertar_cta(texto, etiquetas):
