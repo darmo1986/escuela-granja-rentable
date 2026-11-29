@@ -279,8 +279,22 @@ function gestionStats(){
   const gi=DB.movs.filter(m=>m.t==="ingreso").reduce((s,m)=>s+(+m.e||0),0);
   const tot=gp+gg,hue=huevosTotal(null,null),bal=gi-tot;
   $("kpiGest").innerHTML="<div><b>"+gp.toFixed(2)+" €</b>pienso ("+kg+" kg)</div><div><b>"+gg.toFixed(2)+" €</b>otros gastos</div><div><b>"+gi.toFixed(2)+" €</b>ingresos</div><div><b>"+bal.toFixed(2)+" €</b>balance</div>";
-  $("kpiCoste").innerHTML="<div><b>"+(hue?(tot/hue).toFixed(2)+" €":"—")+"</b>coste por huevo</div><div><b>"+hue+"</b>huevos totales</div><div><b>"+tot.toFixed(2)+" €</b>gasto total</div>";
-  $("txtCoste").innerHTML=bal>=0?'<div class="ok">✅ El gallinero <b>se paga solo</b>: entran '+gi.toFixed(2)+' € y salen '+tot.toFixed(2)+' €.</div>':'<div class="aviso">⚠️ Aún no se paga solo: entran '+gi.toFixed(2)+' € y salen '+tot.toFixed(2)+' €. Faltan '+(-bal).toFixed(2)+' €.</div>';
+  const costePorPuesto=hue>0&&tot>0?(tot/hue).toFixed(2)+" €":"—";
+  $("kpiCoste").innerHTML="<div><b>"+costePorPuesto+"</b>coste por huevo puesto</div><div><b>"+hue+"</b>huevos puestos anotados</div><div><b>"+tot.toFixed(2)+" €</b>gastos anotados</div>";
+  if(tot===0&&gi===0){
+    $("txtCoste").textContent="Añade gastos e ingresos para ver tu balance.";
+  }else if(tot===0){
+    $("txtCoste").textContent="Tienes "+gi.toFixed(2)+" € de ingresos anotados, pero ningún gasto con importe. Anótalos antes de interpretar el balance.";
+  }else if(gi===0){
+    $("txtCoste").textContent="Tienes "+tot.toFixed(2)+" € de gastos anotados y ningún ingreso con importe registrado.";
+  }else{
+    const diferencia=Math.round(bal*100);
+    $("txtCoste").innerHTML=diferencia===0
+      ?'<div class="ok">Los ingresos y gastos anotados se igualan: '+tot.toFixed(2)+' €.</div>'
+      :diferencia>0
+        ?'<div class="ok">Los ingresos anotados superan los gastos anotados en '+(diferencia/100).toFixed(2)+' €.</div>'
+        :'<div class="aviso">Los gastos anotados superan los ingresos anotados en '+(-diferencia/100).toFixed(2)+' €.</div>';
+  }
   const lm=DB.movs.slice().sort((a,b)=>b.f.localeCompare(a.f)).slice(0,20);
   $("listaMov").innerHTML="<h3>Últimos apuntes (con sus notas)</h3>"+(lm.length?"<table><tr><th>Fecha</th><th>Concepto</th><th>€</th><th></th></tr>"+DB.movs.map((m,i)=>({m,i})).sort((a,b)=>b.m.f.localeCompare(a.m.f)).slice(0,20).map(x=>"<tr><td>"+esc(x.m.f)+"</td><td>"+(x.m.t==="gasto"?"🔻":"💚")+" "+esc(x.m.c||"")+(x.m.n?" <i>("+esc(x.m.n)+")</i>":"")+"</td><td>"+(+x.m.e).toFixed(2)+"</td><td><button class='btn peq dan' onclick='borrarMov("+x.i+")'>x</button></td></tr>").join("")+"</table>":"(sin apuntes)")+
    (DB.pienso.length?"<h3>Pienso</h3><table><tr><th>Fecha</th><th>Kg</th><th>€</th><th>Nota</th><th></th></tr>"+DB.pienso.map((p,i)=>({p,i})).sort((a,b)=>b.p.f.localeCompare(a.p.f)).map(x=>"<tr><td>"+esc(x.p.f)+"</td><td>"+x.p.kg+"</td><td>"+(+x.p.c).toFixed(2)+"</td><td>"+esc(x.p.n||"")+"</td><td><button class='btn peq dan' onclick='borrarPienso("+x.i+")'>x</button></td></tr>").join("")+"</table>":"");

@@ -141,4 +141,30 @@ assert.ok(calcBox.probarCalculo({ ...granjaPrueba, vendibles: '75' }).costeDocen
 const calcMarkup = read('calculadora.html');
 assert.equal((calcMarkup.match(/data-c-importe aria-describedby="ayuda-importes"/g) || []).length, 13);
 assert.ok(calcMarkup.includes('id="error-importe"'));
+const ledgerSource = read('app-gallinas/app.js');
+const ledgerBoot = 'cargar();$("p-fecha").value=hoyISO();$("m-fecha").value=hoyISO();refrescar();';
+const inicioLedger = ledgerSource.lastIndexOf(ledgerBoot);
+assert.ok(inicioLedger > 0, 'localizar inicio de Gestión de Gallinas');
+const mockLedger = new Map();
+const ledgerBox = { document: { getElementById(id) {
+  if (!mockLedger.has(id)) mockLedger.set(id, { set textContent(x) { this.innerHTML = x; } });
+  return mockLedger.get(id);
+} } };
+vm.runInNewContext(ledgerSource.slice(0,inicioLedger) + '\nglobalThis.probarBalance = datos => { DB = datos; gestionStats(); };', ledgerBox);
+const ledgerCaso = (puesto, gasto, ingreso) => {
+  const f = '2026-11-29';
+  ledgerBox.probarBalance({ puestas: puesto ? [{n: puesto, f}] : [], pienso: [],
+    movs: [gasto ? {t:'gasto', e:gasto, f} : null, ingreso ? {t:'ingreso', e:ingreso, f} : null].filter(Boolean) });
+  return [mockLedger.get('txtCoste').innerHTML, mockLedger.get('kpiCoste').innerHTML];
+};
+const [balanceVacio, metricaVacia] = ledgerCaso(0,0,0);
+assert.match(balanceVacio, /Añade gastos e ingresos/);
+assert.match(metricaVacia, /<b>—<\/b>coste por huevo puesto/);
+const [sinIngresos, metrica] = ledgerCaso(120,90,0);
+assert.match(sinIngresos, /ningún ingreso/);
+assert.match(metrica, /<b>0\.75 €<\/b>coste por huevo puesto/);
+assert.match(ledgerCaso(120,0,90)[0], /ningún gasto/);
+assert.match(ledgerCaso(120,90,90)[0], /se igualan/);
+assert.match(ledgerCaso(120,100,90)[0], /gastos anotados superan/);
+assert.match(ledgerCaso(120,90,100)[0], /ingresos anotados superan/);
 console.log('Escaparate: 7 Amazon por página, 4 ebooks en portada y 3 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
