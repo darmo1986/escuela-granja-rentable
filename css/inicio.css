@@ -191,6 +191,11 @@
 .gr-social-real a{color:#f1d279}
 .gr-barra{position:fixed;z-index:30;left:0;right:84px;bottom:0;display:flex;gap:8px;justify-content:flex-start;flex-wrap:wrap;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:rgba(15,45,24,.94);box-shadow:0 -1px 0 rgba(255,255,255,.12)}
 .gr-barra a{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center;padding:0 14px;border-radius:999px;background:#f1d279;color:#293725;font-weight:800;text-decoration:none;font-size:.92rem}
+@media (max-width:430px){
+ .gr-barra{right:60px;gap:4px;flex-wrap:nowrap;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+ .gr-barra a{padding:0 7px;font-size:.72rem;white-space:nowrap}
+ body:has(.gr-barra){padding-bottom:64px}
+}
 .gr-barra a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 body:has(.gr-barra){padding-bottom:76px}
 body:has(#cookie-banner) .gr-barra{bottom:96px}

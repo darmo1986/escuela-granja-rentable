@@ -443,8 +443,18 @@ body:has(#cookie-banner) .wa-float { bottom: 104px; }
 }
 #cookie-note .btn { min-height: 40px; padding: 6px 14px; font-size: .92rem; }
 
-.gr-miembro {
-  margin: 28px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px;
+.gr-banner-foto{margin:1rem 0}
+.gr-banner-foto img{display:block;width:100%;height:auto;border-radius:12px}
+.gr-cta-guia{margin:.4rem 0 1rem}
+.gr-oferta-texto{margin:1rem 0;padding:.9rem 1rem;border:1px solid #1F5E2E;border-radius:14px;background:#E7F3EA}
+.gr-oferta-texto .btn{min-height:48px}
+.raza-etiqueta{display:inline-block;margin:.2rem 0;padding:.15rem .55rem;border-radius:999px;background:#e7f3ea;color:#0F3D1C;font-size:.82rem;font-weight:800}
+.raza-hueco{min-height:2.5rem}
+.razas-tabla-wrap{overflow-x:auto;max-width:100%;margin:1rem 0}
+.razas-tabla{width:100%;min-width:42rem;border-collapse:collapse}
+.razas-tabla th,.razas-tabla td{text-align:left;vertical-align:top;padding:.45rem .5rem;border-bottom:1px solid #d9d3c4}
+.razas-tabla th{background:#fff}
+.gr-miembro {  margin: 28px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px;
   background: #fff; font-size: .92rem; line-height: 1.45;
 }
 .gr-miembro p { margin: .25em 0; }
