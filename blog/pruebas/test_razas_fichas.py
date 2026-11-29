@@ -255,6 +255,21 @@ class RazasFichas(unittest.TestCase):
                 self.assertIn(foto["credito"]["fuente"], html)
                 self.assertIn(foto["credito"]["autor"], html)
 
+    def test_los_videos_externos_son_nocookie_y_lazy(self):
+        medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
+        externos = [slug for slug, m in medios.items() if (m.get("youtube") or {}).get("externo")]
+        self.assertGreaterEqual(len(externos), 30)
+        self.assertNotIn("cuello-desnudo", externos)
+        for slug in externos:
+            html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            vid = medios[slug]["youtube"]["id"]
+            self.assertIn(f"https://www.youtube-nocookie.com/embed/{vid}?rel=0", html)
+            self.assertIn('loading="lazy"', html)
+            self.assertIn(f"https://www.youtube.com/watch?v={vid}", html)
+            self.assertNotIn("nuestro vídeo", html)
+        sin_video = (ROOT / "razas/cuello-desnudo.html").read_text(encoding="utf-8")
+        self.assertNotIn("youtube-nocookie.com", sin_video)
+
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
         self.assertIn("flex-wrap:nowrap", css)

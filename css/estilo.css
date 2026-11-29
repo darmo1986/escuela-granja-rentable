@@ -465,6 +465,8 @@ body:has(#cookie-banner) .wa-float { bottom: 104px; }
 .raza-galeria figure{margin:0;min-width:0}
 .raza-galeria img{display:block;width:auto;max-width:100%}
 .raza-galeria figcaption{font-size:.875rem;line-height:1.45;overflow-wrap:anywhere}
+.raza-video-yt{margin:1rem 0;max-width:100%;min-width:0}
+.raza-video-yt iframe{display:block;width:100%;max-width:100%;aspect-ratio:16/9;height:auto;border:0;border-radius:12px;background:#123f2e}
 .huevo-color figcaption{font-size:.875rem;line-height:1.45}
 .gr-miembro {  margin: 28px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px;
   background: #fff; font-size: .92rem; line-height: 1.45;
@@ -655,7 +657,7 @@ main.con-lateral { display: block; }
 code, .codebox { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .92rem; }
 code { overflow-wrap: anywhere; }
 /* Las URLs largas de las fichas (lista de fuentes) no deben ensanchar el móvil. */
-main ol a, .fuentes a { overflow-wrap: anywhere; word-break: break-word; }
+main ol a, main ul a, .fuentes a, .raza-video-yt a { overflow-wrap: anywhere; word-break: break-word; }
 .codebox { display: block; background: var(--gd); color: #fff; border-radius: 12px; padding: 12px; overflow-x: auto; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
