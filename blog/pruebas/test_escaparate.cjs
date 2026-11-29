@@ -146,8 +146,8 @@ const ledgerBoot = 'cargar();$("p-fecha").value=hoyISO();$("m-fecha").value=hoyI
 const inicioLedger = ledgerSource.lastIndexOf(ledgerBoot);
 assert.ok(inicioLedger > 0, 'localizar inicio de Gestión de Gallinas');
 const mockLedger = new Map();
-const ledgerBox = { document: { getElementById(id) {
-  if (!mockLedger.has(id)) mockLedger.set(id, { set textContent(x) { this.innerHTML = x; } });
+const ledgerBox = { document: { querySelectorAll() { return []; }, getElementById(id) {
+  if (!mockLedger.has(id)) mockLedger.set(id, { addEventListener() {}, set textContent(x) { this.innerHTML = x; } });
   return mockLedger.get(id);
 } } };
 vm.runInNewContext(ledgerSource.slice(0,inicioLedger) + '\nglobalThis.probarBalance = datos => { DB = datos; gestionStats(); };', ledgerBox);
