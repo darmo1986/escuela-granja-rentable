@@ -607,7 +607,6 @@ def bloque_latam(fichas, medios):
     entradas = (
         ("araucana", ("Chile.",), "La ficha sitúa el origen en Chile.", ("criaderos.html#chile", "Criaderos publicados en Chile")),
         ("cubalaya", ("autóctona de Cuba",), "La ficha la describe como la gallina autóctona de Cuba.", None),
-        ("prat", ("América Latina", "América Central y del Sur"), "La ficha dice que se extendió por América Central, América del Sur y América Latina.", ("criaderos.html", "Directorio de criaderos por país")),
         ("cuello-desnudo", ("América Latina", "México"), "La ficha habla de gallinas criollas de cuello desnudo en México y de su interés en América Latina.", ("criaderos.html#pais-0", "Criaderos publicados en México")),
     )
     items = []

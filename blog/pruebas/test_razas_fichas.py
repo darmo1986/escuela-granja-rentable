@@ -184,9 +184,11 @@ class RazasFichas(unittest.TestCase):
         bloque = hub.split('id="latinoamerica"', 1)[1].split("</section>", 1)[0]
         self.assertIn('href="razas/araucana.html"', bloque)
         self.assertIn('href="razas/cubalaya.html"', bloque)
+        self.assertIn('href="razas/cuello-desnudo.html"', bloque)
+        self.assertNotIn('href="razas/prat.html"', bloque)
+        self.assertNotIn('Gallina del Prat', bloque)
         self.assertIn('href="criaderos.html#chile"', bloque)
         self.assertIn('href="criaderos.html#pais-0"', bloque)
-        self.assertIn('href="criaderos.html"', bloque)
         self.assertIn("no tiene una sección de Cuba", bloque)
         self.assertNotIn("criadero de Araucana", bloque)
         self.assertIn('href="razas/huevos-por-color.html"', hub)
