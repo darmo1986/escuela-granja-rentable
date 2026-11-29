@@ -17,7 +17,7 @@ relacionados:
 
 No todas las gallinas ponen igual. Estas cinco razas son las reinas de la puesta: elige según tu clima y tu objetivo.
 
-### 1. Leghorn blanca: la campeona
+### 1. [Leghorn](../razas/leghorn.html) blanca: la campeona
 
 - **Puesta:** 300-320 huevos al año.
 - **Huevo:** blanco, tamaño M-L.
@@ -35,21 +35,21 @@ Come poco para lo que pone: la más rentable en pienso por huevo.
 
 Doble propósito (huevos y carne) y muy buena madre si quieres incubación natural.
 
-### 3. Sussex: la dócil
+### 3. [Sussex](../razas/sussex.html): la dócil
 
 - **Puesta:** 240-260 huevos al año.
 - **Huevo:** marrón claro, tamaño M-L.
 - **Carácter:** muy dócil, perfecta con niños.
 - **Ideal para:** gallineros familiares. Come de todo y se adapta a espacios pequeños.
 
-### 4. Plymouth Rock: la clásica
+### 4. [Plymouth Rock](../razas/plymouth-rock.html): la clásica
 
 - **Puesta:** unos 200 huevos al año.
 - **Huevo:** marrón, tamaño M.
 - **Carácter:** tranquila y buena ponedora en invierno.
 - **Ideal para:** climas fríos. Sigue poniendo cuando otras razas paran.
 
-### 5. Australorp: la récord
+### 5. [Australorp](../razas/australorp.html): la récord
 
 - **Puesta:** 250-300 huevos al año (tiene el récord mundial: 364 huevos en 365 días).
 - **Huevo:** de color crema a marrón claro, tamaño L.

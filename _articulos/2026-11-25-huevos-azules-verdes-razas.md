@@ -35,13 +35,13 @@ Si vas a comprar para cría, pregunta qué estándar sigue el criador y solicita
 
 La [Ameraucana](../razas/ameraucana.html) se desarrolló en Estados Unidos a partir de poblaciones que ya ponían huevos azules. El estándar estadounidense reconoce una raza con cola, barba y patillas. No debe confundirse con una Araucana ni con un cruce vendido como «Americana». Para prever la puesta, pide datos de la línea que realmente vas a comprar.
 
-La [Cream Legbar](../razas/cream-legbar.html), desarrollada en Reino Unido cruzando Plymouth Rock barrada, Leghorn dorada y Araucana, es la otra gran favorita. Pone huevos de color azul cielo, a veces con un toque verdoso, y tiene una ventaja práctica enorme: es autosexable, es decir, los pollitos macho y hembra se distinguen por el color del plumón nada más nacer. Es activa y buena buscadora de comida, y también ronda los 180 a 200 huevos al año.
+La [Cream Legbar](../razas/cream-legbar.html), desarrollada en Reino Unido cruzando [Plymouth Rock](../razas/plymouth-rock.html) barrada, [Leghorn](../razas/leghorn.html) dorada y Araucana, es la otra gran favorita. Pone huevos de color azul cielo, a veces con un toque verdoso, y tiene una ventaja práctica enorme: es autosexable, es decir, los pollitos macho y hembra se distinguen por el color del plumón nada más nacer. Es activa y buena buscadora de comida, y también ronda los 180 a 200 huevos al año.
 
 ## Huevos verdes y oliva: azul más marrón
 
 Si el huevo azul es biliverdina en toda la cáscara, el huevo verde es esa misma base azul con una capa de pigmento marrón por encima. Cuando la capa marrón es ligera, el resultado es verde claro; cuando es intensa, sale el verde oliva oscuro que tanto gusta en las cestas de colores. Y hay una prueba casera: el interior de la cáscara de un huevo verde sigue siendo azul.
 
-No suelen venir de una raza pura, sino de cruces: el más conocido es el de una ponedora azul con una de huevo marrón oscuro, como la Marans, cuyas hijas, llamadas Olive Eggers, ponen huevos oliva. Las Easter Eggers, por su parte, son cruces con el gen azul pero sin estándar de raza: pueden poner huevos azules, verdes, rosados o crema, y cada ave es una sorpresa. Si compras Easter Eggers, que el vendedor no te prometa un color exacto: no puede saberlo con seguridad.
+No suelen venir de una raza pura, sino de cruces: el más conocido es el de una ponedora azul con una de huevo marrón oscuro, como la [Marans](../razas/marans.html), cuyas hijas, llamadas Olive Eggers, ponen huevos oliva. Las Easter Eggers, por su parte, son cruces con el gen azul pero sin estándar de raza: pueden poner huevos azules, verdes, rosados o crema, y cada ave es una sorpresa. Si compras Easter Eggers, que el vendedor no te prometa un color exacto: no puede saberlo con seguridad.
 
 ## ¿Ponen menos huevos? Qué esperar de la puesta
 

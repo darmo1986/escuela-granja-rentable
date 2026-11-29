@@ -223,6 +223,86 @@ def meta_desc(texto, maximo=155):
     return corte[:corte.rfind(" ")].rstrip(",;:") + "…"
 
 
+def titulo_seo(texto):
+    """Título único y de 60 caracteres como máximo, con la marca si cabe."""
+    base = re.sub(r"\s*\|\s*Granja Rentable\s*$", "", texto).strip()
+    sufijo = " | Granja Rentable"
+    if len(base) + len(sufijo) <= 60:
+        return base + sufijo
+    if len(base) <= 60:
+        return base
+    return base[:59].rstrip(" ,;:|-") + "…"
+
+
+def cta_contextual(etiquetas):
+    """Ponedoras a la guía de alimentación; carne y doble propósito, a la de empezar."""
+    utm = "utm_source=web&utm_medium=ficha&utm_campaign=razas"
+    tags = set(etiquetas)
+    if "puesta" in tags and "carne" not in tags and "doble" not in tags:
+        href, nombre = f"../ebooks/?{utm}#alimenta-ponedoras", "Alimenta bien a tus ponedoras"
+        frase = "Para la puesta, sigue con"
+    else:
+        href, nombre = f"../ebooks/?{utm}#guia-empezar", "Guía para empezar tu granja"
+        frase = "Para carne o doble propósito, sigue con la"
+    return f'<p class="gr-cta-guia">{frase} <a href="{esc(href)}">{esc(nombre)}</a>.</p>\n'
+
+
+def insertar_cta(texto, etiquetas):
+    cta = cta_contextual(etiquetas)
+    for titulo in ("Cuidados, alimentación y alojamiento", "Cuidados y alojamiento", "Aptitud"):
+        marca = f"<h2>{titulo}</h2>"
+        inicio = texto.find(marca)
+        if inicio < 0:
+            continue
+        siguiente = texto.find("<h2>", inicio + len(marca))
+        if siguiente < 0:
+            return texto + "\n" + cta
+        return texto[:siguiente] + cta + texto[siguiente:]
+    return texto + "\n" + cta
+
+
+def faq_de(slug):
+    datos = json.loads((FUENTE / "faq.json").read_text(encoding="utf-8"))
+    pares = datos.get(slug) or []
+    if not pares:
+        return "", ""
+    bloques = ["<section class=\"raza-faq\">\n<h2>Preguntas frecuentes</h2>"]
+    for pregunta, respuesta in pares:
+        bloques.append(f"<h3>{esc(pregunta)}</h3>\n<p>{esc(respuesta)}</p>")
+    bloques.append("</section>\n")
+    ld = {
+        "@context": "https://schema.org", "@type": "FAQPage",
+        "mainEntity": [{
+            "@type": "Question", "name": pregunta,
+            "acceptedAnswer": {"@type": "Answer", "text": respuesta},
+        } for pregunta, respuesta in pares],
+    }
+    return "\n".join(bloques), json.dumps(ld, ensure_ascii=False)
+
+
+def normalizar_imgs(html):
+    """width y height ya presentes; decoding en todas; lazy salvo la primera."""
+    imgs = list(re.finditer(r"<img\b[^>]*>", html))
+    trozos = []
+    ultimo = 0
+    for i, coincidencia in enumerate(imgs):
+        etiqueta = coincidencia.group(0)
+        if not etiqueta.endswith(">"):
+            raise SystemExit("img mal formada")
+        if "width=" not in etiqueta or "height=" not in etiqueta:
+            raise SystemExit("img sin medidas: " + etiqueta[:120])
+        if "decoding=" not in etiqueta:
+            etiqueta = etiqueta[:-1] + ' decoding="async">'
+        if i == 0:
+            etiqueta = re.sub(r"\sloading=\"lazy\"", "", etiqueta)
+        elif "loading=" not in etiqueta:
+            etiqueta = etiqueta[:-1] + ' loading="lazy">'
+        trozos.append(html[ultimo:coincidencia.start()])
+        trozos.append(etiqueta)
+        ultimo = coincidencia.end()
+    return "".join(trozos) + html[ultimo:]
+
+
 def piezas_plantilla():
     t = PLANTILLA.read_text(encoding="utf-8")
     cabecera = t[t.index('<body data-root="../">'):t.index('<main id="contenido">')]
@@ -240,7 +320,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     # cuyo título publicado no es el que daría la regla general).
     h1 = medio.get("h1") or (nombre if nombre.lower().startswith("gallina") else f"Gallina {nombre}")
     url = f"{SITIO}/razas/{slug}.html"
-    titulo = medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable"
+    titulo = titulo_seo(medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable")
     fecha = datos.get("fecha") or FECHA_DEFECTO
     desc = meta_desc(intro(cuerpo))
     img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
@@ -255,7 +335,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     }
     migas = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Razas de gallinas", "item": SITIO + "/razas.html"},
+        {"@type": "ListItem", "position": 2, "name": "Razas", "item": SITIO + "/razas.html"},
         {"@type": "ListItem", "position": 3, "name": nombre, "item": url}]}
     foto = (f'<figure class="enf-fig raza-foto">\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
             f'alt="{esc(medio["alt"])}" fetchpriority="high" style="width:100%;height:auto;border-radius:12px">\n'
@@ -320,6 +400,8 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
         segundo = banner_foto("banner-youtube-1200x300.webp", ALT_YOUTUBE, f'https://www.youtube.com/watch?v={y["id"]}')
     else:
         segundo = banner_foto("banner-premium-1200x300.webp", ALT_PREMIUM, "../premium.html")
+    texto = insertar_cta(texto, etiquetas)
+    faq_html, faq_ld = faq_de(slug)
     relacionadas = ""
     if seccion(cuerpo, ["Color del huevo"]):
         relacionadas = '<p><a href="huevos-por-color.html">Esta raza en la guía Huevos por color</a>.</p>\n'
@@ -358,6 +440,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 <script type="application/ld+json">
 {json.dumps(migas, ensure_ascii=False)}
 </script>
+{('<script type="application/ld+json">' + faq_ld + '</script>') if faq_ld else ''}
 <link rel="stylesheet" href="../css/ofertas.css?v=20261112">
 </head>
 {cabecera}<main id="contenido">
@@ -372,7 +455,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 {segundo}
 {foto}{galeria_html(medio)}
 {texto}
-{relacionadas}
+{faq_html}{relacionadas}
 <section class="panel" aria-labelledby="prepara-tu-lote">
 <h2 id="prepara-tu-lote">Prepara tu lote antes de comprar aves</h2>
 <p>Después de comparar la raza, organiza la instalación y el manejo de tu granja.</p>
@@ -388,7 +471,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 
 
 </main>{pie}"""
-    return pagina_html.replace("</body>",
+    return normalizar_imgs(pagina_html).replace("</body>",
         '<script defer src="../js/ofertas.js?v=20261117banners"></script>\n<script defer src="../js/registro-banners.js?v=20261117banners"></script>\n</body>', 1)
 
 
@@ -583,7 +666,8 @@ def perfil_test(slug, medio, cuerpo, etiquetas):
 def parecidas_de(fichas, medios):
     info = {}
     for slug, _, cuerpo in fichas:
-        _, etiquetas = datos_catalogo(cuerpo, False)
+        _, etiquetas = datos_catalogo(
+            cuerpo, False, medios[slug].get("uso_ornamental"), medios[slug].get("huevo_marron_oscuro"))
         info[slug] = set(etiquetas) - {"video", "espanola"}
     salida = {}
     for slug, tags in info.items():
@@ -726,7 +810,7 @@ def pagina_colores(fichas, medios, dims, piezas):
     }
     migas = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Razas de gallinas", "item": SITIO + "/razas.html"},
+        {"@type": "ListItem", "position": 2, "name": "Razas", "item": SITIO + "/razas.html"},
         {"@type": "ListItem", "position": 3, "name": "Huevos por color", "item": url},
     ]}
     cuerpo = "\n".join(secciones)
@@ -860,7 +944,9 @@ def main():
     sm = RAIZ / "sitemap.xml"
     s = sm.read_text(encoding="utf-8")
     s = re.sub(r"\s*<url><loc>https://granjarentable.com/razas/[^<]*</loc>.*?</url>", "", s)
-    nuevas = "\n".join(f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{datos.get('fecha') or FECHA_DEFECTO}</lastmod></url>" for slug, datos, _ in fichas)
+    nuevas = "\n".join(
+        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{FECHA_HUB}</lastmod></url>"
+        for slug, datos, _ in fichas)
     nuevas = f"<url><loc>{SITIO}/razas/huevos-por-color.html</loc><lastmod>{FECHA_HUB}</lastmod></url>\n" + nuevas
     s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc><lastmod>)[^<]*(</lastmod></url>)",
                rf"\g<1>{FECHA_HUB}\g<2>", s, count=1)

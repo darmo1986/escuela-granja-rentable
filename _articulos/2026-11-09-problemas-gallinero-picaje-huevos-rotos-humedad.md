@@ -1,5 +1,5 @@
 ---
-titulo: "Problemas frecuentes del gallinero: picaje, huevos rotos, humedad y enfermedades"
+titulo: "Problemas del gallinero: picaje y humedad"
 titulo_seo: "Problemas frecuentes del gallinero: picaje, huevos rotos, humedad y enfermedades"
 descripcion: "Picaje, huevos rotos y un gallinero húmedo pueden compartir causas de manejo. Revisa qué mirar y cuándo llamar al veterinario."
 categoria: salud
