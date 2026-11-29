@@ -165,6 +165,28 @@ def md_a_html(cuerpo):
     return "\n".join(out)
 
 
+def galeria_html(medio):
+    """Segunda foto o más, solo si medios.json trae una galería ya verificada."""
+    fotos = medio.get("galeria") or []
+    if not fotos:
+        return ""
+    from PIL import Image
+    figs = []
+    for foto in fotos:
+        ruta = RAIZ / "img" / "razas" / foto["archivo"]
+        with Image.open(ruta) as im:
+            w, h = im.size
+        figs.append(
+            f'<figure>\n<img src="../img/razas/{foto["archivo"]}" width="{w}" height="{h}" '
+            f'alt="{esc(foto["alt"])}" loading="lazy" decoding="async">\n'
+            f'<figcaption>{credito_html(foto["credito"])}</figcaption>\n</figure>'
+        )
+    return (
+        '\n<section class="raza-galeria" aria-label="Más fotos de la raza">\n'
+        '<h2>Más fotos</h2>\n' + "\n".join(figs) + "\n</section>"
+    )
+
+
 def credito_html(c, que="Foto"):
     if c.get("envato"):
         return f"{que}: Envato Elements (licencia de uso)."
@@ -333,7 +355,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 <h1>{esc(h1)}</h1>
 {cta_guia(etiquetas)}
 {segundo}
-{foto}
+{foto}{galeria_html(medio)}
 {texto}
 {relacionadas}
 <section class="panel" aria-labelledby="prepara-tu-lote">

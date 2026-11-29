@@ -460,7 +460,11 @@ body:has(#cookie-banner) .wa-float { bottom: 104px; }
 .razas-tabla th,.razas-tabla td{text-align:left;vertical-align:top;padding:.45rem .5rem;border-bottom:1px solid #d9d3c4}
 .razas-tabla th{background:#fff}
 #latinoamerica ul{padding-left:1.2rem}
-.huevo-color img{max-width:100%;height:auto;border-radius:12px}
+.huevo-color img,.raza-galeria img{max-width:100%;height:auto;border-radius:12px}
+.raza-galeria{display:grid;gap:1rem;margin:1rem 0;min-width:0}
+.raza-galeria figure{margin:0;min-width:0}
+.raza-galeria img{display:block;width:100%}
+.raza-galeria figcaption{font-size:.875rem;line-height:1.45;overflow-wrap:anywhere}
 .huevo-color figcaption{font-size:.875rem;line-height:1.45}
 .gr-miembro {  margin: 28px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px;
   background: #fff; font-size: .92rem; line-height: 1.45;

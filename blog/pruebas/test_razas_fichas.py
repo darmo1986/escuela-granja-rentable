@@ -232,6 +232,29 @@ class RazasFichas(unittest.TestCase):
                 continue
             self.assertIn('href="huevos-por-color.html"', ruta.read_text(encoding="utf-8"), ruta.name)
 
+    def test_galerias_solo_con_una_segunda_foto_verificada(self):
+        medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
+        con_galeria = {"cubalaya", "delaware", "euskal-oiloa", "galina-de-mos", "penedesenca", "utrerana"}
+        self.assertEqual(set(slug for slug, m in medios.items() if m.get("galeria")), con_galeria)
+        criaderos = (ROOT / "criaderos.html").read_text(encoding="utf-8")
+        self.assertIn("overflow-wrap:anywhere", criaderos)
+        self.assertIn("Producciones Avícolas Centro Andinas (ELITTE)", criaderos)
+        for slug, medio in medios.items():
+            html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            if slug not in con_galeria:
+                self.assertNotIn('class="raza-galeria"', html, slug)
+                continue
+            self.assertEqual(html.count('class="raza-galeria"'), 1, slug)
+            self.assertNotIn("penedesenca-gallo.webp", html)
+            self.assertNotIn("pita-pinta-gallo.webp", html)
+            self.assertNotIn("NO-APTO", html)
+            for foto in medio["galeria"]:
+                self.assertIn(f'../img/razas/{foto["archivo"]}', html)
+                self.assertTrue((ROOT / "img/razas" / foto["archivo"]).is_file())
+                self.assertIn(foto["credito"]["licencia"], html)
+                self.assertIn(foto["credito"]["fuente"], html)
+                self.assertIn(foto["credito"]["autor"], html)
+
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
         self.assertIn("flex-wrap:nowrap", css)
