@@ -302,7 +302,9 @@ class RazasFichas(unittest.TestCase):
                 if 'fetchpriority="high"' in img or img == imgs[0] or "logo-" in img:
                     continue
                 self.assertIn('loading="lazy"', img, ruta.name)
-            self.assertIn("utm_source=web&amp;utm_medium=ficha&amp;utm_campaign=razas", html)
+            self.assertIn("utm_content=arriba", html)
+            self.assertIn("utm_content=abajo", html)
+            self.assertEqual(html.count("gr-cta-guia"), 2, ruta.name)
             parecidas = html.split("<h2>Razas parecidas</h2>", 1)[1].split("</ul>", 1)[0]
             self.assertEqual(parecidas.count("<li>"), 3, ruta.name)
             if ruta.stem in faq:
@@ -310,6 +312,17 @@ class RazasFichas(unittest.TestCase):
                 self.assertIn("<h2>Preguntas frecuentes</h2>", html)
             titulos.append(titulo)
             descripciones.append(desc)
+        leghorn = (ROOT / "razas/leghorn.html").read_text(encoding="utf-8")
+        self.assertEqual(leghorn.count("#alimenta-ponedoras"), 3)
+        self.assertNotIn("#guia-empezar", leghorn)
+        sussex = (ROOT / "razas/sussex.html").read_text(encoding="utf-8")
+        self.assertEqual(sussex.count("#guia-empezar"), 3)
+        self.assertNotIn("#alimenta-ponedoras", sussex)
+        for slug in ("ayam-cemani", "cubalaya", "sedosa-silkie"):
+            html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            self.assertNotIn("carne o doble propósito", html, slug)
+            self.assertIn("Para esta raza, la guía es", html, slug)
+            self.assertIn("Para esta raza, sigue con la", html, slug)
         self.assertEqual(len(titulos), len(set(titulos)))
         self.assertEqual(len(descripciones), len(set(descripciones)))
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
