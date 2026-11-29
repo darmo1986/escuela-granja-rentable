@@ -290,17 +290,32 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
         bloque_video = video
     if medio.get("youtube"):
         y = medio["youtube"]
-        yt = (f'<p>También puedes ver nuestro vídeo sobre esta raza en YouTube: '
-              f'<a href="https://www.youtube.com/watch?v={y["id"]}">{esc(y["titulo"])}</a>.</p>')
-        if bloque_video:
-            bloque_video = bloque_video + "\n" + yt
-        else:
+        if y.get("externo"):
             corto = nombre.split(" (")[0]
-            bloque_video = f'<h2>Vídeo de la {esc(corto)}</h2>\n' + yt
+            canal = f' Canal: {esc(y["canal"])}.' if y.get("canal") else ""
+            yt = (
+                f'<h2>Vídeo de la {esc(corto)}</h2>\n'
+                f'<div class="raza-video-yt">\n'
+                f'<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{y["id"]}?rel=0" '
+                f'title="{esc(y["titulo"])}" '
+                f'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen" '
+                f'allowfullscreen></iframe>\n'
+                f'<p><a href="https://www.youtube.com/watch?v={y["id"]}">{esc(y["titulo"])}</a>.{canal}</p>\n'
+                f'</div>'
+            )
+            bloque_video = (bloque_video + "\n" + yt) if bloque_video else yt
+        else:
+            yt = (f'<p>También puedes ver nuestro vídeo sobre esta raza en YouTube: '
+                  f'<a href="https://www.youtube.com/watch?v={y["id"]}">{esc(y["titulo"])}</a>.</p>')
+            if bloque_video:
+                bloque_video = bloque_video + "\n" + yt
+            else:
+                corto = nombre.split(" (")[0]
+                bloque_video = f'<h2>Vídeo de la {esc(corto)}</h2>\n' + yt
     if bloque_video:
         texto = texto.replace(marca, bloque_video + "\n" + marca, 1) if marca in texto else texto + "\n" + bloque_video
     segundo = ""
-    if medio.get("youtube"):
+    if medio.get("youtube") and not medio["youtube"].get("externo"):
         y = medio["youtube"]
         segundo = banner_foto("banner-youtube-1200x300.webp", ALT_YOUTUBE, f'https://www.youtube.com/watch?v={y["id"]}')
     else:
