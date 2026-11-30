@@ -214,6 +214,7 @@ def armar(filas):
         base = {
             "B01N5HJ4JM": "grit-para-pollitos-manna-pro-con-probioticos-5-lb",
             "B01L0068NG": "amprolio-durvet-ampromed-9-6-generico-de-corid-1-galon",
+            "B0B5ZSYRYK": "anillas-numeradas-multicolor-de-16-mm-para-identificar-gallinas-60-unida",
             "B08BC54KNL": "cesta-de-alambre-para-huevos-con-tapa-en-forma-de-gallina",
         }.get(asin, slugify(texto["titulo"]))
         slug = base
