@@ -150,7 +150,7 @@
 <p>Para el lote completo (huevos, carne o doble propósito) está la <a href="calculadora.html">calculadora de rentabilidad</a>. La <a href="hoja-registro-puesta.html">hoja de puesta y pienso</a> se descarga sin correo. Si vienes de un vídeo, elige el <a href="youtube/">recurso de ese vídeo</a>. Las guías escritas están en <a href="ebooks/">Ebooks</a>; su precio no se calcula aquí.</p>
 </section>
 
-<nav class="herramientas-nav" aria-label="Elegir calculadora"><a href="#espacio">Espacio por ave</a><a href="#coste-docena">Pienso por docena</a><a href="#sacos">Comparar sacos</a><a href="#nacimiento">Fecha de nacimiento</a></nav>
+<nav class="herramientas-nav" aria-label="Elegir calculadora"><a href="#espacio">Espacio por ave</a><a href="#coste-docena">Pienso por docena</a><a href="#sacos">Comparar sacos</a><a href="#duracion-saco">Duración del saco</a><a href="#nacimiento">Fecha de nacimiento</a></nav>
 <div class="calc-grid">
 <section class="panel calc" id="espacio">
 <h2>Espacio</h2>
@@ -204,6 +204,18 @@
 <p id="calc-sacos-out" class="calc-out" role="status"></p>
 </form>
 <p>La prueba usa 10 por 20 kg y 18 por 40 kg. Sale 0,50 y 0,45 por kilo. Con 25 kg gastados, 12,50 y 11,25. Son números para ver la división, no una oferta.</p>
+</section>
+<section class="panel calc" id="duracion-saco">
+<h2>¿Cuántos días de pienso te quedan?</h2>
+<p>Usa los kilos que tienes hoy y el gasto diario de todo el lote. Si compras por encargo, cuenta el plazo de entrega y el margen que necesitas.</p>
+<form id="calc-reserva">
+<label>Pienso disponible (kg)<input name="disponible" type="number" min="0" step="any" inputmode="decimal" required></label>
+<label>Gasto diario del lote (kg)<input name="diario" type="number" min="0" step="any" inputmode="decimal" required></label>
+<label>Días que quieres cubrir al hacer el pedido<input name="plazo" type="number" min="1" step="1" inputmode="numeric" required></label>
+<p class="split"><button class="btn gold" type="submit">Calcular cuándo pedir</button></p>
+<p id="calc-reserva-out" class="calc-out" role="status"></p>
+</form>
+<p>¿Todavía no sabes cuántos kilos gasta tu lote? <a href="blog/cuanto-dura-un-saco-de-pienso.html">Mide una semana y sigue el ejemplo de los sacos de 20 y 25 kg.</a></p>
 </section>
 <section class="panel calc" id="nacimiento">
 <h2>Fecha de nacimiento</h2>
@@ -284,7 +296,7 @@
 <script src="js/app.js?v=20261117-anuncios-arriba"></script>
 <script src="js/catalogo.js"></script>
 <script src="js/lista.js?v=20261117-anuncios-arriba"></script>
-<script src="js/calculadoras.js?v=20261117-anuncios-arriba"></script>
+<script src="js/calculadoras.js?v=20261130-reserva"></script>
 <script src="js/site.js?v=20261117-anuncios-arriba"></script>
 <script defer src="js/ofertas.js?v=20261117banners"></script>
 <script defer src="js/registro-banners.js?v=20261117banners"></script>

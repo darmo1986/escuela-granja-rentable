@@ -74,6 +74,17 @@
     lines.push("La comparación usa los valores sin redondear; los importes mostrados están redondeados.");
     return { text: lines.join(" ") };
   }
+  function reserva(disponible, diario, plazo) {
+    if (!Number.isFinite(disponible) || disponible < 0 || !Number.isFinite(diario) || diario <= 0 || !Number.isSafeInteger(plazo) || plazo < 1) {
+      return { error: "Revisa los kilos disponibles, el gasto diario (mayor que cero) y los días de margen (al menos uno)." };
+    }
+    var dias = disponible / diario;
+    var umbral = diario * plazo;
+    if (!Number.isFinite(dias) || !Number.isFinite(umbral)) return { error: "Revisa las cantidades y sus unidades." };
+    var formato = new Intl.NumberFormat("es-ES", {maximumSignificantDigits: 4});
+    var aviso = disponible <= umbral ? "Ya conviene hacer el pedido." : "Haz el pedido cuando queden unos " + formato.format(umbral) + " kg.";
+    return { text: "El pienso disponible cubre aproximadamente " + formato.format(dias) + " días al ritmo indicado. " + aviso };
+  }
   function eclosion(iso, especie) {
     var dias = { gallina: 21, codorniz: 17, pato: 28, pavo: 28 };
     var d = dias[especie];
@@ -85,7 +96,7 @@
     var larga = window.GR_lista.fechaLarga || function (s) { return s; };
     return { text: nombres[especie] + ": " + d + " días. Si empiezas el " + larga(iso) + ", la fecha orientativa es " + larga(fin) + "." };
   }
-  window.GR_calc = { espacio: espacio, alimento: alimento, eclosion: eclosion, sacos: sacos };
+  window.GR_calc = { espacio: espacio, alimento: alimento, eclosion: eclosion, sacos: sacos, reserva: reserva };
 
   function paint(id, result) {
     var out = document.getElementById(id);
@@ -93,7 +104,7 @@
     out.textContent = result.error || result.text || "";
     out.classList.remove('is-stale');
   }
-  ['espacio','alimento','sacos','eclosion'].forEach(function (name) {
+  ['espacio','alimento','sacos','reserva','eclosion'].forEach(function (name) {
     var form = document.getElementById('calc-' + name), out = document.getElementById('calc-' + name + '-out');
     if (!form || !out) return;
     function changed() {
@@ -147,6 +158,11 @@
       paint("calc-sacos-out", sacos(10, 20, 18, 40, 25));
     });
   }
+  var formReserva = document.getElementById("calc-reserva");
+  if (formReserva) formReserva.addEventListener("submit", function (event) {
+    event.preventDefault();
+    paint("calc-reserva-out", reserva(num(formReserva, "disponible"), num(formReserva, "diario"), num(formReserva, "plazo")));
+  });
   var eco = document.getElementById("calc-eclosion");
   var calendar = document.getElementById('calc-eclosion-calendario');
   if (calendar && eco) calendar.addEventListener('click', function () {

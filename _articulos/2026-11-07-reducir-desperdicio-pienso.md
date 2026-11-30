@@ -28,6 +28,8 @@ Usa el mismo horario y una báscula adecuada. Anota alimento añadido, cantidad 
 
 Los datos de ejemplo muestran cómo escribir el registro, no el consumo esperado de un número concreto de gallinas. Si no puedes separar pienso de cama con fiabilidad, registra esa pérdida como una estimación y no como una medición exacta.
 
+Con la semana registrada, puedes [estimar cuánto durará tu siguiente saco de pienso](cuanto-dura-un-saco-de-pienso.html).
+
 ## Revisa el equipo
 
 - Estabilidad: comprueba si se inclina o se mueve cuando comen.

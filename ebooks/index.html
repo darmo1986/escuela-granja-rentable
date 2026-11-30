@@ -25,8 +25,19 @@
 <script src="../js/boot.js?v=20261117-anuncios-arriba"></script>
 <style>
 main>p{max-width:68ch}
-.ebook-atajo{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.ebook-atajo .btn{flex:1 1 12rem}
+.ebook-selector{margin:1rem 0 1.3rem;padding:clamp(.7rem,2vw,1rem);border:1px solid #c8decb;border-radius:16px;background:#f5faf5;color:#153a23}
+.ebook-selector h2{margin:0 0 .35rem;font-size:1.2rem;color:inherit}
+.ebook-selector p{margin:0 0 .65rem;line-height:1.45}
+.ebook-selector-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.ebook-selector-grid a{display:grid;grid-template-columns:4.5rem 1fr;grid-template-rows:auto auto;align-content:center;align-items:center;gap:.15rem .7rem;min-width:0;min-height:60px;padding:.7rem .8rem;border:1px solid #b8cdbb;border-radius:10px;background:#fff;color:#153a23;text-decoration:none;overflow-wrap:anywhere}
+.ebook-selector-grid img{grid-column:1;grid-row:1 / 3;width:100%;height:auto;align-self:center;border-radius:6px}
+.ebook-selector-grid a strong{font-size:1rem;line-height:1.3}
+.ebook-selector-grid a span{font-size:.86rem;line-height:1.3;color:#405c48}
+.ebook-selector-grid a:hover{border-color:#1f5e2e;background:#e7f3ea}
+.ebook-selector-grid a:focus-visible{outline:3px solid #1f5e2e;outline-offset:2px}
+.ebook-venta[id]{scroll-margin-top:6rem}
+.ebook-venta:target{outline:2px solid #1f5e2e;outline-offset:3px}
+@media(max-width:420px){.ebook-selector-grid{grid-template-columns:1fr}.ebook-selector-grid a{min-height:52px;padding:.6rem .7rem}}
 .ebook-venta{display:grid;grid-template-columns:minmax(200px,240px) 1fr;gap:1.15rem 1.75rem;align-items:start;margin:1.5rem 0;padding:1.4rem 1.45rem;border:1px solid #e3dace;border-radius:18px;background:#FFFCF6;box-shadow:0 1px 2px rgba(15,45,24,.04),0 12px 32px rgba(15,45,24,.07)}
 .ebook-venta img{width:100%;height:auto;border-radius:12px;background:#f3f6f1;box-shadow:0 8px 20px rgba(15,45,24,.1)}
 .ebook-venta h2{margin:.15rem 0 .4rem;font-size:1.5rem;line-height:1.22;letter-spacing:-.02em}
@@ -173,7 +184,16 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <main id="contenido">
 <p class="crumb"><a href="../index.html">Inicio</a> · Ebooks</p>
 <h1>Ebooks de Granja Rentable</h1>
-<p class="ebook-atajo"><a class="btn gold" href="#pienso-hacer">Elegir una guía · 3,00 USD</a> <a class="btn sec" href="../curso.html">Curso gratis, sin cuota</a></p>
+<section class="ebook-selector" aria-labelledby="ebook-selector-title">
+<h2 id="ebook-selector-title">¿Qué necesitas aprender hoy?</h2>
+<p>Cuatro guías en PDF. Cada guía cuesta 3,00 USD e incluye cinco hojas de registro. Abre su ficha para leer dos páginas de muestra.</p>
+<div class="ebook-selector-grid">
+<a href="#guia-empezar"><img src="muestras/guia-empezar-mini.webp" width="144" height="96" alt="" decoding="async"><strong>Empezar desde cero</strong><span>Guía para empezar tu granja · 18 páginas</span></a>
+<a href="#pienso-hacer"><img src="muestras/pienso-hacer-mini.webp" width="144" height="96" alt="" decoding="async"><strong>Fabricar mi propio pienso</strong><span>Ingredientes, fórmulas y elaboración · 106 páginas</span></a>
+<a href="#pienso-elegir"><img src="muestras/pienso-elegir-mini.webp" width="144" height="96" alt="" decoding="async"><strong>Elegir el pienso adecuado</strong><span>Etiquetas, comparación y etapas · 86 páginas</span></a>
+<a href="#alimenta-ponedoras"><img src="muestras/alimenta-ponedoras-mini.webp" width="144" height="96" alt="" decoding="async"><strong>Alimentar a mis ponedoras</strong><span>Raciones y plan de siete días · 17 páginas</span></a>
+</div>
+</section>
 <p>Si todavía estás eligiendo el camino, el <a href="../curso.html">curso gratis</a> tiene cinco lecciones con vídeo. Para el número, usa la <a href="../calculadora.html">calculadora de costes</a>.</p>
 <p id="ebook-estado" role="status"></p>
 <p style="padding:.8rem 1rem;border-radius:.65rem;background:#E7F3EA;border:1px solid #1F5E2E;font-weight:700">De regalo con cada ebook: las 5 hojas de registro de la granja en PDF (puesta, finanzas, salud, engorde e incubación). Compra protegida: si el archivo no te llega, te lo reenviamos al correo.</p>
