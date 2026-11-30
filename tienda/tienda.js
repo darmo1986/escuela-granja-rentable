@@ -142,3 +142,30 @@
   window.addEventListener("hashchange", leerRuta);
   leerRuta();
 })();
+
+// El país elegido en el menú, el idioma y los parámetros de la URL no deciden el mercado de la tienda.
+(async function tiendaSegunIP() {
+  if (typeof location === "undefined" || !/^\/tienda\/(?:index\.html|[cp]\/[^/]+\/(?:index\.html)?)?$/.test(location.pathname)) return;
+  if (typeof fetch !== "function" || typeof AbortController !== "function") return;
+  window.addEventListener("pageshow", evento => {
+    if (evento.persisted) location.reload();
+  });
+  const control = new AbortController();
+  const temporizador = setTimeout(() => control.abort(), 3500);
+  try {
+    const respuesta = await fetch("/cdn-cgi/trace", {
+      credentials: "omit", cache: "no-store", mode: "same-origin", redirect: "error",
+      referrerPolicy: "no-referrer", signal: control.signal
+    });
+    if (!respuesta.ok) return;
+    const campos = (await respuesta.text()).trim().split(/\r?\n/);
+    if (!campos.includes("h=" + location.hostname) ||
+        campos.filter(linea => linea.startsWith("loc=")).join() !== "loc=ES") return;
+    const tienda = await import("/tienda/espana.js");
+    tienda.mostrar(document.querySelector("main#contenido"));
+  } catch {
+    // Si falla la detección o la carga, el catálogo estático sigue disponible.
+  } finally {
+    clearTimeout(temporizador);
+  }
+})();

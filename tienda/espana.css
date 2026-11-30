@@ -1,0 +1,17 @@
+main[data-mercado="ES"] .t-es-cabecera {
+  display: grid;
+  grid-template-columns: minmax(0, 9.5rem) minmax(0, 1fr);
+  gap: 1.15rem;
+  align-items: center;
+  margin: 0 0 1rem;
+}
+.t-es-cabecera img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .75rem; }
+.t-es-cabecera h2, .t-es-cabecera p { margin: 0 0 .45rem; }
+main[data-mercado="ES"] .t-seccion { scroll-margin-top: 6rem; }
+main[data-mercado="ES"] .t-filtros :is(input, select) { width: 100%; min-height: 2.75rem; padding: .5rem; border: 1px solid #718471; border-radius: .4rem; font: inherit; }
+main[data-mercado="ES"] .t-filtros { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; }
+main[data-mercado="ES"] [hidden] { display: none !important; }
+@media (max-width: 32rem) {
+  main[data-mercado="ES"] .t-es-cabecera { grid-template-columns: 1fr; gap: .65rem; }
+  .t-es-cabecera img { max-height: 10rem; aspect-ratio: 2.5 / 1; }
+}

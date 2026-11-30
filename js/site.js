@@ -1075,7 +1075,7 @@
       var href = t.href || "";
       var esPago = !!ebook || t.hasAttribute("data-checkout") || t.classList.contains("js-comprar");
       var esWhats = href.indexOf("wa.me/") > -1;
-      var esAmazon = /^https:\/\/(?:www\.)?amazon\.com\/dp\/[A-Z0-9]{10}/i.test(href);
+      var esAmazon = /^https:\/\/(?:www\.)?amazon\.(?:com|es)\/dp\/[A-Z0-9]{10}/i.test(href);
       if (!esPago && !esWhats && !esAmazon) return;
 
       var producto = "";
