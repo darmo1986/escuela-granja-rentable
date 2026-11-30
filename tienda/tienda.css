@@ -217,3 +217,5 @@ a.t-amazon, a.t-resenas { display: flex; justify-content: center; width: 100%; t
 .t-foto-vacia .t-foto-error{min-height:142px;border:1px dashed #a9bbab}
 .anuncio-tercio:empty,[data-publicidad-discreta]:empty{display:none!important}
 @media(max-width:640px){.t-busqueda-rapida{padding:15px 12px}.t-rapida-fila button{width:100%}.t-rapida-fila input{flex-basis:100%}}
+
+[data-mercado="ES"] .t-foto img { aspect-ratio: 1; }
