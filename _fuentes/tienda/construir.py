@@ -212,6 +212,7 @@ def armar(filas):
             asin, texto["titulo"], explicacion, recomendacion, vet))
         # Mantén las URL de las fichas cuyo título comercial ha cambiado.
         base = {
+            "B0BZDWX4XY": "malla-hardware-cloth-goldpeak-1-2-36-x-50-ft-calibre-19",
             "B01N5HJ4JM": "grit-para-pollitos-manna-pro-con-probioticos-5-lb",
             "B01L0068NG": "amprolio-durvet-ampromed-9-6-generico-de-corid-1-galon",
             "B0B5ZSYRYK": "anillas-numeradas-multicolor-de-16-mm-para-identificar-gallinas-60-unida",
