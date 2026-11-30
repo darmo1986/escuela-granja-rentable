@@ -127,6 +127,7 @@
     return opcionValida(valor) ? valor : "";
   }
   function leerRuta() {
+    if (caja.isConnected === false) return;
     var url = new URL(window.location.href);
     var ancla = filtroPorAncla(url.hash);
     var solicitada = url.searchParams.get("cat");
@@ -141,4 +142,48 @@
   }
   window.addEventListener("hashchange", leerRuta);
   leerRuta();
+})();
+
+/* El mercado de compra depende únicamente del país de conexión. El selector
+   global de país sirve para otras funciones de la web. */
+(function () {
+  "use strict";
+  var portada = /^\/tienda\/(?:index\.html)?$/.test(window.location.pathname);
+  var fichaOCategoria = /^\/tienda\/(?:p|c)\/[^/]+\/(?:index\.html)?$/.test(window.location.pathname);
+  if (!portada && !fichaOCategoria) return;
+  var main = document.querySelector("main");
+  if (!main) return;
+
+  var visita = 0;
+  var restaurar;
+  async function comprobarMercado() {
+    var actual = ++visita;
+    var control = new AbortController();
+    var limite = setTimeout(function () { control.abort(); }, 4000);
+    try {
+      var respuesta = await fetch("/cdn-cgi/trace", {
+        cache: "no-store", credentials: "omit", referrerPolicy: "no-referrer",
+        redirect: "error", signal: control.signal
+      });
+      if (!respuesta.ok || !/^text\/plain\b/i.test(respuesta.headers.get("content-type") || "")) return;
+      var traza = await respuesta.text();
+      if (!/^loc=ES\r?$/m.test(traza) || actual !== visita) return;
+      var espana = await import("./mercado-es.js");
+      var vista = await espana.preparar(main, portada);
+      if (actual === visita) restaurar = vista();
+    } catch (error) {
+      // La tienda habitual sigue operativa si falla la detección o el catálogo.
+    } finally {
+      clearTimeout(limite);
+    }
+  }
+  window.addEventListener("pagehide", function () {
+    visita++;
+    if (restaurar) restaurar();
+    restaurar = null;
+  });
+  window.addEventListener("pageshow", function (evento) {
+    if (evento.persisted) comprobarMercado();
+  });
+  comprobarMercado();
 })();
