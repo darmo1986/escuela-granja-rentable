@@ -50,13 +50,37 @@
         { type: "application/x-www-form-urlencoded;charset=UTF-8" }
       ))) return;
     } catch (e) {}
-    fetch(url, {
-      method: "POST",
-      mode: "no-cors",
-      keepalive: true,
-      headers: { "Content-Type": "application/x-www-form-urlencoded" },
-      body: texto
-    }).catch(function () {});
+    try {
+      fetch(url, {
+        method: "POST",
+        mode: "no-cors",
+        keepalive: true,
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: texto
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  /* El catálogo utiliza el mismo registro anónimo. Los prefijos ebook-
+     identifican cada paso en la hoja privada de ventas. */
+  if (/^\/ebooks\/(?:index\.html)?$/.test(location.pathname)) {
+    var fichas = Object.create(null);
+    document.querySelectorAll("details[data-muestra-ebook]").forEach(function (muestra) {
+      var clave = muestra.getAttribute("data-muestra-ebook");
+      fichas[clave] = true;
+      muestra.addEventListener("toggle", function () {
+        var id = "ebook-muestra-" + clave;
+        if (muestra.open && !vistos[id]) {
+          vistos[id] = true;
+          enviar(id, "clic");
+        }
+      });
+    });
+    GR.registrarPasoEbook = function (clave, etapa) {
+      if (fichas[clave] && (etapa === "pago" || etapa === "confirmado")) {
+        enviar("ebook-" + etapa + "-" + clave, etapa === "pago" ? "clic" : "impresion");
+      }
+    };
   }
 
   if ("IntersectionObserver" in window) {

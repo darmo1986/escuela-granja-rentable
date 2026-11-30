@@ -99,7 +99,7 @@ TITULO_MAX_EXTRA = {
 VERSION_ACTIVOS = "20261117-anuncios-arriba"
 VERSION_ESTILO = "20261123-menu"
 VERSION_PUBLICIDAD = "20261116-discreto"
-VERSION_BANNERS = "20261117banners"
+VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
 VERSION_CSS_PORTADA = "20261123-accesos"
 # Las páginas de Premium (#17) hablan por Messenger. El generador no les vuelve a poner WhatsApp.
