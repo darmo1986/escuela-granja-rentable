@@ -44,6 +44,8 @@ No intentes recuperar pienso sospechoso dejándolo al sol, lavándolo o mezclán
 
 Como ejercicio de planificación, divide los kilogramos que tienes entre el consumo diario registrado. Si guardas 30 kg y utilizas 1 kg al día, son 30 días de existencias. **No es una recomendación de duración de almacenamiento:** debes contrastarlo con la etiqueta y tus condiciones reales.
 
+Para prever el siguiente pedido, [calcula cuántos días cubre un saco de 20 o 25 kg](cuanto-dura-un-saco-de-pienso.html) con los kilos que salen de tu almacén.
+
 Comprar cantidades menores puede ser una decisión razonable si tienes poco espacio seco o el grupo consume despacio.
 
 ## Preguntas frecuentes
