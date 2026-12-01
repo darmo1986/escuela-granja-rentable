@@ -864,6 +864,17 @@ def guia_puertas(p, raiz):
 </section>'''
 
 
+def guia_nidales(p, raiz):
+    """Conecta la ficha enlazada por la comparativa con las guías publicadas."""
+    if p["asin"] != "B0DLTMQJ77":
+        return ""
+    return f'''<section class="t-bloque" data-guia-nidales>
+<h2>Antes de elegir este nidal</h2>
+<p>Calcula la cantidad y revisa la colocación en la <a href="{raiz}blog/cuantos-nidales-para-gallinas.html">guía de nidales para gallinas</a>. Después compara el acceso y la recogida en la <a href="{raiz}comparativas/nidales.html">comparativa de nidal tradicional y nidal con bandeja</a>.</p>
+<p>Si intentas evitar huevos dañados, revisa primero <a href="{raiz}blog/problemas-gallinero-picaje-huevos-rotos-humedad.html#apartado-2-huevos-rotos-dentro-del-nidal">dónde se rompen y las posibles causas</a>. Cambiar el equipo no corrige una cáscara débil.</p>
+</section>'''
+
+
 def cuerpo_producto(p, vecinos, raiz):
     cat_href = f"{raiz}tienda/c/{p['categoria_slug']}/"
     relacionados = "\n".join(
@@ -887,6 +898,7 @@ def cuerpo_producto(p, vecinos, raiz):
 {guia_bebederos(p, raiz)}
 {guia_comederos(p, raiz)}
 {guia_puertas(p, raiz)}
+{guia_nidales(p, raiz)}
 {guia_pollitos(p, raiz)}
 <section class="t-compra">
 <p class="t-aviso"><strong>{esc(AVISO)}</strong></p>
