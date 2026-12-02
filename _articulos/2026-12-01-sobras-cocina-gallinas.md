@@ -4,7 +4,7 @@ titulo_seo: "Sobras de cocina para gallinas: qué dar y qué no"
 descripcion: "Qué sobras de cocina pueden comer las gallinas, cuáles evitar y en qué cantidad para no desequilibrar su dieta."
 categoria: alimentacion
 fecha: 2026-12-01
-borrador: true
+borrador: false
 imagen: "img/blog/alimento-casero-vs-balanceado-foto.webp"
 imagen_og: "img/blog/alimento-casero-vs-balanceado-foto-og.webp"
 imagen_alt: "Gallinas ponedoras comiendo verduras y granos en un comedero dentro del gallinero"
