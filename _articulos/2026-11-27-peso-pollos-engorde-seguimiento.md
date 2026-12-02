@@ -4,7 +4,7 @@ titulo_seo: "Peso en pollos de engorde: cómo controlarlo"
 descripcion: "Cómo pesar pollos de engorde cada semana, qué datos anotar y qué señales mirar si el lote no crece parejo."
 categoria: engorde
 fecha: 2026-11-27
-borrador: true
+borrador: false
 imagen: "img/blog/cuanto-cuesta-criar-100-pollos.webp"
 imagen_og: "img/blog/cuanto-cuesta-criar-100-pollos-og.webp"
 imagen_alt: "Lote de pollos de engorde blancos sobre cama limpia junto a la línea de bebederos del galpón"

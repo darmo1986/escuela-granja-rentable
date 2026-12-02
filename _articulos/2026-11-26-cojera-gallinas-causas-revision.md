@@ -4,7 +4,7 @@ titulo_seo: "Cojera en gallinas: causas y qué revisar"
 descripcion: "Por qué cojea una gallina: heridas en la pata, perchas y suelo, y cuándo separarla y consultar al veterinario."
 categoria: salud
 fecha: 2026-11-26
-borrador: true
+borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
 imagen_alt: "Persona revisando la pata y los dedos de un ave en un gallinero limpio y bien iluminado"

@@ -4,7 +4,7 @@ titulo_seo: "Codornices que no ponen: causas y soluciones"
 descripcion: "Por qué tus codornices dejan de poner huevos: luz, edad, pienso, estrés y muda, con pasos para recuperar la puesta."
 categoria: codornices
 fecha: 2026-11-29
-borrador: true
+borrador: false
 imagen: "img/blog/codornices-ponedoras-cuidados.webp"
 imagen_og: "img/blog/codornices-ponedoras-cuidados-og.webp"
 imagen_alt: "Codornices ponedoras japonesas comiendo en un alojamiento limpio con bebedero y cama seca"

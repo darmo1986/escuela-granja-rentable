@@ -4,7 +4,7 @@ titulo_seo: "Vacío sanitario del gallinero: cómo hacerlo"
 descripcion: "Qué es el vacío sanitario, cuántos días dejar vacío el gallinero y pasos de limpieza y desinfección entre lotes."
 categoria: salud
 fecha: 2026-11-28
-borrador: true
+borrador: false
 imagen: "img/blog/bioseguridad-10-puntos-granja.webp"
 imagen_og: "img/blog/bioseguridad-10-puntos-granja-og.webp"
 imagen_alt: "Gallinero vacío y limpio con cama nueva después del vacío sanitario entre lotes de aves"
