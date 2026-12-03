@@ -12,3 +12,16 @@ clear.click();assert(cards.every(c=>!c.hidden));assert.equal(new URL(location.hr
 location.href='https://granjarentable.com/guias.html?q=negocios';events.popstate();assert.deepEqual(cards.map(c=>c.hidden),[true,true,false]);
 history.replaceState=()=>{throw Error('blocked');};input.value='inexistente';events.input();assert.equal(empty.hidden,false);
 console.log('OK: biblioteca, tildes y puntuación, búsqueda compartida, historial, limpiar y URL bloqueada.');
+const root=path.join(__dirname,'../..');
+const library=fs.readFileSync(path.join(root,'guias.html'),'utf8');
+const links=[...library.matchAll(/data-guide href="([^"]+)"/g)].map(m=>m[1]);
+assert.equal(links.length,new Set(links).size);
+assert(library.includes(links.length+' guías para empezar'));
+for (const name of ['forraje-hidroponico-gallinas','margen-docena-recogida-reparto','conversion-alimenticia-pollos-engorde']){
+  assert(links.includes('blog/'+name+'.html'));
+  assert(fs.readdirSync(path.join(root,'_articulos')).some(f=>f.endsWith('-'+name+'.md')));
+}
+for (const [file,id] of [['calculadoras.html','coste-docena'],['app.html','registro-pollos'],['razas.html','comparar-razas']]){
+  assert(library.includes('href="'+file+'#'+id+'"'));
+  assert(fs.readFileSync(path.join(root,file),'utf8').includes('id="'+id+'"'));
+}
