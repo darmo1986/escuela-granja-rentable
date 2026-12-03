@@ -5,7 +5,7 @@ descripcion: "Calcula cuánto cuesta producir una docena de huevos con tus datos
 categoria: ponedoras
 fecha: 2026-11-09
 borrador: false
-actualizado: 2026-11-28
+actualizado: 2026-12-03
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/costo-granja-avicola.webp"
 imagen_og: "img/blog/costo-granja-avicola-og.webp"
@@ -23,7 +23,17 @@ La buena noticia es que no necesitas una explotación grande ni un programa de c
 
 En esta guía aprenderás a calcular el coste por docena con **tus propios datos**, separar gastos de inversión y conocer el precio mínimo necesario para cubrir los costes. También descubrirás por qué producir una docena y vender una docena no siempre cuesta lo mismo.
 
-**Respuesta rápida:** divide los gastos de producción de un periodo entre los huevos producidos en ese mismo periodo y multiplica por 12. Por ejemplo, si gastaste 90 en total y produjiste 120 huevos, el coste fue de 9 por docena producida. Es un ejemplo, no un precio de mercado. Si quieres saber cuánto cuesta cada docena que efectivamente vendes, usa las docenas vendidas y añade los gastos de venta que correspondan.
+**Respuesta rápida:** divide los gastos de producción entre las docenas producidas en el mismo periodo. Para saber lo que te cuesta cada docena que **sí vendes**, divide los costes del mismo periodo, incluidos los gastos de venta, entre las docenas vendidas.
+
+**Un ejemplo semanal con el mismo lote:** recoges 120 huevos, vendes 96, descartas 12 y guardas 12 para consumo en casa. No quedan existencias. La producción cuesta 24 unidades monetarias, de las que 14 son de pienso, y vender añade otras 4 en envases y reparto.
+
+| Qué quieres saber | Cuenta | Resultado |
+| --- | --- | --- |
+| Solo pienso por docena producida | 14 ÷ (120 ÷ 12) | 1,40 |
+| Coste completo por docena producida, antes de vender | 24 ÷ (120 ÷ 12) | 2,40 |
+| Coste total a cubrir por docena vendida | (24 + 4) ÷ (96 ÷ 12) | 3,50 |
+
+Si cobras 3 por docena vendida, entran 24 y salen 28: faltan 4 para cubrir el coste de esa semana con las ventas. El autoconsumo no se cuenta como ingreso. Son cifras inventadas para enseñar la cuenta, no precios ni márgenes típicos.
 
 **Haz tu cálculo:** usa la [calculadora de pienso por docena](../calculadoras.html#coste-docena) para medir solo el alimento. Si aún no tienes los datos, empieza con la [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). El resto de esta guía te ayuda a sumar los otros costes.
 
@@ -466,7 +476,7 @@ Con esa información podrás detectar desperdicios, revisar precios, comparar ca
 
 En **Granja Rentable** queremos ayudarte a tomar decisiones con datos, no con promesas.
 
-[**Ver los ebooks de Granja Rentable**](https://granjarentable.com/ebooks/) para aprender más sobre alimentación, gallineros, manejo de ponedoras y economía de pequeñas explotaciones avícolas.
+Si también quieres registrar gastos, salud e indicadores del lote, el [Libro de seguimiento de la granja](../ebooks/#libro-seguimiento-granja) tiene dos páginas de muestra. Para empezar a medir la puesta y el pienso no necesitas comprarlo: usa la [hoja semanal gratuita](../hoja-registro-puesta.html).
 
 ## Continúa desde tus registros
 
