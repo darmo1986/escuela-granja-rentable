@@ -22,7 +22,7 @@ Si las gallinas ponen en el suelo, en el corral o cada día en un rincón distin
 
 La medida orientativa para una ponedora corriente es de unos 30 cm de ancho por 30 cm de fondo y 30 cm de alto. Más pequeño las incomoda y entran a medias; mucho más grande invita a que se metan dos a la vez y rompan huevos.
 
-Como referencia general, un nido por cada 4 o 5 gallinas suele bastar. Con menos nidos se forman colas por la mañana, que es cuando más ponen, y las que esperan acaban poniendo en el suelo. Si ves peleas o huevos fuera cada día, añade un nido antes de pensar en otro problema.
+Para calcular cuántos compartimentos necesitas, usa la [tabla de nidales por tamaño del lote](cuantos-nidales-para-gallinas.html). Antes de añadir otro, observa el nidal favorito: **si hay cola en uno y los demás están vacíos, revisa qué tienen de distinto**. Si todos los compartimentos accesibles se llenan y queda cola, sí tiene sentido añadir otro.
 
 ## La cama del nido: gruesa y seca
 
@@ -38,8 +38,21 @@ Evita los nidos a pleno sol o junto a la puerta de paso: el calor y el trasiego 
 
 ## Si ponen fuera del nido
 
-Primero comprueba lo básico: ¿hay nidos suficientes, están secos y en penumbra? Si el nidal está elevado, comprueba que las aves puedan entrar sin un salto difícil; una rampa estable puede facilitar el acceso. Poner unos huevos falsos o pelotas en el nido ayuda a que las jóvenes entiendan dónde poner.
+Si encuentras huevos fuera del nidal, anota **dónde aparecen**, no solo cuántos. Mira qué pasa cerca de la hora de puesta y empieza por lo que estás viendo:
 
-Si aun con buenos nidos hay huevos en el suelo, mira el resto del gallinero: estrés, luz excesiva o problemas de manejo también cortan o desordenan la puesta. La guía de [por qué no ponen](por-que-mis-gallinas-no-ponen-huevos.html) repasa las causas más comunes, y si los huevos salen sucios o rotos, revisa [problemas del gallinero](problemas-gallinero-picaje-huevos-rotos-humedad.html) para ajustar cama y manejo.
+| Lo que observas | Qué probar primero |
+| --- | --- |
+| Huevos siempre en el mismo rincón oscuro | Revisa si ese rincón ofrece más calma y penumbra que el nidal. Haz más acogedor el nido sin dejar a las aves a oscuras en el resto del gallinero. |
+| Gallinas que se acercan al nidal alto pero no suben | Baja la entrada si puedes o coloca una rampa firme y antideslizante. Comprueba que puedan entrar y salir sin un salto difícil. |
+| Cola en un nidal y otros vacíos | Compara ubicación, luz, altura, cama y acceso. Intenta que otro nidal reúna las condiciones que prefieren. |
+| Cama húmeda, hundida o con restos de huevo | Retira lo sucio, repón cama seca y revisa de dónde viene la humedad. |
 
-En el [Short sobre los huevos en el suelo](https://www.youtube.com/shorts/f42A6loX5hk) puedes ver cuatro comprobaciones: ubicación, acceso, nidal favorito y cama. Cambia una cosa cada vez y anota durante varios días dónde encuentras los huevos.
+### Prueba de una semana
+
+Durante tres días, anota por separado huevos en nidal y huevos fuera. Después cambia una sola cosa y repite el registro cuatro días, con horarios de recogida parecidos. Compara la **proporción fuera del nidal**: huevos fuera ÷ total recogido. Si recoges 6 fuera de 30, es un 20 %. Si después encuentras 3 fuera de 40, es un 7,5 %. Son cifras de ejemplo, no una promesa de mejora. Si no recoges huevos, ese día no se puede calcular la proporción.
+
+El [Short sobre huevos en el suelo](https://www.youtube.com/shorts/f42A6loX5hk) resume estas comprobaciones. Usa la [hoja semanal gratuita](../hoja-registro-puesta.html) y anota en «Nota» cuántos encontraste fuera. Si el problema es que ha caído la producción total, revisa aparte [por qué tus gallinas no ponen](por-que-mis-gallinas-no-ponen-huevos.html).
+
+## Fuente de manejo
+
+La [guía de bienestar de ponedoras de Defra](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations) explica la preferencia por zonas resguardadas para la puesta. El registro semanal de arriba es una propuesta práctica de Granja Rentable.
