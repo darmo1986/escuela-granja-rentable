@@ -257,3 +257,13 @@ for (const [slug, asin, etiqueta] of [
     assert.ok(!html.includes(slug) && !html.includes(asin), 'sin recomendación de ' + slug);
   }
 }
+
+const hojas = home.match(/<section class="gr-section" id="hojas"[\s\S]*?<\/section>/)?.[0];
+assert.ok(hojas, 'la llamada de la portada lleva al formulario de las hojas');
+assert.match(hojas, /aria-describedby="hojas-ayuda"/);
+assert.match(hojas, /el enlace de descarga aparecerá aquí mismo/);
+assert.match(hojas, /Obtener el PDF gratis/);
+assert.doesNotMatch(hojas, /Enviarme las hojas/);
+const pdfHojas = 'hojas/1-granja-rentable-5-hojas-de-registro.pdf';
+assert.ok(read('js/site.js').includes(pdfHojas));
+assert.equal(fs.readFileSync(path.join(root, pdfHojas)).subarray(0, 5).toString(), '%PDF-');
