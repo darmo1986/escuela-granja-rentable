@@ -46,6 +46,8 @@ En una granja pequeña puedes llevar dos indicadores claramente nombrados: alime
 
 Si hay mortalidad, registra fecha y peso disponible y declara cómo la tratas en el cálculo. No apliques una corrección silenciosa ni compares indicadores calculados de maneras diferentes. Pide ayuda técnica para un análisis productivo formal.
 
+**Llévalo a la práctica:** si tienes Android, usa el [Registro de pollos](../app.html#registro-pollos) para apuntar los pesajes, el pienso y las bajas. En papel también sirve: usa una fila por fecha y no mezcles el pienso de una semana con el aumento de peso de otra.
+
 ## Preguntas frecuentes
 
 ### ¿Puedo comparar una raza lenta con otra rápida?
