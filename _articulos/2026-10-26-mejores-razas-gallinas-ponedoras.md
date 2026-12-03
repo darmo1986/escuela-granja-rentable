@@ -13,6 +13,8 @@ relacionados:
   - fotoperiodo-gallinas-ponedoras
 ---
 
+[Compara Leghorn y Rhode Island Red](/razas.html?raza1=leghorn&raza2=rhode-island-red#comparar-razas) para ver de un vistazo el color del huevo, la puesta de referencia y el peso de cada raza.
+
 ## 5 razas de ponedoras para comparar
 
 No todas las gallinas ponen igual. Estas cinco razas son las reinas de la puesta: elige según tu clima y tu objetivo.

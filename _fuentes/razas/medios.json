@@ -15,7 +15,8 @@
    "titulo": "Gallina andaluza azul",
    "canal": "Tierra y Mar & Espacio Protegido Canal Sur",
    "externo": true
-  }
+  },
+  "comparar": true
  },
  "araucana": {
   "nombre": "Araucana",
@@ -563,7 +564,8 @@
    "titulo": "TODO Sobre La GALLINA PENEDESENCA | Razas Autóctonas Catalanas",
    "canal": "Mas Miquel Avicultura",
    "externo": true
-  }
+  },
+  "comparar": true
  },
  "pita-pinta-asturiana": {
   "nombre": "Pita Pinta Asturiana",
@@ -885,5 +887,45 @@
    "id": "p7WlrffBT0o",
    "titulo": "¿Huevos Azules? Ameraucana vs. Azur: ¿Cuál es más Rentable?"
   }
+ },
+ "gallina-empordanesa": {
+  "nombre": "Empordanesa",
+  "titulo": "Gallina Empordanesa: puesta y cuidados | Granja Rentable",
+  "alt": "Gallina Empordanesa de la variedad blanquirossa",
+  "credito": {
+   "autor": "Pere Serafi",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Gallina.jpeg",
+   "nota": "convertida a WebP, sin recorte"
+  },
+  "comparar": true
+ },
+ "gallina-extremena-azul": {
+  "nombre": "Extremeña Azul",
+  "titulo": "Gallina Extremeña Azul: huevo y puesta | Granja Rentable",
+  "alt": "Ejemplares de la raza Extremeña Azul",
+  "credito": {
+   "autor": "Rufonavarro",
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Gallina_Azul_Extreme%C3%B1a_01.jpg",
+   "nota": "convertida a WebP, sin recorte"
+  },
+  "comparar": true
+ },
+ "valenciana-chulilla": {
+  "nombre": "Valenciana de Chulilla",
+  "titulo": "Gallina Valenciana de Chulilla: puesta y huevo | Granja Rentable",
+  "alt": "Ilustración de un gallo de Chulilla conservada por L’ETNO",
+  "credito": {
+   "autor": "Andres Marin Jarque (L’ETNO)",
+   "licencia": "CC0 1.0",
+   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Gallo_serrano_o_gallo_de_chulilla.jpg",
+   "nota": "convertida a WebP, sin recorte",
+   "ilustracion": true
+  },
+  "comparar": true
  }
 }

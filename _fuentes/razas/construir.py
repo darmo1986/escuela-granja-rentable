@@ -19,7 +19,7 @@ SITIO = "https://granjarentable.com"
 PLANTILLA = RAIZ / "enfermedades" / "coriza.html"
 PROHIBIDO = re.compile(r"\b(dosis|mg/kg|ml/l|antibi[oó]tico|inyect)", re.I)
 FECHA_DEFECTO = "2026-11-10"  # fecha de publicación de las 20 fichas originales
-FECHA_HUB = "2026-11-29"  # última actualización de razas.html (47 fichas)
+FECHA_HUB = "2026-12-03"  # catálogo y comparador
 ALT_EBOOK = "Guías de Granja Rentable: pienso propio, ponedoras y cómo empezar, a 3 USD cada una"
 ALT_YOUTUBE = "Mira el vídeo de esta raza en el canal de YouTube de Granja Rentable"
 ALT_PREMIUM = "Asesoramiento Premium de Granja Rentable: 29 euros, 10 consultas por escrito en un mes"
@@ -188,6 +188,7 @@ def galeria_html(medio):
 
 
 def credito_html(c, que="Foto"):
+    que = "Ilustración" if c.get("ilustracion") else que
     if c.get("envato"):
         return f"{que}: Envato Elements (licencia de uso)."
     lic = c["licencia"]
@@ -419,6 +420,8 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
         items = "".join(f'<li><a href="{esc(otro)}.html">{esc(nombre)}</a></li>' for otro, nombre in parecidas)
         relacionadas += f'<h2>Razas parecidas</h2>\n<p>Comparten aptitud o color de huevo con esta ficha. El dato sale de sus propias fichas.</p>\n<ul>\n{items}\n</ul>'
     botones = '<a class="btn sec" href="../criaderos.html">Dónde conseguirla</a> <a class="btn sec" href="../razas.html">Ver todas las razas</a>'
+    if medio.get("comparar"):
+        botones += f' <a class="btn sec" href="../razas.html?raza1={esc(slug)}#comparar-razas">Comparar esta raza</a>'
     if medio.get("test"):
         botones += ' <a class="btn sec" href="../test-razas.html">Hacer el test</a>'
     botones += ' <a class="btn gold" href="../curso.html">Ir al curso gratis</a>'
@@ -543,25 +546,34 @@ def comparador_html(fichas, medios):
         partes = dict(re.findall(r"^## ([^\n]+)\n+([^\n]+)", cuerpo, re.M))
 
         def limpio(texto):
-            return " ".join(re.sub(r"\[\d+\]", "", texto).split())
+            return re.sub(r"\s+([,.;])", r"\1", " ".join(re.sub(r"\[\d+\]", "", texto).split()))
 
         origen = partes.get("Origen") or partes.get("Origen e historia", "")
         aptitud = partes.get("Aptitud") or partes.get("Para qué sirve", "")
         color = partes.get("Color del huevo", "")
         puesta = partes.get("Puesta anual") or partes.get("Puesta", "")
-        datos[slug] = [medios[slug]["nombre"], limpio(origen), limpio(aptitud), limpio(color), limpio(puesta)]
+        datos[slug] = [medios[slug]["nombre"], resumen(origen, 160), limpio(aptitud), limpio(color),
+                       limpio(puesta), celda_peso(seccion(cuerpo, ["Peso"])),
+                       resumen(seccion(cuerpo, ["Temperamento", "Carácter"]), 180),
+                       resumen(seccion(cuerpo, ["Clima"]), 180)]
     opciones = "".join(f'<option value="{esc(slug)}">{esc(ficha[0])}</option>' for slug, ficha in datos.items())
     datos_json = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    return f"""<details class="panel razas-comparador" id="comparar-razas" data-comparar-razas hidden>
-<summary>Comparar dos razas</summary>
-<p>Elige dos fichas para ver juntos su origen, aptitud y datos del huevo. La puesta puede variar según la línea y el manejo.</p>
-<form><div class="razas-comparador-campos">
-<label for="comparar-primera">Primera raza<select id="comparar-primera" required><option value="">Selecciona una raza</option>{opciones}</select></label>
-<label for="comparar-segunda">Segunda raza<select id="comparar-segunda" required><option value="">Selecciona una raza</option>{opciones}</select></label>
-<button class="btn sec" type="submit">Comparar</button>
-</div></form>
+    return f"""<details class="panel razas-comparador" id="comparar-razas" data-comparar-razas>
+<summary>Comparar hasta tres razas de gallinas</summary>
+<p>Compara puesta, color, peso adulto, carácter y clima. Las cifras vienen de cada ficha: son referencias, no una prueba en las mismas condiciones ni una garantía de puesta. «Sin dato en la ficha» no equivale a cero.</p>
+<p class="razas-comparador-ejemplos"><strong>Ejemplos:</strong>
+<a href="?raza1=leghorn&amp;raza2=rhode-island-red#comparar-razas">Leghorn y Rhode Island Red</a> ·
+<a href="?raza1=araucana&amp;raza2=marans&amp;raza3=leghorn#comparar-razas">Azul, chocolate y blanco</a> ·
+<a href="?raza1=gallina-extremena-azul&amp;raza2=andaluza-azul#comparar-razas">Extremeña Azul y Andaluza azul</a></p>
+<form action="razas.html#comparar-razas" method="get" hidden><div class="razas-comparador-campos">
+<label for="comparar-primera">Primera raza<select id="comparar-primera" name="raza1" required><option value="">Selecciona una raza</option>{opciones}</select></label>
+<label for="comparar-segunda">Segunda raza<select id="comparar-segunda" name="raza2" required><option value="">Selecciona una raza</option>{opciones}</select></label>
+<label for="comparar-tercera">Tercera raza (opcional)<select id="comparar-tercera" name="raza3"><option value="">Sin tercera raza</option>{opciones}</select></label>
+</div><div class="razas-comparador-acciones"><button class="btn sec" type="submit">Comparar</button>
+<button class="btn sec" type="button" data-comparar-copiar hidden>Copiar enlace</button></div></form>
 <p data-comparar-estado role="status" aria-live="polite"></p>
 <div class="razas-comparador-resultados" data-comparar-resultados></div>
+<p class="fine"><a href="#comparar-catalogo">Ver la tabla de todo el catálogo</a>.</p>
 <script type="application/json" data-comparar-datos>{datos_json}</script>
 </details>
 """
@@ -613,7 +625,8 @@ def celda_peso(texto):
     utiles = [ln for ln in lineas if re.search(r"gallina|gallo|\d", ln, re.I)]
     if not utiles:
         return resumen(limpio)
-    return resumen(" ".join(utiles[:2]), 140)
+    pares = " / ".join(utiles[:2])
+    return pares if len(pares) <= 165 else pares[:165].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
 
 def tabla_catalogo(fichas, medios):
@@ -953,9 +966,11 @@ def main():
     hub.write_text(t, encoding="utf-8")
     sm = RAIZ / "sitemap.xml"
     s = sm.read_text(encoding="utf-8")
+    fechas_existentes = dict(re.findall(
+        rf"<loc>{re.escape(SITIO)}/razas/([^<]+)\.html</loc><lastmod>([^<]+)</lastmod>", s))
     s = re.sub(r"\s*<url><loc>https://granjarentable.com/razas/[^<]*</loc>.*?</url>", "", s)
     nuevas = "\n".join(
-        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{FECHA_HUB}</lastmod></url>"
+        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{max(fechas_existentes.get(slug, ""), datos.get("fecha") or FECHA_DEFECTO) if not medios[slug].get("comparar") else FECHA_HUB}</lastmod></url>"
         for slug, datos, _ in fichas)
     nuevas = f"<url><loc>{SITIO}/razas/huevos-por-color.html</loc><lastmod>{FECHA_HUB}</lastmod></url>\n" + nuevas
     s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc><lastmod>)[^<]*(</lastmod></url>)",

@@ -50,13 +50,13 @@ class RazasFichas(unittest.TestCase):
 
     def test_tabla_y_filtro_espanol_usan_las_fichas(self):
         html = (ROOT / "razas.html").read_text(encoding="utf-8")
-        self.assertEqual(html.count('<th scope="row">'), 47)
+        self.assertEqual(html.count('<th scope="row">'), 50)
         self.assertIn("Razas españolas y autóctonas", html)
         self.assertIn(">Euskal Oiloa</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Cubalaya</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Araucana</a></h3>\n<p class=\"raza-etiqueta\">", html)
         datos = json.loads((ROOT / "js/test-razas-datos.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))
-        self.assertEqual(len(datos), 47)
+        self.assertEqual(len(datos), 50)
 
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
@@ -312,12 +312,19 @@ class RazasFichas(unittest.TestCase):
                 self.assertIn("<h2>Preguntas frecuentes</h2>", html)
             titulos.append(titulo)
             descripciones.append(desc)
-        leghorn = (ROOT / "razas/leghorn.html").read_text(encoding="utf-8")
-        self.assertEqual(leghorn.count("#alimenta-ponedoras"), 3)
-        self.assertNotIn("#guia-empezar", leghorn)
-        sussex = (ROOT / "razas/sussex.html").read_text(encoding="utf-8")
-        self.assertEqual(sussex.count("#guia-empezar"), 3)
-        self.assertNotIn("#alimenta-ponedoras", sussex)
+        for slug, destino, otro in (
+            ("leghorn", "#alimenta-ponedoras", "#guia-empezar"),
+            ("sussex", "#guia-empezar", "#alimenta-ponedoras"),
+        ):
+            html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            # A common compact promotion can recommend a different ebook.
+            # Only the two editorial CTAs and their matching photo banner must agree.
+            ctas = re.findall(r'<p class="gr-cta-guia">.*?</p>', html)
+            self.assertEqual(len(ctas), 2)
+            self.assertTrue(all(destino in cta and otro not in cta for cta in ctas))
+            banner = re.search(r'<p class="gr-banner-foto"><a href="([^"]+)"><img src="../img/banners/razas/banner-ebooks', html)
+            self.assertIsNotNone(banner)
+            self.assertTrue(banner[1].endswith(destino))
         for slug in ("ayam-cemani", "cubalaya", "sedosa-silkie"):
             html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
             self.assertNotIn("carne o doble propósito", html, slug)
