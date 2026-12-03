@@ -19,6 +19,8 @@ relacionados:
   - empezar-con-10-gallinas-ponedoras
 ---
 
+[Compara Araucana, Marans y Leghorn](/razas.html?raza1=araucana&raza2=marans&raza3=leghorn#comparar-razas) para ver de un vistazo el color del huevo, la puesta de referencia y el peso de cada raza.
+
 ## Por qué algunos huevos salen azules
 
 El color de la cáscara no lo pone la gallina por fuera como si pintara: lo decide su genética. En los huevos azules, el pigmento responsable es la biliverdina, un pigmento derivado de la bilis, que se deposita en toda la cáscara mientras esta se forma. Por eso un huevo azul es azul por dentro y por fuera: si rompes la cáscara y miras el interior, verás el mismo color. Con los huevos marrones pasa lo contrario: el pigmento marrón se aplica al final, solo por fuera, como una capa de pintura.
