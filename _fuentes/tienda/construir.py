@@ -1296,6 +1296,8 @@ def main():
         print("\n".join(errores[:40]), file=sys.stderr)
         print(f"{len(errores)} errores", file=sys.stderr)
         return 1
+    from retirar_blu_kote import retirar_blu_kote
+    retirar_blu_kote(RAIZ)
     print("Comprobación interna: enlaces, tag y schema correctos.")
     return 0
 

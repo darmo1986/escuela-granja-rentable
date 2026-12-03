@@ -242,3 +242,18 @@ assert.match(conversionContext.convertir(24.99, true), /488 MXN · 22,81 €.*27
 assert.match(conversionContext.convertir(14.99, true), /292 MXN · 13,68 €.*sin envío ni impuestos/);
 assert.match(conversionContext.convertir(24.99, false), /459 MXN · 22,33 €.*El cargo sigue en USD/);
 console.log('Escaparate: 7 Amazon por página, 7 ebooks en portada y 6 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
+
+const botiquin = read('tienda/c/salud-y-botiquin/index.html');
+const catalogo = read('tienda/catalogo.json');
+for (const [slug, asin, etiqueta] of [
+  ['blu-kote-de-dr-naylor-pulverizador-de-4-oz', 'B000HHS6YS', '76f27e86-a8c6-decc-c987-a06b7462ad53'],
+  ['blu-kote-de-dr-naylor-en-aerosol-128-g', 'B078YGGTGJ', '0eac2ecf-e454-59fe-3bb1-a409a182f969'],
+]) {
+  const aviso = read('tienda/p/' + slug + '/index.html');
+  assert.match(aviso, /No recomendado para ponedoras ni aves de carne/);
+  assert.ok(aviso.includes('dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=' + etiqueta));
+  assert.doesNotMatch(aviso, /data-recomendacion|amazon\.com\/dp\//);
+  for (const html of [shop, botiquin, catalogo]) {
+    assert.ok(!html.includes(slug) && !html.includes(asin), 'sin recomendación de ' + slug);
+  }
+}
