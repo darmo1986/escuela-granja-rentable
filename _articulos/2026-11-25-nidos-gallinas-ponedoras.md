@@ -4,6 +4,7 @@ titulo_seo: "Nidos para ponedoras: medidas, cama y ubicación"
 descripcion: "Medidas del nido ideal, cuántos poner por gallina, qué cama usar y dónde colocarlos para tener huevos limpios."
 categoria: ponedoras
 fecha: 2026-11-25
+actualizado: 2026-12-03
 borrador: false
 imagen: "img/blog/nidos-gallinas-ponedoras-envato.webp"
 imagen_og: "img/blog/nidos-gallinas-ponedoras-envato-og.webp"
@@ -15,7 +16,7 @@ relacionados:
   - fotoperiodo-gallinas-ponedoras
 ---
 
-Si las gallinas ponen en el suelo, en el corral o cada día en un rincón distinto, casi siempre el problema son los nidos: incómodos, mal ubicados o con pocos para el grupo. Un buen nido es oscuro, tranquilo y con cama mullida; con eso, la mayoría prefiere poner dentro y los huevos salen más limpios y con menos roturas.
+Si las gallinas ponen en el suelo, en el corral o cada día en un rincón distinto, empieza por revisar los nidos: si son incómodos, están mal ubicados o no bastan para el grupo, pueden poner fuera. Un buen nido es oscuro, tranquilo y con cama mullida; con eso, la mayoría prefiere poner dentro y los huevos salen más limpios y con menos roturas.
 
 ## Medidas y cuántos nidos poner
 
@@ -37,6 +38,8 @@ Evita los nidos a pleno sol o junto a la puerta de paso: el calor y el trasiego 
 
 ## Si ponen fuera del nido
 
-Primero comprueba lo básico: ¿hay nidos suficientes, están secos y en penumbra? Muchas veces Basta con arreglar eso. Poner unos huevos falsos o pelotas en el nido ayuda a que las jóvenes entiendan dónde poner.
+Primero comprueba lo básico: ¿hay nidos suficientes, están secos y en penumbra? Si el nidal está elevado, comprueba que las aves puedan entrar sin un salto difícil; una rampa estable puede facilitar el acceso. Poner unos huevos falsos o pelotas en el nido ayuda a que las jóvenes entiendan dónde poner.
 
 Si aun con buenos nidos hay huevos en el suelo, mira el resto del gallinero: estrés, luz excesiva o problemas de manejo también cortan o desordenan la puesta. La guía de [por qué no ponen](por-que-mis-gallinas-no-ponen-huevos.html) repasa las causas más comunes, y si los huevos salen sucios o rotos, revisa [problemas del gallinero](problemas-gallinero-picaje-huevos-rotos-humedad.html) para ajustar cama y manejo.
+
+En el [Short sobre los huevos en el suelo](https://www.youtube.com/shorts/f42A6loX5hk) puedes ver cuatro comprobaciones: ubicación, acceso, nidal favorito y cama. Cambia una cosa cada vez y anota durante varios días dónde encuentras los huevos.

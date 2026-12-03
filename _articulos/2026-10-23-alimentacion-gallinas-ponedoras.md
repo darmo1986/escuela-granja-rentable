@@ -4,7 +4,7 @@ titulo_seo: "Qué comen las gallinas ponedoras: guía completa"
 descripcion: "Qué comen las ponedoras: pienso de puesta, agua y calcio, y cómo pasar el precio de tu saco a coste por docena."
 categoria: alimentacion
 fecha: 2026-10-23
-actualizado: 2026-11-08
+actualizado: 2026-12-03
 borrador: false
 imagen: "img/blog/alimentacion-gallinas-ponedoras.webp"
 imagen_og: "img/blog/alimentacion-gallinas-ponedoras-og.webp"
@@ -23,6 +23,8 @@ fuentes:
 La base es un pienso de puesta, agua limpia siempre disponible y no usar restos de cocina como ración. No hay un gramo único que sirva en España y en América: el precio y el consumo los pones tú.
 
 La calculadora de rentabilidad de esta web usa, para un ave de tamaño medio en puesta, un rango orientativo de 110–125 g al día y 16–17 % de proteína. El programa los marca como rangos, no como ficha de una guía de manejo. No los copies a tu lote como si los hubieras pesado. Pesa lo que sale del saco y léelo en la etiqueta. Cómo leerla está en [la etiqueta del pienso](leer-etiqueta-pienso-aves.html).
+
+Si quieres ofrecer verde, la [guía de forraje hidropónico para gallinas](forraje-hidroponico-gallinas.html) compara diez semillas y explica cómo probar una bandeja sin cambiar el pienso base.
 
 ## Qué hace cada parte
 
