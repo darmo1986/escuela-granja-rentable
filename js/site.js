@@ -685,6 +685,16 @@
           var fechaEl = form.querySelector("[name=fecha_inicio]");
           if (fechaEl) iso = fechaEl.value;
           entregarLista(msg, iso);
+        } else if (tipo === "hojas") {
+          if (msg) {
+            msg.textContent = "Listo. Aquí tienes tus 5 hojas de registro: ";
+            var enlaceHojas = document.createElement("a");
+            enlaceHojas.href = "hojas/1-granja-rentable-5-hojas-de-registro.pdf";
+            enlaceHojas.textContent = "descargar el PDF";
+            enlaceHojas.setAttribute("download", "");
+            msg.appendChild(enlaceHojas);
+            msg.appendChild(document.createTextNode(". Imprímelas y empieza hoy."));
+          }
         } else {
           say("Listo. Guardamos tu registro. Te escribimos a ese correo cuando haya novedad.");
         }
