@@ -50,13 +50,13 @@ class RazasFichas(unittest.TestCase):
 
     def test_tabla_y_filtro_espanol_usan_las_fichas(self):
         html = (ROOT / "razas.html").read_text(encoding="utf-8")
-        self.assertEqual(html.count('<th scope="row">'), 50)
+        self.assertEqual(html.count('<th scope="row">'), 53)
         self.assertIn("Razas españolas y autóctonas", html)
         self.assertIn(">Euskal Oiloa</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Cubalaya</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Araucana</a></h3>\n<p class=\"raza-etiqueta\">", html)
         datos = json.loads((ROOT / "js/test-razas-datos.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))
-        self.assertEqual(len(datos), 50)
+        self.assertEqual(len(datos), 53)
 
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
@@ -227,14 +227,19 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("Wikimedia Commons", guia)
         self.assertIn("<figcaption>", guia)
         self.assertIn("huevos-por-color.html", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
+        medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
         for ruta in (ROOT / "razas").glob("*.html"):
             if ruta.name == "huevos-por-color.html":
                 continue
-            self.assertIn('href="huevos-por-color.html"', ruta.read_text(encoding="utf-8"), ruta.name)
+            ficha = ruta.read_text(encoding="utf-8")
+            if medios[ruta.stem].get("sin_color_documentado"):
+                self.assertNotIn('href="huevos-por-color.html"', ficha, ruta.name)
+            else:
+                self.assertIn('href="huevos-por-color.html"', ficha, ruta.name)
 
     def test_galerias_solo_con_una_segunda_foto_verificada(self):
         medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
-        con_galeria = {"cubalaya", "delaware", "euskal-oiloa", "galina-de-mos", "penedesenca", "utrerana"}
+        con_galeria = {"araucana", "cubalaya", "delaware", "euskal-oiloa", "galina-de-mos", "penedesenca", "utrerana"}
         self.assertEqual(set(slug for slug, m in medios.items() if m.get("galeria")), con_galeria)
         criaderos = (ROOT / "criaderos.html").read_text(encoding="utf-8")
         self.assertIn("overflow-wrap:anywhere", criaderos)
@@ -338,6 +343,26 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("<lastmod>2026-11-29</lastmod>", sitemap)
         robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Sitemap: https://granjarentable.com/sitemap.xml", robots)
+
+    def test_brasil_fotos_con_credito_y_color_no_inventado(self):
+        hub = (ROOT / "razas.html").read_text(encoding="utf-8")
+        area = hub.split('id="latinoamerica"', 1)[1].split("</section>", 1)[0]
+        self.assertIn("raza3=peloco#comparar-razas", area)
+        guia = (ROOT / "razas/huevos-por-color.html").read_text(encoding="utf-8")
+        for slug in ("canela-preta", "caneluda-do-catole", "peloco"):
+            self.assertIn(f'href="razas/{slug}.html"', area)
+            ficha = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            self.assertIn("Débora Carvalho y Ronaldo Vasconcelos", ficha)
+            self.assertIn("https://creativecommons.org/licenses/by/4.0/", ficha)
+            self.assertIn("conserva el rótulo original", ficha)
+            self.assertIn(f'https://granjarentable.com/razas/{slug}.html', ficha)
+        self.assertNotIn("caneluda-do-catole.html", guia)
+        self.assertIn("canela-preta.html", guia)
+        self.assertIn("peloco.html", guia)
+        araucana = (ROOT / "razas/araucana.html").read_text(encoding="utf-8")
+        self.assertIn("Mónica Gandarillas", araucana)
+        self.assertIn('href="../criaderos.html#chile"', araucana)
+        self.assertIn('"dateModified": "2026-12-03"', araucana)
 
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
