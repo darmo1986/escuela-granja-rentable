@@ -30,12 +30,13 @@ En esta guía aprenderás a calcular el coste por docena con **tus propios datos
 | Qué quieres saber | Cuenta | Resultado |
 | --- | --- | --- |
 | Solo pienso por docena producida | 14 ÷ (120 ÷ 12) | 1,40 |
+| Solo pienso por docena aprovechable | 14 ÷ (108 ÷ 12) | 1,56 |
 | Coste completo por docena producida, antes de vender | 24 ÷ (120 ÷ 12) | 2,40 |
 | Coste total a cubrir por docena vendida | (24 + 4) ÷ (96 ÷ 12) | 3,50 |
 
 Si cobras 3 por docena vendida, entran 24 y salen 28: faltan 4 para cubrir el coste de esa semana con las ventas. El autoconsumo no se cuenta como ingreso. Son cifras inventadas para enseñar la cuenta, no precios ni márgenes típicos.
 
-**Haz tu cálculo:** usa la [calculadora de pienso por docena](../calculadoras.html#coste-docena) para medir solo el alimento. Si aún no tienes los datos, empieza con la [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). El resto de esta guía te ayuda a sumar los otros costes.
+**Haz tu cálculo:** usa la [calculadora de pienso por docena](../calculadoras.html#coste-docena) para medir solo el alimento. Si aún no tienes los datos, empieza con la [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). Para usar la calculadora con este ejemplo, introduce 108 huevos aprovechables, no los 120 recogidos ni los 96 vendidos. Si el pienso costó 0,50 por kg y usaste 28 kg, obtendrás 1,56 por docena aprovechable. Mantén el mismo denominador al comparar semanas.
 
 ## 1. Qué significa el coste de producción por docena
 
@@ -493,6 +494,6 @@ Las fórmulas económicas de este artículo son relaciones aritméticas generale
 3. **Merck Veterinary Manual — Nutritional Requirements of Poultry.** Referencia sobre necesidades nutricionales y factores que afectan al consumo de alimento y agua.  
    [https://www.merckvetmanual.com/poultry/nutrition-and-management-poultry/nutritional-requirements-of-poultry](https://www.merckvetmanual.com/poultry/nutrition-and-management-poultry/nutritional-requirements-of-poultry)
 
-**Metodología editorial:** todas las fórmulas están planteadas para introducir datos reales del lector. No se han utilizado precios de mercado, consumos, rendimientos ni beneficios hipotéticos. Los costes deben asignarse al periodo y actividad correspondientes, evitando duplicidades.
+**Metodología editorial:** todas las fórmulas están planteadas para introducir datos reales del lector. El ejemplo semanal es ficticio; no usa precios de mercado ni representa un rendimiento real. Los costes deben asignarse al periodo y actividad correspondientes, evitando duplicidades.
 
 **Nota editorial:** Este contenido es divulgativo. El tratamiento fiscal y contable puede variar según el país, el régimen de actividad y la legislación aplicable.
