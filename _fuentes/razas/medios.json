@@ -891,12 +891,12 @@
  "gallina-empordanesa": {
   "nombre": "Empordanesa",
   "titulo": "Gallina Empordanesa: puesta y cuidados | Granja Rentable",
-  "alt": "Gallina Empordanesa de la variedad blanquirossa",
+  "alt": "Grupo de gallinas Empordanesas al aire libre, fotografiado por el Consell Comarcal del Baix Empordà",
   "credito": {
-   "autor": "Pere Serafi",
-   "licencia": "CC BY-SA 3.0",
-   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Gallina.jpeg",
+   "autor": "Consell Comarcal del Baix Empordà",
+   "licencia": "CC BY-SA 2.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Pollastre_Empord%C3%A0.jpg",
    "nota": "convertida a WebP, sin recorte"
   },
   "comparar": true
