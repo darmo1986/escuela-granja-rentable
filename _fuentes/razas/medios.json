@@ -32,7 +32,21 @@
   "youtube": {
    "id": "UblUabstp4U",
    "titulo": "Huevos de Colores: Cómo Vender la Docena a 5€ con Araucana y Marans"
-  }
+  },
+  "galeria": [
+   {
+    "archivo": "araucana-kollonca-mapuche.webp",
+    "alt": "Gallo rojizo y gallina negra del tipo tradicional Kollonca, en Chile",
+    "credito": {
+     "autor": "Mónica Gandarillas",
+     "licencia": "CC BY-SA 4.0",
+     "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "fuente": "https://commons.wikimedia.org/wiki/File:Gallo_y_gallina_araucana_-_colloncos.jpg",
+     "nota": "convertida a WebP, redimensionada sin recorte"
+    }
+   }
+  ],
+  "criaderos_href": "../criaderos.html#chile"
  },
  "australorp": {
   "nombre": "Australorp",
@@ -927,5 +941,45 @@
    "ilustracion": true
   },
   "comparar": true
+ },
+ "canela-preta": {
+  "nombre": "Canela-Preta",
+  "titulo": "Gallina Canela-Preta: origen y huevos de color",
+  "alt": "Lote Canela-Preta identificado con las letras CP en la figura del estudio",
+  "comparar": true,
+  "credito": {
+   "autor": "Débora Carvalho y Ronaldo Vasconcelos",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "https://www.mdpi.com/2076-2615/10/10/1857",
+   "nota": "figura 1, panel CP extraído y redimensionado; conserva el rótulo original"
+  }
+ },
+ "caneluda-do-catole": {
+  "nombre": "Caneluda do Catolé",
+  "titulo": "Gallina Caneluda do Catolé: origen y tamaño del huevo",
+  "alt": "Lote Caneluda do Catolé entre hierba, identificado como Can en la figura del estudio",
+  "comparar": true,
+  "credito": {
+   "autor": "Débora Carvalho y Ronaldo Vasconcelos",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "https://www.mdpi.com/2076-2615/10/10/1857",
+   "nota": "figura 1, panel Can extraído y redimensionado; conserva el rótulo original"
+  },
+  "sin_color_documentado": true
+ },
+ "peloco": {
+  "nombre": "Peloco",
+  "titulo": "Gallina Peloco: origen, plumaje y color del huevo",
+  "alt": "Lote Peloco con aves de varios colores, identificado como Pel en la figura del estudio",
+  "comparar": true,
+  "credito": {
+   "autor": "Débora Carvalho y Ronaldo Vasconcelos",
+   "licencia": "CC BY 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+   "fuente": "https://www.mdpi.com/2076-2615/10/10/1857",
+   "nota": "figura 1, panel Pel extraído y redimensionado; conserva el rótulo original"
+  }
  }
 }

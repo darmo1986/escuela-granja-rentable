@@ -107,7 +107,8 @@ def en_linea(t):
     t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
     t = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", t)
     def enlace(texto, url):
-        return f'<a href="{url}" rel="nofollow noopener">{texto}</a>'
+        rel = "" if url.startswith(SITIO + "/") else ' rel="nofollow noopener"'
+        return f'<a href="{url}"{rel}>{texto}</a>'
     t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
                lambda m: enlace(m.group(1), m.group(2)), t)
     t = re.sub(r'(?<!href=")(https?://[^\s<)"]+)',
@@ -339,7 +340,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     ld = {
         "@context": "https://schema.org", "@type": "Article",
         "headline": medio.get("headline") or f"{h1}: ficha de raza", "description": desc, "inLanguage": "es",
-        "image": img_abs, "datePublished": fecha, "dateModified": fecha,
+        "image": img_abs, "datePublished": fecha, "dateModified": datos.get("actualizado") or fecha,
         "mainEntityOfPage": url,
         "author": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
         "publisher": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
@@ -419,7 +420,8 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     if parecidas:
         items = "".join(f'<li><a href="{esc(otro)}.html">{esc(nombre)}</a></li>' for otro, nombre in parecidas)
         relacionadas += f'<h2>Razas parecidas</h2>\n<p>Comparten aptitud o color de huevo con esta ficha. El dato sale de sus propias fichas.</p>\n<ul>\n{items}\n</ul>'
-    botones = '<a class="btn sec" href="../criaderos.html">Dónde conseguirla</a> <a class="btn sec" href="../razas.html">Ver todas las razas</a>'
+    criaderos_href = esc(medio.get("criaderos_href", "../criaderos.html"))
+    botones = f'<a class="btn sec" href="{criaderos_href}">Dónde conseguirla</a> <a class="btn sec" href="../razas.html">Ver todas las razas</a>'
     if medio.get("comparar"):
         botones += f' <a class="btn sec" href="../razas.html?raza1={esc(slug)}#comparar-razas">Comparar esta raza</a>'
     if medio.get("test"):
@@ -746,10 +748,10 @@ GRUPOS_COLOR = (
 
 
 def bloque_latam(fichas, medios):
-    """Solo razas cuyo texto ya publicado habla de Latinoamérica, y países que ya tienen sección."""
+    """Fichas regionales y enlaces al directorio donde existe la sección del país."""
     cuerpos = {slug: cuerpo for slug, _, cuerpo in fichas}
     entradas = (
-        ("araucana", ("Chile.",), "La ficha sitúa el origen en Chile.", ("criaderos.html#chile", "Criaderos publicados en Chile")),
+        ("araucana", ("Chile.", "Kollonca", "Ketro"), "Chile: conoce la Kollonca, la Ketro y la Araucana de estándar internacional.", ("criaderos.html#chile", "Criaderos publicados en Chile")),
         ("cubalaya", ("autóctona de Cuba",), "La ficha la describe como la gallina autóctona de Cuba.", None),
         ("cuello-desnudo", ("América Latina", "México"), "La ficha habla de gallinas criollas de cuello desnudo en México y de su interés en América Latina.", ("criaderos.html#mexico", "Criaderos publicados en México")),
     )
@@ -763,15 +765,25 @@ def bloque_latam(fichas, medios):
         extra = (
             f' <a href="{enlace[0]}">{esc(enlace[1])}</a>.'
             if enlace else
-            " El directorio de criaderos no tiene una sección de Cuba."
+            " El directorio de criaderos no tiene una sección de Cuba." if slug == "cubalaya" else ""
         )
         items.append(f'<li><a href="razas/{slug}.html">{esc(nombre)}</a>. {esc(frase)}{extra}</li>')
+    brasil = (
+        ("canela-preta", "Brasil, estado de Piauí", "Piauí: de doble propósito, con cáscaras de varios colores."),
+        ("caneluda-do-catole", "Brasil, sudoeste del estado de Bahía", "Bahía: de patas largas, con huevos de mayor peso que los de la Peloco en un estudio."),
+        ("peloco", "Brasil, sudoeste de Bahía", "Bahía: de doble propósito, con emplume juvenil más tardío."),
+    )
+    for slug, origen, frase in brasil:
+        if origen not in cuerpos.get(slug, ""):
+            raise SystemExit(f"latam: origen no verificado en la ficha {slug}")
+        items.append(f'<li><a href="razas/{slug}.html">{esc(medios[slug]["nombre"])}</a>. {esc(frase)}</li>')
     return (
         '<section id="latinoamerica">\n'
         '<h2>Razas de interés en Latinoamérica</h2>\n'
-        '<p>Solo entran razas que ya tienen ficha y cuyo texto habla de Latinoamérica. '
-        'Los enlaces de país llevan al directorio ya publicado. No se añaden criaderos ni datos.</p>\n'
-        '<ul>\n' + "\n".join(items) + "\n</ul>\n</section>\n"
+        '<p>Explora gallinas criollas de Brasil y aves de interés para criar en Chile, Cuba y México. Cada ficha distingue los rasgos documentados de los datos que faltan.</p>\n'
+        '<ul>\n' + "\n".join(items) + "\n</ul>\n"
+        '<p><a class="btn sec" href="?raza1=canela-preta&amp;raza2=caneluda-do-catole&amp;raza3=peloco#comparar-razas">'
+        'Comparar las tres gallinas criollas de Brasil</a></p>\n</section>\n'
     )
 
 
@@ -784,6 +796,10 @@ def pagina_colores(fichas, medios, dims, piezas):
     orden = []
     for slug, _, cuerpo in fichas:
         color = seccion(cuerpo, ["Color del huevo"])
+        if medios[slug].get("sin_color_documentado"):
+            if color:
+                raise SystemExit(f"{slug}: revisar marca de color no documentado")
+            continue
         if not color:
             raise SystemExit(f"{slug}: sin sección Color del huevo")
         grupos = grupos_de_color(color)
@@ -970,7 +986,7 @@ def main():
         rf"<loc>{re.escape(SITIO)}/razas/([^<]+)\.html</loc><lastmod>([^<]+)</lastmod>", s))
     s = re.sub(r"\s*<url><loc>https://granjarentable.com/razas/[^<]*</loc>.*?</url>", "", s)
     nuevas = "\n".join(
-        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{max(fechas_existentes.get(slug, ""), datos.get("fecha") or FECHA_DEFECTO) if not medios[slug].get("comparar") else FECHA_HUB}</lastmod></url>"
+        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{max(fechas_existentes.get(slug, ""), (datos.get("actualizado") or datos.get("fecha") or FECHA_DEFECTO)) if not medios[slug].get("comparar") else FECHA_HUB}</lastmod></url>"
         for slug, datos, _ in fichas)
     nuevas = f"<url><loc>{SITIO}/razas/huevos-por-color.html</loc><lastmod>{FECHA_HUB}</lastmod></url>\n" + nuevas
     s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc><lastmod>)[^<]*(</lastmod></url>)",

@@ -7,7 +7,7 @@ const html = fs.readFileSync(path.join(root, "razas.html"), "utf8");
 const entries = JSON.parse(html.match(/<script type="application\/json" data-comparar-datos>(.*?)<\/script>/s)[1]);
 const script = fs.readFileSync(path.join(root, "js/comparar-razas.js"), "utf8");
 const keys = Object.keys(entries);
-assert.equal(keys.length, 50);
+assert.equal(keys.length, 53);
 const fresh = ["gallina-empordanesa", "gallina-extremena-azul", "valenciana-chulilla"];
 for (const slug of fresh) {
   assert(entries[slug][3]);
@@ -43,6 +43,10 @@ function setup(url = "https://granjarentable.com/razas.html") {
     copied:()=>copied, flush:()=>jobs.splice(0).forEach(fn=>fn()), submit:()=>form.events.submit({preventDefault(){}})};
 }
 const base = "https://granjarentable.com/razas.html";
+const br = setup(base+"?raza1=canela-preta&raza2=caneluda-do-catole&raza3=peloco#comparar-razas");
+const brRows = br.result.children[0].children[2].children;
+assert.equal(brRows[2].children[2].textContent,"Sin dato en la ficha");
+assert(brRows[3].children.slice(1).every(cell=>cell.textContent==="Sin dato en la ficha"));
 const v = setup(base+"?raza1="+fresh[0]+"#comparar-razas"); v.flush();
 assert.equal(v.panel.scrolls,1); assert.equal(v.panel.open,true); assert.equal(v.selects[0].value,fresh[0]);
 assert.equal(v.result.children.length,0);
@@ -60,9 +64,9 @@ assert.equal(p.share.hidden,false);
     t.selects[0].value=keys[i]; t.selects[1].value=keys[j]; t.submit();
     assert.equal(t.result.children[0].children[1].children[0].children.length,3); pairs++;
   }
-  assert.equal(pairs,1225);
+  assert.equal(pairs,1378);
   t.selects[2].value=t.selects[0].value; t.selects[2].events.change(); t.submit();
   assert.match(t.status.textContent,/distintas/); assert.equal(t.result.children.length,0);
   assert.equal(t.share.hidden,true); assert.equal(t.location.search,"");
-  console.log("1.225 parejas, selección triple, pesos por sexo, datos ausentes y enlaces comprobados");
+  console.log("1.378 parejas, selección triple, pesos por sexo, datos ausentes y enlaces comprobados");
 })().catch(err => {console.error(err); process.exitCode = 1;});

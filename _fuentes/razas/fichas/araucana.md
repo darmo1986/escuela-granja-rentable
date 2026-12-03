@@ -4,6 +4,7 @@ titulo_seo: "Araucana: ficha de raza | Granja Rentable"
 descripcion: "Gallina de origen chileno que pone huevo azul. El color está en toda la cáscara, no solo por fuera."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-03
 borrador: false
 slug: "araucana"
 ---
@@ -52,6 +53,12 @@ Para quien quiere huevo azul de verdad y aves tranquilas. También para criadore
 
 Compra a criadores de raza pura. Muchas aves que ponen huevo azul son cruces, y como el huevo azul, los mechones de las orejas y la falta de cola son genes dominantes, es difícil distinguirlas. [1]
 
+## Gallina Mapuche: Kollonca, Ketro y Araucana
+
+En Chile se documentan varios tipos tradicionales. La **Kollonca** no tiene cola y se asocia a huevos azul verdosos. La **Ketro** tiene cola y penachos junto a las mejillas; puede poner huevos marrones o azul verdosos. La **Kollonca de aretes** combina falta de cola y penachos, los rasgos con los que se difundió un estándar de Araucana fuera de Chile. No todas las gallinas mapuches se ajustan a ese estándar. [4][5]
+
+Si buscas aves en Chile, consulta la [sección chilena del directorio](https://granjarentable.com/criaderos.html#chile). Pregunta por el tipo que mantiene el criador y confirma la disponibilidad directamente.
+
 ## Cómo es la Araucana
 
 > Las características son tendencias de raza, no garantías para cada ave.
@@ -89,5 +96,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 1. The Livestock Conservancy, «Araucana Chickens». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/araucana-chicken/ : Castelló (1914, 1921), importación en 1924, APA en 1976, gallo 5 lb y gallina 4 lb, 150–200 huevos al año, huevo azul, temperamento, estado crítico, problema de los cruces.
 2. The Poultry Club of Great Britain, «Araucana». https://www.poultryclub.org/breeds/chickens/soft-feather-light/araucana/ : origen en Arauco y su escaso cruce con aves europeas, George Malcolm, huevo azul o verde con el color en toda la cáscara.
 3. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : resistente al frío, tranquila, se pone clueca, huevo azul.
+4. [Universidad Austral de Chile: puesta en valor y conservación de la gallina mapuche](https://diario.uach.cl/investigacion-uach-puesta-en-valor-y-conservacion-de-la-gallina-mapuche-a-traves-del-genotipado-para-el-huevo-azul/)
+5. [Rojas y colaboradores: caracterización de gallinas mapuches en Diguillín, Ñuble](https://publicaciones.unach.cl/index.php/rcci/article/view/e7)
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados.
