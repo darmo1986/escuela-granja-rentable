@@ -4,7 +4,7 @@ titulo_seo: "Agua para gallinas: bebederos y errores"
 descripcion: "Cuánta agua bebe una ponedora, qué bebedero conviene según tu gallinero, a qué altura ponerlo y los errores que dejan al lote sin agua un día."
 categoria: alimentacion
 fecha: 2026-10-13
-borrador: true
+borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras.webp"
 imagen_og: "img/blog/agua-gallinas-ponedoras-og.webp"
 imagen_alt: "Gallinas ponedoras en un corral junto a un bebedero de plato rojo con agua"

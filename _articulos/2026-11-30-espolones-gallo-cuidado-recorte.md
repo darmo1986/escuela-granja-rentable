@@ -4,7 +4,7 @@ titulo_seo: "Espolones del gallo: cuidado y recorte seguro"
 descripcion: "Qué son los espolones del gallo, cuándo conviene recortarlos y cómo hacerlo sin hacerle daño ni dejarlo indefenso."
 categoria: gallos
 fecha: 2026-11-30
-borrador: true
+borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
 imagen_alt: "Gallo adulto sano de pie sobre cama limpia durante una revisión de salud en el gallinero"
