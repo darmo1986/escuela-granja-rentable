@@ -10,7 +10,7 @@ const shop = read('tienda/index.html');
 const ebooks = read('ebooks/index.html');
 const catalogSize = JSON.parse(read('tienda/catalogo.json')).length;
 
-for (const [name, html, expectedBooks] of [['portada', home, 4], ['recomendados', landing, 3]]) {
+for (const [name, html, expectedBooks] of [['portada', home, 7], ['recomendados', landing, 6]]) {
   const amazon = [...html.matchAll(/<a class="gr-venta-card"[^>]*>/g)].map(m => m[0]);
   const libros = [...html.matchAll(/<a class="gr-venta-card gr-venta-ebook"[^>]*>/g)].map(m => m[0]);
   assert.equal(amazon.length, 7, name + ': siete productos');
@@ -241,4 +241,4 @@ vm.runInNewContext(merchSiteSource.slice(conversionStart, conversionEnd) + '\ngl
 assert.match(conversionContext.convertir(24.99, true), /488 MXN · 22,81 €.*27 de noviembre de 2026/);
 assert.match(conversionContext.convertir(14.99, true), /292 MXN · 13,68 €.*sin envío ni impuestos/);
 assert.match(conversionContext.convertir(24.99, false), /459 MXN · 22,33 €.*El cargo sigue en USD/);
-console.log('Escaparate: 7 Amazon por página, 4 ebooks en portada y 3 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
+console.log('Escaparate: 7 Amazon por página, 7 ebooks en portada y 6 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
