@@ -26,7 +26,7 @@
 <p><a class="btn sec" href="/ebooks/#asesoramiento">Ver el Premium</a></p>
 </aside>
 <div class="anuncio-tercio" data-anuncio-tercio></div>
-<p><a href="razas.html">Todas las fichas de razas</a> · <a href="criaderos.html">Buscar criaderos</a></p>
+<p><a href="razas.html#comparar-razas">Ir al comparador de razas</a> · <a href="razas.html">Todas las fichas de razas</a> · <a href="criaderos.html">Buscar criaderos</a></p>
 <footer><a href="cookies.html">Cookies</a></footer></main>
 <script src="js/test-razas-datos.js"></script>
 <script>
@@ -72,11 +72,14 @@ var cautela=P.p1==="carne"&&(P.p2==="calor"||P.p3==="poco")
 ? '<p><strong>Revisa el alojamiento antes de elegir.</strong> Con calor fuerte o un corral pequeño, estas fichas sirven para comparar, no para confirmar que el lote encaje. Comprueba <a href="guia-espacio.html">el espacio disponible</a>, la ventilación y la sombra antes de comprar aves.</p>'
 : '';
 if(!ranking.length){
-v.innerHTML='<h2>Ninguna ficha declara ese objetivo</h2><p>El test solo usa los apartados de aptitud y de color del huevo. Si una ficha no los trae, no entra en el resultado.</p><p><a href="razas.html#comparar-catalogo">Ver la tabla de las 47 fichas</a></p>';
+v.innerHTML='<h2>Ninguna ficha declara ese objetivo</h2><p>El test solo usa los apartados de aptitud y de color del huevo. Si una ficha no los trae, no entra en el resultado.</p><p><a href="razas.html#comparar-catalogo">Ver la tabla de razas</a></p>';
 }else{
 var best=ranking[0];
 var otra=ranking[1]?'<p>Otra opción para tu objetivo: <a href="'+ranking[1].u+'">'+ranking[1].n+'</a>.</p>':'';
-v.innerHTML='<h2>Para empezar a comparar: '+best.n+'</h2>'+cautela+'<p>'+best.d+'</p><p><a class="btn gold" href="'+best.u+'">Ver ficha de '+best.n+' →</a></p>'+otra+'<p><a href="razas.html?filtro='+filtros[P.p1]+'#razas-gallinas">Ver más razas para este objetivo</a></p><p><a href="criaderos.html">Buscar criaderos</a> · <a href="calculadora.html">Calcular costes</a></p>';
+var preseleccion=ranking.slice(0,3).map(function(r){return /^razas\/([a-z0-9-]+)\.html$/.exec(r.u);});
+var comparar=preseleccion.length>1&&preseleccion.every(Boolean)
+? '<p><a class="btn sec" href="razas.html?'+preseleccion.map(function(m,i){return 'raza'+(i+1)+'='+encodeURIComponent(m[1]);}).join('&amp;')+'#comparar-razas">Comparar estas '+preseleccion.length+' razas</a></p>' : '';
+v.innerHTML='<h2>Para empezar a comparar: '+best.n+'</h2>'+cautela+'<p>'+best.d+'</p><p><a class="btn gold" href="'+best.u+'">Ver ficha de '+best.n+' →</a></p>'+otra+comparar+'<p><a href="razas.html?filtro='+filtros[P.p1]+'#razas-gallinas">Ver más razas para este objetivo</a></p><p><a href="criaderos.html">Buscar criaderos</a> · <a href="calculadora.html">Calcular costes</a></p>';
 }
 v.focus({preventScroll:true});
 v.scrollIntoView({block:"nearest",behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
