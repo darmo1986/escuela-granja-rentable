@@ -29,6 +29,11 @@ jobs:
       - name: Comprobar banners, imágenes y tienda antes de publicar
         run: node blog/pruebas/test_escaparate.cjs
 
+      - name: Comprobar el catálogo y el inicio de pago de cada ebook
+        run: |
+          python3 blog/pruebas/test_ebooks_venta.py
+          node blog/pruebas/test_ebooks_checkout.cjs
+
       - name: Limpiar botones heredados de Amazon
         run: python3 _fuentes/tienda/limpiar_destinos.py
 

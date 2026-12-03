@@ -5,7 +5,8 @@ const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '../..');
 const html = fs.readFileSync(path.join(root, 'ebooks/index.html'), 'utf8');
 const script = html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
-const products = ['pienso-hacer', 'pienso-elegir', 'guia-empezar', 'alimenta-ponedoras'];
+const products = ['pienso-hacer', 'pienso-elegir', 'guia-empezar', 'alimenta-ponedoras',
+  'gallinaza-compostaje', 'libro-seguimiento-granja', 'enfermedades-gallinas'];
 function setup() {
   const requests = [];
   const elements = {};
@@ -71,5 +72,20 @@ const settle = () => new Promise(resolve => setImmediate(resolve));
   assert(first.button.disabled);
   assert.equal(second.button.disabled, false);
   assert(second.message.textContent.includes('Has vuelto al catálogo'));
+  for (const product of products) {
+    const test = setup();
+    const item = test.elements[product];
+    item.box.checked = true;
+    item.box.change();
+    item.button.click();
+    assert.equal(test.requests.length, 1);
+    assert.equal(test.requests[0].data.producto, product);
+    assert.equal(test.requests[0].data.accion, 'crear');
+    assert.equal(test.requests[0].data.consentimiento, 'digital-inmediato-v1');
+    const url = 'https://checkout.stripe.com/test/' + product;
+    test.requests[0].resolve({json: () => Promise.resolve({url})});
+    await settle();
+    assert.equal(test.location.href, url);
+  }
   console.log('Checkout comprobado con solicitudes simuladas, concurrencia, fallos y reintento.');
 })().catch(error => {console.error(error);process.exitCode = 1;});
