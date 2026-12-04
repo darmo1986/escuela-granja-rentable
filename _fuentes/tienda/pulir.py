@@ -400,14 +400,14 @@ OVERRIDES = {
         ],
     },
     "B0CPF53QV3": {
-        "titulo": "Malla hardware cloth de 1/2 pulgada, 36 pulgadas por 100 pies",
+        "titulo": "Malla de alambre con abertura de 1/2 pulgada para gallinero",
         "explicacion": [
             "Rollo de malla hardware cloth con aberturas de 1/2 pulgada.",
-            "La variante de este enlace mide 36 pulgadas de alto por 100 pies de largo.",
+            "Si necesitas un rollo de 36 pulgadas de alto por 100 pies de largo, comprueba ambas medidas en la opción seleccionada en Amazon.",
         ],
         "recomendacion": [
             "La recomendamos para cerrar laterales, zócalos y faldones del corral.",
-            "Este enlace abre el rollo de 36 pulgadas por 100 pies.",
+            "Comprueba el calibre y el acabado que indica el vendedor.",
         ],
     },
     "B0CS9LV4RD": {
