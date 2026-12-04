@@ -634,7 +634,7 @@ class Generador(unittest.TestCase):
         self.assertEqual(html.count("js/registro-banners.js"), 1)
         portada = (self.tmp / "index.html").read_text(encoding="utf-8")
         self.assertIn("Ebooks de Granja Rentable", portada)
-        self.assertIn("4 guías en PDF a 3 USD cada una", portada)
+        self.assertIn("Ebooks de Granja Rentable · Guías en PDF", portada)
         self.assertIn("3 USD cada una", portada)
         self.assertNotIn("Pack de ebooks", portada)
         self.assertNotIn("desde 3 USD", portada)
@@ -645,7 +645,7 @@ class Generador(unittest.TestCase):
         self.assertIn("Guías prácticas para tu granja", portada)
         self.assertNotIn("Empieza tu granja", portada.split("<div data-promo-items>", 1)[1].split("</aside>", 1)[0])
         self.assertIn('img/logo-oscuro.svg" alt=""', portada)
-        self.assertIn("Compra ya", portada)
+        self.assertIn('<span class="banner-ebook-cta">Ver los ebooks</span>', portada)
         self.assertIn("utm_campaign=ebook-pack", portada)
         self.assertEqual(portada.count("js/registro-banners.js"), 1)
         paginas = []
