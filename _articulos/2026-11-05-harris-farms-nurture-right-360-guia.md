@@ -4,8 +4,7 @@ titulo_seo: "Harris Farms Nurture Right 360: guía de compra"
 descripcion: "Compara la Nurture Right 360 por manejo, requisitos y funciones; conoce sus límites y qué confirmar antes de comprarla."
 categoria: incubacion
 fecha: 2026-11-05
-borrador: true
-noindex: true
+borrador: false
 imagen: "img/blog/harris-farms-nurture-right-360-incubadora.webp"
 imagen_og: "img/blog/harris-farms-nurture-right-360-incubadora-og.webp"
 imagen_alt: "Incubadora Harris Farms Nurture Right 360 con ventana de visión panorámica y volteo automático"
