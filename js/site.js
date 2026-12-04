@@ -694,6 +694,7 @@
             enlaceHojas.setAttribute("download", "");
             msg.appendChild(enlaceHojas);
             msg.appendChild(document.createTextNode(". Imprímelas y empieza hoy."));
+            setTimeout(function () { try { enlaceHojas.click(); } catch (errDescarga) {} }, 400);
           }
         } else {
           say("Listo. Guardamos tu registro. Te escribimos a ese correo cuando haya novedad.");
