@@ -33,3 +33,12 @@ Lleva también el registro del pienso que entra al galpón cada semana. Con el p
 Preocúpate si el lote deja de ganar peso dos semanas seguidas, si muchos quedan muy por debajo del resto o si aparecen cojeras, jadeo constante o plumas erizadas junto al bajo crecimiento. Esas combinaciones piden revisar ventilación, densidad, cama y calidad del agua antes de pensar en el pienso.
 
 Ante mortalidad que sube, aves que no se levantan o síntomas que afectan a todo el grupo, separa a las peores y consulta al veterinario con tus registros de peso en la mano: con datos semanales el diagnóstico es mucho más rápido. La lista de [enfermedades comunes](enfermedades.html) te ayuda a describir lo que ves con palabras precisas cuando pidas ayuda.
+
+## Material que te hace falta para registrar el crecimiento de los pollos
+
+Estos accesorios ayudan al seguimiento, pero no sustituyen una báscula de capacidad y precisión adecuadas para aves vivas.
+
+- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para registrar pesos, fechas y consumos.
+- [Termohigrómetro Govee H5075 con Bluetooth](../tienda/p/termohigrometro-govee-h5075-con-bluetooth/) — para anotar las condiciones ambientales junto a los datos del lote.
+
+[Ver todo el material para el gallinero →](../tienda/)

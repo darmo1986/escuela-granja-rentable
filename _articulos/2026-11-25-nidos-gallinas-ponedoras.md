@@ -56,3 +56,13 @@ El [Short sobre huevos en el suelo](https://www.youtube.com/shorts/f42A6loX5hk) 
 ## Fuente de manejo
 
 La [guía de bienestar de ponedoras de Defra](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations) explica la preferencia por zonas resguardadas para la puesta. El registro semanal de arriba es una propuesta práctica de Granja Rentable.
+
+## Material que te hace falta para equipar y mantener los nidales
+
+Elige según el tamaño de las aves, el número de nidales y la facilidad de limpieza; observa cómo los utiliza el lote.
+
+- [Nidal reversible de rodillo Hen's Choice, 2 huecos, 21"](../tienda/p/nidal-reversible-de-rodillo-hen-s-choice-2-huecos-21/) — para comparar un nidal de dos compartimentos con recogida por rodillo.
+- [Almohadillas de nidal Eaton, 13 x 13 pulgadas, 10 unidades](../tienda/p/almohadillas-de-nidal-eaton-13-x-13-pulgadas-10-unidades/) — para acondicionar nidales compatibles.
+- [Diez huevos marrones de madera para usar como señuelos en nidales](../tienda/p/diez-huevos-marrones-de-madera-para-usar-como-senuelos-en-nidales/) — como señuelos para orientar la puesta en nidales.
+
+[Ver todo el material para el gallinero →](../tienda/)

@@ -37,3 +37,12 @@ Una guía de extensión sobre [materiales de cama para aves de traspatio](https:
 [Consultar la ficha exacta en Amazon — formato de 4 ft³](https://www.amazon.com/dp/B00AQ4D3EU?tag=granjarentabl-20)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN del formato de 4 ft³ verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar el formato y el volumen en la ficha antes de comprar.*
+
+## Material que te hace falta para mantener la cama seca
+
+El material facilita la limpieza, pero no sustituye revisar ventilación, derrames y humedad.
+
+- [Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³)](../tienda/p/viruta-de-pino-manna-pro-fresh-flakes-para-cama-de-gallinero-4-pies/) — para consultar la cama de pino de la guía.
+- [Recogedor y rastrillo 2 en 1 The Coop Scoop para gallinero](../tienda/p/recogedor-y-rastrillo-2-en-1-the-coop-scoop-para-gallinero/) — para retirar las zonas húmedas o sucias.
+
+[Ver todo el material para el gallinero →](../tienda/)
