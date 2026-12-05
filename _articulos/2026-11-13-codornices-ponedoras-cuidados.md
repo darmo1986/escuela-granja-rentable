@@ -62,12 +62,12 @@ La fotografía de huevos del artículo es ilustrativa: no demuestra la producci�
 
 Al revisar la semana, elige un problema concreto y una forma de comprobar si se ha corregido. Para profundizar, sigue la [alimentación por etapas](codornices-alimentacion-por-etapas.html) y las [señales que requieren consulta](codornices-senales-enfermedad.html).
 
-## Material que te hace falta para la rutina de las codornices ponedoras
+## Material que te hace falta para organizar la rutina de las codornices ponedoras
 
-Estos materiales sirven para organizar la recogida y el manejo diario, sin sustituir una dieta completa. Comprueba dimensiones, seguridad y adecuación a la especie antes de usarlo.
+Estos materiales ayudan a registrar y recoger los huevos, sin sustituir el pienso específico ni la revisión diaria de las aves.
 
-- [Estuches de pulpa para 12 huevos de codorniz, paquete de 50](../tienda/p/estuches-de-pulpa-para-12-huevos-de-codorniz-paquete-de-50/) — envases para clasificar y preparar docenas de huevos de codorniz.
-- [Comedero de suelo Double-Tuf para pollitos, 20 cm](../tienda/p/comedero-de-suelo-double-tuf-para-pollitos-20-cm/) — recipiente para ofrecer pienso si su tamaño resulta apropiado para el lote.
-- [Vitaminas y electrolitos Durvet para aves, pack de 6 sobres](../tienda/p/vitaminas-y-electrolitos-durvet-para-aves-pack-de-6-sobres/) — complemento nutricional de apoyo, cuya necesidad debe valorar un profesional.
+- [Estuches de pulpa para 12 huevos de codorniz, paquete de 50](../tienda/p/estuches-de-pulpa-para-12-huevos-de-codorniz-paquete-de-50/) — para clasificar y preparar docenas de huevos de codorniz.
+- [Comedero de suelo Double-Tuf para pollitos, 20 cm](../tienda/p/comedero-de-suelo-double-tuf-para-pollitos-20-cm/) — para distribuir el alimento si su diseño es seguro para las codornices.
+- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para registrar huevos, consumos e incidencias.
 
 [Ver todo el material para el gallinero →](../tienda/)

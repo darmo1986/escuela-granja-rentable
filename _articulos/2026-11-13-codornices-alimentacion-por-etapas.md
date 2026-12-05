@@ -64,9 +64,9 @@ Para empezar, prepara una ficha con especie, edad, objetivo y alimento actual. E
 
 ## Material que te hace falta para organizar la alimentación de las codornices
 
-Compara estos materiales y confirma siempre la adecuación del alimento y los accesorios a la especie y etapa. Comprueba dimensiones, seguridad y adecuación a la especie antes de usarlo.
+El catálogo no ofrece aquí un pienso completo específico para codornices. Elige la ración de acuerdo con su especie y edad; estos accesorios ayudan a conservarla y distribuirla.
 
-- [Grit de cuarcita Mile Four para pollitos, 4 lb](../tienda/p/grit-de-cuarcita-mile-four-para-pollitos-4-lb/) — grit para pollitos; consulta si corresponde a la dieta y tamaño de tus aves.
-- [Comedero de suelo Double-Tuf para pollitos, 20 cm](../tienda/p/comedero-de-suelo-double-tuf-para-pollitos-20-cm/) — recipiente de suelo para ofrecer alimento, si sus dimensiones permiten un acceso adecuado.
+- [Contenedor hermético Vittles Vault para 40 lb de pienso](../tienda/p/contenedor-hermetico-vittles-vault-para-40-lb-de-pienso/) — para conservar seco el alimento completo específico para codornices.
+- [Comedero de suelo Double-Tuf para pollitos, 20 cm](../tienda/p/comedero-de-suelo-double-tuf-para-pollitos-20-cm/) — para distribuir el alimento si el tamaño y las aberturas permiten un acceso seguro.
 
 [Ver todo el material para el gallinero →](../tienda/)

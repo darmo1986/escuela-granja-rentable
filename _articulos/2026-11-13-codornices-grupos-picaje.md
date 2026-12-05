@@ -61,11 +61,11 @@ Después de cualquier cambio, intensifica las observaciones y compara con tu reg
 
 La meta práctica es un lote en el que puedas comprobar acceso a recursos, descanso y ausencia de lesiones persistentes, con capacidad de actuar cuando alguno de esos puntos falle.
 
-## Material que te hace falta para revisar la convivencia de las codornices
+## Material que te hace falta para revisar la convivencia y el picaje de las codornices
 
-Estos artículos para gallinas sirven como referencia de equipamiento, pero no todos son adecuados para codornices. Comprueba dimensiones, seguridad y adecuación a la especie antes de usarlo.
+El material facilita organizar espacios y enriquecer el recinto; no sustituye revisar densidad, refugios, proporción de machos ni consultar al veterinario ante heridas.
 
-- [Baño de arena de zeolita para gallinas, 6 lb](../tienda/p/bano-de-arena-de-zeolita-para-gallinas-6-lb/) — sustrato para baño de polvo, previa comprobación de su idoneidad para codornices.
-- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de higiene, cambiándolos entre zonas.
+- [Malla galvanizada Land Guard 1/2" para gallinero (19 gauge)](../tienda/p/malla-galvanizada-land-guard-1-2-para-gallinero-19-gauge/) — para valorar una separación segura, con bordes protegidos y aberturas adaptadas a la edad de las aves.
+- [Baño de arena de zeolita para gallinas, 6 lb](../tienda/p/bano-de-arena-de-zeolita-para-gallinas-6-lb/) — para comparar sustratos de baño de polvo, únicamente si se confirma su idoneidad para codornices y se controla el polvo.
 
 [Ver todo el material para el gallinero →](../tienda/)
