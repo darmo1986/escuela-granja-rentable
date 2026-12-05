@@ -99,7 +99,7 @@ TITULO_MAX_EXTRA = {
 VERSION_ACTIVOS = "20261117-anuncios-arriba"
 VERSION_ESTILO = "20261123-menu"
 VERSION_PUBLICIDAD = "20261116-discreto"
-VERSION_BANNERS = "20261130-muestras"
+VERSION_BANNERS = "20261201-catalogo-ebooks"
 VERSION_PORTADA = "20261117-franja"
 VERSION_CSS_PORTADA = "20261123-accesos"
 # Las páginas de Premium (#17) hablan por Messenger. El generador no les vuelve a poner WhatsApp.
@@ -1016,7 +1016,7 @@ def con_utm_interno(url, banner_id):
 
 # Banner opción 1 (elegida por Pablo): logo arriba, titular corto, ilustración
 # a la izquierda (recorte sin texto de la imagen de ChatGPT, img/banners/),
-# precio grande y botón «Compra ya» que lleva a la ficha de compra del ebook.
+# precio grande y un enlace al catálogo o a la ficha del ebook.
 EBOOK_ILUSTRACION = {
     "pack": "banner-empezar",
     "alimenta": "banner-alimenta",
@@ -1080,7 +1080,7 @@ def html_banner_estatico(raiz_url, ebook_clave, amazon_tema, tag, precio="", pue
     id_ebook = id_banner("ebook", ebook_clave)
     enlace = con_utm_interno(raiz_url + href, id_ebook)
     guia = (
-        f"{titulo} · 4 guías en PDF a 3 USD cada una"
+        f"{titulo} · Guías en PDF"
         if ebook_clave == "pack"
         else f"Ebook en PDF: {titulo}"
     )
@@ -1096,7 +1096,7 @@ def html_banner_estatico(raiz_url, ebook_clave, amazon_tema, tag, precio="", pue
         f'<p class="banner-ebook-titulo">{esc(EBOOK_TITULAR[ebook_clave])}</p>'
         f'<p class="banner-ebook-guia">{esc(guia)}</p>'
         f'<p class="banner-ebook-precio">{esc(precio_banner(ebook_clave))}</p>'
-        f'<span class="banner-ebook-cta">Compra ya</span>'
+        f'<span class="banner-ebook-cta">{"Ver los ebooks" if ebook_clave == "pack" else "Compra ya"}</span>'
         f'</div></a></aside>'
     )
     if tag and amazon_tema in AMAZON_POR_TEMA and puesto == "completo":
