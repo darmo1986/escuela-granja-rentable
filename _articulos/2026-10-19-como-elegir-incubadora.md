@@ -73,3 +73,12 @@ Para organizar el resto del proceso, consulta el [curso gratuito](../curso.html)
 ## Fuente y alcance
 
 [Mississippi State University Extension: Hatching Quality Chicks](https://extension.msstate.edu/publications/hatching-quality-chicks), apartados de equipos, preparación, temperatura, humedad y volteo. La tabla de preguntas y el cálculo energético son herramientas editoriales, no un ensayo de producto ni una promesa de eclosión. Usa siempre las instrucciones vigentes de tu modelo.
+
+## Material que te hace falta para elegir una incubadora y preparar la criadora
+
+Compara el equipo con la especie, la capacidad y el manual; la incubadora no garantiza una eclosión.
+
+- [Incubadora Nurture Right 360 de Harris Farms (22 huevos)](../tienda/p/incubadora-nurture-right-360-de-harris-farms-22-huevos/) — para comparar capacidad, controles y volteo del modelo.
+- [Placa de calor Brinsea EcoGlow 600 para hasta 20 pollitos](../tienda/p/placa-de-calor-brinsea-ecoglow-600-para-hasta-20-pollitos/) — para preparar la criadora de los pollitos que nazcan, según su capacidad.
+
+[Ver todo el material para el gallinero →](../tienda/)
