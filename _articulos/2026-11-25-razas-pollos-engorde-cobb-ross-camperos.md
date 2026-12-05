@@ -63,3 +63,12 @@ La elección depende de cuatro cosas: tiempo, espacio, coste y mercado. Si tiene
 Sea cual sea la línea que elijas, hay cinco cosas que deciden más que la genética: un pollito sano y uniforme al llegar, pienso adecuado a cada fase y siempre disponible, agua limpia y en cantidad suficiente, una nave ventilada con cama seca, y pesar una muestra de aves cada semana para saber si el lote va en su curva.
 
 Anota en cada lote la línea, el proveedor, la fecha de entrada, el peso semanal y el pienso consumido. Con dos o tres lotes anotados sabrás, con tus propios números y en tu propia granja, qué línea te conviene.
+
+## Material que te hace falta para criar pollos de engorde
+
+El material ayuda a organizar la alimentación y el agua, pero no sustituye la revisión del manejo ni de los objetivos de crecimiento.
+
+- [Comedero galvanizado Double-Tuf para gallinas, 17 lb, colgante](../tienda/p/comedero-galvanizado-double-tuf-para-gallinas-17-lb-colgante/) — para distribuir pienso en un recipiente colgante.
+- [Bebedero colgante Little Giant de 5 galones, pack de 2](../tienda/p/bebedero-colgante-little-giant-de-5-galones-pack-de-2/) — para organizar los puntos de agua del lote.
+
+[Ver todo el material para el gallinero →](../tienda/)
