@@ -66,3 +66,12 @@ Revisa los [recursos y refugios del alojamiento](codornices-alojamiento-seguro.h
 Pospón la entrada hasta disponer de un sistema adecuado. Es más fácil organizar el espacio y los utensilios sin aves esperando una solución. Una compra no se vuelve segura solo porque el lote sea pequeño o venga de una persona conocida.
 
 Para cualquier alteración durante la espera, utiliza la [guía de señales de enfermedad](codornices-senales-enfermedad.html) y comunica los datos al veterinario o al servicio oficial correspondiente.
+
+## Material que te hace falta para organizar la cuarentena de codornices
+
+Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario. Comprueba dimensiones, seguridad y adecuación a la especie antes de usarlo.
+
+- [Jaula plegable Midwest iCrate de 48", una puerta](../tienda/p/jaula-plegable-midwest-icrate-de-48-una-puerta/) — estructura de separación que solo debe usarse con adaptación segura de suelo, huecos y cubierta; no sustituye una cuarentena completa.
+- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para desinfectar superficies previamente limpias según etiqueta y protocolo.
+
+[Ver todo el material para el gallinero →](../tienda/)
