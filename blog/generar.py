@@ -1235,6 +1235,10 @@ def punto_franja(html):
     """Después del título y del párrafo de intro. Nunca antes del h1."""
     hero = re.search(r'<section class="gr-hero\b[\s\S]*?</section>', html)
     if hero and hero.start() < html.find('</main>'):
+        # Las 5 hojas van pegadas al hero: el banner entra después, no entre medias.
+        hojas = re.match(r'\s*<section class="gr-section" id="hojas"[\s\S]*?</section>', html[hero.end():])
+        if hojas:
+            return hero.end() + hojas.end()
         accesos = re.match(r'\s*<nav class="gr-shortcuts"[^>]*>[\s\S]*?</nav>', html[hero.end():])
         return hero.end() + accesos.end() if accesos else hero.end()
     cabecera = re.search(r'<header class="[^"]*\bpost-head\b[^"]*">[\s\S]*?</header>', html)
