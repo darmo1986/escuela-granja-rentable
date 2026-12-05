@@ -68,3 +68,12 @@ Informa de todo lo administrado, incluso si lo considerabas un suplemento. Esa i
 Tras la consulta, conserva indicaciones, fechas y evolución. Anota cuándo se resolvió la avería o el problema de manejo y qué seguimiento se acordó. No reutilices automáticamente el tratamiento de un caso anterior porque dos aves parezcan tener el mismo signo.
 
 Revisa también la [cuarentena](codornices-cuarentena-bioseguridad.html), el [agua](codornices-agua-bebederos.html) y la [alimentación](codornices-alimentacion-por-etapas.html) como parte de la información del lote.
+
+## Material que te hace falta para preparar la higiene y el apoyo de tus codornices
+
+Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario. Comprueba dimensiones, seguridad y adecuación a la especie antes de usarlo.
+
+- [Jaula plegable Midwest iCrate de 48", una puerta](../tienda/p/jaula-plegable-midwest-icrate-de-48-una-puerta/) — estructura para una separación indicada por el veterinario, solo si se adapta de forma segura a la especie.
+- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para higiene de superficies previamente limpias, según etiqueta y protocolo.
+
+[Ver todo el material para el gallinero →](../tienda/)
