@@ -61,3 +61,12 @@ Mantén el producto en las condiciones que indica su fabricante y conserva la et
 Cuando cambies de producto, anota fecha, motivo y pauta indicada por el proveedor. Observa aceptación y desperdicio. Si las codornices dejan de comer, revisa el acceso y solicita ayuda si el cambio es marcado o se acompaña de otros signos.
 
 Para empezar, prepara una ficha con especie, edad, objetivo y alimento actual. Es un paso pequeño que facilita cualquier consulta y evita comprar por costumbre un producto que no corresponde a tu lote.
+
+## Material que te hace falta para organizar la alimentación de las codornices
+
+El catálogo no ofrece aquí un pienso completo específico para codornices. Elige la ración de acuerdo con su especie y edad; estos accesorios ayudan a conservarla y distribuirla.
+
+- [Contenedor hermético Vittles Vault para 40 lb de pienso](../tienda/p/contenedor-hermetico-vittles-vault-para-40-lb-de-pienso/) — para conservar seco el alimento completo específico para codornices.
+- [Comedero de suelo Double-Tuf para pollitos, 20 cm](../tienda/p/comedero-de-suelo-double-tuf-para-pollitos-20-cm/) — para distribuir el alimento si el tamaño y las aberturas permiten un acceso seguro.
+
+[Ver todo el material para el gallinero →](../tienda/)

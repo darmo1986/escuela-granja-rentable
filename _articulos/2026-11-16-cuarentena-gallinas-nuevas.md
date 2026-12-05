@@ -72,3 +72,13 @@ Si una del grupo enferma, no la mezcles con el lote sano ni la devuelvas con las
 La cuarentena es aburrida, no se ve y no da huevos. Y es, precisamente por eso, la medida que distingue al granjero que conserva su lote del que empieza de cero cada año.
 
 Si quieres aprender bioseguridad y manejo de ponedoras paso a paso, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te acompaña desde la primera pollita.
+
+## Material que te hace falta para preparar la cuarentena
+
+Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
+
+- [Jaula plegable Midwest iCrate de 48", una puerta](../tienda/p/jaula-plegable-midwest-icrate-de-48-una-puerta/) — para habilitar un espacio separado si resulta adecuado para el tamaño y bienestar del ave.
+- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para desinfectar superficies compatibles siguiendo la etiqueta.
+- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — barrera de higiene para tareas de manejo.
+
+[Ver todo el material para el gallinero →](../tienda/)

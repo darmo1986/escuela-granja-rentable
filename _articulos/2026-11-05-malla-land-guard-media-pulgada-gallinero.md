@@ -37,3 +37,12 @@ El fabricante comparable Fencer Wire recomienda guantes al cortar y manipular bo
 [Consultar la ficha exacta en Amazon — variante Land Guard de 16" × 25 ft, 1/2"](https://www.amazon.com/dp/B0CP83KPD2?tag=granjarentabl-20)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. Ojo: el enlace lleva a la variante de 16" × 25 ft, 1/2" (ASIN verificado el 4 de noviembre de 2026), no al rollo de 48" × 100 ft del catálogo, que sigue sin confirmar. Amazon bloqueó la re-verificación el 5 de noviembre; confirma las dimensiones en la ficha antes de comprar.*
+
+## Material que te hace falta para proteger las aberturas del gallinero
+
+Revisa la resistencia del material, las uniones y los anclajes; ninguna malla garantiza por sí sola la protección.
+
+- [Malla galvanizada Land Guard 1/2" para gallinero (19 gauge)](../tienda/p/malla-galvanizada-land-guard-1-2-para-gallinero-19-gauge/) — para consultar el modelo y las dimensiones de la malla.
+- [Bridas metálicas de acero inoxidable 304 (50 uds.) con tijeras](../tienda/p/bridas-metalicas-de-acero-inoxidable-304-50-uds-con-tijeras/) — para fijaciones auxiliares compatibles; comprueba que no queden puntas peligrosas y usa anclajes estructurales adecuados.
+
+[Ver todo el material para el gallinero →](../tienda/)

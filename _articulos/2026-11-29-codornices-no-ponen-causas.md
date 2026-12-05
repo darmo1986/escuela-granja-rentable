@@ -47,3 +47,13 @@ Una vez al año las codornices mudan la pluma y la puesta baja o se detiene unas
 ## Plan de acción en orden
 
 Primero mide las horas reales de luz y corrígelas con temporizador. Después revisa pienso, agua y calcio. Luego ajusta densidad, proporción de machos y tranquilidad del local. Si en dos o tres semanas con todo corregido no hay mejora, y más aún si hay signos de enfermedad, toca veterinario. La puesta de la codorniz es un buen termómetro: cuando el manejo está en orden, los huevos vuelven solos.
+
+## Material que te hace falta para revisar la puesta de las codornices
+
+El equipo ayuda a revisar el ambiente y el acceso al alimento; no corrige por sí solo una caída de puesta. Ante signos de enfermedad, consulta al veterinario.
+
+- [Termohigrómetro Govee H5075 con Bluetooth](../tienda/p/termohigrometro-govee-h5075-con-bluetooth/) — para registrar cambios ambientales.
+- [Comedero de suelo Double-Tuf para pollitos, 20 cm](../tienda/p/comedero-de-suelo-double-tuf-para-pollitos-20-cm/) — para comparar un punto de alimentación de acceso seguro, comprobando tamaño y abertura para codornices.
+- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para registrar huevos, consumo e incidencias.
+
+[Ver todo el material para el gallinero →](../tienda/)

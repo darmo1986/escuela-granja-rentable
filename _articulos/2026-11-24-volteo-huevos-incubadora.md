@@ -41,3 +41,12 @@ A partir del día 18 (en gallina) se deja de voltear: los huevos pasan a la nace
 
 Si aun volteando bien nacen pocos, el problema suele estar en otro lado: huevos viejos, mala ventilación o picos de temperatura. La lista de causas está en [por qué no nacen](por-que-no-nacen-errores-incubacion.html), y si vas a comprar equipo, revisa [cómo elegir incubadora](como-elegir-incubadora.html) antes de decidir entre volteo manual o automático.
 ---
+
+## Material que te hace falta para organizar y comprobar el volteo
+
+El material facilita la rutina, pero el calendario y la parada del volteo deben ajustarse a la especie y al manual.
+
+- [Incubadora Nurture Right 360 de Harris Farms (22 huevos)](../tienda/p/incubadora-nurture-right-360-de-harris-farms-22-huevos/) — para consultar un equipo con volteo automático.
+- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para anotar horas, incidencias y fecha de parada del volteo.
+
+[Ver todo el material para el gallinero →](../tienda/)

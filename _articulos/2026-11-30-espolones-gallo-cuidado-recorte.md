@@ -33,3 +33,12 @@ Con una lima gruesa o una sierra pequeña puedes rebajar la punta poco a poco ha
 No arranques el espolón retorciéndolo ni lo cortes al ras de la pata: además del dolor y el sangrado, lo dejas sin defensa durante semanas. Tampoco recortes a un gallo enfermo o estresado por un cambio reciente de gallinero; espera a que esté tranquilo y recuperado, como se recomienda al [introducir aves nuevas](guias.html). Y si las heridas a las gallinas se repiten aun con espolones cortos, el problema puede ser un gallo demasiado pesado o brusco para ese lote: en ese caso conviene revisar los [criterios de selección](razas.html) antes de quedarte con él como reproductor.
 
 Con una revisión cada pocos meses y un recorte ligero cuando haga falta, los espolones dejan de ser un peligro y el gallo sigue cumpliendo su papel en el gallinero sin hacer daño.
+
+## Material que te hace falta para preparar el manejo seguro del gallo
+
+El material no sustituye la valoración veterinaria ni permite cortar un espolón sin formación.
+
+- [Guantes de trabajo Wells Lamont](../tienda/p/guantes-de-piel-wells-lamont-2-pares/) — para proteger las manos durante tareas de manejo sin confiar en ellos como protección total.
+- [Caja de transporte para aves Premier 1](../tienda/p/caja-de-transporte-para-aves-premier-1/) — para organizar un traslado seguro si hace falta una revisión profesional.
+
+[Ver todo el material para el gallinero →](../tienda/)

@@ -35,3 +35,13 @@ Solo lava con agua los que no queden aceptables en seco: usa agua más templada 
 ## Rutina que funciona
 
 Recoge a diario, limpia los nidos cada semana, guarda los huevos en un lugar fresco con la punta hacia abajo y lleva un control simple de cuántos recoges. Si quieres vender el excedente, los huevos limpios y bien presentados valen más; en la [tienda](tienda.html) tienes accesorios útiles como hueveras y material de recogida. Con nidos secos, recogida puntual y limpieza en seco, los huevos sucios pasan de ser la norma a ser la excepción.
+
+## Material que te hace falta para reducir la suciedad de los huevos
+
+El equipo ayuda a mantener nidales limpios y recoger a tiempo; sigue las recomendaciones higiénicas y las normas de tu localidad.
+
+- [Almohadillas de nidal Eaton, 13 x 13 pulgadas, 10 unidades](../tienda/p/almohadillas-de-nidal-eaton-13-x-13-pulgadas-10-unidades/) — para acondicionar la base del nidal y cambiarla cuando se ensucie.
+- [Bolsa grande de recogida para huevos de gallina y pato](../tienda/p/bolsa-grande-de-recogida-para-huevos-de-gallina-y-pato/) — para recoger los huevos con cuidado, manteniendo el material limpio.
+- [Hueveras de cartón Pecking Order para docena (50 uds.)](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — para organizar huevos aptos y limpios.
+
+[Ver todo el material para el gallinero →](../tienda/)

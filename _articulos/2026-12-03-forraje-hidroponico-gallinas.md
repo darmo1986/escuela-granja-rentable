@@ -58,3 +58,12 @@ Si 1 kg de semilla de 0,50 € da 5 kg frescos, **solo la semilla** costaría 0,
 La **materia seca** es lo que queda al descontar el agua. El estudio de Soder midió una pérdida del 25 % de materia seca al brotar cebada en las condiciones del ensayo: más kilos frescos pueden convivir con menos kilos secos. En el gallinero, antes de hablar de ahorro, anota el pienso realmente utilizado y la puesta durante varios días comparables. La [hoja gratuita de puesta y pienso](../hoja-registro-puesta.html) te sirve para llevarlo.
 
 Para ver el corte y la presentación del tapete, mira el [vídeo con las diez semillas](https://www.youtube.com/watch?v=3MEgWi-09Uo) o el [resumen de tres semillas](https://www.youtube.com/shorts/21jTTDNSjeE). Si estás ajustando la ración de tus aves, empieza por la [guía de alimentación de ponedoras](alimentacion-gallinas-ponedoras.html).
+
+## Material que te hace falta para organizar la higiene y el almacenamiento del forraje
+
+Son materiales auxiliares: no hay aquí un equipo hidropónico específico y el forraje no sustituye un alimento completo.
+
+- [Contenedor hermético Vittles Vault para 40 lb de pienso](../tienda/p/contenedor-hermetico-vittles-vault-para-40-lb-de-pienso/) — para conservar por separado semillas secas si el recipiente está limpio y es adecuado.
+- [Termohigrómetro Govee H5075 con Bluetooth](../tienda/p/termohigrometro-govee-h5075-con-bluetooth/) — para observar el ambiente de la zona de cultivo, sin usarlo para medir la humedad del sustrato.
+
+[Ver todo el material para el gallinero →](../tienda/)

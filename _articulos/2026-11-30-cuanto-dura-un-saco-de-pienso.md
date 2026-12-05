@@ -51,3 +51,12 @@ Si el reparto solo pasa los jueves, cuenta hasta el jueves en que realmente pued
 ## Para la próxima compra
 
 Anota la fecha de apertura, los kilos restantes y la fecha de entrega en tu [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). Si estás comparando dos marcas, puedes [ver dos páginas de muestra de Cómo elegir el pienso](../ebooks/#pienso-elegir). La muestra enseña qué buscar en la etiqueta antes de decidir si comprar la guía completa de 86 páginas por 3,00 USD.
+
+## Material que te hace falta para almacenar el pienso y controlar su consumo
+
+Estos equipos ayudan a organizar el saco y el consumo, pero no sustituyen pesar las cantidades ni revisar la ración.
+
+- [Contenedor hermético Vittles Vault para 40 lb de pienso](../tienda/p/contenedor-hermetico-vittles-vault-para-40-lb-de-pienso/) — para conservar el pienso seco; comprueba la capacidad frente al tamaño del saco.
+- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para anotar compras, kilos consumidos y fecha de apertura.
+
+[Ver todo el material para el gallinero →](../tienda/)

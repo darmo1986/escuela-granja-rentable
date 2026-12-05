@@ -38,3 +38,13 @@ Conclusión documental: compárala por visibilidad, volteo y rutina de agua; no 
 [Consultar la ficha exacta en Amazon](https://www.amazon.com/dp/B0793HHZ1L?tag=granjarentabl-20)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar la ficha antes de comprar.*
+
+## Material que te hace falta para comparar y comprobar la incubadora
+
+Revisa la capacidad, los accesorios compatibles y el manual antes de preparar los huevos.
+
+- [Incubadora Nurture Right 360 de Harris Farms (22 huevos)](../tienda/p/incubadora-nurture-right-360-de-harris-farms-22-huevos/) — para consultar el modelo de la guía.
+- [IncuTherm Plus: termohigrómetro digital con sonda para incubadora](../tienda/p/incutherm-plus-termohigrometro-digital-con-sonda-para-incubadora/) — para comprobar lecturas según el manual.
+- [Ovoscopio LED de alta intensidad Titan a pilas](../tienda/p/ovoscopio-led-de-alta-intensidad-titan-a-pilas/) — para observar el desarrollo embrionario en las revisiones programadas.
+
+[Ver todo el material para el gallinero →](../tienda/)

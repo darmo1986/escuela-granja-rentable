@@ -33,3 +33,13 @@ Aplica luego el desinfectante siguiendo la dosis y el tiempo de contacto de su e
 El más común es meter a las nuevas aves antes de tiempo porque "el local se ve limpio": si las superficies siguen húmedas del lavado o la desinfección, el trabajo queda a medias. Otro fallo es guardar la cama vieja al lado del gallinero para "aprovecharla" y devolver así los parásitos al local recién limpio; retírala lejos o compóstala aparte.
 
 Tampoco mezcles en el local limpio aves nuevas con alguna rezagada del lote anterior "porque se ve sana": esa ave puede portar lo que el lote viejo tuvo y contagiar al grupo nuevo el primer día. Si quieres conservarla, déjala separada en cuarentena y consulta la [guía para empezar](guia-empezar.html) para planificar la entrada del lote nuevo sin prisas.
+
+## Material que te hace falta para limpiar el gallinero entre lotes
+
+El material facilita la higiene, pero no sustituye el plan de bioseguridad ni las indicaciones veterinarias; respeta las etiquetas y deja secar antes de alojar aves.
+
+- [Recogedor y rastrillo 2 en 1 The Coop Scoop para gallinero](../tienda/p/recogedor-y-rastrillo-2-en-1-the-coop-scoop-para-gallinero/) — para retirar la cama y los residuos.
+- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para valorar la desinfección de superficies compatibles sin aves, siguiendo etiqueta y normativa local.
+- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de limpieza si son adecuados al producto empleado.
+
+[Ver todo el material para el gallinero →](../tienda/)

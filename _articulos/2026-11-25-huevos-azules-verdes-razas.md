@@ -65,3 +65,13 @@ Puedes [comparar las fichas de huevos azules o verdes](../razas.html?filtro=colo
 - [The Poultry Club: programa de la exposición nacional británica, con clases Araucana con y sin cola](https://www.poultryclub.org/media/resources/files/NationalShowSchedule2024.pdf).
 - [Ameraucana Breeders Club: historia y reconocimiento de la raza](https://ameraucanabreedersclub.org/history.html).
 - [Ameraucana Alliance: diferencias entre Ameraucana, Araucana y Easter Egger](https://www.ameraucana.org/Ameraucana%20Chickens).
+
+## Material que te hace falta para recoger y presentar huevos de colores
+
+Organiza los huevos por fecha y tamaño sin confundir el color con su calidad sanitaria.
+
+- [Hueveras de cartón Pecking Order para docena (50 uds.)](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — hueveras para presentar docenas de distintos colores.
+- [Estuches de pulpa para una docena de huevos grandes, 12 unidades](../tienda/p/estuches-de-pulpa-para-una-docena-de-huevos-grandes-12-unidades/) — envases de pulpa para huevos grandes; comprueba que encajen.
+- [Bolsa grande de recogida para huevos de gallina y pato](../tienda/p/bolsa-grande-de-recogida-para-huevos-de-gallina-y-pato/) — bolsa para facilitar la recogida en los nidales.
+
+[Ver todo el material para el gallinero →](../tienda/)

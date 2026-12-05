@@ -33,3 +33,12 @@ Hay restos que no deben llegar al gallinero: alimentos con moho, frituras muy gr
 Ojo también con los excesos aunque el alimento sea seguro: demasiado pan o arroz engorda a las gallinas y baja la puesta, y el sobrepeso luego es difícil de corregir. Si alguna gallina tiene diarrea persistente después de introducir sobras nuevas, suspende los extras unos días y observa; si no mejora, consulta la sección de [salud y enfermedades](enfermedades.html) antes de medicar.
 
 Con criterio y moderación, las sobras de cocina son un buen complemento que entretiene a las gallinas y reduce el desperdicio de casa. El pienso completo sigue siendo la base, y las sobras, el premio de la tarde.
+
+## Material que te hace falta para organizar la alimentación sin depender de sobras
+
+El material ayuda a conservar y repartir el alimento completo; no autoriza a dar residuos prohibidos ni sustituye una ración equilibrada.
+
+- [Contenedor hermético Vittles Vault para 40 lb de pienso](../tienda/p/contenedor-hermetico-vittles-vault-para-40-lb-de-pienso/) — para conservar seco el alimento completo.
+- [Comedero colgante galvanizado Harris Farms de 15 libras](../tienda/p/comedero-colgante-galvanizado-harris-farms-de-15-libras/) — para ofrecer la ración y controlar derrames.
+
+[Ver todo el material para el gallinero →](../tienda/)

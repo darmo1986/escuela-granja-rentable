@@ -72,3 +72,13 @@ El agua es lo más barato del gallinero y lo que más rinde: limpia, fresca y si
 Si quieres aprender alimentación y manejo de ponedoras paso a paso, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te acompaña desde la primera pollita.
 
 Otras guías del mismo tema: [cuánto beben, qué bebedero elegir y cómo mantenerlo limpio](agua-gallinas-ponedoras-bebederos.html) y [agua en verano: calidad y cantidad](agua-verano-gallinas-calidad-cantidad.html).
+
+## Material que te hace falta para organizar el suministro de agua y pienso
+
+Comprueba el caudal, el acceso y la limpieza del agua a diario; el material no sustituye la vigilancia del consumo.
+
+- [Copas bebedero automáticas Lil'Clucker para gallinas (5 uds.)](../tienda/p/copas-bebedero-automaticas-lil-clucker-para-gallinas-5-uds/) — para comparar puntos de agua automáticos y comprobar su funcionamiento.
+- [Comedero de pedal Grandpa's Feeders 20 lb antirratas](../tienda/p/comedero-de-pedal-grandpa-s-feeders-20-lb-antirratas/) — para organizar un punto de alimentación cercano al agua, sin bloquear el acceso a los bebederos.
+- [Bebedero colgante Harris Farms de 3,5 galones para gallinas](../tienda/p/bebedero-colgante-harris-farms-de-3-5-galones-para-gallinas/) — como alternativa de suministro durante el mantenimiento.
+
+[Ver todo el material para el gallinero →](../tienda/)

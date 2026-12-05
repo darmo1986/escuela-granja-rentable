@@ -78,3 +78,13 @@ Conserva registros de varias tandas. Si cambias huevos, equipo y ajustes a la ve
 ## Fuentes y alcance
 
 [Mississippi State: factores de incubación](https://cto.extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors) y [The Avian Embryo](https://extension.msstate.edu/publications/the-avian-embryo). Las referencias de temperatura, humedad y manejo corresponden a esas publicaciones y deben contrastarse con el manual. El calendario de registro y los ejemplos de cálculo son una elaboración editorial, no datos de una tanda realizada por Granja Rentable.
+
+## Material que te hace falta para incubar huevos día a día
+
+Estos equipos ayudan a controlar la incubación, pero no sustituyen el manual de la incubadora ni la revisión de las condiciones de cada tanda.
+
+- [Incubadora Nurture Right 360 de Harris Farms (22 huevos)](../tienda/p/incubadora-nurture-right-360-de-harris-farms-22-huevos/) — para organizar la incubación y comprobar el volteo según el manual.
+- [Ovoscopio LED de alta intensidad Titan a pilas](../tienda/p/ovoscopio-led-de-alta-intensidad-titan-a-pilas/) — para observar el desarrollo de los embriones en los días de revisión.
+- [Termohigrómetro digital IncuTherm para incubadoras](../tienda/p/termohigrometro-digital-incutherm-para-incubadoras/) — para contrastar la temperatura y la humedad con las lecturas del equipo.
+
+[Ver todo el material para el gallinero →](../tienda/)

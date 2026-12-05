@@ -36,3 +36,12 @@ Conclusión documental: el HB-60P puede ser candidato si necesitas calefacción 
 [Consultar la ficha exacta en Amazon](https://www.amazon.com/dp/B07CRHYKJF?tag=granjarentabl-20)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar la ficha antes de comprar.*
+
+## Material que te hace falta para preparar el suministro de agua en invierno
+
+Comprueba el modelo, la instalación eléctrica y el manual; vigila que siempre haya agua disponible.
+
+- [Bebedero calefactado Farm Innovators HB-60P con tetinas (2 gal)](../tienda/p/bebedero-calefactado-farm-innovators-hb-60p-con-tetinas-2-gal/) — para consultar el modelo de tetinas citado en la guía.
+- [Bebedero colgante Harris Farms de 3,5 galones para gallinas](../tienda/p/bebedero-colgante-harris-farms-de-3-5-galones-para-gallinas/) — como suministro alternativo durante una revisión, protegido de las heladas.
+
+[Ver todo el material para el gallinero →](../tienda/)

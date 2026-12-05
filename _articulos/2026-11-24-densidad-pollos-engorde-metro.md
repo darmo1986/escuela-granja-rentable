@@ -39,3 +39,13 @@ Contar con que se mueran algunos para que "quepan" al final es planificar mal do
 2. En la primera semana puedes concentrarlos con cercos para que no pierdan calor, ampliando el espacio a medida que crecen.
 3. Vigila la cama: si se apelmaza o huele, ventila más o reduce la carga del próximo lote. El desperdicio de pienso en la cama también cuenta, como se explica en [reducir el desperdicio](reducir-desperdicio-pienso.html).
 4. Comprueba tus números con la [calculadora de espacio](../calculadoras.html#espacio) y el resto del ciclo en la [guía de pollos de engorde](../pollos-engorde.html).
+
+## Material que te hace falta para organizar el espacio y los puntos de acceso
+
+El material facilita el manejo, pero no determina por sí solo la densidad admisible ni sustituye la revisión normativa y del bienestar.
+
+- [Comedero galvanizado Double-Tuf para gallinas, 17 lb, colgante](../tienda/p/comedero-galvanizado-double-tuf-para-gallinas-17-lb-colgante/) — para distribuir puntos de alimentación sin concentrar todo el lote.
+- [Bebedero colgante Little Giant de 5 galones, pack de 2](../tienda/p/bebedero-colgante-little-giant-de-5-galones-pack-de-2/) — para organizar puntos de agua.
+- [Termohigrómetro Govee H5075 con Bluetooth](../tienda/p/termohigrometro-govee-h5075-con-bluetooth/) — para seguir las condiciones ambientales.
+
+[Ver todo el material para el gallinero →](../tienda/)

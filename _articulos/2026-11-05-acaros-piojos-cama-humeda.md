@@ -81,3 +81,12 @@ Si hay varias bajas, si las gallinas están muy anémicas, si la puesta cae de g
 Un gallinero seco, con baño de polvo y revisiones periódicas, tiene muchos menos parásitos que un gallinero húmedo que solo se trata cuando ya hay plaga. La prevención es más barata que el tratamiento, y las gallinas lo notan en la puesta.
 
 Si quieres aprender el manejo sanitario completo, con calendario y rutinas de limpieza, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te lo explica paso a paso.
+
+## Material que te hace falta para la higiene y el manejo de la cama
+
+Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
+
+- [Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³)](../tienda/p/viruta-de-pino-manna-pro-fresh-flakes-para-cama-de-gallinero-4-pies/) — material para renovar la cama húmeda.
+- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de higiene, cambiándolos entre zonas.
+
+[Ver todo el material para el gallinero →](../tienda/)

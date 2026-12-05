@@ -84,3 +84,13 @@ Salir al exterior o retirar la calefacción no es un paso obligatorio al cumplir
 ## Fuentes y alcance
 
 [Universidad de Minnesota: pollitas de puesta](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets) y [pollos de engorde](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-meat). Referencias para calor, observación, alojamiento y alimentación. La lista de recepción y la hoja de seguimiento son una propuesta editorial para organizar comprobaciones, no un ensayo de crianza ni un calendario veterinario.
+
+## Material que te hace falta para preparar el calor y el agua de los pollitos
+
+El equipo ayuda a organizar la criadora, pero no sustituye la observación diaria ni la revisión de las necesidades de cada edad.
+
+- [Placa de calor Brinsea EcoGlow 600 para hasta 20 pollitos](../tienda/p/placa-de-calor-brinsea-ecoglow-600-para-hasta-20-pollitos/) — para preparar una zona cálida con espacio suficiente según el manual.
+- [Copas bebedero automáticas Lil'Clucker para gallinas (5 uds.)](../tienda/p/copas-bebedero-automaticas-lil-clucker-para-gallinas-5-uds/) — para valorar el suministro de agua más adelante, únicamente cuando la altura, tamaño y acceso sean seguros para la edad de las aves.
+- [Comedero de suelo Double-Tuf para pollitos, 20 cm](../tienda/p/comedero-de-suelo-double-tuf-para-pollitos-20-cm/) — para disponer de un comedero específico de pollitos.
+
+[Ver todo el material para el gallinero →](../tienda/)
