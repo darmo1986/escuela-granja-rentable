@@ -33,3 +33,13 @@ El suelo también cuenta: el barro permanente reblandece la piel de las patas, y
 Separa a la que cojea si las demás la pican, si no llega al comedero o si sospechas algo contagioso (varias aves cojeando a la vez, decaimiento general o problemas respiratorios añadidos). En un apartado tranquilo come mejor y evitas que la pisen.
 
 Marca una fecha límite: si en 2 o 3 días no mejora, si empeora o si aparecen más aves afectadas, consulta al veterinario con fotos o vídeo de cómo camina. La lista de [enfermedades comunes](enfermedades.html) ayuda a distinguir una cojera aislada de un problema de grupo, y ante cualquier duda con aves nuevas, repasa la [cuarentena](cuarentena-gallinas-nuevas.html) antes de mezclarlas con el resto.
+
+## Material que te hace falta para preparar la observación de una gallina con cojera
+
+Este material facilita el manejo y el registro; no sustituye el diagnóstico veterinario ni autoriza a manipular una lesión.
+
+- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para mantener la higiene durante las comprobaciones externas.
+- [Caja de transporte para aves Premier 1](../tienda/p/caja-de-transporte-para-aves-premier-1/) — para trasladar el ave de forma segura si el veterinario lo indica.
+- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para anotar cuándo empezó la cojera y su evolución.
+
+[Ver todo el material para el gallinero →](../tienda/)

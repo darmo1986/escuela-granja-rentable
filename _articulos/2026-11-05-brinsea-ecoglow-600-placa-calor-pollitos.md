@@ -38,3 +38,12 @@ El manual requiere uso interior y una temperatura ambiente nocturna mínima de 5
 [Consultar la ficha exacta en Amazon — EcoGlow Safety 600](https://www.amazon.com/dp/B07NJZM1F5?tag=granjarentabl-20)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar que la ficha es la EcoGlow Safety 600 antes de comprar.*
+
+## Material que te hace falta para organizar el calor de la criadora
+
+Compara el equipo con la edad, el comportamiento de los pollitos y el manual; no sustituye la vigilancia del lote.
+
+- [Placa de calor Brinsea EcoGlow 600 para hasta 20 pollitos](../tienda/p/placa-de-calor-brinsea-ecoglow-600-para-hasta-20-pollitos/) — para comparar el modelo y su capacidad útil.
+- [Termohigrómetro Govee H5075 con Bluetooth](../tienda/p/termohigrometro-govee-h5075-con-bluetooth/) — para vigilar el ambiente, sin confundirlo con la temperatura bajo la placa.
+
+[Ver todo el material para el gallinero →](../tienda/)

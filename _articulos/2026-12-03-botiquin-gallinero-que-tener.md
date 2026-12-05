@@ -33,3 +33,13 @@ Ese registro vale oro: cuando el problema se repite o tienes que consultar al ve
 Con el botiquín listo, dedica unos minutos cada semana a mirar al grupo: cómo caminan, si comen con ganas, el estado de crestas, ojos y patas, y si hay plumas arrancadas o heridas. Detectar una cojera o un decaimiento el primer día casi siempre tiene mejor solución que una semana después. Si el ave no mejora en uno o dos días, si deja de comer o beber, o si aparecen síntomas en varias a la vez, toca llamar al veterinario con tus anotaciones en mano.
 
 Un botiquín básico, una enfermería improvisada y el hábito de mirar cuestan poco y evitan la mayoría de los sustos. Actuar rápido, separar y anotar: con eso, lo urgente deja de ser un problema.
+
+## Material que te hace falta para preparar un botiquín de manejo
+
+Son útiles para la higiene y la separación de aves; no sustituyen el diagnóstico ni el material indicado por un veterinario.
+
+- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de higiene, cambiándolos entre aves o zonas.
+- [Caja de transporte para aves Premier 1](../tienda/p/caja-de-transporte-para-aves-premier-1/) — para preparar un traslado seguro cuando lo indique el veterinario.
+- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para anotar síntomas, fechas y observaciones.
+
+[Ver todo el material para el gallinero →](../tienda/)

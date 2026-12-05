@@ -36,3 +36,12 @@ Antes de instalar, confirma material y grosor del recipiente, acceso para apreta
 [Consultar la ficha exacta en Amazon — pack de 5 copas naranjas](https://www.amazon.com/dp/B089XZVZMP?tag=granjarentabl-20)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN del pack de 5 copas naranjas verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar el pack y las conexiones en la ficha antes de comprar.*
+
+## Material que te hace falta para montar y revisar un sistema de copas
+
+Comprueba presión, conexiones y caudal con el manual antes de que las aves dependan del sistema.
+
+- [Copas bebedero automáticas Lil'Clucker para gallinas (5 uds.)](../tienda/p/copas-bebedero-automaticas-lil-clucker-para-gallinas-5-uds/) — para consultar el modelo de la guía.
+- [Bebedero colgante Harris Farms de 3,5 galones para gallinas](../tienda/p/bebedero-colgante-harris-farms-de-3-5-galones-para-gallinas/) — como alternativa de suministro durante la comprobación del sistema.
+
+[Ver todo el material para el gallinero →](../tienda/)
