@@ -30,3 +30,12 @@ Lo que mata al ácaro del gallinero no sirve contra el piojo del ave, y al revé
 ## Limpia antes de tratar
 
 Con el gallinero sucio ningún tratamiento rinde. Primero retira la cama, limpia y desinfecta según la [guía de bioseguridad en 10 puntos](bioseguridad-10-puntos-granja.html), y después aplica el producto donde toca: al ave o al local, según lo que hayas encontrado.
+
+## Material que te hace falta para la revisión de productos y la higiene del gallinero
+
+Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
+
+- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para desinfectar superficies compatibles según etiqueta.
+- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de higiene, cambiándolos entre zonas.
+
+[Ver todo el material para el gallinero →](../tienda/)
