@@ -70,15 +70,12 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 .ebook-legal{margin:.35rem 0 .55rem}
 .ebook-legal summary{font-weight:750;cursor:pointer}
 @media(max-width:640px){
-.ebook-venta{display:grid;grid-template-columns:72px 1fr;gap:.28rem .55rem;margin:.5rem 0;padding:.55rem .6rem}
-.ebook-venta>div{display:contents}
-.ebook-venta>img{grid-column:1;grid-row:1 / span 4;align-self:start;width:72px;max-width:72px}
-.ebook-venta>.ebook-portada,.ebook-portada-marco{display:contents}
-.ebook-portada img{grid-column:1;grid-row:1 / span 4;align-self:start;width:72px;max-width:72px;height:48px;object-fit:cover;border-radius:8px;box-shadow:none}
-.ebook-portada-titulo{display:none}
-.ebook-portada-credito{grid-column:1 / -1;margin:.35rem 0 0;font-size:.78rem}
-.ebook-venta .kicker,.ebook-venta h2,.ebook-venta .ebook-precio,.ebook-venta>div>p{grid-column:2}
-.ebook-consent,.ebook-venta button[data-stripe-ebook],.ebook-venta button.ebook-pagar,.ebook-venta [data-stripe-mensaje]{grid-column:1 / -1}
+.ebook-venta{display:grid;grid-template-columns:1fr;gap:.4rem;margin:.5rem 0;padding:.55rem .6rem}
+.ebook-portada{grid-column:1}
+.ebook-portada-marco{display:block;border-radius:10px}
+.ebook-portada img{width:100%;max-width:none;height:100%;object-fit:cover;border-radius:0;box-shadow:none}
+.ebook-portada-titulo{display:block;font-size:1.08rem;line-height:1.2;padding:1.7rem .7rem .5rem;text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.ebook-portada-credito{margin:.35rem 0 0;font-size:.78rem}
 .ebook-venta h2{font-size:1.05rem;margin:0;line-height:1.2}
 .ebook-venta>div>p{margin:.15rem 0;font-size:.9rem;line-height:1.3}
 .ebook-precio{margin:.15rem 0 0}
@@ -246,7 +243,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 
 <section class="ebook-venta" id="pienso-hacer">
 <figure class="ebook-portada">
-<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-hacer.webp" srcset="../img/portadas-envato/pienso-hacer-480.webp 480w, ../img/portadas-envato/pienso-hacer-768.webp 768w, ../img/portadas-envato/pienso-hacer.webp 1200w" sizes="(max-width: 640px) 72px, 240px" alt="Mezcla de semillas y grano" width="1200" height="801" fetchpriority="high" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo hacer tu propio pienso</span></span>
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-hacer.webp" srcset="../img/portadas-envato/pienso-hacer-480.webp 480w, ../img/portadas-envato/pienso-hacer-768.webp 768w, ../img/portadas-envato/pienso-hacer.webp 1200w" sizes="(max-width: 640px) 92vw, 240px" alt="Granjero echando avena en el comedero" width="1200" height="800" fetchpriority="high" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo hacer tu propio pienso</span></span>
 <figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
 </figure>
 <div>
@@ -280,7 +277,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 
 <section class="ebook-venta" id="pienso-elegir">
 <figure class="ebook-portada">
-<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-elegir.webp" srcset="../img/portadas-envato/pienso-elegir-480.webp 480w, ../img/portadas-envato/pienso-elegir-768.webp 768w, ../img/portadas-envato/pienso-elegir.webp 1200w" sizes="(max-width: 640px) 72px, 240px" alt="Gallina en el comedero" width="1200" height="795" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo elegir el pienso</span></span>
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-elegir.webp" srcset="../img/portadas-envato/pienso-elegir-480.webp 480w, ../img/portadas-envato/pienso-elegir-768.webp 768w, ../img/portadas-envato/pienso-elegir.webp 1200w" sizes="(max-width: 640px) 92vw, 240px" alt="Gallina en el comedero" width="1200" height="795" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo elegir el pienso</span></span>
 <figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
 </figure>
 <div>
@@ -312,7 +309,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 
 <section class="ebook-venta" id="guia-empezar">
 <figure class="ebook-portada">
-<span class="ebook-portada-marco"><img src="../img/portadas-envato/guia-empezar.webp" srcset="../img/portadas-envato/guia-empezar-480.webp 480w, ../img/portadas-envato/guia-empezar-768.webp 768w, ../img/portadas-envato/guia-empezar.webp 1200w" sizes="(max-width: 640px) 72px, 240px" alt="Gallinero rojo con gallinas" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Guía para empezar tu granja</span></span>
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/guia-empezar.webp" srcset="../img/portadas-envato/guia-empezar-480.webp 480w, ../img/portadas-envato/guia-empezar-768.webp 768w, ../img/portadas-envato/guia-empezar.webp 1200w" sizes="(max-width: 640px) 92vw, 240px" alt="Gallinero rojo con gallinas" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Guía para empezar tu granja</span></span>
 <figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
 </figure>
 <div>
@@ -344,7 +341,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 
 <section class="ebook-venta" id="alimenta-ponedoras">
 <figure class="ebook-portada">
-<span class="ebook-portada-marco"><img src="../img/portadas-envato/alimenta-ponedoras.webp" srcset="../img/portadas-envato/alimenta-ponedoras-480.webp 480w, ../img/portadas-envato/alimenta-ponedoras-768.webp 768w, ../img/portadas-envato/alimenta-ponedoras.webp 1200w" sizes="(max-width: 640px) 72px, 240px" alt="Gallina en el nido con huevos" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Alimenta bien a tus ponedoras</span></span>
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/alimenta-ponedoras.webp" srcset="../img/portadas-envato/alimenta-ponedoras-480.webp 480w, ../img/portadas-envato/alimenta-ponedoras-768.webp 768w, ../img/portadas-envato/alimenta-ponedoras.webp 1200w" sizes="(max-width: 640px) 92vw, 240px" alt="Gallina en el nido con huevos" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Alimenta bien a tus ponedoras</span></span>
 <figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
 </figure>
 <div>

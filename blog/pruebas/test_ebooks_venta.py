@@ -66,7 +66,7 @@ class EbooksVenta(unittest.TestCase):
         }
         self.assertEqual(self.html.count("Foto: Envato Elements"), 5)
         fotos = {
-            "pienso-hacer": "Mezcla de semillas y grano",
+            "pienso-hacer": "Granjero echando avena en el comedero",
             "pienso-elegir": "Gallina en el comedero",
             "guia-empezar": "Gallinero rojo con gallinas",
             "alimenta-ponedoras": "Gallina en el nido con huevos",

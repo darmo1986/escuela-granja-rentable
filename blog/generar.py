@@ -1028,7 +1028,7 @@ EBOOK_ALT = {
     "pack": "Cesta de huevos y gallinas en la nieve",
     "alimenta": "Gallina en el nido con huevos",
     "elegir": "Gallina en el comedero",
-    "hacer": "Mezcla de semillas y grano",
+    "hacer": "Granjero echando avena en el comedero",
     "empezar": "Gallinero rojo con gallinas",
 }
 EBOOK_TITULAR = {
