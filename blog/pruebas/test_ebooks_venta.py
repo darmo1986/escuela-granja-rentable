@@ -57,6 +57,44 @@ class EbooksVenta(unittest.TestCase):
         self.assertNotIn('data-stripe-ebook="gallinas"', self.html)
         self.assertNotIn("Gallinas —", self.html)
 
+    def test_portadas_de_ia_esperan_la_foto_envato(self):
+        esperadas = {
+            "pienso-hacer": "Cómo hacer tu propio pienso",
+            "pienso-elegir": "Cómo elegir el pienso",
+            "guia-empezar": "Guía para empezar tu granja",
+            "alimenta-ponedoras": "Alimenta bien a tus ponedoras",
+        }
+        self.assertEqual(self.html.count("Foto: Envato Elements"), 5)
+        fotos = {
+            "pienso-hacer": "Mezcla de semillas y grano",
+            "pienso-elegir": "Gallina en el comedero",
+            "guia-empezar": "Gallinero rojo con gallinas",
+            "alimenta-ponedoras": "Gallina en el nido con huevos",
+        }
+        for clave, titulo in esperadas.items():
+            self.assertIn(f'id="{clave}"', self.html)
+            self.assertIn(f'src="../img/portadas-envato/{clave}.webp"', self.html)
+            self.assertIn(f'alt="{fotos[clave]}"', self.html)
+            self.assertIn('width="1200"', self.html)
+            self.assertIn(
+                f'class="ebook-portada-titulo" aria-hidden="true">{titulo}</span>',
+                self.html,
+            )
+            self.assertIn(f'data-stripe-ebook="{clave}"', self.html)
+        self.assertNotIn("data-stripe-ebook=\"grillos\"", self.html)
+        self.assertNotIn("data-stripe-ebook=\"mosca-soldado\"", self.html)
+        self.assertNotIn("data-stripe-ebook=\"gusanos\"", self.html)
+        self.assertNotIn("data-stripe-ebook=\"plantas-proteicas\"", self.html)
+        for foto in (
+            "../img/ebook-gallinaza-compostaje-480.webp",
+            "../img/ebook-libro-seguimiento-granja-480.webp",
+            "../img/ebook-enfermedades-gallinas-480.webp",
+        ):
+            self.assertIn(foto, self.html)
+        self.assertNotIn("portadas-envato/gallinaza", self.html)
+        self.assertNotIn("portadas-envato/libro-seguimiento", self.html)
+        self.assertNotIn("portadas-envato/enfermedades", self.html)
+
     def test_ebooks_entra_en_el_menu_visible(self):
         enlace = re.search(r'<a[^>]*data-nav="ebooks"[^>]*>', self.menu)
         self.assertIsNotNone(enlace)

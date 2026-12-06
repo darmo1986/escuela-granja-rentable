@@ -1014,22 +1014,22 @@ def con_utm_interno(url, banner_id):
     return salida
 
 
-# Banner opción 1 (elegida por Pablo): logo arriba, titular corto, ilustración
-# a la izquierda (recorte sin texto de la imagen de ChatGPT, img/banners/),
-# precio grande y botón «Compra ya» que lleva a la ficha de compra del ebook.
+# Banner opción 1 (elegida por Pablo): logo arriba, titular corto, foto real
+# de Envato Elements a la izquierda (img/banners/), precio grande y botón
+# «Compra ya» que lleva a la ficha de compra del ebook.
 EBOOK_ILUSTRACION = {
-    "pack": "banner-empezar",
+    "pack": "banner-pack",
     "alimenta": "banner-alimenta",
     "elegir": "banner-elegir",
     "hacer": "banner-hacer",
     "empezar": "banner-empezar",
 }
 EBOOK_ALT = {
-    "pack": "Ilustración: granjero echando grano a gallinas y pollitos delante de un gallinero de madera",
-    "alimenta": "Ilustración: gallinas ponedoras comiendo pienso en un comedero de madera junto a cajas de huevos",
-    "elegir": "Ilustración: manos abriendo un saco de pienso junto a una gallina con sus pollitos",
-    "hacer": "Ilustración: gallinas y pollitos junto a sacos de pienso y un molino para fabricar el alimento",
-    "empezar": "Ilustración: granjero echando grano a gallinas y pollitos delante de un gallinero de madera",
+    "pack": "Cesta de huevos y gallinas en la nieve",
+    "alimenta": "Gallina en el nido con huevos",
+    "elegir": "Gallina en el comedero",
+    "hacer": "Mezcla de semillas y grano",
+    "empezar": "Gallinero rojo con gallinas",
 }
 EBOOK_TITULAR = {
     "pack": "Guías prácticas para tu granja",

@@ -40,6 +40,12 @@ main>p{max-width:68ch}
 @media(max-width:420px){.ebook-selector-grid{grid-template-columns:1fr}.ebook-selector-grid a{min-height:52px;padding:.6rem .7rem}}
 .ebook-venta{display:grid;grid-template-columns:minmax(200px,240px) 1fr;gap:1.15rem 1.75rem;align-items:start;margin:1.5rem 0;padding:1.4rem 1.45rem;border:1px solid #e3dace;border-radius:18px;background:#FFFCF6;box-shadow:0 1px 2px rgba(15,45,24,.04),0 12px 32px rgba(15,45,24,.07)}
 .ebook-venta img{width:100%;height:auto;border-radius:12px;background:#f3f6f1;box-shadow:0 8px 20px rgba(15,45,24,.1)}
+.ebook-portada{margin:0;align-self:start}
+.ebook-portada-marco{position:relative;display:block;border-radius:12px;overflow:hidden;background:#143524;aspect-ratio:3/2;box-shadow:0 8px 20px rgba(15,45,24,.1)}
+.ebook-portada-marco img{display:block;width:100%;height:100%;object-fit:cover;border-radius:0;box-shadow:none;background:transparent}
+.ebook-portada-titulo{position:absolute;left:0;right:0;bottom:0;margin:0;padding:1.5rem .75rem .55rem;background:linear-gradient(to top,rgba(10,28,16,.9),rgba(10,28,16,0));color:#fff;font-weight:800;font-size:1.02rem;line-height:1.15;letter-spacing:-.02em}
+.ebook-portada-credito{margin:.45rem 0 0;font-size:.82rem;line-height:1.35;color:#405c48}
+.ebook-creditos{margin:1.2rem 0;font-size:.92rem;line-height:1.45;color:#405c48}
 .ebook-venta h2{margin:.15rem 0 .4rem;font-size:1.5rem;line-height:1.22;letter-spacing:-.02em}
 .ebook-venta .kicker{margin:0}
 .ebook-precio{margin:.9rem 0 .2rem}
@@ -67,6 +73,10 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 .ebook-venta{display:grid;grid-template-columns:72px 1fr;gap:.28rem .55rem;margin:.5rem 0;padding:.55rem .6rem}
 .ebook-venta>div{display:contents}
 .ebook-venta>img{grid-column:1;grid-row:1 / span 4;align-self:start;width:72px;max-width:72px}
+.ebook-venta>.ebook-portada,.ebook-portada-marco{display:contents}
+.ebook-portada img{grid-column:1;grid-row:1 / span 4;align-self:start;width:72px;max-width:72px;height:48px;object-fit:cover;border-radius:8px;box-shadow:none}
+.ebook-portada-titulo{display:none}
+.ebook-portada-credito{grid-column:1 / -1;margin:.35rem 0 0;font-size:.78rem}
 .ebook-venta .kicker,.ebook-venta h2,.ebook-venta .ebook-precio,.ebook-venta>div>p{grid-column:2}
 .ebook-consent,.ebook-venta button[data-stripe-ebook],.ebook-venta button.ebook-pagar,.ebook-venta [data-stripe-mensaje]{grid-column:1 / -1}
 .ebook-venta h2{font-size:1.05rem;margin:0;line-height:1.2}
@@ -235,7 +245,10 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 </details>
 
 <section class="ebook-venta" id="pienso-hacer">
-<img src="../img/ebook-pienso-hacer-480.webp" srcset="../img/ebook-pienso-hacer-480.webp 480w, ../img/ebook-pienso-hacer-768.webp 768w, ../img/ebook-pienso-hacer-1200.webp 1200w" sizes="(max-width: 640px) 260px, 220px" alt="Portada: Cómo hacer tu propio pienso" width="480" height="320" fetchpriority="high" decoding="async">
+<figure class="ebook-portada">
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-hacer.webp" srcset="../img/portadas-envato/pienso-hacer-480.webp 480w, ../img/portadas-envato/pienso-hacer-768.webp 768w, ../img/portadas-envato/pienso-hacer.webp 1200w" sizes="(max-width: 640px) 72px, 240px" alt="Mezcla de semillas y grano" width="1200" height="801" fetchpriority="high" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo hacer tu propio pienso</span></span>
+<figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
+</figure>
 <div>
 <p class="kicker">Ebook · PDF · 106 páginas</p>
 <h2 data-banner="ebook-ficha-pienso-hacer">Cómo hacer tu propio pienso</h2>
@@ -266,7 +279,10 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p>Si estás preparando tu primer lote, la <a href="../blog/empezar-con-10-gallinas-ponedoras.html">guía gratuita para empezar con diez ponedoras</a> te ayuda a organizar el gallinero y calcular los gastos iniciales. Si ya tienes pollitos y dudas entre dos sacos, consulta la <a href="../blog/pienso-iniciador-pollitos.html">tabla gratuita para comparar el pienso iniciador</a>.</p>
 
 <section class="ebook-venta" id="pienso-elegir">
-<img src="../img/ebook-pienso-elegir-480.webp" srcset="../img/ebook-pienso-elegir-480.webp 480w, ../img/ebook-pienso-elegir-768.webp 768w, ../img/ebook-pienso-elegir-1200.webp 1200w" sizes="(max-width: 640px) 260px, 220px" alt="Portada: Cómo elegir el pienso" width="480" height="320" loading="lazy" decoding="async">
+<figure class="ebook-portada">
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-elegir.webp" srcset="../img/portadas-envato/pienso-elegir-480.webp 480w, ../img/portadas-envato/pienso-elegir-768.webp 768w, ../img/portadas-envato/pienso-elegir.webp 1200w" sizes="(max-width: 640px) 72px, 240px" alt="Gallina en el comedero" width="1200" height="795" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo elegir el pienso</span></span>
+<figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
+</figure>
 <div>
 <p class="kicker">Ebook · PDF · 86 páginas</p>
 <h2 data-banner="ebook-ficha-pienso-elegir">Cómo elegir el pienso</h2>
@@ -295,7 +311,10 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 </section>
 
 <section class="ebook-venta" id="guia-empezar">
-<img src="../img/ebook-guia-empezar-480.webp" srcset="../img/ebook-guia-empezar-480.webp 480w, ../img/ebook-guia-empezar-768.webp 768w, ../img/ebook-guia-empezar-1200.webp 1200w" sizes="(max-width: 640px) 260px, 220px" alt="Portada: Guía para empezar tu granja" width="480" height="320" loading="lazy" decoding="async">
+<figure class="ebook-portada">
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/guia-empezar.webp" srcset="../img/portadas-envato/guia-empezar-480.webp 480w, ../img/portadas-envato/guia-empezar-768.webp 768w, ../img/portadas-envato/guia-empezar.webp 1200w" sizes="(max-width: 640px) 72px, 240px" alt="Gallinero rojo con gallinas" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Guía para empezar tu granja</span></span>
+<figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
+</figure>
 <div>
 <p class="kicker">Ebook · PDF · 18 páginas</p>
 <h2 data-banner="ebook-ficha-guia-empezar">Guía para empezar tu granja</h2>
@@ -324,7 +343,10 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 </section>
 
 <section class="ebook-venta" id="alimenta-ponedoras">
-<img src="../img/ebook-alimenta-ponedoras-480.webp" srcset="../img/ebook-alimenta-ponedoras-480.webp 480w, ../img/ebook-alimenta-ponedoras-768.webp 768w, ../img/ebook-alimenta-ponedoras-1200.webp 1200w" sizes="(max-width: 640px) 260px, 220px" alt="Portada: Alimenta bien a tus ponedoras" width="480" height="320" loading="lazy" decoding="async">
+<figure class="ebook-portada">
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/alimenta-ponedoras.webp" srcset="../img/portadas-envato/alimenta-ponedoras-480.webp 480w, ../img/portadas-envato/alimenta-ponedoras-768.webp 768w, ../img/portadas-envato/alimenta-ponedoras.webp 1200w" sizes="(max-width: 640px) 72px, 240px" alt="Gallina en el nido con huevos" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Alimenta bien a tus ponedoras</span></span>
+<figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
+</figure>
 <div>
 <p class="kicker">Ebook · PDF · 17 páginas</p>
 <h2 data-banner="ebook-ficha-alimenta-ponedoras">Alimenta bien a tus ponedoras</h2>
@@ -479,6 +501,8 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p><a class="btn gold" href="../premium.html">Ver el asesoramiento Premium</a></p>
 </div>
 </section>
+
+<p class="ebook-creditos">Foto: Envato Elements, con licencia para granjarentable.com. La misma fuente es la foto del banner de las guías: una cesta de huevos y gallinas en la nieve.</p>
 
 <p>¿Dudas? Escríbenos por <a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp</a>.</p>
 </main>
