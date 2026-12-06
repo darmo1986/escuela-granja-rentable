@@ -45,6 +45,10 @@ Observa antes de entrar y después de rellenar recipientes. Tu presencia puede m
 
 Revisa si hay pasos únicos, rincones sin salida o refugios que permitan arrinconar a otra ave. Comprueba que las opciones de descanso no dejan inaccesible el alimento y que puedes inspeccionar los escondites.
 
+**Prueba el refugio antes de meter a las aves.** Busca dos aberturas practicables y deja despejado el paso delante de ambas. Si una salida queda contra la pared o tapada por el bebedero, no cuenta. Después observa al grupo: si una codorniz vigila una entrada, las demás deben poder salir por el otro lado sin volver a pasar junto a ella.
+
+En el [Short del refugio con dos salidas](https://www.youtube.com/shorts/Xqt8mi5u6eY) se ve un ejemplo. Si todavía estás montando el corral, usa la [lista para preparar el recinto antes de comprar](criar-codornices-desde-cero.html#apartado-5-como-preparar-el-recinto-antes-de-comprar).
+
 Las [directrices australianas para codornices](https://www.agriculture.gov.au/sites/default/files/documents/poultry-standards-guidelines-2022.pdf) contemplan refugios y medidas para limitar la agresión entre machos reproductores. Esa orientación exige adaptar el diseño y la composición del lote, no aplicar castigos ni recortar picos por cuenta propia.
 
 ## Si aparece una herida, prioriza proteger al animal
