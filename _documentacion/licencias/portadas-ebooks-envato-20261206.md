@@ -27,6 +27,12 @@ Los identificadores de Envato no venían en los archivos. Datos leídos de los o
 
 Grillos, mosca soldado, gusanos y plantas proteicas quedan en `img/portadas-envato/` sin ficha ni precio.
 
+## Ilustración del capítulo 7 de la muestra «Guía para empezar tu granja»
+
+Ninguna foto del lote de Envato muestra a alguien apuntando las cuentas. La acuarela de la página 12 se sustituyó por una fotografía de 1928 de una escuela de cuentas agrícolas (gente escribiendo en papeles), de Wikimedia Commons:
+
+[File:R.S. Besse teaching in Farm Account School, Hermiston, Umatilla County ca. 1928 (5687462567).jpg](https://commons.wikimedia.org/wiki/File:R.S._Besse_teaching_in_Farm_Account_School,_Hermiston,_Umatilla_County_ca._1928_(5687462567).jpg). Oregon State University Special Collections & Archives, declaración «no known copyright restrictions» (Flickr Commons). El crédito está en la propia página de la muestra y bajo la imagen en `/ebooks/`.
+
 ## Derivados
 
 `img/portadas-envato/{clave}.webp` (1200 de ancho), `-768.webp`, `-480.webp`; copias en `img/ebook-{clave}-1200.webp` (y 768, 480, jpg) para JSON-LD y og:image; banners en `img/banners/banner-{clave}-1200.webp` (y 720, 360, y la versión de 600).
