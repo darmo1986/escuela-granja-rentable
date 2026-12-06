@@ -23,7 +23,7 @@ fuentes:
 
 La moringa (*Moringa oleifera*) es un árbol de hoja nutrida que se poda y se da, seco o fresco, como complemento. No es un cultivo de una semana ni un pienso de puesta. El índice está en [proteína y forraje](proteina.html).
 
-Una revisión de hojas para pienso de peces (Dorothy y colaboradores, 2018) cita **23 %** de proteína bruta en hoja según Makkar y Becker (1997) y **26,4 %** según Egwui y colaboradores (2013). Son dos análisis, no un rango de todos los árboles. No los promedies para etiquetar tu harina. La hoja tiene factores que limitan la inclusión alta; esta guía no fija un porcentaje de la ración porque no he contrastado un ensayo de gallinas que sirva de receta única.
+Una revisión de hojas para pienso de peces (Dorothy y colaboradores, 2018) cita **23 %** de proteína bruta en hoja según Makkar y Becker (1997) y **26,4 %** según Egwui y colaboradores (2013). Son dos análisis, no un rango de todos los árboles. No los promedies para etiquetar tu harina. La hoja tiene factores que limitan la inclusión alta; esta guía no fija un porcentaje de la ración porque las fuentes de esta guía no incluyen un ensayo de gallinas que sirva de receta única.
 
 ## Instalación mínima y materiales
 

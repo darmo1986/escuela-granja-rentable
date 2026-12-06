@@ -1,15 +1,15 @@
 ---
 titulo: "Larva de mosca doméstica: guía y riesgos"
 titulo_seo: "Larva de mosca doméstica: guía y riesgos"
-descripcion: "Musca domestica está en la lista UE, pero es un vector. En verano el ciclo dura 7–10 días. La portada es el adulto."
+descripcion: "Musca domestica está en la lista UE, pero es un vector. En verano el ciclo dura 7–10 días."
 categoria: alimentacion
 fecha: 2026-12-06
 borrador: false
 guia: empezar
 imagen: "img/blog/larva-mosca-domestica.webp"
 imagen_og: "img/blog/larva-mosca-domestica-og.webp"
-imagen_alt: "Adulto de mosca doméstica visto de frente, con ojos grandes y cerdas"
-imagen_credito: "Foto: Diego Delso, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mosca_com%C3%BAn_(Musca_domestica),_M%C3%BAnich,_Alemania,_2020-06-24,_DD_01-31_FS.jpg). Imagen adaptada de tamaño y encuadre. Es un adulto, no la larva: no había una foto de la larva con licencia libre comercial que sirviera de portada."
+imagen_alt: "Larvas, pupas, huevos y moscas adultas de la mosca doméstica sobre fondo verde"
+imagen_credito: "Foto: Clemson University - USDA Cooperative Extension Slide Series, Bugwood.org, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Housefly_eggs%2C_larvae%2C_pupa_and_mature_fly.jpg). Imagen recortada y adaptada de tamaño. Muestra huevos, larvas, pupas y adultos de Musca domestica."
 relacionados:
   - proteina
   - mosca-soldado-negra
@@ -26,8 +26,6 @@ fuentes:
 La larva de la mosca doméstica (*Musca domestica*) es uno de los insectos de la lista europea y, a la vez, un mal vecino del gallinero: el adulto transporta microbios de la basura al comedero. Criarla al lado de las aves pide más higiene que un grillo, no menos. El índice está en [proteína y forraje](proteina.html).
 
 No doy un intervalo de proteína. Las tablas de la FAO (2013) que usé no aíslan esta larva con un rango propio, y no voy a copiar un promedio de «todas las moscas». Rumpold y Schlüter (2014) resumen un trabajo de Hwangbo y colaboradores (2009) que usó **hasta un 15 %** de larva seca en la dieta de pollos de engorde. Eso es el tope de aquel ensayo, no la ración de tu patio.
-
-La portada es un adulto porque no encontré una fotografía de la larva con licencia libre comercial y tamaño suficiente. No es un dibujo de la larva disfrazado.
 
 ## Instalación mínima y materiales
 
@@ -63,13 +61,9 @@ Esta especie se asocia a residuos y a patógenos. Lávate. No seques larvas de u
 
 ## Nota legal
 
-Esta especie está entre las siete de 2017/893. El [Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893) listó siete especies para proteína animal transformada de insecto, entonces hacia la acuicultura: mosca soldado negra, mosca doméstica, gusano de la harina, gusano menor de la harina, grillo doméstico, grillo rayado y grillo campeón. El considerando 6 prohíbe alimentar esos insectos con proteínas de rumiante, residuos de cocina, harinas de carne y hueso o estiércol. El [Reglamento (UE) 2021/1372](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1372) modificó la prohibición de proteína derivada de animales para animales de granja no rumiantes. Esa modificación trata la proteína animal transformada, no un veto a los insectos vivos. El [Comité PAFF de nutrición animal, el 15 y 16 de febrero de 2024](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf), aclaró que los insectos vivos pueden usarse como pienso en la UE, salvo en rumiantes. Los restos de cocina, incluidos los domésticos, no valen como sustrato. Tampoco el estiércol. El anexo III del [Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767) prohíbe las heces como alimento animal. La lista puede cambiar: mira el anexo vigente del Reglamento (UE) 142/2011 y la norma de tu país. Estar en la lista no autoriza el estiércol ni una mosca suelta en el comedor. Esta página no es un permiso de venta ni un dictamen veterinario.
+Esta especie está entre las siete de 2017/893. El [Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893) listó siete especies para proteína animal transformada de insecto, entonces hacia la acuicultura: mosca soldado negra, mosca doméstica, gusano de la harina, gusano menor de la harina, grillo doméstico, grillo de bandas y grillo de campo. El considerando 6 prohíbe alimentar esos insectos con proteínas de rumiante, residuos de cocina, harinas de carne y hueso o estiércol. El [Reglamento (UE) 2021/1372](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1372) modificó la prohibición de proteína derivada de animales para animales de granja no rumiantes. Esa modificación trata la proteína animal transformada, no un veto a los insectos vivos. El [Comité PAFF de nutrición animal, el 15 y 16 de febrero de 2024](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf), aclaró que los insectos vivos pueden usarse como pienso en la UE, salvo en rumiantes. Los restos de cocina, incluidos los domésticos, no valen como sustrato. Tampoco el estiércol. El anexo III del [Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767) prohíbe las heces como alimento animal. La lista puede cambiar: mira el anexo vigente del Reglamento (UE) 142/2011 y la norma de tu país. Estar en la lista no autoriza el estiércol ni una mosca suelta en el comedor. Esta página no es un permiso de venta ni un dictamen veterinario.
 
 ## Preguntas frecuentes
-
-### ¿Por qué la portada no es la larva?
-
-Porque no había una foto real de la larva con licencia libre comercial y tamaño bastante. El adulto de Diego Delso es una foto real de la especie, y el pie lo dice.
 
 ### ¿El ciclo siempre dura una semana?
 
