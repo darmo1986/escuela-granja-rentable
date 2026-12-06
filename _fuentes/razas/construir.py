@@ -777,10 +777,11 @@ def bloque_latam(fichas, medios):
         if origen not in cuerpos.get(slug, ""):
             raise SystemExit(f"latam: origen no verificado en la ficha {slug}")
         items.append(f'<li><a href="razas/{slug}.html">{esc(medios[slug]["nombre"])}</a>. {esc(frase)}</li>')
+    items.append('<li id="negra-inta"><strong>Negra INTA (Argentina)</strong>. Línea ponedora autosexante: permite distinguir machos y hembras al nacer. El <a href="https://www.argentina.gob.ar/centro-de-multiplicacion-de-aves-cma">centro de multiplicación del INTA</a> documenta el cruce entre Plymouth Rock barrada y Rhode Island colorada. No es el Campero INTA. En <a href="https://repositorio.inta.gob.ar/handle/20.500.12123/12499">tres casos de traspatio en Toay, La Pampa</a>, empezaron a poner entre los 120 y 145 días; es un resultado observado, no una garantía de puesta. Para preguntar por pollitas, consulta el <a href="criaderos.html#argentina">contacto institucional en Formosa</a>.</li>')
     return (
         '<section id="latinoamerica">\n'
-        '<h2>Razas de interés en Latinoamérica</h2>\n'
-        '<p>Explora gallinas criollas de Brasil y aves de interés para criar en Chile, Cuba y México. Cada ficha distingue los rasgos documentados de los datos que faltan.</p>\n'
+        '<h2>Razas y líneas avícolas de Latinoamérica</h2>\n'
+        '<p>Explora razas criollas y líneas de puesta de Argentina, Brasil, Chile, Cuba y México. Cada ficha distingue los rasgos documentados de los datos que faltan.</p>\n'
         '<ul>\n' + "\n".join(items) + "\n</ul>\n"
         '<p><a class="btn sec" href="?raza1=canela-preta&amp;raza2=caneluda-do-catole&amp;raza3=peloco#comparar-razas">'
         'Comparar las tres gallinas criollas de Brasil</a></p>\n</section>\n'
