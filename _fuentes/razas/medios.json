@@ -981,5 +981,52 @@
    "fuente": "https://www.mdpi.com/2076-2615/10/10/1857",
    "nota": "figura 1, panel Pel extraído y redimensionado; conserva el rótulo original"
   }
+ },
+ "espanola-cara-blanca": {
+  "nombre": "Española cara blanca",
+  "titulo": "Española cara blanca: estándar y huevo",
+  "alt": "Gallo negro de cara blanca, identificado en Wikimedia Commons como White-faced Black Spanish",
+  "credito": {
+   "autor": "Galloramenu",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:White-faced-black-spanish.jpg",
+   "nota": "convertida a WebP a 800 × 600 px, sin ampliar ni recortar"
+  },
+  "comparar": true
+ },
+ "negra-inta": {
+  "nombre": "Negra INTA",
+  "titulo": "Negra INTA: la ponedora del INTA",
+  "alt": "Sin foto real verificada de la Negra INTA",
+  "sin_foto": true,
+  "comparar": true
+ },
+ "bresse": {
+  "nombre": "Bresse",
+  "titulo": "Gallina de Bresse: carne y huevo blanco",
+  "alt": "Gallo Bresse-Gauloise negro, de cresta sencilla y orejilla blanca, en una exposición",
+  "credito": {
+   "autor": "Uikitireza",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Bresse-Gauloise_noire.jpg",
+   "nota": "reducida a 1600 × 1200 px, sin recorte"
+  },
+  "comparar": true
+ },
+ "langshan": {
+  "nombre": "Langshan",
+  "titulo": "Langshan: peso y huevo marrón",
+  "alt": "Sin foto real verificada de la Langshan",
+  "sin_foto": true,
+  "comparar": true
+ },
+ "rhode-island-white": {
+  "nombre": "Rhode Island White",
+  "titulo": "Rhode Island White: puesta y peso",
+  "alt": "Sin foto real verificada de la Rhode Island White",
+  "sin_foto": true,
+  "comparar": true
  }
 }

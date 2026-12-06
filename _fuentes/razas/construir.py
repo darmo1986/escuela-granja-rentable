@@ -19,7 +19,7 @@ SITIO = "https://granjarentable.com"
 PLANTILLA = RAIZ / "enfermedades" / "coriza.html"
 PROHIBIDO = re.compile(r"\b(dosis|mg/kg|ml/l|antibi[oó]tico|inyect)", re.I)
 FECHA_DEFECTO = "2026-11-10"  # fecha de publicación de las 20 fichas originales
-FECHA_HUB = "2026-12-03"  # catálogo y comparador
+FECHA_HUB = "2026-12-06"  # catálogo y comparador
 ALT_EBOOK = "Guías de Granja Rentable: pienso propio, ponedoras y cómo empezar, a 3 USD cada una"
 ALT_YOUTUBE = "Mira el vídeo de esta raza en el canal de YouTube de Granja Rentable"
 ALT_PREMIUM = "Asesoramiento Premium de Granja Rentable: 29 euros, 10 consultas por escrito en un mes"
@@ -35,6 +35,9 @@ TITULOS_COMO = {
     "hamburgo": "Cómo es la gallina de Hamburgo",
     "new-hampshire": "Cómo es la gallina New Hampshire",
     "islandesa": "Cómo es la gallina islandesa",
+    "bresse": "Cómo es la gallina de Bresse",
+    "langshan": "Cómo es la gallina Langshan",
+    "rhode-island-white": "Cómo es la gallina Rhode Island White",
 }
 
 
@@ -245,6 +248,43 @@ def titulo_seo(texto):
     return base[:59].rstrip(" ,;:|-") + "…"
 
 
+SIN_DATO = "Sin dato fiable"
+
+
+def ficha_rapida_html(cuerpo):
+    """Resumen compacto. Si la ficha no lo dice, no se rellena."""
+    def dato(nombres, n=150):
+        texto = seccion(cuerpo, nombres)
+        if not texto:
+            return SIN_DATO
+        limpio = resumen(texto, n)
+        return limpio if limpio and limpio != "—" else SIN_DATO
+
+    plano = re.sub(r"\[\d+\]", "", cuerpo)
+    clo = re.search(r"[^.\n]{0,90}cluec[^.\n]{0,90}\.", plano, re.I)
+    quien = seccion(cuerpo, ["Para quién es"])
+    if re.search(r"principiante|para empezar|buena opción para empezar", quien, re.I):
+        principiantes = "La ficha la recomienda para empezar o para principiantes."
+    else:
+        principiantes = SIN_DATO
+    filas = [
+        ("Aptitud", dato(["Aptitud", "Para qué sirve"])),
+        ("Color del huevo", dato(["Color del huevo"])),
+        ("Puesta", dato(["Puesta anual"], 170)),
+        ("Peso", dato(["Peso"], 170)),
+        ("Carácter", dato(["Temperamento", "Carácter"])),
+        ("Clima", dato(["Clima"], 170)),
+        ("Cloquez", " ".join(clo.group(0).split()) if clo else SIN_DATO),
+        ("Principiantes", principiantes),
+    ]
+    celdas = "\n".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in filas)
+    return (
+        '<section class="ficha-rapida" aria-label="Ficha rápida">\n<h2>Ficha rápida</h2>\n<dl>\n'
+        + celdas
+        + '\n</dl>\n<p class="fine">Solo datos que ya están en esta ficha. Si falta un dato, dice «Sin dato fiable».</p>\n</section>\n'
+    )
+
+
 def cta_contextual(etiquetas):
     """El mismo destino que el CTA de arriba, medido con utm_content=abajo."""
     _, nombre, frase_arriba = destino_guia(etiquetas)
@@ -335,8 +375,19 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     titulo = titulo_seo(medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable")
     fecha = datos.get("fecha") or FECHA_DEFECTO
     desc = meta_desc(sin_marcado(intro(cuerpo)))
-    img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
-    w, h = dims
+    if medio.get("sin_foto"):
+        img_abs = f"{SITIO}/img/og-default.jpg"
+        w, h = 1200, 630
+        alt_og = "Granja Rentable"
+        foto = ('<div class="raza-hueco">Sin foto verificada</div>\n'
+                '<p class="fine">No hay una foto real con licencia libre que identifique con seguridad a esta raza. La ficha se publica sin imagen.</p>\n')
+    else:
+        img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
+        w, h = dims
+        alt_og = medio["alt"]
+        foto = (f'<figure class="enf-fig raza-foto">\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
+                f'alt="{esc(medio["alt"])}" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px">\n'
+                f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>')
     ld = {
         "@context": "https://schema.org", "@type": "Article",
         "headline": medio.get("headline") or f"{h1}: ficha de raza", "description": desc, "inLanguage": "es",
@@ -349,9 +400,6 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
         {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
         {"@type": "ListItem", "position": 2, "name": "Razas", "item": SITIO + "/razas.html"},
         {"@type": "ListItem", "position": 3, "name": nombre, "item": url}]}
-    foto = (f'<figure class="enf-fig raza-foto">\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
-            f'alt="{esc(medio["alt"])}" fetchpriority="high" style="width:100%;height:auto;border-radius:12px">\n'
-            f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>')
     video = ""
     if medio.get("video"):
         video = (f'<h2>Vídeo de la {esc(nombre)}</h2>\n<figure class="enf-fig raza-video">\n'
@@ -444,7 +492,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 <meta property="og:image:width" content="{w}">
 <meta property="og:image:height" content="{h}">
 <meta property="og:locale" content="es_419">
-<meta property="og:image:alt" content="{esc(medio["alt"])}">
+<meta property="og:image:alt" content="{esc(alt_og)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(titulo)}">
 <meta name="twitter:description" content="{esc(desc)}">
@@ -466,6 +514,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 </ol></nav>
 <article class="enf-lectura raza-ficha">
 <h1>{esc(h1)}</h1>
+{ficha_rapida_html(cuerpo)}
 {cta_guia(etiquetas)}
 {segundo}
 {foto}{galeria_html(medio)}
@@ -585,6 +634,9 @@ def raza_espanola(origen):
     """Solo si el origen de la ficha sitúa la raza en España o en el catálogo del MAPA."""
     t = origen.lower()
     if re.search(r"autóctona de cuba", t):
+        return False
+    # Una ficha puede citar el MAPA precisamente para decir que la raza no está en el listado.
+    if re.search(r"no (?:figura|aparece|está|consta).{0,140}(?:\bmapa\b|catálogo)", t):
         return False
     if re.search(r"ministerio de agricultura|\bmapa\b|catálogo oficial de razas|gallina española|razas españolas", t):
         return True
@@ -754,6 +806,7 @@ def bloque_latam(fichas, medios):
         ("araucana", ("Chile.", "Kollonca", "Ketro"), "Chile: conoce la Kollonca, la Ketro y la Araucana de estándar internacional.", ("criaderos.html#chile", "Criaderos publicados en Chile")),
         ("cubalaya", ("autóctona de Cuba",), "La ficha la describe como la gallina autóctona de Cuba.", None),
         ("cuello-desnudo", ("América Latina", "México"), "La ficha habla de gallinas criollas de cuello desnudo en México y de su interés en América Latina.", ("criaderos.html#mexico", "Criaderos publicados en México")),
+        ("negra-inta", ("Argentina", "INTA"), "La ficha la sitúa en Argentina: la desarrolló el INTA en Pergamino.", ("criaderos.html#argentina", "Criaderos publicados en Argentina")),
     )
     items = []
     for slug, exigencias, frase, enlace in entradas:
@@ -819,7 +872,7 @@ def pagina_colores(fichas, medios, dims, piezas):
         )
         foto = ""
         for slug, _ in filas:
-            if slug in fotos_usadas:
+            if slug in fotos_usadas or medios[slug].get("sin_foto"):
                 continue
             fotos_usadas.add(slug)
             w, h = dims[slug]
@@ -900,17 +953,20 @@ def bloque_hub(fichas, medios, dims):
     recuentos = {valor: 0 for valor, _ in FILTRO_RAZAS}
     for slug, datos, cuerpo in sorted(fichas, key=lambda f: medios[f[0]]["nombre"].lower()):
         m = medios[slug]
-        w, h = dims[slug]
         extra = " · con vídeo" if m.get("video") or m.get("youtube") else ""
         texto, etiquetas = datos_catalogo(cuerpo, bool(m.get("video") or m.get("youtube")), m.get("uso_ornamental"), m.get("huevo_marron_oscuro"))
         for categoria in etiquetas:
             recuentos[categoria] += 1
         clases = " ".join(etiquetas)
         marca = '<p class="raza-etiqueta">Raza española y autóctona</p>\n' if "espanola" in etiquetas else ""
+        if m.get("sin_foto"):
+            media = '<div class="raza-hueco">Sin foto verificada</div>\n'
+        else:
+            w, h = dims[slug]
+            media = (f'<figure>\n<a href="razas/{slug}.html"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{esc(m["alt"])}"></a>\n'
+                     f'<figcaption>{credito_html(m["credito"])}</figcaption>\n</figure>\n')
         tarjetas.append(
-            f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media"><figure>\n'
-            f'<a href="razas/{slug}.html"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" alt="{esc(m["alt"])}"></a>\n'
-            f'<figcaption>{credito_html(m["credito"])}</figcaption>\n</figure></div>\n'
+            f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media">{media}</div>\n'
             f'<div class="raza-body">\n<h3><a href="razas/{slug}.html">{esc(m["nombre"])}</a></h3>\n{marca}'
             f'<p>{en_linea(meta_desc(intro(cuerpo), 140))}</p>\n'
             f'<p class="fine"><a href="razas/{slug}.html">Ver la ficha{extra}</a></p>\n</div>\n</article>')
@@ -940,9 +996,10 @@ def main():
             errores.append(f"{slug}: texto con dosis o tratamiento")
         if slug == "wyandotte" and re.search(r"dorad", cuerpo, re.I):
             errores.append("wyandotte: no se llama «dorada»")
-        img = RAIZ / "img" / "razas" / foto_nombre(medios[slug], slug)
-        if not img.is_file():
-            errores.append(f"{slug}: falta {img.name}")
+        if not medios[slug].get("sin_foto"):
+            img = RAIZ / "img" / "razas" / foto_nombre(medios[slug], slug)
+            if not img.is_file():
+                errores.append(f"{slug}: falta {img.name}")
         if medios[slug].get("video"):
             for n in (f"{slug}.mp4", f"{slug}-poster.webp"):
                 if not (RAIZ / "img" / "razas" / n).is_file():
@@ -950,7 +1007,12 @@ def main():
         fichas.append((slug, datos, cuerpo))
     if errores:
         print("\n".join(errores)); sys.exit(1)
-    dims = {s: Image.open(RAIZ / "img" / "razas" / archivo_foto(medios[s], s)).size for s, _, _ in fichas}
+    dims = {}
+    for s, _, _ in fichas:
+        if medios[s].get("sin_foto"):
+            dims[s] = (1200, 630)
+        else:
+            dims[s] = Image.open(RAIZ / "img" / "razas" / archivo_foto(medios[s], s)).size
     piezas = piezas_plantilla()
     relacionadas = parecidas_de(fichas, medios)
     perfiles = []
