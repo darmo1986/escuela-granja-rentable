@@ -36,6 +36,12 @@ TITULOS_COMO = {
     "new-hampshire": "Cómo es la gallina New Hampshire",
     "islandesa": "Cómo es la gallina islandesa",
     "bresse": "Cómo es la gallina de Bresse",
+    "gallina-surena": "Cómo es la gallina Sureña",
+    "bielefelder": "Cómo es la gallina Bielefelder",
+    "serama": "Cómo es la gallina Serama",
+    "indio-gigante": "Cómo es la gallina Índio Gigante",
+    "combatiente-espanol": "Cómo es la gallina Combatiente español",
+    "sebright": "Cómo es la gallina Sebright",
 }
 
 
@@ -820,6 +826,7 @@ def bloque_latam(fichas, medios):
         ("canela-preta", "Brasil, estado de Piauí", "Piauí: de doble propósito, con cáscaras de varios colores."),
         ("caneluda-do-catole", "Brasil, sudoeste del estado de Bahía", "Bahía: de patas largas, con huevos de mayor peso que los de la Peloco en un estudio."),
         ("peloco", "Brasil, sudoeste de Bahía", "Bahía: de doble propósito, con emplume juvenil más tardío."),
+        ("indio-gigante", "Brasil.", "Brasil: la ficha cita una altura y un peso mínimos del estándar de la ABRACIG."),
     )
     for slug, origen, frase in brasil:
         if origen not in cuerpos.get(slug, ""):
