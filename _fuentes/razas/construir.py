@@ -19,7 +19,7 @@ SITIO = "https://granjarentable.com"
 PLANTILLA = RAIZ / "enfermedades" / "coriza.html"
 PROHIBIDO = re.compile(r"\b(dosis|mg/kg|ml/l|antibi[oó]tico|inyect)", re.I)
 FECHA_DEFECTO = "2026-11-10"  # fecha de publicación de las 20 fichas originales
-FECHA_HUB = "2026-12-03"  # catálogo y comparador
+FECHA_HUB = "2026-12-06"  # catálogo y comparador
 ALT_EBOOK = "Guías de Granja Rentable: pienso propio, ponedoras y cómo empezar, a 3 USD cada una"
 ALT_YOUTUBE = "Mira el vídeo de esta raza en el canal de YouTube de Granja Rentable"
 ALT_PREMIUM = "Asesoramiento Premium de Granja Rentable: 29 euros, 10 consultas por escrito en un mes"
@@ -35,6 +35,7 @@ TITULOS_COMO = {
     "hamburgo": "Cómo es la gallina de Hamburgo",
     "new-hampshire": "Cómo es la gallina New Hampshire",
     "islandesa": "Cómo es la gallina islandesa",
+    "bresse": "Cómo es la gallina de Bresse",
 }
 
 
@@ -245,6 +246,48 @@ def titulo_seo(texto):
     return base[:59].rstrip(" ,;:|-") + "…"
 
 
+def ficha_rapida_html(cuerpo):
+    """Resumen compacto con lo que la ficha ya dice. Si la ficha no lo dice, la fila no se muestra."""
+    def dato(nombres, n=150, completo=False):
+        texto = seccion(cuerpo, nombres)
+        if not texto or re.match(r"\s*sin (?:dato|cifra)", texto, re.I):
+            return ""
+        if completo:
+            todo = re.sub(r"\[\d+\]", "", texto)
+            todo = " ".join(re.sub(r"^[-*]\s+", "", todo, flags=re.M).split())
+            if todo and len(todo) <= n:
+                return todo
+        limpio = resumen(texto, n)
+        return limpio if limpio and limpio != "—" else ""
+
+    plano = re.sub(r"\[\d+\]", "", cuerpo)
+    clo = re.search(r"[^.\n]{0,90}cluec[^.\n]{0,90}\.", plano, re.I)
+    quien = seccion(cuerpo, ["Para quién es"])
+    if re.search(r"principiante|para empezar|buena opción para empezar", quien, re.I):
+        principiantes = "La ficha la recomienda para empezar o para principiantes."
+    else:
+        principiantes = ""
+    filas = [
+        ("Aptitud", dato(["Aptitud", "Para qué sirve"])),
+        ("Color del huevo", dato(["Color del huevo"])),
+        ("Puesta", dato(["Puesta anual"], 170)),
+        ("Peso", dato(["Peso"], 220, True)),
+        ("Carácter", dato(["Temperamento", "Carácter"])),
+        ("Clima", dato(["Clima"], 170)),
+        ("Cloquez", " ".join(clo.group(0).split()) if clo else ""),
+        ("Principiantes", principiantes),
+    ]
+    filas = [(k, v) for k, v in filas if v]
+    if not filas:
+        return ""
+    celdas = "\n".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in filas)
+    return (
+        '<section class="ficha-rapida" aria-label="Ficha rápida">\n<h2>Ficha rápida</h2>\n<dl>\n'
+        + celdas
+        + '\n</dl>\n<p class="fine">Resumen de los datos de esta ficha.</p>\n</section>\n'
+    )
+
+
 def cta_contextual(etiquetas):
     """El mismo destino que el CTA de arriba, medido con utm_content=abajo."""
     _, nombre, frase_arriba = destino_guia(etiquetas)
@@ -337,6 +380,10 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     desc = meta_desc(sin_marcado(intro(cuerpo)))
     img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
     w, h = dims
+    alt_og = medio["alt"]
+    foto = (f'<figure class="enf-fig raza-foto">\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
+            f'alt="{esc(medio["alt"])}" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px">\n'
+            f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>')
     ld = {
         "@context": "https://schema.org", "@type": "Article",
         "headline": medio.get("headline") or f"{h1}: ficha de raza", "description": desc, "inLanguage": "es",
@@ -349,9 +396,6 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
         {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
         {"@type": "ListItem", "position": 2, "name": "Razas", "item": SITIO + "/razas.html"},
         {"@type": "ListItem", "position": 3, "name": nombre, "item": url}]}
-    foto = (f'<figure class="enf-fig raza-foto">\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
-            f'alt="{esc(medio["alt"])}" fetchpriority="high" style="width:100%;height:auto;border-radius:12px">\n'
-            f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>')
     video = ""
     if medio.get("video"):
         video = (f'<h2>Vídeo de la {esc(nombre)}</h2>\n<figure class="enf-fig raza-video">\n'
@@ -444,7 +488,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 <meta property="og:image:width" content="{w}">
 <meta property="og:image:height" content="{h}">
 <meta property="og:locale" content="es_419">
-<meta property="og:image:alt" content="{esc(medio["alt"])}">
+<meta property="og:image:alt" content="{esc(alt_og)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(titulo)}">
 <meta name="twitter:description" content="{esc(desc)}">
@@ -466,6 +510,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 </ol></nav>
 <article class="enf-lectura raza-ficha">
 <h1>{esc(h1)}</h1>
+{ficha_rapida_html(cuerpo)}
 {cta_guia(etiquetas)}
 {segundo}
 {foto}{galeria_html(medio)}
@@ -585,6 +630,9 @@ def raza_espanola(origen):
     """Solo si el origen de la ficha sitúa la raza en España o en el catálogo del MAPA."""
     t = origen.lower()
     if re.search(r"autóctona de cuba", t):
+        return False
+    # Una ficha puede citar el MAPA precisamente para decir que la raza no está en el listado.
+    if re.search(r"no (?:figura|aparece|está|consta).{0,140}(?:\bmapa\b|catálogo)", t):
         return False
     if re.search(r"ministerio de agricultura|\bmapa\b|catálogo oficial de razas|gallina española|razas españolas", t):
         return True
@@ -900,17 +948,17 @@ def bloque_hub(fichas, medios, dims):
     recuentos = {valor: 0 for valor, _ in FILTRO_RAZAS}
     for slug, datos, cuerpo in sorted(fichas, key=lambda f: medios[f[0]]["nombre"].lower()):
         m = medios[slug]
-        w, h = dims[slug]
         extra = " · con vídeo" if m.get("video") or m.get("youtube") else ""
         texto, etiquetas = datos_catalogo(cuerpo, bool(m.get("video") or m.get("youtube")), m.get("uso_ornamental"), m.get("huevo_marron_oscuro"))
         for categoria in etiquetas:
             recuentos[categoria] += 1
         clases = " ".join(etiquetas)
         marca = '<p class="raza-etiqueta">Raza española y autóctona</p>\n' if "espanola" in etiquetas else ""
+        w, h = dims[slug]
+        media = (f'<figure>\n<a href="razas/{slug}.html"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{esc(m["alt"])}"></a>\n'
+                 f'<figcaption>{credito_html(m["credito"])}</figcaption>\n</figure>\n')
         tarjetas.append(
-            f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media"><figure>\n'
-            f'<a href="razas/{slug}.html"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" alt="{esc(m["alt"])}"></a>\n'
-            f'<figcaption>{credito_html(m["credito"])}</figcaption>\n</figure></div>\n'
+            f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media">{media}</div>\n'
             f'<div class="raza-body">\n<h3><a href="razas/{slug}.html">{esc(m["nombre"])}</a></h3>\n{marca}'
             f'<p>{en_linea(meta_desc(intro(cuerpo), 140))}</p>\n'
             f'<p class="fine"><a href="razas/{slug}.html">Ver la ficha{extra}</a></p>\n</div>\n</article>')

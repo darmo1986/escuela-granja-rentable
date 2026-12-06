@@ -90,7 +90,7 @@ No. Lee el etiquetado y consulta al proveedor. Si contiene aditivos con indicaci
 
 ## Fuente y siguiente paso
 
-La [Universidad de Minnesota explica la cría de pollitas](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets) y distingue su alimentación por etapas. Para planificar aves de engorde, sigue la [guía por fases](alimentacion-pollos-engorde-fases.html) de esta web.
+La [Universidad de Minnesota explica la cría de pollitas](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets) y distingue su alimentación por etapas. Para planificar aves de engorde, sigue la [guía por fases](alimentacion-pollos-engorde-fases.html) de esta web. El iniciador no se sustituye por insectos ni por verde. Esos cultivos, para aves que ya comen un pienso completo, están en [proteína y forraje](proteina.html).
 
 ## Material que te hace falta para elegir y ofrecer el pienso de inicio
 
