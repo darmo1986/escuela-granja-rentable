@@ -28,10 +28,6 @@ En la variedad grande, FESACOCUR da de 2,5 a 3 kg en el gallo y de 2 a 2,5 kg en
 
 El estándar de la APA, recogido por Heritage Poultry Conservancy, da 8 lb en el gallo adulto y 6,5 lb en la gallina adulta (unos 3,6 kg y unos 2,9 kg; 1 lb = 0,454 kg, conversión propia). [1] Son dos patrones distintos, no un peso único para cada ave.
 
-## Puesta anual
-
-Sin dato fiable de huevos al año. Ni FESACOCUR ni Heritage Poultry Conservancy publican un rango anual. [1][2]
-
 ## Color del huevo
 
 Blanco en la variedad grande. FESACOCUR fija un peso mínimo del huevo de 55 g, no un peso medio. [2] Heritage Poultry Conservancy lo describe como huevo blanco grande, sin gramos. [1]

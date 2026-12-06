@@ -50,13 +50,13 @@ class RazasFichas(unittest.TestCase):
 
     def test_tabla_y_filtro_espanol_usan_las_fichas(self):
         html = (ROOT / "razas.html").read_text(encoding="utf-8")
-        self.assertEqual(html.count('<th scope="row">'), 58)
+        self.assertEqual(html.count('<th scope="row">'), 55)
         self.assertIn("Razas españolas y autóctonas", html)
         self.assertIn(">Euskal Oiloa</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Cubalaya</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Araucana</a></h3>\n<p class=\"raza-etiqueta\">", html)
         datos = json.loads((ROOT / "js/test-razas-datos.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))
-        self.assertEqual(len(datos), 58)
+        self.assertEqual(len(datos), 55)
 
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
@@ -300,12 +300,10 @@ class RazasFichas(unittest.TestCase):
                 self.assertIn("height=", img)
             self.assertIn("<h2>Ficha rápida</h2>", html, ruta.name)
             hero = re.search(r'<figure class="enf-fig raza-foto">\s*<img\b[^>]*>', html)
-            if hero:
-                self.assertNotIn('loading="lazy"', hero.group(0), ruta.name)
-                self.assertIn('fetchpriority="high"', hero.group(0), ruta.name)
-                self.assertIn('decoding="async"', hero.group(0), ruta.name)
-            else:
-                self.assertIn("Sin foto verificada", html, ruta.name)
+            self.assertIsNotNone(hero, ruta.name)
+            self.assertNotIn('loading="lazy"', hero.group(0), ruta.name)
+            self.assertIn('fetchpriority="high"', hero.group(0), ruta.name)
+            self.assertIn('decoding="async"', hero.group(0), ruta.name)
             for img in imgs:
                 if 'fetchpriority="high"' in img or img == imgs[0] or "logo-" in img:
                     continue
@@ -367,11 +365,8 @@ class RazasFichas(unittest.TestCase):
         self.assertIn('href="../criaderos.html#chile"', araucana)
         self.assertIn('"dateModified": "2026-12-03"', araucana)
 
-    def test_cinco_razas_nuevas_foto_real_o_hueco(self):
+    def test_dos_razas_nuevas_con_foto_real_y_sin_notas_internas(self):
         hub = (ROOT / "razas.html").read_text(encoding="utf-8")
-        latam = hub.split('id="latinoamerica"', 1)[1].split("</section>", 1)[0]
-        self.assertIn('href="razas/negra-inta.html"', latam)
-        self.assertIn('href="criaderos.html#argentina"', latam)
         cara = (ROOT / "razas/espanola-cara-blanca.html").read_text(encoding="utf-8")
         self.assertIn("no figura en el listado en línea del catálogo del MAPA", cara)
         self.assertIn("White-faced-black-spanish.jpg", cara)
@@ -384,15 +379,23 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("Bresse-Gauloise_noire.jpg", bresse)
         self.assertIn("licenses/by-sa/4.0", bresse)
         self.assertIn("Uikitireza", bresse)
-        for slug in ("negra-inta", "langshan", "rhode-island-white"):
-            html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
-            self.assertIn("Sin foto verificada", html, slug)
-            self.assertNotIn("youtube-nocookie.com", html, slug)
-            self.assertNotIn("<h2>Ficha rápida</h2>\n<dl>\n<dt>Aptitud</dt><dd></dd>", html)
         self.assertNotIn("youtube-nocookie.com", cara)
         self.assertNotIn("youtube-nocookie.com", bresse)
-        rapida = cara.split("<h2>Ficha rápida</h2>", 1)[1].split("</dl>", 1)[0]
-        self.assertIn("Sin dato fiable", rapida)
+        for slug in ("negra-inta", "langshan", "rhode-island-white"):
+            self.assertFalse((ROOT / "razas" / f"{slug}.html").exists(), slug)
+            self.assertNotIn(f"razas/{slug}.html", hub, slug)
+
+    def test_ninguna_ficha_muestra_notas_internas(self):
+        textos = [(ROOT / "razas.html").read_text(encoding="utf-8")]
+        textos += [r.read_text(encoding="utf-8") for r in (ROOT / "razas").glob("*.html")]
+        for html in textos:
+            for frase in ("Sin dato fiable", "Sin foto verificada", "Sin foto real verificada"):
+                self.assertNotIn(frase, html, frase)
+        for html in textos[1:]:
+            if "<h2>Ficha rápida</h2>" not in html:
+                continue
+            rapida = html.split("<h2>Ficha rápida</h2>", 1)[1].split("</dl>", 1)[0]
+            self.assertNotIn("<dd></dd>", rapida)
 
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
