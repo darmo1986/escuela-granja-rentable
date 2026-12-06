@@ -995,6 +995,13 @@
   },
   "comparar": true
  },
+ "negra-inta": {
+  "nombre": "Negra INTA",
+  "titulo": "Negra INTA: la ponedora del INTA",
+  "alt": "Sin foto real verificada de la Negra INTA",
+  "sin_foto": true,
+  "comparar": true
+ },
  "bresse": {
   "nombre": "Bresse",
   "titulo": "Gallina de Bresse: carne y huevo blanco",
@@ -1006,6 +1013,20 @@
    "fuente": "https://commons.wikimedia.org/wiki/File:Bresse-Gauloise_noire.jpg",
    "nota": "reducida a 1600 × 1200 px, sin recorte"
   },
+  "comparar": true
+ },
+ "langshan": {
+  "nombre": "Langshan",
+  "titulo": "Langshan: peso y huevo marrón",
+  "alt": "Sin foto real verificada de la Langshan",
+  "sin_foto": true,
+  "comparar": true
+ },
+ "rhode-island-white": {
+  "nombre": "Rhode Island White",
+  "titulo": "Rhode Island White: puesta y peso",
+  "alt": "Sin foto real verificada de la Rhode Island White",
+  "sin_foto": true,
   "comparar": true
  }
 }
