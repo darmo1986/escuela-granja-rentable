@@ -90,6 +90,10 @@ La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la 
 
 Es una raza grande y rústica, hecha para el clima húmedo y fresco de Asturias: aguanta bien el frío y la lluvia, pero necesita un gallinero seco y con cama limpia, porque su tamaño y su plumaje abundante la hacen sensible a la humedad constante en las patas. Necesita espacio —5 m² de prado por ave— y un gallinero con perchas fuertes (pesa mucho) y nidales amplios y bajos, porque a la gallina grande le cuesta subir a nidales altos. Come pienso de puesta, grano (maíz y trigo) y forraje; aprovecha el prado asturiano y los restos de huerta, y en invierno agradece un suplemento de maíz. Como es muy clueca, hay que retirarle los huevos con frecuencia si se quiere mantener la puesta.
 
+## Dónde buscar Pita Pinta Asturiana
+
+El [listado de criadores de la ACPPA](https://www.lapitapintaasturiana.com/criadores/) indica la localidad y las variedades que cría cada socio. Si estás en España, el [directorio de Granja Rentable filtrado por Pita Pinta](https://granjarentable.com/criaderos.html?q=Pita%20Pinta#espana) recoge otras referencias. Antes de desplazarte, pregunta por la variedad, la procedencia de las aves y la disponibilidad.
+
 ## Fuentes
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Pita Pinta — datos morfológicos (MAPA)](https://www.mapa.gob.es/eu/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/pita-pinta/datos_morfologicos).
