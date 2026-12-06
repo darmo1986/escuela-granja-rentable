@@ -60,6 +60,49 @@ def celdas(linea):
     return [c.strip() for c in linea.strip().strip("|").split("|")]
 
 
+SIN_DATO_FILA = re.compile(r"sin (?:dato|cifra) fiable\b", re.I)
+NOTA_INTERNA = re.compile(
+    r"(?im)"
+    r"(?:(?<=\.)|^)\s*Sin foto libre que lo identifique\.?[ \t]*"
+    r"|(?:(?<=\.)|^)\s*Sin datos de conversión\.?[ \t]*"
+    r"|\s*En qué países se usa más:\s*sin dato fiable\.?[ \t]*"
+)
+
+
+def es_sin_dato(texto):
+    """Una sección o celda que solo dice que no hay dato no se publica."""
+    limpio = re.sub(r"\[\d+\]", "", texto)
+    lineas = [ln.strip() for ln in limpio.splitlines() if ln.strip() and not ln.strip().startswith("|")]
+    return bool(lineas) and all(SIN_DATO_FILA.match(ln) for ln in lineas)
+
+
+def omitir_sin_dato(cuerpo):
+    """Quita secciones y filas de tabla que no aportan un dato."""
+    partes = re.split(r"(?=^## )", cuerpo, flags=re.M)
+    salida = []
+    for parte in partes:
+        if not parte.startswith("## "):
+            salida.append(parte)
+            continue
+        titulo, sep, resto = parte.partition("\n")
+        lineas = []
+        for ln in resto.splitlines():
+            if ln.strip().startswith("|") and not es_separador(ln):
+                cols = celdas(ln)
+                if len(cols) >= 2 and es_sin_dato(cols[-1]):
+                    continue
+            lineas.append(ln)
+        resto = "\n".join(lineas)
+        resto = NOTA_INTERNA.sub("", resto)
+        resto = re.sub(r"[ \t]+\n", "\n", resto)
+        resto = re.sub(r"\.\s*\[", ". [", resto)
+        resto = resto.strip("\n") + "\n\n"
+        if es_sin_dato(resto):
+            continue
+        salida.append(titulo + sep + resto)
+    return "".join(salida)
+
+
 def md_a_html(cuerpo, en_linea):
     out, lista, parrafo = [], None, []
     tabla = False
@@ -202,10 +245,15 @@ def pagina(slug, cuerpo, medio, piezas, razas):
     if medio.get("foto2"):
         fotos += "\n" + figura(medio, razas.credito_html, esc, segunda=True)
     video = bloque_video(medio, razas.credito_html, esc)
-    texto = md_a_html(cuerpo, razas.en_linea)
+    texto = md_a_html(omitir_sin_dato(cuerpo), razas.en_linea)
     if video:
-        marca = "<h2>Carácter</h2>"
-        texto = texto.replace(marca, video + "\n" + marca, 1) if marca in texto else texto + "\n" + video
+        # El vídeo iba delante de Carácter. Si esa sección no se publica, queda delante de Aspecto físico.
+        for marca in ("<h2>Carácter</h2>", "<h2>Aspecto físico</h2>"):
+            if marca in texto:
+                texto = texto.replace(marca, video + "\n" + marca, 1)
+                break
+        else:
+            texto += "\n" + video
     pie = pie.replace(
         '<li><a href="../razas.html">Líneas de aves</a></li>',
         '<li><a href="../razas.html">Líneas de aves</a></li>\n'
@@ -409,7 +457,10 @@ def comprobar(medios, fichas):
             errores.append(f"{slug}: usa la foto descartada")
         if "ChatGPT" in html or "no publicar" in html.lower() or "borrador para qc" in html.lower():
             errores.append(f"{slug}: queda texto interno")
-        if "Sin dato" in fichas[slug] and "Sin dato" not in html:
+        if "Sin dato fiable" in html or "Sin foto verificada" in html:
+            errores.append(f"{slug}: publica una nota interna")
+        fuente = re.sub(r"(?i)sin dato fiable[^\n]*", "", fichas[slug])
+        if "Sin dato" in fuente and "Sin dato" not in html:
             errores.append(f"{slug}: se perdió un «sin dato»")
         main = html.split("<main", 1)[1].split("</main>", 1)[0]
         if f'src="../{m["foto"]}"' not in main:
