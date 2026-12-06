@@ -41,6 +41,8 @@ La mejor formulación no compensa comederos vacíos, agua inaccesible o competen
 
 Compara pesos obtenidos con el mismo procedimiento y a intervalos consistentes. Si el crecimiento cambia, revisa conjuntamente alimento, agua, ambiente y salud; no atribuyas todo al saco más reciente.
 
+Un complemento de insecto o de forraje no cambia la fase del pienso ni la sustituye. El índice de esos cultivos está en [proteína y forraje](proteina.html).
+
 ## Preguntas frecuentes
 
 ### ¿Puedo usar pienso de ponedoras para acabar el lote?
