@@ -386,7 +386,7 @@ class RazasFichas(unittest.TestCase):
             self.assertNotIn(f"razas/{slug}.html", hub, slug)
 
     def test_el_html_publico_no_muestra_notas_internas(self):
-        frases = ("Sin dato fiable", "Sin foto verificada")
+        frases = ("Sin dato fiable", "Sin foto verificada", "Sin foto libre que lo identifique", "Sin cifra fiable")
         saltar = {".git", "node_modules", "__pycache__"}
         vistos = 0
         for ruta in ROOT.rglob("*.html"):

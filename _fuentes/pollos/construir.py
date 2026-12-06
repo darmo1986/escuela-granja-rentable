@@ -60,7 +60,13 @@ def celdas(linea):
     return [c.strip() for c in linea.strip().strip("|").split("|")]
 
 
-SIN_DATO_FILA = re.compile(r"sin dato fiable\b", re.I)
+SIN_DATO_FILA = re.compile(r"sin (?:dato|cifra) fiable\b", re.I)
+NOTA_INTERNA = re.compile(
+    r"(?im)"
+    r"(?:(?<=\.)|^)\s*Sin foto libre que lo identifique\.?[ \t]*"
+    r"|(?:(?<=\.)|^)\s*Sin datos de conversión\.?[ \t]*"
+    r"|\s*En qué países se usa más:\s*sin dato fiable\.?[ \t]*"
+)
 
 
 def es_sin_dato(texto):
@@ -87,6 +93,10 @@ def omitir_sin_dato(cuerpo):
                     continue
             lineas.append(ln)
         resto = "\n".join(lineas)
+        resto = NOTA_INTERNA.sub("", resto)
+        resto = re.sub(r"[ \t]+\n", "\n", resto)
+        resto = re.sub(r"\.\s*\[", ". [", resto)
+        resto = resto.strip("\n") + "\n\n"
         if es_sin_dato(resto):
             continue
         salida.append(titulo + sep + resto)
