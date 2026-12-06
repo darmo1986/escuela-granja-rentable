@@ -1673,9 +1673,9 @@ CIERRES_TEMA = {
     ),
     "negocio-venta-pollitos-genetica": (
         "Vídeos de genética para miembros",
-        "La membresía de 2,99 € al mes incluye vídeos exclusivos, como el de genética de ponedoras. Se contrata en YouTube, con «Hazte miembro», o con la suscripción de la página de Facebook.",
+        "La membresía de Granja Rentable en YouTube incluye vídeos exclusivos, como el de genética de ponedoras. Consulta el precio de tu membresía antes de confirmar.",
         "https://www.youtube.com/@GranjaRentable/join",
-        "Hazte miembro en YouTube",
+        "Unirme en YouTube",
     ),
 }
 

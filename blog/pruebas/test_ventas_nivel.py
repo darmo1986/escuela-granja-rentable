@@ -19,8 +19,20 @@ class VentasNivel(unittest.TestCase):
         self.assertIn("No hay cuota ni renovación.", html)
         self.assertIn("La tarjeta sigue cobrando 3,00 USD.", (ROOT / "ebooks/index.html").read_text(encoding="utf-8"))
         self.assertLess(html.find("Hazte miembro"), html.find('class="gr-shortcuts"') + 5000)
-        self.assertIn("2,99 €", html)
-        self.assertIn("El alta y la baja se hacen en YouTube", html)
+    def test_membresias_confirman_precios_por_plataforma(self):
+        for ruta in ("index.html", "curso.html", "youtube/index.html", "tienda/merchandising/index.html"):
+            with self.subTest(ruta=ruta):
+                html = (ROOT / ruta).read_text(encoding="utf-8")
+                self.assertNotIn("2,99 €", html)
+                self.assertIn('href="https://www.youtube.com/@GranjaRentable/join">Unirme en YouTube</a>', html)
+                self.assertIn('href="https://www.facebook.com/GranjaRentable">Ver Granja Rentable en Facebook</a>', html)
+                self.assertIn("Consulta el precio mensual antes de confirmar.", html)
+                self.assertIn("El alta y la baja se gestionan en la plataforma que elijas.", html)
+
+    def test_membresia_no_condiciona_el_curso_gratuito(self):
+        html = (ROOT / "curso.html").read_text(encoding="utf-8")
+        self.assertIn("El curso sigue siendo gratuito; la membresía es opcional.", html)
+        self.assertIn('id="continuar"', html)
 
     def test_ebooks_siguen_a_tres_dolares(self):
         html = (ROOT / "ebooks/index.html").read_text(encoding="utf-8")
