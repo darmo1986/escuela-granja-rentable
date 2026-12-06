@@ -385,6 +385,21 @@ class RazasFichas(unittest.TestCase):
             self.assertFalse((ROOT / "razas" / f"{slug}.html").exists(), slug)
             self.assertNotIn(f"razas/{slug}.html", hub, slug)
 
+    def test_el_html_publico_no_muestra_notas_internas(self):
+        frases = ("Sin dato fiable", "Sin foto verificada")
+        saltar = {".git", "node_modules", "__pycache__"}
+        vistos = 0
+        for ruta in ROOT.rglob("*.html"):
+            if saltar.intersection(ruta.parts):
+                continue
+            vistos += 1
+            html = ruta.read_text(encoding="utf-8")
+            for frase in frases:
+                self.assertNotIn(frase, html, f"{ruta.relative_to(ROOT)}: {frase}")
+        self.assertGreater(vistos, 50)
+        self.assertNotIn("Sin dato fiable", (ROOT / "pollos/ross-708.html").read_text(encoding="utf-8"))
+        self.assertNotIn("<h2>Carácter</h2>", (ROOT / "pollos/ross-708.html").read_text(encoding="utf-8"))
+
     def test_ninguna_ficha_muestra_notas_internas(self):
         textos = [(ROOT / "razas.html").read_text(encoding="utf-8")]
         textos += [r.read_text(encoding="utf-8") for r in (ROOT / "razas").glob("*.html")]
