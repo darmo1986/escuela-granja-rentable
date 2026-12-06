@@ -24,21 +24,9 @@ Doble propósito: fama de ave de mesa y también huevo de buen tamaño. [1]
 
 El estándar francés citado por Open Poultry Standards da de 2,5 a 3 kg en el gallo y de 2 a 2,5 kg en la gallina. [1] El estándar australiano que menciona la misma página es más bajo y no se usa aquí como peso de la ficha.
 
-## Puesta anual
-
-Sin dato fiable de huevos al año. La fuente consultada no publica un rango anual. [1]
-
 ## Color del huevo
 
 Blanco. El texto habla de huevos de 60 a 70 g, y la línea de pesos del estándar francés que cita da 60 g. [1]
-
-## Temperamento
-
-Sin dato fiable. El estándar citado no describe el carácter con un término propio.
-
-## Clima
-
-Sin dato fiable. El estándar citado no describe el clima.
 
 ## Para quién es
 
@@ -54,7 +42,7 @@ Si el ave no se crió en la zona de Bresse, no la anuncies como Bresse de denomi
 
 ### Carácter
 
-Sin dato fiable en las fuentes de esta ficha. Rara vez se pone clueca. [1]
+Rara vez se pone clueca. [1]
 
 ### Aspecto físico
 
