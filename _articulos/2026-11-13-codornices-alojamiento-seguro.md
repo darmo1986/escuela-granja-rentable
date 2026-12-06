@@ -1,7 +1,7 @@
 ---
 titulo: "Alojamiento de codornices: suelo, refugios y seguridad"
 titulo_seo: "Alojamiento de codornices: suelo, refugios y seguridad"
-descripcion: "Prepara un recinto para codorniz japonesa con suelo adecuado, refugios, baño de polvo y una revisión de cierres, acceso y seguridad."
+descripcion: "Aloja codornices japonesas con suelo seguro y refugios. Aprende qué arena usar para el baño, dónde poner la bandeja y cómo mantenerla seca."
 categoria: "codornices"
 fecha: "2026-11-13"
 borrador: "false"
@@ -34,9 +34,19 @@ Traslada esas necesidades a un plano sencillo: bebida, alimento, descanso cubier
 | Suelo | ¿Permite apoyo seguro y mantenimiento de la cama? |
 | Refugios | ¿Pueden retirarse sin quedar atrapadas? |
 | Agua y alimento | ¿Se puede acceder y limpiar sin desmontar todo? |
-| Baño de polvo | ¿Hay un área apropiada y fácil de mantener? |
+| Baño de arena | ¿Está en un rincón seco, lejos del bebedero y con acceso libre? |
 | Cubierta | ¿Combina protección exterior y prevención de lesiones? |
 | Puertas | ¿Puedes atender el recinto reduciendo el riesgo de fuga? |
+
+## Cómo preparar un baño de arena para codornices
+
+**Qué arena elegir.** Una opción es arena de río lavada y tamizada, bien seca y sin aditivos. El origen no basta: deja caer un puñado desde cerca de la bandeja. Los granos deben caer sueltos. Si se apelmaza o levanta una nube de polvo, elige otra. La [EFSA recomienda un sustrato suelto apto para el baño](https://www.efsa.europa.eu/en/plain-language-summary/welfare-quail-farm), no un origen concreto. El [polvo que queda en el aire puede irritar las vías respiratorias de las aves](https://extension.psu.edu/downloadable/download/sample/sample_id/123225/).
+
+1. **Prepara una bandeja baja, ancha y estable.** Pon una capa suelta que cubra el fondo. Comprueba que las aves pueden entrar andando, tumbarse de lado y sacudir las alas sin chocar con el borde.
+2. **Elige un rincón seco.** Pon el baño a ras de suelo, lejos de las salpicaduras del bebedero. Cuando lo pruebes con el grupo, mira si alguna codorniz bloquea el acceso. Si ocurre, coloca un segundo baño en otro punto, no pegado al primero.
+3. **Revísalo cada día.** Retira las heces y cambia la arena si se humedece o se apelmaza. Si vuelve a mojarse, corrige primero la fuga o la ubicación del bebedero.
+
+[Ver el Short: prueba del puñado y montaje de la bandeja (48 s)](https://www.youtube.com/shorts/_6UFn-Y3vzI). Recreaciones visuales y locución generadas con IA. Para el resto del recinto, sigue con la [rutina de limpieza y control de cama](codornices-limpieza-cama.html).
 
 ## La cubierta tiene dos trabajos distintos
 
