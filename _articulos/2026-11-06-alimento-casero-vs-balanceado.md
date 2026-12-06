@@ -105,6 +105,8 @@ Esta ración es orientativa: ajusta según el tamaño de tus gallinas, el clima 
 
 Lo casero alimenta, entretiene y abarata, pero no sustituye a una dieta completa; el balanceado asegura la puesta y lo casero la enriquece. Juntos, en la proporción correcta, dan gallinas sanas, huevos firmes y un gasto bajo control.
 
+Un insecto, una lombriz o un forraje no convierten una mezcla casera en pienso completo. Las guías de cultivo están en [proteína y forraje](proteina.html).
+
 Si quieres aprender a formular raciones y a leer una etiqueta de alimento, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) dedica lecciones completas a la alimentación de ponedoras.
 
 ## Material que te hace falta para organizar una alimentación equilibrada

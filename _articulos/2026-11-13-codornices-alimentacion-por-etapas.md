@@ -23,6 +23,8 @@ Alimentar codornices japonesas no consiste en elegir un saco que diga «aves» y
 
 Un alimento completo está formulado para cubrir unas necesidades concretas. Añadir granos o suplementos sin revisar el conjunto puede cambiar esa dieta. La primera herramienta del cuidador es una etiqueta legible y una ficha del lote, no una receta improvisada.
 
+Si más adelante ofreces insectos o forraje, hazlo aparte del pienso completo. Las guías están en [proteína y forraje](proteina.html).
+
 ## Distingue codorniz japonesa y otras codornices
 
 [Mississippi State University](https://extension.msstate.edu/agriculture/livestock/poultry/quail-feeding-programs) diferencia los programas de coturnix de los de bobwhite: las primeras maduran antes y requieren un programa adaptado a su destino. Por eso no copies automáticamente un calendario de una especie a otra.
