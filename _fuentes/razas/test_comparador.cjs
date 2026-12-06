@@ -7,7 +7,7 @@ const html = fs.readFileSync(path.join(root, "razas.html"), "utf8");
 const entries = JSON.parse(html.match(/<script type="application\/json" data-comparar-datos>(.*?)<\/script>/s)[1]);
 const script = fs.readFileSync(path.join(root, "js/comparar-razas.js"), "utf8");
 const keys = Object.keys(entries);
-assert.equal(keys.length, 55);
+assert.equal(keys.length, 61);
 const fresh = ["gallina-empordanesa", "gallina-extremena-azul", "valenciana-chulilla"];
 for (const slug of fresh) {
   assert(entries[slug][3]);
@@ -64,9 +64,9 @@ assert.equal(p.share.hidden,false);
     t.selects[0].value=keys[i]; t.selects[1].value=keys[j]; t.submit();
     assert.equal(t.result.children[0].children[1].children[0].children.length,3); pairs++;
   }
-  assert.equal(pairs,1485);
+  assert.equal(pairs,1830);
   t.selects[2].value=t.selects[0].value; t.selects[2].events.change(); t.submit();
   assert.match(t.status.textContent,/distintas/); assert.equal(t.result.children.length,0);
   assert.equal(t.share.hidden,true); assert.equal(t.location.search,"");
-  console.log("1.485 parejas, selección triple, pesos por sexo, datos ausentes y enlaces comprobados");
+  console.log("1.830 parejas, selección triple, pesos por sexo, datos ausentes y enlaces comprobados");
 })().catch(err => {console.error(err); process.exitCode = 1;});

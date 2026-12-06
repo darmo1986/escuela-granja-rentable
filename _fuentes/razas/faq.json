@@ -67,5 +67,29 @@
   "bresse": [
     ["¿Se puede llamar Bresse fuera de Francia?", "No, si está fuera de la zona protegida. Open Poultry Standards recoge que, desde 1904, fuera de esa zona debe llamarse Gauloise."],
     ["¿Cuánto pesa y de qué color es el huevo?", "El estándar francés citado da de 2,5 a 3 kg en el gallo y de 2 a 2,5 kg en la gallina. El huevo es blanco: de 60 a 70 g en el texto y 60 g en la línea del estándar."]
+  ],
+  "gallina-surena": [
+    ["¿Cuánto pesa la Sureña?", "FESACOCUR da de 3,4 a 3,9 kg en el gallo y de 2,8 a 3,3 kg en la gallina."],
+    ["¿De qué color es el huevo?", "Blanco, con un mínimo de 65 g en el estándar."]
+  ],
+  "bielefelder": [
+    ["¿Cuántos huevos pone?", "El estándar del BDRG da 230 huevos al año. Es una cifra de estándar, no un rango."],
+    ["¿Cuánto pesa?", "De 3,0 a 4,0 kg el gallo y de 2,5 a 3,25 kg la gallina."]
+  ],
+  "serama": [
+    ["¿Cuánto pesa?", "El estándar europeo admite hasta 500 g en el gallo y hasta 425 g en la gallina."],
+    ["¿De qué color es el huevo?", "De beige a blanco crema, con un mínimo de 23 g para incubar."]
+  ],
+  "indio-gigante": [
+    ["¿Cuánto mide y pesa?", "La transcripción del estándar de la ABRACIG da mínimos: 1,05 m y 4,5 kg en el gallo, y 95 cm y 3 kg en la gallina."],
+    ["¿De qué color es el huevo?", "La misma transcripción cita cáscaras blancas, beige, rojas, azules o verdes."]
+  ],
+  "combatiente-espanol": [
+    ["¿Está en el catálogo del MAPA?", "Sí. El MAPA la clasifica como raza autóctona."],
+    ["¿Cuánto pesa?", "El programa de cría da de 1,380 a 1,840 kg en el gallo. La ficha morfológica da 2 kg en el gallo y 1,5 kg en la gallina."]
+  ],
+  "sebright": [
+    ["¿Cuánto pesa?", "El Sebright Club da 620 g en el gallo y 510 g en la gallina."],
+    ["¿De qué color es el huevo?", "Blanco o crema."]
   ]
 }

@@ -1007,5 +1007,86 @@
    "nota": "reducida a 1600 × 1200 px, sin recorte"
   },
   "comparar": true
+ },
+ "gallina-surena": {
+  "nombre": "Sureña",
+  "titulo": "Gallina Sureña: peso y huevo blanco",
+  "alt": "Gallina de plumaje barrado en una jaula de exposición, identificada en Wikimedia como Sureña franciscana",
+  "comparar": true,
+  "credito": {
+   "autor": "Jándalo",
+   "licencia": "CC BY-SA 3.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Gallina_sure%C3%B1a_franciscana.jpg",
+   "nota": "reducida a 1600 × 1200 px, sin recorte"
+  }
+ },
+ "bielefelder": {
+  "nombre": "Bielefelder",
+  "titulo": "Bielefelder: peso y huevo marrón",
+  "alt": "Gallina Bielefelder kennsperber, de manto castaño moteado, en el Salón de la Agricultura de París",
+  "comparar": true,
+  "credito": {
+   "autor": "Thomon",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Poule_bielefelder.jpg",
+   "nota": "reducida a 1600 × 1200 px, sin recorte"
+  }
+ },
+ "serama": {
+  "nombre": "Serama",
+  "titulo": "Serama: la enana del estándar europeo",
+  "alt": "Primer plano de un gallo identificado en Wikimedia Commons como Serama",
+  "comparar": true,
+  "uso_ornamental": true,
+  "credito": {
+   "autor": "Sammyandchicken",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Serama-Rooster.jpg",
+   "nota": "reducida a 1600 × 1200 px, sin recorte"
+  }
+ },
+ "indio-gigante": {
+  "nombre": "Índio Gigante",
+  "titulo": "Índio Gigante: altura y peso mínimos",
+  "alt": "Gallo alto de patas largas y cresta baja, identificado en Wikimedia como Índio Gigante",
+  "comparar": true,
+  "credito": {
+   "autor": "Khromy",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:%C3%8Dndio_Gigante.jpg",
+   "nota": "reducida a 1600 × 2400 px, sin recorte"
+  }
+ },
+ "combatiente-espanol": {
+  "nombre": "Combatiente español",
+  "titulo": "Combatiente español: peso y huevo",
+  "alt": "Gallo de plumaje colorado y cola larga en una exposición, identificado en Wikimedia como combatiente español",
+  "comparar": true,
+  "uso_ornamental": true,
+  "credito": {
+   "autor": "Uikitireza",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Combattant_espagnol.jpg",
+   "nota": "reducida a 1600 × 1381 px, sin recorte"
+  }
+ },
+ "sebright": {
+  "nombre": "Sebright",
+  "titulo": "Sebright: la enana de lentejuelas",
+  "alt": "Gallo Sebright plateado, de pluma lentejuelada y cresta en rosa, fotografiado por Amélie Tsaag Valren",
+  "comparar": true,
+  "uso_ornamental": true,
+  "credito": {
+   "autor": "Amélie Tsaag Valren",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:Coq_Sebright_-_jardin_botanique_de_Tours.jpg",
+   "nota": "reducida a 1600 × 1200 px, sin recorte"
+  }
  }
 }

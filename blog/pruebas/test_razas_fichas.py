@@ -50,13 +50,13 @@ class RazasFichas(unittest.TestCase):
 
     def test_tabla_y_filtro_espanol_usan_las_fichas(self):
         html = (ROOT / "razas.html").read_text(encoding="utf-8")
-        self.assertEqual(html.count('<th scope="row">'), 55)
+        self.assertEqual(html.count('<th scope="row">'), 61)
         self.assertIn("Razas españolas y autóctonas", html)
         self.assertIn(">Euskal Oiloa</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Cubalaya</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Araucana</a></h3>\n<p class=\"raza-etiqueta\">", html)
         datos = json.loads((ROOT / "js/test-razas-datos.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))
-        self.assertEqual(len(datos), 55)
+        self.assertEqual(len(datos), 61)
 
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
