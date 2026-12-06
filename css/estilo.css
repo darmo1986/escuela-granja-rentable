@@ -455,6 +455,12 @@ body:has(#cookie-banner) .wa-float { bottom: 104px; }
 .gr-oferta-texto .btn{min-height:48px}
 .raza-etiqueta{display:inline-block;margin:.2rem 0;padding:.15rem .55rem;border-radius:999px;background:#e7f3ea;color:#0F3D1C;font-size:.82rem;font-weight:800}
 .raza-hueco{min-height:2.5rem}
+.ficha-rapida{margin:1rem 0;padding:.85rem 1rem;border:1px solid #d9d3c4;border-radius:12px;background:#fff}
+.ficha-rapida h2{margin-top:0}
+.ficha-rapida dl{display:grid;grid-template-columns:minmax(7rem,9rem) 1fr;gap:.35rem .75rem;margin:0}
+.ficha-rapida dt{font-weight:800}
+.ficha-rapida dd{margin:0}
+@media(max-width:600px){.ficha-rapida dl{grid-template-columns:1fr}}
 .razas-tabla-wrap{display:block;overflow-x:auto;width:100%;max-width:100%;min-width:0;margin:1rem 0;contain:inline-size;-webkit-overflow-scrolling:touch}
 .razas-tabla{width:max-content;min-width:42rem;max-width:none;border-collapse:collapse}
 .razas-tabla th,.razas-tabla td{text-align:left;vertical-align:top;padding:.45rem .5rem;border-bottom:1px solid #d9d3c4}

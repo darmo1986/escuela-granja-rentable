@@ -58,5 +58,14 @@
     ["¿Cuántos huevos pone?", "Entre 110 y 140 huevos al año en los lotes estudiados hoy. En concursos de puesta de los años veinte, algunas estirpes llegaron a 220–225 huevos."],
     ["¿De qué color es el huevo?", "Blanco puro, con la cáscara dura. Pesa 60 g como mínimo y, en las gallinas seleccionadas, unos 64 g de media."],
     ["¿Cuánto pesa?", "La ficha da de 2,8 a 3,0 kg en el gallo y unos 2,3 kg en la gallina, según MAPA y RFEAGAS."]
+  ],
+  "espanola-cara-blanca": [
+    ["¿Está en el catálogo del MAPA?", "No. La ficha dice que no figura en el listado en línea del catálogo del MAPA. Los estándares internacionales la llaman Spanish o White Faced Black Spanish, y la APA la admitió en 1874."],
+    ["¿De qué color es el huevo?", "Blanco en la variedad grande. FESACOCUR fija un mínimo de 55 g."],
+    ["¿Cuánto pesa?", "FESACOCUR da de 2,5 a 3 kg en el gallo y de 2 a 2,5 kg en la gallina. El estándar de la APA que cita la ficha da 8 lb y 6,5 lb, unos 3,6 kg y unos 2,9 kg."]
+  ],
+  "bresse": [
+    ["¿Se puede llamar Bresse fuera de Francia?", "No, si está fuera de la zona protegida. Open Poultry Standards recoge que, desde 1904, fuera de esa zona debe llamarse Gauloise."],
+    ["¿Cuánto pesa y de qué color es el huevo?", "El estándar francés citado da de 2,5 a 3 kg en el gallo y de 2 a 2,5 kg en la gallina. El huevo es blanco: de 60 a 70 g en el texto y 60 g en la línea del estándar."]
   ]
 }

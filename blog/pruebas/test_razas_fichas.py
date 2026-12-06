@@ -50,13 +50,13 @@ class RazasFichas(unittest.TestCase):
 
     def test_tabla_y_filtro_espanol_usan_las_fichas(self):
         html = (ROOT / "razas.html").read_text(encoding="utf-8")
-        self.assertEqual(html.count('<th scope="row">'), 53)
+        self.assertEqual(html.count('<th scope="row">'), 55)
         self.assertIn("Razas españolas y autóctonas", html)
         self.assertIn(">Euskal Oiloa</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Cubalaya</a></h3>\n<p class=\"raza-etiqueta\">", html)
         self.assertNotIn(">Araucana</a></h3>\n<p class=\"raza-etiqueta\">", html)
         datos = json.loads((ROOT / "js/test-razas-datos.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))
-        self.assertEqual(len(datos), 53)
+        self.assertEqual(len(datos), 55)
 
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
@@ -298,6 +298,7 @@ class RazasFichas(unittest.TestCase):
             for img in imgs:
                 self.assertIn("width=", img)
                 self.assertIn("height=", img)
+            self.assertIn("<h2>Ficha rápida</h2>", html, ruta.name)
             hero = re.search(r'<figure class="enf-fig raza-foto">\s*<img\b[^>]*>', html)
             self.assertIsNotNone(hero, ruta.name)
             self.assertNotIn('loading="lazy"', hero.group(0), ruta.name)
@@ -363,6 +364,38 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("Mónica Gandarillas", araucana)
         self.assertIn('href="../criaderos.html#chile"', araucana)
         self.assertIn('"dateModified": "2026-12-03"', araucana)
+
+    def test_dos_razas_nuevas_con_foto_real_y_sin_notas_internas(self):
+        hub = (ROOT / "razas.html").read_text(encoding="utf-8")
+        cara = (ROOT / "razas/espanola-cara-blanca.html").read_text(encoding="utf-8")
+        self.assertIn("no figura en el listado en línea del catálogo del MAPA", cara)
+        self.assertIn("White-faced-black-spanish.jpg", cara)
+        self.assertIn("licenses/by-sa/3.0", cara)
+        self.assertIn("Galloramenu", cara)
+        i = hub.find('<h3><a href="razas/espanola-cara-blanca.html">')
+        eti = hub[hub.rfind('data-fichas-etiquetas="', 0, i):i].split('"', 2)[1]
+        self.assertEqual(eti, "puesta")
+        bresse = (ROOT / "razas/bresse.html").read_text(encoding="utf-8")
+        self.assertIn("Bresse-Gauloise_noire.jpg", bresse)
+        self.assertIn("licenses/by-sa/4.0", bresse)
+        self.assertIn("Uikitireza", bresse)
+        self.assertNotIn("youtube-nocookie.com", cara)
+        self.assertNotIn("youtube-nocookie.com", bresse)
+        for slug in ("negra-inta", "langshan", "rhode-island-white"):
+            self.assertFalse((ROOT / "razas" / f"{slug}.html").exists(), slug)
+            self.assertNotIn(f"razas/{slug}.html", hub, slug)
+
+    def test_ninguna_ficha_muestra_notas_internas(self):
+        textos = [(ROOT / "razas.html").read_text(encoding="utf-8")]
+        textos += [r.read_text(encoding="utf-8") for r in (ROOT / "razas").glob("*.html")]
+        for html in textos:
+            for frase in ("Sin dato fiable", "Sin foto verificada", "Sin foto real verificada"):
+                self.assertNotIn(frase, html, frase)
+        for html in textos[1:]:
+            if "<h2>Ficha rápida</h2>" not in html:
+                continue
+            rapida = html.split("<h2>Ficha rápida</h2>", 1)[1].split("</dl>", 1)[0]
+            self.assertNotIn("<dd></dd>", rapida)
 
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
