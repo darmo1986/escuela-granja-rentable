@@ -29,6 +29,8 @@ function doGet() {
 }
 
 function doPost(e) {
+  var mejora = grVentasMejoras_(leer_(e));
+  if (mejora !== null) return json_(mejora);
   var lock = LockService.getScriptLock();
   lock.waitLock(20000);
   try {

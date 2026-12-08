@@ -626,7 +626,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
   if (sessionId) {
     var claveGuardada = null;
     try { claveGuardada = sessionStorage.getItem("stripeEbookProducto"); } catch (e) {}
-    var clave = claveGuardada || "";
+    var clave = params.get("stripe_pack") === "1" ? "pack-7-ebooks" : (claveGuardada || "");
     llamarScript({
       tipo: "stripe-ebook", accion: "confirmar",
       sessionId: sessionId, producto: clave
@@ -646,7 +646,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
         } catch (e) {}
         return;
       }
-      mensajeDe(claveGuardada || "guia-empezar",
+      mensajeDe(clave || "guia-empezar",
         "No pudimos confirmar el pago todavía. Si se te ha cobrado, " +
         "escríbenos para revisar tu pedido.");
     }).catch(function () {
@@ -656,6 +656,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
   } else if (params.get("stripe_cancelado")) {
     var productoCancelado = null;
     try { productoCancelado = sessionStorage.getItem("stripeEbookProducto"); } catch (e) {}
+    if (params.get("stripe_pack") === "1") productoCancelado = "pack-7-ebooks";
     var productosDisponibles = Array.from(document.querySelectorAll("[data-stripe-ebook]"))
       .map(function (boton) { return boton.getAttribute("data-stripe-ebook"); });
     var aviso = "Has vuelto de la página de pago sin completar la compra. Si tienes dudas sobre un cargo, contacta con nosotros antes de repetir el pago.";
