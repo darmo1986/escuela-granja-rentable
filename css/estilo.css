@@ -173,7 +173,6 @@ main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 18px 0 28
   .nav-row:has(.nav-tiendas) { gap: 0; }
   .nav-row:has(.nav-tiendas) > a { min-width: 0; }
   .nav-row .nav-tiendas { display: inline-flex; width: 2rem; min-width: 2rem; padding: 0; }
-  /* 9 entradas visibles (con Fichas de razas y Tienda). */
   .nav-label { font-size: .68rem; white-space: nowrap; }
   .nav-ico, .nav-ico svg { width: 16px; height: 16px; }
   .nav-sub .nav-soon { color: #5c6b60; background: transparent; min-height: 48px; font-size: 1rem; }
@@ -865,10 +864,10 @@ main ol a, main ul a, .fuentes a, .raza-video-yt a { overflow-wrap: anywhere; wo
   #site-nav > a, #site-nav > .nav-drop { min-width: 0; }
 }
 @media (min-width: 1040px) and (max-width: 1199px) {
-  .nav { gap: 6px; }
+  .nav { gap: 4px; }
   .nav-label { font-size: .78rem; }
-  .nav a, .nav-parent, .nav-redes { padding: 8px 8px; gap: 6px; }
-  .nav-ico, .nav-ico svg { width: 22px; height: 22px; }
+  .nav-row > a, .nav > a, .nav-redes { padding: 6px 4px; gap: 4px; }
+  .nav .nav-ico, .nav .nav-ico svg { width: 18px; height: 18px; }
 }
 .qa-layout { display: flex; flex-direction: column; gap: 14px; }
 .qa-rank { order: -1; }

@@ -97,7 +97,7 @@ TITULO_MAX_EXTRA = {
     "problemas-gallinero-picaje-huevos-rotos-humedad": 90,
 }
 VERSION_ACTIVOS = "20261117-anuncios-arriba"
-VERSION_ESTILO = "20261123-menu"
+VERSION_ESTILO = "20261208-premium"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
@@ -157,6 +157,8 @@ def clave_nav(rel):
         return "guias"
     if rel == "youtube/index.html":
         return "recursos-video"
+    if rel == "premium.html":
+        return "premium"
     if base == "contacto.html":
         return "contacto"
     if base == "enfermedades.html" or carpeta == "enfermedades":
