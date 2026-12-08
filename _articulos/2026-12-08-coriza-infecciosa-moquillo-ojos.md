@@ -1,43 +1,44 @@
 ---
 titulo: "Coriza infecciosa: moquillo y ojos hinchados"
 titulo_seo: "Coriza infecciosa: moquillo y ojos hinchados"
-descripcion: "Cómo reconocer la coriza infecciosa en gallinas: moquillo con mal olor, ojos hinchados y qué hacer para frenar el contagio."
+descripcion: "Signos compatibles con coriza en gallinas, cómo reducir el contagio y cuándo llamar al veterinario. El olor no confirma la causa."
 categoria: salud
 fecha: 2026-12-08
 borrador: false
-imagen: "img/blog/codornices-senales-enfermedad.webp"
-imagen_og: "img/blog/codornices-senales-enfermedad-og.webp"
-imagen_alt: "Gallina observada de cerca para detectar moquillo, ojos hinchados y otros signos de enfermedad respiratoria"
+imagen: "img/blog/calor-tropical-amoniaco-gallinero-foto.webp"
+imagen_og: "img/blog/calor-tropical-amoniaco-gallinero-foto-og.webp"
+imagen_alt: "Pollos blancos a la sombra junto a un bebedero rojo"
+imagen_credito: "Foto ilustrativa; no muestra un caso de coriza. Geoffrey McKim, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chickens_seeking_shade.jpg). Imagen adaptada de tamaño y encuadre."
 relacionados:
   - micoplasmosis-aviar
   - bronquitis-infecciosa-gallinas
   - cuarentena-gallinas-nuevas
 ---
 
-Si una gallina amanece con la cara hinchada, los ojos llorosos y un moquillo espeso de olor desagradable, la sospechosa habitual es la coriza infecciosa. Es una enfermedad bacteriana muy contagiosa que no suele matar, pero deja a las aves tocadas durante semanas y se queda en el gallinero si no se actúa con orden.
+La cara hinchada, los estornudos y la secreción nasal pueden aparecer con coriza u otros problemas respiratorios. Ni el olor ni una foto confirman la causa. Si hay dificultad para respirar, varias aves afectadas o un empeoramiento rápido, consulta pronto con un veterinario.
 
-## Signos que la delatan
+## Qué signos pueden aparecer
 
-El cuadro típico empieza con estornudos y secreción nasal clara que en pocos días se vuelve espesa y maloliente. Ese olor fuerte es la pista que la distingue de otros catarros: la [micoplasmosis aviar](blog/micoplasmosis-aviar.html) da estornudos y ronquera parecidos, pero sin ese tufo característico.
+La coriza infecciosa puede causar estornudos, secreción nasal y ojos hinchados. La [micoplasmosis aviar](/blog/micoplasmosis-aviar.html) puede dar signos parecidos. El veterinario puede indicar las pruebas necesarias para confirmar la causa. Consulta también nuestra [ficha de coriza infecciosa](/enfermedades/coriza.html).
 
-Después se inflaman los párpados y la zona bajo los ojos; en casos avanzados el ojo queda cerrado por la hinchazón y la gallina deja de comer porque no ve el comedero. La puesta baja de golpe y las aves se quedan quietas, con las plumas erizadas. Los gallos y las aves mayores suelen mostrarlo antes y con más fuerza.
+En casos graves, la hinchazón puede cerrar uno o ambos ojos. Las aves pueden estar menos activas, comer menos o bajar la puesta.
 
 ## Cómo se contagia
 
-La bacteria viaja en el moquillo y en el agua de bebida: una ave enferma que bebe contamina el bebedero para todas las demás. También se mueve en las manos, la ropa y los utensilios que pasan de un corral a otro sin lavar.
+La coriza se transmite entre aves por contacto directo o indirecto, gotitas respiratorias y agua de bebida contaminada. Evita compartir bebederos y utensilios entre corrales.
 
-El detonante clásico es meter aves nuevas sin cuarentena: llegan sanas en apariencia, incuban la enfermedad y a la semana estornuda medio gallinero. Por eso la [cuarentena para gallinas nuevas](blog/cuarentena-gallinas-nuevas.html) no es un trámite, sino la barrera que evita la mayoría de estos brotes. El frío, la humedad y la ventilación pobre no causan la coriza, pero hacen que pegue más fuerte y dure más.
+Un ave que parece sana también puede ser portadora. La [cuarentena para gallinas nuevas](/blog/cuarentena-gallinas-nuevas.html) ayuda a reducir el riesgo antes de incorporar aves al grupo.
 
 ## Qué hacer ante un brote
 
-Separa de inmediato a las aves con síntomas a un corral aparte, con su propio bebedero y comedero. Cambia el agua a diario y limpia los bebederos: el agua contaminada es la vía de contagio más rápida dentro del grupo.
+Separa a las aves con síntomas del grupo, con su propio bebedero y comedero. Limpia los bebederos y no los compartas entre corrales.
 
-Atiende primero a las sanas y después a las enfermas, lavándote las manos y cambiando el calzado entre un grupo y otro. Estos gestos de [bioseguridad básica](blog/bioseguridad-10-puntos-granja.html) son los que cortan la cadena de contagios mientras decides el tratamiento.
+Atiende primero a las aves sanas y después a las enfermas, lavándote las manos y cambiando el calzado entre grupos. Estas medidas de [bioseguridad básica](/blog/bioseguridad-10-puntos-granja.html) ayudan a reducir el contagio.
 
-Consulta al veterinario para confirmar el diagnóstico y pautar el tratamiento: los antibióticos adecuados reducen los síntomas, pero muchas aves recuperadas quedan como portadoras y pueden recaer con el estrés. No mediques por tu cuenta con restos de otros tratamientos ni mezcles aves en recuperación con el grupo sano hasta que el veterinario lo autorice.
+No mediques por tu cuenta ni mezcles aves recuperadas con las sanas hasta que el veterinario lo indique. Tanto las aves recuperadas como las que no muestran signos pueden portar la bacteria.
 
 ## Prevenir la próxima vez
 
-Compra aves solo de orígenes con buen estado sanitario y respeta siempre la cuarentena de 30 días. Mantén los bebederos limpios, evita el hacinamiento y no compartas utensilios entre corrales sin desinfectar.
+Compra aves de origen sanitario conocido y sigue la cuarentena recomendada para las nuevas. Mantén limpios los bebederos y no compartas utensilios entre corrales sin limpiarlos y desinfectarlos.
 
-Si el brote se repite cada temporada, habla con el veterinario sobre la vacunación: en zonas con coriza habitual es la herramienta que mantiene el gallinero estable. Registrar qué aves enfermaron y cuándo te ayuda a decidir si compensa vacunar o renovar el lote.
+Si el problema se repite, registra qué aves enfermaron y cuándo. El veterinario puede valorar la vacunación según el riesgo del lote y las opciones de la zona. Fuente: [Manual MSD de veterinaria, coriza infecciosa](https://www.msdvetmanual.com/poultry/infectious-coryza/infectious-coryza).
