@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const root = path.resolve(__dirname, '../..');
 const html = fs.readFileSync(path.join(root, 'ebooks/index.html'), 'utf8');
 const script = html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
-const products = ['pienso-hacer', 'pienso-elegir', 'guia-empezar', 'alimenta-ponedoras',
+const products = ['pack-7-ebooks', 'pienso-hacer', 'pienso-elegir', 'guia-empezar', 'alimenta-ponedoras',
   'gallinaza-compostaje', 'libro-seguimiento-granja', 'enfermedades-gallinas'];
 function setup() {
   const requests = [];

@@ -16,7 +16,7 @@ class EbooksVenta(unittest.TestCase):
         self.menu = MENU.read_text(encoding="utf-8")
 
     def test_siete_ebooks_a_tres_y_premium_a_29(self):
-        self.assertIn("Cada ebook disponible cuesta 3,00 USD. Y si quieres ayuda personal, el asesoramiento Premium cuesta 29 € al mes.", self.html)
+        self.assertIn("Cada ebook disponible cuesta 3,00 USD. El pack de siete guías cuesta 14,99 USD. Y si quieres ayuda personal, el asesoramiento Premium cuesta 29 € al mes.", self.html)
         self.assertIn('href="../premium.html"', self.html)
         self.assertNotIn("No hay portada", self.html)
         self.assertNotIn("guia-avicultura", self.html)
@@ -34,24 +34,30 @@ class EbooksVenta(unittest.TestCase):
         resto = self.html.replace("29 €", "").replace("en euros", "")
         self.assertNotIn("€", resto)
 
+    def test_pack(self):
+        self.assertIn('id="pack-7-ebooks"', self.html)
+        self.assertIn('<p class="precio">14,99 USD</p>', self.html)
+        self.assertIn('<del>21,00 USD</del>', self.html)
+        self.assertIn("Ahorras 6,01 USD (28,6 %)", self.html)
+
     def test_espana_no_cambia_la_moneda(self):
         self.assertIn("Si eliges España, el importe sigue en USD", self.html)
         self.assertIn("Este importe no pasa a euros.", self.html)
         self.assertIn("tipo general del IGIC (7 %)", self.html)
 
     def test_consentimiento_visible_y_sin_marcar(self):
-        self.assertEqual(len(re.findall(r"<fieldset class=\"ebook-consent\">", self.html)), 7)
-        self.assertEqual(len(re.findall(r'data-ebook-check="[^"]+"', self.html)), 7)
+        self.assertEqual(len(re.findall(r"<fieldset class=\"ebook-consent\">", self.html)), 8)
+        self.assertEqual(len(re.findall(r'data-ebook-check="[^"]+"', self.html)), 8)
         self.assertIsNone(re.search(r'data-ebook-check="[^"]+"[^>]*\schecked', self.html))
         self.assertIn(
             "Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.",
             self.html,
         )
-        self.assertEqual(self.html.count("condiciones de venta"), 7)
+        self.assertEqual(self.html.count("condiciones de venta"), 8)
 
     def test_cada_ebook_tiene_su_clave_y_consentimiento(self):
         claves = re.findall(r'data-stripe-ebook="([^"]+)"', self.html)
-        self.assertEqual(claves, ["pienso-hacer", "pienso-elegir", "guia-empezar", "alimenta-ponedoras",
+        self.assertEqual(claves, ["pack-7-ebooks", "pienso-hacer", "pienso-elegir", "guia-empezar", "alimenta-ponedoras",
                                   "gallinaza-compostaje", "libro-seguimiento-granja", "enfermedades-gallinas"])
         self.assertEqual(re.findall(r'data-ebook-check="([^"]+)"', self.html), claves)
         self.assertNotIn('data-stripe-ebook="gallinas"', self.html)
