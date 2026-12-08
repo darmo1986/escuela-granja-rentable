@@ -30,3 +30,9 @@ Formulario POST de texto JSON a la misma URL /exec actual. El servidor valida no
 1. Revisar la rama y aprobar precio y textos (incluido tratamiento fiscal del pack según el sistema actual).
 2. Conseguir copia de v12 y verificar su integración, permisos MailApp/Drive y flujo de confirmación. Probar con Stripe en modo test: 7 PDFs correctos, importe exacto, pago no confirmado, retorno sin sessionStorage, repetición y siete compras individuales sin regresión. Probar formulario en móvil real y correo de prueba controlado; no usar datos de clientes.
 3. Solo tras OK expreso: desplegar la nueva versión del backend conservando la URL /exec, verificar compatibilidad y publicar la web. No ejecutar el checkout en producción durante la revisión.
+
+## Productos de tienda
+
+- ZenxyHoC B0BH2QQT9K: entrada recuperada del catálogo anterior; figura en catálogo, portada, categoría y sitemap de esta rama. El precio histórico de 19,99 USD es el del 27-11-2026, no un precio actual. El archivo WebP original aprobado no se ha localizado; se presenta un esquema vectorial provisional, claramente rotulado, para revisar o sustituir por el WebP antes de publicar.
+- NyPots B0CJBJ26VY y GoldPeak B0DPDN819L: fichas propias noindex y sin botón de compra ni precio; sus entradas completas se preparan en _fuentes/tienda/ajustes-ventas-20261206.json, no en el catálogo activo (cuyos consumidores presuponen enlaces verificados). Confirmar en Amazon la variante y precio de NyPots y enlace, variante y medidas de GoldPeak. Los esquemas nuevos son orientativos, no fotografías ni confirmación de dimensiones. No activar estas dos referencias sin la confirmación de Pablo.
+- La fuente del generador conserva los dos borradores y ya no elimina ZenxyHoC como duplicado. Se conserva el modelo blanco B0FK27D1G7, que tiene ASIN distinto. La antigua URL de malla de 60 pulgadas deja de redirigir a la de 36.

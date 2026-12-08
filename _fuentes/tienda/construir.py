@@ -212,6 +212,7 @@ def armar(filas):
             asin, texto["titulo"], explicacion, recomendacion, vet))
         # Mantén las URL de las fichas cuyo título comercial ha cambiado.
         base = {
+            "B0BH2QQT9K": "seis-bocas-para-comedero-de-cubo-zenxyhoc-con-sierra-de-corona",
             "B01GA7JYYE": "guantes-de-piel-wells-lamont-2-pares",
             "B09WMXLJTX": "camara-de-fototrampeo-4g-lte-2-5k-vision-360-con-sim",
             "B0CPF53QV3": "malla-hardware-cloth-de-1-2-pulgada-36-pulgadas-por-100-pies",
@@ -267,6 +268,11 @@ def armar(filas):
         raise SystemExit("\n".join(fallos[:40]))
     for producto in productos:
         enriquecer(producto)
+        if producto["asin"] == "B0BH2QQT9K":
+            ajuste = json.loads((Path(__file__).parent / "ajustes-ventas-20261206.json").read_text(encoding="utf-8"))["zenxyhoc"]
+            for k in ("encaje", "comprobar_compra", "consejos_uso", "descripcion_larga", "recomendacion", "explicacion"):
+                producto[k] = ajuste[k]
+            producto["claves"] = " ".join(ajuste["claves"])
     productos.sort(key=lambda p: p["titulo"].casefold())
     return productos
 
@@ -406,6 +412,8 @@ def figura_imagen(p, raiz, movil=False):
     if not imagen:
         return ""
     pie = "Foto del producto" if imagen.startswith("img/productos/amazon/") else "Ilustración generada con IA"
+    if imagen.endswith("-esquema.svg"):
+        pie = "Esquema propio orientativo. No es una fotografía del producto."
     if imagen.startswith("img/productos/referencias/"):
         pie = "Ilustración de uso generada con IA. Consulta el modelo exacto en Amazon."
     foto = (
@@ -1065,6 +1073,11 @@ def escribir(productos):
         if f"tienda/p/{slug_viejo}/" == href:
             continue
         pagina_movida(f"tienda/p/{slug_viejo}/index.html", href, "la ficha nueva")
+    # Conservar fichas sin compra habilitada, sin incluirlas en catálogo ni sitemap.
+    for plantilla in (Path(__file__).parent / "pendientes-ventas").glob("*.html"):
+        destino = RAIZ / "tienda" / "p" / plantilla.stem / "index.html"
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        destino.write_text(plantilla.read_text(encoding="utf-8"), encoding="utf-8")
     (RAIZ / "tienda" / "producto.html").write_text(
         """<!doctype html>
 <html lang="es">
@@ -1157,6 +1170,11 @@ def comprobar(productos, urls, precios_decimales):
                         walk(item)
             walk(datos)
         if 'content="noindex' in html:
+            pendiente = Path(__file__).parent / "pendientes-ventas" / (archivo.parent.name + ".html")
+            if pendiente.is_file() and rel == "tienda/p/" + archivo.parent.name + "/index.html":
+                if 'rel="canonical"' not in html or 'http-equiv="refresh"' in html or "amazon.com/dp/" in html:
+                    errores.append(f"{rel}: ficha pendiente no debe redirigir ni permitir compra")
+                continue
             if 'rel="canonical"' not in html or 'http-equiv="refresh"' not in html:
                 errores.append(f"{rel}: la redirección no tiene canónica")
             continue
