@@ -154,15 +154,29 @@ function grPackConfirmar_(p) {
   var email = s.customer_details && s.customer_details.email;
   if (!grCorreoValido_(email)) return {ok:false,error:"correo_no_confirmado"};
   var key = "GR_PACK_ENTREGADO_"+id;
-  if (config.props.getProperty(key)) return {ok:true,ya_enviado:true,clave:GR_PACK_CLAVE,producto:GR_PACK_TITULO};
+  var estado = config.props.getProperty(key);
+  if (estado && estado.indexOf("enviando:") === 0)
+    return {ok:false,error:"entrega_pendiente_revision"};
+  // Las marcas de entrega anteriores, que solo contienen una fecha, siguen siendo válidas.
+  if (estado) return {ok:true,ya_enviado:true,clave:GR_PACK_CLAVE,producto:GR_PACK_TITULO};
   var adjuntos = grPackArchivos_(config,true);
   if (MailApp.getRemainingDailyQuota() < 1) return {ok:false,error:"entrega_no_disponible"};
-  MailApp.sendEmail({
-    to:email,replyTo:GR_CONTACTO_DESTINO,
-    subject:"Tus 7 guías de Granja Rentable",
-    body:"Gracias por tu compra. Adjuntamos las siete guías completas en PDF.\n\nLas cinco hojas gratuitas de registro están disponibles en https://granjarentable.com/descargas/.\n\nSi algún archivo no llega, responde a este correo.\n\nGranja Rentable",
-    attachments:adjuntos
-  });
-  config.props.setProperty(key,new Date().toISOString());
+  // Reservar ANTES de entregar bajo el lock. MailApp no ofrece idempotencia:
+  // ante un error ambiguo no volvemos a enviar ni damos el correo por entregado.
+  config.props.setProperty(key,"enviando:"+new Date().toISOString());
+  try {
+    MailApp.sendEmail({
+      to:email,replyTo:GR_CONTACTO_DESTINO,
+      subject:"Tus 7 guías de Granja Rentable",
+      body:"Gracias por tu compra del Pack de las 7 guías (14,99 USD). Adjuntamos las siete guías completas en PDF.\n\n"+
+        "Confirmamos que solicitaste la entrega inmediata y reconociste que perderías el derecho de desistimiento al comenzar la descarga (digital-inmediato-v1). Condiciones de venta: https://granjarentable.com/condiciones-venta.html.\n\n"+
+        "Las cinco hojas gratuitas de registro están disponibles en https://granjarentable.com/descargas/.\n\nSi algún archivo no llega, responde a este correo.\n\nGranja Rentable",
+      attachments:adjuntos
+    });
+    config.props.setProperty(key,"enviado:"+new Date().toISOString());
+  } catch (e) {
+    // Conserva «enviando» para conciliación manual sin duplicar la entrega.
+    return {ok:false,error:"entrega_pendiente_revision"};
+  }
   return {ok:true,clave:GR_PACK_CLAVE,producto:GR_PACK_TITULO};
 }

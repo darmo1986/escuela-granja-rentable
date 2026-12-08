@@ -646,11 +646,15 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
         } catch (e) {}
         return;
       }
+      if (clave === "pack-7-ebooks" && d && d.error === "entrega_pendiente_revision") {
+        mensajeDe(clave, "El pago está confirmado, pero el envío está pendiente de revisión. No vuelvas a pagar. Escríbenos a ventas@granjarentable.com.");
+        return;
+      }
       mensajeDe(clave || "guia-empezar",
         "No pudimos confirmar el pago todavía. Si se te ha cobrado, " +
         "escríbenos para revisar tu pedido.");
     }).catch(function () {
-      mensajeDe(claveGuardada || "guia-empezar",
+      mensajeDe(clave || "guia-empezar",
         "No pudimos confirmar el pago. Inténtalo de nuevo recargando la página.");
     });
   } else if (params.get("stripe_cancelado")) {

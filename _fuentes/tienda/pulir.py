@@ -40,7 +40,7 @@ REDIR_FIJAS = {
     "polvo-insecticida-prozap-para-huerto-y-aves-2-lb": "/tienda/p/polvo-prozap-garden-poultry-dust-bote-de-2-lb/",
     "probioticos-durvet-healthy-flock-para-gallinas": "/tienda/p/probioticos-durvet-healthy-flock-para-aves/",
     "puerta-automatica-solar-de-gallinero-con-mando-y-pantalla": "/tienda/p/puerta-automatica-solar-de-gallinero-con-mando-de-6-modos-y-pantalla/",
-    "puerta-automatica-solar-de-gallinero-marron-con-sensor-de-luz": "/tienda/p/puerta-automatica-nypots-solar-para-gallinero-con-temporizador-y-sensor-de-luz/",
+    "puerta-automatica-solar-de-gallinero-marron-con-sensor-de-luz": "/tienda/p/puerta-automatica-solar-para-gallinero-con-temporizador-y-sensor-de-luz/",
     "sav-a-chick-electrolitos-y-probioticos-18-sobres": "/tienda/p/sav-a-chick-electrolitos-con-vitaminas-y-probiotico-18-sobres/",
     "spray-insecticida-para-aves-martin-s-pen-32-oz": "/tienda/p/spray-martin-s-pen-para-aves-botella-de-32-oz/",
     "vetericyn-plus-spray-para-heridas-de-gallinas-8-oz": "/tienda/p/spray-vetericyn-plus-para-aves-frasco-de-8-oz/",

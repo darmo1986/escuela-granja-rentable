@@ -1,5 +1,5 @@
 {
-  "nota": "ZenxyHoC: entrada activa en la rama, sin precio público; esquema nuevo provisional (no es el WebP previamente aprobado). NyPots y malla: fichas sin compra habilitada y entradas preparadas fuera del catálogo activo para evitar enlaces no verificados.",
+  "nota": "ZenxyHoC: entrada activa en la rama, sin precio público; ilustración propia en WebP, no fotografía comercial. NyPots y malla: fichas sin compra habilitada y entradas preparadas fuera del catálogo activo para evitar enlaces no verificados.",
   "zenxyhoc": {
     "asin": "B0BH2QQT9K",
     "slug": "seis-bocas-para-comedero-de-cubo-zenxyhoc-con-sierra-de-corona",
@@ -38,7 +38,7 @@
       "Llena el cubo y comprueba que el pienso baja a las bocas sin atascarse.",
       "Cierra las tapas de las bocas cuando llueva o de noche para que el pienso no se moje."
     ],
-    "imagen": "img/productos/seis-bocas-para-comedero-de-cubo-zenxyhoc-con-sierra-de-corona-esquema.svg"
+    "imagen": "img/productos/seis-bocas-para-comedero-de-cubo-zenxyhoc-con-sierra-de-corona.webp"
   },
   "pendientes": [
     {
@@ -81,7 +81,7 @@
         "Prueba la función antipinzamiento con un objeto blando antes de dejarla funcionando sola.",
         "Revisa la batería y la alarma de batería baja antes del invierno."
       ],
-      "imagen": "img/productos/puerta-automatica-nypots-solar-para-gallinero-con-temporizador-y-sensor-de-luz-esquema.svg",
+      "imagen": "img/productos/puerta-automatica-nypots-solar-para-gallinero-con-temporizador-y-sensor-de-luz.webp",
       "precio_usd": null,
       "estado": "pendiente-confirmacion-precio-y-variante"
     },
@@ -119,14 +119,10 @@
         "Revisar las uniones con suelo, puertas y cubierta."
       ],
       "descripcion_larga": "## Antes de elegir este modelo\n\n- Confirmar la variante de 60″ × 50 ft y el ASIN B0DPDN819L en Amazon.\n\n- Confirmar abertura, calibre, galvanizado y accesorios incluidos.\n\n- Medir el corral y calcular solapes y anclajes.\n\n## Consejos de uso\n\n- Proteger bordes y extremos de alambre.\n\n- Revisar las uniones con suelo, puertas y cubierta.",
-      "imagen": "img/productos/malla-hardware-cloth-1-2-de-60-x-50-ft-para-corrales-altos-esquema.svg",
+      "imagen": "img/productos/malla-hardware-cloth-1-2-de-60-x-50-ft-para-corrales-altos.webp",
       "url_afiliado": null,
       "precio_usd": null,
       "estado": "pendiente-confirmacion-enlace-y-variante"
     }
-  ],
-  "imagenes_originales_pendientes": [
-    "img/productos/seis-bocas-para-comedero-de-cubo-zenxyhoc-con-sierra-de-corona.webp",
-    "img/productos/puerta-automatica-nypots-solar-para-gallinero-con-temporizador-y-sensor-de-luz.webp"
   ]
 }

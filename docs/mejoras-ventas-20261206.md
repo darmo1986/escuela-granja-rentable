@@ -1,42 +1,33 @@
-# Mejoras de ventas — revisión previa al OK
+# Encargo 07 · Integración y verificación antes de publicar
 
-**No desplegar, fusionar ni publicar antes de la aprobación expresa de Pablo.** Rama mejoras-ventas-20261206.
+**No fusionar ni desplegar.** Rama `mejoras-ventas-20261206` rebasada sobre el main del 8 de diciembre. Las siete compras existentes siguen su flujo; el pack propuesto de siete ebooks cuesta 14,99 USD frente a 21,00 USD (6,01 USD menos).
 
-## Pack de siete ebooks
+## Integrar en Apps Script v12 sin cambiar el servicio público
 
-Precio propuesto: 14,99 USD frente a 21,00 USD (ahorro 6,01 USD, 28,6 %). Clave: pack-7-ebooks. La web conserva los siete botones individuales a 3,00 USD y añade el octavo. No se toca el backend de las siete ventas.
+1. Abrir **Granja Rentable formularios** en la cuenta propietaria. En **Implementar → Gestionar implementaciones**, comprobar que la implementación web activa coincide con el `/exec` de `ebooks/index.html` y `contacto.html`. Identificar la versión v12; guardar una copia privada y el historial de la versión desplegada para poder volver atrás. El `Codigo.gs` del repositorio es histórico: **no lo copiar sobre v12**.
+2. En una copia privada de pruebas de v12, añadir el archivo `apps-script/MejorasVentas.gs`. Dentro del `doPost(e)` existente, justo después de la lectura del JSON y **antes de adquirir cualquier lock**, añadir solo estas dos líneas. Sustituir `p` y `json_` por las variables/reutilizables de v12; no volver a parsear el cuerpo si v12 ya lo leyó. Todo lo que devuelve `null` sigue al flujo existente:
 
-La versión real v12 del servidor de Stripe no está en este repositorio (ver docs/apps-script-registro-banners.gs). El archivo apps-script/MejorasVentas.gs es un módulo aditivo preparado para revisión, no una copia de v12. No pegar el Codigo.gs histórico encima del proyecto real. Una vez recibido el OK, cotejar el doPost real y añadir solo el módulo y su despacho, **antes de adquirir el lock del flujo existente**; no sustituir doGet/doPost ni borrar las ramas actuales. Ejemplo (adaptar a los nombres de lectura y respuesta JSON reales):
+   ```js
+   var mejora = grVentasMejoras_(p);
+   if (mejora !== null) return json_(mejora);
+   ```
 
-```js
-var mejora = grVentasMejoras_(leer_(e));
-if (mejora !== null) return json_(mejora);
-```
+3. En **Configuración del proyecto → Propiedades de secuencia de comandos**, cargar **solo en la copia** la credencial `GR_PACK_STRIPE_SECRET_KEY` del entorno de prueba de Stripe (`sk_test_` o `rk_test_` con permisos suficientes). No poner claves en archivos, historial, capturas ni chat. Asegurar que **también los siete flujos individuales** de la copia usan exclusivamente sus credenciales Stripe de prueba; no arrastrar claves ni disparadores de producción.
+4. Cargar `GR_PACK_PDF_IDS_JSON` cotejando cada clave con el catálogo de v12: `pienso-hacer`, `pienso-elegir`, `guia-empezar`, `alimenta-ponedoras`, `gallinaza-compostaje`, `libro-seguimiento-granja`, `enfermedades-gallinas`. Verificar siete IDs **distintos**, siete archivos completos privados (no las muestras), MIME PDF, no enviados a la papelera y acceso desde la cuenta de ejecución. Sumar tamaños de los originales: máximo **20.971.520 bytes** (20 MiB). Si exceden el límite, no activar hasta adaptar la entrega; nunca cambiar permisos de los PDF para saltarse ese límite.
+5. Conservar `GR_PACK_ENABLED` **ausente en el proyecto real**. Tras verificar archivos, permisos y sandbox, habilitar `si` **solo temporalmente en la copia** para ejecutar la matriz de pruebas. Usar una copia privada de la web que apunte al entorno de prueba y un retorno privado (en esa copia del módulo, ajustar `GR_PACK_URL` a su URL de ebooks); no permitir que el retorno de una prueba dispare la web pública. Para contacto, dirigir en la copia `GR_CONTACTO_DESTINO` a una bandeja controlada y usar remitente de prueba; no enviar pruebas a clientes. Tener en cuenta que el correo del pack no se entrega hasta que se confirma la sesión: revisar en v12 la recuperación de pagos cobrados que nunca vuelven desde Stripe; no abrir el pack hasta que exista conciliación operativa o confirmación equivalente.
+6. Ejecutar una compra del pack **sin cobro real**: consentimiento, importe exacto 14,99 USD, cancelar, pago no confirmado, pago test correcto, retorno sin `sessionStorage`, refrescar o repetir confirmación y verificar **un** correo al email de Stripe con los siete PDF correctos y sin adjuntos públicos. Repetir las siete compras individuales en Stripe de prueba. En un móvil real, comprobar teclado, validación, error con datos intactos, respuesta del servidor y recepción del mensaje en bandeja controlada (incluido Reply-To). El `mailto` sigue como respaldo; no confirma que el formulario funcione.
+7. Si la marca de una sesión queda en `enviando:`, el sistema no envía otra vez ni afirma que se haya entregado. Un operador debe verificar la sesión y contrastar el envío en una bandeja controlada o en los registros del servicio. Si constata que ya se envió, marcar `enviado:`; solo retirar la reserva para reintentar tras constatar que no salió. Si no puede determinarlo, mantener la reserva y resolver el pedido manualmente sin repetir automáticamente. En una sesión que sigue en `enviando:`, el navegador indica que no se vuelva a pagar.
+8. Tras todas las pruebas y solo cuando Pablo lo apruebe, copiar la adición verificada al proyecto real, configurar sus propiedades protegidas y desplegar primero el backend conservando el `/exec`; comprobar compatibilidad de v12 y dejar identificada la reversión. No activar compra ni publicar la web antes de que el backend pase las pruebas. **No se ha hecho ese despliegue.**
 
-Propiedades privadas de Apps Script a configurar solo en el proyecto autorizado:
+## Tienda y condiciones
 
-- GR_PACK_STRIPE_SECRET_KEY: reutilizar de manera segura la credencial del entorno de Stripe correspondiente, primero de prueba; no subirla al repositorio.
-- GR_PACK_PDF_IDS_JSON: objeto JSON que relaciona las siete claves de GR_PACK_GUIAS con los identificadores **de los PDF completos privados**, no las muestras públicas. Deben ser siete IDs distintos. Cotejar con el catálogo v12.
-- GR_PACK_ENABLED: mantener ausente hasta pasar pruebas, luego si para activar checkout. La confirmación de sesiones previamente creadas no depende del interruptor.
+- Tres ilustraciones aprobadas (no fotos comerciales): ZenxyHoC B0BH2QQT9K y NyPots con sus WebP originales cotejados con las imágenes adjuntas; malla GoldPeak 60″ convertida desde el JPEG adjunto a WebP de 1200 × 675 sin recorte. Se retiraron los tres SVG provisionales y se actualizó el catálogo y su fuente.
+- Puerta NyPots B0CJBJ26VY y malla B0DPDN819L: borradores `noindex,follow`, sin compra, precio, afiliación, inclusión en catálogo activo ni sitemap. Mantener así hasta que se confirmen en Amazon la variante, el precio y el enlace. La antigua URL de puerta marrón conserva su redirección al modelo preexistente B0CWXWX52L.
+- Se añadieron envíos digitales y devoluciones/reembolsos de ebooks. Los artículos Amazon continúan fuera de estas condiciones. Marco legal consultado: [RDL 1/2007, arts. 102, 103.m, 107 y 117–119](https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555).
 
-El módulo fija el importe en servidor, verifica importe, moneda, estado pagado, clave y consentimiento en Stripe; usa el correo de la sesión verificada, no del navegador. Antes de cobrar comprueba los siete PDF y un máximo conjunto de 20 MiB para una única entrega con adjuntos; si se supera, no activar hasta adaptar la entrega al mecanismo real v12. Guarda marca de envío con lock para evitar reenvíos ordinarios; si el correo se envía pero falla la escritura de la marca, existe una ventana de duplicado. La vuelta de Stripe incluye stripe_pack=1 para resolver la compra incluso sin almacenamiento de sesión. Como en el flujo web actual, la confirmación depende del regreso de Stripe; antes de activar, revisar mecanismo de recuperación/webhook de v12 para pagos sin retorno. No enviar PDF desde el repositorio ni abrir acceso público a los originales.
+## Pruebas ejecutadas sin cobros ni correos reales
 
-## Contacto
-
-Formulario POST de texto JSON a la misma URL /exec actual. El servidor valida nombre, email y mensaje, campo trampa y límites básicos de frecuencia. MailApp envía exclusivamente a ventas@granjarentable.com con Reply-To del visitante. El navegador solo confirma tras respuesta explícita de envío; conserva los datos si falla. La protección mediante caché es básica y no sustituye un sistema robusto anti-spam si aumenta el abuso. No se envían correos de prueba sin aprobación del usuario.
-
-## Antes de publicar
-
-1. Revisar la rama y aprobar precio y textos (incluido tratamiento fiscal del pack según el sistema actual).
-2. Conseguir copia de v12 y verificar su integración, permisos MailApp/Drive y flujo de confirmación. Probar con Stripe en modo test: 7 PDFs correctos, importe exacto, pago no confirmado, retorno sin sessionStorage, repetición y siete compras individuales sin regresión. Probar formulario en móvil real y correo de prueba controlado; no usar datos de clientes.
-3. Solo tras OK expreso: desplegar la nueva versión del backend conservando la URL /exec, verificar compatibilidad y publicar la web. No ejecutar el checkout en producción durante la revisión.
-
-## Productos de tienda
-
-- ZenxyHoC B0BH2QQT9K: entrada recuperada del catálogo anterior; figura en catálogo, portada, categoría y sitemap de esta rama. El precio histórico de 19,99 USD es el del 27-11-2026, no un precio actual. El archivo WebP original aprobado no se ha localizado; se presenta un esquema vectorial provisional, claramente rotulado, para revisar o sustituir por el WebP antes de publicar.
-- NyPots B0CJBJ26VY y GoldPeak B0DPDN819L: fichas propias noindex y sin botón de compra ni precio; sus entradas completas se preparan en _fuentes/tienda/ajustes-ventas-20261206.json, no en el catálogo activo (cuyos consumidores presuponen enlaces verificados). Confirmar en Amazon la variante y precio de NyPots y enlace, variante y medidas de GoldPeak. Los esquemas nuevos son orientativos, no fotografías ni confirmación de dimensiones. No activar estas dos referencias sin la confirmación de Pablo.
-- La fuente del generador conserva los dos borradores y ya no elimina ZenxyHoC como duplicado. Se conserva el modelo blanco B0FK27D1G7, que tiene ASIN distinto. La antigua URL de malla de 60 pulgadas deja de redirigir a la de 36.
-
-## Comprobaciones de esta rama
-
-24 comprobaciones simuladas de Apps Script y formulario superadas, sin red, Stripe, Drive o correo real. Ejecutar `node blog/pruebas/test_mejoras_ventas.cjs` para repetirlas. Se han verificado las 3 fichas y esquemas, la entrada activa ZenxyHoC y sus enlaces de tienda/categoría/sitemap, los 2 borradores noindex sin compra ni precio y la coherencia del número de tarjetas (268 catálogo, 22 comederos). No se ha ejecutado la construcción completa ni probado un teléfono real: faltan el checkout en entorno de prueba, el backend v12 y la aprobación.
+- `node blog/pruebas/test_mejoras_ventas.cjs`: 44 comprobaciones simuladas. Incluye la marca previa, fallos antes y después de enviar, ausencia de duplicados y paso de las siete compras individuales al controlador existente.
+- `node blog/pruebas/test_ebooks_checkout.cjs`: inicio de los ocho checkouts simulados y controles de concurrencia, fallos y reintentos.
+- `python3 blog/pruebas/test_ebooks_venta.py`: 7 pruebas, incluidas las cinco menciones a Envato. Los tres enlaces «Proteína y forraje», los artículos de codorniz y coriza, y las fechas existentes del sitemap se conservaron.
+- Pendiente: acceso de edición a v12, inventario privado de los PDF y pruebas reales en Apps Script, Stripe test, bandeja de prueba y móvil físico. Las pruebas locales no sustituyen esa verificación.
