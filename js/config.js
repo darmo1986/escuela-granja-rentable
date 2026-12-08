@@ -25,8 +25,8 @@ window.GR = {
      Cuando la ficha de Google Play esté publicada, cambia esta URL. */
   appUrl: "/descargas/registro-pollos-1.0.10.apk",
   refDays: 30,
-  /* Tipo de cambio de referencia (14 oct 2026) solo para mostrar dólares. El cargo de un ebook es el de su página de pago. */
-  fx: { fecha: "14 de octubre de 2026", MXN: 18.361368, PEN: 3.440436, EUR: 0.893421 },
+  /* Tipo de cambio de referencia del BCE (8 dic 2026: 1 EUR = 1,0846 USD = 21,5791 MXN), expresado por dólar, solo para mostrar equivalentes. PEN sigue con el valor del 14 oct 2026 y no se muestra en las páginas activas. El cargo es el de la página de pago. */
+  fx: { fecha: "8 de diciembre de 2026", MXN: 21.5791 / 1.0846, PEN: 3.440436, fechaPEN: "14 de octubre de 2026", EUR: 1 / 1.0846, USD_POR_EUR: 1.0846, MXN_POR_EUR: 21.5791 },
   /* Configuración compartida por la cuenta y el reto gratuito de /preguntas.
      La clave es publicable y va en el navegador. Nunca pongas la service_role. */
   comunidad: {

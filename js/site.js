@@ -295,7 +295,6 @@
     mergePaisOffers();
     var map = catalogMap();
     var p = PAISES[pais];
-    var fecha = (GR.fx && GR.fx.fecha) || "";
     if (!p) return;
     document.querySelectorAll("[data-sku]").forEach(function (card) {
       var item = map[card.getAttribute("data-sku")];
@@ -346,6 +345,7 @@
       var lines = priceLines(item, offer, p);
       var meta = [offer.voltaje || "", offer.entrega || "", item.capacidad || ""].filter(Boolean).join(" · ");
       var nota = offer.nota || "";
+      var fecha = (GR.fx && (offer.moneda === "PEN" ? GR.fx.fechaPEN : GR.fx.fecha)) || "";
       if (offer.moneda !== "USD" && fecha && item.checkout === "store") {
         nota += (nota ? " " : "") + "El dólar es una referencia del " + fecha + ". El cargo es en " + offer.moneda + ".";
       }
@@ -968,7 +968,7 @@
   }
 
   function pintarPrecioUsd(ancla) {
-    if (!ancla || ancla.classList.contains("js-fx")) return;
+    if (!ancla || ancla.classList.contains("js-fx") || ancla.hasAttribute("data-fx-eur")) return;
     var usd = usdDesdeTexto(ancla.textContent);
     if (!(usd > 0)) {
       quitarNotaFx(ancla);
@@ -995,14 +995,55 @@
     destino.textContent = nota;
   }
 
-  function pintarEquivalentesUsd() {
+  // Importes en euros (membresía, Premium): equivalente en dólares y pesos mexicanos.
+  function eurDesdeTexto(texto) {
+    var m = String(texto || "").match(/(\d+(?:,\d{1,2})?)\s*€/);
+    if (!m) return null;
+    var n = Number(m[1].replace(",", "."));
+    return n > 0 ? n : null;
+  }
+
+  function textoEquivalenteEur(eur, corto) {
+    var fx = GR.fx || {};
+    var porEur = Number(fx.USD_POR_EUR);
+    var mxn = Number(fx.MXN_POR_EUR);
+    if (!(eur > 0) || !(porEur > 0) || !(mxn > 0)) return "";
+    var usd = eur * porEur;
+    var base = "unos " + formatoEs(usd, 2) + " US$ · " + formatoEs(eur * mxn, 0) + " MXN";
+    if (corto) return " (" + base + "; precio final en la plataforma)";
+    return "Unos " + formatoEs(usd, 2) + " US$ · " + formatoEs(eur * mxn, 0) + " MXN. Tipo de cambio del BCE del " + (fx.fecha || "") + ". El cobro sigue en euros.";
+  }
+
+  function pintarPrecioEur(ancla) {
+    if (!ancla || ancla.classList.contains("js-fx")) return;
+    var eur = eurDesdeTexto(ancla.textContent);
+    if (!(eur > 0)) return;
+    var inline = ancla.tagName === "SPAN";
+    var nota = textoEquivalenteEur(eur, inline);
+    if (!nota) return;
+    var destino = ancla.nextElementSibling && ancla.nextElementSibling.classList.contains("js-fx") ? ancla.nextElementSibling : null;
+    if (!destino) {
+      destino = document.createElement(inline ? "small" : "p");
+      destino.className = inline ? "js-fx" : "js-fx precio-aprox";
+      ancla.insertAdjacentElement("afterend", destino);
+    }
+    destino.textContent = nota;
+    if (inline && GR.fx.fecha) destino.title = "Tipo de cambio del BCE del " + GR.fx.fecha + ".";
+  }
+
+  function pintarEquivalentesEur() {
+    document.querySelectorAll("[data-fx-eur]").forEach(pintarPrecioEur);
+  }
+
+  function pintarEquivalentes() {
+    pintarEquivalentesEur();
     document.querySelectorAll("[data-fx-usd], .merch-info > p:not(.js-fx), p.precio, .gr-merch-precio, .gr-venta-ebook .gr-venta-precio, .banner-ebook-precio").forEach(pintarPrecioUsd);
   }
 
   window.GR_pintarPrecioUsd = pintarPrecioUsd;
   if (typeof document.querySelectorAll === "function") {
-    if (document.readyState === "loading" && document.addEventListener) document.addEventListener("DOMContentLoaded", pintarEquivalentesUsd);
-    else pintarEquivalentesUsd();
+    if (document.readyState === "loading" && document.addEventListener) document.addEventListener("DOMContentLoaded", pintarEquivalentes);
+    else pintarEquivalentes();
   }
 })();
 

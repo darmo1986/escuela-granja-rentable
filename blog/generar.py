@@ -99,6 +99,7 @@ TITULO_MAX_EXTRA = {
 VERSION_ACTIVOS = "20261117-anuncios-arriba"
 VERSION_ESTILO = "20261123-menu"
 VERSION_PUBLICIDAD = "20261116-discreto"
+VERSION_DIVISAS = "20261208-divisas"
 VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
 VERSION_CSS_PORTADA = "20261123-accesos"
@@ -839,6 +840,8 @@ def poner_version(html):
             version = VERSION_PORTADA
         if nombre == "css/inicio.css":
             version = VERSION_CSS_PORTADA
+        if nombre in {"js/config.js", "js/site.js"} and ("data-fx-eur" in html or "data-stripe-ebook" in html):
+            version = VERSION_DIVISAS
         html = re.sub(
             rf'((?:href|src)="[^"]*?{re.escape(nombre)})(?:\?v=[\w.-]+)?"',
             rf'\1?v={version}"',
@@ -1692,10 +1695,13 @@ def html_cierre(slug, raiz):
     else:
         attrs = ""
         href = raiz + href
+    texto_html = esc(texto)
+    if slug == "negocio-venta-pollitos-genetica":
+        texto_html = texto_html.replace("2,99 €", "<span data-fx-eur>2,99 €</span>", 1)
     return (
         '<aside class="gr-cierre" aria-label="' + esc(titulo) + '">'
         "<h2>" + esc(titulo) + "</h2>"
-        "<p>" + esc(texto) + "</p>"
+        "<p>" + texto_html + "</p>"
         '<p><a class="btn gold" href="' + esc(href) + '"' + attrs + ">" + esc(boton) + "</a></p>"
         "</aside>\n"
     )
