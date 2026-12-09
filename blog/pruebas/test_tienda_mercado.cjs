@@ -29,7 +29,45 @@ async function comprobar(ruta, traza, activa, consultas = 1) {
   assert.equal(vistas, activa ? 1 : 0);
 }
 
+function comprobarGuiasLocales() {
+  const leer = nombre => fs.readFileSync(path.join(root, "tienda", nombre), "utf8");
+  const modulo = leer("productos-es.js").replace("export const", "const");
+  const interfaz = leer("espana.js").replace(/^import .*?;\n/, "").replace("export function", "function");
+  const document = {createElement: tag => ({
+    tag, children: [], append(...hijos) { this.children.push(...hijos); },
+    setAttribute() {},
+  })};
+  const filas = vm.runInNewContext(modulo + "\n" + interfaz + `
+    secciones.map(s => {
+      const ui = crearSeccion(s).seccion;
+      return {
+        video: s.video, id: s.id,
+        recursos: ui.children[0].children[1].children[2].children.map(li => li.children[0]),
+        compras: ui.children[1].children.flatMap(card => card.children.at(-1).children),
+      };
+    });
+  `, {document});
+  assert.equal(filas.length, 5);
+  const destinos = new Set();
+  for (const fila of filas) {
+    const [guia, video] = fila.recursos;
+    assert.equal(fila.recursos.length, 2);
+    assert.match(guia.textContent, /^Guía gratis: /);
+    assert.match(guia.href, /^\/blog\/[a-z0-9-]+\.html$/);
+    assert.ok(fs.existsSync(path.join(root, guia.href.slice(1))), guia.href);
+    destinos.add(guia.href);
+    assert.equal(video.href, "https://www.youtube.com/watch?v=" + fila.video);
+    assert.equal(video.textContent.startsWith("Vídeo para miembros"), fila.id === "cria");
+  }
+  assert.equal(destinos.size, 5);
+  const compras = filas.flatMap(fila => fila.compras.map(a => a.href));
+  assert.equal(compras.length, 22);
+  assert.equal(new Set(compras).size, 22);
+  for (const url of compras) assert.match(url, /^https:\/\/www\.amazon\.es\/dp\/[A-Z0-9]{10}\?tag=granjarenta07-21$/);
+}
+
 (async () => {
+  comprobarGuiasLocales();
   const local = "h=granjarentable.com\nloc=ES\n";
   for (const ruta of ["/tienda/", "/tienda/index.html", "/tienda/p/modelo/", "/tienda/c/comederos/"]) {
     await comprobar(ruta, local, true);

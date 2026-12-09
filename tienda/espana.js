@@ -60,8 +60,18 @@ function crearSeccion(s) {
   foto.height = 450;
   foto.loading = "lazy";
   const texto = nodo("div");
-  const video = enlace("Ver vídeo: " + s.tituloVideo, "https://www.youtube.com/watch?v=" + s.video);
-  texto.append(nodo("h2", "", s.titulo), nodo("p", "", s.consejo), video);
+  texto.append(nodo("h2", "", s.titulo), nodo("p", "", s.consejo));
+  const recursos = nodo("ul", "t-es-recursos");
+  if (s.guia) {
+    const guia = nodo("li");
+    guia.append(enlace("Guía gratis: " + s.guia.titulo, s.guia.url));
+    recursos.append(guia);
+  }
+  const video = nodo("li");
+  const etiquetaVideo = s.videoMiembros ? "Vídeo para miembros de YouTube: " : "Ver vídeo: ";
+  video.append(enlace(etiquetaVideo + s.tituloVideo, "https://www.youtube.com/watch?v=" + s.video));
+  recursos.append(video);
+  texto.append(recursos);
   cabecera.append(foto, texto);
   const grid = nodo("div", "t-grid");
   const tarjetas = s.productos.map(([asin, titulo, detalle]) => {
@@ -103,6 +113,11 @@ export function mostrar(main) {
     nodo("p", "t-aviso", "Como afiliado de Amazon, Granja Rentable obtiene ingresos por las compras adscritas que cumplan los requisitos aplicables."));
   if (ruta && !categoria && anterior) cabecera.append(nodo("p", "t-nota",
     "Todavía no hay una selección española para «" + anterior.textContent.trim() + "». Puedes explorar estas otras categorías."));
+
+  const accesoGuias = nodo("p", "t-es-guias");
+  accesoGuias.append(enlace("Ver guías PDF y muestras gratis", "/ebooks/"));
+  accesoGuias.append(document.createTextNode(" · Los PDF se compran en Granja Rentable, no en Amazon."));
+  cabecera.append(accesoGuias);
 
   const form = nodo("form", "t-filtros");
   form.setAttribute("role", "search");

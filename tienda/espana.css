@@ -7,6 +7,9 @@ main[data-mercado="ES"] .t-es-cabecera {
 }
 .t-es-cabecera img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .75rem; }
 .t-es-cabecera h2, .t-es-cabecera p { margin: 0 0 .45rem; }
+.t-es-recursos { list-style: none; padding: 0; margin: .25rem 0 0; }
+.t-es-recursos a, .t-es-guias a { display: inline-flex; align-items: center; min-height: 2.75rem; text-decoration: underline; text-underline-offset: .15em; }
+.t-es-guias a { font-weight: 700; }
 main[data-mercado="ES"] .t-seccion { scroll-margin-top: 6rem; }
 main[data-mercado="ES"] .t-filtros :is(input, select) { width: 100%; min-height: 2.75rem; padding: .5rem; border: 1px solid #718471; border-radius: .4rem; font: inherit; }
 main[data-mercado="ES"] .t-filtros { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; }

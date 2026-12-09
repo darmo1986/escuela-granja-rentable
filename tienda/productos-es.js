@@ -3,6 +3,7 @@ export const secciones = [
   {
     id: 'agua', titulo: 'Bebederos', imagen: 'agua-gallinas-ponedoras-bebederos',
     consejo: 'Elige dónde vas a llenar el depósito y cuánto pesará al moverlo. Para un bebedero conectado, comprueba la presión que admite.',
+    guia: { titulo: 'Elegir y limpiar bebederos', url: '/blog/agua-gallinas-ponedoras-bebederos.html' },
     video: '_ysc4eR_yFM', tituloVideo: 'Bebederos de campana, tetina y cazoleta',
     categorias: ['bebederos', 'bebederos-normales', 'agua-y-riego'],
     productos: [
@@ -16,6 +17,7 @@ export const secciones = [
   {
     id: 'comida', titulo: 'Comederos y conjuntos', imagen: 'comedero-para-pollitos-como-elegir',
     consejo: 'La capacidad de la tolva indica cuánto pienso cabe. Para que las aves coman a la vez, fíjate también en cuántas aberturas tiene.',
+    guia: { titulo: 'Elegir un comedero para pollitos', url: '/blog/comedero-para-pollitos-como-elegir.html' },
     video: 'T0nfO9XlCaw', tituloVideo: 'Comederos de pedal, colgantes y de puertos',
     categorias: ['comederos', 'comederos-y-bebederos', 'kits-comederos-y-bebederos-de-pollitos'],
     productos: [
@@ -30,6 +32,7 @@ export const secciones = [
   {
     id: 'descanso', titulo: 'Nidales y recogida de huevos', imagen: 'nidos-gallinas-ponedoras-envato',
     consejo: 'Mide el ancho de pared y el espacio que necesitas para abrir la bandeja. Decide si recogerás los huevos desde dentro o desde fuera del gallinero.',
+    guia: { titulo: 'Medidas y ubicación de los nidales', url: '/blog/nidos-gallinas-ponedoras.html' },
     video: 'WvcbaTn_dbM', tituloVideo: 'Nidal tradicional o con bandeja de recogida',
     categorias: ['nidales', 'nidales-y-cama', 'cama-y-nidales', 'ponederos'],
     productos: [
@@ -43,6 +46,7 @@ export const secciones = [
   {
     id: 'corral', titulo: 'Puertas y automatización', imagen: 'corral-anti-depredadores',
     consejo: 'Mide el hueco útil y la altura que necesita la hoja al subir. Verifica qué incluye el kit, especialmente el motor y la alimentación.',
+    guia: { titulo: 'Proteger el corral de depredadores', url: '/blog/corral-anti-depredadores.html' },
     video: 'tRKKQMsWweU', tituloVideo: 'Cómo elegir una puerta para el gallinero',
     categorias: ['puertas-automaticas-y-cierres', 'energia-y-automatizacion'],
     productos: [
@@ -55,6 +59,8 @@ export const secciones = [
   {
     id: 'cria', titulo: 'Incubación y cría de pollitos', imagen: 'incubacion-dia-a-dia-foto',
     consejo: 'La incubadora controla el entorno del huevo. Para después del nacimiento, elige una criadora que puedas vigilar y limpiar con facilidad.',
+    guia: { titulo: 'Incubación día a día', url: '/blog/incubacion-dia-a-dia.html' },
+    videoMiembros: true,
     video: 'nDizqK3Bsj0', tituloVideo: 'Cómo controlar la incubación de los huevos',
     categorias: ['incubadoras-y-ovoscopios', 'placas-y-lamparas-de-calor'],
     productos: [
