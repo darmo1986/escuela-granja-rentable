@@ -52,6 +52,23 @@ for rel,arbol in arboles.items():
 for frase in ('12-18 meses','840-1.305','vend[e] al doble','18-20 pollitos'):
     assert not re.search(frase,documentos[PRESUPUESTO]),frase
 assert 'Wisconsin' in documentos[PRESUPUESTO] and 'Maryland' in documentos[PRESUPUESTO]
+ancla_caja = 'apartado-cuando-recuperas-la-inversion-ejemplo-de-caja'
+presupuesto = documentos[PRESUPUESTO]
+assert ancla_caja in arboles[PRESUPUESTO].ids
+for origen in (VIDEO,CALC):
+    assert any(destino(origen,a['href'])==(PRESUPUESTO,ancla_caja) for a in arboles[origen].enlaces), origen
+seccion = presupuesto.split('id="' + ancla_caja + '"', 1)[1]
+caja = seccion.split('</table>',1)[0]
+assert 'Caja acumulada (MXN)' in caja
+def comprobar_mes(mes, celdas):
+    salida = '<tr>' + ''.join('<td>' + celda + '</td>' for celda in [mes,*celdas]) + '</tr>'
+    assert salida in caja,salida
+comprobar_mes('8',['40','2.200','1.100','−80'])
+comprobar_mes('9',['40','2.200','1.100','+1.020'])
+assert '<strong>−110</strong>' in seccion and '<strong>−190</strong>' in seccion
+assert 'cash-flow-budgeting/' in seccion and 'No son precios de mercado' in seccion
+assert 'aria-describedby="ayuda-amortizar"' in documentos[CALC]
+
 assert 'producto: incubadora-24egg-dual' not in (RAIZ/'_articulos/2026-10-27-costo-granja-avicola.md').read_text()
 subprocess.run(['git','diff','--exit-code','HEAD','--','js/calculadora.js','js/calculadoras.js'],cwd=RAIZ,check=True,capture_output=True)
 print(f'APTO: {len(RUTAS)} páginas, {len(aristas)} conexiones, {revisados} enlaces internos y cálculos JavaScript intactos.')

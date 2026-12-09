@@ -71,6 +71,23 @@ Conserva una copia de tus supuestos y repite la cuenta variando una condición c
 
 No prometemos un plazo de recuperación. Para estudiarlo necesitarías, además del desembolso inicial, un flujo de caja comprobado a lo largo del tiempo y las reposiciones que correspondan. La producción y las ventas pueden cambiar.
 
+### Cuándo recuperas la inversión: ejemplo de caja
+
+**Ejemplo inventado: 24 gallinas, importes en pesos mexicanos (MXN).** No son precios de mercado ni un tamaño de lote recomendado. En el mes 0 pagas 6.000 por las aves y la instalación. En el mes 1 todavía no cobras huevos y pagas 900. Desde el mes 2, cobras 55 por docena efectivamente pagada y salen 1.100 al mes.
+
+| Mes | Docenas cobradas | Entradas (MXN) | Salidas (MXN) | Caja acumulada (MXN) |
+| --- | --- | --- | --- | --- |
+| 0 | 0 | 0 | 6.000 | −6.000 |
+| 1 | 0 | 0 | 900 | −6.900 |
+| 2 | 24 | 1.320 | 1.100 | −6.680 |
+| 3 a 7 (cada mes) | 40 | 2.200 | 1.100 | De −5.580 a −1.180 |
+| 8 | 40 | 2.200 | 1.100 | −80 |
+| 9 | 40 | 2.200 | 1.100 | +1.020 |
+
+En este ejemplo, el saldo acumulado se vuelve positivo en el mes 9. Si ese mes cobras solo 18 docenas, entran 990 y salen 1.100: el mes da **−110** y el saldo acumulado queda en **−190**. Ya no recuperas el desembolso en ese mes. Cuenta lo que realmente cobras, no todo lo que recoges o entregas.
+
+En la calculadora, «Años para amortizar» reparte el coste de la instalación; **no indica en qué mes recuperas el dinero**. No vuelvas a restar esa amortización en la tabla de caja: ya anotaste el pago en el mes 0. Si repones aves, registra el pago el mes que corresponda. Para saber si el negocio te compensa, valora por separado tu tiempo. El ejemplo no incluye impuestos ni préstamos. [Guía de flujo de caja de University of Wisconsin Extension](https://farms.extension.wisc.edu/articles/cash-flow-budgeting/).
+
 Si llegaste desde el canal, el [recorrido de costes desde YouTube](../youtube/costes.html) reúne presupuesto, registros y herramientas. Puedes completar esos pasos sin comprar una guía ni un producto.
 
 ## Material que te hace falta para presupuestar tu granja

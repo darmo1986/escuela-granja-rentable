@@ -186,6 +186,7 @@
 
 
 
+
 <p>La cuenta resta, a los ingresos que escribes, el pienso, las aves, la instalación prorrateada, la mano de obra y los otros costes del formulario. El coste por docena es el total de esos costes dividido entre los huevos que prevés vender, multiplicado por 12. Es una estimación. Si dejas la mano de obra a cero, el semáforo no describe el beneficio real.</p>
 
 
@@ -264,6 +265,7 @@
 
 
 
+
 <div class="anuncio-tercio" data-anuncio-tercio></div><h2>Pienso</h2>
 <label><span class="etiq" data-etiq="Precio del pienso por kg">Precio del pienso por kg</span><input id="c-precio-pienso" data-save data-c-importe aria-describedby="ayuda-importes" inputmode="decimal" value="0"></label>
 <details class="extra-precios">
@@ -305,8 +307,9 @@
 <h2>Instalaciones y trabajo</h2>
 <div class="row-2">
 <label>Inversión en instalaciones<input id="c-instalacion" data-save data-c-importe aria-describedby="ayuda-importes" inputmode="decimal" value="0"></label>
-<label>Años para amortizar<input id="c-anios" data-save inputmode="decimal" value="5"></label>
+<label>Años para amortizar<input id="c-anios" data-save aria-describedby="ayuda-amortizar" inputmode="decimal" value="5"></label>
 </div>
+<p class="hint" id="ayuda-amortizar">Reparte el coste de las instalaciones entre varios años. No indica cuándo recuperas el dinero. <a href="blog/costo-granja-avicola.html#apartado-cuando-recuperas-la-inversion-ejemplo-de-caja">Ver el ejemplo de caja</a>.</p>
 <fieldset class="seg-set">
 <legend>Mano de obra</legend>
 <div class="seg">
