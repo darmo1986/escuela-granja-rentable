@@ -583,6 +583,7 @@
  },
  "pita-pinta-asturiana": {
   "nombre": "Pita Pinta Asturiana",
+  "criaderos_href": "../criaderos.html?q=Pita%20Pinta#espana",
   "alt": "Pareja de Pita Pinta Asturiana moteada de negro y blanco, con tarsos amarillos",
   "credito": {
    "autor": "Hector (Hectorpulliu)",
