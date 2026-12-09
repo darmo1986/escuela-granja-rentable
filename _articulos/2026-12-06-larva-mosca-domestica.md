@@ -45,7 +45,9 @@ En verano, Florida resume el ciclo en **7–10 días**. Los huevos eclosionan en
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. El 15 % del ensayo de Hwangbo es larva seca dentro de un pienso experimental, no un puñado vivo sobre el comedero. No lo copies como receta. Lava el utensilio. No des larvas criadas en estiércol.
+No sustituyas el pienso completo por insectos. En España, secar un insecto sin otra transformación autorizada no permite darlo a aves de granja, aunque los huevos o la carne sean para casa. Consulta las [preguntas 9 y 10 del MAPA](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/alimentacion-animal/informacion-de-interes/otros-documentos/procedimientos-y-documentos-cncaa-publicos/2020-doccncaa4_2020preguntasyrespuestasusodeinsectosenalimentacionanimal-aprobado04-06-2024.pdf#page=15). Para el uso de insectos vivos, consulta la pregunta 8 y los requisitos de tu zona; que la especie aparezca en una lista de proteína transformada no autoriza cualquier uso. Fuera de España, comprueba las condiciones con tu autoridad local.
+
+No uses larvas criadas en estiércol para alimentar a las aves. Una proporción empleada en un pienso experimental no es una dosis casera.
 
 ## Errores comunes
 

@@ -44,7 +44,7 @@ No copio un número de días de huevo a adulto: el texto de Edwards que usé fij
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Enjuaga la tierra suelta. Unas pocas lombrices en un plato se terminan; un cubo volcado en el patio se pudre y atrae ratas.
+La lombriz de compost no es un insecto. Esta ficha no establece un uso de la cosecha como pienso: enjuagarla no acredita su aptitud para alimentar aves. Mantén el pienso completo y no vuelques el sustrato en el corral.
 
 ## Errores comunes
 

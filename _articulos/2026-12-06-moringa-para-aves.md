@@ -43,7 +43,7 @@ No hay un ciclo de días como en un insecto. Se cosechan hojas y brotes, y el á
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Unas hojas picadas encima del pienso, o una harina seca en cantidad pequeña, se observan. Si las aves dejan el pienso o las heces cambian, retira la moringa y vuelve a la ración de siempre. No es el calcio de la cáscara ni el iniciador de los pollitos.
+La moringa no sustituye el pienso completo, el iniciador ni una fuente de calcio formulada para ponedoras. Los datos de composición de esta ficha no fijan una dosis casera.
 
 ## Errores comunes
 

@@ -44,7 +44,7 @@ En condiciones óptimas de laboratorio se ha medido un tiempo de duplicación de
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Fresca, no sustituye ni un puñado de pienso en materia seca. Seca solo una tanda limpia, extendida, sin olor a pantano. No des el fondo del barreño.
+La lenteja de agua fresca contiene mucha agua. No equipares su peso escurrido con el del pienso ni uses material de procedencia o calidad de agua desconocidas. La ficha no establece una dosis casera.
 
 ## Errores comunes
 

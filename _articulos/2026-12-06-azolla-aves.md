@@ -46,7 +46,7 @@ Se parte sola. El MITECO dice que puede duplicar la masa en **4–5 días** en c
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Fresca, la mayor parte es agua: no cuentas esos kilos como si fueran pienso. Seca solo si se secó limpia, sin pudrición. No hay en esta guía un porcentaje de inclusión para copiar: los trabajos de aves varían y no los convierto en una ración casera.
+La azolla fresca contiene mucha agua; su peso no equivale al del pienso. Esta ficha no recomienda su cultivo, uso o suelta donde esté restringida: antes de plantearlo, comprueba la normativa y respeta la nota legal de la página. Los ensayos no proporcionan aquí una dosis casera.
 
 ## Errores comunes
 

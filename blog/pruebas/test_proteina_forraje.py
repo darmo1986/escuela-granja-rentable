@@ -82,6 +82,20 @@ class ProteinaForraje(unittest.TestCase):
         self.assertIn("forraje-hidroponico-gallinas.html", self.archivos["blog/forraje-verde-hidroponico.html"])
         self.assertIn("www.youtube.com/watch?v=3MEgWi-09Uo", self.archivos["blog/forraje-verde-hidroponico.html"])
 
+    def test_consejos_de_alimentacion_coherentes(self):
+        for slug in SLUGS[1:]:
+            pagina = self.archivos[f"blog/{slug}.html"]
+            self.assertNotIn("El seco solo vale si se secó limpio", pagina, slug)
+            self.assertNotIn("El vivo va en un recipiente liso", pagina, slug)
+        grillo = self.archivos["blog/grillo-domestico-acheta.html"]
+        self.assertIn("preguntas 9 y 10 del MAPA", grillo)
+        self.assertIn("aunque los huevos o la carne sean para casa", grillo)
+        ajo = self.archivos["blog/ajo-cebolla-gallinas-limites.html"]
+        self.assertIn("betterhealth.vic.gov.au", ajo)
+        self.assertIn("10.1186/s42269-019-0061-6", ajo)
+        self.assertNotIn("un diente machacado por bebedero", ajo)
+        self.assertIn("¿Pueden comer las gallinas ajo y cebolla?", self.archivos["index.html"])
+
     def test_sitemap_menu_y_articulos_de_alimentacion(self):
         urlset = ET.fromstring(self.archivos["sitemap.xml"])
         locs = [x.text for x in urlset.findall(".//{*}loc")]

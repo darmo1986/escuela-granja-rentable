@@ -47,7 +47,7 @@ Programa una mirada a los **siete días**, que es el plazo del ensayo de Soder, 
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. El tapete es un picoteo verde, no la ración. Las ponedoras siguen con su pienso, como en la [guía de alimentación](alimentacion-gallinas-ponedoras.html). Anota el pienso de verdad usado: la [hoja de puesta](../hoja-registro-puesta.html) sirve para eso.
+El tapete es un complemento verde, no la ración. Las ponedoras siguen con su pienso, como en la [guía de alimentación](alimentacion-gallinas-ponedoras.html). Anota el pienso realmente utilizado en la [hoja de puesta](../hoja-registro-puesta.html).
 
 ## Errores comunes
 
