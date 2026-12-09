@@ -1050,6 +1050,7 @@
  },
  "indio-gigante": {
   "nombre": "Índio Gigante",
+  "criaderos_href": "../criaderos.html?q=indio+gigante#brasil",
   "titulo": "Índio Gigante: altura y peso mínimos",
   "alt": "Gallo alto de patas largas y cresta baja, identificado en Wikimedia como Índio Gigante",
   "comparar": true,
