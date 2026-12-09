@@ -1,6 +1,7 @@
 """Conserva las URL de Blu-Kote como avisos, no como recomendaciones."""
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 FICHAS = {
@@ -9,6 +10,31 @@ FICHAS = {
     "blu-kote-de-dr-naylor-en-aerosol-128-g": (
         "B078YGGTGJ", "0eac2ecf-e454-59fe-3bb1-a409a182f969"),
 }
+
+def actualizar_recuentos_portada(html):
+    """Cuenta las tarjetas del catálogo, sin duplicar las destacadas."""
+    por_categoria = Counter()
+    por_seccion = Counter()
+    for apertura in re.findall(r'<article\b[^>]*\sdata-t-card(?=\s|>)[^>]*>', html):
+        atributos = dict(re.findall(r'\b(data-cat|data-sec)="([^"]+)"', apertura))
+        if {"data-cat", "data-sec"} <= atributos.keys():
+            por_categoria[atributos["data-cat"]] += 1
+            por_seccion[atributos["data-sec"]] += 1
+    if not por_categoria:
+        return html
+
+    def opciones(select):
+        def opcion(m):
+            clave = m[2]
+            cantidad = por_seccion[clave.removeprefix("familia-")] if clave.startswith("familia-") else por_categoria[clave]
+            return f"{m[1]}{cantidad}{m[3]}"
+        return re.sub(r'(<option value="([^"]+)">[^<]*\()\d+(\)</option>)',
+                      opcion, select[0])
+
+    html = re.sub(r'<select id="t-categoria"[^>]*>.*?</select>', opciones, html, count=1, flags=re.S)
+    return re.sub(r'(<a href="[^"]*tienda/#([^"]+)"><strong>[^<]+</strong><span>)\d+( referencias</span></a>)',
+                  lambda m: f"{m[1]}{por_seccion[m[2]]}{m[3]}", html)
+
 
 def retirar_blu_kote(raiz):
     def editar(ruta, fn):
@@ -52,6 +78,7 @@ def retirar_blu_kote(raiz):
             else:
                 html = re.sub(r'\b\d+(?= referencias con ficha| productos</p>)', str(len(activos)), html)
                 html = re.sub(r'(?<=Buscar entre )\d+(?= productos)', str(len(activos)), html)
+                html = actualizar_recuentos_portada(html)
             return html
         editar(raiz / archivo, quitar_tarjetas)
 

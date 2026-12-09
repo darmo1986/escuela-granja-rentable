@@ -681,7 +681,7 @@ def cuerpo_portada(productos, raiz):
 </form>
 <p class="t-aviso"><strong>{esc(AVISO)}</strong></p>
 <p class="t-amazon-aviso"><strong>Importante para España y Latinoamérica:</strong> nuestros enlaces llevan a <strong>Amazon.com (Estados Unidos)</strong>, no a una tienda local. Solicitamos el idioma español cuando esté disponible. Comprueba que el vendedor envíe a tu país y revisa antes de pagar la moneda, el precio final, los posibles impuestos de importación, la garantía y la compatibilidad eléctrica si corresponde.</p>
-<p class="t-catalogo-rapido"><a class="btn gold" href="{raiz}recomendados.html">Ver 7 artículos recomendados y 3 ebooks desde una página rápida →</a></p>
+<p class="t-catalogo-rapido"><a class="btn gold" href="{raiz}recomendados.html">Ver la selección rápida de material y guías →</a></p>
 </header>
 <nav class="t-rutas" aria-label="Familias de material">
 {familias}
