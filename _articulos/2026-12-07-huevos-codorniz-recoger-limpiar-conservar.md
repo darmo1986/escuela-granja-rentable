@@ -1,7 +1,7 @@
 ---
 titulo: "Huevos de codorniz: recoger, limpiar y conservar"
 titulo_seo: "Huevos de codorniz: recoger, limpiar y conservar"
-descripcion: "Recoge los huevos de codorniz a diario, límpialos sin dañar la cutícula y consérvalos frescos: rutina simple de pocos minutos al día."
+descripcion: "Aprende a recoger huevos de codorniz, separar los sucios o agrietados y conservar en casa los huevos enteros."
 categoria: codornices
 fecha: 2026-12-07
 borrador: false
@@ -14,35 +14,33 @@ relacionados:
   - codornices-no-ponen-causas
 ---
 
-Las codornices ponen huevos pequeños casi a diario, y la diferencia entre un huevo que aguanta fresco dos semanas y uno que se estropea en días está en tres gestos: recoger a tiempo, limpiar sin agredir y guardar en sitio fresco. Ninguno lleva más de unos minutos, pero hay que hacerlos cada día y siempre igual.
+Una recogida diaria ayuda a reducir roturas y suciedad. Separa los huevos que no estén en buen estado y anota la fecha de cada tanda; te será más fácil ordenar lo que guardas.
 
 ## Recoger a diario, mejor dos veces
 
-Los huevos de codorniz se quedan en el suelo del alojamiento, entre las patas de las aves y sobre la cama. Cada hora que pasan ahí suman riesgo de roturas, suciedad y picaje. Recoge al menos una vez al día, y dos si puedes (mañana y tarde): los huevos de la mañana son la mayoría de la puesta.
+Los huevos de codorniz suelen quedar sobre la cama del alojamiento. Recoge al menos una vez al día. Si se acumulan huevos o salen sucios, añade una segunda recogida y ajusta las horas a lo que observes en tu lote.
 
-Lleva un recipiente bajo y acolchado con papel o un paño: las cáscaras moteadas son bonitas pero finas, y un cubo duro las convierte en tortilla antes de llegar a la cocina. Desecha directamente los huevos rotos o con grietas visibles; no van a la nevera ni se "aprovechan": una grieta es una puerta abierta a las bacterias.
+Usa un recipiente limpio, seco y poco profundo para evitar golpes. Aparta y descarta los huevos rotos, agrietados o muy sucios; no los guardes junto a los limpios.
 
-Si la recogida sale casi siempre sucia, el problema no son los huevos sino la cama. Una [cama limpia y seca en el alojamiento](blog/codornices-limpieza-cama.html) reduce a la mitad el trabajo de limpieza posterior, así que la recogida empieza por el manejo, no por el trapo.
+Si encuentras huevos sucios con frecuencia, revisa el alojamiento. Mantener la [cama limpia y seca](/blog/codornices-limpieza-cama.html) ayuda a evitar que se manchen.
 
 ## Limpiar sin estropear la cutícula
 
-El huevo sale recubierto de una cutícula invisible que lo protege de la entrada de microbios. Frotar con estropajo o lavar con agua fría la destruye, y entonces el huevo se conserva peor que sucio. La regla es: lo que salga en seco, en seco.
+La cáscara tiene una capa protectora llamada cutícula. Recoge los huevos con las manos limpias y evita frotarlos o sumergirlos en agua. La [Agencia Española de Seguridad Alimentaria y Nutrición](https://www.aesan.gob.es/es/actualidad/campanyas-seguridad-alimentaria/campania_verano) desaconseja lavar los huevos; no los laves antes de guardarlos.
 
-Pasa un paño seco o un cepillo suave para quitar polvo y restos de cama. Solo si hay manchas pegadas (excrementos, barro) usa un paño apenas húmedo con agua tibia — más caliente que el huevo, nunca fría — y seca después. Los huevos muy sucios de forma habitual avisan de un problema de manejo; los mismos principios para [evitar y limpiar los huevos sucios](blog/huevos-sucios-evitar-limpiar.html) valen aquí, adaptados al tamaño.
-
-No laves tandas enteras "por si acaso" ni los sumerjas en agua: el huevo de codorniz se enfría rápido y el agua entra por los poros al contraerse el contenido. Limpieza mínima y selectiva, solo donde hace falta.
+Si observas restos de excremento con frecuencia, revisa la cama y los horarios de recogida. No intentes recuperar huevos muy sucios para el consumo o la venta.
 
 ## Conservar frescos más tiempo
 
-Guarda los huevos en un lugar fresco (la nevera, en su huevera o recipiente, con la punta fina hacia abajo) el mismo día de la recogida. El calor de la cocina los envejece a ojos vistas: a temperatura ambiente de verano pierden frescura en pocos días.
+Para consumo en casa, conserva los huevos enteros en el frigorífico, protegidos de golpes y cambios bruscos de temperatura. Si vienen envasados, sigue las indicaciones del envase.
 
-Anota la fecha de recogida en cada tanda con un lápiz o una etiqueta: los huevos de codorniz se mezclan unos con otros con facilidad y sin fecha acabas adivinando. Consume o vende primero los más antiguos, siempre. Como referencia, bien refrigerados se mantienen en buen estado unas dos o tres semanas; si dudas de uno, la prueba del vaso de agua (el que flota, fuera) no falla.
+Anota la fecha de recogida. La [prueba del vaso de agua](https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker#does-the-egg-float-test-work) solo orienta sobre la antigüedad: que el huevo se hunda no indica que sea seguro. No uses la flotación para decidir si lo consumes o lo vendes. Para venta, comprueba los requisitos de conservación y etiquetado de la autoridad alimentaria de tu zona.
 
-Si la puesta baja de golpe y no es un problema de conservación, revisa las [causas por las que las codornices dejan de poner](blog/codornices-no-ponen-causas.html): luz, alimentación, estrés o muda suelen estar detrás antes que la edad.
+Si la puesta baja de golpe, revisa las [causas por las que las codornices dejan de poner](/blog/codornices-no-ponen-causas.html).
 
 ## La rutina de cinco minutos
 
-Recoger, revisar, limpiar lo necesario, guardar en frío y anotar la fecha: esa es toda la rutina. Hazla a la misma hora cada día y los huevos de codorniz llegarán a la mesa (o al cliente) como salieron del alojamiento: enteros, limpios y frescos.
+Recoge, revisa y separa los huevos dudosos. Guarda en frío los huevos enteros destinados al consumo en casa y anota la fecha de cada tanda.
 
 ## Material que te ayuda con los huevos de codorniz
 
