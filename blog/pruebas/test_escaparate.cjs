@@ -49,6 +49,30 @@ assert.equal(destacados.length, 14);
 const porFoto = new Map();
 const catCards = [...shop.matchAll(/<article class="t-card"(?:\s+id="[^"]+")?\s+data-t-card\b[^>]*>[\s\S]*?<\/article>/g)];
 assert.equal(catCards.length, catalogSize);
+const secciones = new Map(), categorias = new Map();
+for (const [card] of catCards) {
+  const cat = card.match(/^<article\b[^>]*\bdata-cat="([^"]+)"/)?.[1];
+  const sec = card.match(/^<article\b[^>]*\bdata-sec="([^"]+)"/)?.[1];
+  assert.ok(cat && sec, 'cada tarjeta declara su categoría y familia');
+  categorias.set(cat, (categorias.get(cat) || 0) + 1);
+  secciones.set(sec, (secciones.get(sec) || 0) + 1);
+}
+const selectCategorias = shop.match(/<select id="t-categoria"[^>]*>([\s\S]*?)<\/select>/)?.[1];
+const rutas = shop.match(/<nav class="t-rutas"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+assert.ok(selectCategorias && rutas);
+const opcionesContadas = [...selectCategorias.matchAll(/<option value="([^"]+)">[^<]*\((\d+)\)<\/option>/g)]
+  .map(([, clave, n]) => [clave, Number(n)]);
+const rutasContadas = [...rutas.matchAll(/<a href="[^"]*tienda\/#([^"]+)"><strong>[^<]+<\/strong><span>(\d+) referencias<\/span><\/a>/g)]
+  .map(([, clave, n]) => [clave, Number(n)]);
+const opcionesEsperadas = new Map([...categorias, ...[...secciones].map(([sec, n]) => ['familia-' + sec, n])]);
+assert.equal(opcionesContadas.length, opcionesEsperadas.size, 'sin opciones ausentes o duplicadas');
+assert.deepEqual(new Map(opcionesContadas), opcionesEsperadas, 'cada opción refleja las tarjetas activas');
+assert.equal(rutasContadas.length, secciones.size, 'un mosaico por familia');
+assert.deepEqual(new Map(rutasContadas), secciones, 'cada mosaico refleja las tarjetas activas');
+assert.match(shop, /href="\.\.\/recomendados\.html">Ver la selección rápida de material y guías/);
+assert.match(landing, /<title>Material y guías recomendados \| Granja Rentable<\/title>/);
+assert.doesNotMatch(landing, /tres ebooks|3 ebooks|Siete guías prácticas|Siete guías de avicultura/i);
+
 for (const [card] of destacados) {
   const img = card.match(/<img src="([^"]+)"/)?.[1];
   const src = card.match(/<source data-t-foto-movil [^>]+>/)?.[0];
