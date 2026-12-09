@@ -35,7 +35,10 @@ main>p{max-width:68ch}
 .ebook-selector-grid a span{font-size:.86rem;line-height:1.3;color:#405c48}
 .ebook-selector-grid a:hover{border-color:#1f5e2e;background:#e7f3ea}
 .ebook-selector-grid a:focus-visible{outline:3px solid #1f5e2e;outline-offset:2px}
-.ebook-venta[id]{scroll-margin-top:6rem}
+.ebook-venta[id],.ebook-selector[id],.ebook-consent[id]{scroll-margin-top:6rem}
+.ebook-jump{display:inline-flex;align-items:center;min-height:44px;color:#1F5E2E;font-weight:700;text-decoration:underline;text-underline-offset:.18em}
+.ebook-jump:focus-visible,.ebook-consent:target:focus{outline:2px solid #1f5e2e;outline-offset:3px}
+.ebook-delivery{color:#405c48}
 .ebook-venta:target{outline:2px solid #1f5e2e;outline-offset:3px}
 @media(max-width:420px){.ebook-selector-grid{grid-template-columns:1fr}.ebook-selector-grid a{min-height:52px;padding:.6rem .7rem}}
 .ebook-venta{display:grid;grid-template-columns:minmax(200px,240px) 1fr;gap:1.15rem 1.75rem;align-items:start;margin:1.5rem 0;padding:1.4rem 1.45rem;border:1px solid #e3dace;border-radius:18px;background:#FFFCF6;box-shadow:0 1px 2px rgba(15,45,24,.04),0 12px 32px rgba(15,45,24,.07)}
@@ -72,6 +75,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 @media(max-width:640px){
 .ebook-venta{display:grid;grid-template-columns:1fr;gap:.4rem;margin:.5rem 0;padding:.55rem .6rem}
 .ebook-portada{grid-column:1}
+.ebook-venta .ebook-portada,.ebook-venta>img{width:min(100%,14rem)}
 .ebook-portada-marco{display:block;border-radius:10px}
 .ebook-portada img{width:100%;max-width:none;height:100%;object-fit:cover;border-radius:0;box-shadow:none}
 .ebook-portada-titulo{display:block;font-size:1.08rem;line-height:1.2;padding:1.7rem .7rem .5rem;text-shadow:0 1px 2px rgba(0,0,0,.45)}
@@ -217,9 +221,10 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <main id="contenido">
 <p class="crumb"><a href="../index.html">Inicio</a> · Ebooks</p>
 <h1>Ebooks de Granja Rentable</h1>
-<section class="ebook-selector" aria-labelledby="ebook-selector-title">
+<section class="ebook-selector" id="elegir-guia" tabindex="-1" aria-labelledby="ebook-selector-title">
 <h2 id="ebook-selector-title">¿Qué necesitas aprender hoy?</h2>
-<p>Siete guías en PDF. Cada guía cuesta 3,00 USD e incluye cinco hojas de registro. Abre su ficha para leer dos páginas de muestra.</p>
+<p>Siete guías en PDF. Cada una cuesta 3,00 USD y tiene dos páginas de muestra gratis.</p>
+<p class="ebook-delivery">Pago único con tarjeta. Recibirás el PDF en el correo que indiques al pagar. En Stripe verás el nombre «The Honey Trading».</p>
 <div class="ebook-selector-grid">
 <a href="#guia-empezar"><img src="muestras/guia-empezar-mini.webp" width="144" height="96" alt="" decoding="async"><strong>Empezar desde cero</strong><span>Guía para empezar tu granja · 18 páginas</span></a>
 <a href="#pienso-hacer"><img src="muestras/pienso-hacer-mini.webp" width="144" height="96" alt="" decoding="async"><strong>Fabricar mi propio pienso</strong><span>Ingredientes, fórmulas y elaboración · 106 páginas</span></a>
@@ -232,7 +237,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 </section>
 <p>Si todavía estás eligiendo el camino, el <a href="../curso.html">curso gratis</a> tiene cinco lecciones con vídeo. Para el número, usa la <a href="../calculadora.html">calculadora de costes</a>.</p>
 <p id="ebook-estado" role="status"></p>
-<p style="padding:.8rem 1rem;border-radius:.65rem;background:#E7F3EA;border:1px solid #1F5E2E;font-weight:700">De regalo con cada ebook: las 5 hojas de registro de la granja en PDF (puesta, finanzas, salud, engorde e incubación). Compra protegida: si el archivo no te llega, te lo reenviamos al correo. En la pantalla de pago de Stripe verás el nombre comercial «The Honey Trading».</p>
+<p style="padding:.8rem 1rem;border-radius:.65rem;background:#E7F3EA;border:1px solid #1F5E2E;font-weight:700">Cada ebook incluye las cinco hojas de registro en PDF: puesta, finanzas, salud, engorde e incubación. Si el ebook no te llega, te lo reenviamos al correo.</p>
 <p>¿Solo buscas las plantillas? <a href="/descargas/">Descarga gratis las cinco hojas de registro</a>, sin comprar un ebook.</p>
 <p>¿Dudas entre modelos? Mira las <a href="../comparativas.html">comparativas para elegir bien</a> antes de equipar tu gallinero.</p>
 <details class="ebook-legal">
@@ -244,7 +249,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 
 <section class="ebook-venta" id="pienso-hacer">
 <figure class="ebook-portada">
-<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-hacer.webp" srcset="../img/portadas-envato/pienso-hacer-480.webp 480w, ../img/portadas-envato/pienso-hacer-768.webp 768w, ../img/portadas-envato/pienso-hacer.webp 1200w" sizes="(max-width: 640px) 92vw, 240px" alt="Granjero echando avena en el comedero" width="1200" height="800" fetchpriority="high" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo hacer tu propio pienso</span></span>
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-hacer.webp" srcset="../img/portadas-envato/pienso-hacer-480.webp 480w, ../img/portadas-envato/pienso-hacer-768.webp 768w, ../img/portadas-envato/pienso-hacer.webp 1200w" sizes="(max-width: 640px) 224px, 240px" alt="Granjero echando avena en el comedero" width="1200" height="800" fetchpriority="high" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo hacer tu propio pienso</span></span>
 <figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
 </figure>
 <div>
@@ -256,21 +261,23 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p class="ebook-moneda">Dólares de Estados Unidos (USD). Este importe no pasa a euros.</p>
 <p class="ebook-total">Total a pagar: <strong>3,00 USD</strong>. En una compra desde Canarias incluye el tipo general del IGIC (7 %).</p>
 </div>
-<p style="margin:.4rem 0 0;font-size:.92rem">🎁 Incluye de regalo las 5 hojas de registro en PDF.</p>
+<p style="margin:.4rem 0 0;font-size:.92rem">Incluye las cinco hojas de registro en PDF.</p>
 <details class="ebook-muestra" data-muestra-ebook="pienso-hacer">
 <summary>Ver dos páginas de muestra</summary>
 <p>Páginas 87 y 88. Calcula cuánto te cuesta fabricar un kilo de pienso con tus propios precios.</p>
 <p><a href="muestras/pienso-hacer.pdf">Abrir la muestra en PDF para ampliar o imprimir</a></p>
+<p><a class="ebook-jump" href="#compra-pienso-hacer">Ir al pago de esta guía</a></p>
 <img src="muestras/pienso-hacer-1.webp" alt="Página 87. Tabla de ingredientes y ejemplo de coste por kilo." width="1191" height="1684" loading="lazy" decoding="async">
 <img src="muestras/pienso-hacer-2.webp" alt="Página 88. Cómo sumar electricidad, equipo y horas de trabajo." width="1191" height="1684" loading="lazy" decoding="async">
 </details>
-<fieldset class="ebook-consent">
+<fieldset class="ebook-consent" id="compra-pienso-hacer" tabindex="-1">
 <legend>Consentimiento antes de pagar</legend>
 <label class="ebook-check"><input type="checkbox" data-ebook-check="pienso-hacer"> <span>Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.</span></label>
 <p class="ebook-consent-nota">La casilla no viene marcada. Sin ella, el botón de pago no se activa. El mismo texto está en las <a href="../condiciones-venta.html">condiciones de venta</a>.</p>
 </fieldset>
 <button type="button" data-stripe-ebook="pienso-hacer" disabled>Pagar con tarjeta</button>
 <p data-stripe-mensaje="pienso-hacer" role="status"></p>
+<a class="ebook-jump" href="#elegir-guia">Volver a todas las guías</a>
 </div>
 </section>
 
@@ -278,7 +285,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 
 <section class="ebook-venta" id="pienso-elegir">
 <figure class="ebook-portada">
-<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-elegir.webp" srcset="../img/portadas-envato/pienso-elegir-480.webp 480w, ../img/portadas-envato/pienso-elegir-768.webp 768w, ../img/portadas-envato/pienso-elegir.webp 1200w" sizes="(max-width: 640px) 92vw, 240px" alt="Gallina en el comedero" width="1200" height="795" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo elegir el pienso</span></span>
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/pienso-elegir.webp" srcset="../img/portadas-envato/pienso-elegir-480.webp 480w, ../img/portadas-envato/pienso-elegir-768.webp 768w, ../img/portadas-envato/pienso-elegir.webp 1200w" sizes="(max-width: 640px) 224px, 240px" alt="Gallina en el comedero" width="1200" height="795" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Cómo elegir el pienso</span></span>
 <figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
 </figure>
 <div>
@@ -290,27 +297,29 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p class="ebook-moneda">Dólares de Estados Unidos (USD). Este importe no pasa a euros.</p>
 <p class="ebook-total">Total a pagar: <strong>3,00 USD</strong>. En una compra desde Canarias incluye el tipo general del IGIC (7 %).</p>
 </div>
-<p style="margin:.4rem 0 0;font-size:.92rem">🎁 Incluye de regalo las 5 hojas de registro en PDF.</p>
+<p style="margin:.4rem 0 0;font-size:.92rem">Incluye las cinco hojas de registro en PDF.</p>
 <details class="ebook-muestra" data-muestra-ebook="pienso-elegir">
 <summary>Ver dos páginas de muestra</summary>
 <p>Páginas 11 y 12. Aprende a leer la letra pequeña de un saco con una etiqueta de ejemplo.</p>
 <p><a href="muestras/pienso-elegir.pdf">Abrir la muestra en PDF para ampliar o imprimir</a></p>
+<p><a class="ebook-jump" href="#compra-pienso-elegir">Ir al pago de esta guía</a></p>
 <img src="muestras/pienso-elegir-1.webp" alt="Página 11. Qué información buscar en el etiquetado de un pienso." width="1191" height="1684" loading="lazy" decoding="async">
 <img src="muestras/pienso-elegir-2.webp" alt="Página 12. Etiqueta ilustrada con ocho apartados y explicación del análisis garantizado." width="1191" height="1684" loading="lazy" decoding="async">
 </details>
-<fieldset class="ebook-consent">
+<fieldset class="ebook-consent" id="compra-pienso-elegir" tabindex="-1">
 <legend>Consentimiento antes de pagar</legend>
 <label class="ebook-check"><input type="checkbox" data-ebook-check="pienso-elegir"> <span>Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.</span></label>
 <p class="ebook-consent-nota">La casilla no viene marcada. Sin ella, el botón de pago no se activa. El mismo texto está en las <a href="../condiciones-venta.html">condiciones de venta</a>.</p>
 </fieldset>
 <button type="button" data-stripe-ebook="pienso-elegir" disabled>Pagar con tarjeta</button>
 <p data-stripe-mensaje="pienso-elegir" role="status"></p>
+<a class="ebook-jump" href="#elegir-guia">Volver a todas las guías</a>
 </div>
 </section>
 
 <section class="ebook-venta" id="guia-empezar">
 <figure class="ebook-portada">
-<span class="ebook-portada-marco"><img src="../img/portadas-envato/guia-empezar.webp" srcset="../img/portadas-envato/guia-empezar-480.webp 480w, ../img/portadas-envato/guia-empezar-768.webp 768w, ../img/portadas-envato/guia-empezar.webp 1200w" sizes="(max-width: 640px) 92vw, 240px" alt="Gallinero rojo con gallinas" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Guía para empezar tu granja</span></span>
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/guia-empezar.webp" srcset="../img/portadas-envato/guia-empezar-480.webp 480w, ../img/portadas-envato/guia-empezar-768.webp 768w, ../img/portadas-envato/guia-empezar.webp 1200w" sizes="(max-width: 640px) 224px, 240px" alt="Gallinero rojo con gallinas" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Guía para empezar tu granja</span></span>
 <figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
 </figure>
 <div>
@@ -322,28 +331,30 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p class="ebook-moneda">Dólares de Estados Unidos (USD). Este importe no pasa a euros.</p>
 <p class="ebook-total">Total a pagar: <strong>3,00 USD</strong>. En una compra desde Canarias incluye el tipo general del IGIC (7 %).</p>
 </div>
-<p style="margin:.4rem 0 0;font-size:.92rem">🎁 Incluye de regalo las 5 hojas de registro en PDF.</p>
+<p style="margin:.4rem 0 0;font-size:.92rem">Incluye las cinco hojas de registro en PDF.</p>
 <details class="ebook-muestra" data-muestra-ebook="guia-empezar">
 <summary>Ver dos páginas de muestra</summary>
 <p>Páginas 12 y 13. Calcula tu coste por huevo o por pollito y apunta los gastos de tu lote.</p>
 <p><a href="muestras/guia-empezar.pdf">Abrir la muestra en PDF para ampliar o imprimir</a></p>
+<p><a class="ebook-jump" href="#compra-guia-empezar">Ir al pago de esta guía</a></p>
 <img src="muestras/guia-empezar-1.webp" alt="Página 12. Gastos que debes anotar y fórmulas para calcular el coste por unidad. Foto: escuela de cuentas agrícolas, Hermiston, 1928." width="1191" height="1684" loading="lazy" decoding="async">
 <p>Foto del capítulo 7: escuela de cuentas agrícolas en Hermiston (Oregón), hacia 1928. Oregon State University Special Collections &amp; Archives, sin restricciones de copyright conocidas, vía <a href="https://commons.wikimedia.org/wiki/File:R.S._Besse_teaching_in_Farm_Account_School,_Hermiston,_Umatilla_County_ca._1928_%285687462567%29.jpg">Wikimedia Commons</a>.</p>
 <img src="muestras/guia-empezar-2.webp" alt="Página 13. Plantilla mensual para fotocopiar y pautas para interpretar el resultado." width="1191" height="1684" loading="lazy" decoding="async">
 </details>
-<fieldset class="ebook-consent">
+<fieldset class="ebook-consent" id="compra-guia-empezar" tabindex="-1">
 <legend>Consentimiento antes de pagar</legend>
 <label class="ebook-check"><input type="checkbox" data-ebook-check="guia-empezar"> <span>Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.</span></label>
 <p class="ebook-consent-nota">La casilla no viene marcada. Sin ella, el botón de pago no se activa. El mismo texto está en las <a href="../condiciones-venta.html">condiciones de venta</a>.</p>
 </fieldset>
 <button type="button" data-stripe-ebook="guia-empezar" disabled>Pagar con tarjeta</button>
 <p data-stripe-mensaje="guia-empezar" role="status"></p>
+<a class="ebook-jump" href="#elegir-guia">Volver a todas las guías</a>
 </div>
 </section>
 
 <section class="ebook-venta" id="alimenta-ponedoras">
 <figure class="ebook-portada">
-<span class="ebook-portada-marco"><img src="../img/portadas-envato/alimenta-ponedoras.webp" srcset="../img/portadas-envato/alimenta-ponedoras-480.webp 480w, ../img/portadas-envato/alimenta-ponedoras-768.webp 768w, ../img/portadas-envato/alimenta-ponedoras.webp 1200w" sizes="(max-width: 640px) 92vw, 240px" alt="Gallina en el nido con huevos" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Alimenta bien a tus ponedoras</span></span>
+<span class="ebook-portada-marco"><img src="../img/portadas-envato/alimenta-ponedoras.webp" srcset="../img/portadas-envato/alimenta-ponedoras-480.webp 480w, ../img/portadas-envato/alimenta-ponedoras-768.webp 768w, ../img/portadas-envato/alimenta-ponedoras.webp 1200w" sizes="(max-width: 640px) 224px, 240px" alt="Gallina en el nido con huevos" width="1200" height="800" loading="lazy" decoding="async"><span class="ebook-portada-titulo" aria-hidden="true">Alimenta bien a tus ponedoras</span></span>
 <figcaption class="ebook-portada-credito">Foto: Envato Elements</figcaption>
 </figure>
 <div>
@@ -355,26 +366,28 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p class="ebook-moneda">Dólares de Estados Unidos (USD). Este importe no pasa a euros.</p>
 <p class="ebook-total">Total a pagar: <strong>3,00 USD</strong>. En una compra desde Canarias incluye el tipo general del IGIC (7 %).</p>
 </div>
-<p style="margin:.4rem 0 0;font-size:.92rem">🎁 Incluye de regalo las 5 hojas de registro en PDF.</p>
+<p style="margin:.4rem 0 0;font-size:.92rem">Incluye las cinco hojas de registro en PDF.</p>
 <details class="ebook-muestra" data-muestra-ebook="alimenta-ponedoras">
 <summary>Ver dos páginas de muestra</summary>
 <p>Páginas 13 y 14. Consulta las raciones orientativas por etapa y la lista de revisión semanal del gallinero.</p>
 <p><a href="muestras/alimenta-ponedoras.pdf">Abrir la muestra en PDF para ampliar o imprimir</a></p>
+<p><a class="ebook-jump" href="#compra-alimenta-ponedoras">Ir al pago de esta guía</a></p>
 <img src="muestras/alimenta-ponedoras-1.webp" alt="Página 13. Tabla de raciones por etapa y primeras comprobaciones según lo que observes." width="1191" height="1684" loading="lazy" decoding="async">
 <img src="muestras/alimenta-ponedoras-2.webp" alt="Página 14. Continuación de la tabla y lista de revisión de lunes a domingo." width="1191" height="1684" loading="lazy" decoding="async">
 </details>
-<fieldset class="ebook-consent">
+<fieldset class="ebook-consent" id="compra-alimenta-ponedoras" tabindex="-1">
 <legend>Consentimiento antes de pagar</legend>
 <label class="ebook-check"><input type="checkbox" data-ebook-check="alimenta-ponedoras"> <span>Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.</span></label>
 <p class="ebook-consent-nota">La casilla no viene marcada. Sin ella, el botón de pago no se activa. El mismo texto está en las <a href="../condiciones-venta.html">condiciones de venta</a>.</p>
 </fieldset>
 <button type="button" data-stripe-ebook="alimenta-ponedoras" disabled>Pagar con tarjeta</button>
 <p data-stripe-mensaje="alimenta-ponedoras" role="status"></p>
+<a class="ebook-jump" href="#elegir-guia">Volver a todas las guías</a>
 </div>
 </section>
 
 <section class="ebook-venta" id="gallinaza-compostaje">
-<img src="../img/ebook-gallinaza-compostaje-480.webp" srcset="../img/ebook-gallinaza-compostaje-480.webp 480w, ../img/ebook-gallinaza-compostaje-768.webp 768w, ../img/ebook-gallinaza-compostaje-1200.webp 1200w" sizes="(max-width: 640px) 260px, 220px" alt="Portada: Gallinaza y compostaje" width="480" height="320" loading="lazy" decoding="async">
+<img src="../img/ebook-gallinaza-compostaje-480.webp" srcset="../img/ebook-gallinaza-compostaje-480.webp 480w, ../img/ebook-gallinaza-compostaje-768.webp 768w, ../img/ebook-gallinaza-compostaje-1200.webp 1200w" sizes="(max-width: 640px) 224px, 220px" alt="Portada: Gallinaza y compostaje" width="480" height="320" loading="lazy" decoding="async">
 <div>
 <p class="kicker">Ebook · PDF · 26 páginas</p>
 <h2 data-banner="ebook-ficha-gallinaza-compostaje">Gallinaza y compostaje</h2>
@@ -384,26 +397,28 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p class="ebook-moneda">Dólares de Estados Unidos (USD). Este importe no pasa a euros.</p>
 <p class="ebook-total">Total a pagar: <strong>3,00 USD</strong>. En una compra desde Canarias incluye el tipo general del IGIC (7 %).</p>
 </div>
-<p style="margin:.4rem 0 0;font-size:.92rem">🎁 Incluye de regalo las 5 hojas de registro en PDF.</p>
+<p style="margin:.4rem 0 0;font-size:.92rem">Incluye las cinco hojas de registro en PDF.</p>
 <details class="ebook-muestra" data-muestra-ebook="gallinaza-compostaje">
 <summary>Ver dos páginas de muestra</summary>
 <p>Páginas 7 y 8. La relación C/N que manda y la receta base con las proporciones de la mezcla.</p>
 <p><a href="muestras/gallinaza-compostaje.pdf">Abrir la muestra en PDF para ampliar o imprimir</a></p>
+<p><a class="ebook-jump" href="#compra-gallinaza-compostaje">Ir al pago de esta guía</a></p>
 <img src="muestras/gallinaza-compostaje-1.webp" alt="Página 7. La relación carbono/nitrógeno y la tabla de materiales." width="1191" height="1684" loading="lazy" decoding="async">
 <img src="muestras/gallinaza-compostaje-2.webp" alt="Página 8. Las proporciones de la receta base para la pila." width="1191" height="1684" loading="lazy" decoding="async">
 </details>
-<fieldset class="ebook-consent">
+<fieldset class="ebook-consent" id="compra-gallinaza-compostaje" tabindex="-1">
 <legend>Consentimiento antes de pagar</legend>
 <label class="ebook-check"><input type="checkbox" data-ebook-check="gallinaza-compostaje"> <span>Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.</span></label>
 <p class="ebook-consent-nota">La casilla no viene marcada. Sin ella, el botón de pago no se activa. El mismo texto está en las <a href="../condiciones-venta.html">condiciones de venta</a>.</p>
 </fieldset>
 <button type="button" data-stripe-ebook="gallinaza-compostaje" disabled>Pagar con tarjeta</button>
 <p data-stripe-mensaje="gallinaza-compostaje" role="status"></p>
+<a class="ebook-jump" href="#elegir-guia">Volver a todas las guías</a>
 </div>
 </section>
 
 <section class="ebook-venta" id="libro-seguimiento-granja">
-<img src="../img/ebook-libro-seguimiento-granja-480.webp" srcset="../img/ebook-libro-seguimiento-granja-480.webp 480w, ../img/ebook-libro-seguimiento-granja-768.webp 768w, ../img/ebook-libro-seguimiento-granja-1200.webp 1200w" sizes="(max-width: 640px) 260px, 220px" alt="Portada: Libro de seguimiento de la granja" width="480" height="320" loading="lazy" decoding="async">
+<img src="../img/ebook-libro-seguimiento-granja-480.webp" srcset="../img/ebook-libro-seguimiento-granja-480.webp 480w, ../img/ebook-libro-seguimiento-granja-768.webp 768w, ../img/ebook-libro-seguimiento-granja-1200.webp 1200w" sizes="(max-width: 640px) 224px, 220px" alt="Portada: Libro de seguimiento de la granja" width="480" height="320" loading="lazy" decoding="async">
 <div>
 <p class="kicker">Ebook · PDF · 18 páginas</p>
 <h2 data-banner="ebook-ficha-libro-seguimiento-granja">Libro de seguimiento de la granja</h2>
@@ -413,26 +428,28 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p class="ebook-moneda">Dólares de Estados Unidos (USD). Este importe no pasa a euros.</p>
 <p class="ebook-total">Total a pagar: <strong>3,00 USD</strong>. En una compra desde Canarias incluye el tipo general del IGIC (7 %).</p>
 </div>
-<p style="margin:.4rem 0 0;font-size:.92rem">🎁 Incluye de regalo las 5 hojas de registro en PDF.</p>
+<p style="margin:.4rem 0 0;font-size:.92rem">Incluye las cinco hojas de registro en PDF.</p>
 <details class="ebook-muestra" data-muestra-ebook="libro-seguimiento-granja">
 <summary>Ver dos páginas de muestra</summary>
 <p>Páginas 11 y 12. El ejemplo completo con 6 gallinas y la tabla resumen de indicadores.</p>
 <p><a href="muestras/libro-seguimiento-granja.pdf">Abrir la muestra en PDF para ampliar o imprimir</a></p>
+<p><a class="ebook-jump" href="#compra-libro-seguimiento-granja">Ir al pago de esta guía</a></p>
 <img src="muestras/libro-seguimiento-granja-1.webp" alt="Página 11. Los indicadores que hay que mirar y la foto de la docena de huevos." width="1191" height="1684" loading="lazy" decoding="async">
 <img src="muestras/libro-seguimiento-granja-2.webp" alt="Página 12. El ejemplo con 6 gallinas y la tabla resumen de indicadores." width="1191" height="1684" loading="lazy" decoding="async">
 </details>
-<fieldset class="ebook-consent">
+<fieldset class="ebook-consent" id="compra-libro-seguimiento-granja" tabindex="-1">
 <legend>Consentimiento antes de pagar</legend>
 <label class="ebook-check"><input type="checkbox" data-ebook-check="libro-seguimiento-granja"> <span>Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.</span></label>
 <p class="ebook-consent-nota">La casilla no viene marcada. Sin ella, el botón de pago no se activa. El mismo texto está en las <a href="../condiciones-venta.html">condiciones de venta</a>.</p>
 </fieldset>
 <button type="button" data-stripe-ebook="libro-seguimiento-granja" disabled>Pagar con tarjeta</button>
 <p data-stripe-mensaje="libro-seguimiento-granja" role="status"></p>
+<a class="ebook-jump" href="#elegir-guia">Volver a todas las guías</a>
 </div>
 </section>
 
 <section class="ebook-venta" id="enfermedades-gallinas">
-<img src="../img/ebook-enfermedades-gallinas-480.webp" srcset="../img/ebook-enfermedades-gallinas-480.webp 480w, ../img/ebook-enfermedades-gallinas-768.webp 768w, ../img/ebook-enfermedades-gallinas-1200.webp 1200w" sizes="(max-width: 640px) 260px, 220px" alt="Portada: Enfermedades de las gallinas" width="480" height="320" loading="lazy" decoding="async">
+<img src="../img/ebook-enfermedades-gallinas-480.webp" srcset="../img/ebook-enfermedades-gallinas-480.webp 480w, ../img/ebook-enfermedades-gallinas-768.webp 768w, ../img/ebook-enfermedades-gallinas-1200.webp 1200w" sizes="(max-width: 640px) 224px, 220px" alt="Portada: Enfermedades de las gallinas" width="480" height="320" loading="lazy" decoding="async">
 <div>
 <p class="kicker">Ebook · PDF · 27 páginas</p>
 <h2 data-banner="ebook-ficha-enfermedades-gallinas">Enfermedades de las gallinas</h2>
@@ -442,21 +459,23 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
 <p class="ebook-moneda">Dólares de Estados Unidos (USD). Este importe no pasa a euros.</p>
 <p class="ebook-total">Total a pagar: <strong>3,00 USD</strong>. En una compra desde Canarias incluye el tipo general del IGIC (7 %).</p>
 </div>
-<p style="margin:.4rem 0 0;font-size:.92rem">🎁 Incluye de regalo las 5 hojas de registro en PDF.</p>
+<p style="margin:.4rem 0 0;font-size:.92rem">Incluye las cinco hojas de registro en PDF.</p>
 <details class="ebook-muestra" data-muestra-ebook="enfermedades-gallinas">
 <summary>Ver dos páginas de muestra</summary>
 <p>Páginas 10 y 11. La tabla de señales de alerta y el inicio de las enfermedades respiratorias.</p>
 <p><a href="muestras/enfermedades-gallinas.pdf">Abrir la muestra en PDF para ampliar o imprimir</a></p>
+<p><a class="ebook-jump" href="#compra-enfermedades-gallinas">Ir al pago de esta guía</a></p>
 <img src="muestras/enfermedades-gallinas-1.webp" alt="Página 10. Tabla de señales de alerta: qué significa cada cambio." width="1191" height="1684" loading="lazy" decoding="async">
 <img src="muestras/enfermedades-gallinas-2.webp" alt="Página 11. Revisar a las gallinas con regularidad y las enfermedades respiratorias." width="1191" height="1684" loading="lazy" decoding="async">
 </details>
-<fieldset class="ebook-consent">
+<fieldset class="ebook-consent" id="compra-enfermedades-gallinas" tabindex="-1">
 <legend>Consentimiento antes de pagar</legend>
 <label class="ebook-check"><input type="checkbox" data-ebook-check="enfermedades-gallinas"> <span>Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.</span></label>
 <p class="ebook-consent-nota">La casilla no viene marcada. Sin ella, el botón de pago no se activa. El mismo texto está en las <a href="../condiciones-venta.html">condiciones de venta</a>.</p>
 </fieldset>
 <button type="button" data-stripe-ebook="enfermedades-gallinas" disabled>Pagar con tarjeta</button>
 <p data-stripe-mensaje="enfermedades-gallinas" role="status"></p>
+<a class="ebook-jump" href="#elegir-guia">Volver a todas las guías</a>
 </div>
 </section>
 
@@ -465,7 +484,7 @@ button[data-stripe-ebook][disabled],button.ebook-pagar[disabled]{opacity:1;backg
      Tarjeta comentada, no borrada: al tener el PDF y el alta de Stripe, basta con
      quitar estos comentarios para volver a mostrarla. Portadas intactas en img/ebook-gallinas-*.webp.
 <section class="ebook-venta" id="gallinas">
-<img src="../img/ebook-gallinas-480.webp" srcset="../img/ebook-gallinas-480.webp 480w, ../img/ebook-gallinas-768.webp 768w, ../img/ebook-gallinas-1200.webp 1200w" sizes="(max-width: 640px) 260px, 220px" alt="Portada: Gallinas, del primer gallinero a la primera docena de huevos" width="480" height="725" loading="lazy" decoding="async">
+<img src="../img/ebook-gallinas-480.webp" srcset="../img/ebook-gallinas-480.webp 480w, ../img/ebook-gallinas-768.webp 768w, ../img/ebook-gallinas-1200.webp 1200w" sizes="(max-width: 640px) 224px, 220px" alt="Portada: Gallinas, del primer gallinero a la primera docena de huevos" width="480" height="725" loading="lazy" decoding="async">
 <div>
 <p class="kicker">Ebook · PDF</p>
 <h2>Gallinas</h2>

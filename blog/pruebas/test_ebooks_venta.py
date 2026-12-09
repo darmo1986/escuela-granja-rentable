@@ -40,7 +40,7 @@ class EbooksVenta(unittest.TestCase):
         self.assertIn("tipo general del IGIC (7 %)", self.html)
 
     def test_consentimiento_visible_y_sin_marcar(self):
-        self.assertEqual(len(re.findall(r"<fieldset class=\"ebook-consent\">", self.html)), 7)
+        self.assertEqual(len(re.findall(r'<fieldset class="ebook-consent" id="compra-[^"]+" tabindex="-1">', self.html)), 7)
         self.assertEqual(len(re.findall(r'data-ebook-check="[^"]+"', self.html)), 7)
         self.assertIsNone(re.search(r'data-ebook-check="[^"]+"[^>]*\schecked', self.html))
         self.assertIn(
@@ -94,6 +94,19 @@ class EbooksVenta(unittest.TestCase):
         self.assertNotIn("portadas-envato/gallinaza", self.html)
         self.assertNotIn("portadas-envato/libro-seguimiento", self.html)
         self.assertNotIn("portadas-envato/enfermedades", self.html)
+
+    def test_cada_muestra_lleva_a_su_pago_y_regresa_al_catalogo(self):
+        self.assertIn('id="elegir-guia" tabindex="-1"', self.html)
+        self.assertIn('Pago único con tarjeta. Recibirás el PDF en el correo', self.html)
+        for key, card in re.findall(r'<section class="ebook-venta" id="([^"]+)">(.*?)</section>', self.html, re.S):
+            with self.subTest(key=key):
+                details, checkout = card.split("</details>")
+                self.assertIn(f'href="muestras/{key}.pdf"', details)
+                self.assertTrue((PAGINA.parent / "muestras" / f"{key}.pdf").is_file())
+                self.assertIn(f'href="#compra-{key}"', details)
+                self.assertIn(f'id="compra-{key}" tabindex="-1"', checkout)
+                self.assertIn(f'data-stripe-ebook="{key}" disabled', checkout)
+                self.assertIn('href="#elegir-guia"', checkout)
 
     def test_ebooks_entra_en_el_menu_visible(self):
         enlace = re.search(r'<a[^>]*data-nav="ebooks"[^>]*>', self.menu)
