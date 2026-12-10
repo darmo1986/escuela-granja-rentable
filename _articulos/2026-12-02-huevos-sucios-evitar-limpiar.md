@@ -29,7 +29,7 @@ Los huevos puestos fuera del nido, en el suelo o en rincones, casi siempre salen
 
 ## Qué huevos separar y descartar
 
-**Descarta los huevos sucios, agrietados o rotos.** No los reserves para cocinar ni los laves para venderlos. La [guía de seguridad alimentaria de AESAN](https://www.aesan.gob.es/AECOSAN/docs/documentos/publicaciones/seguridad_alimentaria/seguridad_edu_secundaria.pdf#page=32) recomienda rechazar los huevos rotos y sucios. Mantén los descartes separados de los aptos y lávate las manos tras manipularlos.
+**Descarta los huevos sucios, agrietados o rotos.** No los reserves para cocinar ni los laves para venderlos. Consulta las [pautas de higiene para huevos de AESAN](https://aesan.gob.es/seguridad-alimentaria/higiene-alimentos/huevos-ovoproductos) y la [guía de los CDC para aves de traspatio](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html). Mantén los descartes separados de los aptos y lávate las manos tras manipularlos.
 
 Esta recomendación se refiere a huevos para consumo. Si estás seleccionando huevos para incubar, consulta la [guía de huevos fértiles](/blog/huevos-fertiles-guardar-antes-incubar.html). Si vas a vender huevos, no uses prácticas domésticas en lugar de las condiciones de higiene y trazabilidad que exija tu autoridad local.
 
