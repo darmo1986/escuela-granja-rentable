@@ -291,3 +291,30 @@ assert.doesNotMatch(hojas, /Enviarme las hojas/);
 const pdfHojas = 'hojas/1-granja-rentable-5-hojas-de-registro.pdf';
 assert.ok(read('js/site.js').includes(pdfHojas));
 assert.equal(fs.readFileSync(path.join(root, pdfHojas)).subarray(0, 5).toString(), '%PDF-');
+
+// Un enlace de afiliado y una ilustración no verifican la variante vendida.
+const camaraRevisada = JSON.parse(catalogo).find(p => p.asin === "B0FHPBX1Z2");
+const slugCamara = "camara-de-seguridad-oculview-4g-lte-vision-panoramica-360";
+const tituloCamara = "Cámara de seguridad para exteriores";
+assert.equal(camaraRevisada.slug, slugCamara);
+assert.equal(camaraRevisada.titulo, tituloCamara);
+assert.equal(camaraRevisada.url_afiliado, "https://www.amazon.com/dp/B0FHPBX1Z2?tag=granjarentabl-20");
+assert.match(camaraRevisada.explicacion.join(" "), /Ilustración orientativa/);
+for (const [pagina, asin, indiceNoVerificado] of [
+  [shop, "B0FHPBX1Z2", /oculview|\b4g\b|\blte\b|\b360\b/],
+  [read("tienda/c/camaras-y-luz-nocturna/index.html"), "B0FHPBX1Z2", /oculview|\b4g\b|\blte\b|\b360\b/],
+  [read("tienda/c/ropa-y-proteccion/index.html"), "B01GA7JYYE", /\b2 pairs\b|\bdos pares\b/],
+]) {
+  const indice = [...pagina.matchAll(/data-q="([^"]+)"/g)]
+    .map(m => m[1]).find(s => s.includes(asin.toLowerCase()));
+  assert.ok(indice, "ficha encontrable por referencia " + asin);
+  assert.doesNotMatch(indice, indiceNoVerificado);
+}
+const fotoCamara = read("tienda/p/" + slugCamara + "/index.html");
+assert.ok(fotoCamara.includes("<h1>" + tituloCamara + "</h1>"));
+assert.match(fotoCamara, /Ilustración generada con IA/);
+assert.match(fotoCamara, /Si usa conexión móvil/);
+assert.doesNotMatch(fotoCamara, /Oculview|visión panorámica 360°|vídeo en directo/);
+const fichaGuantes = read("tienda/p/guantes-de-piel-wells-lamont-2-pares/index.html");
+assert.match(fichaGuantes, /Si el anuncio incluye varios pares/);
+assert.doesNotMatch(fichaGuantes, /Un paquete de dos pares/);

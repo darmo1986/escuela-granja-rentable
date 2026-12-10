@@ -214,6 +214,7 @@ def armar(filas):
         base = {
             "B01GA7JYYE": "guantes-de-piel-wells-lamont-2-pares",
             "B09WMXLJTX": "camara-de-fototrampeo-4g-lte-2-5k-vision-360-con-sim",
+            "B0FHPBX1Z2": "camara-de-seguridad-oculview-4g-lte-vision-panoramica-360",
             "B0CPF53QV3": "malla-hardware-cloth-de-1-2-pulgada-36-pulgadas-por-100-pies",
             "B0BZDWX4XY": "malla-hardware-cloth-goldpeak-1-2-36-x-50-ft-calibre-19",
             "B01N5HJ4JM": "grit-para-pollitos-manna-pro-con-probioticos-5-lb",
