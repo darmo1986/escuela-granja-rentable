@@ -1,7 +1,7 @@
 ---
 titulo: "Cuánto cuesta mantener 10 gallinas ponedoras al mes"
 titulo_seo: "Cuánto cuesta mantener 10 gallinas ponedoras al mes"
-descripcion: "La cuenta real del pienso, la cama y los gastos fijos para 10 ponedoras, con un ejemplo para rellenar con tus precios."
+descripcion: "Calcula cuánto cuesta mantener 10 gallinas: convierte el precio del saco a precio por kilo y separa consumo, compras y coste por docena."
 categoria: negocios
 fecha: 2026-11-21
 borrador: false
@@ -16,19 +16,23 @@ relacionados:
   - empezar-con-10-gallinas-ponedoras
 ---
 
-Diez ponedoras comen unos 120 gramos al día cada una: unos 36 kilos de pienso al mes. Multiplica esos kilos por el precio del saco en tu zona y tendrás el gasto grande, que suele ser más de la mitad del total.
+Para calcular el coste del pienso usado en el mes, multiplica los kilos utilizados por el precio por kilo. Si compras pienso por sacos, divide primero el precio del saco entre los kilos que trae. Usa la misma moneda en toda la cuenta.
+
+Para saber cuánto pienso salió del almacén, pesa lo que tienes al empezar y al cerrar el mes: **kilos iniciales + kilos comprados − kilos que quedan**. Si hubo derrames, anótalos aparte: también cuestan dinero, pero no son lo que comieron las gallinas.
 
 ## Los tres gastos que mandan
 
-El pienso manda. Después viene la cama del gallinero, que se cambia por partes cada semana, y los gastos fijos repartidos: agua, luz y reposición de aves cuando una deja de poner. Anota cada uno por separado en la [hoja de finanzas mensuales](../descargas/finanzas-mensuales.pdf) para ver dónde se te va el dinero.
+Anota el pienso por separado de la cama, el agua y la electricidad. Reserva también una partida para renovar el lote si corresponde. Usa la [hoja de finanzas mensuales](../descargas/finanzas-mensuales.pdf) para apuntar lo que pagaste y cuándo; los kilos usados pueden ser distintos de los que compraste.
 
 ## Un ejemplo para copiar
 
-Con un saco de 25 kilos a precio medio, 10 gallinas gastan algo más de un saco al mes. Si cada una pone unos 24 huevos mensuales, salen unas 20 docenas. Divide el gasto total entre las docenas y sabrás tu coste por docena antes de poner precio. La [calculadora de costes](../calculadora.html) hace esta cuenta con tus cifras.
+**Ejemplo ficticio en dólares estadounidenses.** Si 10 gallinas usan en promedio 120 g de pienso por ave al día, en 30 días el lote usa 36 kg. A 20 USD por un saco de 25 kg, el kilo cuesta 0,80 USD y los 36 kg usados cuestan **28,80 USD**. Si empezaste sin reserva y compraste dos sacos, salen **40 USD** de caja y quedan **14 kg** para el mes siguiente.
+
+Si recogiste 240 huevos y 216 eran aprovechables, obtuviste 18 docenas. Divide 28,80 USD entre 18: **1,60 USD de pienso por docena**. No es el coste total. Para repetir el ejemplo en la [calculadora de pienso por docena](../calculadoras.html#coste-docena), pon **0,80** como precio por kilo, **36** como kilos usados y **216** como huevos aprovechables. Luego usa tus propios datos y consulta la [guía del coste completo](cuanto-cuesta-producir-docena-huevos.html) para sumar los demás gastos.
 
 ## Antes de vender, comprueba
 
-El coste cambia mucho por país y por estación: el pienso no vale lo mismo en todas partes y en invierno comen más. Repite la cuenta cada pocos meses y no vendas por debajo de tu coste. La [guía para empezar con diez ponedoras](empezar-con-10-gallinas-ponedoras.html) te ayuda a montar el gallinero sin gastar de más.
+Usa tus precios y mide lo que utiliza tu lote. Si vas a vender, calcula tus ingresos con las docenas que de verdad vendes, no con todos los huevos que recoges, y comprueba la normativa local. Si aún no tienes gallinero, separa estos gastos mensuales de la inversión inicial con la [guía para empezar con diez ponedoras](empezar-con-10-gallinas-ponedoras.html).
 
 ## Material que te hace falta para equipar y presupuestar el gallinero
 
