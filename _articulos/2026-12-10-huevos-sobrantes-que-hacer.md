@@ -33,7 +33,7 @@ Si ya cumples los requisitos para vender, ofrece el excedente puntual sin promet
 
 ## Conserva solo los huevos limpios e intactos
 
-Recoge con frecuencia y separa los huevos limpios e intactos. **Descarta los huevos sucios, agrietados o rotos; no los reserves para casa.** La [guía de seguridad alimentaria de AESAN](https://www.aesan.gob.es/AECOSAN/docs/documentos/publicaciones/seguridad_alimentaria/seguridad_edu_secundaria.pdf#page=32) recomienda rechazar los huevos rotos y sucios. No laves un huevo sucio para ponerlo a la venta. Si se ensucian a menudo, revisa [cómo prevenirlo en el gallinero](/blog/huevos-sucios-evitar-limpiar.html).
+Recoge con frecuencia y separa los huevos limpios e intactos. **Descarta los huevos sucios, agrietados o rotos; no los reserves para casa.** Consulta las [pautas de higiene para huevos de AESAN](https://aesan.gob.es/seguridad-alimentaria/higiene-alimentos/huevos-ovoproductos) y la [guía de los CDC para aves de traspatio](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html). No laves un huevo sucio para ponerlo a la venta. Si se ensucian a menudo, revisa [cómo prevenirlo en el gallinero](/blog/huevos-sucios-evitar-limpiar.html).
 
 Protege los huevos aptos de golpes, sol y calor, anota la fecha de recogida y sigue las recomendaciones locales de conservación. Si los vendes legalmente, aplica además las condiciones de higiene y trazabilidad que correspondan.
 
