@@ -1,9 +1,10 @@
 ---
-titulo: "Huevos sucios: cómo evitarlos y limpiarlos bien"
-titulo_seo: "Huevos sucios: cómo evitarlos y limpiarlos bien"
-descripcion: "Por qué salen los huevos sucios, cómo evitarlos con nidos limpios y recogida frecuente, y cómo limpiarlos sin dañar la cutícula."
+titulo: "Huevos sucios: cómo evitarlos y cuándo descartarlos"
+titulo_seo: "Huevos sucios: cómo evitarlos y cuándo descartarlos"
+descripcion: "Evita los huevos sucios con nidos secos y recogida frecuente. Aprende a separar los huevos aptos y descartar los sucios, agrietados o rotos."
 categoria: "ponedoras"
 fecha: "2026-12-02"
+actualizado: "2026-12-10"
 borrador: false
 imagen: "img/blog/nidos-gallinas-ponedoras-envato.webp"
 imagen_og: "img/blog/nidos-gallinas-ponedoras-envato-og.webp"
@@ -14,27 +15,27 @@ relacionados:
   - huevos-fertiles-guardar-antes-incubar
 ---
 
-Un huevo manchado de barro o de excremento no solo se ve mal: la suciedad puede atravesar los poros de la cáscara y acortar su vida útil. La buena noticia es que la mayoría de los huevos sucios se evitan con manejo, no con productos. Si casi todos los días recoges huevos manchados, el problema está en el nido o en la rutina, y tiene arreglo.
+Si casi todos los días recoges huevos manchados de barro o excremento, revisa la cama del nido y la frecuencia de recogida. La suciedad no es solo un problema de aspecto: puede contaminar las manos, otros huevos y las superficies de la cocina.
 
 ## Por qué salen sucios
 
-Las causas más comunes son pocas: nidos con cama escasa o húmeda, gallinas que duermen dentro del nido y lo ensucian de noche, recogida tardía que deja los huevos horas entre pisadas y barro, y patas sucias por un gallinero encharcado. El huevo sale limpio de la gallina; se ensucia después, en el nido o en el suelo. Revisa primero [cómo deben ser los nidos](blog/nidos-gallinas-ponedoras.html): cama seca y suficiente, un nido por cada 4 o 5 ponedoras y ubicados donde las gallinas los usen de verdad.
+Las causas más comunes son pocas: nidos con cama escasa o húmeda, gallinas que duermen dentro del nido y lo ensucian de noche, recogida tardía que deja los huevos horas entre pisadas y barro, y patas sucias por un gallinero encharcado. Revisa primero [cómo deben ser los nidos](/blog/nidos-gallinas-ponedoras.html): cama seca y suficiente, un nido por cada 4 o 5 ponedoras y ubicados donde las gallinas los usen de verdad.
 
 ## Prevención: nidos limpios y recogida a tiempo
 
 Cambia o ahueca la cama del nido cuando esté apelmazada y retira a diario cualquier resto de excremento. Si alguna gallina duerme en el nido, ciérralo al atardecer durante unos días hasta que aprenda a usar la percha; es la causa más frecuente de nidos sucios por la mañana. Recoge los huevos al menos una o dos veces al día para que pasen el menor tiempo posible expuestos a pisadas y humedad.
 
-Los huevos puestos fuera del nido, en el suelo o en rincones, casi siempre salen sucios: anima el uso del nido con buena cama y penumbra, y bloquea los rincones donde pongan en el suelo. Además, mantén seca la zona de paso con una cama absorbente en buen estado, porque las patas con barro manchan nido y huevos. Una cáscara débil también se ensucia y se rompe más fácil; si ves cáscaras finas, revisa la [guía de cáscaras blandas](blog/cascara-huevos-blandos-rotos.html).
+Los huevos puestos fuera del nido, en el suelo o en rincones, casi siempre salen sucios: anima el uso del nido con buena cama y penumbra, y bloquea los rincones donde pongan en el suelo. Además, mantén seca la zona de paso con una cama absorbente en buen estado, porque las patas con barro manchan nido y huevos. Una cáscara débil también se ensucia y se rompe más fácil; si ves cáscaras finas, revisa la [guía de cáscaras blandas](/blog/cascara-huevos-blandos-rotos.html).
 
-## Cómo limpiarlos sin estropearlos
+## Qué huevos separar y descartar
 
-Primero separa: los huevos muy sucios o con cáscara rota no se guardan con los limpios; úsalos pronto y bien cocinados, o descártalos si la cáscara está rota. Los huevos con manchas leves se limpian en seco con un paño o estropajo suave, frotando con cuidado. La limpieza en seco es preferible porque respeta la cutícula, la capa natural que protege el huevo.
+**Descarta los huevos sucios, agrietados o rotos.** No los reserves para cocinar ni los laves para venderlos. La [guía de seguridad alimentaria de AESAN](https://www.aesan.gob.es/AECOSAN/docs/documentos/publicaciones/seguridad_alimentaria/seguridad_edu_secundaria.pdf#page=32) recomienda rechazar los huevos rotos y sucios. Mantén los descartes separados de los aptos y lávate las manos tras manipularlos.
 
-Solo lava con agua los que no queden aceptables en seco: usa agua más templada que el huevo, sécalos enseguida y refrigéralos después, porque al lavarlos pierden parte de su protección. Nunca uses agua fría ni los dejes en remojo, y evita detergentes fuertes o estropajos duros que dañen la cáscara. Los huevos destinados a incubar no se lavan: si están sucios, mejor no incubarlos, como explica la [guía de huevos fértiles](blog/huevos-fertiles-guardar-antes-incubar.html).
+Esta recomendación se refiere a huevos para consumo. Si estás seleccionando huevos para incubar, consulta la [guía de huevos fértiles](/blog/huevos-fertiles-guardar-antes-incubar.html). Si vas a vender huevos, no uses prácticas domésticas en lugar de las condiciones de higiene y trazabilidad que exija tu autoridad local.
 
-## Rutina que funciona
+## Rutina de recogida
 
-Recoge a diario, limpia los nidos cada semana, guarda los huevos en un lugar fresco con la punta hacia abajo y lleva un control simple de cuántos recoges. Si quieres vender el excedente, los huevos limpios y bien presentados valen más; en la [tienda](tienda.html) tienes accesorios útiles como hueveras y material de recogida. Con nidos secos, recogida puntual y limpieza en seco, los huevos sucios pasan de ser la norma a ser la excepción.
+Retira la cama sucia de los nidos, recoge con frecuencia y anota cuántos huevos limpios e intactos aprovechas y cuántos descartas. Conserva los aptos según las recomendaciones locales, protegidos de golpes, sol y calor. Usa hueveras o material de recogida limpios. En la [tienda](/tienda/) hay accesorios de recogida y materiales para mantener secos los nidos.
 
 ## Material que te hace falta para reducir la suciedad de los huevos
 
