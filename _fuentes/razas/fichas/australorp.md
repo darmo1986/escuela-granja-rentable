@@ -1,7 +1,7 @@
 ---
 titulo: "Australorp"
 titulo_seo: "Australorp: ficha de raza | Granja Rentable"
-descripcion: "Gallina negra con brillo verde, criada en Australia para poner. Tiene el récord de puesta: 364 huevos en 365 días."
+descripcion: "Gallina australiana de doble propósito, conocida por su plumaje negro de reflejos verdes. La puesta varía según la línea y el manejo."
 categoria: razas
 fecha: 2026-11-09
 borrador: false
@@ -10,7 +10,7 @@ slug: "australorp"
 
 # Australorp
 
-Gallina negra con brillo verde, criada en Australia para poner. Tiene el récord de puesta: 364 huevos en 365 días.
+Gallina australiana de doble propósito, conocida por su plumaje negro de reflejos verdes. La puesta varía según la línea y el manejo.
 
 ## Origen
 
@@ -29,8 +29,8 @@ Son los pesos del estándar APA. [1][2]
 
 ## Puesta anual
 
-Más de 250 huevos al año en patio. [1]
-El récord mundial es de una gallina que puso 364 huevos en 365 días, en un control oficial en Australia. [1][2] Es una marca de concurso, no lo que se espera en casa.
+The Livestock Conservancy cita más de 250 huevos al año en patio como referencia, no como garantía. [1]
+En una prueba oficial australiana, una sola gallina puso 364 huevos en 365 días. [1][2] Fue un resultado histórico individual, no la producción habitual de la raza.
 
 ## Color del huevo
 
@@ -50,7 +50,7 @@ Para quien quiere mucha puesta con una gallina tranquila. Va bien con niños. [1
 
 ## Consejo práctico
 
-Déjala buscar comida aunque viva en un corral: si solo está encerrada, tiende a engordar. [1] En verano, pon sombra en el corral. [1]
+Déjala buscar comida aunque viva en un corral: si solo está encerrada, tiende a engordar. [1] En verano, pon sombra en el corral. [1] Si la eliges por la puesta, pide al criador el registro de su lote: cuántos huevos recogió, de cuántas gallinas y durante cuántos días.
 
 ## Cómo es la Australorp
 
@@ -86,7 +86,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Australorp chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/australorp-chicken/ : historia y cruces, reconocimiento en 1929, aptitud, peso 8,5/6,5 lb, puesta de más de 250 al año, récord de 364 en 365 días, huevo crema a marrón claro, temperamento, sombra en verano, engorde si vive encerrada.
+1. The Livestock Conservancy, «Australorp chicken». https://livestockconservancy.org/australorp-chicken/ : historia y cruces, reconocimiento en 1929, aptitud, peso 8,5/6,5 lb, puesta de más de 250 al año, récord de 364 en 365 días, huevo crema a marrón claro, temperamento, sombra en verano, engorde si vive encerrada.
 2. Oklahoma State University, «Australorp Chickens». https://breeds.okstate.edu/poultry/chickens/australorp-chickens : origen en la Orpington negra, pesos estándar (8,5/6,5 lb), récord de 364 huevos en 365 días en control oficial, huevo marrón.
 3. The Poultry Club of Great Britain, «Australorp». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/australorp/ : origen del nombre e importación al Reino Unido hacia 1921.
 4. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 6,5–8,5 lb, resistente al frío, tranquila y dócil.
