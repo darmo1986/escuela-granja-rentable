@@ -34,7 +34,7 @@ Una guía de extensión sobre [materiales de cama para aves de traspatio](https:
 
 ### Ver en Amazon
 
-[Consultar la ficha exacta en Amazon — formato de 4 ft³](https://www.amazon.com/dp/B00AQ4D3EU?tag=granjarentabl-20)
+[Consultar la ficha exacta en Amazon — formato de 4 ft³](/tienda/p/viruta-de-pino-manna-pro-fresh-flakes-para-cama-de-gallinero-4-pies/)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN del formato de 4 ft³ verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar el formato y el volumen en la ficha antes de comprar.*
 
