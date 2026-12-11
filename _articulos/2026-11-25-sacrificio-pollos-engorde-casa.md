@@ -77,7 +77,7 @@ Aprovecha ese hueco para anotar peso final, consumo total de pienso, mortalidad 
 Este equipo sirve para tareas de higiene y procesado cuando estén autorizadas; prioriza el matadero autorizado.
 
 - [Desplumadora Kitchener con tambor de 20 pulgadas y 92 dedos](../tienda/p/desplumadora-kitchener-con-tambor-de-20-pulgadas-y-92-dedos/) — para el desplumado posterior al sacrificio en instalaciones autorizadas.
-- [Guantes de piel Wells Lamont (2 pares)](../tienda/p/guantes-de-piel-wells-lamont-2-pares/) — para tareas de manejo general, no para el contacto directo con alimentos.
+- [Guantes de serraje Wells Lamont HydraHyde 1019XL](../tienda/p/guantes-de-piel-wells-lamont-2-pares/) — para tareas de manejo general, no para el contacto directo con alimentos.
 - [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para la desinfección de superficies compatibles según la etiqueta y el protocolo sanitario.
 - [Respirador desechable 3M 8210 N95, paquete de 20](../tienda/p/respirador-desechable-3m-8210-n95-paquete-de-20/) — para reducir la inhalación de partículas durante tareas de limpieza autorizadas, con ajuste correcto.
 
