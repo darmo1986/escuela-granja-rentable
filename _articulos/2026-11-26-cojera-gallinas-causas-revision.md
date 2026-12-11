@@ -24,15 +24,15 @@ Si hay una herida pequeña y limpia, desinféctala, mantenla seca y vigila unos 
 
 ## Perchas, suelo y cama: las causas más comunes
 
-Muchas cojeras nacen en el gallinero, no en el ave. Las perchas demasiado altas, estrechas o con bordes afilados provocan malos aterrizajes; lo ideal son perchas anchas de canto redondeado, a una altura que permita bajar sin golpearse. Los criterios de espacio y altura están en la guía de [espacio por ave](guia-espacio.html).
+Muchas cojeras nacen en el gallinero, no en el ave. Las perchas demasiado altas, estrechas o con bordes afilados provocan malos aterrizajes; lo ideal son perchas anchas de canto redondeado, a una altura que permita bajar sin golpearse. Los criterios de espacio y altura están en la guía de [espacio por ave](/guia-espacio.html).
 
-El suelo también cuenta: el barro permanente reblandece la piel de las patas, y la cama húmeda o con restos afilados (tornillos, alambres, astillas) produce cortes que luego se infectan. Mantén la cama seca y repasa el corral después de cualquier obra o arreglo, como se recomienda en la guía de [cómo empezar](guia-empezar.html).
+El suelo también cuenta: el barro permanente reblandece la piel de las patas, y la cama húmeda o con restos afilados (tornillos, alambres, astillas) produce cortes que luego se infectan. Mantén la cama seca y repasa el corral después de cualquier obra o arreglo, como se recomienda en la guía de [cómo empezar](/guia-empezar.html).
 
 ## Separa, observa y decide
 
 Separa a la que cojea si las demás la pican, si no llega al comedero o si sospechas algo contagioso (varias aves cojeando a la vez, decaimiento general o problemas respiratorios añadidos). En un apartado tranquilo come mejor y evitas que la pisen.
 
-Marca una fecha límite: si en 2 o 3 días no mejora, si empeora o si aparecen más aves afectadas, consulta al veterinario con fotos o vídeo de cómo camina. La lista de [enfermedades comunes](enfermedades.html) ayuda a distinguir una cojera aislada de un problema de grupo, y ante cualquier duda con aves nuevas, repasa la [cuarentena](cuarentena-gallinas-nuevas.html) antes de mezclarlas con el resto.
+Marca una fecha límite: si en 2 o 3 días no mejora, si empeora o si aparecen más aves afectadas, consulta al veterinario con fotos o vídeo de cómo camina. La lista de [enfermedades comunes](/enfermedades.html) ayuda a distinguir una cojera aislada de un problema de grupo, y ante cualquier duda con aves nuevas, repasa la [cuarentena](cuarentena-gallinas-nuevas.html) antes de mezclarlas con el resto.
 
 ## Material que te hace falta para preparar la observación de una gallina con cojera
 
