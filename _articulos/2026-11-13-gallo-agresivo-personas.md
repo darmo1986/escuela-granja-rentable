@@ -59,7 +59,7 @@ Si no puedes garantizar cuidados seguros, prepara una alternativa responsable y 
 
 Prioriza barreras y accesos separados; el equipo personal no sustituye esas medidas.
 
-- [Guantes de piel Wells Lamont (2 pares)](../tienda/p/guantes-de-piel-wells-lamont-2-pares/) — para proteger las manos en tareas habituales, no para enfrentarse al gallo.
+- [Guantes de serraje Wells Lamont HydraHyde 1019XL](../tienda/p/guantes-de-piel-wells-lamont-2-pares/) — para proteger las manos en tareas habituales, no para enfrentarse al gallo.
 - [Jaula plegable Midwest iCrate de 48", una puerta](../tienda/p/jaula-plegable-midwest-icrate-de-48-una-puerta/) — estructura para separación puntual si está adaptada al ave; no es alojamiento permanente.
 - [Corral walk-in CAMMOO 9,8x6,6x6,6 ft con cubierta](../tienda/p/corral-walk-in-cammoo-9-8x6-6x6-6-ft-con-cubierta/) — para organizar un recinto independiente con cierres seguros.
 
