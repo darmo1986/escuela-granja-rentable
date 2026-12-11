@@ -147,6 +147,8 @@ def clave_nav(rel):
         return "tienda"
     if carpeta == "lecciones" or base in ("curso.html", "examen-final.html", "leccion.html"):
         return "curso"
+    if rel == "premium.html":
+        return "premium"
     if base == "calculadora.html":
         return "calculadora"
     if base == "calculadoras.html":
@@ -835,6 +837,8 @@ def poner_version(html):
             version = "20261203-comparar-razas"
         if 'data-publicidad-discreta' in html and nombre in {"js/app.js", "js/config.js"}:
             version = VERSION_PUBLICIDAD
+        if nombre == "js/app.js" and 'id="leccion-dyn"' in html:
+            version = "20261211-ultimo-video"
         if nombre == "js/hero.js":
             version = VERSION_PORTADA
         if nombre == "css/inicio.css":
