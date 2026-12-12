@@ -479,6 +479,11 @@ async function renderDynamicLesson(){
   if(withExam){
     html+='<section class="quiz lockable" data-exam="'+esc(root+'data/examenes/'+L.examen)+'" data-pass="10" data-key="'+esc(L.id)+'"><h2>Test de la lección</h2><p>Apruebas con 10 aciertos.</p><div class="qwrap">Cargando test…</div></section>';
   }
+  const lastAvailable=lessons.flatMap((lesson,i)=>
+    lesson.estado==='disponible'&&ID_RE.test(lesson.id||'')&&lessonMedia(lesson.enlace)?[i]:[]).pop();
+  if(idx===lastAvailable){
+    html+='<aside class="gr-cierre" aria-label="Después de la última lección"><p>Si quieres ayuda para aplicar lo aprendido a tu granja, consulta el <a href="'+esc(root+'premium.html')+'">asesoramiento Premium</a>.</p></aside>';
+  }
   host.innerHTML=html;
   const t=document.querySelector('title');
   if(t)t.textContent=(L.codigo?L.codigo+': ':'')+(L.titulo||'Lección')+' | Curso Granja Rentable';
