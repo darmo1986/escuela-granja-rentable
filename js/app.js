@@ -328,7 +328,8 @@ function bindQuizzes(scope){
       function render(){
         const qs=shuf(ex.preguntas.map(x=>({...x,ops:shuf(x.opciones.map((t,i)=>({t,ok:i===x.correcta})))})));
         const prev=prog()[key];
-        w.innerHTML=(prev?'<p>Tu mejor nota: <strong>'+prev.mejor+'/'+qs.length+'</strong>'+(prev.aprobado?' ✔ aprobado':'')+'</p>':'')+
+        const versionNote=typeof ex.nota_version==='string'&&ex.nota_version.trim();
+        w.innerHTML=(versionNote?'<p class="quiz-version-note">'+esc(versionNote)+'</p>':'')+(prev?'<p>Tu mejor nota: <strong>'+prev.mejor+'/'+qs.length+'</strong>'+(prev.aprobado?' ✔ aprobado':'')+'</p>':'')+
           qs.map((x,n)=>'<div class="q"><p>'+(n+1)+'. '+esc(x.pregunta)+'</p>'+x.ops.map((o,k)=>'<label><input type="radio" name="'+key+n+'" value="'+k+'">'+esc(o.t)+'</label>').join('')+'<div class="exp" hidden>'+esc(x.explicacion||'')+'</div></div>').join('')+
           '<div class="res"></div><button class="btn corr">Corregir</button>';
         w.querySelector('.corr').onclick=()=>{

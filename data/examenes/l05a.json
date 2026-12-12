@@ -3,6 +3,7 @@
   "codigo": "L05A",
   "titulo": "Gallinas ponedoras (1): de la pollita a la puesta",
   "aprobado_minimo": 10,
+  "nota_version": "El vídeo menciona 20 preguntas. El examen de la web tiene 15 y se aprueba con 10 aciertos.",
   "preguntas": [
     {
       "id": 1,

@@ -3,6 +3,7 @@
   "codigo": "L05B",
   "titulo": "Gallinas ponedoras (2): producción, huevo, cama, limpieza y plagas",
   "aprobado_minimo": 10,
+  "nota_version": "El vídeo menciona 20 preguntas. El examen de la web tiene 15 y se aprueba con 10 aciertos. La tercera parte aún no está disponible.",
   "preguntas": [
     {
       "id": 1,
@@ -54,7 +55,7 @@
     },
     {
       "id": 5,
-      "pregunta": "¿Qué diferencia existe entre la conchilla como fuente de calcio y el grit insoluble?",
+      "pregunta": "Como repaso de L05A: ¿qué diferencia existe entre la conchilla como fuente de calcio y el grit insoluble?",
       "opciones": [
         "Ambos aportan el mismo calcio nutricional",
         "La conchilla aporta calcio; el grit insoluble ayuda a triturar alimentos en la molleja",
