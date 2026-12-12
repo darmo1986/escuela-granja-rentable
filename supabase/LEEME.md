@@ -53,7 +53,7 @@ Cuando se encienda el reto:
 - `responder` y `cerrar_abiertas` guardan IP y aparato en cada intento.
 - El admin se marca a mano: `update public.perfiles set es_admin = true where id = 'UUID';`
 
-Si se escribe una pregunta sobre el calcio de la puesta, la explicación tiene que ser esta, sin cifra que parezca una dosis: «El pienso de postura ya lleva calcio. Además, deja concha o grit a libre disposición: la gallina toma lo que le falta.»
+Si se escribe una pregunta sobre el calcio de la puesta, conserva esta distinción sin indicar cantidades: el pienso completo de puesta ya aporta calcio y conviene revisar su etiqueta antes de suplementar. La conchilla de ostra apta para aves es una fuente de calcio; el grit insoluble ayuda a triturar el alimento en la molleja y no sustituye al calcio.
 
 ## Plan gratis
 
