@@ -42,10 +42,18 @@
   function render(){
     rows.forEach((row,d)=>record.days[d].forEach((v,i)=>{row.cells[i+1].textContent=v;}));
     const fmt = n=>n.toLocaleString('es',{maximumFractionDigits:3});
-    const total = i=>record.days.reduce((sum,row)=>sum+Number(row[i]||0),0);
+    const metric = (i, factor=1, unit='') => {
+      const values = record.days.map(row=>row[i]).filter(value=>value!=='');
+      return values.length ? fmt(values.reduce((sum,value)=>sum+Number(value),0)/factor)+unit+' ('+values.length+'/7 días)' : 'Sin registrar';
+    };
     const sunday=new Date(monday+'T00:00:00Z');sunday.setUTCDate(sunday.getUTCDate()+6);
     get('periodo-semana').textContent=(record.lot?record.lot+' · ':'')+'Semana del '+monday+' al '+sunday.toISOString().slice(0,10);
-    get('resumen-semana').textContent='Registrado hasta ahora: '+fmt(total(1))+' huevos aprovechables · '+fmt(total(2))+' rotos o no aptos · '+fmt(total(3))+' kg de pienso añadido · '+fmt(total(1)/12)+' docenas aprovechables. Días con anotaciones: '+record.days.filter(row=>row.some(v=>v!=='')).length+' de 7. Agua revisada: '+record.days.filter(row=>row[5]==='Sí').length+' de 7 días.';
+    const water=record.days.filter(row=>row[5]==='Sí'||row[5]==='No');
+    get('resumen-semana').textContent=
+      'Huevos aprovechables: '+metric(1)+' · Rotos o no aptos: '+metric(2)+
+      ' · Pienso añadido: '+metric(3,1,' kg')+' · Docenas aprovechables: '+metric(1,12)+
+      '. Agua revisada: '+(water.length ? water.filter(row=>row[5]==='Sí').length+' sí ('+water.length+'/7 días anotados)' : 'Sin registrar')+
+      '. Días con alguna anotación: '+record.days.filter(row=>row.some(v=>v!=='')).length+'/7.';
   }
   function persist(){
     try {localStorage.setItem('gr-puesta-'+monday,JSON.stringify(record));get('estado-registro').textContent='Semana guardada en este navegador.';}
