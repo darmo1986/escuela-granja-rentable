@@ -22,6 +22,11 @@ function slice(html, start, end) {
 
 var CABECERA = slice(calc, '<a class="skip"', "</header>") + '\n<p id="ref-note" class="ref-note" hidden></p>\n';
 CABECERA = CABECERA.replace(/<a href="tienda\.html#salud">[\s\S]*?<\/a>\s*/g, "");
+CABECERA = CABECERA.replace('<a data-nav="calculadora" aria-current="page"', '<a data-nav="calculadora"');
+CABECERA = CABECERA.replace('<a data-nav="enfermedades"', '<a data-nav="enfermedades" aria-current="page"');
+var ICONO = calc.match(/<link rel="icon" href="favicon\.ico">/)?.[0] || "";
+var ESTILO = calc.match(/<link rel="stylesheet" href="css\/estilo\.css[^"]*">/)?.[0] || '<link rel="stylesheet" href="css/estilo.css">';
+var ARRANQUE = calc.match(/<script src="js\/boot\.js[^"]*"><\/script>/)?.[0] || '<script src="js/boot.js"></script>';
 var PIE = slice(calc, "<footer", "</footer>") + "\n" + slice(calc, '<a class="wa-float"', "</a>");
 
 function relativize(html, root) {
@@ -96,15 +101,15 @@ function figuras(art, root) {
 }
 
 function textoOficial() {
-  return "Avisa hoy a los servicios oficiales. En España, el MAPA o la oficina de sanidad animal de tu comunidad. En México, SENASICA. En Colombia, el ICA. En Perú, SENASA. No des remedios caseros, no muevas las aves a otra granja y no esperes a confirmarlo en casa. Ante un ave enferma, llama al veterinario.";
+  return "Avisa de inmediato al servicio oficial de sanidad animal. En España, contacta con el servicio veterinario oficial de tu comunidad autónoma. En México, SENASICA. En Colombia, el ICA. En Perú, SENASA. No des remedios caseros, no muevas las aves a otra granja y no esperes a confirmarlo en casa. Ante un ave enferma, llama al veterinario.";
 }
 
 function avisoGripe() {
-  return '<aside class="enf-oficial"><p><strong>Declaración obligatoria. Gripe aviar.</strong> La gripe aviar es una zoonosis: puede pasar a las personas. No toques aves muertas sin guantes y no te las lleves a casa. ' + textoOficial() + "</p></aside>\n";
+  return '<aside class="enf-oficial"><p><strong>Declaración obligatoria. Gripe aviar.</strong> La gripe aviar es una zoonosis: puede pasar a las personas. No toques aves enfermas o muertas ni las traslades sin instrucciones. ' + textoOficial() + "</p></aside>\n";
 }
 
 function avisoNewcastle() {
-  return '<aside class="enf-oficial"><p><strong>Declaración obligatoria. Newcastle.</strong> Puede causar conjuntivitis en las personas que la manipulan. No toques aves muertas sin guantes y no te las lleves a casa. ' + textoOficial() + "</p></aside>\n";
+  return '<aside class="enf-oficial"><p><strong>Declaración obligatoria. Newcastle.</strong> Puede causar conjuntivitis en las personas que la manipulan. No toques aves enfermas o muertas ni las traslades sin instrucciones. ' + textoOficial() + "</p></aside>\n";
 }
 
 function avisoOficial(art) {
@@ -136,8 +141,10 @@ function validar() {
       ["reconocer", "contagio", "prevenir", "veterinario"].forEach(function (k) {
         if (!art[k] || art[k].length < 2) throw new Error(art.id + " incompleto en " + k);
       });
-      if (!art.imagenes || !art.imagenes.length) throw new Error("faltan imágenes " + art.id);
     }
+    (art.fuentes || []).forEach(function (ref) {
+      if (!ref.nombre || !/^https:\/\//.test(ref.url)) throw new Error("fuente inválida " + art.id);
+    });
     (art.imagenes || []).forEach(function (img) {
       if (!img.alt) throw new Error("falta alt " + art.id);
       if (img.src || img.url) throw new Error("no se admiten imágenes enlazadas en " + art.id);
@@ -154,13 +161,19 @@ function validar() {
 }
 
 function head(opts) {
+  var tituloPestana = opts.tabTitle || opts.title;
   var root = opts.root;
   var canon = SITIO + opts.path;
-  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>' + esc(opts.title) + '</title>\n<meta name="description" content="' + esc(opts.description) + '">\n<link rel="canonical" href="' + esc(canon) + '">\n<meta name="robots" content="' + (opts.robots || "index,follow") + '">\n<meta property="og:url" content="' + esc(canon) + '">\n<meta property="og:type" content="' + (opts.article ? "article" : "website") + '">\n<meta property="og:title" content="' + esc(opts.title) + '">\n<meta property="og:description" content="' + esc(opts.description) + '">\n<meta property="og:image" content="' + SITIO + '/img/og-default.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:locale" content="es_419">\n<meta property="og:image:alt" content="Gallinas en un gallinero de Granja Rentable">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="' + esc(opts.title) + '">\n<meta name="twitter:description" content="' + esc(opts.description) + '">\n<meta name="twitter:image" content="' + SITIO + '/img/og-default.jpg">\n<meta name="theme-color" content="#1F5E2E">\n<link rel="icon" href="' + root + 'img/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="' + root + 'img/favicon.png" sizes="64x64" type="image/png">\n<link rel="stylesheet" href="' + root + 'css/estilo.css">\n<script src="' + root + 'js/boot.js"></script>\n' + (opts.schema ? '<script type="application/ld+json">\n' + opts.schema + "\n</script>\n" : "") + "</head>\n";
+  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>' + esc(tituloPestana) + '</title>\n<meta name="description" content="' + esc(opts.description) + '">\n<link rel="canonical" href="' + esc(canon) + '">\n<meta name="robots" content="' + (opts.robots || "index,follow") + '">\n<meta property="og:url" content="' + esc(canon) + '">\n<meta property="og:type" content="' + (opts.article ? "article" : "website") + '">\n<meta property="og:title" content="' + esc(opts.title) + '">\n<meta property="og:description" content="' + esc(opts.description) + '">\n<meta property="og:image" content="' + SITIO + '/img/og-default.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:locale" content="es_419">\n<meta property="og:image:alt" content="Gallinas en un gallinero de Granja Rentable">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="' + esc(opts.title) + '">\n<meta name="twitter:description" content="' + esc(opts.description) + '">\n<meta name="twitter:image" content="' + SITIO + '/img/og-default.jpg">\n<meta name="theme-color" content="#1F5E2E">\n' + (ICONO ? relativize(ICONO, root) + "\n" : "") + '<link rel="icon" href="' + root + 'img/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="' + root + 'img/favicon.png" sizes="64x64" type="image/png">\n' + relativize(ESTILO, root) + '\n' + relativize(ARRANQUE, root) + '\n' + (opts.schema ? '<script type="application/ld+json">\n' + opts.schema + "\n</script>\n" : "") + "</head>\n";
 }
 
 function scripts(root, extra) {
-  return '<script src="' + root + 'js/config.js"></script>\n<script src="' + root + 'js/app.js"></script>\n<script src="' + root + 'js/catalogo.js"></script>\n<script src="' + root + 'js/site.js"></script>\n' + (extra || "");
+  function tag(nombre) {
+    var buscar = new RegExp('<script src="js/' + nombre + '\\.js[^"]*"><\\/script>');
+    var original = calc.match(buscar)?.[0] || '<script src="js/' + nombre + '.js"></script>';
+    return relativize(original, root);
+  }
+  return ["config", "app", "catalogo", "site"].map(tag).join("\n") + "\n" + (extra || "");
 }
 
 function anuncio(tipo) {
@@ -286,7 +299,8 @@ function ficha(art) {
     });
   }
   var cuerpo = "";
-  cuerpo += "<h1>" + esc(art.titulo) + "</h1>\n";
+  cuerpo += "<h1>" + esc(art.tituloPagina || art.titulo) + "</h1>\n";
+  if (art.notaEditorial) cuerpo += '<p class="post-meta">' + esc(art.notaEditorial) + "</p>\n";
   cuerpo += '<p class="enf-aviso">' + esc(data.aviso) + "</p>\n";
   if (art.declaracion) cuerpo += avisoOficial(art);
   cuerpo += "<p>" + esc(art.resumen) + "</p>\n";
@@ -295,7 +309,8 @@ function ficha(art) {
   cuerpo += anuncio("banner");
   cuerpo += '<article class="enf-lectura">\n';
   cuerpo += "<h2>Cómo reconocerla</h2>\n" + lista(art.reconocer) + figuras(art);
-  cuerpo += "<h2>Cómo se contagia</h2>\n" + lista(art.contagio);
+  var tituloContexto = (art.id === "digestivas" || art.id === "pollitos") ? "Causas y bioseguridad" : "Cómo se contagia";
+  cuerpo += "<h2>" + tituloContexto + "</h2>\n" + lista(art.contagio);
   cuerpo += "<h2>Cómo prevenirla</h2>\n" + lista(art.prevenir);
   if (art.declaracion) {
     cuerpo += "<h2>Sin remedios caseros</h2>\n" + avisoOficial(art);
@@ -304,6 +319,16 @@ function ficha(art) {
     cuerpo += '<h2>Soluciones naturales de apoyo</h2>\n<aside class="enf-natural"><p><strong>Apoyo, no una cura.</strong> Lo de abajo no sustituye al veterinario y no promete curar.</p></aside>\n' + lista(art.natural);
   }
   cuerpo += "<h2>Cuándo ir al veterinario</h2>\n" + lista(art.veterinario);
+  if ((art.fuentes || []).length) {
+    cuerpo += '<h2>Fuentes de consulta</h2>\n<ul>\n' + art.fuentes.map(function (ref) {
+      return '<li><a href="' + esc(ref.url) + '">' + esc(ref.nombre) + '</a></li>';
+    }).join("\n") + '</ul>\n';
+  }
+  if ((art.apartadoPiojos || []).length) {
+    cuerpo += '<h2 id="piojos">Piojos</h2>\n' + art.apartadoPiojos.map(function (p) {
+      return '<p>' + (p.titulo ? '<strong>' + esc(p.titulo) + '</strong> ' : '') + esc(p.texto) + '</p>\n';
+    }).join('');
+  }
   if (rel) cuerpo += "<h2>Fichas relacionadas</h2>\n<ul>\n" + rel + "</ul>\n";
   cuerpo += vecinos(art);
   cuerpo += '<aside class="enf-cta panel">\n<h2>Seguir aprendiendo</h2>\n<p>El curso gratis recorre el manejo del gallinero. El canal de YouTube es @GranjaRentable. Ninguno de los dos sustituye al veterinario.</p>\n<p class="enf-cta-acciones"><a class="btn gold" href="' + root + 'curso.html">Ir al curso</a> <a class="btn sec" href="https://www.youtube.com/@GranjaRentable">Ver el canal</a></p>\n</aside>\n';
@@ -319,6 +344,7 @@ function ficha(art) {
     root: root,
     path: "/enfermedades/" + art.id + ".html",
     title: art.metaTitulo,
+    tabTitle: art.tituloPestana,
     description: art.metaDescripcion,
     article: true,
     schema: schemaArticulo(art),
@@ -372,9 +398,9 @@ function indice() {
     isPartOf: { "@type": "WebSite", name: "Granja Rentable", url: SITIO + "/" }
   }, null, 2);
   var cuerpo = "";
-  cuerpo += '<section class="panel enf-buscador" aria-labelledby="enf-que">\n<h2 id="enf-que">¿Qué le pasa a mi gallina?</h2>\n<p>Elige un signo o escribe una palabra. Salen las fichas que más se acercan. No es un diagnóstico.</p>\n<div class="enf-filtros" id="enf-sintomas">\n' + sintomas + '\n</div>\n<p id="enf-oficial" class="enf-oficial" hidden>Si ves muertes repentinas o muchas aves enfermas a la vez, avisa hoy a sanidad animal. No es un caso para remedios de casa. Las fichas de gripe aviar y Newcastle lo explican.</p>\n<label class="enf-label" for="enf-buscar">Buscar</label>\n<input id="enf-buscar" class="enf-buscar" type="search" placeholder="Cara hinchada, ácaro, pollito…" autocomplete="off">\n<div class="enf-filtros" id="enf-etiquetas">\n' + etiquetas + '\n</div>\n<p><button type="button" class="btn sec" id="enf-limpiar">Limpiar búsqueda</button> <span id="enf-cuenta" class="fine"></span></p>\n</section>\n';
+  cuerpo += '<section class="panel enf-buscador" aria-labelledby="enf-que">\n<h2 id="enf-que">¿Qué le pasa a mi gallina?</h2>\n<p>Elige un signo o escribe una palabra. Salen las fichas que más se acercan. No es un diagnóstico.</p>\n<div class="enf-filtros" id="enf-sintomas">\n' + sintomas + '\n</div>\n<p id="enf-oficial" class="enf-oficial" hidden>Si ves muertes repentinas o muchas aves enfermas a la vez, avisa de inmediato a sanidad animal. No es un caso para remedios de casa. Las fichas de gripe aviar y Newcastle lo explican.</p>\n<label class="enf-label" for="enf-buscar">Buscar</label>\n<input id="enf-buscar" class="enf-buscar" type="search" placeholder="Cara hinchada, ácaro, pollito…" autocomplete="off">\n<div class="enf-filtros" id="enf-etiquetas">\n' + etiquetas + '\n</div>\n<p><button type="button" class="btn sec" id="enf-limpiar">Limpiar búsqueda</button> <span id="enf-cuenta" class="fine"></span></p>\n</section>\n';
   cuerpo += '<div id="enf-resultados" class="enf-grid" hidden>\n' + resultados + "</div>\n";
-  cuerpo += "<h2>Las ocho categorías</h2>\n<p class=\"fine\">Tres fichas están publicadas: coriza infecciosa, coccidiosis y ácaro rojo. Las categorías sin ficha no enlazan a una página vacía.</p>\n";
+  cuerpo += "<h2>Las ocho categorías</h2>\n<p class=\"fine\">Hay " + publicados().length + " fichas orientativas. Elige un signo o una categoría para encontrar la que necesitas.</p>\n";
   cuerpo += '<div class="enf-cats">\n' + cats + "\n</div>\n";
   var main = migas([
     { href: "index.html", texto: "Inicio" },
@@ -433,17 +459,32 @@ function paginaCategoria(cat) {
 function sitemap() {
   var file = path.join(ROOT, "sitemap.xml");
   var xml = fs.readFileSync(file, "utf8");
-  xml = xml.replace(/\s*<url>\s*<loc>https:\/\/granjarentable\.com\/enfermedades(?:\/[^<]*)?\.html<\/loc>[\s\S]*?<\/url>/g, "");
-  xml = xml.replace(/\s*<url>\s*<loc>https:\/\/granjarentable\.com\/(?:preguntas|cuenta)\.html<\/loc>[\s\S]*?<\/url>/g, "");
-  var urls = ['<url><loc>https://granjarentable.com/enfermedades.html</loc></url>']
-    .concat(publicados().map(function (a) {
-      return "<url><loc>https://granjarentable.com/enfermedades/" + a.id + ".html</loc></url>";
-    })).join("\n");
-  xml = xml.replace("</urlset>", urls + "\n</urlset>");
+  data.articulos.filter(function (a) { return a.estado !== "completo"; }).forEach(function (a) {
+    var loc = SITIO + "/enfermedades/" + a.id + ".html";
+    xml = xml.replace(/\s*<url>\s*<loc>([^<]*)<\/loc>[\s\S]*?<\/url>/g, function (bloque, actual) {
+      return actual === loc ? "" : bloque;
+    });
+  });
+  var destinos = [SITIO + "/enfermedades.html"].concat(publicados().map(function (a) {
+    return SITIO + "/enfermedades/" + a.id + ".html";
+  }));
+  var nuevas = destinos.filter(function (loc) { return xml.indexOf("<loc>" + loc + "</loc>") === -1; });
+  if (nuevas.length) {
+    xml = xml.replace("</urlset>", nuevas.map(function (loc) { return "<url><loc>" + loc + "</loc></url>"; }).join("\n") + "\n</urlset>");
+  }
   fs.writeFileSync(file, xml);
 }
 
 validar();
+// Un HTML con contenido real no debe volver a un stub fuera de una retirada deliberada.
+data.articulos.forEach(function (art) {
+  if (art.estado === "completo") return;
+  var destino = path.join(DIR, art.id + ".html");
+  var previo = fs.existsSync(destino) ? fs.readFileSync(destino, "utf8") : "";
+  if (/<article class="enf-lectura"|<h2[^>]*>\s*(?:Qué (?:es|son)|Síntomas: cómo detectarla|Cómo reconocerla)/i.test(previo)) {
+    throw new Error("Se ha protegido el contenido de " + art.id + ": completa su ficha de origen antes de regenerar");
+  }
+});
 fs.mkdirSync(path.join(DIR, "categoria"), { recursive: true });
 fs.writeFileSync(path.join(ROOT, "enfermedades.html"), indice());
 data.categorias.forEach(function (cat) {
@@ -452,7 +493,7 @@ data.categorias.forEach(function (cat) {
 data.articulos.forEach(function (art) {
   fs.writeFileSync(path.join(DIR, art.id + ".html"), ficha(art));
 });
-fs.writeFileSync(path.join(DIR, "index.html"), '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>Enfermedades de gallinas y pollos | Granja Rentable</title>\n<link rel="canonical" href="https://granjarentable.com/enfermedades.html">\n<meta name="robots" content="noindex">\n<meta http-equiv="refresh" content="0; url=../enfermedades.html">\n<script>location.replace("../enfermedades.html"+location.search+location.hash);</script>\n</head>\n<body>\n<p><a href="../enfermedades.html">Enfermedades de gallinas y pollos</a></p>\n</body>\n</html>\n');
+if (!fs.existsSync(path.join(DIR, "index.html"))) fs.writeFileSync(path.join(DIR, "index.html"), '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>Enfermedades de gallinas y pollos | Granja Rentable</title>\n<link rel="canonical" href="https://granjarentable.com/enfermedades.html">\n<meta name="robots" content="noindex">\n<meta http-equiv="refresh" content="0; url=../enfermedades.html">\n<script>location.replace("../enfermedades.html"+location.search+location.hash);</script>\n</head>\n<body>\n<p><a href="../enfermedades.html">Enfermedades de gallinas y pollos</a></p>\n</body>\n</html>\n');
 sitemap();
 console.log("fichas", data.articulos.length);
 data.articulos.forEach(function (a) {
