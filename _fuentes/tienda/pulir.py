@@ -402,8 +402,7 @@ OVERRIDES = {
     "B0CPF53QV3": {
         "titulo": "Malla de alambre con abertura de 1/2 pulgada para gallinero",
         "explicacion": [
-            "Rollo de malla hardware cloth con aberturas de 1/2 pulgada.",
-            "Si necesitas un rollo de 36 pulgadas de alto por 100 pies de largo, comprueba ambas medidas en la opción seleccionada en Amazon.",
+            "Rollo de malla galvanizada HUNKA de 36 pulgadas de alto por 50 pies de largo, con aberturas cuadradas de 1/2 pulgada y alambre de calibre 19.",
         ],
         "recomendacion": [
             "La recomendamos para cerrar laterales, zócalos y faldones del corral.",
