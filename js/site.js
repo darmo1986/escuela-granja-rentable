@@ -606,6 +606,22 @@
     gmail: "No se guardó: la prueba de Google Play solo acepta un correo @gmail.com."
   };
 
+  function entregarHojas(msg, registroConfirmado) {
+    if (!msg) return;
+    msg.textContent = registroConfirmado
+      ? "Listo. Aquí tienes tus 5 hojas de registro: "
+      : "No pudimos confirmar el registro de tu correo, pero ya puedes ";
+    var enlace = document.createElement("a");
+    enlace.href = "hojas/1-granja-rentable-5-hojas-de-registro.pdf";
+    enlace.textContent = registroConfirmado ? "descargar el PDF" : "descargar las 5 hojas en PDF";
+    enlace.setAttribute("download", "");
+    msg.appendChild(enlace);
+    msg.appendChild(document.createTextNode(registroConfirmado ? ". Imprímelas y empieza hoy." : "."));
+    if (registroConfirmado) {
+      setTimeout(function () { try { enlace.click(); } catch (errDescarga) {} }, 400);
+    }
+  }
+
   document.querySelectorAll("form[data-gr-form]").forEach(function (form) {
     var metodo = form.querySelector("[name=metodo_pago]");
     var paypal = form.querySelector("[data-paypal]");
@@ -661,7 +677,8 @@
         if (interesLead) interesLead.value = "checklist " + fecha.value;
       }
       if (!endpoint) {
-        say("Ahora mismo el formulario no puede enviar los datos. No salió nada de este navegador. Si te urge, escríbenos por WhatsApp.");
+        if (tipo === "hojas") entregarHojas(msg, false);
+        else say("Ahora mismo el formulario no puede enviar los datos. No salió nada de este navegador. Si te urge, escríbenos por WhatsApp.");
         return;
       }
       var data = {};
@@ -686,23 +703,15 @@
           if (fechaEl) iso = fechaEl.value;
           entregarLista(msg, iso);
         } else if (tipo === "hojas") {
-          if (msg) {
-            msg.textContent = "Listo. Aquí tienes tus 5 hojas de registro: ";
-            var enlaceHojas = document.createElement("a");
-            enlaceHojas.href = "hojas/1-granja-rentable-5-hojas-de-registro.pdf";
-            enlaceHojas.textContent = "descargar el PDF";
-            enlaceHojas.setAttribute("download", "");
-            msg.appendChild(enlaceHojas);
-            msg.appendChild(document.createTextNode(". Imprímelas y empieza hoy."));
-            setTimeout(function () { try { enlaceHojas.click(); } catch (errDescarga) {} }, 400);
-          }
+          entregarHojas(msg, true);
         } else {
           say("Listo. Guardamos tu registro. Te escribimos a ese correo cuando haya novedad.");
         }
         form.reset();
         if (metodo && paypal) paypal.hidden = metodo.value !== "paypal";
       }).catch(function (err) {
-        say(FORM_ERR[err && err.code] || "No se pudo enviar. Revisa tu conexión o escríbenos por WhatsApp.");
+        if (tipo === "hojas") entregarHojas(msg, false);
+        else say(FORM_ERR[err && err.code] || "No se pudo enviar. Revisa tu conexión o escríbenos por WhatsApp.");
         form.dataset.sending = "";
         if (btn) btn.disabled = false;
       });
