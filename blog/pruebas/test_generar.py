@@ -416,9 +416,9 @@ class Generador(unittest.TestCase):
         self.assertIn('class="nav-wa"', html)
         self.assertIn('class="wa-float"', html)
         self.assertGreaterEqual(html.count("wa.me/34656267726"), 3)
-        self.assertIn(f"js/config.js?v={generar.VERSION_ACTIVOS}", html)
+        self.assertIn(f"js/config.js?v={generar.VERSION_DIVISAS}", html)
         self.assertIn(f"js/app.js?v={generar.VERSION_ACTIVOS}", html)
-        self.assertIn(f"js/site.js?v={generar.VERSION_ACTIVOS}", html)
+        self.assertIn(f"js/site.js?v={generar.VERSION_DIVISAS}", html)
         self.assertNotIn("js/app.js?v=1", html)
 
     def test_herramientas_marca_la_pagina_activa(self):
