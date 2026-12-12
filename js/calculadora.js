@@ -867,9 +867,9 @@
 
   function bloqueCalcio(flag, r) {
     if (flag === "si") {
-      return "<div class=\"calcio\"><p><strong>El pienso de postura ya lleva el calcio.</strong> Deja además concha o grit a libre disposición: cada gallina toma lo que le falta (suele ser poco).</p>" +
-        "<p>Por el día: calcio fino (carbonato en polvo o grano fino). Por la tarde-noche: calcio grueso (concha de ostra o grano grueso), que se queda más tiempo en la molleja mientras se forma la cáscara y se desperdicia menos.</p>" +
-        "<p class=\"hint\">Orientativo. Esos 3–5 g que a veces se citan son la necesidad total del día, no un suplemento encima del pienso. Si compras concha aparte, súmala en otros costes.</p></div>";
+      return "<div class=\"calcio\"><p><strong>El pienso completo de puesta ya aporta calcio.</strong> Revisa su etiqueta y el consumo antes de añadir suplementos. Si hace falta calcio aparte, ofrece conchilla de ostra apta para aves en un recipiente separado.</p>" +
+        "<p>El grit insoluble ayuda a triturar el alimento en la molleja y no sustituye al calcio. <a href=\"blog/calcio-grit-gallinas-diferencias.html\">Cómo distinguirlos</a>.</p>" +
+        "<p class=\"hint\">Si compras conchilla aparte, súmala en «Otros costes».</p></div>";
     }
     if (flag === "muda") {
       return "<div class=\"calcio calcio-no\"><p><strong>Calcio:</strong> en muda la puesta se para o baja mucho. No añadas calcio como si estuvieran en puesta. Si alguna sigue poniendo, deja un poco a libre disposición. Orientativo.</p></div>";
