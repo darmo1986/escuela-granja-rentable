@@ -295,7 +295,7 @@ function paintProgress(){
   const tot=lis.length;
   const bar=document.getElementById('pbar'),txt=document.getElementById('ptxt');
   if(bar)bar.style.width=(100*n/tot)+'%';
-  if(txt)txt.textContent='Progreso: '+n+' de '+tot+' tests de lección aprobados'+(passed('final')?' · Examen final aprobado 🎓':'');
+  if(txt)txt.textContent='Progreso: '+n+' de '+tot+' tests de lección aprobados'+(passed('final')?(n<tot?' · Tu aprobado del examen final sigue guardado. Para volver a abrirlo, aprueba los tests pendientes.':' · Examen final aprobado 🎓'):'');
   const fb=document.getElementById('finalbtn');
   if(fb){if(!fb.dataset.label){fb.dataset.label=fb.textContent;fb.dataset.href=fb.getAttribute('href')||'examen-final.html';}fb.classList.toggle('dis',n<tot);if(n<tot){fb.textContent='🔒 Examen final (aprueba los tests de las lecciones)';fb.removeAttribute('href');fb.setAttribute('aria-disabled','true');}else{fb.textContent=fb.dataset.label;fb.setAttribute('href',fb.dataset.href);fb.removeAttribute('aria-disabled');}}
   const b=document.getElementById('continuar');
@@ -311,6 +311,8 @@ function paintLocks(){
   const need=req.dataset.requires.split(' ').filter(Boolean);
   const locked=need.some(id=>!passed(id));
   const msg=req.querySelector('.lock-msg');if(msg)msg.hidden=!locked;
+  const priorFinalNote=req.querySelector('[data-final-aprobado]');
+  if(priorFinalNote)priorFinalNote.hidden=!(locked&&passed('final'));
   req.querySelectorAll('.lockable').forEach(e=>{e.hidden=locked;});
   if(locked)req.querySelectorAll('.lockable video, .lockable audio').forEach(e=>e.pause());
   req.querySelectorAll('.lockable iframe').forEach(e=>{if(locked&&e.getAttribute('src')){e.dataset.lockedSrc=e.getAttribute('src');e.removeAttribute('src');}else if(!locked&&e.dataset.lockedSrc){e.setAttribute('src',e.dataset.lockedSrc);delete e.dataset.lockedSrc;}});
@@ -326,7 +328,8 @@ function bindQuizzes(scope){
       function render(){
         const qs=shuf(ex.preguntas.map(x=>({...x,ops:shuf(x.opciones.map((t,i)=>({t,ok:i===x.correcta})))})));
         const prev=prog()[key];
-        w.innerHTML=(prev?'<p>Tu mejor nota: <strong>'+prev.mejor+'/'+qs.length+'</strong>'+(prev.aprobado?' ✔ aprobado':'')+'</p>':'')+
+        const versionNote=typeof ex.nota_version==='string'&&ex.nota_version.trim();
+        w.innerHTML=(versionNote?'<p class="quiz-version-note">'+esc(versionNote)+'</p>':'')+(prev?'<p>Tu mejor nota: <strong>'+prev.mejor+'/'+qs.length+'</strong>'+(prev.aprobado?' ✔ aprobado':'')+'</p>':'')+
           qs.map((x,n)=>'<div class="q"><p>'+(n+1)+'. '+esc(x.pregunta)+'</p>'+x.ops.map((o,k)=>'<label><input type="radio" name="'+key+n+'" value="'+k+'">'+esc(o.t)+'</label>').join('')+'<div class="exp" hidden>'+esc(x.explicacion||'')+'</div></div>').join('')+
           '<div class="res"></div><button class="btn corr">Corregir</button>';
         w.querySelector('.corr').onclick=()=>{
