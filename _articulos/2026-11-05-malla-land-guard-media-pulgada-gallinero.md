@@ -34,7 +34,7 @@ El fabricante comparable Fencer Wire recomienda guantes al cortar y manipular bo
 
 ### Ver en Amazon
 
-[Consultar la ficha exacta en Amazon — variante Land Guard de 16" × 25 ft, 1/2"](https://www.amazon.com/dp/B0CP83KPD2?tag=granjarentabl-20)
+[Consultar la ficha exacta en Amazon — variante Land Guard de 16" × 25 ft, 1/2"](/tienda/p/malla-galvanizada-land-guard-1-2-para-gallinero-19-gauge/)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. Ojo: el enlace lleva a la variante de 16" × 25 ft, 1/2" (ASIN verificado el 4 de noviembre de 2026), no al rollo de 48" × 100 ft del catálogo, que sigue sin confirmar. Amazon bloqueó la re-verificación el 5 de noviembre; confirma las dimensiones en la ficha antes de comprar.*
 

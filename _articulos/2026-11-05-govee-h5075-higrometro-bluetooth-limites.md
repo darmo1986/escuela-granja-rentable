@@ -32,7 +32,7 @@ El fabricante presenta el H5075 como producto para espacios interiores, pero no 
 
 ### Ver en Amazon
 
-[Consultar la ficha exacta en Amazon — Govee H5075](https://www.amazon.com/dp/B07Y36FWTT?tag=granjarentabl-20)
+[Consultar la ficha exacta en Amazon — Govee H5075](/tienda/p/termohigrometro-govee-h5075-con-bluetooth/)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN verificado el 4 de noviembre de 2026 (no confundir con el H5074); Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar que la ficha es el H5075 antes de comprar.*
 
