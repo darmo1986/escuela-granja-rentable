@@ -905,8 +905,8 @@
 
   /* Abrir los ASIN de Amazon.com con la interfaz española si Amazon la ofrece.
      No redirigir ASIN a otros dominios sin verificar disponibilidad ni tag local. */
-  function prepararAmazonEspanol() {
-    document.querySelectorAll('a[href*="amazon.com/dp/"]').forEach(function (enlace) {
+  function prepararAmazonEspanol(raiz) {
+    raiz.querySelectorAll('a[href*="amazon.com/dp/"]').forEach(function (enlace) {
       try {
         var url = new URL(enlace.href, location.href);
         if (!/^(?:www\.)?amazon\.com$/i.test(url.hostname)) return;
@@ -922,7 +922,8 @@
       } catch (err) {}
     });
   }
-  prepararAmazonEspanol();
+  prepararAmazonEspanol(document);
+  document.addEventListener("tienda:tarjetas", function (evento) { evento.detail.forEach(prepararAmazonEspanol); });
   applyPais(pais, false);
   window.GR_estado = function () {
     return { pais: pais, ref: readRef(), ebooks: storeUrl() };
