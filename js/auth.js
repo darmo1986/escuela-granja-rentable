@@ -12,7 +12,28 @@
   var listoNube = null;
   var usuarioActual = null;
   var cursoTimer = 0;
-  var googleApagado = true;
+  var googleApagado = null;
+  var googleEnCurso = false;
+  var paginaCuenta = /\/cuenta(?:\.html)?\/?$/.test(location.pathname);
+  var camposVuelta = ["code", "error", "error_code", "error_description"];
+  var camposFragmento = camposVuelta.concat(["access_token", "refresh_token", "provider_token", "provider_refresh_token", "expires_in", "expires_at", "token_type", "type"]);
+  var retornoCuenta = (function () {
+    var url = new URL(location.href);
+    var hash = new URLSearchParams(url.hash.slice(1));
+    var error = ["error", "error_code", "error_description"].some(function (c) {
+      return url.searchParams.has(c) || hash.has(c);
+    });
+    var legado = paginaCuenta && !url.searchParams.has("code") && !error &&
+      hash.get("type") === "signup" && hash.get("token_type") === "bearer" &&
+      hash.get("access_token") && hash.get("refresh_token") && Number(hash.get("expires_in")) > 0;
+    return {
+      presente: paginaCuenta && (url.searchParams.has("code") || error || hash.has("access_token") || hash.has("refresh_token")),
+      error: error,
+      legado: !!legado
+    };
+  })();
+  var textoErrorVuelta = "No se pudo completar el acceso. Inténtalo desde el mismo navegador o entra con correo.";
+  var claveErrorVuelta = "gr-cuenta-vuelta-error";
   var ultimoError = "";
   try { localStorage.removeItem("gr_cuentas"); } catch (eCu) {}
 
@@ -33,8 +54,68 @@
     return /failed to fetch|network|load failed|no se pudo cargar|timeout|authretryable/i.test(m);
   }
 
-  function mensajeGoogle() {
-    mensaje("Google todavía no está activado. Entra con correo y contraseña.", true);
+  function estadoCuenta(texto, error) {
+    var n = document.getElementById("cuenta-auth-msg");
+    if (!n) return;
+    n.textContent = texto || "";
+    n.hidden = !texto;
+    n.classList.toggle("auth-error", !!error);
+  }
+
+  function completarVuelta(res) {
+    if (!retornoCuenta.presente) return;
+    retornoCuenta.presente = false;
+    var limpia = new URL(location.href);
+    camposVuelta.forEach(function (c) { limpia.searchParams.delete(c); });
+    var fragmento = new URLSearchParams(limpia.hash.slice(1));
+    if (camposFragmento.some(function (c) { return fragmento.has(c); })) {
+      camposFragmento.forEach(function (c) { fragmento.delete(c); });
+      limpia.hash = fragmento.toString();
+    } else if (!limpia.hash) limpia.hash = "";
+    var fallo = retornoCuenta.error || !res || res.error || !res.data || !res.data.session;
+    if (retornoCuenta.legado) {
+      // La confirmación antigua se consume con su flujo original. La página
+      // limpia vuelve a iniciar el único cliente compartido en modo PKCE.
+      if (fallo) {
+        try { sessionStorage.setItem(claveErrorVuelta, "1"); } catch (e) {}
+      }
+      history.replaceState(history.state, "", limpia.pathname + limpia.search + limpia.hash);
+      location.reload();
+      return;
+    }
+    history.replaceState(history.state, "", limpia.pathname + limpia.search + limpia.hash);
+    if (fallo) estadoCuenta(textoErrorVuelta, true);
+  }
+
+  function claveAnterior(cfg) {
+    return "sb-" + new URL(cfg.url).hostname.split(".")[0] + "-auth-token";
+  }
+
+  function recuperarSesionAnterior(cfg, res) {
+    if (res.error) return Promise.resolve(res);
+    var clave = claveAnterior(cfg);
+    if (res.data && res.data.session) {
+      try { localStorage.removeItem(clave); } catch (e) {}
+      return Promise.resolve(res);
+    }
+    if (retornoCuenta.presente) return Promise.resolve(res);
+    var anterior = leerJson(clave, null);
+    if (!anterior || typeof anterior.access_token !== "string" ||
+        typeof anterior.refresh_token !== "string" || !anterior.access_token || !anterior.refresh_token) {
+      return Promise.resolve(res);
+    }
+    return cliente.auth.setSession({ access_token: anterior.access_token, refresh_token: anterior.refresh_token })
+      .then(function (nueva) {
+        if (!nueva.error && nueva.data && nueva.data.session) {
+          try { localStorage.removeItem(clave); } catch (e) {}
+          return nueva;
+        }
+        // Un fallo de red no invalida una sesión anterior; permite recuperarla al volver.
+        if (nueva.error && !falloDeRed(nueva.error)) {
+          try { localStorage.removeItem(clave); } catch (e) {}
+        }
+        return res;
+      }).catch(function () { return res; });
   }
 
   /* Misma regla que debe usar el concurso: NFKC, lista blanca, sin invisibles
@@ -257,7 +338,7 @@
           persistSession: true,
           storageKey: "gr-auth",
           detectSessionInUrl: true,
-          flowType: "pkce"
+          flowType: retornoCuenta.legado ? "implicit" : "pkce"
         }
       });
       cliente.auth.onAuthStateChange(function (_evento, session) {
@@ -265,24 +346,22 @@
         poner(u);
         if (u) traerNube(u.id);
       });
-      return fetch(cfg.url + "/auth/v1/settings", {
-        headers: { apikey: cfg.key, Authorization: "Bearer " + cfg.key }
-      }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (ajustes) {
-        var ext = ajustes && ajustes.external;
-        googleApagado = !(ext && ext.google);
-        notaDemo();
-        return cliente.auth.getSession();
+      return cliente.auth.getSession().then(function (res) {
+        // El SDK consume un código PKCE antes de resolver getSession.
+        return recuperarSesionAnterior(cfg, res);
       }).then(function (res) {
+        completarVuelta(res);
         var session = res.data && res.data.session;
         var u = session && session.user ? usuarioDesdeSupabase(session.user) : null;
         if (u) {
           usuarioActual = u;
           traerNube(u.id);
         }
-        return cliente;
+        return leerProveedorGoogle(cfg).then(function () { return cliente; });
       });
     }).catch(function (e) {
       listoNube = null;
+      completarVuelta(null);
       throw e;
     });
     return listoNube;
@@ -502,7 +581,7 @@
     trabajo.then(function (texto) {
       boton.disabled = false;
       if (texto) mensaje(texto, false);
-      else cerrar();
+      else { estadoCuenta("", false); cerrar(); }
     }).catch(function (e) {
       boton.disabled = false;
       if (falloDeRed(e)) {
@@ -523,27 +602,69 @@
     return m || "No se pudo entrar.";
   }
 
-  function google() {
-    if (!nube() || googleApagado) {
-      mensajeGoogle();
+  function leerProveedorGoogle(cfg) {
+    return fetch(cfg.url + "/auth/v1/settings", {
+      headers: { apikey: cfg.key, Authorization: "Bearer " + cfg.key }
+    }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (ajustes) {
+      var ext = ajustes && ajustes.external;
+      googleApagado = ext && typeof ext.google === "boolean" ? !ext.google : null;
+      notaDemo();
+    });
+  }
+
+  function google(boton, decir) {
+    if (googleEnCurso) return;
+    if (!nube()) {
+      decir("El acceso no está disponible. Inténtalo más tarde.", true);
       return;
     }
+    googleEnCurso = true;
+    boton.disabled = true;
+    decir("Abriendo Google…", false);
     prepararNube().then(function () {
-      if (googleApagado) {
-        mensajeGoogle();
+      return googleApagado === null ? leerProveedorGoogle(nube()) : null;
+    }).then(function () {
+      if (googleApagado === true) {
+        decir("Google todavía no está activado. Entra con correo y contraseña.", true);
         return null;
       }
+      if (googleApagado === null) throw new Error("No se pudo comprobar el acceso con Google.");
       return cliente.auth.signInWithOAuth({
         provider: "google",
-        options: { redirectTo: urlDe("cuenta.html"), skipBrowserRedirect: false }
+        options: { redirectTo: urlDe("cuenta.html") }
       });
     }).then(function (res) {
-      if (res && res.error) {
-        if (/provider|not enabled|unsupported/i.test(res.error.message || "")) googleApagado = true;
-        mensaje(textoError(res.error), true);
-      }
-    }).catch(function (e) {
-      mensaje(falloDeRed(e) ? "No se pudo conectar. Inténtalo más tarde." : textoError(e), true);
+      if (res && res.error) throw res.error;
+      if (res && res.data && res.data.url) return; // El SDK está navegando a Google.
+      desbloquearGoogle();
+    }).catch(function () {
+      desbloquearGoogle();
+      decir("No se pudo abrir Google. Inténtalo de nuevo o entra con correo.", true);
+    });
+  }
+
+  function desbloquearGoogle() {
+    googleEnCurso = false;
+    ["cuenta-google", "btn-google", "auth-google"].forEach(function (id) {
+      var b = document.getElementById(id);
+      if (b) b.disabled = false;
+    });
+  }
+
+  window.addEventListener("pageshow", function (ev) {
+    if (ev.persisted && googleEnCurso) desbloquearGoogle();
+  });
+
+  function montarGoogleRegistro() {
+    var boton = document.getElementById("btn-google");
+    var estado = document.getElementById("registro-auth-msg");
+    if (!boton || !estado) return;
+    boton.disabled = false;
+    boton.addEventListener("click", function () {
+      google(boton, function (texto, error) {
+        estado.textContent = texto;
+        estado.classList.toggle("auth-error", !!error);
+      });
     });
   }
 
@@ -753,9 +874,13 @@
     if (!caja) return;
     if (!usuarioActual) {
       caja.innerHTML = '<p>No has entrado. El curso, las fichas y la calculadora se usan igual. La cuenta sirve para guardar el avance, los cálculos y las fichas.</p>' +
-        '<p><button type="button" class="btn gold" id="cuenta-entrar">Entrar / Registrarse</button></p>' +
+        '<p><button type="button" class="btn gold" id="cuenta-google">Entrar con Google</button> ' +
+        '<button type="button" class="btn sec" id="cuenta-entrar">Entrar con correo / Registrarse</button></p>' +
         '<h2>El curso</h2><p>El curso es gratis. Si entras, tu avance se guarda en tu cuenta.</p>' +
         (ultimoError ? '<p class="auth-error">' + esc(ultimoError) + "</p>" : "");
+      var botonGoogle = document.getElementById("cuenta-google");
+      botonGoogle.disabled = googleEnCurso;
+      botonGoogle.addEventListener("click", function () { google(botonGoogle, estadoCuenta); });
       document.getElementById("cuenta-entrar").addEventListener("click", function () { abrir("entrar"); });
       return;
     }
@@ -829,7 +954,7 @@
     fondo.addEventListener("click", function (ev) { if (ev.target === fondo) cerrar(); });
     fondo.querySelector(".auth-cerrar").addEventListener("click", cerrar);
     fondo.querySelector("#auth-form").addEventListener("submit", enviar);
-    fondo.querySelector("#auth-google").addEventListener("click", google);
+    fondo.querySelector("#auth-google").addEventListener("click", function (ev) { google(ev.currentTarget, mensaje); });
     fondo.querySelectorAll(".auth-links button").forEach(function (b) {
       b.addEventListener("click", function () { modoCaja(b.getAttribute("data-modo")); });
     });
@@ -843,19 +968,31 @@
     var n = document.getElementById("auth-demo-nota");
     if (!n) return;
     if (!nube()) n.textContent = "El acceso no está disponible. Inténtalo más tarde.";
-    else if (googleApagado) n.textContent = "Entra con correo y contraseña. Google se activará cuando esté configurado. El apodo es el nombre del ranking, nunca el correo.";
-    else n.textContent = "Puedes entrar con Google o con correo. El apodo es el nombre del ranking, nunca el correo.";
+    else if (googleApagado === true) n.textContent = "Entra con correo y contraseña. Google se activará cuando esté configurado. El apodo es el nombre del ranking, nunca el correo.";
+    else if (googleApagado === false) n.textContent = "Puedes entrar con Google o con correo. El apodo es el nombre del ranking, nunca el correo.";
+    else n.textContent = "El apodo es el nombre del ranking, nunca el correo.";
   }
 
   function haceFaltaNube() {
-    if (/\/cuenta(?:\.html)?\/?$/.test(location.pathname || "")) return true;
-    try { return !!localStorage.getItem("gr-auth"); } catch (e) { return false; }
+    if (paginaCuenta) return true;
+    var cfg = nube();
+    try { return !!(localStorage.getItem("gr-auth") || (cfg && localStorage.getItem(claveAnterior(cfg)))); }
+    catch (e) { return false; }
   }
 
   montarCaja();
+  montarGoogleRegistro();
   pintarCabeza();
   pintarCuenta();
   pintarFicha();
+  if (paginaCuenta) {
+    try {
+      if (sessionStorage.getItem(claveErrorVuelta)) {
+        sessionStorage.removeItem(claveErrorVuelta);
+        estadoCuenta(textoErrorVuelta, true);
+      }
+    } catch (e) {}
+  }
   if (haceFaltaNube()) {
     prepararNube().then(function () { avisar(); }).catch(function () { avisar(); });
   }

@@ -49,6 +49,8 @@ th,td{border:1px solid #ddd;padding:6px;text-align:left}th{background:var(--clar
 .kpi b{font-size:22px;display:block;color:var(--vc)}
 .bar{height:10px;background:#e0e0e0;border-radius:5px;overflow:hidden;margin:4px 0}.bar i{display:block;height:100%;background:var(--v)}
 footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font-size:13px}
+footer .app-resources{display:flex;flex-wrap:wrap;justify-content:center;gap:.45rem 1rem;margin:0 12px .65rem}
+footer .app-resources a{color:var(--vc);text-underline-offset:.2em}
 .guia li{margin:8px 0 8px 20px}
 @media(min-width:700px){nav#tabs button{font-size:14px}body{padding-bottom:20px}nav#tabs{position:static;border:0;margin-top:8px}}
 </style>
@@ -171,7 +173,13 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <p><a href="/app.html">Todas las aplicaciones e instrucciones</a> · <a href="/razas.html">Consultar el catálogo de razas de gallinas</a></p>
 <section aria-label="Registros de cría"><h2>Registros de codorniz japonesa</h2><p>Lleva tus lotes en el navegador, sin instalar nada.</p><ul><li><a href="/app-codornices/huevos/">Codornices para huevos</a></li><li><a href="/app-codornices/carne/">Codornices para carne</a></li></ul></section>
 </main>
-<footer>Granja Rentable · App de gestión de gallinas · tus datos están en tu navegador</footer>
+<footer>
+<nav class="app-resources" aria-label="Recursos para tu granja">
+  <a href="/ebooks/#libro-seguimiento-granja">Libro de seguimiento</a>
+  <a href="/tienda/">Tienda de Granja Rentable</a>
+</nav>
+<div>Granja Rentable · App de gestión de gallinas · tus datos están en tu navegador</div>
+</footer>
 <script src="razas.js"></script>
 <script src="app.js?v=20261129-balance"></script>
 <script>

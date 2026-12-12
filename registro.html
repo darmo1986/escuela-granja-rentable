@@ -160,7 +160,7 @@
 <p id="interes-envio" hidden>Anotamos que quieres novedades. El curso es gratis y los ebooks están en su página.</p>
 </section>
 <div class="form-card">
-<button id="btn-google" class="btn gold" type="button" style="width:100%;margin-bottom:1rem">
+<button id="btn-google" class="btn gold" type="button" disabled style="width:100%;margin-bottom:1rem">
 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:.5rem"><path fill="#fff" d="M21.35 11.1H12v2.9h5.35c-.5 2.4-2.55 3.6-5.35 3.6a5.9 5.9 0 1 1 0-11.8c1.5 0 2.85.55 3.9 1.45l2.1-2.1A8.9 8.9 0 1 0 12 20.9c4.45 0 8.35-3.05 8.35-8.9 0-.3-.05-.6-.1-.9z"/></svg>
 Entrar con Google</button>
 <p class="fine" style="text-align:center;margin-bottom:1rem">o con tu correo</p>
@@ -170,7 +170,7 @@ Entrar con Google</button>
 <label>Contraseña<input id="auth-pass" name="password" type="password" required autocomplete="new-password" minlength="6" maxlength="72"></label>
 <label class="check"><input type="checkbox" name="consentimiento" value="si" required><span>Leí la <a href="privacidad.html">política de privacidad</a> y acepto que traten mis datos para gestionar mi cuenta. Puedo pedir que los borren cuando quiera.</span></label>
 <button class="btn gold" type="submit" id="btn-submit">Crear mi cuenta</button>
-<p class="form-msg" role="status" id="auth-msg"></p>
+<p class="form-msg" role="status" id="registro-auth-msg"></p>
 </form>
 <p class="fine" style="text-align:center;margin-top:.75rem">¿Ya tienes cuenta? <a href="#" id="link-login">Entrar</a></p>
 <script>
@@ -179,7 +179,7 @@ var SUPABASE_URL = "https://apdcgizpgguhmbgzsymx.supabase.co";
 var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFwZGNnaXpwZ2d1aG1iZ3pzeW14Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIzMTUyMDEsImV4cCI6MjEwNzg5MTIwMX0.GGYSN6hlUojhmF4qB59aWH1wdh7lHNezPHlfD1KkQCE";
 (function(){
   var modo = "signup"; /* signup | login */
-  var msg = document.getElementById("auth-msg");
+  var msg = document.getElementById("registro-auth-msg");
   var form = document.getElementById("form-auth");
   var btnSubmit = document.getElementById("btn-submit");
   var linkLogin = document.getElementById("link-login");
@@ -191,19 +191,14 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   try { sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY); } catch(e){}
   /* Si ya hay sesión, ir a Mi cuenta */
   if (sb) { sb.auth.getSession().then(function(r){ if (r.data.session) location.href = "cuenta.html"; }); }
-  /* Botón Google */
-  document.getElementById("btn-google").addEventListener("click", function(){
-    if (!sb) { decir("Configura primero Supabase (ver SETUP.md)."); return; }
-    decir("Abriendo Google…");
-    sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + "/cuenta.html" } })
-      .then(function(r){ if (r.error) decir("Error: " + r.error.message); });
-  });
   /* Cambiar entre crear cuenta / entrar */
   linkLogin.addEventListener("click", function(e){
     e.preventDefault();
     modo = (modo === "signup") ? "login" : "signup";
     btnSubmit.textContent = (modo === "signup") ? "Crear mi cuenta" : "Entrar";
-    document.getElementById("auth-nombre").closest("label").style.display = (modo === "signup") ? "" : "none";
+    var campoNombre = document.getElementById("auth-nombre");
+    campoNombre.closest("label").style.display = (modo === "signup") ? "" : "none";
+    campoNombre.required = modo === "signup";
     linkLogin.textContent = (modo === "signup") ? "Entrar" : "Crear cuenta";
     decir("");
   });
@@ -297,5 +292,5 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
 <script src="js/config.js?v=20261117-anuncios-arriba"></script>
 <script src="js/app.js?v=20261117-anuncios-arriba"></script>
 <script src="js/catalogo.js"></script>
-<script src="js/site.js?v=20261117-anuncios-arriba"></script>
+<script src="js/site.js?v=20261208-cuenta-google"></script>
 </body></html>
