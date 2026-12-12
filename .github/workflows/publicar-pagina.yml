@@ -34,8 +34,10 @@ jobs:
           python3 blog/pruebas/test_ebooks_venta.py
           node blog/pruebas/test_ebooks_checkout.cjs
 
-      - name: Limpiar botones heredados de Amazon
-        run: python3 _fuentes/tienda/limpiar_destinos.py
+      - name: Limpiar botones heredados de Amazon y comprobar la tienda diferida
+        run: |
+          python3 _fuentes/tienda/limpiar_destinos.py
+          python3 _fuentes/tienda/test_diferir_listado.py
 
       - name: Generar Artículos y el menú
         run: python3 blog/generar.py
@@ -48,6 +50,9 @@ jobs:
         with:
           source: ./
           destination: ./_site
+
+      - name: Diferir el listado de la tienda en el sitio construido
+        run: python3 _fuentes/tienda/diferir_listado.py _site
 
       - name: Verificar la salida construida
         run: python3 blog/verificar_publicacion.py _site

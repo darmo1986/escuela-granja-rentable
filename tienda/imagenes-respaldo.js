@@ -1,8 +1,6 @@
 /* Mostrar un respaldo claro cuando falta la imagen de un producto, sin inventar fotografías. */
 (function () {
   "use strict";
-  var tarjetas = document.querySelectorAll(".t-card");
-  if (!tarjetas.length) return;
 
   function mostrarAviso(figure, img) {
     if (!figure || figure.querySelector(".t-foto-error")) return;
@@ -14,7 +12,7 @@
     figure.insertBefore(aviso, figure.firstChild);
   }
 
-  tarjetas.forEach(function (card) {
+  function revisarFoto(card) {
     var foto = card.querySelector(".t-foto");
     if (!foto) {
       foto = document.createElement("figure");
@@ -38,5 +36,8 @@
     }
     img.addEventListener("error", recuperarFoto);
     if (img.complete && img.naturalWidth === 0) recuperarFoto();
-  });
+  }
+
+  document.querySelectorAll(".t-card").forEach(revisarFoto);
+  document.addEventListener("tienda:tarjetas", function (evento) { evento.detail.forEach(revisarFoto); });
 })();

@@ -10,6 +10,11 @@
   var limpiar = document.querySelector("[data-t-limpiar]");
   var ampliar = document.querySelector("[data-t-ampliar]");
   var formulario = document.querySelector("[data-t-form]");
+  var listado = document.querySelector("[data-t-listado]");
+  var estado = listado && listado.querySelector("[data-t-estado]");
+  var total = listado ? Number(listado.dataset.tTotal) : cards.length;
+  var pendiente = null;
+  var cargado = !listado;
   var filtro = "todas";
   var limite = 24;
   var paso = 24;
@@ -38,7 +43,16 @@
   var bloques = document.querySelectorAll("[data-t-bloque]");
   var ultimo = bloques.length ? bloques[bloques.length - 1] : cards[cards.length - 1];
   if (ultimo && ultimo.parentNode) ultimo.parentNode.insertBefore(contenedorMas, ultimo.nextSibling);
-  botonMas.addEventListener("click", function () { limite += paso; aplicar(false); });
+  botonMas.addEventListener("click", function () {
+    if (pendiente) return;
+    if (cargado) { limite += paso; aplicar(false); return; }
+    var limiteAnterior = limite;
+    cargarListado().then(function (ok) {
+      if (!ok) return;
+      if (limite === limiteAnterior && filtro === "todas" && !caja.value.trim()) limite += paso;
+      aplicar(false);
+    });
+  });
   var equivalencias = {
     ponedero: "nidal", ponederos: "nidal", nido: "nidal", nidos: "nidal", nidales: "nidal",
     bebederos: "bebedero", comederos: "comedero", gallinas: "gallina", gallos: "gallo",
@@ -57,10 +71,57 @@
       .split(/[^a-z0-9]+/).filter(function (p) { return p && vacias.indexOf(p) === -1; })
       .map(function (p) { return equivalencias[p] || p; });
   }
-  var indice = Array.from(cards).map(function (card) {
+  function indexar(card) {
     return { card: card, texto: palabras(card.getAttribute("data-q") || "").join(" "),
       categoria: card.getAttribute("data-cat") || "", familia: "familia-" + card.getAttribute("data-sec") };
-  });
+  }
+  var indice = Array.from(cards).map(indexar);
+  function cargarListado() {
+    if (cargado) return Promise.resolve(true);
+    if (pendiente) return pendiente;
+    estado.textContent = "Cargando el catálogo completo…";
+    estado.hidden = false;
+    var control = new AbortController();
+    var tiempo = setTimeout(function () { control.abort(); }, 12000);
+    pendiente = fetch(listado.dataset.tListado, { credentials: "same-origin", mode: "same-origin", signal: control.signal })
+      .then(function (respuesta) {
+        if (!respuesta.ok) throw new Error("Listado no disponible");
+        return respuesta.json();
+      }).then(function (datos) {
+        if (!listado.isConnected) return false; // La tienda por IP ya cambió de mercado.
+        var secciones = [];
+        var nuevas = [];
+        Object.keys(datos).forEach(function (id) {
+          var bloque = document.getElementById(id);
+          var rejilla = bloque && bloque.matches("[data-t-bloque]") && bloque.querySelector(".t-grid");
+          if (!rejilla || typeof datos[id] !== "string") throw new Error("Sección no válida");
+          var plantilla = document.createElement("template");
+          plantilla.innerHTML = datos[id];
+          var tarjetas = Array.from(plantilla.content.children);
+          if (!tarjetas.length || tarjetas.some(function (card) {
+            return !card.matches("[data-t-card]") || card.dataset.sec !== id;
+          })) throw new Error("Tarjetas no válidas");
+          tarjetas.forEach(function (card) { card.hidden = true; });
+          nuevas.push.apply(nuevas, tarjetas);
+          secciones.push([rejilla, plantilla.content]);
+        });
+        if (indice.length + nuevas.length !== total) throw new Error("Listado incompleto");
+        nuevas.forEach(function (card) { indice.push(indexar(card)); });
+        secciones.forEach(function (parte) { parte[0].appendChild(parte[1]); });
+        cargado = true;
+        document.dispatchEvent(new CustomEvent("tienda:tarjetas", { detail: nuevas }));
+        estado.hidden = true;
+        aplicar(false);
+        return true;
+      }).catch(function () {
+        estado.textContent = "No se pudo cargar el catálogo completo. Pulsa Buscar o Mostrar más para reintentar, o abre una categoría.";
+        return false;
+      }).finally(function () {
+        clearTimeout(tiempo);
+        pendiente = null;
+      });
+    return pendiente;
+  }
   function sincronizar() {
     chips.forEach(function (chip) {
       chip.setAttribute("aria-pressed", chip.getAttribute("data-t-filtro") === filtro ? "true" : "false");
@@ -80,6 +141,15 @@
   }
   function aplicar(guardarEstado) {
     var consulta = palabras(caja.value.slice(0, 120));
+    if (!cargado && (filtro !== "todas" || consulta.length)) {
+      sincronizar();
+      if (guardarEstado) guardar();
+      if (vacio) vacio.hidden = true;
+      if (cuenta) cuenta.textContent = "";
+      bloques.forEach(function (bloque) { bloque.hidden = true; });
+      cargarListado();
+      return;
+    }
     var n = 0;
     var visibles = 0;
     indice.forEach(function (item) {
@@ -94,12 +164,13 @@
     document.querySelectorAll("[data-t-bloque]").forEach(function (bloque) {
       bloque.hidden = !bloque.querySelector("[data-t-card]:not([hidden])");
     });
+    if (!cargado) n = total;
     if (vacio) vacio.hidden = n !== 0;
     botonMas.hidden = n <= limite;
     volverFiltros.hidden = n <= paso;
     botonMas.textContent = "Mostrar " + Math.min(paso, Math.max(0, n - limite)) + " productos más";
     if (ampliar) ampliar.hidden = filtro === "todas";
-    if (cuenta) cuenta.textContent = visibles + " visibles de " + n + " resultados (" + cards.length + " productos en total)";
+    if (cuenta) cuenta.textContent = visibles + " visibles de " + n + " resultados (" + total + " productos en total)";
     sincronizar();
     if (guardarEstado) guardar();
   }
@@ -126,21 +197,27 @@
     var valor = id.startsWith("c-") ? id.slice(2) : "familia-" + id;
     return opcionValida(valor) ? valor : "";
   }
-  function leerRuta() {
+  function leerRuta(inicial) {
     var url = new URL(window.location.href);
     var ancla = filtroPorAncla(url.hash);
     var solicitada = url.searchParams.get("cat");
-    caja.value = (url.searchParams.get("q") || "").slice(0, 120);
+    // Si alguien escribió mientras llegaba este script, no se borra su texto.
+    if (inicial !== true || !caja.value) caja.value = (url.searchParams.get("q") || "").slice(0, 120);
     filtro = ancla || (opcionValida(solicitada) ? solicitada : "todas");
     limite = paso;
     aplicar(false);
     if (ancla) {
-      var destino = document.getElementById(url.hash.slice(1));
-      if (destino && !destino.hidden) destino.scrollIntoView();
+      var desplazar = function () {
+        if (location.hash !== url.hash) return;
+        var destino = document.getElementById(url.hash.slice(1));
+        if (destino && !destino.hidden) destino.scrollIntoView();
+      };
+      if (pendiente) pendiente.then(function (ok) { if (ok) desplazar(); });
+      else desplazar();
     }
   }
   window.addEventListener("hashchange", leerRuta);
-  leerRuta();
+  leerRuta(true);
 })();
 
 // El país elegido en el menú, el idioma y los parámetros de la URL no deciden el mercado de la tienda.
