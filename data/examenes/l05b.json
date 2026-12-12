@@ -9,16 +9,16 @@
       "pregunta": "¿Qué fórmula permite comparar el porcentaje diario de puesta entre lotes de distinto tamaño?",
       "opciones": [
         "Gallinas en puesta ÷ huevos recogidos × 100",
-        "Huevos recogidos ÷ gallinas en puesta × 100",
+        "Huevos puestos hoy ÷ gallinas vivas del lote ese día × 100",
         "Huevos recogidos ÷ kilos de pienso × 100",
         "Huevos recogidos ÷ número de nidales × 100"
       ],
       "correcta": 1,
-      "explicacion": "El denominador es el número de gallinas en puesta del lote, no el número de huevos ni los recursos."
+      "explicacion": "Cuenta todas las gallinas vivas del lote ese día, hayan puesto o no."
     },
     {
       "id": 2,
-      "pregunta": "Un lote de 40 gallinas en puesta produce 30 huevos hoy. ¿Cuál es su porcentaje diario?",
+      "pregunta": "Un lote tiene hoy 40 gallinas vivas y produce 30 huevos. ¿Cuál es su porcentaje diario?",
       "opciones": [
         "30 %",
         "80 %",
@@ -26,7 +26,7 @@
         "75 %"
       ],
       "correcta": 3,
-      "explicacion": "30 ÷ 40 × 100 = 75 %."
+      "explicacion": "30 ÷ 40 × 100 = 75 %. Las 40 gallinas del lote cuentan, hayan puesto o no."
     },
     {
       "id": 3,
@@ -164,13 +164,13 @@
       "id": 14,
       "pregunta": "¿Qué registro permite detectar una caída de puesta sin confundirla con cambios en el tamaño del lote?",
       "opciones": [
-        "Huevos diarios, número de gallinas en puesta, consumo e incidencias",
+        "Huevos diarios, número de gallinas vivas cada día, consumo e incidencias",
         "Solo huevos acumulados al mes",
         "Solo kilos de pienso sin número de aves",
         "Solo número de gallinas al comienzo del año"
       ],
       "correcta": 0,
-      "explicacion": "Registrar huevos y aves presentes permite comparar porcentajes; consumo e incidencias ayudan a interpretar cambios."
+      "explicacion": "El porcentaje diario usa todas las gallinas vivas del lote ese día. El consumo y las incidencias ayudan a interpretar los cambios."
     },
     {
       "id": 15,
