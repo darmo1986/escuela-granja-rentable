@@ -54,6 +54,8 @@ class EbooksVenta(unittest.TestCase):
         self.assertEqual(claves, ["pienso-hacer", "pienso-elegir", "guia-empezar", "alimenta-ponedoras",
                                   "gallinaza-compostaje", "libro-seguimiento-granja", "enfermedades-gallinas"])
         self.assertEqual(re.findall(r'data-ebook-check="([^"]+)"', self.html), claves)
+        selector = self.html.split('<div class="ebook-selector-grid">', 1)[1].split("</div>", 1)[0]
+        self.assertCountEqual(re.findall(r'href="#([^"]+)"', selector), claves)
         self.assertNotIn('data-stripe-ebook="gallinas"', self.html)
         self.assertNotIn("Gallinas —", self.html)
 
