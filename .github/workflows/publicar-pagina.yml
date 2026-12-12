@@ -52,7 +52,10 @@ jobs:
           destination: ./_site
 
       - name: Diferir el listado de la tienda en el sitio construido
-        run: python3 _fuentes/tienda/diferir_listado.py _site
+        run: |
+          # El contenedor de Jekyll escribe como root. Solo se modifican estas rutas de salida.
+          sudo chown -- "$(id -u):$(id -g)" _site/tienda _site/tienda/index.html
+          python3 _fuentes/tienda/diferir_listado.py _site
 
       - name: Verificar la salida construida
         run: python3 blog/verificar_publicacion.py _site
