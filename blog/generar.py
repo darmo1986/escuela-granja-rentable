@@ -21,6 +21,7 @@ from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
+from xml.etree import ElementTree
 
 SITIO = "https://granjarentable.com"
 AUTOR = "Juan Pablo González García"
@@ -1183,6 +1184,8 @@ PAGINAS_BANNER = {
 def pagina_con_banner(rel):
     if rel in PAGINAS_BANNER:
         return True
+    if rel == "razas/index.html":
+        return False
     if rel.startswith(("guia-", "razas/")) and rel.endswith(".html"):
         return True
     return rel.startswith("blog/") and rel.endswith(".html")
@@ -2001,8 +2004,78 @@ def entradas_guias_html(raiz, generadas):
             yield url, None
 
 
+def indice_razas(raiz, archivos, sitemap):
+    """Usa el manifiesto de publicación que produce _fuentes/razas/construir.py.
+
+    Una fuente Markdown o un HTML suelto no equivalen a una ficha aprobada.
+    El nombre viene de los mismos medios que usa el generador de fichas.
+    """
+    fuente = raiz / "_fuentes" / "razas"
+    if not fuente.is_dir():
+        return None
+    try:
+        locs = ElementTree.fromstring(sitemap).findall("{*}url/{*}loc")
+        medios = json.loads((fuente / "medios.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError, ElementTree.ParseError) as exc:
+        raise Fallo(f"No se pudo leer la fuente del índice de razas: {exc}") from exc
+    fichas = {}
+    for loc in locs:
+        match = re.fullmatch(re.escape(SITIO) + r"/razas/([a-z0-9-]+)\.html", loc.text or "")
+        if not match or match[1] == "huevos-por-color":
+            continue
+        slug = match[1]
+        origen = fuente / "fichas" / f"{slug}.md"
+        rel = f"razas/{slug}.html"
+        if not origen.is_file() or rel not in archivos or not medios.get(slug, {}).get("nombre"):
+            raise Fallo(f"{rel}: el sitemap anuncia una ficha sin fuente, nombre o HTML.")
+        texto = origen.read_text(encoding="utf-8")
+        bloque = re.match(r"^---\n(.*?)\n---(?:\n|$)", texto, re.S)
+        if not bloque:
+            raise Fallo(f"{rel}: falta la cabecera de la ficha.")
+        estado = re.search(r"^borrador:[ \t]*(.*)$", bloque[1], re.M)
+        if estado and quitar_comillas(estado[1].partition("#")[0].strip()).lower() != "false":
+            continue
+        meta = MetadatosSitemap()
+        meta.feed(archivos[rel])
+        meta.close()
+        if not meta.noindex and meta.canonicals == [loc.text]:
+            fichas[slug] = medios[slug]["nombre"]
+    if not fichas:
+        raise Fallo("No hay fichas publicadas para generar el índice de razas.")
+    tarjetas = "\n".join(
+        f'<li class="raza"><div class="raza-body"><h3><a href="{slug}.html">{esc(nombre)}</a></h3></div></li>'
+        for slug, nombre in sorted(fichas.items(), key=lambda f: (clave_indice_raza(f[1]), f[0]))
+    )
+    return f"""<section class="wrap section">
+<p class="fine"><a href="../index.html">Inicio</a> · Razas</p>
+<h1>Índice de razas de gallinas</h1>
+<p>Consulta las {len(fichas)} fichas publicadas. Cada ficha recoge el origen, la aptitud y las características de esa raza.</p>
+<p><a href="../razas.html#comparar-razas">Comparar razas</a> · <a href="huevos-por-color.html">Huevos por color</a></p>
+<form class="panel fichas-buscador" role="search" aria-label="Buscar razas" data-fichas-buscar hidden>
+<label for="buscar-ficha">Buscar por nombre</label>
+<div class="fichas-buscador-campos">
+<input id="buscar-ficha" type="search" placeholder="Por ejemplo: Pita Pinta" autocomplete="off" aria-controls="lista-fichas">
+<button class="btn sec" type="button" data-fichas-limpiar>Mostrar todas</button>
+</div>
+<p role="status" aria-live="polite" aria-atomic="true"></p>
+<p data-fichas-vacio hidden>No hay fichas que coincidan con ese nombre.</p>
+</form>
+<h2>Fichas por orden alfabético</h2>
+<ul id="lista-fichas" class="raza-grid" data-fichas-lista aria-label="Fichas de razas">
+{tarjetas}
+</ul>
+</section>
+<script defer src="../js/fichas-buscar.js?v=20261128-comparar-razas"></script>"""
+
+
+def clave_indice_raza(nombre):
+    return "".join(c for c in unicodedata.normalize("NFD", nombre.casefold()) if not unicodedata.combining(c))
+
+
 def actualizar_sitemap(texto, entradas):
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
+    if any(loc == SITIO + "/razas/" for loc, _ in entradas):
+        texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/razas/</loc>.*?</url>", "", texto, flags=re.S)
     # La tienda de afiliados (/tienda/ y sus fichas) se conserva.
     # Solo se retiran las fichas viejas de producto físico en /producto/.
     texto = re.sub(
@@ -2181,7 +2254,23 @@ def planificar(raiz, incluir_borradores=False):
     entradas.extend(entradas_guias_html(raiz, archivos))
     sitemap = raiz / "sitemap.xml"
     if sitemap.is_file():
-        archivos["sitemap.xml"] = actualizar_sitemap(sitemap.read_text(encoding="utf-8"), entradas)
+        texto_sitemap = sitemap.read_text(encoding="utf-8")
+        try:
+            contenido_razas = indice_razas(raiz, archivos, texto_sitemap)
+            if contenido_razas:
+                rel = "razas/index.html"
+                archivos[rel] = envolver(
+                    shell, rel, "Índice de razas de gallinas | Granja Rentable",
+                    "Busca por nombre y abre las fichas publicadas de razas de gallinas.",
+                    SITIO + "/razas/", "index,follow", "website", OG_PREDETERMINADA,
+                    OG_PREDETERMINADA_ALT,
+                    '<link rel="stylesheet" href="../css/fichas-buscar.css?v=20261203-comparar-razas">',
+                    contenido_razas, menu_html, pie_html,
+                )
+                entradas.append((SITIO + "/razas/", None))
+            archivos["sitemap.xml"] = actualizar_sitemap(texto_sitemap, entradas)
+        except Fallo as exc:
+            errores.append(str(exc))
     else:
         errores.append("No está sitemap.xml.")
     borrar = []
