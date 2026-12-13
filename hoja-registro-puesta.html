@@ -183,7 +183,8 @@
 <section class="panel">
 <h2 id="semana-titulo">Semana</h2>
 <div id="editor-semana" hidden>
-<div class="no-print campos-semana"><label>Semana que incluye el día<input type="date" id="fecha-semana"></label><label>Nombre del lote<input id="nombre-lote" maxlength="100"></label></div>
+<div class="no-print campos-semana"><label>Semana que incluye el día<input type="date" id="fecha-semana"></label><label>Nombre del lote de esta semana<input id="nombre-lote" maxlength="100" aria-describedby="ayuda-lote"></label></div>
+<p id="ayuda-lote" class="no-print"><strong>Un lote por semana en este navegador.</strong> Cambiar el nombre cambia la etiqueta de lo ya anotado; no abre otro registro. Si llevas varios lotes, <a href="descargas/hoja-registro-puesta.csv" download>descarga una plantilla vacía</a> para cada uno.</p>
 <div class="hoja-acciones no-print"><button type="button" class="btn sec" id="semana-anterior">Semana anterior</button><button type="button" class="btn sec" id="semana-hoy">Esta semana</button><button type="button" class="btn sec" id="semana-siguiente">Semana siguiente</button></div><p id="periodo-semana"></p>
 <fieldset class="no-print"><legend>Registro diario</legend><label>Día <select id="dia-registro"></select></label><div class="campos-semana" id="campos-dia"></div></fieldset>
 <p id="estado-registro" class="fine no-print" role="status"></p><p class="no-print"><button class="btn" id="exportar-semana" type="button">Descargar semana rellenada</button></p></div>
@@ -205,7 +206,8 @@
 </tbody>
 </table></div>
 <p id="resumen-semana">Huevos aprovechables: ______ · Rotos o no aptos: ______ · Pienso añadido: ______ kg · Pienso utilizado: ______ kg.</p>
-<p><strong>Al cerrar la semana:</strong> suma los huevos y los kilos añadidos. No sumes las aves vivas ni los precios por kilo: describe los cambios de lote y de precio en las notas.</p>
+<p><strong>Al cerrar la semana:</strong> suma los huevos y los kilos añadidos. Para saber cuántas aves quedan, usa el recuento al cierre, no la suma de los recuentos diarios. Anota los cambios del lote y no sumes los precios por kilo.</p>
+<p><strong>Puesta y coste no usan la misma cuenta:</strong> para calcular el porcentaje de puesta, divide todos los huevos puestos (incluidos los rotos) entre la suma de gallinas vivas de esos mismos días y multiplica por 100. Si faltan días, indica qué días cubre el cálculo. Para el coste por docena, cuenta solo los huevos aprovechables. Véase la <a href="leccion.html?id=l05b">lección gratuita de métricas de puesta</a>.</p>
 </section>
 <section class="panel hoja-cuenta">
 <h2>La cuenta, cuando la semana esté llena</h2>
@@ -291,5 +293,5 @@
 <script src="js/config.js?v=20261117-anuncios-arriba"></script>
 <script src="js/app.js?v=20261117-anuncios-arriba"></script>
 <script src="js/site.js?v=20261117-anuncios-arriba"></script>
-<script src="js/hoja-semanal.js"></script>
+<script src="js/hoja-semanal.js?hoja=20261212-resumen"></script>
 </body></html>
