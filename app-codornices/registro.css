@@ -16,3 +16,5 @@ main section,main>details{box-shadow:0 3px 12px #123a2909;padding:clamp(1rem,3vw
 .uso-registro ol{margin:.4rem 0 .7rem;padding-inline-start:1.35rem}
 .uso-registro li+li{margin-top:.35rem}
 .uso-registro details{padding:.55rem .75rem;margin:0}
+
+.recursos-app{background:#edf5eb;border:1px solid #c9dbc6;border-radius:.75rem;padding:.75rem 1rem;margin:1rem 0 0}.recursos-app h2{color:#174b34;font-size:1rem;margin:0}.recursos-app p{margin:.25rem 0;color:#3d5547;font-size:.95rem}.recursos-app ul{display:flex;flex-wrap:wrap;gap:0 1.25rem;list-style:none;padding:0;margin:0}.recursos-app a{display:inline-flex;align-items:center;min-height:44px;color:#125739;font-weight:650;text-underline-offset:.2em}.recursos-app a:focus-visible{outline:2px solid #79500a;outline-offset:3px}
