@@ -625,7 +625,8 @@ def comparador_html(fichas, medios):
 </div><div class="razas-comparador-acciones"><button class="btn sec" type="submit">Comparar</button>
 <button class="btn sec" type="button" data-comparar-copiar hidden>Copiar enlace</button></div></form>
 <p data-comparar-estado role="status" aria-live="polite"></p>
-<div class="razas-comparador-resultados" data-comparar-resultados></div>
+<p class="razas-scroll-aviso" id="comparar-seleccion-aviso" data-comparar-aviso hidden>En pantallas estrechas, desliza la tabla hacia los lados. Con teclado, enfoca la tabla y usa las flechas.</p>
+<div class="razas-comparador-resultados razas-scroll" data-comparar-resultados role="region" aria-label="Tabla de razas elegidas" aria-describedby="comparar-seleccion-aviso" tabindex="0" hidden></div>
 <p class="fine"><a href="#comparar-catalogo">Ver la tabla de todo el catálogo</a>.</p>
 <script type="application/json" data-comparar-datos>{datos_json}</script>
 </details>
@@ -701,14 +702,16 @@ def tabla_catalogo(fichas, medios):
         )
     return (
         '<div class="razas-tabla-wrap" id="comparar-catalogo">\n'
-        '<h2>Comparar todo el catálogo</h2>\n'
+        '<h2 id="comparar-catalogo-titulo">Comparar todo el catálogo</h2>\n'
         '<p>Color del huevo, peso, carácter, clima y aptitud, copiados de cada ficha. Donde la ficha no lo dice, la celda queda en «—».</p>\n'
+        '<p class="razas-scroll-aviso" id="comparar-catalogo-aviso">En pantallas estrechas, desliza la tabla hacia los lados para ver todas las columnas. Con teclado, enfoca la tabla y usa las flechas.</p>\n'
+        '<div class="razas-scroll" role="region" aria-labelledby="comparar-catalogo-titulo" aria-describedby="comparar-catalogo-aviso" tabindex="0">\n'
         '<table class="razas-tabla">\n<thead><tr><th>Raza</th><th>Color del huevo</th><th>Peso</th><th>Carácter</th><th>Clima</th><th>Aptitud</th></tr></thead>\n'
-        "<tbody>\n" + "\n".join(filas) + "\n</tbody>\n</table>\n</div>\n"
+        "<tbody>\n" + "\n".join(filas) + "\n</tbody>\n</table>\n</div>\n</div>\n"
         '<aside class="gr-oferta-texto" aria-label="Guías y Premium">\n'
         '<p><strong>Guías en PDF, 3 USD cada una.</strong> Pienso propio, ponedoras y cómo empezar.</p>\n'
         '<p><a class="btn gold" href="/ebooks/">Ver las guías</a></p>\n'
-        '<p><strong>Asesoramiento Premium, 29 €.</strong> Un mes y 10 consultas por escrito. No sustituye al veterinario.</p>\n'
+        '<p><strong>Asesoramiento Premium.</strong> Pago único de 29 € por un mes desde la confirmación del pago, sin renovación automática. Incluye 10 consultas por escrito sobre manejo, instalaciones y costes. No sustituye al veterinario.</p>\n'
         '<p><a class="btn sec" href="/ebooks/#asesoramiento">Ver el Premium</a></p>\n'
         "</aside>\n"
     )

@@ -97,11 +97,11 @@ TITULO_MAX_EXTRA = {
     "problemas-gallinero-picaje-huevos-rotos-humedad": 90,
 }
 VERSION_ACTIVOS = "20261117-anuncios-arriba"
-VERSION_ESTILO = "20261123-menu"
+VERSION_ESTILO = "20261213-anclas"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
-VERSION_CSS_PORTADA = "20261123-accesos"
+VERSION_CSS_PORTADA = "20261213-contraste"
 # Las páginas de Premium (#17) hablan por Messenger. El generador no les vuelve a poner WhatsApp.
 # premium.html conserva WhatsApp (menú, pie y botón flotante): decisión de Pablo, 9 nov 2026.
 SIN_WHATSAPP = {"condiciones-premium.html"}
@@ -832,7 +832,7 @@ def poner_version(html):
         if nombre == "js/fichas-buscar.js":
             version = "20261128-comparar-razas"
         if nombre == "css/fichas-buscar.css":
-            version = "20261203-comparar-razas"
+            version = "20261213-tablas"
         if 'data-publicidad-discreta' in html and nombre in {"js/app.js", "js/config.js"}:
             version = VERSION_PUBLICIDAD
         if nombre == "js/hero.js":
@@ -1667,7 +1667,7 @@ CIERRES_TEMA = {
     ),
     "por-que-mis-gallinas-no-ponen-huevos": (
         "Si quieres que revisemos tu lote",
-        "El asesoramiento Premium son 29 € por un mes y 10 consultas por escrito sobre manejo, instalaciones y costes. No es una urgencia veterinaria ni un diagnóstico.",
+        "Asesoramiento Premium: pago único de 29 € por un mes desde la confirmación del pago, sin renovación automática. Incluye 10 consultas por escrito sobre manejo, instalaciones y costes. No es una urgencia veterinaria ni un diagnóstico.",
         "premium.html",
         "Ver el asesoramiento Premium",
     ),
