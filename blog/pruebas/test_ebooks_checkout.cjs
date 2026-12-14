@@ -6,7 +6,8 @@ const root = path.resolve(__dirname, '../..');
 const html = fs.readFileSync(path.join(root, 'ebooks/index.html'), 'utf8');
 const script = html.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
 const products = ['pienso-hacer', 'pienso-elegir', 'guia-empezar', 'alimenta-ponedoras',
-  'gallinaza-compostaje', 'libro-seguimiento-granja', 'enfermedades-gallinas'];
+  'gallinaza-compostaje', 'libro-seguimiento-granja', 'enfermedades-gallinas',
+  'grillos', 'mosca-soldado', 'gusanos', 'plantas-proteicas'];
 function setup() {
   const requests = [];
   const elements = {};

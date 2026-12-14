@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Siete ebooks activos a 3,00 USD con consentimiento individual y Premium separado."""
+"""Once ebooks activos a 3,00 USD con consentimiento individual y Premium separado."""
 import re
 import unittest
 from pathlib import Path
@@ -26,8 +26,8 @@ class EbooksVenta(unittest.TestCase):
         self.assertIn("The Honey Trading", self.html)
         self.assertNotIn("Los cuatro", self.html)
         self.assertNotIn("los cuatro", self.html)
-        self.assertEqual(len(re.findall(r'<p class="precio">3,00 USD</p>', self.html)), 7)
-        self.assertEqual(len(re.findall(r"<strong>3,00 USD</strong>", self.html)), 7)
+        self.assertEqual(len(re.findall(r'<p class="precio">3,00 USD</p>', self.html)), 11)
+        self.assertEqual(len(re.findall(r"<strong>3,00 USD</strong>", self.html)), 11)
         self.assertEqual(len(re.findall(r'<p class="precio">29 €</p>', self.html)), 1)
         self.assertNotIn("2,00 USD", self.html)
         self.assertNotIn("5,00 USD", self.html)
@@ -40,19 +40,20 @@ class EbooksVenta(unittest.TestCase):
         self.assertIn("tipo general del IGIC (7 %)", self.html)
 
     def test_consentimiento_visible_y_sin_marcar(self):
-        self.assertEqual(len(re.findall(r"<fieldset class=\"ebook-consent\">", self.html)), 7)
-        self.assertEqual(len(re.findall(r'data-ebook-check="[^"]+"', self.html)), 7)
+        self.assertEqual(len(re.findall(r"<fieldset class=\"ebook-consent\">", self.html)), 11)
+        self.assertEqual(len(re.findall(r'data-ebook-check="[^"]+"', self.html)), 11)
         self.assertIsNone(re.search(r'data-ebook-check="[^"]+"[^>]*\schecked', self.html))
         self.assertIn(
             "Solicito que el contenido digital se entregue inmediatamente y reconozco que perderé mi derecho de desistimiento cuando comience la descarga.",
             self.html,
         )
-        self.assertEqual(self.html.count("condiciones de venta"), 7)
+        self.assertEqual(self.html.count("condiciones de venta"), 11)
 
     def test_cada_ebook_tiene_su_clave_y_consentimiento(self):
         claves = re.findall(r'data-stripe-ebook="([^"]+)"', self.html)
         self.assertEqual(claves, ["pienso-hacer", "pienso-elegir", "guia-empezar", "alimenta-ponedoras",
-                                  "gallinaza-compostaje", "libro-seguimiento-granja", "enfermedades-gallinas"])
+                                  "gallinaza-compostaje", "libro-seguimiento-granja", "enfermedades-gallinas",
+                                  "grillos", "mosca-soldado", "gusanos", "plantas-proteicas"])
         self.assertEqual(re.findall(r'data-ebook-check="([^"]+)"', self.html), claves)
         self.assertNotIn('data-stripe-ebook="gallinas"', self.html)
         self.assertNotIn("Gallinas —", self.html)
@@ -64,7 +65,7 @@ class EbooksVenta(unittest.TestCase):
             "guia-empezar": "Guía para empezar tu granja",
             "alimenta-ponedoras": "Alimenta bien a tus ponedoras",
         }
-        self.assertEqual(self.html.count("Foto: Envato Elements"), 5)
+        self.assertEqual(self.html.count("Foto: Envato Elements"), 9)
         fotos = {
             "pienso-hacer": "Granjero echando avena en el comedero",
             "pienso-elegir": "Gallina en el comedero",
@@ -81,10 +82,6 @@ class EbooksVenta(unittest.TestCase):
                 self.html,
             )
             self.assertIn(f'data-stripe-ebook="{clave}"', self.html)
-        self.assertNotIn("data-stripe-ebook=\"grillos\"", self.html)
-        self.assertNotIn("data-stripe-ebook=\"mosca-soldado\"", self.html)
-        self.assertNotIn("data-stripe-ebook=\"gusanos\"", self.html)
-        self.assertNotIn("data-stripe-ebook=\"plantas-proteicas\"", self.html)
         for foto in (
             "../img/ebook-gallinaza-compostaje-480.webp",
             "../img/ebook-libro-seguimiento-granja-480.webp",
@@ -100,6 +97,27 @@ class EbooksVenta(unittest.TestCase):
         self.assertIsNotNone(enlace)
         self.assertNotIn("nav-extra", enlace.group(0))
         self.assertIn('href="/ebooks/"', enlace.group(0))
+
+    def test_proteina_cuatro_fichas_a_tres_dolares(self):
+        import json
+        for clave, paginas in (("grillos", 41), ("mosca-soldado", 33), ("gusanos", 41), ("plantas-proteicas", 41)):
+            self.assertIn(f'id="{clave}"', self.html)
+            self.assertIn(f'src="../img/portadas-envato/{clave}.webp"', self.html)
+            self.assertIn(f"Ebook · PDF · {paginas} páginas", self.html)
+            self.assertIn(f'href="#{clave}"', self.html)
+            self.assertEqual(('data-stripe-ebook="%s"' % clave in self.html), True)
+        self.assertEqual(self.html.count("Próximamente</button>"), 0)
+        bruto = PAGINA.read_text(encoding="utf-8")
+        datos = json.loads(re.search(r'<script type="application/ld[+]json">(.*?)</script>', bruto, re.S).group(1))
+        productos = [n for n in datos["@graph"] if n["@type"] == "Product"]
+        self.assertEqual(len(productos), 11)
+        for n in productos:
+            self.assertEqual(n["offers"]["price"], "3.00")
+            self.assertEqual(n["offers"]["priceCurrency"], "USD")
+        nuevos = [n for n in productos if n["url"].rsplit("#", 1)[1] in ("grillos", "mosca-soldado", "gusanos", "plantas-proteicas")]
+        self.assertEqual(len(nuevos), 4)
+        self.assertTrue(all(n["offers"]["availability"] == "https://schema.org/InStock" for n in nuevos))
+        self.assertNotIn("The Honey Trading", self.html.split('id="grillos"', 1)[1])
 
 
 if __name__ == "__main__":
