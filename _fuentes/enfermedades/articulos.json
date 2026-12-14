@@ -3,7 +3,7 @@
   "creditoImagen": "La imagen se publicará con licencia propia o generada. No se enlaza ni se copia una foto de otro sitio.",
   "categorias": [
     { "id": "respiratorias", "menu": "Respiratorias", "nombre": "Respiratorias", "nota": "Coriza, micoplasma y bronquitis se parecen. Hace falta el veterinario para distinguirlas." },
-    { "id": "viricas", "menu": "Víricas graves", "nombre": "Víricas graves de declaración obligatoria", "nota": "Gripe aviar y Newcastle se comunican a sanidad animal. No hay remedio casero. La gripe aviar es una zoonosis. Marek va en este grupo porque es vírica y grave; su ficha se publicará cuando esté revisada." },
+    { "id": "viricas", "menu": "Víricas graves", "nombre": "Enfermedades víricas graves", "nota": "Gripe aviar y Newcastle se comunican a sanidad animal. No hay remedio casero. La gripe aviar es una zoonosis. Marek también es una enfermedad vírica grave. Ante síntomas, consulta al veterinario." },
     { "id": "parasitarias", "menu": "Parásitos", "nombre": "Parásitos", "nota": "Coccidiosis, piojos, ácaros (incluido el ácaro rojo) y lombrices." },
     { "id": "digestivas", "menu": "Digestivas", "nombre": "Digestivas", "nota": "Diarrea, buche o ave que no come. Muchas causas distintas." },
     { "id": "carencias", "menu": "Carencias", "nombre": "Carencias nutricionales", "nota": "La ración importa. Aquí no hay dosis de vitaminas ni de minerales." },
@@ -35,6 +35,7 @@
   "articulos": [
     {
       "id": "coriza",
+      "notaEditorial": "Juan Pablo González García, particular. Revisión: 18 de octubre de 2026. No es un diagnóstico. Si el ave empeora, llama al veterinario. Fuentes orientativas: manuales de sanidad aviar y el aviso de tu autoridad local.",
       "estado": "completo",
       "categoria": "respiratorias",
       "titulo": "Coriza infecciosa",
@@ -84,140 +85,233 @@
     },
     {
       "id": "micoplasma",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "respiratorias",
       "titulo": "Micoplasma",
-      "resumen": "Problema respiratorio que se confunde con la coriza. Borrador: falta redactar la ficha.",
+      "resumen": "La micoplasmosis respiratoria puede causar estornudos persistentes, ojos espumosos y menos puesta. Los signos se parecen a los de otras enfermedades y no permiten confirmarla en casa.",
       "metaTitulo": "Micoplasma en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador orientativo sobre el micoplasma. Sin dosis y pendiente de revisión. Ante un ave enferma, el veterinario.",
+      "metaDescripcion": "Micoplasmosis en gallinas: estornudos, ojos espumosos, higiene del gallinero y cuándo pedir valoración veterinaria.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "redactar con el dueño. Explicar que se parece a la coriza y a la bronquitis, que puede bajar la puesta y que no se diagnostica en casa. No añadir dosis ni antibióticos.",
-      "reconocer": ["Estornudos, mocos o ruidos al respirar, a veces con poca hinchazón. completar los signos sin presentarlos como un diagnóstico."],
-      "contagio": ["Pasa entre aves y puede entrar con animales nuevos. precisar las vías cuando se redacte."],
-      "prevenir": ["Lote cerrado, cuarentena y no compartir bebederos con aves de fuera. ampliar."],
-      "natural": ["Aislar, agua limpia y menos amoníaco. Eso no cura. no prometer hierbas ni productos."],
-      "veterinario": ["Si hay varias aves con signos respiratorios, consulta. No des un antibiótico guardado."],
-      "imagenes": [
-        { "alt": "Gallina con el pico entreabierto y las plumas erizadas. Ilustración que muestre un signo respiratorio sin afirmar el diagnóstico." }
+      "actualizado": "2026-12-11",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["coriza", "bronquitis"]
+      "declaracion": false,
+      "reconocer": [
+        "Escucha si hay estornudos seguidos, respiración ruidosa o tos y anota si ocurre en una gallina o en varias.",
+        "Mira si hay secreción nasal, lagrimeo o espuma en los ojos. Algunos animales apenas muestran signos.",
+        "Registra si baja la puesta y si el problema reaparece tras cambios de alojamiento. El polvo y la mala ventilación pueden agravar los signos, pero no identifican la causa."
+      ],
+      "contagio": [
+        "Un ave que parece sana puede introducir la infección; que deje de estornudar no basta para decidir que ya puede volver al lote.",
+        "Mantén separados los grupos mientras el veterinario aclara qué sucede. No compartas bebederos ni cajas entre corrales."
+      ],
+      "prevenir": [
+        "Compra aves de origen conocido y pregunta por el control sanitario de los reproductores. Separa las nuevas antes de juntarlas con el lote.",
+        "Ventila sin corrientes directas, retira la cama húmeda y limpia comederos y bebederos.",
+        "Usa calzado y útiles separados para cada grupo cuando sea posible. Atiende primero a las aves sanas."
+      ],
+      "veterinario": [
+        "Llama si los estornudos persisten, hay espuma en los ojos o enferman varias. Indica si entraron aves nuevas y cuándo empezaron los signos.",
+        "Si hay dificultad para respirar, debilidad marcada o muertes inesperadas, pide atención urgente. No des por hecho que se trata de micoplasmosis."
+      ],
+      "imagenes": [],
+      "relacionados": [
+        "coriza",
+        "bronquitis"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Universidad Estatal de Iowa, ficha clínica en Manual MSD",
+          "url": "https://www.msdvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry?ruleredirectid=445"
+        }
+      ]
     },
     {
       "id": "bronquitis",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "respiratorias",
       "titulo": "Bronquitis infecciosa",
-      "resumen": "Enfermedad vírica respiratoria. Puede bajar la puesta y deformar el huevo. Borrador pendiente.",
+      "resumen": "La bronquitis infecciosa es una enfermedad vírica de las gallinas. Puede causar tos y estornudos y afectar a la puesta, pero no se distingue de otras infecciones solo por los signos.",
       "metaTitulo": "Bronquitis infecciosa en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador orientativo sobre la bronquitis infecciosa. Sin cura casera y sin dosis. se publicará cuando esté revisada.",
+      "metaDescripcion": "Bronquitis infecciosa en gallinas: tos, estornudos, caída de puesta y pasos de prevención sin diagnosticar en casa.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "redactar. Dejar claro que es vírica, que no hay cura en casa y que la vacuna, si se usa, la decide el veterinario. No hablar de remedios.",
-      "reconocer": ["Signos respiratorios y, en ponedoras, huevos deformes o puesta en caída. completar."],
-      "contagio": ["Se extiende rápido entre las aves del mismo aire. precisar."],
-      "prevenir": ["No mezclar lotes y consultar la vacunación con el veterinario. "],
-      "natural": [],
-      "veterinario": ["Consulta si baja la puesta de golpe o varias aves respiran mal. No hay tratamiento casero."],
-      "imagenes": [
-        { "alt": "Huevos de cáscara irregular junto a un huevo de forma normal. Ilustración para la bronquitis, sin usarlo como diagnóstico." }
+      "actualizado": "2026-12-11",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["coriza", "micoplasma"]
+      "declaracion": false,
+      "reconocer": [
+        "En el lote pueden aparecer tos, estornudos, lagrimeo y respiración ruidosa. Fíjate si se extiende a varias aves.",
+        "En ponedoras, apunta si caen los huevos de golpe o si aparecen varias cáscaras finas o deformes. Un huevo raro aislado no confirma bronquitis.",
+        "Los pollitos que se apagan, dejan de comer o respiran con esfuerzo necesitan atención rápida."
+      ],
+      "contagio": [
+        "Mantén separados a los grupos: el contacto entre aves y el material compartido favorecen el contagio.",
+        "Evita llevar calzado, cajas o utensilios del corral afectado a otro lote. El veterinario decide cuándo volver al manejo habitual."
+      ],
+      "prevenir": [
+        "Procura una cama seca y buena ventilación; limpia comederos y bebederos sin compartirlos con otros corrales.",
+        "Separa las nuevas incorporaciones antes de mezclarlas. Si crías varias edades, no juntes pollitos con adultos.",
+        "Revisa con tu veterinario el plan sanitario del gallinero según tu zona y el origen de las aves."
+      ],
+      "veterinario": [
+        "Llama si coinciden problemas respiratorios y caída de puesta, o si los signos se extienden. Indica cuándo empezaron y cómo han cambiado los huevos.",
+        "Si hay respiración con esfuerzo o muertes repentinas, llama de urgencia. Los signos pueden corresponder a otras enfermedades que también exigen atención rápida."
+      ],
+      "imagenes": [],
+      "relacionados": [
+        "coriza",
+        "micoplasma"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Manual MSD: bronquitis infecciosa en gallinas",
+          "url": "https://www.msdvetmanual.com/poultry/infectious-bronchitis/infectious-bronchitis-in-chickens"
+        }
+      ]
     },
     {
       "id": "gripe-aviar",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "viricas",
       "titulo": "Gripe aviar",
-      "resumen": "Enfermedad de declaración obligatoria. Si la sospechas, avisa a sanidad animal. No hay remedio casero.",
+      "resumen": "Ante muertes repentinas o varias aves enfermas de golpe, no intentes confirmarlo en casa. Llama de inmediato al servicio oficial de sanidad animal y al veterinario.",
       "metaTitulo": "Gripe aviar: avisa a sanidad animal | Granja Rentable",
-      "metaDescripcion": "La gripe aviar se comunica a los servicios veterinarios oficiales. No se trata en casa. Texto orientativo, pendiente de revisión.",
+      "metaDescripcion": "Gripe aviar: señales de alarma, aviso inmediato a sanidad animal y medidas de bioseguridad para gallineros.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
+      "actualizado": "2026-12-11",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
       "declaracion": true,
-      "todo": "el dueño debe añadir el teléfono o la oficina de sanidad animal de su comunidad y revisar el texto. No añadir remedios, dosis ni productos.",
       "reconocer": [
-        "Muertes repentinas, muchas aves enfermas a la vez, crestas o barbillas moradas, hinchazón de la cabeza, caída brusca de la puesta o signos nerviosos.",
-        "Estos signos no confirman la gripe. También pueden ser otra cosa. Aun así, no esperes a estar seguro."
+        "Sospecha si varias aves mueren sin explicación, si cuesta respirar o si aparece hinchazón en la cabeza o una cresta amoratada.",
+        "También puede caer la puesta o aparecer torpeza y diarrea. Puede haber muertes sin signos previos; no esperes a ver toda la lista."
       ],
       "contagio": [
-        "Puede entrar con aves silvestres, con aves nuevas o con equipo y calzado contaminados.",
-        "completar las vías cuando lo revise quien corresponda, sin bajar el aviso de declaración."
+        "Evita que las aves silvestres accedan al gallinero y al agua o pienso de tus gallinas.",
+        "Si sospechas un caso, restringe el acceso. No toques aves enfermas o muertas ni saques aves, huevos, cama o equipo hasta recibir instrucciones."
       ],
       "prevenir": [
-        "Evita que las silvestres coman y beban con tus gallinas.",
-        "No visites otro gallinero y el tuyo el mismo día sin limpiar el calzado.",
-        "No lleves aves enfermas a una feria, a otra casa ni al veterinario de clínica sin que sanidad animal te diga cómo moverlas."
+        "Mantén la comida y el agua bajo cubierta y protege los depósitos de agua de las aves silvestres.",
+        "Usa calzado exclusivo y limpia el material sin llevarlo de una granja a otra. Consulta las medidas oficiales vigentes en tu zona."
       ],
-      "natural": [],
       "veterinario": [
-        "Contacta hoy con los servicios veterinarios oficiales. En España, la oficina de sanidad animal de tu comunidad. En otros países, el servicio público de sanidad animal.",
-        "No des nada por tu cuenta. No hay remedio casero para la gripe aviar y esta ficha no lo va a ofrecer."
+        "Ante la sospecha, avisa de inmediato a sanidad animal y al veterinario por teléfono. Ten a mano la ubicación, la fecha de inicio y un recuento aproximado de aves enfermas o muertas.",
+        "No lleves aves a una consulta sin indicación previa, no manipules cadáveres y no hagas pruebas caseras. Si tuviste contacto y aparecen síntomas, consulta a un servicio de salud y menciona la exposición."
       ],
-      "imagenes": [
-        { "alt": "Gallinero cerrado, sin aves silvestres dentro. Ilustración para prevención, no para un ave enferma de archivo ajeno." }
+      "imagenes": [],
+      "relacionados": [
+        "newcastle",
+        "coriza"
       ],
-      "relacionados": ["newcastle", "coriza"]
+      "fuentes": [
+        {
+          "nombre": "OMSA: influenza aviar",
+          "url": "https://www.woah.org/es/enfermedad/influenza-aviar/"
+        },
+        {
+          "nombre": "MAPA: influenza aviar y medidas en España",
+          "url": "https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/influenza-aviar/influenza_aviar"
+        }
+      ]
     },
     {
       "id": "newcastle",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "viricas",
       "titulo": "Newcastle",
-      "resumen": "Enfermedad de declaración obligatoria. Cuellos torcidos y muertes no se tratan en casa: se avisa a sanidad animal.",
+      "resumen": "Muertes repentinas, problemas respiratorios y aves con el cuello torcido o dificultad para caminar requieren aviso urgente. La sospecha de Newcastle no se resuelve en casa.",
       "metaTitulo": "Newcastle: avisa a sanidad animal | Granja Rentable",
-      "metaDescripcion": "La enfermedad de Newcastle se comunica a los servicios veterinarios oficiales. Sin remedios caseros ni dosis. se publicará cuando esté revisada.",
+      "metaDescripcion": "Newcastle en gallinas: señales de alarma, bioseguridad y aviso inmediato al servicio veterinario oficial.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
+      "actualizado": "2026-12-11",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
       "declaracion": true,
-      "todo": "revisar con el dueño. Mantener el aviso a sanidad animal. No añadir remedios ni dosis. La vacuna, si se menciona, solo como decisión del veterinario, sin pauta.",
       "reconocer": [
-        "Signos respiratorios, diarrea, caída de la puesta y signos nerviosos, como el cuello torcido o la parálisis.",
-        "No se confirma en casa. Si lo ves, sobre todo con varias aves, avisa."
+        "Observa si varias aves tosen o respiran mal, si cae la puesta o si hay diarrea y decaimiento.",
+        "La falta de coordinación, un cuello torcido o la incapacidad para mantenerse en pie son señales de alarma. También puede haber muertes sin signos previos.",
+        "Ninguno de esos signos por sí solo distingue Newcastle de la gripe aviar o de otros problemas."
       ],
-      "contagio": ["Se contagia muy fácil entre aves. precisar vías en la redacción final, sin suavizar la declaración."],
-      "prevenir": ["Lote cerrado y no llevar aves a concentraciones si hay sospecha. La vacunación, donde se use, la marca el veterinario. no escribir una pauta."],
-      "natural": [],
+      "contagio": [
+        "Ante una sospecha, limita el acceso a la zona y no compartas equipos con otros corrales.",
+        "No saques aves, huevos, cama ni material hasta hablar con el servicio oficial. No traslades un ave para intentar que la vean sin avisar primero."
+      ],
+      "prevenir": [
+        "Separa las incorporaciones antes de juntarlas con el lote y protege agua y comida del contacto con aves silvestres.",
+        "Limpia el material de transporte y usa calzado exclusivo del gallinero. Consulta al veterinario el plan sanitario adecuado para tu zona."
+      ],
       "veterinario": [
-        "Avisa a los servicios veterinarios oficiales. En España, sanidad animal de tu comunidad. En otros países, el servicio público equivalente.",
-        "No des remedios caseros. No muevas las aves a otra granja."
+        "Avisa sin demora al servicio veterinario oficial y al veterinario. Indica cuándo empezaron los signos, cuántas aves están afectadas y si hubo movimientos recientes.",
+        "No manipules aves muertas ni intentes confirmar el caso en casa. Sigue las instrucciones sanitarias sobre qué hacer mientras llega ayuda."
       ],
-      "imagenes": [
-        { "alt": "Aves juntas en un gallinero. Ilustración. No usar una foto de un ave con signos nerviosos sacada de otro sitio." }
+      "imagenes": [],
+      "relacionados": [
+        "gripe-aviar",
+        "marek"
       ],
-      "relacionados": ["gripe-aviar", "marek"]
+      "fuentes": [
+        {
+          "nombre": "MAPA: enfermedad de Newcastle",
+          "url": "https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/newcastle/enf_newcastle"
+        }
+      ]
     },
     {
       "id": "marek",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "viricas",
       "titulo": "Marek",
-      "resumen": "Enfermedad vírica grave. Puede paralizar una pata o un ala. No tiene cura en casa. Borrador pendiente.",
+      "resumen": "La enfermedad de Marek puede causar debilidad o parálisis. Una pata estirada o un ojo gris pueden alertarte, pero no son una prueba: las lesiones y otras enfermedades pueden parecerse.",
       "metaTitulo": "Enfermedad de Marek en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador sobre Marek: parálisis, sin cura casera y sin dosis. se publicará cuando esté revisada.",
+      "metaDescripcion": "Enfermedad de Marek en gallinas: cojera, parálisis y cambios en el ojo. Cómo prevenir y cuándo pedir ayuda.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "el dueño confirma el texto. Marek es grave y no tiene cura casera. No afirmar en esta ficha que sea de declaración obligatoria: ese deber, en este borrador, queda escrito solo en gripe aviar y Newcastle. La vacuna, si se cita, es del primer día y la decide quien incuba o el veterinario, sin pauta ni marca.",
-      "reconocer": ["Una pata estirada hacia delante o un ala caída, en un ave joven, es un motivo para llamar al veterinario. completar sin convertir el signo en un diagnóstico seguro."],
-      "contagio": ["Se relaciona con la caspa y el polvo de las aves. redactar con cuidado."],
-      "prevenir": ["La prevención habitual es la vacuna al día de edad, antes de que el pollito se exponga. No se improvisa en casa. "],
-      "natural": [],
-      "veterinario": ["Consulta al veterinario. No hay cura en casa ni remedio que deba probarse mientras tanto."],
-      "imagenes": [
-        { "alt": "Ave joven sentada, con una pata extendida. Ilustración para Marek. El signo no confirma la enfermedad por sí solo." }
+      "actualizado": "2026-12-11",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["newcastle", "pollitos"]
+      "declaracion": false,
+      "reconocer": [
+        "Fíjate en una cojera que empeora, un ala caída o dificultad para alcanzar el agua y el comedero.",
+        "Algunas aves pierden el equilibrio; otras pueden mostrar cambios de color en el iris o en la forma de la pupila.",
+        "No fuerces al ave a caminar para comprobar si está paralizada. Mira si le cuesta incorporarse por sí sola."
+      ],
+      "contagio": [
+        "El material sucio del gallinero no debe pasar de un lote a otro. Mantén a los pollitos separados de las aves adultas y de sus útiles.",
+        "No prestes jaulas ni cajas sin limpiarlas. Consulta cómo manejar el grupo afectado antes de mover aves."
+      ],
+      "prevenir": [
+        "Pregunta al criador por el historial sanitario de las aves antes de comprarlas. Prepara la criadora con equipo limpio y exclusivo.",
+        "Retira la cama usada y limpia el alojamiento entre lotes. Atiende primero a los pollitos, con ropa y calzado limpios.",
+        "Pide al veterinario un plan preventivo adecuado: un manejo cuidadoso no descarta que aparezcan casos."
+      ],
+      "veterinario": [
+        "Consulta al ver una cojera progresiva, parálisis o cambios en el ojo. Cuenta si hay más aves afectadas y si son de la misma edad.",
+        "Si no puede levantarse, llegar al agua o tiene respiración difícil, pide atención urgente. Si varios animales enferman o mueren de golpe, llama antes de moverlos."
+      ],
+      "imagenes": [],
+      "relacionados": [
+        "newcastle",
+        "pollitos"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Manual MSD: enfermedad de Marek en aves de corral",
+          "url": "https://www.msdvetmanual.com/poultry/neoplasms-in-poultry/marek-s-disease-in-poultry"
+        }
+      ]
     },
     {
       "id": "coccidiosis",
+      "notaEditorial": "Juan Pablo González García, particular. Revisión: 18 de octubre de 2026. No es un diagnóstico ni incluye dosis. Si hay sangre en las heces o pollitos muy apagados, llama al veterinario. Fuentes orientativas: manuales de sanidad aviar.",
       "estado": "completo",
       "categoria": "parasitarias",
       "titulo": "Coccidiosis",
@@ -269,6 +363,15 @@
     },
     {
       "id": "acaro-rojo",
+      "tituloPagina": "Ácaro rojo y piojos",
+      "tituloPestana": "Ácaro rojo y piojos de las gallinas | Granja Rentable",
+      "apartadoPiojos": [
+        {"texto": "Los piojos de las gallinas son insectos pequeños que viven entre las plumas, sobre todo cerca de la cloaca, bajo las alas y en el cuello. A diferencia del ácaro rojo, que de día se esconde en las grietas del gallinero y sale de noche a picar, el piojo vive pegado al ave: si lo buscas, lo encuentras sobre la gallina, no en las paredes."},
+        {"titulo": "Cómo distinguirlos del ácaro rojo.", "texto": "El piojo se ve a simple vista sobre la piel y en la base de las plumas; el ácaro rojo casi nunca se ve sobre el ave de día. Los piojos dejan liendres, unos huevos blanquecinos pegados a la base de las plumas; el ácaro rojo no deja liendres. Y si el problema sigue igual después de limpiar a fondo el gallinero, sospecha de piojos: viven en el ave, no en las grietas."},
+        {"titulo": "Prevención.", "texto": "Revisa las aves nuevas antes de mezclarlas con el grupo, mirando bajo las alas y alrededor de la cloaca. Mantén disponible un baño de polvo con ceniza o tierra seca: las gallinas lo usan para controlar los parásitos externos. Y mantén la rutina de limpieza del gallinero igual que para el ácaro rojo: a menos carga, menos problemas."},
+        {"titulo": "Cuándo ir al veterinario.", "texto": "Si ves muchas liendres, aves inquietas que no paran de picarse o plumas rotas, consulta al veterinario. El producto, cuando hace falta, tiene que ser apto para aves y lo elige el veterinario. Esta ficha no trae dosis ni promete curar: es información orientativa."}
+      ],
+      "notaEditorial": "Juan Pablo González García, particular. Revisión: 18 de octubre de 2026. No es un diagnóstico ni incluye productos ni dosis. Si el lote sigue débil, llama al veterinario.",
       "estado": "completo",
       "categoria": "parasitarias",
       "titulo": "Ácaro rojo",
@@ -318,210 +421,428 @@
     },
     {
       "id": "piojos",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "parasitarias",
       "titulo": "Piojos y otros ácaros",
-      "resumen": "Se ven de día sobre la piel, a diferencia del ácaro rojo. Borrador: sin productos ni dosis.",
+      "resumen": "Los piojos viven entre las plumas y algunos ácaros permanecen sobre el ave. El picor y las plumas dañadas pueden alertar de su presencia, incluso de día.",
       "metaTitulo": "Piojos y ácaros en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador sobre piojos y ácaros distintos del ácaro rojo. Sin insecticidas caseros ni dosis. se publicará cuando esté revisada.",
+      "metaDescripcion": "Cómo reconocer piojos y ácaros en gallinas, distinguirlos del ácaro rojo y reducir el contagio. Consulta al veterinario si hay aves afectadas.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "redactar la diferencia con el ácaro rojo, cómo mirar la base de la pluma y la prevención. Prohibido recomendar insecticida de perro, baños o dosis.",
-      "reconocer": ["Insectos o huevos pegados en la base de la pluma, visibles de día, y aves que se rascan. completar."],
-      "contagio": ["Pasan por contacto entre aves. "],
-      "prevenir": ["Revisar aves nuevas y no amontonar. "],
-      "natural": ["Cepillar y limpiar el gallinero puede bajar la carga. No es una cura. no añadir polvos ni aceites."],
-      "veterinario": ["Si hay muchas aves afectadas o la cresta se pone pálida, consulta. No uses un producto de otra especie."],
-      "imagenes": [
-        { "alt": "Base de una pluma de gallina donde se buscarían piojos de día. Ilustración, sin foto de archivo." }
+      "actualizado": "2026-11-26",
+      "etiquetas": [
+        "sintomas",
+        "prevencion",
+        "natural"
       ],
-      "relacionados": ["acaro-rojo", "sarna-patas"]
+      "declaracion": false,
+      "reconocer": [
+        "Con buena luz, separa suavemente las plumas bajo las alas y alrededor de la cloaca, sin tirar de ellas. Mira la piel y la base de las plumas.",
+        "Los piojos pueden verse como insectos pequeños que se mueven entre las plumas. Sus huevos pueden quedar pegados a la base.",
+        "Algunos ácaros permanecen sobre el ave y pueden dejar restos oscuros alrededor de la cloaca. El ácaro rojo, en cambio, suele esconderse de día en las grietas del gallinero.",
+        "Las gallinas pueden rascarse mucho, perder plumas o estar inquietas. La palidez y la caída de puesta también pueden aparecer, pero tienen otras causas."
+      ],
+      "contagio": [
+        "El contacto entre aves facilita el paso de los parásitos de una a otra.",
+        "Las aves nuevas y el material de transporte compartido pueden introducirlos en el gallinero. No todos los parásitos sobreviven igual fuera del ave."
+      ],
+      "prevenir": [
+        "Separa las aves nuevas unas semanas y revisa su plumaje antes de juntarlas con el lote.",
+        "No amontones gallinas y revisa con regularidad la piel y las plumas.",
+        "Limpia las cajas de transporte, los nidales y las perchas. Evita compartir material sucio con otros corrales."
+      ],
+      "natural": [
+        "Retira la cama sucia y limpia las instalaciones. Esto ayuda a reducir la contaminación, pero no elimina necesariamente los parásitos que viven sobre las aves.",
+        "Mantén el alojamiento seco y facilita el acceso al agua y al pienso."
+      ],
+      "veterinario": [
+        "Consulta si encuentras parásitos o huevos adheridos a las plumas. El veterinario puede distinguir qué parásito está presente y decidir cómo actuar.",
+        "Si hay palidez marcada, debilidad o varias aves muy afectadas, llama el mismo día. No uses productos de otras especies."
+      ],
+      "imagenes": [
+        {
+          "alt": "Base de una pluma de gallina donde se buscarían piojos de día. Ilustración, sin foto de archivo."
+        }
+      ],
+      "relacionados": [
+        "acaro-rojo",
+        "sarna-patas"
+      ]
     },
     {
       "id": "lombrices",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "parasitarias",
       "titulo": "Lombrices",
-      "resumen": "La gallina come y adelgaza. El desparasitante lo decide el veterinario. Borrador sin dosis.",
+      "resumen": "Las lombrices intestinales pueden pasar desapercibidas o acompañarse de adelgazamiento y peor crecimiento. El aspecto de las heces por sí solo no confirma la causa.",
       "metaTitulo": "Lombrices en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador orientativo sobre lombrices intestinales. Sin productos ni dosis. se publicará cuando esté revisada.",
+      "metaDescripcion": "Lombrices en gallinas: adelgazamiento, cambios de apetito, higiene de cama y cuándo consultar al veterinario.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "redactar signos y prevención (rotación de parque, heces). No escribir nombre comercial ni dosis de desparasitante. No decir que un ajo o una calabaza curan.",
-      "reconocer": ["Adelgazan aunque coman. A veces se ve un gusano en las heces. no presentar eso como prueba única."],
-      "contagio": ["Los huevos están en el suelo y el ave los picotea. "],
-      "prevenir": ["No dejar el parque hecho barro y mover comederos. "],
-      "natural": [],
-      "veterinario": ["Pide una revisión de heces antes de desparasitar. La dosis no se copia de otra especie ni de otro año."],
-      "imagenes": [
-        { "alt": "Gallina delgada junto al comedero. Ilustración para la ficha de lombrices." }
+      "actualizado": "2026-12-11",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["coccidiosis", "carencias"]
+      "declaracion": false,
+      "reconocer": [
+        "Observa el peso y el apetito del lote, no solo el aspecto de una deposición. Apatía, plumaje descuidado o menor puesta pueden tener otras causas.",
+        "Si ves algo parecido a un gusano en las heces, toma una foto y pregunta al veterinario cómo aportar una muestra. No ver gusanos tampoco descarta el problema.",
+        "En aves jóvenes, apunta si unas dejan de crecer al ritmo de sus compañeras."
+      ],
+      "contagio": [
+        "Las heces pueden contaminar la cama y el suelo donde picotean las aves. Que la superficie parezca limpia no garantiza que esté libre de parásitos.",
+        "Evita llevar cama, tierra o útiles sucios entre corrales. No juntes aves nuevas con el lote antes de su revisión."
+      ],
+      "prevenir": [
+        "Retira la cama mojada, corrige fugas y evita que las gallinas defequen dentro del agua o del pienso.",
+        "Cuando el terreno lo permita, alterna las zonas de uso para reducir la acumulación de heces. La rotación no sustituye la higiene ni la revisión veterinaria.",
+        "Lleva un registro de peso y cambios de apetito; pide orientación sobre análisis de heces si hay pérdidas repetidas."
+      ],
+      "veterinario": [
+        "Consulta si varias aves pierden peso, hay diarrea persistente o ves parásitos en las heces. El veterinario puede decidir si conviene analizar una muestra.",
+        "La sangre en las heces, el decaimiento marcado o el rechazo de agua requieren atención el mismo día. No asumas que se trata de lombrices."
+      ],
+      "imagenes": [],
+      "relacionados": [
+        "coccidiosis",
+        "carencias"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Manual MSD: helmintiasis en aves de corral",
+          "url": "https://www.msdvetmanual.com/poultry/helminthiasis/helminthiasis-in-poultry"
+        }
+      ]
     },
     {
       "id": "digestivas",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "digestivas",
       "titulo": "Problemas digestivos",
-      "resumen": "Diarrea, buche duro o ave que no come. Hay muchas causas. Borrador pendiente.",
+      "resumen": "Diarrea, adelgazamiento y un buche que no se vacía no son lo mismo. Mira cuándo empezó el cambio, qué aves lo presentan y si siguen bebiendo.",
       "metaTitulo": "Problemas digestivos de las gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador sobre diarrea y otros problemas digestivos. Sin remedios ni dosis. Si hay sangre, mira también la coccidiosis y llama al veterinario.",
+      "metaDescripcion": "Problemas digestivos en gallinas: diarrea, buche que no se vacía, cambios de apetito y cuándo pedir ayuda.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas"],
-      "declaracion": false,
-      "todo": "separar, cuando se redacte, diarrea, impactación del buche y otras causas. No dar aceite, vinagre ni dosis. Si hay sangre, enlazar coccidiosis.",
-      "reconocer": ["Heces muy líquidas, buche que no se vacía o un ave que deja de comer. "],
-      "contagio": ["Unas causas se contagian y otras no. no simplificar."],
-      "prevenir": ["Agua limpia, pienso en buen estado y nada de comida enmohecida. "],
-      "natural": ["Agua fresca y comida a mano es apoyo. No cura. no añadir recetas."],
-      "veterinario": ["Si no come, si hay sangre, si hay varias aves o si el buche sigue duro al día siguiente, consulta."],
-      "imagenes": [
-        { "alt": "Bebedero limpio y comedero bajo techo. Ilustración para la ficha digestiva." }
+      "actualizado": "2026-12-11",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["coccidiosis", "lombrices"]
+      "declaracion": false,
+      "reconocer": [
+        "Una deposición cecal blanda ocasional puede ser normal. Busca cambios repetidos, plumas sucias alrededor de la cloaca, falta de apetito o sangre visible.",
+        "Un buche lleno al final del día no indica por sí solo un problema. Consulta si sigue claramente lleno antes de comer por la mañana o si el ave regurgita.",
+        "Anota si cambiaron el pienso, el acceso al agua o el comportamiento del lote. No aprietes ni vacíes el buche para averiguar qué tiene."
+      ],
+      "contagio": [
+        "Algunas causas son infecciosas o parasitarias; otras tienen que ver con el alimento, el agua o un problema del buche.",
+        "Si hay varias aves con heces anormales, mantén los útiles de ese corral separados. La coccidiosis es una posible causa, no un diagnóstico basado solo en el color."
+      ],
+      "prevenir": [
+        "Da pienso completo apropiado para la etapa, conservado en seco. Retira lo húmedo, mohoso o mezclado con heces.",
+        "Limpia los bebederos, comprueba que todos tengan acceso y retira la cama empapada.",
+        "Registra cambios en consumo y deposiciones antes de variar la ración por tu cuenta."
+      ],
+      "veterinario": [
+        "Llama el mismo día si hay sangre, dificultad para respirar, debilidad marcada o un ave que no bebe. En pollitos la valoración no debe demorarse.",
+        "Consulta si el buche no se vacía o si la diarrea se repite. Pregunta antes de trasladar al animal o recoger una muestra; no le fuerces líquidos por el pico."
+      ],
+      "imagenes": [],
+      "relacionados": [
+        "coccidiosis",
+        "lombrices"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Laboratorio de Salud Animal, Universidad de Guelph: signos digestivos en gallinas",
+          "url": "https://www.uoguelph.ca/ahl/content/diagnosing-enteric-disease-backyard-chickens"
+        }
+      ]
     },
     {
       "id": "carencias",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "carencias",
       "titulo": "Carencias nutricionales",
-      "resumen": "Huevo frágil, pico blando o patas torcidas pueden deberse a la ración. Borrador: aquí no hay dosis.",
+      "resumen": "Una alimentación desequilibrada puede afectar al crecimiento, los huesos y la calidad de la cáscara. Estos signos también pueden tener otras causas.",
       "metaTitulo": "Carencias nutricionales en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador sobre carencias de la ración. Sin dosis de vitaminas ni de calcio. El calcio de la puesta se explica en el curso, no como medicamento.",
+      "metaDescripcion": "Cómo reconocer posibles carencias nutricionales en gallinas y pollitos y prevenirlas con una ración adecuada. El diagnóstico lo da el veterinario.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "redactar con el curso. Enlazar la calculadora y la ficha de calcio del reto solo como manejo, no como tratamiento. No escribir gramos de vitamina ni de medicamento. El calcio a libre disposición en postura ya está en la calculadora: no duplicar una dosis nueva.",
-      "reconocer": ["Cáscara fina, huevos sin cáscara, pico blando o pollitos con las patas abiertas. dejar claro que hay otras causas."],
-      "contagio": ["No se contagia. Una ración pobre afecta al lote que la come."],
-      "prevenir": ["Pienso adecuado a la etapa y, en postura, calcio a libre disposición como ya explica el sitio. no inventar otra pauta."],
-      "natural": [],
-      "veterinario": ["Si hay deformidades, muchas cáscaras rotas o aves que no se tienen en pie, consulta. No des un complejo vitamínico al tuntún."],
-      "imagenes": [
-        { "alt": "Huevo de cáscara fina junto a un huevo normal. Ilustración para carencias. La cáscara frágil tiene varias causas." }
+      "actualizado": "2026-11-26",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["huevo-retenido", "pollitos"]
+      "declaracion": false,
+      "reconocer": [
+        "Las ponedoras pueden producir huevos con cáscara fina o sin cáscara. Un huevo aislado no confirma una carencia.",
+        "En aves jóvenes pueden aparecer retraso del crecimiento, debilidad o alteraciones en las patas y el pico.",
+        "Una caída de puesta, un plumaje pobre o dificultad para caminar también pueden tener otras causas, como enfermedades o lesiones.",
+        "El calcio, el fósforo y la vitamina D intervienen en la salud de los huesos. No se puede saber qué nutriente falta solo mirando al ave."
+      ],
+      "contagio": [
+        "Una carencia nutricional no se contagia de una gallina a otra.",
+        "Varias aves pueden presentar signos si comen la misma ración desequilibrada. También puede haber problemas individuales si alguna no logra acceder al comedero."
+      ],
+      "prevenir": [
+        "Usa un pienso completo adecuado a la etapa: arranque, crecimiento o puesta. No des pienso de ponedoras a los pollitos como ración habitual.",
+        "En postura, mantén el calcio a libre disposición como explica la calculadora de Granja Rentable. Es una medida de manejo, no un tratamiento.",
+        "No sustituyas el pienso completo por maíz, sobras o premios. Guarda el alimento seco y protegido de la humedad.",
+        "Consulta la calculadora de rentabilidad (https://granjarentable.com/calculadora.html) y la ficha sobre calcio y grit (https://granjarentable.com/blog/calcio-grit-gallinas-diferencias.html) como recursos de manejo, no como tratamiento."
+      ],
+      "natural": [],
+      "veterinario": [
+        "Consulta si aparecen deformidades, muchas cáscaras frágiles o aves que adelgazan. Lleva la etiqueta del pienso y explica qué más comen.",
+        "Si un ave no se sostiene en pie o deja de comer, llama el mismo día. No improvises suplementos para corregir una carencia sin confirmar."
+      ],
+      "imagenes": [
+        {
+          "alt": "Huevo de cáscara fina junto a un huevo normal. Ilustración para carencias. La cáscara frágil tiene varias causas."
+        }
+      ],
+      "relacionados": [
+        "huevo-retenido",
+        "pollitos"
+      ]
     },
     {
       "id": "huevo-retenido",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "puesta",
       "titulo": "Huevo retenido",
-      "resumen": "La gallina puja y el huevo no sale. Puede ser urgente. No lo saques ni eches aceite. Borrador.",
+      "resumen": "Una gallina que puja repetidamente sin poner, con la cola baja o dificultad para caminar, puede tener un huevo retenido. Requiere atención veterinaria urgente.",
       "metaTitulo": "Huevo retenido en la gallina | Granja Rentable",
-      "metaDescripcion": "Borrador: si una gallina puja y no pone, llama al veterinario el mismo día. No intentes sacar el huevo ni uses aceite. Sin dosis.",
+      "metaDescripcion": "Signos de posible huevo retenido en gallinas, prevención y atención veterinaria urgente. No intentes extraer el huevo en casa.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas"],
-      "declaracion": false,
-      "todo": "redactar signos (cola baja, pujo, cloaca hinchada) sin enseñar maniobras. Prohibido explicar cómo romper el huevo, cómo meter un dedo o cuánto aceite usar.",
-      "reconocer": ["Puja una y otra vez, va muy echada o deja de comer. completar con el dueño."],
-      "contagio": ["No se contagia. A veces se relaciona con un huevo grande o con una gallina joven."],
-      "prevenir": ["Ponedora en buen estado y ración de postura. no convertir la prevención en una promesa."],
-      "natural": [],
-      "veterinario": ["Es un motivo para llamar el mismo día. No intentes sacar el huevo, no lo rompas y no eches aceite ni lubricante."],
-      "imagenes": [
-        { "alt": "Gallina echada, aparte del grupo. Ilustración para el huevo retenido, sin mostrar una maniobra." }
+      "actualizado": "2026-11-26",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["prolapso", "carencias"]
+      "declaracion": false,
+      "reconocer": [
+        "La gallina entra y sale del nidal, puja repetidamente y no consigue poner.",
+        "Puede caminar con la cola baja, las patas separadas o quedarse echada. La cloaca puede verse hinchada.",
+        "Puede dejar de comer, estar débil o hacer pocas heces. Una dificultad respiratoria es una señal de alarma.",
+        "Estos signos también aparecen en otros problemas de puesta. No hace falta intentar localizar el huevo en casa para pedir ayuda."
+      ],
+      "contagio": [
+        "El huevo retenido no es contagioso.",
+        "Puede relacionarse con huevos grandes, el inicio de la puesta o problemas del aparato reproductor. Una alimentación desequilibrada o una mala condición corporal también pueden favorecerlo."
+      ],
+      "prevenir": [
+        "Ofrece una ración completa de postura y agua limpia siempre disponible.",
+        "Mantén a las ponedoras en buena condición corporal y facilita el movimiento.",
+        "Prepara nidales tranquilos y evita cambios bruscos de manejo. Estas medidas no garantizan que nunca ocurra."
+      ],
+      "natural": [],
+      "veterinario": [
+        "Llama al veterinario en cuanto sospeches una retención. No esperes a que pase la noche ni a que la gallina empeore.",
+        "Si está muy débil, respira con dificultad o no se sostiene, necesita atención de urgencia.",
+        "Mientras organizas la atención, mantenla tranquila y separada del lote. No presiones el abdomen ni intentes extraer o romper el huevo."
+      ],
+      "imagenes": [
+        {
+          "alt": "Gallina echada, aparte del grupo. Ilustración para el huevo retenido, sin mostrar una maniobra."
+        }
+      ],
+      "relacionados": [
+        "prolapso",
+        "carencias"
+      ]
     },
     {
       "id": "prolapso",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "puesta",
       "titulo": "Prolapso",
-      "resumen": "Asoma tejido rojo por la cloaca. Aparta a la gallina para que no la piquen y llama al veterinario. No lo empujes.",
+      "resumen": "Si queda tejido rojo o rosado fuera de la cloaca, puede haber un prolapso. Aparta a la gallina de sus compañeras y llama al veterinario de inmediato.",
       "metaTitulo": "Prolapso en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador sobre el prolapso: es urgente, sin maniobras caseras. se publicará cuando esté revisada. Llama al veterinario.",
+      "metaDescripcion": "Cómo reconocer un posible prolapso en gallinas y prevenir el picaje. Es una urgencia veterinaria: no manipules el tejido expuesto.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas"],
-      "declaracion": false,
-      "todo": "redactar sin enseñar a reintroducir el tejido. Avisar de que las demás lo picotean. Sin ungüentos ni dosis.",
-      "reconocer": ["Se ve tejido rojo saliendo de la cloaca después de poner o de pujar. "],
-      "contagio": ["No es contagioso, pero las otras gallinas pueden picarlo y empeorarlo en minutos."],
-      "prevenir": ["poner y luz sin exagerar, ración adecuada. No prometer que se evita siempre."],
-      "natural": [],
-      "veterinario": ["Aparta a la gallina ya, en penumbra si puedes, y llama al veterinario. No empujes el tejido hacia dentro."],
-      "imagenes": [
-        { "alt": "Gallina separada del lote, en un sitio tranquilo. Ilustración. No mostrar un primer plano gráfico de un prolapso de archivo ajeno." }
+      "actualizado": "2026-11-26",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["huevo-retenido", "coriza"]
+      "declaracion": false,
+      "reconocer": [
+        "Puede verse tejido rosado o rojo que permanece fuera de la cloaca tras la puesta o el pujo.",
+        "La gallina puede seguir pujando, estar inquieta o presentar manchas de sangre en las plumas cercanas.",
+        "El tejido expuesto puede hincharse, secarse o sufrir lesiones por picaje. No intentes comprobar su origen manipulándolo."
+      ],
+      "contagio": [
+        "No se contagia de un ave a otra.",
+        "Las compañeras pueden picotear el tejido expuesto y causar lesiones graves en poco tiempo.",
+        "Si varias aves presentan problemas de puesta, conviene revisar las condiciones que comparten."
+      ],
+      "prevenir": [
+        "Usa una ración adecuada a la etapa y evita que las ponedoras acumulen exceso de peso.",
+        "No fuerces la puesta con iluminación excesiva ni adelantes el estímulo luminoso antes de que las pollitas estén preparadas.",
+        "Facilita nidales tranquilos y suficiente espacio. Vigila el picaje y los problemas de puesta; no siempre se pueden prevenir."
+      ],
+      "natural": [],
+      "veterinario": [
+        "Aparta a la gallina de inmediato en un sitio limpio, tranquilo y con luz tenue para protegerla del picaje. Llama al veterinario sin demora.",
+        "No empujes el tejido hacia dentro ni lo manipules. No esperes a ver si se resuelve por sí solo.",
+        "Si sangra, está muy débil o el tejido cambia de color, comunica esos signos al veterinario al solicitar atención urgente."
+      ],
+      "imagenes": [
+        {
+          "alt": "Gallina separada del lote, en un sitio tranquilo. Ilustración. No mostrar un primer plano gráfico de un prolapso de archivo ajeno."
+        }
+      ],
+      "relacionados": [
+        "huevo-retenido",
+        "coriza"
+      ]
     },
     {
       "id": "pododermatitis",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "patas",
       "titulo": "Pododermatitis",
-      "resumen": "Costra o hinchazón en la planta del pie, a menudo con cama húmeda. No cortes la pata. Borrador.",
+      "resumen": "Una costra, hinchazón o dolor en la planta del pie puede indicar pododermatitis. El suelo, las perchas y el peso influyen en su aparición.",
       "metaTitulo": "Pododermatitis en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador sobre la pododermatitis o bumblefoot. Sin cortes ni dosis. Cama seca y veterinario si cojea o hay hinchazón.",
+      "metaDescripcion": "Cómo reconocer la pododermatitis en gallinas y prevenir lesiones en las patas con cama seca y perchas seguras. Consulta si hay cojera.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "redactar causas (perchas astilladas, cama húmeda, obesidad) y prevención. Prohibido explicar cómo abrir el absceso o qué pomada poner.",
-      "reconocer": ["Cojera y una costra o un bulto en la planta. "],
-      "contagio": ["No es una enfermedad que salte de ave a ave, aunque varias pueden sufrir la misma cama mala."],
-      "prevenir": ["Cama seca, perchas lisas y peso razonable. "],
-      "natural": ["Mejorar el suelo es manejo, no un tratamiento del absceso. no añadir recetas."],
-      "veterinario": ["Si cojea, si la planta está hinchada o si deja de apoyarla, consulta. No cortes ni aprietes la costra."],
-      "imagenes": [
-        { "alt": "Planta de una pata de gallina con una costra. Ilustración para la pododermatitis." }
+      "actualizado": "2026-11-26",
+      "etiquetas": [
+        "sintomas",
+        "prevencion",
+        "natural"
       ],
-      "relacionados": ["sarna-patas", "acaro-rojo"]
+      "declaracion": false,
+      "reconocer": [
+        "La gallina puede cojear, apoyar menos una pata o evitar subir a la percha.",
+        "En la planta del pie puede verse enrojecimiento, una costra oscura o una zona hinchada. No todas las costras indican lo mismo.",
+        "Una lesión puede complicarse con una infección y afectar tejidos más profundos. No levantes la costra para mirar debajo.",
+        "Las perchas astilladas, la cama húmeda y el exceso de peso favorecen las lesiones por roce o presión."
+      ],
+      "contagio": [
+        "La pododermatitis no suele transmitirse directamente de una gallina a otra.",
+        "Varias aves pueden sufrirla si comparten un suelo húmedo, áspero o sucio. Las bacterias del ambiente pueden entrar por una lesión de la piel."
+      ],
+      "prevenir": [
+        "Retira la cama mojada y corrige las fugas de agua de los bebederos.",
+        "Utiliza perchas lisas, sin astillas ni bordes cortantes, y con una superficie que permita apoyar bien las patas.",
+        "Evita saltos desde alturas excesivas y mantén un peso adecuado con alimentación equilibrada y espacio para moverse.",
+        "Revisa las plantas de los pies con regularidad y corrige los problemas del suelo antes de que aparezcan heridas."
+      ],
+      "natural": [
+        "Ofrece una superficie seca, limpia y cómoda, con agua y pienso fáciles de alcanzar.",
+        "Reducir la presión y el roce es una medida de apoyo. No sustituye la atención de una lesión o un absceso."
+      ],
+      "veterinario": [
+        "Consulta si hay cojera, hinchazón o una costra persistente. El veterinario debe valorar la profundidad de la lesión.",
+        "Si no apoya la pata, está muy decaída o la hinchazón aumenta, llama el mismo día.",
+        "No cortes, aprietes ni arranques la costra."
+      ],
+      "imagenes": [
+        {
+          "alt": "Planta de una pata de gallina con una costra. Ilustración para la pododermatitis."
+        }
+      ],
+      "relacionados": [
+        "sarna-patas",
+        "acaro-rojo"
+      ]
     },
     {
       "id": "sarna-patas",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "patas",
       "titulo": "Sarna de las patas",
-      "resumen": "Escamas levantadas y patas con costras. La confirma el veterinario. Borrador sin dosis ni vaselina como cura.",
+      "resumen": "Un ácaro puede provocar escamas levantadas, engrosamiento y costras en las patas. No todas las lesiones de las patas son sarna.",
       "metaTitulo": "Sarna de las patas en gallinas | Granja Rentable",
-      "metaDescripcion": "Borrador sobre la sarna de las patas. Sin dosis, sin baños y sin presentar la vaselina como cura. se publicará cuando esté revisada.",
+      "metaDescripcion": "Cómo reconocer la sarna de las patas en gallinas, reducir el contagio y saber cuándo consultar al veterinario. Sin remedios caseros.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "redactar. No recomendar vaselina, gasolina, aceite ni un antiparasitario con cantidad. El producto lo pone el veterinario.",
-      "reconocer": ["Las escamas de la pata se levantan y la pata se ve más gruesa y con costras. "],
-      "contagio": ["Pasa por contacto y por el suelo. "],
-      "prevenir": ["Revisar las patas de las aves nuevas. "],
-      "natural": [],
-      "veterinario": ["Consulta para confirmar que es sarna y no otra costra. No apliques un remedio de internet."],
-      "imagenes": [
-        { "alt": "Pata de gallina con las escamas levantadas. Ilustración para la sarna de las patas." }
+      "actualizado": "2026-11-26",
+      "etiquetas": [
+        "sintomas",
+        "prevencion",
+        "natural"
       ],
-      "relacionados": ["pododermatitis", "piojos"]
+      "declaracion": false,
+      "reconocer": [
+        "Las escamas de las patas se levantan y pueden aparecer costras irregulares. La pata parece más gruesa de lo habitual.",
+        "El ave puede caminar con dificultad o mostrar molestias al posarse. En casos avanzados puede haber deformaciones.",
+        "Una lesión por roce o una costra de la planta del pie puede tener otra causa. No arranques las escamas para comprobarlo."
+      ],
+      "contagio": [
+        "El ácaro se transmite principalmente por contacto entre aves.",
+        "Las aves infestadas pueden introducirlo en un lote nuevo. Las superficies y perchas compartidas también pueden contribuir a su propagación."
+      ],
+      "prevenir": [
+        "Revisa las patas de las aves nuevas y mantenlas separadas antes de incorporarlas al lote.",
+        "Limpia las perchas y cambia la cama sucia. Mantén el gallinero seco.",
+        "Revisa las patas de las compañeras si aparece una gallina afectada."
+      ],
+      "natural": [
+        "Mantén el suelo limpio y seco y facilita el acceso al comedero y al bebedero.",
+        "No desprendas las costras ni frotes la piel dañada. El manejo no elimina por sí solo la infestación."
+      ],
+      "veterinario": [
+        "Consulta al veterinario para confirmar si se trata de sarna u otra lesión. Él decide el producto adecuado si hace falta.",
+        "Si el ave no apoya la pata, tiene heridas o deja de comer, llama el mismo día."
+      ],
+      "imagenes": [
+        {
+          "alt": "Pata de gallina con las escamas levantadas. Ilustración para la sarna de las patas."
+        }
+      ],
+      "relacionados": [
+        "pododermatitis",
+        "piojos"
+      ]
     },
     {
       "id": "pollitos",
-      "estado": "borrador",
+      "estado": "completo",
       "categoria": "pollitos",
       "titulo": "Problemas de los pollitos",
-      "resumen": "Frío, ombligo sucio o pollito pegado por detrás. Si hay sangre en las heces, mira la coccidiosis. Borrador.",
+      "resumen": "Un pollito separado del grupo, con la cloaca obstruida o con el ombligo hinchado necesita que lo revises enseguida. Observa primero el ambiente y cómo se comporta el resto del lote.",
       "metaTitulo": "Problemas de los pollitos | Granja Rentable",
-      "metaDescripcion": "Borrador sobre pollitos fríos, pegados o con el ombligo mal. Sin dosis. La temperatura de la criadora está en el reto, como orientación.",
+      "metaDescripcion": "Problemas de los pollitos: frío, cloaca obstruida u ombligo hinchado. Cuándo revisar la criadora y llamar al veterinario.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion"],
-      "declaracion": false,
-      "todo": "redactar pegado de cloaca, onfalitis y frío sin dar temperaturas nuevas que contradigan el reto (la primera semana, muchos usan 32–35 °C como orientación). No añadir azúcares, antibióticos ni dosis.",
-      "reconocer": ["Se amontonan si tienen frío y se apartan de la lámpara si tienen calor. El ombligo húmedo o el trasero pegado necesitan revisión. "],
-      "contagio": ["El ombligo sucio y algunas diarreas sí se relacionan con el lote. no mezclar causas."],
-      "prevenir": ["Criadora limpia, agua alcanzable y no mezclar con adultas. "],
-      "natural": ["Calor correcto y agua limpia son manejo. No curan una infección. "],
-      "veterinario": ["Si hay varios débiles, ombligos sucios, muertes o heces con sangre, llama. La sangre también está en la ficha de coccidiosis."],
-      "imagenes": [
-        { "alt": "Pollitos bajo una lámpara de criadora, repartidos en círculo. Ilustración. Si se amontonan, suelen tener frío." }
+      "actualizado": "2026-12-11",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
       ],
-      "relacionados": ["coccidiosis", "carencias"]
+      "declaracion": false,
+      "reconocer": [
+        "Los pollitos amontonados bajo el calor pueden tener frío; si todos rehúyen la zona caliente, revisa si sobra calor o falta espacio para apartarse.",
+        "Comprueba que no haya heces pegadas bloqueando la cloaca. No tires de la costra ni le fuerces agua por el pico.",
+        "Un ombligo húmedo o hinchado junto con decaimiento o falta de apetito puede indicar un problema que requiere valoración veterinaria."
+      ],
+      "contagio": [
+        "El frío y la cloaca sucia no son diagnósticos de contagio. Aun así, una criadora sucia, agua contaminada o material compartido ponen en riesgo a todo el grupo.",
+        "Si varios se apagan o aparecen bajas, trata la situación como urgente y no mezcles ese lote con otros."
+      ],
+      "prevenir": [
+        "Prepara una zona templada y otra a la que puedan apartarse; observa cómo se distribuyen. Usa cama seca y una superficie firme que no resbale.",
+        "Revisa a diario que el agua esté limpia y al alcance y que todos lleguen al pienso de arranque.",
+        "Usa equipo exclusivo para la criadora, limpia entre lotes y atiende primero a los pollitos antes de entrar al corral de adultos."
+      ],
+      "veterinario": [
+        "Llama el mismo día si un pollito no bebe, no se sostiene, tiene la cloaca obstruida o el ombligo hinchado. Si hay esfuerzo respiratorio, muertes o varios afectados, pide ayuda urgente.",
+        "Cuenta al veterinario cuándo llegaron o nacieron, cómo se reparten por la criadora y si hay cambios en las heces. No les fuerces comida o líquidos."
+      ],
+      "imagenes": [],
+      "relacionados": [
+        "coccidiosis",
+        "carencias"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Penn State Extension: manejo de la criadora",
+          "url": "https://extension.psu.edu/brooding-of-domestic-fowl"
+        },
+        {
+          "nombre": "Laboratorio de Salud Animal, Universidad de Guelph: signos digestivos en gallinas",
+          "url": "https://www.uoguelph.ca/ahl/content/diagnosing-enteric-disease-backyard-chickens"
+        }
+      ]
     }
   ]
 }
