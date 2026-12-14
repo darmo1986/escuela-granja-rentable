@@ -18,6 +18,7 @@ RAIZ = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from textos import CLAVES, NOMBRE_PUBLICO, SECCIONES  # noqa: E402
 from editorial import CRITERIOS, enriquecer  # noqa: E402
+from listas_por_uso import SUBIR_A_LISTAS, bloque_listas_por_uso  # noqa: E402
 from pulir import AVISO_FICHA, AVISO_VET, EXCLUIR, FUSION, REDIR_FIJAS, VET_CATS, preparar, problemas_de_texto  # noqa: E402
 
 SITIO = "https://granjarentable.com"
@@ -682,10 +683,12 @@ def cuerpo_portada(productos, raiz):
 <p class="t-aviso"><strong>{esc(AVISO)}</strong></p>
 <p class="t-amazon-aviso"><strong>Importante para España y Latinoamérica:</strong> nuestros enlaces llevan a <strong>Amazon.com (Estados Unidos)</strong>, no a una tienda local. Solicitamos el idioma español cuando esté disponible. Comprueba que el vendedor envíe a tu país y revisa antes de pagar la moneda, el precio final, los posibles impuestos de importación, la garantía y la compatibilidad eléctrica si corresponde.</p>
 <p class="t-catalogo-rapido"><a class="btn gold" href="{raiz}recomendados.html">Ver la selección rápida de material y guías →</a></p>
+{SUBIR_A_LISTAS}
 </header>
 <nav class="t-rutas" aria-label="Familias de material">
 {familias}
 </nav>
+{bloque_listas_por_uso(productos, raiz)}
 {bloque_prioritarios(productos, raiz)}
 <section id="amazon" aria-labelledby="amazon-titulo">
 <h2 id="amazon-titulo">Encuentra y compara material</h2>
