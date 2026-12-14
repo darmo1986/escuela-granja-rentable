@@ -97,7 +97,7 @@ TITULO_MAX_EXTRA = {
     "problemas-gallinero-picaje-huevos-rotos-humedad": 90,
 }
 VERSION_ACTIVOS = "20261117-anuncios-arriba"
-VERSION_ESTILO = "20261213-anclas"
+VERSION_ESTILO = "20261214-anclas"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
