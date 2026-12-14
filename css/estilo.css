@@ -75,6 +75,8 @@ p { margin: .35em 0 .9em; }
 .skip:focus { left: 8px; }
 .wrap { width: min(1120px, calc(100% - 32px)); margin-inline: auto; }
 main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 18px 0 28px; }
+/* Deja visible la cabecera del destino al saltar bajo el menú fijo. */
+:where(main[id], main [id]) { scroll-margin-top: 9rem; }
 :focus-visible { outline: 3px solid var(--gd); outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
 .top :focus-visible { outline-color: #F3E2A4; box-shadow: 0 0 0 3px var(--gd); }
 
@@ -476,10 +478,16 @@ body:has(#cookie-banner) .wa-float { bottom: 104px; }
 .ficha-rapida dt{font-weight:800}
 .ficha-rapida dd{margin:0}
 @media(max-width:600px){.ficha-rapida dl{grid-template-columns:1fr}}
-.razas-tabla-wrap{display:block;overflow-x:auto;width:100%;max-width:100%;min-width:0;margin:1rem 0;contain:inline-size;-webkit-overflow-scrolling:touch}
-.razas-tabla{width:max-content;min-width:42rem;max-width:none;border-collapse:collapse}
+.razas-tabla-wrap{min-width:0;margin:1rem 0}
+.razas-scroll{display:block;overflow-x:auto;width:100%;max-width:100%;min-width:0;contain:inline-size;-webkit-overflow-scrolling:touch}
+.razas-scroll:focus-visible{outline:3px solid #245e30;outline-offset:-3px}
+.razas-scroll-aviso{margin:.5rem 0;padding:.5rem .75rem;background:#edf4ee;color:#183f28;border-left:3px solid #42704b;font-size:.9rem}
+.razas-tabla{width:100%;min-width:58rem;table-layout:fixed;border-collapse:collapse;overflow-wrap:anywhere}
 .razas-tabla th,.razas-tabla td{text-align:left;vertical-align:top;padding:.45rem .5rem;border-bottom:1px solid #d9d3c4}
 .razas-tabla th{background:#fff}
+.razas-tabla thead th:first-child{width:14%}
+.razas-tabla thead th:nth-child(2){width:14%}
+.razas-tabla thead th:nth-child(3){width:18%}
 #latinoamerica ul{padding-left:1.2rem}
 .huevo-color img,.raza-galeria img{max-width:100%;height:auto;border-radius:12px}
 .raza-galeria{display:grid;gap:1rem;margin:1rem 0;min-width:0}
