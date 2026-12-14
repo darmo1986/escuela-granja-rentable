@@ -24,7 +24,7 @@
 <link rel="icon" href="favicon.ico">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon.png" sizes="64x64" type="image/png">
-<link rel="stylesheet" href="css/estilo.css?v=20261123-menu">
+<link rel="stylesheet" href="css/estilo.css?v=20261214-menu">
 <script src="js/boot.js?v=20261117-anuncios-arriba"></script>
 <style>
 #gallos .raza-media img { width:100%; height:16rem; object-fit:contain; background:#f6faf7; }
@@ -78,94 +78,80 @@
 </select></label>
 <nav id="site-nav" class="nav" aria-label="Principal">
 <!-- menu:inicio -->
+<a data-nav="inicio" href="/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 14.5 16 6l10 8.5V26h-6.2v-7.2h-7.6V26H6V14.5z"/></svg></span><span class="nav-label">Inicio</span></a>
 <div class="nav-drop">
 <div class="nav-row">
-<a data-nav="curso" href="curso.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="currentColor"><ellipse cx="24.2" cy="9.2" rx="2.5" ry="5.2" transform="rotate(-38 24.2 9.2)"/><ellipse cx="26.4" cy="12.6" rx="2.2" ry="4.8" transform="rotate(-12 26.4 12.6)"/><ellipse cx="25.2" cy="16" rx="2.1" ry="4.4" transform="rotate(18 25.2 16)"/><ellipse cx="15.8" cy="16.2" rx="6.3" ry="4.5"/><path d="M12.4 14.4c-.2-2.8-1.6-4.6-4.2-5.4 2.4.6 3.8 2.4 4.2 5.4z"/><circle cx="8.4" cy="10.2" r="3.15"/><circle cx="7.1" cy="6.7" r="1.35"/><circle cx="9.3" cy="6.2" r="1.35"/><circle cx="11.1" cy="7.1" r="1.2"/><path d="M5.6 10.4 2.5 11.6l3.1 1z"/><path d="M3.2 24.2 14.5 22.4v7.3L3.2 31.2z"/><path d="M17.5 22.4 28.8 24.2v7L17.5 29.7z"/><path d="M14.5 22.4h3v7.3h-3z"/></g></svg></span><span class="nav-label">Aprender</span></a>
-<button class="nav-parent nav-tiendas nav-more" type="button" aria-expanded="false" aria-controls="nav-aprender" aria-label="Opciones de aprendizaje"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
-</div>
-<div class="nav-sub" id="nav-aprender">
-<a href="curso.html">Curso gratis</a>
-<a data-nav="articulos" href="blog/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Artículos</span></a>
-<a data-nav="guias" href="guias.html">Guías prácticas</a>
-<a href="blog/proteina.html">Proteína y forraje</a>
-<a data-nav="recursos-video" href="youtube/">Recursos de los vídeos</a>
-</div>
-</div>
-<div class="nav-drop">
-<div class="nav-row">
-<button class="nav-redes nav-tools nav-fichas" type="button" data-nav="razas" aria-haspopup="true" aria-expanded="false" aria-controls="nav-razas"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.2 21.6c.2-3.4 2.6-6 6.2-6.4 1.5-2.3 1.6-4.6.4-6.8-1.3.3-2.5.2-3.6-.5-1-.7-1.7-1.8-1.8-3.4 2 .9 3.5 1.8 4.4 3 1.3 1.8 1.4 3.9.5 6.2 1.3.5 2.2 1.4 2.6 2.7.5 1.6.2 3.2-.7 4.4-.9 1.2-2.3 1.9-4.2 2.1h-4.2c-2.2-.2-3.8-1.6-3.6-4.3zM22.4 12.2c1.2.4 2 .8 2.4 1.6.6 1.1.5 2.4-.1 3.8.7.5 1.1 1.2 1.2 2.1.2 1.4-.3 2.5-1.2 3.2-1 .8-2.2 1.1-3.6 1.1h-.4c.8-.8 1.3-1.8 1.4-3 .1-1-.2-1.9-.8-2.6.6-1.1.8-2.2.5-3.4-.2-.8-.6-1.5-1.2-2l1.8-.8z"/></svg></span><span class="nav-label">Razas y criaderos</span></button>
-<button class="nav-parent nav-more" type="button" aria-expanded="false" aria-controls="nav-razas" aria-label="Razas de aves y criaderos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+<a data-nav="razas" aria-current="page" href="/razas.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.2 21.6c.2-3.4 2.6-6 6.2-6.4 1.5-2.3 1.6-4.6.4-6.8-1.3.3-2.5.2-3.6-.5-1-.7-1.7-1.8-1.8-3.4 2 .9 3.5 1.8 4.4 3 1.3 1.8 1.4 3.9.5 6.2 1.3.5 2.2 1.4 2.6 2.7.5 1.6.2 3.2-.7 4.4-.9 1.2-2.3 1.9-4.2 2.1h-4.2c-2.2-.2-3.8-1.6-3.6-4.3zM22.4 12.2c1.2.4 2 .8 2.4 1.6.6 1.1.5 2.4-.1 3.8.7.5 1.1 1.2 1.2 2.1.2 1.4-.3 2.5-1.2 3.2-1 .8-2.2 1.1-3.6 1.1h-.4c.8-.8 1.3-1.8 1.4-3 .1-1-.2-1.9-.8-2.6.6-1.1.8-2.2.5-3.4-.2-.8-.6-1.5-1.2-2l1.8-.8z"/></svg></span><span class="nav-label">Razas</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-razas" aria-haspopup="true" aria-label="Abrir Razas"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
 </div>
 <div class="nav-sub" id="nav-razas">
-<a data-nav="razas-gallinas" href="razas.html#razas-gallinas"><span class="nav-label">Gallinas</span></a>
-<a data-nav="razas-pollos" href="pollos-engorde.html"><span class="nav-label">Pollos</span></a>
-<a data-nav="criaderos" href="criaderos.html"><span class="nav-label">Criaderos por país</span></a>
-<a data-nav="razas-gallos" href="razas.html#gallos"><span class="nav-label">Gallos</span></a>
-</div>
-</div>
-
-<div class="nav-drop">
-<div class="nav-row">
-<a data-nav="app" href="app.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M11 3h10a2 2 0 0 1 2 2v22a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zm1.8 2.6v17.2h6.4V5.6h-6.4zM14.6 24.8h2.8V26.6h-2.8z"/></svg></span><span class="nav-label">Aplicaciones</span></a>
-<button class="nav-parent nav-tiendas nav-more" type="button" aria-expanded="false" aria-controls="nav-aplicaciones" aria-label="Opciones de aplicaciones"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
-</div>
-<div class="nav-sub" id="nav-aplicaciones">
-<a href="app.html">Todas las aplicaciones</a>
-<a data-nav="gestion-gallinas" href="app-gallinas/"><span class="nav-label">Gestión de gallinas</span></a>
-<a data-nav="codornices-huevos" href="app-codornices/huevos/">Codornices para huevos</a>
-<a data-nav="codornices-carne" href="app-codornices/carne/">Codornices para carne</a>
-<a href="app.html#registro-pollos">Registro de pollos (Android)</a>
-<a href="https://granja-rentable-cuaderno-aves.diligentcandy2.chatgpt.site/">Cuaderno de aves</a>
+<a href="/razas.html#razas-gallinas">Todas las razas de gallinas</a>
+<a data-nav="pollos" href="/pollos-engorde.html">Pollos de engorde</a>
+<a href="/razas.html#gallos">Gallos</a>
+<a href="/razas.html#comparar-razas">Comparar razas</a>
+<a data-nav="test-razas" href="/test-razas.html">¿Qué raza me conviene?</a>
+<a data-nav="criaderos" href="/criaderos.html">Criaderos por país</a>
 </div>
 </div>
 <div class="nav-drop">
 <div class="nav-row">
-<button class="nav-redes nav-tools" type="button" data-nav="herramientas" aria-expanded="false" aria-controls="nav-herramientas"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 8h8v8H6zm12 0h8v8h-8zM6 20h8v6H6zm12 0h8v6h-8z"/></svg></span><span class="nav-label">Herramientas</span></button>
-<button class="nav-parent nav-more" type="button" aria-expanded="false" aria-controls="nav-herramientas" aria-label="Calculadoras, hoja de puesta, enfermedades y juegos"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+<a data-nav="guias" href="/guias.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Guías</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-guias" aria-haspopup="true" aria-label="Abrir Guías"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-guias">
+<a href="/guias.html">Guías prácticas</a>
+<a data-nav="articulos" href="/blog/">Artículos</a>
+<a href="/blog/proteina.html">Proteína y forraje</a>
+<a data-nav="enfermedades" href="/enfermedades.html">Enfermedades</a>
+<a data-nav="curso" href="/curso.html">Curso gratis</a>
+<a data-nav="recursos-video" href="/youtube/">Recursos de los vídeos</a>
+</div>
+</div>
+<a class="nav-ebooks" data-nav="ebooks" href="/ebooks/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Ebooks</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="herramientas" aria-expanded="false" aria-controls="nav-herramientas" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 8h8v8H6zm12 0h8v8h-8zM6 20h8v6H6zm12 0h8v6h-8z"/></svg></span><span class="nav-label">Herramientas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
 </div>
 <div class="nav-sub" id="nav-herramientas">
-<a data-nav="calculadora" href="calculadora.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 3.5h16a2.5 2.5 0 0 1 2.5 2.5v20a2.5 2.5 0 0 1-2.5 2.5H8A2.5 2.5 0 0 1 5.5 26V6A2.5 2.5 0 0 1 8 3.5zM10 7.2h12v4.6H10V7.2zM10 14.2h4v4h-4v-4zm6 0h4v4h-4v-4zM10 20.2h4v4h-4v-4zm6 0h4v4h-4v-4z"/></svg></span><span class="nav-label">Calculadora</span></a>
-<a data-nav="enfermedades" href="enfermedades.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="2.2"/><path fill="currentColor" d="M14.2 8.2h3.6v6h6v3.6h-6v6h-3.6v-6h-6v-3.6h6z"/></svg></span><span class="nav-label">Enfermedades</span></a>
-<a data-nav="calculadoras" href="calculadoras.html">Calculadoras y calendario</a>
-<a data-nav="hoja-puesta" href="hoja-registro-puesta.html">Hoja semanal de puesta</a>
-<a data-nav="juegos" href="juegos.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M13.2 4h12.2v8.6L14.2 28 4 17.6V8.8L8.6 4h4.6zm8.4 6.2a2.1 2.1 0 1 1-4.2 0 2.1 2.1 0 0 1 4.2 0z"/></svg></span><span class="nav-label">Juegos</span></a>
+<a data-nav="calculadora" href="/calculadora.html">Calculadora de rentabilidad</a>
+<a data-nav="calculadoras" href="/calculadoras.html">Calculadoras y calendario</a>
+<a data-nav="hoja-puesta" href="/hoja-registro-puesta.html">Hoja semanal de puesta</a>
+<a data-nav="app" href="/app.html">Aplicaciones</a>
+<a data-nav="descargas" href="/descargas/">Descargas gratis</a>
+<a data-nav="juegos" href="/juegos.html">Juegos</a>
 </div>
 </div>
 <div class="nav-drop">
 <div class="nav-row">
-<a data-nav="tienda" href="tienda/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4.5 13.2 16 4.2l11.5 9v14.2h-23V13.2zm2.6 1.4V25h17.8V14.6L16 7.4 7.1 14.6zM12.2 25v-6.4h7.6V25h-7.6z"/></svg></span><span class="nav-label">Tienda</span></a>
-<button class="nav-parent nav-tiendas" type="button" aria-expanded="false" aria-controls="nav-tiendas" aria-label="Opciones de tienda"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+<a data-nav="tienda" href="/tienda/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4.5 13.2 16 4.2l11.5 9v14.2h-23V13.2zm2.6 1.4V25h17.8V14.6L16 7.4 7.1 14.6zM12.2 25v-6.4h7.6V25h-7.6z"/></svg></span><span class="nav-label">Tienda</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-tienda" aria-haspopup="true" aria-label="Abrir Tienda"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
 </div>
-<div class="nav-sub" id="nav-tiendas">
-<a href="tienda/">Material avícola en Amazon</a>
-<a data-nav="merchandising" href="tienda/merchandising/">Tienda oficial de ropa y regalos</a>
-<a data-nav="comparativas" href="comparativas.html">Comparativas con vídeo</a>
-<a data-nav="ebooks" href="ebooks/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Ebooks</span></a>
+<div class="nav-sub" id="nav-tienda">
+<a href="/tienda/">Material avícola en Amazon</a>
+<a data-nav="comparativas" href="/comparativas.html">Comparativas con vídeo</a>
+<a data-nav="merchandising" href="/tienda/merchandising/">Ropa y regalos</a>
 </div>
 </div>
 <div class="nav-drop">
 <div class="nav-row">
-<button class="nav-redes" type="button" aria-expanded="false" aria-controls="nav-redes"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="3.3" fill="currentColor"/><circle cx="23" cy="7.5" r="3.3" fill="currentColor"/><circle cx="23" cy="24.5" r="3.3" fill="currentColor"/><path d="M11.1 14.6 20 8.8M11.1 17.4 20 23.2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="nav-label">Ayuda y redes</span></button>
-<button class="nav-parent nav-more" type="button" aria-expanded="false" aria-controls="nav-redes" aria-label="Contacto y redes sociales"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+<a data-nav="contacto" href="/contacto.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="3.3" fill="currentColor"/><circle cx="23" cy="7.5" r="3.3" fill="currentColor"/><circle cx="23" cy="24.5" r="3.3" fill="currentColor"/><path d="M11.1 14.6 20 8.8M11.1 17.4 20 23.2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="nav-label">Contacto</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-contacto" aria-haspopup="true" aria-label="Abrir Contacto"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
 </div>
-<div class="nav-sub" id="nav-redes">
-<a data-nav="contacto" href="contacto.html">Contacto</a>
-<a data-social="youtube" href="https://www.youtube.com/@GranjaRentable"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M12 9.2v13.6L24 16z"/></svg></span><span class="nav-label">YouTube</span></a>
-<a data-social="facebook" href="https://www.facebook.com/GranjaRentable"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M18.2 7.2h3.2V3.4h-3.2c-3.4 0-5.6 2.1-5.6 5.5v2.6H9.2V15h3.4V28h4.4V15h3.5l.6-3.5h-4.1v-2.4c0-1.1.4-1.9 1.2-1.9z"/></svg></span><span class="nav-label">Facebook</span></a>
-<a data-social="instagram" href="https://www.instagram.com/granjarentable"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.3"><rect x="6" y="6" width="20" height="20" rx="5.5"/><circle cx="16" cy="16" r="4.2"/></g><circle cx="22.6" cy="9.4" r="1.7" fill="currentColor"/></svg></span><span class="nav-label">Instagram</span></a>
-<a data-social="x" href="https://x.com/juanpab10242455"><span class="nav-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></span><span class="nav-label">X</span></a>
-<a data-social="tiktok" href="https://www.tiktok.com/@granjarentable"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M20.4 4.2h3.1a7.4 7.4 0 0 0 4.3 4.1v3.2a10.6 10.6 0 0 1-4.3-1.2v8.6a7.4 7.4 0 1 1-7.4-7.4c.3 0 .7 0 1 .1v3.3a4.2 4.2 0 1 0 2.9 4V4.2z"/></svg></span><span class="nav-label">TikTok</span></a>
+<div class="nav-sub" id="nav-contacto">
+<a href="/faq.html">Preguntas frecuentes</a>
+<a href="/contacto.html#whatsapp">Redes y WhatsApp</a>
 </div>
 </div>
-<a class="nav-wa" data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 4.2a10.6 10.6 0 0 0-9.1 16L5.4 26.6l6.6-1.6A10.6 10.6 0 1 0 16 4.2zm5.8 14.6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.6.2l-.7.8c-.1.2-.3.2-.5.1a7 7 0 0 1-3.4-3c-.2-.4.2-.4.7-1.2 0-.2 0-.3 0-.4l-.7-1.7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3a2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1 2.6c.2.2 1.7 2.6 4.1 3.6 1.5.6 2 .7 2.8.5.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .2-1.1l-.4-.2z"/></svg></span><span class="nav-label">WhatsApp</span></a>
-<a class="nav-extra" data-nav="afiliados" href="afiliados.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 14.2a3.4 3.4 0 1 0 0-6.8 3.4 3.4 0 0 0 0 6.8zm10.2.4a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zM4.8 25.2c.4-3.6 3.2-5.6 6.2-5.6s5.8 2 6.2 5.6H4.8zm10.2-.2c-.2-2.2.4-4.2 1.8-5.4 1.2-.4 2.6-.6 4-.2 2.4.6 3.8 2.4 4.2 5.6h-10z"/></svg></span><span class="nav-label">Afiliados</span></a>
-<a class="nav-extra nav-cta" data-nav="registro" href="registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span class="nav-label">Regístrate</span></a>
 <!-- menu:fin -->
+
+
 </nav>
 </div>
 </header>
 <p id="ref-note" class="ref-note" hidden></p>
 <main id="contenido">
+<nav class="ruta" aria-label="Ruta"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Razas</li></ol></nav>
+
 <section class="page-hero">
 <p class="kicker">Razas y líneas</p>
 <h1>Razas de gallinas, gallos y pollos de engorde</h1>
@@ -408,7 +394,7 @@
 <div class="raza-body">
 <h3><a href="razas/ameraucana.html">Ameraucana</a></h3>
 <p>La Ameraucana es una gallina estadounidense de huevos azules. Tiene cola, barba y patillas; no es lo mismo que una Araucana ni que…</p>
-<p class="fine"><a href="razas/ameraucana.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/ameraucana.html" aria-label="Ver la ficha de Ameraucana">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Es originaria de Italia y está vinculada a la zona de Ancona, en las Marcas. Se difundió a través de criadores británicos durante el siglo XIX. Se han seleccionado variedades de cresta simple y de cresta rosa. Huevo. Es una opción para quien busca puesta de cáscara blanca y un ave ligera, no una raza pesada orientada a carne. Blanco. El moteado de las plumas no anticipa el color del huevo. The Livestock Conservancy recoge unas 220 unidades anuales como referencia de la raza. Úsala para comparar fichas, no para presupuestar una cantidad fija: la estirpe, la edad y el manejo pueden cambiar mucho la puesta." data-fichas-etiquetas="puesta video">
@@ -419,7 +405,7 @@
 <div class="raza-body">
 <h3><a href="razas/ancona.html">Ancona</a></h3>
 <p>La Ancona es una ponedora mediterránea ligera. Pone huevos blancos y se mueve mucho por el corral; su plumaje negro salpicado de blanco la…</p>
-<p class="fine"><a href="razas/ancona.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/ancona.html" aria-label="Ver la ficha de Ancona">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, en Andalucía. El Ministerio de Agricultura (MAPA) la describe como «la gallina española más antigua de cuantas aparecen reflejadas en los libros». Hoy está sobre todo en la campiña de Sevilla y Córdoba, con núcleos en Cádiz y Huelva. Huevo. Hoy se considera sobre todo una raza ornamental o de exposición. Blanco, grande: de 70 a 80 g según el MAPA. Entre 160 y 200 huevos al año. El MAPA da 165 , y The Livestock Conservancy, de 160 a 200." data-fichas-etiquetas="puesta video ornamental espanola">
@@ -431,7 +417,7 @@
 <h3><a href="razas/andaluza-azul.html">Andaluza azul</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona española de tipo mediterráneo y plumaje azul. Está en el Catálogo Oficial de Razas de Ganado de España como raza autóctona…</p>
-<p class="fine"><a href="razas/andaluza-azul.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/andaluza-azul.html" aria-label="Ver la ficha de Andaluza azul">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Chile. El nombre viene de la zona de Arauco, cuyos pueblos indígenas resistieron a los españoles, por lo que sus gallinas se cruzaron poco con las europeas. El profesor Salvador Castelló la describió en 1914 y la presentó en el Congreso Mundial de Avicultura de La Haya en 1921. Llegó a Estados Unidos en 1924, y la APA la aceptó en 1976. Huevo. Azul, de mediano a grande. El Poultry Club británico habla de huevo azul o verde, de cáscara fuerte. Entre 150 y 200 huevos al año en su mejor época." data-fichas-etiquetas="puesta color video">
@@ -442,7 +428,7 @@
 <div class="raza-body">
 <h3><a href="razas/araucana.html">Araucana</a></h3>
 <p>Gallina de origen chileno que pone huevo azul. El color está en toda la cáscara, no solo por fuera.</p>
-<p class="fine"><a href="razas/araucana.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/araucana.html" aria-label="Ver la ficha de Araucana">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Australia, a partir de la Orpington negra importada de Inglaterra entre 1890 y 1900. Los criadores australianos la seleccionaron para poner y la cruzaron con Menorca, Leghorn blanca y Langshan. El nombre viene de «Australian Black Orpington». La APA la reconoció en 1929. Doble propósito: sobre todo huevo, y también carne. De crema a marrón claro, mediano a grande. La Universidad Estatal de Oklahoma lo da como marrón. Más de 250 huevos al año en patio." data-fichas-etiquetas="puesta doble video">
@@ -453,7 +439,7 @@
 <div class="raza-body">
 <h3><a href="razas/australorp.html">Australorp</a></h3>
 <p>Gallina negra con brillo verde, criada en Australia para poner. Tiene el récord de puesta: 364 huevos en 365 días.</p>
-<p class="fine"><a href="razas/australorp.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/australorp.html" aria-label="Ver la ficha de Australorp">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Indonesia, isla de Java, en la zona de Kedu (Temanggung, Java Central). Es una raza local antigua, usada desde hace siglos con fines religiosos y místicos. Llegó a Europa en 1998, de la mano del criador holandés Jan Steverink. No tiene estándar oficial de la APA. Ornamental y de conservación. También se come, pero no se cría por producción. Crema o teñido, pequeño o mediano, de unos 45 g. No pone huevos negros, pese a lo que dicen muchos anuncios: la sangre también es roja. Entre 60 y 120 huevos al año, según la línea y el manejo. Pone por tandas de 20 a 30 huevos y luego descansa un tiempo. No es una ponedora de producción." data-fichas-etiquetas="video ornamental">
@@ -464,7 +450,7 @@
 <div class="raza-body">
 <h3><a href="razas/ayam-cemani.html">Ayam Cemani</a></h3>
 <p>Gallina negra por dentro y por fuera: plumas, piel, cresta, carne y huesos son negros. Pone huevo crema y es más ornamental que ponedora.</p>
-<p class="fine"><a href="razas/ayam-cemani.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/ayam-cemani.html" aria-label="Ver la ficha de Ayam Cemani">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Países Bajos, en la comarca de Barneveld. Entre 1850 y 1875 se cruzaron gallinas locales con razas asiáticas (Cochin, Brahma y sobre todo Langshan) para tener huevos marrones grandes todo el año, también en invierno. Se estandarizó en los Países Bajos en 1922 y llegó al Reino Unido hacia 1921. Doble propósito: huevo y carne. Marrón muy oscuro, de rojizo a marrón, grande. Alrededor de 180 huevos al año. La Universidad Estatal de Oklahoma dice «hasta unos 300», que es un máximo, no una media." data-fichas-etiquetas="doble video marron-oscuro">
@@ -475,7 +461,7 @@
 <div class="raza-body">
 <h3><a href="razas/barnevelder.html">Barnevelder</a></h3>
 <p>Gallina holandesa de huevo marrón muy oscuro. La variedad más común es la de doble ribete (marrón rojizo con doble borde negro).</p>
-<p class="fine"><a href="razas/barnevelder.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/barnevelder.html" aria-label="Ver la ficha de Barnevelder">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Se formó en Estados Unidos entre 1850 y 1890, con aves grandes de patas emplumadas traídas de China por el puerto de Shanghái y algo de sangre de aves de Chittagong (hoy Bangladés). El nombre viene del río Brahmaputra. En 1852, nueve aves enviadas a la reina Victoria la hicieron famosa en Inglaterra. Doble propósito, sobre todo carne (pollo grande para asar y capón). También pone huevos. Marrón medio, de mediano a grande. Entre 150 y 200 huevos al año. The Livestock Conservancy dice «hasta 200» , y la Extensión de la Universidad Estatal de Oklahoma, de 150 a 180 según el color." data-fichas-etiquetas="carne doble video">
@@ -486,7 +472,7 @@
 <div class="raza-body">
 <h3><a href="razas/brahma.html">Brahma</a></h3>
 <p>Una de las gallinas más grandes, con patas emplumadas. Es muy mansa, pone bien en invierno y resiste mucho el frío.</p>
-<p class="fine"><a href="razas/brahma.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/brahma.html" aria-label="Ver la ficha de Brahma">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Nettie Metcalf desarrolló la raza en Warren, Ohio. El nombre alude tanto al apodo del estado como al color de la semilla del castaño de Ohio. No es una variedad de Rhode Island Red, aunque ambas compartan parte de su historia. Doble propósito: huevos y carne. Las líneas seleccionadas para poner no representan a todos los lotes, y no conviene elegirla pensando únicamente en un número de huevos. Marrón, de tamaño mediano a grande según la ficha de la raza. La referencia histórica que recoge The Livestock Conservancy es de 150 a 200 huevos al año. La entidad cita cifras superiores en algunas líneas seleccionadas para puesta, sin que eso sea una garantía de compra." data-fichas-etiquetas="doble video">
@@ -497,7 +483,7 @@
 <div class="raza-body">
 <h3><a href="razas/buckeye.html">Buckeye</a></h3>
 <p>La Buckeye es una gallina estadounidense de doble propósito, con plumaje caoba y cresta de guisante.</p>
-<p class="fine"><a href="razas/buckeye.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/buckeye.html" aria-label="Ver la ficha de Buckeye">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Brasil, estado de Piauí, en el nordeste. La investigación de 2020 incluyó aves de un núcleo de conservación en Teresina. Doble propósito: huevos y carne. Se cría en sistemas extensivos de pequeña escala. Variable: el artículo describe cáscaras marrones, amarillentas y azul verdosas. No todas las aves ponen el mismo color." data-fichas-etiquetas="doble color">
@@ -508,7 +494,7 @@
 <div class="raza-body">
 <h3><a href="razas/canela-preta.html">Canela-Preta</a></h3>
 <p>La Canela-Preta es una gallina criolla de Piauí, Brasil, de doble propósito. El plumaje suele ser negro y el color del huevo varía entre…</p>
-<p class="fine"><a href="razas/canela-preta.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/canela-preta.html" aria-label="Ver la ficha de Canela-Preta">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Brasil, sudoeste del estado de Bahía. Se documenta en sistemas rurales y en un núcleo de conservación de Itapetinga. Doble propósito: carne y huevos. La población se mantiene en explotaciones familiares." data-fichas-etiquetas="doble">
@@ -519,7 +505,7 @@
 <div class="raza-body">
 <h3><a href="razas/caneluda-do-catole.html">Caneluda do Catolé</a></h3>
 <p>La Caneluda do Catolé es una gallina criolla de Bahía, Brasil, de patas largas y doble propósito.</p>
-<p class="fine"><a href="razas/caneluda-do-catole.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/caneluda-do-catole.html" aria-label="Ver la ficha de Caneluda do Catolé">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España. Según el Ministerio de Agricultura (MAPA), es posiblemente la raza que trajeron los árabes. Hoy se cría en toda España, sobre todo en Castilla-La Mancha, Castilla y León y Madrid. Huevo. No se considera buena para carne. Blanco puro, con la cáscara dura. El huevo pesa 60 g como mínimo y, en las gallinas seleccionadas, unos 64 g de media. Entre 110 y 140 huevos al año en los lotes estudiados hoy, según la alimentación y el manejo." data-fichas-etiquetas="puesta video espanola">
@@ -531,7 +517,7 @@
 <h3><a href="razas/castellana-negra.html">Castellana negra</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona española, ligera y negra con reflejos verdeazulados. Pone huevo blanco.</p>
-<p class="fine"><a href="razas/castellana-negra.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/castellana-negra.html" aria-label="Ver la ficha de Castellana negra">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La variedad blanca está ligada a la abadía de Notre-Dame du Lac, en Oka, Quebec, y al hermano Wilfred Chatelain. Más tarde se seleccionó la variedad aperdizada en Alberta. Doble propósito: puesta y carne. Encaja mejor en una granja que necesita un ave para clima frío que en un gallinero que pasa gran parte del año con calor. Marrón claro, a veces con matiz rosado. The Livestock Conservancy cita hasta unos 220 huevos anuales y destaca la puesta invernal. Ese máximo describe el potencial de la raza según esa fuente, no una producción garantizada. Algunas hembras se encluecan." data-fichas-etiquetas="doble video">
@@ -542,7 +528,7 @@
 <div class="raza-body">
 <h3><a href="razas/chantecler.html">Chantecler</a></h3>
 <p>La Chantecler se desarrolló en Canadá para producir huevos y carne en inviernos fríos.</p>
-<p class="fine"><a href="razas/chantecler.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/chantecler.html" aria-label="Ver la ficha de Chantecler">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="China, en la región de Shantung, al norte de Shanghái, donde se llamaba «Ju-chin». Llegó a Europa y a Estados Unidos en la década de 1840 y la APA la admitió en 1874. Doble propósito y ornamental; sobre todo se cría por su carácter y como clueca. Marrón, de mediano a grande. Entre 150 y 200 huevos al año cuando no está clueca. En la práctica pone menos, porque se pone clueca a menudo. La tabla de la Conservancy da «hasta 140» como cifra prudente." data-fichas-etiquetas="doble video ornamental">
@@ -553,7 +539,7 @@
 <div class="raza-body">
 <h3><a href="razas/cochinchina.html">Cochinchina</a></h3>
 <p>Gallina gigante y mansa, con las patas emplumadas hasta los dedos. Es la mejor clueca que hay: incuba huevos de otras aves.</p>
-<p class="fine"><a href="razas/cochinchina.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/cochinchina.html" aria-label="Ver la ficha de Cochinchina">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La Cornish, llamada también Indian Game (Combatiente Indio), es una raza inglesa originaria de Cornualles, creada en el siglo XIX. Nació del cruce de gallos de combate malayos y Old English Game con gallinas locales, buscando un ave de carne con el pecho ancho y musculoso, y se convirtió en la raza de carne por excelencia del mundo anglosajón: es la base de los pollos de engorde modernos, porque el cruce Cornish × Plymouth Rock dio el broiler industrial. La variedad Dark (oscura) es la más conocida y la que representa a la raza en esta ficha. En España se la conoce sobre todo por su nombre inglés, Cornish, y se cría en pequeños lotes de aficionados y en granjas de carne de calidad. Carne: es su vocación histórica y su valor principal —el pollo Cornish, de crecimiento lento y carne firme y sabrosa, es un producto de calidad para venta directa y restauración. También sirve como madre y nodriza por su carácter clueco, y como raza ornamental de exposición, donde su cuerpo ancho y su plumaje duro se valoran mucho. No es una raza para quien busca muchos huevos. Crema o marrón claro. El tamaño suele ser pequeño o mediano. Menos de 160 huevos al año según The Livestock Conservancy. No es una raza especializada en puesta." data-fichas-etiquetas="carne">
@@ -564,7 +550,7 @@
 <div class="raza-body">
 <h3><a href="razas/cornish.html">Cornish</a></h3>
 <p>La Cornish, llamada también Indian Game (Combatiente Indio), es una raza inglesa originaria de Cornualles, creada en el siglo XIX.</p>
-<p class="fine"><a href="razas/cornish.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/cornish.html" aria-label="Ver la ficha de Cornish">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Reino Unido, en Cambridge. La crearon los genetistas Reginald Punnett y Michael Pease a partir de la Legbar dorada (de Leghorn parda y Plymouth Rock barrada), la Leghorn blanca y la Araucana crema, que le dio el moño y el huevo azul. El Poultry Club británico la estandarizó en 1958. Huevo. Azul, verde u oliva. Mediano. De 180 a 200 huevos al año, según la estirpe. La Universidad Estatal de Oklahoma habla de unos 4 huevos medianos por semana." data-fichas-etiquetas="puesta color video">
@@ -575,7 +561,7 @@
 <div class="raza-body">
 <h3><a href="razas/cream-legbar.html">Cream Legbar</a></h3>
 <p>Gallina británica con moño que pone huevo azul. Es <strong>autosexable</strong>: se distingue el macho de la hembra al nacer por el plumón.</p>
-<p class="fine"><a href="razas/cream-legbar.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/cream-legbar.html" aria-label="Ver la ficha de Cream Legbar">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La Cubalaya es la gallina autóctona de Cuba, creada en el siglo XIX a partir de aves de combate asiáticas (malayas y de Sumatra) llevadas a la isla a través de Filipinas, cruzadas con gallinas locales. Es, por tanto, una raza de origen oriental criada en el Caribe, y su nombre une Cuba y el gallo malayo («Cubalaya»). Se seleccionó por su porte erguido, su cola larga y su carácter, y se convirtió en el ave de corral típica de las fincas cubanas. En Europa se cría sobre todo como raza ornamental y de exposición, apreciada por su silueta inconfundible y su variedad de colores. Ornamental y de exposición en primer lugar: su porte erguido, su cola larga y baja y su variedad de colores la hacen una de las razas más vistosas del corral. También es ave de carne ligera en Cuba, donde el pollo Cubalaya es tradicional, y una raza de conservación genética por su origen asiático. En una granja rentable, su papel es el de raza de imagen: la que se fotografía y la que se enseña a los visitantes. De blanco a ligeramente teñido. El huevo suele ser pequeño o mediano. Unos 125–175 huevos al año según The Livestock Conservancy. Es una referencia, no una garantía para cada ave." data-fichas-etiquetas="video ornamental">
@@ -586,7 +572,7 @@
 <div class="raza-body">
 <h3><a href="razas/cubalaya.html">Cubalaya</a></h3>
 <p>La Cubalaya es la gallina autóctona de Cuba, creada en el siglo XIX a partir de aves de combate asiáticas (malayas y de Sumatra) llevadas a…</p>
-<p class="fine"><a href="razas/cubalaya.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/cubalaya.html" aria-label="Ver la ficha de Cubalaya">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Es difícil saberlo con seguridad: hay registros de gallinas de cuello desnudo en muchas partes de Europa y de Oriente Medio. La raza de exposición se asocia a Transilvania (hoy Rumanía), y fue más popular en Austria y Alemania (110 ejemplares en la exposición de Leipzig de 1907). Doble propósito: huevo y carne. Marrón claro o crema. No encontramos una cifra anual fiable para la raza; varía mucho entre estirpes y gallinas criollas." data-fichas-etiquetas="doble">
@@ -597,7 +583,7 @@
 <div class="raza-body">
 <h3><a href="razas/cuello-desnudo.html">Cuello desnudo</a></h3>
 <p>Gallina sin plumas en el cuello por un gen dominante, el gen <em>Na</em>. Por tener menos plumas, aguanta mejor el calor.</p>
-<p class="fine"><a href="razas/cuello-desnudo.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/cuello-desnudo.html" aria-label="Ver la ficha de Cuello desnudo">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La Delaware nació en 1940 en el estado de Delaware (Estados Unidos), de la mano del criador George Ellis. Era un criador de Barred Plymouth Rock y New Hampshire, y el cruce entre ambas dio lugar a unas aves blancas, de crecimiento rápido y buena puesta, que se criaron al principio como pollos de carne y hoy están en la lista de razas en vigilancia de The Livestock Conservancy, en recuperación. La Delaware es una raza de doble aptitud, útil tanto para carne como para huevo. Su crecimiento rápido y su buena puesta la hacen una gallina «todoterreno» para la granja familiar: produce huevos marrones grandes y, a la vez, da pollos de buen tamaño para carne. Marrón, habitualmente claro. Los huevos suelen ser grandes o extragrandes. Hasta 200 huevos al año según The Livestock Conservancy. La puesta real depende de la línea y del manejo." data-fichas-etiquetas="doble">
@@ -608,7 +594,7 @@
 <div class="raza-body">
 <h3><a href="razas/delaware.html">Delaware</a></h3>
 <p>La Delaware es una de las razas americanas de doble aptitud más valoradas. Blanca con la esclavina y la cola barradas en negro, es una…</p>
-<p class="fine"><a href="razas/delaware.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/delaware.html" aria-label="Ver la ficha de Delaware">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Se documenta en el territorio que hoy es Estados Unidos desde el siglo XVIII. Su origen anterior no está resuelto: las explicaciones históricas discrepan, así que no conviene atribuirle una sola procedencia europea o caribeña como si estuviera confirmada. Doble propósito, con tradición de buena puesta. También aporta carne a escala familiar, sin ser equivalente a un pollo comercial de engorde. Marrón de intensidad variable, habitualmente de tamaño mediano en la referencia consultada. The Livestock Conservancy recoge una media histórica de 230 a 275 huevos anuales. Es un dato histórico: la puesta de una línea que compres hoy puede ser distinta." data-fichas-etiquetas="doble video">
@@ -619,7 +605,7 @@
 <div class="raza-body">
 <h3><a href="razas/dominique.html">Dominique</a></h3>
 <p>La Dominique es una gallina barrada de doble propósito, criada desde hace siglos en Norteamérica.</p>
-<p class="fine"><a href="razas/dominique.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/dominique.html" aria-label="Ver la ficha de Dominique">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Se vincula con el sureste de Inglaterra y toma su nombre de Dorking, en Surrey. Hay referencias históricas a aves europeas de cinco dedos, pero eso no permite asegurar una genealogía directa para cada población moderna. Doble propósito, principalmente carne, y también huevo. Su interés para una granja familiar está en combinar una raza de mesa con una puesta útil, no en igualar la velocidad de una línea industrial. Blanco o crema. El tamaño descrito por la fuente va de mediano a grande. The Livestock Conservancy recoge unas 170 a 190 unidades anuales como orientación. La propensión a encluecarse puede interrumpir la puesta. Pregunta por los registros de la línea concreta si la producción de huevos será central." data-fichas-etiquetas="carne doble video">
@@ -630,7 +616,7 @@
 <div class="raza-body">
 <h3><a href="razas/dorking.html">Dorking</a></h3>
 <p>La Dorking es una raza inglesa de doble propósito conocida por su aptitud de mesa y por sus cinco dedos.</p>
-<p class="fine"><a href="razas/dorking.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/dorking.html" aria-label="Ver la ficha de Dorking">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, islas de Ibiza y Formentera. Las primeras menciones datan de 1867, y ha estado en casi todas las casas rurales ibicencas. Está en el Catálogo Oficial de Razas de Ganado de España como raza autóctona. En el MAPA figura como «Gallina Ibicenca». Doble propósito, con el uso principal en carne y también huevos. En las fincas se cría para autoconsumo y se mantiene la aptitud mixta. Blanco cremoso-grisáceo pálido. Los huevos son grandes, de 60 a 75 g según el Govern balear, con la cáscara de color crema claro. Unas 120 huevos al año, según el Govern balear. Es semiprecoz: empieza a poner entre los 5 y los 6 meses. El MAPA da un huevo medio de 60 g." data-fichas-etiquetas="carne doble video espanola">
@@ -642,7 +628,7 @@
 <h3><a href="razas/eivissenca.html">Eivissenca</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona de Ibiza y Formentera, rústica y vigorosa, de postura erguida. Es de aptitud mixta: carne y huevos.</p>
-<p class="fine"><a href="razas/eivissenca.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/eivissenca.html" aria-label="Ver la ficha de Eivissenca">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, comarcas del Ampurdán, en Girona. El catálogo del MAPA recoge cuatro variedades: blanca, rubia, roja y blanquirossa (blanca y rubia). Doble propósito, principalmente carne y también huevos. Marrón rojizo. Peso de referencia: 60 g. 180 huevos al año como referencia de caracterización del MAPA. La cifra no garantiza el rendimiento de un lote." data-fichas-etiquetas="carne doble espanola">
@@ -654,7 +640,7 @@
 <h3><a href="razas/gallina-empordanesa.html">Empordanesa</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>La Empordanesa es una gallina autóctona del Ampurdán, con aptitud cárnica y huevo de tono rojizo.</p>
-<p class="fine"><a href="razas/gallina-empordanesa.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/gallina-empordanesa.html" aria-label="Ver la ficha de Empordanesa">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La Euskal Oiloa es la gallina autóctona del País Vasco, una de las razas españolas mejor conservadas y más populares. Es una gallina de caserío de origen antiguo, seleccionada durante siglos en los baserris por su puesta y su rusticidad, y reconocida oficialmente como raza autóctona vasca. Su recuperación moderna la impulsaron los criadores vascos y las asociaciones de la raza, que fijaron el estándar con sus variedades de color y la dieron a conocer en ferias y exposiciones de todo el norte. Hoy es la raza mejor cubierta de este catálogo —3 fotos de 3, todas con buena resolución— y una de las razas autóctonas con más futuro comercial, porque une puesta, carne y una imagen inconfundible. Doble aptitud con acento en el huevo: es la ponedora campera por excelencia entre las razas vascas, y su pollo, de crecimiento medio y carne sabrosa, es el pollo de caserío tradicional. Su variedad de colores la hace también atractiva como raza ornamental de corral, y su nombre en euskera es un argumento de venta para el producto local. Moreno. El Gobierno Vasco describe ese color de cáscara en las variedades de la raza. El catálogo del MAPA registra 218 huevos al año en su referencia de producción. La cifra no es una garantía y depende de la línea y del manejo." data-fichas-etiquetas="puesta doble video espanola">
@@ -666,7 +652,7 @@
 <h3><a href="razas/euskal-oiloa.html">Euskal Oiloa</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>La Euskal Oiloa es la gallina autóctona del País Vasco, una de las razas españolas mejor conservadas y más populares.</p>
-<p class="fine"><a href="razas/euskal-oiloa.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/euskal-oiloa.html" aria-label="Ver la ficha de Euskal Oiloa">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, Extremadura. Figura en el catálogo oficial del MAPA, con ficha propia distinta de la Andaluza azul. Doble propósito: huevos y carne. Marrón claro, con tonos rosados o marfil según la descripción del MAPA. 200 huevos al año en la caracterización del MAPA. Usa el dato como referencia y pregunta al criador por sus registros." data-fichas-etiquetas="doble espanola">
@@ -678,7 +664,7 @@
 <h3><a href="razas/gallina-extremena-azul.html">Extremeña Azul</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>La Extremeña Azul es una gallina autóctona de Extremadura de doble propósito. Pone huevos de cáscara marrón clara, no azul.</p>
-<p class="fine"><a href="razas/gallina-extremena-azul.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/gallina-extremena-azul.html" aria-label="Ver la ficha de Extremeña Azul">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Francia, en los años 1860, en los pueblos de Houdan y Faverolles, al norte de París. Se creó cruzando Houdan, Cochinchina y Dorking para abastecer el mercado de París con huevos en invierno y carne tierna. Llegó al Reino Unido en 1886 y a Estados Unidos en 1901–1902. Doble propósito: huevo y carne. Marrón claro, de mediano a grande. Entre 180 y 200 huevos al año." data-fichas-etiquetas="doble video">
@@ -689,7 +675,7 @@
 <div class="raza-body">
 <h3><a href="razas/faverolles.html">Faverolles</a></h3>
 <p>Gallina francesa de doble propósito, con barba, patillas y cinco dedos en cada pata. La variedad salmón es la más conocida.</p>
-<p class="fine"><a href="razas/faverolles.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/faverolles.html" aria-label="Ver la ficha de Faverolles">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La Galiña de Mos es la gallina autóctona de Galicia, originaria del municipio de Mos (Pontevedra). Es una raza antigua de corral gallego que estuvo a punto de desaparecer en la segunda mitad del siglo XX, cuando las granjas industriales sustituyeron a las gallinas de aldea. Su recuperación es una historia de conservación: a partir de los años noventa, la Xunta de Galicia, a través del Centro de Recursos Zooxenéticos de Galicia en el Pazo de Fontefiz (Coles, Ourense), reunió los últimos ejemplares y puso en marcha un programa de cría y selección, junto con la Asociación de Avicultores de Raza Galiña de Mos (AVIMOS). Hoy la raza está catalogada como autóctona en peligro y se cría en explotaciones pequeñas y en casas rurales de toda Galicia. Es una raza de doble aptitud: se cría por sus huevos grandes y por su carne, un pollo de crecimiento lento y sabor excelente, muy valorado en la cocina gallega (el tradicional «pollo de Mos» o «galo de curral»). También es una raza de conservación: criar Mos es mantener vivo un patrimonio genético gallego, y su imagen es un atractivo para granjas de turismo rural y venta directa. Marrón claro. El patrón racial de Galicia establece un peso mínimo de 55 g. El catálogo del MAPA registra 192 huevos al año en su referencia de producción. La cifra no es una garantía y depende de la línea y del manejo." data-fichas-etiquetas="doble video espanola">
@@ -701,7 +687,7 @@
 <h3><a href="razas/galina-de-mos.html">Galiña de Mos</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>La Galiña de Mos es la gallina autóctona de Galicia, originaria del municipio de Mos (Pontevedra).</p>
-<p class="fine"><a href="razas/galina-de-mos.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/galina-de-mos.html" aria-label="Ver la ficha de Galiña de Mos">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, en la comarca del Baix Llobregat (Cataluña). A finales del siglo XIX los agricultores de El Prat seleccionaron una gallina rústica local, que dio lugar a la raza. Principalmente carne (pollo y capón), y también huevo. Claro, de crema a rosado. Las fuentes lo describen distinto: el MAPA dice «blanco cremoso-grisáceo pálido» ; el patrón del programa de cría, «cáscara rosada», de 60 g como mínimo ; y The Livestock Conservancy, de blanco a rosa claro. Entre 150 y 200 huevos al año. El MAPA da 150 (huevo de 62,5 g de media) , y RFEAGAS, de 180 a 200." data-fichas-etiquetas="carne doble video espanola">
@@ -713,7 +699,7 @@
 <h3><a href="razas/prat.html">Gallina del Prat</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona catalana de tipo mediterráneo, con dos variedades: leonada y blanca.</p>
-<p class="fine"><a href="razas/prat.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/prat.html" aria-label="Ver la ficha de Gallina del Prat">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, comarca del Sobrarbe (Pirineo de Huesca), donde fue identificada y de donde toma el nombre. El trabajo de recopilación de la raza empezó en 1995. Está en el Catálogo Oficial de Razas de Ganado de España como raza autóctona. Huevo: es su uso productivo principal. Blanco cremoso-grisáceo pálido. Unos 170 huevos al año, con inicio de puesta a las 20 semanas de vida: tiene una precocidad sexual alta." data-fichas-etiquetas="puesta video espanola">
@@ -725,7 +711,7 @@
 <h3><a href="razas/gallina-del-sobrarbe.html">Gallina del Sobrarbe</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona del Pirineo de Huesca, ligera y de tipo mediterráneo. Pone unos 170 huevos al año y aguanta el frío de montaña.</p>
-<p class="fine"><a href="razas/gallina-del-sobrarbe.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/gallina-del-sobrarbe.html" aria-label="Ver la ficha de Gallina del Sobrarbe">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La tradición vincula estas aves con los primeros asentamientos nórdicos en Islandia. Allí se conocen como Íslenska landnámshænan. Los esfuerzos de conservación se reforzaron en los años setenta después de que la llegada de estirpes comerciales favoreciera los cruces. Doble propósito: huevos y carne en un corral familiar, con interés especial para la conservación. No conviene elegirla por un único color ni presentarla como una línea industrial de alto rendimiento. Blanco a crema, de pequeño a mediano según la fuente consultada. The Livestock Conservancy recoge unos 180 huevos al año como referencia y cita puesta invernal. Es una población variable: pide datos del lote concreto y no extrapoles una cifra a todas las hembras." data-fichas-etiquetas="doble">
@@ -736,7 +722,7 @@
 <div class="raza-body">
 <h3><a href="razas/islandesa.html">Gallina islandesa</a></h3>
 <p>La gallina islandesa es una población local tradicional, no una raza uniforme de exposición.</p>
-<p class="fine"><a href="razas/islandesa.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/islandesa.html" aria-label="Ver la ficha de Gallina islandesa">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Su origen exacto se discute pese al nombre: hay gallinas de este tipo desde el siglo XVII y la variedad moteada se fijó en Inglaterra en el siglo XVIII. Antes se la conocía como «Dutch Everyday Layer», la ponedora diaria holandesa. Huevo. Blanco, mediano. Entre 200 y 225 huevos al año, y pone durante más años que la mayoría de las razas." data-fichas-etiquetas="puesta video">
@@ -747,7 +733,7 @@
 <div class="raza-body">
 <h3><a href="razas/hamburgo.html">Hamburgo</a></h3>
 <p>Ponedora ligera y muy activa, de plumaje moteado o listado. Pone unos 200 huevos blancos al año y es una buscadora incansable.</p>
-<p class="fine"><a href="razas/hamburgo.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/hamburgo.html" aria-label="Ver la ficha de Hamburgo">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Toma su nombre de Houdan, en Yvelines, al oeste de París. Su historia se relaciona con aves francesas de copete y de cinco dedos; durante el siglo XIX se trabajó también su aptitud de mesa. Doble propósito: carne y huevo. El aspecto ornamental no borra su uso productivo tradicional; si compras para puesta, busca una línea con registros y no solo ejemplares de exposición. Blanco. La fuente describe huevos grandes. The Livestock Conservancy cita de 150 a 230 huevos anuales como intervalo de referencia. Las líneas pueden diferir tanto en puesta como en tendencia a incubar." data-fichas-etiquetas="doble video">
@@ -758,7 +744,7 @@
 <div class="raza-body">
 <h3><a href="razas/houdan.html">Houdan</a></h3>
 <p>La Houdan es una raza francesa de doble propósito con copete, barba y cinco dedos.</p>
-<p class="fine"><a href="razas/houdan.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/houdan.html" aria-label="Ver la ficha de Houdan">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Estados Unidos, condado de Burlington (Nueva Jersey), entre 1870 y 1890, creada por los hermanos John y Thomas Black. La APA la reconoció en 1922 (negra), 1947 (blanca) y 2003 (azul). Doble propósito, y destaca como ave de carne: un ave basta para alimentar a una familia. De marrón oscuro a crema claro. Entre 150 y 200 huevos al año, de tamaño muy grande. Las gallinas ponen más huevos que otras razas pesadas." data-fichas-etiquetas="carne doble video">
@@ -769,7 +755,7 @@
 <div class="raza-body">
 <h3><a href="razas/jersey-giant.html">Jersey Giant</a></h3>
 <p>La gallina más grande que hay: el gallo llega a 6,8 kg. Es de doble propósito, mansa y resistente al frío.</p>
-<p class="fine"><a href="razas/jersey-giant.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/jersey-giant.html" aria-label="Ver la ficha de Jersey Giant">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Italia, en la Toscana, cerca del puerto de Livorno («Leghorn» en inglés). Llegó a Estados Unidos hacia 1828–1852 y a Inglaterra hacia 1870. Huevo. Blanco, de grande a muy grande. Entre 150 y 320 huevos al año, según la estirpe y el manejo. La Universidad Estatal de Oklahoma habla de unos 200 o más , y la Extensión de la Universidad de Maryland de unos 200." data-fichas-etiquetas="puesta video">
@@ -780,7 +766,7 @@
 <div class="raza-body">
 <h3><a href="razas/leghorn.html">Leghorn</a></h3>
 <p>Ponedora ligera de huevo blanco. Es la base de la mayoría de las gallinas blancas de granja comercial.</p>
-<p class="fine"><a href="razas/leghorn.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/leghorn.html" aria-label="Ver la ficha de Leghorn">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, isla de Mallorca. Está en el Catálogo Oficial de Razas de Ganado de España como raza autóctona. Doble propósito (puesta y carne), ligada a la economía doméstica, a la que ha estado siempre vinculada. Blanca, según el Govern balear. El MAPA da un peso medio de 53 g y el Govern balear más de 60 g. Unos 84 huevos al año, según el MAPA. La primera puesta empieza entre los 5 y los 6 meses de vida." data-fichas-etiquetas="doble video espanola">
@@ -792,7 +778,7 @@
 <h3><a href="razas/mallorquina.html">Mallorquina</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona de Mallorca, rústica y de aptitud mixta. Pone pocos huevos, pero es una buena madre y se adapta al campo mediterráneo.</p>
-<p class="fine"><a href="razas/mallorquina.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/mallorquina.html" aria-label="Ver la ficha de Mallorquina">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Francia, en la ciudad de Marans. En su formación entraron, entre otras, Coucou de Malines, Croad Langshan, Faverolles, Plymouth Rock barrada y Gatinaise. Llegó al Reino Unido hacia 1929. Doble propósito, con fama de buena clueca. La Universidad Estatal de Oklahoma dice que se cría sobre todo por la puesta. Marrón oscuro, «chocolate». Los mejores huevos son muy grandes, de unos 65 g en pollas y de 70–80 g en gallinas adultas. Unos 3 huevos grandes por semana. No encontramos una cifra anual en una fuente fiable, así que no la damos." data-fichas-etiquetas="puesta doble video marron-oscuro">
@@ -803,7 +789,7 @@
 <div class="raza-body">
 <h3><a href="razas/marans.html">Marans</a></h3>
 <p>Gallina francesa famosa por su huevo marrón muy oscuro, «color chocolate». La variedad negra cobriza y la cuco plateada son las de huevo…</p>
-<p class="fine"><a href="razas/marans.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/marans.html" aria-label="Ver la ficha de Marans">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, en la isla de Menorca (Baleares). Hay hallazgos que la sitúan allí entre los años 1000 y 600 antes de Cristo. Los ingleses la llevaron consigo en el siglo XVIII y la difundieron por el mundo ; consta en Inglaterra desde 1834 o antes y llegó a Estados Unidos en 1884. Huevo. Blanco y grande: unos 62 g según el MAPA y 60 g como mínimo según RFEAGAS. The Livestock Conservancy dice que puede ser el huevo blanco más grande de todas las razas. Entre 129 y 220 huevos al año. El MAPA da 129 , RFEAGAS habla de más de 150 en el primer año , y The Livestock Conservancy da de 140 a 220, según la estirpe." data-fichas-etiquetas="puesta video espanola">
@@ -815,7 +801,7 @@
 <h3><a href="razas/menorquina.html">Menorquina</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona balear de tipo mediterráneo, negra con brillo verdoso, de orejillas blancas muy grandes. Pone huevo blanco grande.</p>
-<p class="fine"><a href="razas/menorquina.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/menorquina.html" aria-label="Ver la ficha de Menorquina">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, vega de Murcia. La creó el ingeniero Zacarías Salazar y Mouliá, director de la Estación Pecuaria Central, recogiendo las mejores gallinas de la vega murciana. Las primeras referencias escritas son de 1941. Fue reconocida como raza en 2007 y está en el Catálogo Oficial de Razas de Ganado de España como raza autóctona en peligro de extinción. Doble propósito (carne y huevos). Crema rosáceo, de 50 a 55 g en gallinas de primer año y de 60 g en hembras de dos años en adelante. Alrededor de 100 a 110 huevos al año." data-fichas-etiquetas="doble video espanola">
@@ -827,7 +813,7 @@
 <h3><a href="razas/murciana.html">Murciana</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona de Murcia en peligro de extinción, con unos 400 ejemplares censados en 2022. Es ligera, rústica y de doble aptitud.</p>
-<p class="fine"><a href="razas/murciana.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/murciana.html" aria-label="Ver la ficha de Murciana">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Estados Unidos, en New Hampshire y Massachusetts, a principios del siglo XX. Se seleccionó solo dentro de la Rhode Island Red, sin cruzar otras razas. El profesor A. W. Richardson, de la Universidad de New Hampshire, tuvo un papel clave. La APA la admitió en 1935. Doble propósito, más orientada a la carne que al huevo. De crema a marrón, grande. Algunas estirpes ponen huevo marrón oscuro. Unos 200–220 huevos al año. La Universidad Estatal de Oklahoma la califica de puesta «regular» y no da cifra." data-fichas-etiquetas="carne doble">
@@ -838,7 +824,7 @@
 <div class="raza-body">
 <h3><a href="razas/new-hampshire.html">New Hampshire</a></h3>
 <p>Gallina roja de doble propósito salida de la Rhode Island Red. Se seleccionó para crecer y emplumar rápido.</p>
-<p class="fine"><a href="razas/new-hampshire.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/new-hampshire.html" aria-label="Ver la ficha de New Hampshire">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Inglaterra, en el pueblo de Orpington (Kent). La creó William Cook, que presentó la negra en 1886, la blanca en 1889 y la leonada en 1894. Se cruzaron Menorca, Plymouth Rock negra y Langshan. Doble propósito: carne y huevo. Las líneas de exposición se seleccionaron sobre todo por tamaño. Marrón, de claro a oscuro, grande. Entre 100 y 200 huevos al año, según la variedad y la estirpe. La Extensión de la Universidad Estatal de Oklahoma da de 100 a 150 según el color, con unos 160 en la blanca . La Extensión de la Universidad de Maryland habla de unos 200 en la Orpington leonada." data-fichas-etiquetas="doble video">
@@ -849,7 +835,7 @@
 <div class="raza-body">
 <h3><a href="razas/orpington.html">Orpington</a></h3>
 <p>Gallina inglesa grande y de pluma abundante. Es muy mansa y de doble propósito. La más conocida es la leonada («Buff»).</p>
-<p class="fine"><a href="razas/orpington.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/orpington.html" aria-label="Ver la ficha de Orpington">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, Cantabria. Su nombre viene de «pedrés», palabra que define su plumaje barrado irregular. Es una gallina ligera de tipo mediterráneo. Está en el Catálogo Oficial de Razas de Ganado de España como raza autóctona en peligro de extinción y tiene Libro Genealógico desde 2017. Doble propósito, con el uso principal en huevos. Ocre poco intenso, de 50 a 65 g, con una media de 53 g. La cáscara es muy suave al tacto. Unos 209 huevos al año, según el MAPA. La puesta real depende mucho del manejo y del sistema de explotación." data-fichas-etiquetas="puesta doble video espanola">
@@ -861,7 +847,7 @@
 <h3><a href="razas/pedresa.html">Pedresa</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Raza autóctona de Cantabria en peligro de extinción, de plumaje barrado irregular.</p>
-<p class="fine"><a href="razas/pedresa.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/pedresa.html" aria-label="Ver la ficha de Pedresa">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Brasil, sudoeste de Bahía. La investigación de 2020 incluyó aves de un núcleo de conservación en Itapetinga. Doble propósito: huevos y carne. Está presente en explotaciones familiares del nordeste brasileño. Variable: se han descrito cáscaras blancas, marrones, rojizas y azul verdosas. No elijas un ave por el plumaje esperando un único color." data-fichas-etiquetas="doble color">
@@ -872,7 +858,7 @@
 <div class="raza-body">
 <h3><a href="razas/peloco.html">Peloco</a></h3>
 <p>La Peloco es una gallina criolla de Bahía, Brasil, criada por sus huevos y carne. Los juveniles se empluman más tarde y la cáscara puede…</p>
-<p class="fine"><a href="razas/peloco.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/peloco.html" aria-label="Ver la ficha de Peloco">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La Penedesenca es la gallina autóctona del Penedès, en Cataluña, con centro en Vilafranca del Penedès (Barcelona). Es una raza de creación relativamente reciente: se fijó a principios del siglo XX a partir de las gallinas negras del país, seleccionadas por los avicultores de la comarca por su puesta de huevo muy oscuro y su rusticidad, y se presentó en público en la Fira del Gall de Vilafranca, la feria avícola que cada diciembre convierte a la gallina negra en símbolo de la ciudad. La raza estuvo al borde de la desaparición con la llegada de las estirpes industriales de puesta y se recuperó gracias a criadores aficionados y a la Associació de Criadors de la Raça de Gallines Penedesenca, que mantiene el libro genealógico y el estándar. Hoy es una de las razas autóctonas catalanas reconocidas y un emblema gastronómico del Penedès: el gallo negro es el protagonista de la Fira del Gall y de la cocina de fiesta de Vilafranca. Es una raza de doble aptitud con acento en el huevo: se cría sobre todo por su huevo moreno, que es su valor comercial, y el gallo negro es carne de fiesta, de crecimiento lento y sabor marcado, muy apreciada en la cocina catalana. También tiene un papel ornamental y cultural: es la gallina de la Fira del Gall y un reclamo para granjas que venden producto local con historia. Marrón rojizo oscuro. La intensidad de la cáscara varía; el programa de cría sitúa el peso del huevo en torno a 60 g en el primer año. El catálogo del MAPA recoge 150 huevos al año para las condiciones descritas. El programa oficial espera unos 180 al final del primer año de puesta y alrededor de 200 al año en la variedad negra mejorada por el IRTA. Las cifras no son una garantía." data-fichas-etiquetas="puesta doble video marron-oscuro espanola">
@@ -884,7 +870,7 @@
 <h3><a href="razas/penedesenca.html">Penedesenca</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>La Penedesenca es la gallina autóctona del Penedès, en Cataluña, con centro en Vilafranca del Penedès (Barcelona).</p>
-<p class="fine"><a href="razas/penedesenca.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/penedesenca.html" aria-label="Ver la ficha de Penedesenca">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La Pita Pinta Asturiana es la gallina autóctona de Asturias, de origen antiguo y ligada a los pueblos y aldeas del Principado, donde cada casa tenía sus «pites pintes» sueltas por el corral y la caleya (el camino). Su nombre lo dice todo: «pita» es gallina en asturiano y «pinta» es moteada. La raza decayó con la avicultura industrial y se recuperó a finales del siglo XX gracias a los criadores asturianos y a la Asociación de Criadores de Pita Pinta Asturiana (ACPPA), que mantiene el estándar y organiza concursos. Hoy está catalogada como raza autóctona en peligro y es uno de los símbolos de la ganadería tradicional asturiana, presente en ferias como la de la Ascensión de Oviedo. Doble aptitud con acento en la carne y la cría: es un ave grande de crecimiento lento y carne excelente —el «pitu caleya» es plato tradicional asturiano—, ponedora de huevo crema tostado y una de las mejores madres entre las razas españolas. También tiene valor ornamental: su moteado es único y se reconoce a distancia. Crema tostado. El programa oficial de cría describe huevos de 60 a 65 g. El MAPA recoge 160 huevos al año en manejo semiintensivo. Es una referencia, no una garantía: la puesta depende de la línea y del manejo." data-fichas-etiquetas="carne doble video espanola">
@@ -896,7 +882,7 @@
 <h3><a href="razas/pita-pinta-asturiana.html">Pita Pinta Asturiana</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>Gallina autóctona de Asturias, de doble aptitud y con huevos de cáscara crema tostado.</p>
-<p class="fine"><a href="razas/pita-pinta-asturiana.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/pita-pinta-asturiana.html" aria-label="Ver la ficha de Pita Pinta Asturiana">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Estados Unidos, a mediados del siglo XIX. Se expuso en 1849 y de nuevo en 1869; las aves de 1869 son el origen de las actuales. Viene de cruces con Dominique, Java, Cochin y Brahma, entre otras razas. La APA la aceptó en 1874. Fue una de las razas base de la industria del pollo de engorde en los años veinte. Doble propósito: huevo y carne. Marrón, grande. Unos 200 huevos al año. Pone fuerte los primeros años y después baja poco a poco." data-fichas-etiquetas="doble video">
@@ -907,7 +893,7 @@
 <div class="raza-body">
 <h3><a href="razas/plymouth-rock.html">Plymouth Rock</a></h3>
 <p>Gallina estadounidense clásica de doble propósito. La más conocida es la barrada («Barred Rock»). Es tranquila y aguanta bien el frío.</p>
-<p class="fine"><a href="razas/plymouth-rock.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/plymouth-rock.html" aria-label="Ver la ficha de Plymouth Rock">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="A pesar del nombre, no se conoce con certeza el lugar donde se originó. Aves parecidas aparecen en pinturas europeas antiguas. La fuente consultada atribuye a criadores neerlandeses un papel importante en el desarrollo del copete y de las variedades de plumaje. Ponedora de huevo blanco, con valor ornamental. La variedad negra de copete blanco es un ejemplo: no todas las Polacas tienen ese mismo patrón. Blanco; la fuente describe huevos de medianos a grandes. The Livestock Conservancy sitúa su referencia alrededor de 150 huevos anuales. La puesta suele empezar relativamente tarde en la temporada y pocas hembras se encluecan." data-fichas-etiquetas="puesta video ornamental">
@@ -918,7 +904,7 @@
 <div class="raza-body">
 <h3><a href="razas/polaca.html">Polaca (Polish)</a></h3>
 <p>La Polaca es una gallina ligera conocida por su gran copete. Pone huevos blancos, pero para un corral familiar suele elegirse más por su…</p>
-<p class="fine"><a href="razas/polaca.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/polaca.html" aria-label="Ver la ficha de Polaca (Polish)">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Estados Unidos, en Massachusetts y Rhode Island, entre 1880 y 1900. Desciende de aves asiáticas de tipo Malay, Shanghai y Java, y de la Leghorn parda. La APA la reconoció en 1904 (cresta sencilla) y en 1905–1906 (cresta en rosa). Doble propósito: huevo y carne. Marrón, grande. Entre 150 y 300 huevos al año. The Livestock Conservancy da de 200 a 300 , y la Universidad Estatal de Oklahoma, de 150 a 200. La Extensión de la Universidad de Maryland habla de unos 200." data-fichas-etiquetas="doble video">
@@ -929,7 +915,7 @@
 <div class="raza-body">
 <h3><a href="razas/rhode-island-red.html">Rhode Island Red</a></h3>
 <p>Gallina roja de doble propósito, muy conocida en todo el mundo. Pone bien y es resistente.</p>
-<p class="fine"><a href="razas/rhode-island-red.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/rhode-island-red.html" aria-label="Ver la ficha de Rhode Island Red">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Asia. No se sabe el lugar exacto: unos autores dicen China o Japón, y otros, la India. Marco Polo habló en el siglo XIII de una gallina «con pelo» y piel negra en China. Ornamental y para incubar. De crema a marrón muy claro. Es un huevo pequeño a mediano, porque es un ave pequeña. Pocos huevos: unos 120 al año. Como se pone clueca muy a menudo y deja de poner mientras incuba, pone menos que razas como la Leghorn o la Rhode Island Red." data-fichas-etiquetas="video ornamental">
@@ -940,7 +926,7 @@
 <div class="raza-body">
 <h3><a href="razas/sedosa-silkie.html">Sedosa (Silkie)</a></h3>
 <p>Gallina ornamental de pluma suave como pelo, piel negra azulada y cinco dedos en cada pata.</p>
-<p class="fine"><a href="razas/sedosa-silkie.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/sedosa-silkie.html" aria-label="Ver la ficha de Sedosa (Silkie)">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Inglaterra, en los condados de Sussex, Kent y Surrey. Se expuso en la primera exposición avícola de Londres, en 1845, y su club de raza se fundó en 1903. Llegó a Estados Unidos hacia 1912, y la APA reconoció las variedades moteada y roja en 1914 y la armiñada (Light) en 1929. Doble propósito: carne y huevo. Es una de las mejores para carne entre las razas de doble propósito. De crema a marrón, grande. Entre 200 y 250 huevos al año, de regular a buena. Pone mejor si no engorda demasiado." data-fichas-etiquetas="doble video">
@@ -951,7 +937,7 @@
 <div class="raza-body">
 <h3><a href="razas/sussex.html">Sussex</a></h3>
 <p>Raza inglesa antigua de doble propósito, famosa por su carne. Es dócil y fácil de manejar.</p>
-<p class="fine"><a href="razas/sussex.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/sussex.html" aria-label="Ver la ficha de Sussex">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="La Utrerana es la gallina autóctona de Utrera (Sevilla), creada a principios del siglo XX por el avicultor Joaquín del Castillo en su gallinero de la Finca Santa Matilde, en Utrera. Del Castillo seleccionó durante años las gallinas locales andaluzas buscando una ponedora de huevo blanco grande y constante, y fijó una raza elegante y productiva que se extendió por toda Andalucía. Con la llegada de las híbridas industriales, la raza casi desapareció; su recuperación la lleva la Asociación Nacional de Criadores de Gallinas Utreranas (ANCGU), que mantiene el libro genealógico y organiza el concurso morfológico de la raza. Está catalogada como raza autóctona en peligro y es una de las razas españolas con más historia documentada, porque se conoce el nombre de su creador y la finca donde nació. Ponedora de huevo blanco: su valor principal es la puesta, abundante y de huevo blanco grande, un producto diferenciado en el mercado de huevo campero. También es ave de carne ligera y de exposición: sus cuatro variedades y su porte elegante la hacen muy apreciada en concursos morfológicos, y su historia documentada es un argumento de venta para granjas con producto local. Blanco. El programa oficial de cría sitúa el peso medio del huevo de las gallinas adultas en 60–62 g. Unos 120–180 huevos anuales según el programa oficial de cría; el catálogo del MAPA recoge 180. La puesta real depende de la explotación y del manejo." data-fichas-etiquetas="puesta espanola">
@@ -963,7 +949,7 @@
 <h3><a href="razas/utrerana.html">Utrerana</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>La Utrerana es la gallina autóctona de Utrera (Sevilla), creada a principios del siglo XX por el avicultor Joaquín del Castillo en su…</p>
-<p class="fine"><a href="razas/utrerana.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/utrerana.html" aria-label="Ver la ficha de Utrerana">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="España, comarca de Los Serranos, en Valencia. También se conoce como Gallina de los Serranos por su zona de origen. Huevo. El MAPA indica que se cría principalmente para puesta en corrales. Blanco cremoso, con un peso medio de referencia de 58 g. 150 huevos al año en la caracterización oficial. El resultado depende del lote, la alimentación y el manejo." data-fichas-etiquetas="puesta espanola">
@@ -975,7 +961,7 @@
 <h3><a href="razas/valenciana-chulilla.html">Valenciana de Chulilla</a></h3>
 <p class="raza-etiqueta">Raza española y autóctona</p>
 <p>La Valenciana de Chulilla, también llamada Gallina de los Serranos, es una raza de corral orientada a la puesta y de huevo blanco cremoso.</p>
-<p class="fine"><a href="razas/valenciana-chulilla.html">Ver la ficha</a></p>
+<p class="fine"><a href="razas/valenciana-chulilla.html" aria-label="Ver la ficha de Valenciana de Chulilla">Ver la ficha</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Países Bajos, en el pueblo de Welsum. En su formación entraron la Cochin perdiz, la Wyandotte perdiz, la Leghorn perdiz y, más tarde, la Barnevelder y la Rhode Island Red. Llegó al Reino Unido en 1928, sobre todo por su huevo. Doble propósito: huevo y carne. Marrón rojizo oscuro, a menudo con motas, y muy grande. El club neerlandés da 73–85 g , y el británico dice que no es raro que pasen de 85 g. Alrededor de 180 huevos al año. La Universidad Estatal de Oklahoma habla de unos 4 huevos por semana." data-fichas-etiquetas="doble video marron-oscuro">
@@ -986,7 +972,7 @@
 <div class="raza-body">
 <h3><a href="razas/welsummer.html">Welsummer</a></h3>
 <p>Gallina holandesa de color perdiz rojo que pone huevos grandes de color marrón rojizo, a menudo con motas.</p>
-<p class="fine"><a href="razas/welsummer.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/welsummer.html" aria-label="Ver la ficha de Welsummer">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 <article class="raza" data-fichas-texto="Norte de Estados Unidos (estado de Nueva York) y Ontario, Canadá, en el siglo XIX. Primero se llamó «American Sebright», y el nombre actual viene de un pueblo indígena de la zona. La APA la reconoció en 1883. Cada variedad se formó con cruces distintos (Brahma oscura, Hamburgo, Cochin, entre otras). Doble propósito: huevo y carne. De marrón claro a marrón, grande. Entre 100 y 200 huevos al año, según la variedad. La Universidad de Arkansas la califica de puesta «regular»." data-fichas-etiquetas="doble video">
@@ -997,7 +983,7 @@
 <div class="raza-body">
 <h3><a href="razas/wyandotte.html">Wyandotte</a></h3>
 <p>Gallina estadounidense de doble propósito, de forma redondeada, con cresta en rosa y muchas variedades de color.</p>
-<p class="fine"><a href="razas/wyandotte.html">Ver la ficha · con vídeo</a></p>
+<p class="fine"><a href="razas/wyandotte.html" aria-label="Ver la ficha de Wyandotte">Ver la ficha · con vídeo</a></p>
 </div>
 </article>
 </div>
@@ -1128,47 +1114,78 @@
 <p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
 </div>
 <div>
-<p class="foot-brand">Sitio</p>
 <!-- pie-sitio:inicio -->
+<div class="foot-grupos">
+<div>
+<p class="foot-brand">Razas</p>
 <ul>
-<li><a href="curso.html">Curso</a></li>
-<li><a href="blog/">Artículos</a></li>
-<li><a href="calculadora.html">Calculadora de rentabilidad</a></li>
-<li><a href="calculadoras.html">Calculadoras</a></li>
-<li><a href="razas.html">Líneas de aves</a></li>
-<li><a href="lista.html">Lista y calendario</a></li>
-<li><a href="cuenta.html">Mi cuenta</a></li>
-<li><a href="enfermedades.html">Enfermedades</a></li>
-<li><a href="faq.html">Preguntas frecuentes</a></li>
-<li><a href="guias.html">Guías</a></li>
-<li><a href="juegos.html">Juegos</a></li>
-<li><a href="app.html">Aplicaciones</a></li>
-<li><a href="afiliados.html">Afiliados</a></li>
-<li><a href="registro.html">Regístrate</a></li>
-<li><a href="contacto.html">Contacto</a></li>
-<li><a href="quienes-somos.html">Quiénes somos</a></li>
-<li><a href="ebooks/">Ebooks</a></li>
-<li><a href="criaderos.html">Criaderos por país</a></li>
-<li><a href="tienda/">Tienda Amazon</a></li>
-<li><a href="tienda/merchandising/">Tienda oficial de ropa y regalos</a></li>
-<li><a href="comparativas.html">Comparativas con vídeo</a></li>
+<li><a href="/razas.html">Razas de gallinas</a></li>
+<li><a href="/pollos-engorde.html">Pollos de engorde</a></li>
+<li><a href="/razas.html#gallos">Gallos</a></li>
+<li><a href="/razas.html#comparar-razas">Comparar razas</a></li>
+<li><a href="/test-razas.html">¿Qué raza me conviene?</a></li>
+<li><a href="/criaderos.html">Criaderos por país</a></li>
 </ul>
-<!-- pie-sitio:fin -->
 </div>
 <div>
-<p class="foot-brand">Ayuda y legal</p>
+<p class="foot-brand">Guías</p>
 <ul>
+<li><a href="/guias.html">Guías prácticas</a></li>
+<li><a href="/blog/">Artículos</a></li>
+<li><a href="/blog/proteina.html">Proteína y forraje</a></li>
+<li><a href="/enfermedades.html">Enfermedades</a></li>
+<li><a href="/curso.html">Curso gratis</a></li>
+<li><a href="/youtube/">Recursos de los vídeos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Ebooks y tienda</p>
+<ul>
+<li><a href="/ebooks/">Ebooks</a></li>
+<li><a href="/tienda/">Material avícola en Amazon</a></li>
+<li><a href="/comparativas.html">Comparativas con vídeo</a></li>
+<li><a href="/tienda/merchandising/">Ropa y regalos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Herramientas</p>
+<ul>
+<li><a href="/calculadora.html">Calculadora de rentabilidad</a></li>
+<li><a href="/calculadoras.html">Calculadoras y calendario</a></li>
+<li><a href="/hoja-registro-puesta.html">Hoja semanal de puesta</a></li>
+<li><a href="/lista.html">Lista y calendario</a></li>
+<li><a href="/app.html">Aplicaciones</a></li>
+<li><a href="/descargas/">Descargas gratis</a></li>
+<li><a href="/juegos.html">Juegos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Sobre y legal</p>
+<ul>
+<li><a href="/quienes-somos.html">Quiénes somos</a></li>
+<li><a href="/contacto.html">Contacto</a></li>
+<li><a href="/faq.html">Preguntas frecuentes</a></li>
+<li><a href="/cuenta.html">Mi cuenta</a></li>
+<li><a href="/afiliados.html">Afiliados</a></li>
+<li><a href="/registro.html">Regístrate</a></li>
+<li><a href="/aviso-legal.html">Aviso legal</a></li>
+<li><a href="/privacidad.html">Privacidad</a></li>
+<li><a href="/cookies.html">Cookies</a></li>
+<li><a href="/condiciones-venta.html">Condiciones de venta</a></li>
+<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>
+<li><a href="#" data-cookie-config>Configurar cookies</a></li>
 <li><a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp +34 656 267 726</a></li>
 <li><a data-social="youtube" href="https://www.youtube.com/@GranjaRentable">YouTube</a></li>
 <li><a data-social="facebook" href="https://www.facebook.com/GranjaRentable">Facebook</a></li>
+<li><a data-social="instagram" href="https://www.instagram.com/granjarentable">Instagram</a></li>
+<li><a data-social="x" href="https://x.com/juanpab10242455">X</a></li>
 <li><a data-social="tiktok" href="https://www.tiktok.com/@granjarentable">TikTok</a></li>
-<li><a href="aviso-legal.html">Aviso legal</a></li>
-<li><a href="privacidad.html">Privacidad</a></li>
-<li><a href="cookies.html">Cookies</a></li>
-<li><a href="condiciones-venta.html">Condiciones de venta</a></li>
-<li><a href="afiliados-condiciones.html">Condiciones de afiliados</a></li>
-<li><a href="#" data-cookie-config>Configurar cookies</a></li>
 </ul>
+</div>
+</div>
+<!-- pie-sitio:fin -->
+
+
 </div>
 </div>
 <p class="copy wrap">© 2026 Granja Rentable.</p>
@@ -1177,7 +1194,7 @@
 <script src="js/config.js?v=20261117-anuncios-arriba"></script>
 <script src="js/app.js?v=20261117-anuncios-arriba"></script>
 <script src="js/catalogo.js"></script>
-<script src="js/site.js?v=20261117-anuncios-arriba"></script>
+<script src="js/site.js?v=20261214-nav"></script>
 <script defer src="js/fichas-buscar.js?v=20261128-comparar-razas"></script>
 <script defer src="js/comparar-razas.js?v=4"></script>
 <script defer src="js/ofertas.js?v=20261130-muestras"></script>

@@ -99,7 +99,7 @@ def raiz_de(rel):
 def prefijar(html, raiz):
     def una(m):
         url = m.group(1)
-        if url.startswith(("http://", "https://", "mailto:", "#", "tel:")):
+        if url.startswith(("http://", "https://", "mailto:", "#", "tel:", "/")):
             return m.group(0)
         return f'href="{raiz}{url}"'
     return re.sub(r'href="([^"]*)"', una, html)

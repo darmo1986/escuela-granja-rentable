@@ -23,7 +23,8 @@
 .gr-hero-dots button[aria-current="true"]::before{background:#e4c66b}
 .gr-hero-dots button:focus-visible{outline:2px solid #fff;box-shadow:none;outline-offset:0}
 .gr-hero-arrow{width:44px;height:44px;flex:0 0 44px;border-radius:50%;border:1px solid rgba(255,255,255,.55);background:rgba(9,34,20,.55);color:#fff;font-size:1.4rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.gr-hero-arrow:hover,.gr-hero-arrow:focus-visible{background:#e4c66b;color:#103e27;border-color:#e4c66b;outline:none}
+.gr-hero-arrow:hover{background:#e4c66b;color:#103e27;border-color:#e4c66b}
+.gr-hero-arrow:focus-visible{background:#e4c66b;color:#103e27;border-color:#e4c66b;outline:3px solid #fff;outline-offset:3px}
 @media(min-width:900px){.gr-hero{grid-template-columns:1fr}.gr-slide{grid-template-columns:1.2fr .8fr;min-height:240px}.gr-slide .gr-hero-copy{padding:22px 28px}}
 @media(prefers-reduced-motion:reduce){.gr-hero.js-hero .gr-slide{transition:none}}
 

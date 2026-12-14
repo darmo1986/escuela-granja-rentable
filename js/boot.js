@@ -5,6 +5,7 @@
    El aviso de anuncios mira la zona horaria, sin llamar a nadie:
    UE, EEE, Reino Unido, Suiza, Brasil, zona desconocida o GPC piden Aceptar. */
 (function () {
+  document.documentElement.classList.add("js");
   function zonaEstricta(tz) {
     if (!tz || tz === "UTC" || tz.indexOf("Etc/") === 0) return true;
     if (tz.indexOf("Europe/") === 0) return true;

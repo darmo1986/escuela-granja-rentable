@@ -97,15 +97,23 @@ TITULO_MAX_EXTRA = {
     "problemas-gallinero-picaje-huevos-rotos-humedad": 90,
 }
 VERSION_ACTIVOS = "20261117-anuncios-arriba"
-VERSION_ESTILO = "20261123-menu"
+VERSION_ESTILO = "20261214-menu"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
-VERSION_CSS_PORTADA = "20261123-accesos"
+VERSION_CSS_PORTADA = "20261214-foco"
+VERSION_SITIO = "20261214-nav"
 # Las páginas de Premium (#17) hablan por Messenger. El generador no les vuelve a poner WhatsApp.
 # premium.html conserva WhatsApp (menú, pie y botón flotante): decisión de Pablo, 9 nov 2026.
 SIN_WHATSAPP = {"condiciones-premium.html"}
-CLAVES_HERRAMIENTAS = {"calculadora", "enfermedades", "juegos"}
+CLAVES_HERRAMIENTAS = {"calculadora", "calculadoras", "hoja-puesta", "app", "juegos", "descargas"}
+GRUPOS_NAV = {
+    "herramientas": CLAVES_HERRAMIENTAS,
+    "guias": {"guias", "articulos", "curso", "recursos-video", "enfermedades"},
+    "razas": {"razas", "pollos", "criaderos", "test-razas"},
+    "tienda": {"tienda", "comparativas", "merchandising"},
+    "contacto": {"contacto"},
+}
 
 
 class Fallo(Exception):
@@ -147,6 +155,16 @@ def clave_nav(rel):
         return "tienda"
     if carpeta == "lecciones" or base in ("curso.html", "examen-final.html", "leccion.html"):
         return "curso"
+    if rel in ("index.html",):
+        return "inicio"
+    if base == "razas.html" or carpeta == "razas":
+        return "razas"
+    if base == "pollos-engorde.html" or carpeta == "pollos":
+        return "pollos"
+    if base == "test-razas.html":
+        return "test-razas"
+    if rel.startswith("descargas/"):
+        return "descargas"
     if base == "calculadora.html":
         return "calculadora"
     if base == "calculadoras.html":
@@ -744,9 +762,18 @@ def poner_actual(menu, clave):
     menu = menu.replace(' aria-current="page"', "")
     if not clave:
         return menu
-    menu = menu.replace(f'data-nav="{clave}"', f'data-nav="{clave}" aria-current="page"', 1)
-    if clave in CLAVES_HERRAMIENTAS:
-        menu = menu.replace('data-nav="herramientas"', 'data-nav="herramientas" aria-current="page"', 1)
+
+    def marcar(texto, nav):
+        token = f'data-nav="{nav}"'
+        marcado = f'{token} aria-current="page"'
+        if marcado in texto or token not in texto:
+            return texto
+        return texto.replace(token, marcado, 1)
+
+    menu = marcar(menu, clave)
+    for grupo, claves in GRUPOS_NAV.items():
+        if clave in claves:
+            menu = marcar(menu, grupo)
     return menu
 
 
@@ -781,7 +808,7 @@ def menu_segun_posts(menu, hay_posts):
 def pie_segun_posts(pie, hay_posts):
     if hay_posts:
         return pie
-    return re.sub(r'\n?<li><a href="@@RAIZ@@blog/">Artículos</a></li>', "", pie, count=1)
+    return re.sub(r'\n?<li><a href="(?:@@RAIZ@@|/)blog/">Artículos</a></li>', "", pie, count=1)
 
 
 def pagina_sin_whatsapp(rel):
@@ -829,6 +856,8 @@ def poner_version(html):
         version = VERSION_BANNERS if nombre in {"js/ofertas.js", "js/registro-banners.js"} else VERSION_ACTIVOS
         if nombre == "css/estilo.css":
             version = VERSION_ESTILO
+        if nombre == "js/site.js":
+            version = VERSION_SITIO
         if nombre == "js/fichas-buscar.js":
             version = "20261128-comparar-razas"
         if nombre == "css/fichas-buscar.css":
@@ -2070,7 +2099,7 @@ def planificar(raiz, incluir_borradores=False):
         shell = (raiz / "blog" / "plantillas" / "pagina.html").read_text(encoding="utf-8")
     except OSError as exc:
         return [f"No pude leer las plantillas del blog: {exc}"], {}, []
-    if "@@RAIZ@@blog/" not in menu_html or "Artículos" not in menu_html:
+    if "/blog/" not in menu_html or "Artículos" not in menu_html:
         return ["La plantilla del menú no incluye Artículos."], {}, []
     hay_posts = bool(publicados)
     menu_html = menu_segun_posts(menu_html, hay_posts)

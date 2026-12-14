@@ -115,7 +115,7 @@ class Generador(unittest.TestCase):
         menu = (self.tmp / "index.html").read_text(encoding="utf-8")
         self.assertNotIn(">Artículos<", menu)
         self.assertNotIn('href="blog/"', menu)
-        self.assertIn(">Calculadoras<", menu)
+        self.assertIn(">Calculadoras y calendario<", menu)
         self.assertIn(f"css/estilo.css?v={generar.VERSION_ESTILO}", indice)
         self.assertIn(f"js/boot.js?v={generar.VERSION_ACTIVOS}", indice)
         self.assertIn(f"css/blog.css?v={generar.VERSION_ACTIVOS}", indice)
@@ -123,7 +123,7 @@ class Generador(unittest.TestCase):
         self.assertIn(f"js/config.js?v={generar.VERSION_PUBLICIDAD}", indice)
         self.assertEqual(indice.count('<div data-publicidad-discreta></div>'), 1)
         self.assertIn(f"js/app.js?v={generar.VERSION_PUBLICIDAD}", indice)
-        self.assertIn(f"js/site.js?v={generar.VERSION_ACTIVOS}", indice)
+        self.assertIn(f"js/site.js?v={generar.VERSION_SITIO}", indice)
         self.assertIn("<!-- menu:inicio -->", menu)
         self.assertIn('id="nav-herramientas"', menu)
         self.assertIn(">Herramientas<", menu)
@@ -413,12 +413,12 @@ class Generador(unittest.TestCase):
 
     def test_premium_real_conserva_whatsapp(self):
         html = (RAIZ / "premium.html").read_text(encoding="utf-8")
-        self.assertIn('class="nav-wa"', html)
         self.assertIn('class="wa-float"', html)
-        self.assertGreaterEqual(html.count("wa.me/34656267726"), 3)
+        self.assertIn('data-social="whatsapp"', html)
+        self.assertGreaterEqual(html.count("wa.me/34656267726"), 2)
         self.assertIn(f"js/config.js?v={generar.VERSION_ACTIVOS}", html)
         self.assertIn(f"js/app.js?v={generar.VERSION_ACTIVOS}", html)
-        self.assertIn(f"js/site.js?v={generar.VERSION_ACTIVOS}", html)
+        self.assertIn(f"js/site.js?v={generar.VERSION_SITIO}", html)
         self.assertNotIn("js/app.js?v=1", html)
 
     def test_herramientas_marca_la_pagina_activa(self):
@@ -490,7 +490,7 @@ class Generador(unittest.TestCase):
         self.assertIn("¿Hay que limpiar el bebedero?", html)
         self.assertIn('content="noindex,follow"', html)
         self.assertIn(f"js/app.js?v={generar.VERSION_ACTIVOS}", html)
-        self.assertIn(f"js/site.js?v={generar.VERSION_ACTIVOS}", html)
+        self.assertIn(f"js/site.js?v={generar.VERSION_SITIO}", html)
         self.assertNotIn("catalogo.js", html)
         self.assertIn("quienes-somos.html#equipo-editorial", html)
         sitemap = (self.tmp / "sitemap.xml").read_text(encoding="utf-8")

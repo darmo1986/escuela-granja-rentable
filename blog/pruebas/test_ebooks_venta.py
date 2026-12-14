@@ -99,7 +99,7 @@ class EbooksVenta(unittest.TestCase):
         enlace = re.search(r'<a[^>]*data-nav="ebooks"[^>]*>', self.menu)
         self.assertIsNotNone(enlace)
         self.assertNotIn("nav-extra", enlace.group(0))
-        self.assertIn('href="@@RAIZ@@ebooks/"', enlace.group(0))
+        self.assertIn('href="/ebooks/"', enlace.group(0))
 
 
 if __name__ == "__main__":
