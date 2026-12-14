@@ -51,10 +51,11 @@ th,td{border:1px solid #ddd;padding:6px;text-align:left}th{background:var(--clar
 footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font-size:13px}
 .guia li{margin:8px 0 8px 20px}
 @media(min-width:700px){nav#tabs button{font-size:14px}body{padding-bottom:20px}nav#tabs{position:static;border:0;margin-top:8px}}
-</style>
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#1b5e20;padding:8px 12px;z-index:90;border-radius:8px}.skip:focus{left:8px}.app-sitio{display:inline-block;margin:8px 0 0 16px;color:#fff;font-weight:800}</style>
 </head>
 <body>
-<header><h1>🐔 Gestión de Gallinas</h1><small>Granja Rentable · tu granja en el móvil y el ordenador</small><br><a class="app-help-link" href="#guia">Cómo usar esta app</a></header>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><h1>🐔 Gestión de Gallinas</h1><small>Granja Rentable · tu granja en el móvil y el ordenador</small><br><a class="app-help-link" href="#guia">Cómo usar esta app</a><a class="app-sitio" href="/">Volver a Granja Rentable</a></header>
 <nav id="tabs">
 <button data-s="aves" class="act">🐔 Aves</button>
 <button data-s="puesta">🥚 Puesta</button>
@@ -64,26 +65,26 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <button data-s="avisos">⏰ Avisos</button>
 <button data-s="guia">📖 Guía</button>
 </nav>
-<main>
+<main id="contenido">
 <section id="s-aves" class="sec act"><h2>🐔 Mis aves</h2><div id="listaAves"></div>
 <div class="card"><h3 id="tFormAve">Añadir ave nueva</h3>
-<label>Número (es su nombre en la app)</label><input id="f-num" inputmode="numeric" placeholder="Ej: 12">
-<div class="row"><div><label>Sexo</label><select id="f-sexo"><option value="gallina">Gallina</option><option value="gallo">Gallo</option></select></div>
-<div><label>Raza</label><select id="f-raza"></select></div></div>
-<div class="row"><div><label>Línea de sangre</label><select id="f-linea"></select></div>
-<div><label>Nº de anilla</label><input id="f-anilla" placeholder="Ej: 2024-112"></div></div>
+<label for="f-num">Número (es su nombre en la app)</label><input id="f-num" inputmode="numeric" placeholder="Ej: 12">
+<div class="row"><div><label for="f-sexo">Sexo</label><select id="f-sexo"><option value="gallina">Gallina</option><option value="gallo">Gallo</option></select></div>
+<div><label for="f-raza">Raza</label><select id="f-raza"></select></div></div>
+<div class="row"><div><label for="f-linea">Línea de sangre</label><select id="f-linea"></select></div>
+<div><label for="f-anilla">Nº de anilla</label><input id="f-anilla" placeholder="Ej: 2024-112"></div></div>
 <p style="font-size:13px;color:var(--gris)">El color de la anilla lo pone la línea: cada línea tiene su color y el ave lo hereda sola.</p>
-<label>Fecha de nacimiento</label><input id="f-fnac" type="date">
-<div class="row"><div><label>Padre (gallo)</label><select id="f-padre"><option value="">— No sé / no está —</option></select></div>
-<div><label>Madre (gallina)</label><select id="f-madre"><option value="">— No sé / no está —</option></select></div></div>
-<label>Foto (para reconocerla de un vistazo)</label><input id="f-foto" type="file" accept="image/*">
-<label>Nota (ej: tuvo una enfermedad, cuándo; o es traviesa…)</label><textarea id="f-nota" placeholder="Escribe aquí lo que quieras recordar de esta ave"></textarea>
+<label for="f-fnac">Fecha de nacimiento</label><input id="f-fnac" type="date">
+<div class="row"><div><label for="f-padre">Padre (gallo)</label><select id="f-padre"><option value="">— No sé / no está —</option></select></div>
+<div><label for="f-madre">Madre (gallina)</label><select id="f-madre"><option value="">— No sé / no está —</option></select></div></div>
+<label for="f-foto">Foto (para reconocerla de un vistazo)</label><input id="f-foto" type="file" accept="image/*">
+<label for="f-nota">Nota (ej: tuvo una enfermedad, cuándo; o es traviesa…)</label><textarea id="f-nota" placeholder="Escribe aquí lo que quieras recordar de esta ave"></textarea>
 <button class="btn" onclick="guardarAve()">💾 Guardar ave</button>
 <button class="btn sec" id="btnCancAve" style="display:none" onclick="cancelarEdAve()">Cancelar</button>
 </div>
 <div class="card"><h3>Líneas de sangre (color de anilla)</h3><div id="listaLineas"></div>
-<div class="row"><div><label>Nueva línea</label><input id="n-linea" placeholder="Ej: Línea camperas 1"></div>
-<div><label>Su color</label><input id="n-color" type="color" value="#d32f2f" style="height:44px"></div></div>
+<div class="row"><div><label for="n-linea">Nueva línea</label><input id="n-linea" placeholder="Ej: Línea camperas 1"></div>
+<div><label for="n-color">Su color</label><input id="n-color" type="color" value="#d32f2f" style="height:44px"></div></div>
 <button class="btn sec" onclick="guardarLinea()">Añadir línea</button></div>
 <div class="card"><h3>💾 Copia de seguridad</h3>
 <p style="font-size:14px">Tus datos se guardan en este navegador. Descarga una copia de vez en cuando por si cambias de móvil.</p>
@@ -110,13 +111,13 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 </section>
 
 <section id="s-arbol" class="sec"><h2>🌳 Árbol genealógico</h2>
-<div class="card"><label>Elige el ave para ver su árbol</label><select id="arb-sel" onchange="verArbol()"></select>
+<div class="card"><label for="arb-sel">Elige el ave para ver su árbol</label><select id="arb-sel" onchange="verArbol()"></select>
 <div class="arbol" id="dibujoArbol"></div>
 <div id="fichaArbol"></div></div>
 <div class="card"><h3>Añadir parientes al árbol</h3>
 <p style="font-size:14px">Apunta quiénes son el padre y la madre, o añade un hijo nuevo de esta ave.</p>
-<div class="row"><div><label>Padre (gallo)</label><select id="a-padre"><option value="">—</option></select></div>
-<div><label>Madre (gallina)</label><select id="a-madre"><option value="">—</option></select></div></div>
+<div class="row"><div><label for="a-padre">Padre (gallo)</label><select id="a-padre"><option value="">—</option></select></div>
+<div><label for="a-madre">Madre (gallina)</label><select id="a-madre"><option value="">—</option></select></div></div>
 <button class="btn sec" onclick="asignarPadres()">Guardar padres</button>
 <button class="btn sec" onclick="hijoDe()">🐣 Añadir un hijo de esta ave</button></div>
 <div class="card"><h3>📝 Notas del árbol genealógico</h3><div id="notasArbol"></div>
@@ -126,7 +127,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 
 <section id="s-cria" class="sec"><h2>🐣 Elegir las mejores para criar</h2>
 <div class="card"><h3>Probar un cruce: ¿son parientes?</h3>
-<div class="row"><div><label>Gallo</label><select id="c-gallo" onchange="document.getElementById('resCruce').replaceChildren()"></select></div><div><label>Gallina</label><select id="c-gallina" onchange="document.getElementById('resCruce').replaceChildren()"></select></div></div>
+<div class="row"><div><label for="c-gallo">Gallo</label><select id="c-gallo" onchange="document.getElementById('resCruce').replaceChildren()"></select></div><div><label for="c-gallina">Gallina</label><select id="c-gallina" onchange="document.getElementById('resCruce').replaceChildren()"></select></div></div>
 <button class="btn" onclick="probarCruce()">🔍 Comprobar cruce</button><div id="resCruce" role="status"></div></div>
 <div class="card"><h3>⭐ Mejores gallinas para criar (por puesta y salud)</h3><div id="topGallinas"></div></div>
 <div class="card"><h3>⭐ Mejores gallos (por la puesta de su línea)</h3><div id="topGallos"></div></div>
@@ -135,22 +136,22 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <section id="s-gestion" class="sec"><h2>💰 Pienso, gastos e ingresos</h2>
 <div class="card"><h3>Balance de todos tus apuntes</h3><p>El coste por huevo puesto divide todos los gastos anotados entre todos los huevos anotados en la puesta. No es el coste por huevo vendido. <a href="../blog/negocio-venta-huevos-consumo.html#apartado-calcula-un-coste-por-docena-que-puedas-defender">Cómo calcular el coste por docena vendida</a>.</p><div class="kpi" id="kpiCoste"></div><div id="txtCoste"></div></div>
 <div class="card"><h3>Apuntar pienso</h3>
-<div class="row"><div><label>Fecha</label><input id="p-fecha" type="date"></div><div><label>Kilos</label><input id="p-kg" type="number" min="0" step="0.5"></div><div><label>Coste (€)</label><input id="p-coste" type="number" min="0" step="0.01"></div></div>
-<label>Nota</label><input id="p-nota" placeholder="Ej: saco de 20 kg mezcla ponedoras">
+<div class="row"><div><label for="p-fecha">Fecha</label><input id="p-fecha" type="date"></div><div><label for="p-kg">Kilos</label><input id="p-kg" type="number" min="0" step="0.5"></div><div><label for="p-coste">Coste (€)</label><input id="p-coste" type="number" min="0" step="0.01"></div></div>
+<label for="p-nota">Nota</label><input id="p-nota" placeholder="Ej: saco de 20 kg mezcla ponedoras">
 <button class="btn sec" onclick="guardarPienso()">Guardar pienso</button></div>
 <div class="card"><h3>Apuntar gasto o ingreso</h3>
-<div class="row"><div><label>Tipo</label><select id="m-tipo"><option value="gasto">Gasto</option><option value="ingreso">Ingreso</option></select></div>
-<div><label>Fecha</label><input id="m-fecha" type="date"></div><div><label>Euros (€)</label><input id="m-eur" type="number" min="0" step="0.01"></div></div>
-<label>Concepto</label><input id="m-con" placeholder="Ej: venta de 2 docenas / vacuna">
-<label>Nota</label><input id="m-nota" placeholder="Detalle si quieres">
+<div class="row"><div><label for="m-tipo">Tipo</label><select id="m-tipo"><option value="gasto">Gasto</option><option value="ingreso">Ingreso</option></select></div>
+<div><label for="m-fecha">Fecha</label><input id="m-fecha" type="date"></div><div><label for="m-eur">Euros (€)</label><input id="m-eur" type="number" min="0" step="0.01"></div></div>
+<label for="m-con">Concepto</label><input id="m-con" placeholder="Ej: venta de 2 docenas / vacuna">
+<label for="m-nota">Nota</label><input id="m-nota" placeholder="Detalle si quieres">
 <button class="btn sec" onclick="guardarMov()">Guardar apunte</button></div>
 <div class="card"><h3>Resumen</h3><div class="kpi" id="kpiGest"></div><div id="listaMov"></div></div>
 </section>
 
 <section id="s-avisos" class="sec"><h2>⏰ Avisos</h2>
 <div class="card"><h3>Vacunas y desparasitación</h3>
-<div class="row"><div><label>Ave</label><select id="v-ave"></select></div><div><label>Tipo</label><select id="v-tipo"><option>Vacuna</option><option>Desparasitación</option></select></div></div>
-<div class="row"><div><label>Nombre (ej: Newcastle)</label><input id="v-nom"></div><div><label>Fecha hecha</label><input id="v-fecha" type="date"></div><div><label>Próxima fecha</label><input id="v-prox" type="date"></div></div>
+<div class="row"><div><label for="v-ave">Ave</label><select id="v-ave"></select></div><div><label for="v-tipo">Tipo</label><select id="v-tipo"><option>Vacuna</option><option>Desparasitación</option></select></div></div>
+<div class="row"><div><label for="v-nom">Nombre (ej: Newcastle)</label><input id="v-nom"></div><div><label for="v-fecha">Fecha hecha</label><input id="v-fecha" type="date"></div><div><label for="v-prox">Próxima fecha</label><input id="v-prox" type="date"></div></div>
 <button class="btn sec" onclick="guardarVac()">Guardar aviso</button></div>
 <div id="listaAvisos"></div></section>
 
@@ -168,7 +169,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <div class="aviso">⏳ <b>Nota sobre Google Drive:</b> la copia automática en Drive cada vez que apuntes algo está <b>pendiente</b>: aún no hay conexión con Google, así que de momento usa el botón «Descargar copia».</div>
 <div class="ok">Edades: <b>pollita</b> (menos de 20 semanas), <b>ponedora joven</b> (de 20 semanas a 12 meses), <b>adulta</b> (más de 12 meses). La puesta suele empezar sobre las 20 semanas.</div>
 </div></section>
-<p><a href="/app.html">Todas las aplicaciones e instrucciones</a> · <a href="/razas.html">Consultar el catálogo de razas de gallinas</a></p>
+<p><a href="../app.html">Todas las aplicaciones e instrucciones</a> · <a href="../razas.html">Consultar el catálogo de razas de gallinas</a></p>
 <section aria-label="Registros de cría"><h2>Registros de codorniz japonesa</h2><p>Lleva tus lotes en el navegador, sin instalar nada.</p><ul><li><a href="/app-codornices/huevos/">Codornices para huevos</a></li><li><a href="/app-codornices/carne/">Codornices para carne</a></li></ul></section>
 </main>
 <footer>Granja Rentable · App de gestión de gallinas · tus datos están en tu navegador</footer>

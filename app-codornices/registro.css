@@ -16,3 +16,4 @@ main section,main>details{box-shadow:0 3px 12px #123a2909;padding:clamp(1rem,3vw
 .uso-registro ol{margin:.4rem 0 .7rem;padding-inline-start:1.35rem}
 .uso-registro li+li{margin-top:.35rem}
 .uso-registro details{padding:.55rem .75rem;margin:0}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#123a29;padding:8px 12px;z-index:90;border-radius:8px;font-weight:700}.skip:focus{left:8px}header>a:not(.brand){margin-left:1rem;font-size:.95rem}

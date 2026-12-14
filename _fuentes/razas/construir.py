@@ -968,7 +968,7 @@ def bloque_hub(fichas, medios, dims):
             f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media">{media}</div>\n'
             f'<div class="raza-body">\n<h3><a href="razas/{slug}.html">{esc(m["nombre"])}</a></h3>\n{marca}'
             f'<p>{en_linea(meta_desc(intro(cuerpo), 140))}</p>\n'
-            f'<p class="fine"><a href="razas/{slug}.html">Ver la ficha{extra}</a></p>\n</div>\n</article>')
+            f'<p class="fine"><a href="razas/{slug}.html" aria-label="Ver la ficha{extra} de {esc(m["nombre"])}">Ver la ficha{extra}</a></p>\n</div>\n</article>')
     return ('<!-- razas:inicio -->\n<section id="razas-gallinas">\n\n\n\n\n\n<div class="anuncio-tercio" data-anuncio-tercio></div>'
             f'<h2>Razas de gallinas: {len(fichas)} fichas</h2>\n'
             '<p>Origen, aptitud, peso, puesta, color del huevo, carácter y clima de cada raza, con sus fuentes. '
