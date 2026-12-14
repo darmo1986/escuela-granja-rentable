@@ -123,7 +123,7 @@ class Generador(unittest.TestCase):
         self.assertIn(f"js/config.js?v={generar.VERSION_PUBLICIDAD}", indice)
         self.assertEqual(indice.count('<div data-publicidad-discreta></div>'), 1)
         self.assertIn(f"js/app.js?v={generar.VERSION_PUBLICIDAD}", indice)
-        self.assertIn(f"js/site.js?v={generar.VERSION_SITIO}", indice)
+        self.assertIn(f"js/site.js?v={generar.VERSION_ACTIVOS}", indice)
         self.assertIn("<!-- menu:inicio -->", menu)
         self.assertIn('id="nav-herramientas"', menu)
         self.assertIn(">Herramientas<", menu)
@@ -418,7 +418,7 @@ class Generador(unittest.TestCase):
         self.assertGreaterEqual(html.count("wa.me/34656267726"), 2)
         self.assertIn(f"js/config.js?v={generar.VERSION_ACTIVOS}", html)
         self.assertIn(f"js/app.js?v={generar.VERSION_ACTIVOS}", html)
-        self.assertIn(f"js/site.js?v={generar.VERSION_SITIO}", html)
+        self.assertIn(f"js/site.js?v={generar.VERSION_ACTIVOS}", html)
         self.assertNotIn("js/app.js?v=1", html)
 
     def test_herramientas_marca_la_pagina_activa(self):
@@ -490,7 +490,7 @@ class Generador(unittest.TestCase):
         self.assertIn("¿Hay que limpiar el bebedero?", html)
         self.assertIn('content="noindex,follow"', html)
         self.assertIn(f"js/app.js?v={generar.VERSION_ACTIVOS}", html)
-        self.assertIn(f"js/site.js?v={generar.VERSION_SITIO}", html)
+        self.assertIn(f"js/site.js?v={generar.VERSION_ACTIVOS}", html)
         self.assertNotIn("catalogo.js", html)
         self.assertIn("quienes-somos.html#equipo-editorial", html)
         sitemap = (self.tmp / "sitemap.xml").read_text(encoding="utf-8")
