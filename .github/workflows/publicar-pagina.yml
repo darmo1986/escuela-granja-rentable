@@ -40,7 +40,10 @@ jobs:
           python3 _fuentes/tienda/test_diferir_listado.py
 
       - name: Generar Artículos y el menú
-        run: python3 blog/generar.py
+        run: |
+          python3 blog/generar.py
+          python3 -m unittest blog.pruebas.test_ocultar_afiliados
+          python3 blog/ocultar_afiliados.py .
 
       - name: Preparar Pages
         uses: actions/configure-pages@v5
