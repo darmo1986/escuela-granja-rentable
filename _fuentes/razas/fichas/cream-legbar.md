@@ -25,7 +25,7 @@ Huevo. [2][3]
 - Gallo: unos 3 kg.
 - Gallina: unos 2 kg.
 
-Datos de la Universidad Estatal de Oklahoma. [2] No pudimos abrir el estándar del Cream Legbar Club (web caída al consultar), así que no damos sus pesos.
+Datos de la Universidad Estatal de Oklahoma. [2] No damos pesos oficiales del estándar del club.
 
 ## Puesta anual
 
@@ -90,4 +90,4 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 2. Oklahoma State University, «Legbar Chickens». https://breeds.okstate.edu/poultry/chickens/legbar-chickens : Punnett y Pease, fecha de 1958, gallo unos 3 kg y gallina unos 2 kg, 4 huevos medianos por semana, mansa y clueca, busca bien su comida, sexado por el plumón.
 3. Rare Breeds Survival Trust, «Cream Legbar». https://www.rbst.org.uk/watchlist-breed/cream-legbar/ : 180–200 huevos azules, verdes u oliva al año, activa, resistente, come poco, rara vez clueca, autosexable, aves que perdieron el gen crema, estandarizada en 1958.
 
-Nota: la búsqueda web atribuye al Cream Legbar Club pesos de 3,40 kg (gallo) y 2,70 kg (gallina), pero no se pudo verificar en su web (creamlegbarclub.com dio error 521). No se usan.
+Nota: no damos pesos oficiales del estándar del club.

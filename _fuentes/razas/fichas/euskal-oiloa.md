@@ -10,11 +10,11 @@ slug: "euskal-oiloa"
 
 # Euskal Oiloa
 
-La Euskal Oiloa es la gallina autóctona del País Vasco, una de las razas españolas mejor conservadas y más populares. Es una gallina de caserío de origen antiguo, seleccionada durante siglos en los baserris por su puesta y su rusticidad, y reconocida oficialmente como raza autóctona vasca. Hoy es la raza mejor cubierta de este catálogo —3 fotos de 3, todas con buena resolución— y una de las razas autóctonas con más futuro comercial, porque une puesta, carne y una imagen inconfundible.
+La Euskal Oiloa es la gallina autóctona del País Vasco, una de las razas españolas mejor conservadas y más populares. Es una gallina de caserío de origen antiguo, seleccionada durante siglos en los baserris por su puesta y su rusticidad, y reconocida oficialmente como raza autóctona vasca. Hoy es una de las razas autóctonas con más futuro comercial, porque une puesta, carne y una imagen inconfundible.
 
 ## Origen e historia
 
-La Euskal Oiloa es la gallina autóctona del País Vasco, una de las razas españolas mejor conservadas y más populares. Es una gallina de caserío de origen antiguo, seleccionada durante siglos en los baserris por su puesta y su rusticidad, y reconocida oficialmente como raza autóctona vasca. Su recuperación moderna la impulsaron los criadores vascos y las asociaciones de la raza, que fijaron el estándar con sus variedades de color y la dieron a conocer en ferias y exposiciones de todo el norte. Hoy es la raza mejor cubierta de este catálogo —3 fotos de 3, todas con buena resolución— y una de las razas autóctonas con más futuro comercial, porque une puesta, carne y una imagen inconfundible.
+La Euskal Oiloa es la gallina autóctona del País Vasco, una de las razas españolas mejor conservadas y más populares. Es una gallina de caserío de origen antiguo, seleccionada durante siglos en los baserris por su puesta y su rusticidad, y reconocida oficialmente como raza autóctona vasca. Su recuperación moderna la impulsaron los criadores vascos y las asociaciones de la raza, que fijaron el estándar con sus variedades de color y la dieron a conocer en ferias y exposiciones de todo el norte. Hoy es una de las razas autóctonas con más futuro comercial, porque une puesta, carne y una imagen inconfundible.
 
 ## Características físicas
 
@@ -48,7 +48,7 @@ Doble aptitud con acento en el huevo: es la ponedora campera por excelencia entr
 
 ## Curiosidades
 
-«Euskal Oiloa» significa, sencillamente, «gallina vasca»; sus variedades se nombran en euskera —gorria, zilarra, beltza— y cada una tiene sus concursos en las ferias vascas; y la foto de grupo de esta ficha, con un gallo rojo y cinco gallinas bajo un árbol, es la foto de grupo más limpia de todo el lote.
+«Euskal Oiloa» significa, sencillamente, «gallina vasca»; sus variedades se nombran en euskera —gorria, zilarra, beltza— y cada una tiene sus concursos en las ferias vascas; y la foto de grupo de esta ficha, con un gallo rojo y cinco gallinas bajo un árbol, muestra bien el grupo.
 
 ## Fotos
 

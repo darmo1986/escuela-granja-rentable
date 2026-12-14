@@ -22,7 +22,7 @@ Doble propósito: fama de ave de mesa y también huevo de buen tamaño. [1]
 
 ## Peso
 
-El estándar francés citado por Open Poultry Standards da de 2,5 a 3 kg en el gallo y de 2 a 2,5 kg en la gallina. [1] El estándar australiano que menciona la misma página es más bajo y no se usa aquí como peso de la ficha.
+El estándar francés citado por Open Poultry Standards da de 2,5 a 3 kg en el gallo y de 2 a 2,5 kg en la gallina. [1]
 
 ## Color del huevo
 

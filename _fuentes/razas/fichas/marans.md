@@ -92,4 +92,4 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 4. The Marans Club (Reino Unido), «French Standard Maran». https://www.themaransclub.co.uk/french-standard-maran : estándar francés (gallo 3,5–4,0 kg, gallina 2,6–3,2 kg), huevos de unos 65 g en pollas y 70–80 g en gallinas, tipo inglés no reconocido en Europa.
 5. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : no marcada como resistente al frío, carácter variable, huevo marrón oscuro.
 
-Nota: los kilos convertidos desde libras son cálculo propio (1 lb = 0,454 kg). No hay cifra anual de puesta: solo «3 por semana» [3]; no se pasa a huevos por año para no inventar.
+Nota: los kilos convertidos desde libras son cálculo propio (1 lb = 0,454 kg). La puesta se expresa por semana: «3 por semana» [3]; no se da una cifra anual.
