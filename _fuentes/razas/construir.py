@@ -4,6 +4,10 @@
 Fuentes: _fuentes/razas/fichas/<slug>.md (texto aprobado) y _fuentes/razas/medios.json
 (foto, vídeo, alt y crédito). Medios en img/razas/<slug>.webp (o el archivo indicado en el campo "foto" de medios.json), <slug>.mp4 y <slug>-poster.webp.
 Uso: python3 _fuentes/razas/construir.py
+     python3 _fuentes/razas/construir.py --solo-catalogo
+
+El menú sale de blog/plantillas/menu.html (rutas de raíz, bloque menu:inicio).
+--solo-catalogo actualiza razas.html y la ficha rápida que falte, sin reescribir el resto de cada ficha.
 """
 from __future__ import annotations
 
@@ -364,14 +368,68 @@ def normalizar_imgs(html):
     return "".join(trozos) + html[ultimo:]
 
 
-def piezas_plantilla():
+def _generar():
+    if str(RAIZ / "blog") not in sys.path:
+        sys.path.insert(0, str(RAIZ / "blog"))
+    import generar
+    return generar
+
+
+def menu_comun(clave="razas"):
+    """Menú común del sitio: rutas de raíz y aria-current en la sección de la ficha."""
+    plantilla = (RAIZ / "blog" / "plantillas" / "menu.html").read_text(encoding="utf-8")
+    if "<!-- menu:inicio -->" not in plantilla or "<!-- menu:fin -->" not in plantilla:
+        raise SystemExit("la plantilla del menú no trae el bloque menu:inicio")
+    return _generar().poner_actual(plantilla, clave)
+
+
+def aplicar_versiones_activos(html):
+    """site.js, boot.js, config.js y app.js usan VERSION_ACTIVOS, igual que el resto del sitio."""
+    generar = _generar()
+    pares = (
+        ("css/estilo.css", generar.VERSION_ESTILO),
+        ("js/boot.js", generar.VERSION_ACTIVOS),
+        ("js/config.js", generar.VERSION_ACTIVOS),
+        ("js/app.js", generar.VERSION_ACTIVOS),
+        ("js/site.js", generar.VERSION_ACTIVOS),
+    )
+    for nombre, version in pares:
+        html = re.sub(
+            rf'((?:href|src)="(?:\.\./)*{re.escape(nombre)})(?:\?v=[^"]*)?"',
+            rf'\1?v={version}"',
+            html,
+        )
+    return html
+
+
+def piezas_plantilla(clave="razas"):
     t = PLANTILLA.read_text(encoding="utf-8")
     cabecera = t[t.index('<body data-root="../">'):t.index('<main id="contenido">')]
     pie = t[t.index("</main>") + len("</main>"):]
     pie = pie.replace('<script src="../js/enfermedades.js"></script>\n', "")
-    cabecera = cabecera.replace(' aria-current="page"', "")
+    menu = menu_comun(clave)
+    if not re.search(r"<!-- menu:inicio -->.*?<!-- menu:fin -->", cabecera, re.S):
+        raise SystemExit("la plantilla de ficha no trae el bloque menu:inicio")
+    cabecera = re.sub(
+        r"<!-- menu:inicio -->.*?<!-- menu:fin -->",
+        lambda _: menu,
+        cabecera,
+        count=1,
+        flags=re.S,
+    )
     head_fijo = t[t.index('<meta name="theme-color"'):t.index('<script type="application/ld+json">')]
-    return head_fijo, cabecera, pie
+    return (
+        aplicar_versiones_activos(head_fijo),
+        aplicar_versiones_activos(cabecera),
+        aplicar_versiones_activos(pie),
+    )
+
+
+def bloque_menu(html):
+    encontrado = re.search(r"<!-- menu:inicio -->.*?<!-- menu:fin -->", html, re.S)
+    if not encontrado:
+        raise SystemExit("falta el bloque menu:inicio")
+    return encontrado.group(0)
 
 
 def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
@@ -982,7 +1040,55 @@ def bloque_hub(fichas, medios, dims):
             + '<div id="lista-fichas" class="raza-grid" data-fichas-lista>\n' + "\n".join(tarjetas) + '\n</div>\n</section>\n<!-- razas:fin -->')
 
 
-def main():
+def completar_fichas_rapidas(fichas):
+    """Inserta la ficha rápida del generador donde la página publicada aún no la tiene."""
+    n = 0
+    for slug, _, cuerpo in fichas:
+        ruta = RAIZ / "razas" / f"{slug}.html"
+        if not ruta.is_file():
+            continue
+        html = ruta.read_text(encoding="utf-8")
+        if "<h2>Ficha rápida</h2>" in html:
+            continue
+        bloque = ficha_rapida_html(cuerpo)
+        if "<h2>Ficha rápida</h2>" not in bloque:
+            raise SystemExit(f"{slug}: la ficha rápida salió vacía")
+        nuevo, veces = re.subn(
+            r"(<h1>[^<]*</h1>\n)",
+            lambda m, bloque=bloque: m.group(1) + bloque,
+            html,
+            count=1,
+        )
+        if veces != 1:
+            raise SystemExit(f"{slug}: no se pudo insertar la ficha rápida")
+        ruta.write_text(nuevo, encoding="utf-8")
+        n += 1
+    return n
+
+
+def actualizar_hub(fichas, medios, dims):
+    """Sustituye el catálogo de razas.html y deja el bloque menu:inicio como estaba."""
+    hub = RAIZ / "razas.html"
+    t = hub.read_text(encoding="utf-8")
+    menu = bloque_menu(t)
+    for patron in (
+        r"(Razas de gallinas y gallos: )\d+( fichas)",
+        r"(Gallinas: )\d+( fichas)",
+        r"(Ir a las )\d+( fichas de razas de gallinas)",
+    ):
+        t = re.sub(patron, lambda m, total=len(fichas): f"{m[1]}{total}{m[2]}", t)
+    bloque = bloque_hub(fichas, medios, dims)
+    if "<!-- razas:inicio -->" not in t:
+        raise SystemExit("razas.html no tiene el bloque razas:inicio")
+    t = re.sub(r"<!-- razas:inicio -->.*?<!-- razas:fin -->", lambda _: bloque, t, count=1, flags=re.S)
+    if bloque_menu(t) != menu:
+        raise SystemExit("el catálogo iba a cambiar el menú")
+    hub.write_text(t, encoding="utf-8")
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    solo_catalogo = "--solo-catalogo" in argv
     medios = json.loads((FUENTE / "medios.json").read_text(encoding="utf-8"))
     from PIL import Image
     fichas, errores = [], []
@@ -1006,6 +1112,11 @@ def main():
     if errores:
         print("\n".join(errores)); sys.exit(1)
     dims = {s: Image.open(RAIZ / "img" / "razas" / archivo_foto(medios[s], s)).size for s, _, _ in fichas}
+    if solo_catalogo:
+        añadidos = completar_fichas_rapidas(fichas)
+        actualizar_hub(fichas, medios, dims)
+        print(f"{len(fichas)} fichas en el catálogo; ficha rápida añadida en {añadidos}")
+        return
     piezas = piezas_plantilla()
     relacionadas = parecidas_de(fichas, medios)
     perfiles = []
@@ -1019,22 +1130,7 @@ def main():
         pagina_colores(fichas, medios, dims, piezas), encoding="utf-8")
     (RAIZ / "js" / "test-razas-datos.js").write_text(
         "window.GR_TEST_RAZAS = " + json.dumps(perfiles, ensure_ascii=False, separators=(",", ":")) + ";\n", encoding="utf-8")
-    hub = RAIZ / "razas.html"
-    t = hub.read_text(encoding="utf-8")
-    for patron in (
-        r"(Razas de gallinas y gallos: )\d+( fichas)",
-        r"(Gallinas: )\d+( fichas)",
-        r"(Ir a las )\d+( fichas de razas de gallinas)",
-    ):
-        t = re.sub(patron, lambda m: f"{m[1]}{len(fichas)}{m[2]}", t)
-    bloque = bloque_hub(fichas, medios, dims)
-    if "<!-- razas:inicio -->" in t:
-        t = re.sub(r"<!-- razas:inicio -->.*?<!-- razas:fin -->", lambda _: bloque, t, flags=re.S)
-    else:
-        ancla = '<aside class="ad-inline" data-ad-size="rect">'
-        i = t.rindex(ancla)
-        t = t[:i] + bloque + "\n" + t[i:]
-    hub.write_text(t, encoding="utf-8")
+    actualizar_hub(fichas, medios, dims)
     sm = RAIZ / "sitemap.xml"
     s = sm.read_text(encoding="utf-8")
     fechas_existentes = dict(re.findall(
