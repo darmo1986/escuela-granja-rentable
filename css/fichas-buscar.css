@@ -21,7 +21,7 @@
 .razas-comparador-acciones{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:.7rem}
 .razas-comparador-acciones button{min-height:44px}
 .razas-comparador button[hidden],.razas-comparador form[hidden]{display:none}
-.razas-comparador-resultados{overflow-x:auto;max-width:100%}
+.razas-comparador-resultados{margin:.5rem 0}
 .razas-comparador-resultados table{border-collapse:collapse;width:100%;table-layout:fixed;line-height:1.45}
 .razas-comparador-resultados caption{text-align:left;font-weight:750;padding:.4rem 0}
 .razas-comparador-resultados th,.razas-comparador-resultados td{padding:.65rem;text-align:left;vertical-align:top;border-bottom:1px solid #a8b9ad;overflow-wrap:anywhere}
