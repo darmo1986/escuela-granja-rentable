@@ -24,9 +24,9 @@ Nada de esto requiere saber de fármacos: es el mismo material que usarías para
 
 ## Separador, luz y registros
 
-La segunda mitad del botiquín no es material de cura: es una jaula o cercado pequeño que sirva de enfermería para aislar al ave enferma o herida. Separarla a tiempo protege al resto del grupo y le da descanso para recuperarse, algo clave tanto en heridas como en los primeros [síntomas de enfermedad](blog/enfermedades-comunes-gallinas.html). Ten también una linterna o frontal para revisar bien patas, cloaca, ojos y plumaje, y una libreta donde anotar fecha, síntoma y qué hiciste.
+La segunda mitad del botiquín no es material de cura: es una jaula o cercado pequeño que sirva de enfermería para aislar al ave enferma o herida. Separarla a tiempo protege al resto del grupo y le da descanso para recuperarse, algo clave tanto en heridas como en los primeros [síntomas de enfermedad](/blog/enfermedades-comunes-gallinas.html). Ten también una linterna o frontal para revisar bien patas, cloaca, ojos y plumaje, y una libreta donde anotar fecha, síntoma y qué hiciste.
 
-Ese registro vale oro: cuando el problema se repite o tienes que consultar al veterinario, llevar fechas y síntomas ordenados ahorra tiempo y errores. Funciona igual que la cuarentena de las aves recién llegadas, que puedes repasar en la [guía de cuarentena](blog/cuarentena-gallinas-nuevas.html): observar separado antes de mezclar. Y para prevenir en vez de curar, mantén al día el [calendario de vacunación](blog/calendario-vacunacion-gallinas.html) que te indique tu veterinario.
+Ese registro vale oro: cuando el problema se repite o tienes que consultar al veterinario, llevar fechas y síntomas ordenados ahorra tiempo y errores. Funciona igual que la cuarentena de las aves recién llegadas, que puedes repasar en la [guía de cuarentena](/blog/cuarentena-gallinas-nuevas.html): observar separado antes de mezclar. Y para prevenir en vez de curar, mantén al día el [calendario de vacunación](/blog/calendario-vacunacion-gallinas.html) que te indique tu veterinario.
 
 ## Rutina de revisión rápida
 
