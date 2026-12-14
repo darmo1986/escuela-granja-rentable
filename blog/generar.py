@@ -96,13 +96,12 @@ TITULO_MAX_EXTRA = {
     "cuanto-cuesta-producir-docena-huevos": 70,
     "problemas-gallinero-picaje-huevos-rotos-humedad": 90,
 }
-VERSION_ACTIVOS = "20261117-anuncios-arriba"
+VERSION_ACTIVOS = "20261214-nav"
 VERSION_ESTILO = "20261214-menu"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
 VERSION_CSS_PORTADA = "20261214-foco"
-VERSION_SITIO = "20261214-nav"
 # Las páginas de Premium (#17) hablan por Messenger. El generador no les vuelve a poner WhatsApp.
 # premium.html conserva WhatsApp (menú, pie y botón flotante): decisión de Pablo, 9 nov 2026.
 SIN_WHATSAPP = {"condiciones-premium.html"}
@@ -856,8 +855,6 @@ def poner_version(html):
         version = VERSION_BANNERS if nombre in {"js/ofertas.js", "js/registro-banners.js"} else VERSION_ACTIVOS
         if nombre == "css/estilo.css":
             version = VERSION_ESTILO
-        if nombre == "js/site.js":
-            version = VERSION_SITIO
         if nombre == "js/fichas-buscar.js":
             version = "20261128-comparar-razas"
         if nombre == "css/fichas-buscar.css":

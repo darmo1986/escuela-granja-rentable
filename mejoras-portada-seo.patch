@@ -2967,7 +2967,7 @@ index cc943ab..b05bee3 100644
 -<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Granja Rentable","url":"https://granjarentable.com/","logo":"https://granjarentable.com/img/logo.jpg","email":"ventas@granjarentable.com","sameAs":["https://www.youtube.com/@GranjaRentable","https://www.facebook.com/GranjaRentable"]},{"@type":"WebSite","name":"Granja Rentable","url":"https://granjarentable.com/","inLanguage":"es-419","description":"Curso gratis de avicultura para pollos y gallinas."}]}</script>
 +<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Granja Rentable","url":"https://granjarentable.com/","logo":"https://granjarentable.com/img/logo.jpg","email":"ventas@granjarentable.com","sameAs":["https://www.youtube.com/@GranjaRentable","https://www.facebook.com/GranjaRentable","https://www.instagram.com/granjarentable","https://www.tiktok.com/@granjarentable"]},{"@type":"WebSite","name":"Granja Rentable","url":"https://granjarentable.com/","inLanguage":"es-419","description":"Curso gratis de avicultura para gallinas, pollos y codornices."}]}</script>
  <link rel="stylesheet" href="css/estilo.css?v=20261123-menu">
- <script src="js/boot.js?v=20261117-anuncios-arriba"></script>
+ <script src="js/boot.js?v=20261214-nav"></script>
  <link rel="stylesheet" href="css/inicio.css?v=20261123-accesos">
 @@ -165,7 +167,7 @@
  <p class="gr-kicker">EMPIEZA AQUÍ · CURSO GRATIS</p>
