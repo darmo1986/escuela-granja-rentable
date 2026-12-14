@@ -23,7 +23,7 @@ class EbooksVenta(unittest.TestCase):
         self.assertNotIn("dado de alta", self.html)
         self.assertNotIn("Apps Script", self.html)
         self.assertNotIn("Próximamente. Todavía no está a la venta.", self.html)
-        self.assertIn("The Honey Trading", self.html)
+        self.assertNotIn("Honey Trading", self.html)
         self.assertNotIn("Los cuatro", self.html)
         self.assertNotIn("los cuatro", self.html)
         self.assertEqual(len(re.findall(r'<p class="precio">3,00 USD</p>', self.html)), 11)
@@ -120,7 +120,6 @@ class EbooksVenta(unittest.TestCase):
         nuevos = [n for n in productos if n["url"].rsplit("#", 1)[1] in ("grillos", "mosca-soldado", "gusanos", "plantas-proteicas")]
         self.assertEqual(len(nuevos), 4)
         self.assertTrue(all(n["offers"]["availability"] == "https://schema.org/PreOrder" for n in nuevos))
-        self.assertNotIn("The Honey Trading", self.html.split('id="grillos"', 1)[1])
 
 
 if __name__ == "__main__":
