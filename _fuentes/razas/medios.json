@@ -237,6 +237,12 @@
   "alt": "Gallina de cuello desnudo de plumaje rojizo, de perfil sobre fondo blanco",
   "credito": {
    "envato": true
+  },
+  "youtube": {
+   "id": "r3wPCuitFAI",
+   "titulo": "Bald is Beautiful: Unraveling the Mystery of Naked Neck Chickens!",
+   "canal": "The Happy Chicken Coop",
+   "externo": true
   }
  },
  "delaware": {
@@ -265,7 +271,13 @@
      "nota": "File:Delaware pullet in foreground.jpg. Se publica a 934×1246 px, sin ampliar ni recortar"
     }
    }
-  ]
+  ],
+  "youtube": {
+   "id": "izYSlh12zFM",
+   "titulo": "Delaware Chicken: Care, Egg Laying and Is It The Right Chicken For You",
+   "canal": "The Happy Chicken Coop",
+   "externo": true
+  }
  },
  "eivissenca": {
   "nombre": "Eivissenca",
@@ -516,7 +528,13 @@
   },
   "h1": "New Hampshire: gallinas y gallos",
   "titulo": "New Hampshire: gallinas y gallos, peso y puesta | Granja Rentable",
-  "headline": "New Hampshire: gallinas y gallos"
+  "headline": "New Hampshire: gallinas y gallos",
+  "youtube": {
+   "id": "ahzr1_nFVCg",
+   "titulo": "New-Hampshire Hühner Spotlight",
+   "canal": "Dinosauer",
+   "externo": true
+  }
  },
  "orpington": {
   "nombre": "Orpington",
@@ -704,7 +722,13 @@
      "nota": "File:Gallina de Utrera (cropped).jpg. Se conserva a 832×1096 px, sin ampliar. El ángulo es cenital"
     }
    }
-  ]
+  ],
+  "youtube": {
+   "id": "YnCgERGD4xM",
+   "titulo": "Gallina ponedora utrerana blanca",
+   "canal": "Incubadoras caseras",
+   "externo": true
+  }
  },
  "welsummer": {
   "nombre": "Welsummer",
@@ -883,6 +907,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "fuente": "https://commons.wikimedia.org/wiki/File:Isl%C3%A4ndisches_Landnahmehuhnpaar_auf_der_Wiese.jpg",
    "nota": "File:Isländisches Landnahmehuhnpaar auf der Wiese.jpg. Redimensionada de 4032×3024 px a 1600×1200 px. No se ha recortado"
+  },
+  "youtube": {
+   "id": "NVAy9qfU9rM",
+   "titulo": "Landnámshænur/ Icelandic chicken",
+   "canal": "Hjörleifur Jóhannesson",
+   "externo": true
   }
  },
  "ameraucana": {
@@ -913,7 +943,13 @@
    "fuente": "https://commons.wikimedia.org/wiki/File:Pollastre_Empord%C3%A0.jpg",
    "nota": "convertida a WebP, sin recorte"
   },
-  "comparar": true
+  "comparar": true,
+  "youtube": {
+   "id": "4thq2DBN8GE",
+   "titulo": "Empordanesa, Lipsia-Schau Leipzig 2013",
+   "canal": "HenDaisy",
+   "externo": true
+  }
  },
  "gallina-extremena-azul": {
   "nombre": "Extremeña Azul",
@@ -926,7 +962,13 @@
    "fuente": "https://commons.wikimedia.org/wiki/File:Gallina_Azul_Extreme%C3%B1a_01.jpg",
    "nota": "convertida a WebP, sin recorte"
   },
-  "comparar": true
+  "comparar": true,
+  "youtube": {
+   "id": "L6vscR96Tw8",
+   "titulo": "La gallina azul extremeña inicia su expansión | La besana en verde",
+   "canal": "Canal Extremadura",
+   "externo": true
+  }
  },
  "valenciana-chulilla": {
   "nombre": "Valenciana de Chulilla",
@@ -940,7 +982,13 @@
    "nota": "convertida a WebP, sin recorte",
    "ilustracion": true
   },
-  "comparar": true
+  "comparar": true,
+  "youtube": {
+   "id": "D8NwaBwDmZA",
+   "titulo": "Gallinas Valenciana de Chulilla en el V Campeonato de España de Avicultura",
+   "canal": "CearaSpain",
+   "externo": true
+  }
  },
  "canela-preta": {
   "nombre": "Canela-Preta",
@@ -953,6 +1001,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
    "fuente": "https://www.mdpi.com/2076-2615/10/10/1857",
    "nota": "figura 1, panel CP extraído y redimensionado; conserva el rótulo original"
+  },
+  "youtube": {
+   "id": "Aa3tzI5ovXs",
+   "titulo": "Galinha da canela-preta desperta interesse de produtores; criadora fala da criação",
+   "canal": "TV Antena 10",
+   "externo": true
   }
  },
  "caneluda-do-catole": {
@@ -967,7 +1021,13 @@
    "fuente": "https://www.mdpi.com/2076-2615/10/10/1857",
    "nota": "figura 1, panel Can extraído y redimensionado; conserva el rótulo original"
   },
-  "sin_color_documentado": true
+  "sin_color_documentado": true,
+  "youtube": {
+   "id": "x-kGUYPa2e8",
+   "titulo": "Conheça a Galinha CANELUDA DO CATOLÉ",
+   "canal": "Criatório Sertão Caipira",
+   "externo": true
+  }
  },
  "peloco": {
   "nombre": "Peloco",
@@ -980,6 +1040,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
    "fuente": "https://www.mdpi.com/2076-2615/10/10/1857",
    "nota": "figura 1, panel Pel extraído y redimensionado; conserva el rótulo original"
+  },
+  "youtube": {
+   "id": "iXqsmdwqX3c",
+   "titulo": "Conheça a Galinha PELOCO - Raça Nativa do Brasil",
+   "canal": "Criatório Sertão Caipira",
+   "externo": true
   }
  },
  "espanola-cara-blanca": {
@@ -1006,7 +1072,13 @@
    "fuente": "https://commons.wikimedia.org/wiki/File:Bresse-Gauloise_noire.jpg",
    "nota": "reducida a 1600 × 1200 px, sin recorte"
   },
-  "comparar": true
+  "comparar": true,
+  "youtube": {
+   "id": "5XvIrPlmqIA",
+   "titulo": "Élevage Volaille de Bresse",
+   "canal": "Gites de France Ain",
+   "externo": true
+  }
  },
  "gallina-surena": {
   "nombre": "Sureña",
@@ -1019,6 +1091,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
    "fuente": "https://commons.wikimedia.org/wiki/File:Gallina_sure%C3%B1a_franciscana.jpg",
    "nota": "reducida a 1600 × 1200 px, sin recorte"
+  },
+  "youtube": {
+   "id": "nn6gYYrYlJs",
+   "titulo": "Criadores de la gallina andaluza sureña, empeñados en que sea declarada raza autóctona",
+   "canal": "Tierra y Mar & Espacio Protegido Canal Sur",
+   "externo": true
   }
  },
  "bielefelder": {
@@ -1032,6 +1110,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "fuente": "https://commons.wikimedia.org/wiki/File:Poule_bielefelder.jpg",
    "nota": "reducida a 1600 × 1200 px, sin recorte"
+  },
+  "youtube": {
+   "id": "vWXN5gZBIX4",
+   "titulo": "36. BIELEFELDER KENNHÜHNER im RASSEPORTRAIT",
+   "canal": "Smiling Huhn",
+   "externo": true
   }
  },
  "serama": {
@@ -1046,6 +1130,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "fuente": "https://commons.wikimedia.org/wiki/File:Serama-Rooster.jpg",
    "nota": "reducida a 1600 × 1200 px, sin recorte"
+  },
+  "youtube": {
+   "id": "cIq04zx7-sg",
+   "titulo": "About Serama Chickens: What to know | Cool exotic chickens you can buy rn",
+   "canal": "Moepoofles",
+   "externo": true
   }
  },
  "indio-gigante": {
@@ -1059,6 +1149,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "fuente": "https://commons.wikimedia.org/wiki/File:%C3%8Dndio_Gigante.jpg",
    "nota": "reducida a 1600 × 2400 px, sin recorte"
+  },
+  "youtube": {
+   "id": "JVUHBEYkJsk",
+   "titulo": "Galo Índio Gigante: paixão e negócio no Triângulo Mineiro | Agro Paranaíba",
+   "canal": "TV Paranaíba",
+   "externo": true
   }
  },
  "combatiente-espanol": {
@@ -1073,6 +1169,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "fuente": "https://commons.wikimedia.org/wiki/File:Combattant_espagnol.jpg",
    "nota": "reducida a 1600 × 1381 px, sin recorte"
+  },
+  "youtube": {
+   "id": "4yvQcLU8Pzc",
+   "titulo": "El gallo combatiente español | Dos de Tarde",
+   "canal": "Canal Extremadura",
+   "externo": true
   }
  },
  "sebright": {
@@ -1087,6 +1189,12 @@
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
    "fuente": "https://commons.wikimedia.org/wiki/File:Coq_Sebright_-_jardin_botanique_de_Tours.jpg",
    "nota": "reducida a 1600 × 1200 px, sin recorte"
+  },
+  "youtube": {
+   "id": "nw2pjfJNhTk",
+   "titulo": "The Sebright Showstopper: A Closer Look at the Sebright Chickens",
+   "canal": "The Happy Chicken Coop",
+   "externo": true
   }
  }
 }

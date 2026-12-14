@@ -261,10 +261,10 @@ class RazasFichas(unittest.TestCase):
                 self.assertIn(foto["credito"]["autor"], html)
 
     def test_los_videos_externos_son_nocookie_y_lazy(self):
+        import html as html_mod
         medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
         externos = [slug for slug, m in medios.items() if (m.get("youtube") or {}).get("externo")]
-        self.assertEqual(len(externos), 28)
-        self.assertNotIn("cuello-desnudo", externos)
+        self.assertEqual(len(externos), 46)
         for slug in externos:
             html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
             vid = medios[slug]["youtube"]["id"]
@@ -272,8 +272,7 @@ class RazasFichas(unittest.TestCase):
             self.assertIn('loading="lazy"', html)
             self.assertIn(f"https://www.youtube.com/watch?v={vid}", html)
             self.assertNotIn("nuestro vídeo", html)
-        sin_video = (ROOT / "razas/cuello-desnudo.html").read_text(encoding="utf-8")
-        self.assertNotIn("youtube-nocookie.com", sin_video)
+            self.assertIn(f"Canal: {html_mod.escape(medios[slug]['youtube']['canal'])}", html)
 
     def test_seo_faq_cta_e_imagenes(self):
         import json as jsonlib
@@ -380,7 +379,27 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("licenses/by-sa/4.0", bresse)
         self.assertIn("Uikitireza", bresse)
         self.assertNotIn("youtube-nocookie.com", cara)
-        self.assertNotIn("youtube-nocookie.com", bresse)
+        self.assertIn("youtube-nocookie.com/embed/5XvIrPlmqIA", bresse)
+
+    def test_las_fotos_de_envato_llevan_el_mismo_credito(self):
+        medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
+        frase = "Envato Elements (licencia de uso)."
+        vistos = 0
+        for slug, medio in medios.items():
+            html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            if medio.get("credito", {}).get("envato"):
+                vistos += 1
+                self.assertIn(f"Foto: {frase}", html, slug)
+                self.assertNotIn("P020", html, slug)
+            else:
+                pie = html.split('<figure class="enf-fig raza-foto">', 1)[1].split("</figure>", 1)[0]
+                self.assertNotIn("Envato", pie, slug)
+            if (medio.get("video_credito") or {}).get("envato"):
+                vistos += 1
+                self.assertIn(f"Vídeo: {frase}", html, slug)
+        self.assertEqual(vistos, 13)
+        hub = (ROOT / "razas.html").read_text(encoding="utf-8")
+        self.assertEqual(hub.count("Foto: Envato Elements (licencia de uso)."), 8)
         for slug in ("negra-inta", "langshan", "rhode-island-white"):
             self.assertFalse((ROOT / "razas" / f"{slug}.html").exists(), slug)
             self.assertNotIn(f"razas/{slug}.html", hub, slug)
