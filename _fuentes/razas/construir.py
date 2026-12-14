@@ -256,10 +256,33 @@ def titulo_seo(texto):
     return base[:59].rstrip(" ,;:|-") + "…"
 
 
+NOTA_INTERNA = re.compile(
+    r"\bno (?:hay|encontramos|pudimos|se pudo|damos)\b"
+    r"|\blas (?:fuentes|fichas)\b[^.]{0,60}\bno (?:dan|describen|traen)\b"
+    r"|web caída|dio error|sin (?:dato|cifra)",
+    re.I,
+)
+
+
+def sin_notas_internas(texto):
+    """Quita de la ficha rápida las frases que cuentan lo que no se encontró o no se pudo abrir.
+
+    Si la primera frase de la sección es una de esas notas, la fila entera se omite:
+    no se sustituye por otra frase que hable de otra cosa."""
+    if NOTA_INTERNA.search(re.split(r"(?<=[.!?])\s+", " ".join(texto.split()), maxsplit=1)[0]):
+        return ""
+    lineas = []
+    for linea in texto.splitlines():
+        frases = [f for f in re.split(r"(?<=[.!?])\s+", linea) if not NOTA_INTERNA.search(f)]
+        if frases:
+            lineas.append(" ".join(frases))
+    return "\n".join(lineas).strip()
+
+
 def ficha_rapida_html(cuerpo):
     """Resumen compacto con lo que la ficha ya dice. Si la ficha no lo dice, la fila no se muestra."""
     def dato(nombres, n=150, completo=False):
-        texto = seccion(cuerpo, nombres)
+        texto = sin_notas_internas(seccion(cuerpo, nombres))
         if not texto or re.match(r"\s*sin (?:dato|cifra)", texto, re.I):
             return ""
         if completo:
@@ -271,7 +294,14 @@ def ficha_rapida_html(cuerpo):
         return limpio if limpio and limpio != "—" else ""
 
     plano = re.sub(r"\[\d+\]", "", cuerpo)
-    clo = re.search(r"[^.\n]{0,90}cluec[^.\n]{0,90}\.", plano, re.I)
+    clo = ""
+    m_clo = re.search(r"[^.\n]{0,90}cluec[^.\n]{0,90}\.", plano, re.I)
+    if m_clo:
+        # La frase entera: el recorte de 90 caracteres no puede empezar a mitad de palabra.
+        inicio = max(plano.rfind(".", 0, m_clo.start()) + 1, plano.rfind("\n", 0, m_clo.start()) + 1)
+        frase = " ".join(re.sub(r"^\s*[-*]\s+", "", plano[inicio:m_clo.end()]).split())
+        if len(frase) <= 200 and not NOTA_INTERNA.search(frase):
+            clo = frase
     quien = seccion(cuerpo, ["Para quién es"])
     if re.search(r"principiante|para empezar|buena opción para empezar", quien, re.I):
         principiantes = "La ficha la recomienda para empezar o para principiantes."
@@ -284,10 +314,15 @@ def ficha_rapida_html(cuerpo):
         ("Peso", dato(["Peso"], 220, True)),
         ("Carácter", dato(["Temperamento", "Carácter"])),
         ("Clima", dato(["Clima"], 170)),
-        ("Cloquez", " ".join(clo.group(0).split()) if clo else ""),
+        ("Cloquez", clo),
         ("Principiantes", principiantes),
     ]
-    filas = [(k, v) for k, v in filas if v]
+    filas = [(k, re.sub(r"\s+([,.;:])", r"\1", v)) for k, v in filas if v]
+    # La cloquez no se repite si otra fila ya dice la misma frase.
+    filas = [
+        (k, v) for k, v in filas
+        if not (k == "Cloquez" and any(v in otro for kk, otro in filas if kk != k))
+    ]
     if not filas:
         return ""
     celdas = "\n".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in filas)
