@@ -127,7 +127,7 @@ main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 18px 0 28
   font: inherit;
 }
 .nav-solo { font-weight: 800; }
-.nav a.nav-ebooks { background: var(--gold); color: var(--gold-ink) !important; }
+.nav a.nav-ebooks, .nav a.nav-ebooks[aria-current="page"] { background: var(--gold); color: var(--gold-ink) !important; }
 .nav-row { display: flex; align-items: stretch; gap: 8px; }
 .nav-row > a { flex: 1; }
 .nav-more { width: 64px; min-width: 64px; justify-content: center; padding: 0; }
@@ -219,7 +219,7 @@ html[data-tema="claro"] .nav-parent,
 html[data-tema="claro"] .nav-sub a { background: #E7F3EA; }
 html[data-tema="claro"] .nav-sub .nav-soon { background: #E7F3EA; color: #3d5c46; }
 html[data-tema="claro"] .nav a.nav-shop,
-html[data-tema="claro"] .nav a.nav-ebooks { background: var(--gold); color: var(--gold-ink) !important; }
+html[data-tema="claro"] .nav a.nav-ebooks, html[data-tema="claro"] .nav a.nav-ebooks[aria-current="page"] { background: var(--gold); color: var(--gold-ink) !important; }
 html[data-tema="claro"] .nav a.nav-wa { background: #128C7E; color: #fff !important; }
 html[data-tema="claro"] .nav-toggle { border-color: #1F5E2E; color: #1F5E2E; background: #E7F3EA; }
 html[data-tema="claro"] .nav-cta,

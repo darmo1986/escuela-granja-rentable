@@ -680,7 +680,7 @@
       var b = document.createElement("button");
       b.type = "button";
       b.className = "auth-entrar";
-      b.setAttribute("aria-label", "Entrar o registrarse");
+      b.setAttribute("aria-label", "Entrar / Registrarse");
       b.innerHTML = '<span class="auth-ico" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span class="auth-corto">Entrar</span><span class="auth-largo">Entrar / Registrarse</span>';
       b.addEventListener("click", function () { abrir("entrar"); });
       caja.appendChild(b);

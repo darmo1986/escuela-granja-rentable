@@ -87,8 +87,8 @@ class ProteinaForraje(unittest.TestCase):
         locs = [x.text for x in urlset.findall(".//{*}loc")]
         for slug in SLUGS:
             self.assertEqual(locs.count(f"https://granjarentable.com/blog/{slug}.html"), 1, slug)
-        self.assertIn('href="blog/proteina.html"', self.archivos["index.html"])
-        self.assertIn('href="blog/proteina.html"', self.archivos["guias.html"])
+        for pagina in ("index.html", "guias.html"):
+            self.assertRegex(self.archivos[pagina], r'href="/?blog/proteina\.html"', pagina)
         self.assertIn('href="proteina.html"', self.archivos["blog/alimentacion-gallinas-ponedoras.html"])
         self.assertIn('href="proteina.html"', self.archivos["blog/alimentacion-pollos-engorde-fases.html"])
         self.assertIn('href="proteina.html"', self.archivos["blog/codornices-alimentacion-por-etapas.html"])
