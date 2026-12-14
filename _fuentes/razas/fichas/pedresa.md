@@ -90,5 +90,3 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 3. Asociación Cántabra para la Conservación y Fomento de la gallina Pedresa, «Patrón de la gallina de raza Pedresa». http://www.pedresa.es/Patron_raza_Pedresa.pdf : patrón de Madariaga (1961), gallo de 2,5–2,8 kg y gallina de 1,3–1,9 kg, huevo de 50–65 g.
 4. Wikipedia, «Pedresa cántabra». https://es.wikipedia.org/wiki/Pedresa_c%C3%A1ntabra : cruces con la Plymouth Rock y mestizos más grandes, búsqueda de ejemplares puros en Liébana, Valdeolea y Saja-Nansa, programa de recuperación.
 5. Revista «Ae» n.º 59 (verano 2025), ficha «Raza Gallina Pedresa». https://revista-ae.es/wp-content/uploads/2025/10/Ae59-ficha-raza-gallina-pedresa.pdf : autóctona emblemática de Cantabria, en peligro de extinción y en recuperación, censo de unas 800 aves en 2024.
-
-Nota: la foto de la ficha tiene una descripción muy escueta en Commons («Esta es la mas clara») y no se puede verificar con total seguridad que el ave sea una Pedresa pura: se publica con esa reserva y en la ficha se describe el barrado irregular que debe tener la raza.

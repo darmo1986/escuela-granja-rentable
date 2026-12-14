@@ -48,7 +48,7 @@ Ornamental y de exposición en primer lugar: su porte erguido, su cola larga y b
 
 ## Curiosidades
 
-Su cola se lleva tan baja que en los gallos viejos casi roza el suelo; es la única raza cubana reconocida internacionalmente; su origen pasa por Filipinas, lo que la emparenta con las razas de combate asiáticas; y la foto de grupo de esta ficha, con un gallo rojo y negro en el centro y gallinas de varios colores en un prado, es la mejor foto de grupo de todo el lote de 21.
+Su cola se lleva tan baja que en los gallos viejos casi roza el suelo; es la única raza cubana reconocida internacionalmente; su origen pasa por Filipinas, lo que la emparenta con las razas de combate asiáticas; y la foto de grupo de esta ficha, con un gallo rojo y negro en el centro y gallinas de varios colores en un prado, muestra bien el grupo.
 
 ## Fotos
 

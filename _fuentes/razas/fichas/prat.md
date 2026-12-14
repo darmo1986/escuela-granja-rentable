@@ -41,7 +41,6 @@ El patrón oficial del programa de cría fija «cáscara rosada»; el catálogo 
 ## Temperamento
 
 Las fichas oficiales españolas (MAPA, RFEAGAS) no describen el carácter. El programa de cría indica que alrededor de un 15 % de las gallinas se ponen cluecas y pueden incubar con buen comportamiento materno; lo habitual es la incubación artificial. [4]
-No se usa aquí el temperamento publicado para la Catalana de Estados Unidos.
 
 ## Clima
 
