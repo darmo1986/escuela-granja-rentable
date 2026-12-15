@@ -61,8 +61,12 @@ class VentasNivel(unittest.TestCase):
             self.assertIn('<p class="precio">3,00 USD</p>', secciones[slug])
         self.assertNotIn("gallinas", secciones)
         self.assertIn('<p class="precio">29 €</p>', secciones["asesoramiento"])
+        self.assertIn("sin renovación automática", secciones["asesoramiento"])
+        self.assertIn("Precio total por un mes.", secciones["asesoramiento"])
+        self.assertNotIn("Al mes.", secciones["asesoramiento"])
+        self.assertNotIn("29 € al mes", visible)
         self.assertIn(
-            "Cada ebook disponible cuesta 3,00 USD. Y si quieres ayuda personal, el asesoramiento Premium cuesta 29 € al mes.",
+            "Cada ebook disponible cuesta 3,00 USD.",
             html,
         )
         self.assertIn("La tarjeta sigue cobrando 3,00 USD.", html)
