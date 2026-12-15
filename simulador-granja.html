@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Granja Rentable · Plan de granja</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ec;color:#153a30;font:16px/1.5 system-ui}main,header{max-width:1160px;margin:auto;padding:20px}header,nav,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}b,summary{font-weight:750}h1,h2,h3,p{margin:0 0 12px}h1{font:normal clamp(34px,5vw,62px)/1.07 Georgia;letter-spacing:-.03em}h2{font-size:21px}small,label{font-size:14px}nav{margin:16px 0}button,input,select{font:inherit;border:1px solid #c1cfc6;background:white;color:inherit;padding:10px;border-radius:9px;min-width:0}button,summary{cursor:pointer}button:hover,button[aria-pressed=true],.primary{background:#154c39;color:white}input,select{width:100%;margin-top:4px}section,.card{background:white;border:1px solid #dae1d6;border-radius:18px;padding:20px;margin-bottom:16px;min-width:0}.hero{background:#103f33;color:#fff;padding:clamp(20px,4vw,40px);border-radius:20px}.hero p{color:#d0e7ce;margin:10px 0 0}.tag{color:#d6eb87;font-weight:bold;font-size:12px;letter-spacing:2px;margin-bottom:12px}.grid,.inputs,.metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid{grid-template-columns: minmax(0,2fr) minmax(0,3fr)}.metrics div{background:#eef4e8;padding:14px;border-radius:12px;overflow-wrap:anywhere}.metrics strong{display:block;font: bold 24px Georgia;margin-top:5px}.bad{color:#9e321b}.note{background:#fff1ce;border-radius:10px;padding:12px;margin:12px 0}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:14px}td,th{text-align:right;padding:10px 7px;border-bottom:1px solid #dfe6dc}td:first-child,th:first-child{text-align:left}summary,h3{margin:16px 0 8px}a{color:#136143}svg{display:block;width:100%}button:focus-visible,a:focus-visible{outline:3px solid #dc952b}li{margin:8px 0}footer{margin:20px 0;color:#526960}label{display:block}button{font-weight:650}#warning:empty{display:none}
+@media(max-width:820px){.grid{display:block}main,header{padding:10px}section{padding:14px}.inputs,.metrics{gap:9px}.metrics strong{font-size:20px}nav button{flex:1;font-size:14px}}
+@media print{body{background:white;font-size:11pt}nav,button,header small,footer,.noprint{display:none}.hero{background:white;color:black;padding:0}.hero p,.tag{color:#333}main{padding:0}.grid{display:block}.inputs{grid-template-columns:repeat(3,1fr)}section{padding:8px}input,select{padding:2px;border:none}details{display:none}table,.metrics,svg{break-inside:avoid}.scroll{overflow:visible}td,th{padding:4px;font-size:10px}}
+</style>
+<header><b>◉ &nbsp; GRANJA RENTABLE</b><small>Versión privada · Sin conexión al servidor</small><button onclick="print()">Imprimir / Guardar PDF</button></header>
+<main>
+<div class="hero"><div class="tag">PLAN DE GRANJA &nbsp; / &nbsp; 01</div><h1>¿Cuándo recupero mi inversión?</h1><p>Compara tres proyectos a cinco años. Empieza con un ejemplo y sustituye los importes por tus presupuestos.</p></div>
+<nav id="nav"></nav>
+<div id="plan">
+<div class="grid">
+<section><h2>Datos del proyecto</h2><p class="note">Ejemplos ficticios. Los tres lotes se calculan en euros. Cambia las cifras antes de tomar decisiones.</p>
+<div class="row" id="species"></div>
+<form id="fields"></form>
+<h3>Recursos disponibles</h3>
+<div class="inputs"><label>Presupuesto común (€)<input id="budget" type="number" min="0" step="any" placeholder="Opcional" oninput="render()"></label><label>Superficie útil común (m²)<input id="land" type="number" min="0" step="any" placeholder="Opcional" oninput="render()"></label><label>m² por ave para este lote<input id="area" type="number" min="0.0001" step="any" placeholder="Según tu proyecto" oninput="render()"></label></div>
+<small>Introduce la superficie prevista con tu técnico. El cálculo de espacio no certifica el cumplimiento de la normativa.</small>
+<p id="warning" class="bad" role="alert"></p>
+<button id="reset">Restaurar este ejemplo</button></section>
+<div id="output" aria-live="polite"></div></div>
+<section><h2>Cómo leer el plan</h2>
+<p>La caja empieza con el desembolso de instalaciones y primer lote. Durante el arranque hay gastos completos y cero ventas. Después se cobran cada mes las unidades vendidas. Cada renovación se paga al inicio del ciclo siguiente. La recuperación se cuenta desde el primer cierre mensual que permanece en positivo o a cero hasta el mes 60.</p>
+<p>El retorno simple a cinco años divide la caja acumulada final entre el desembolso inicial. El margen mensual de referencia descuenta el coste mensual equivalente de las aves y la amortización lineal de instalaciones, sin descontar dos veces esos pagos en caja. El mínimo de aves mantiene los gastos fijos y el rendimiento por ave, sin ampliar instalaciones.</p>
+<small>Modelo de precios y producción constantes. Introduce ventas netas de bajas, mermas y autoconsumo. En carne usa lotes escalonados con ventas medias mensuales. No modela el cobro puntual de un lote único. Sin impuestos, financiación, inflación, reventa, valor residual ni reinversión en instalaciones. No incluye meses improductivos entre renovaciones salvo que los incorpores al promedio. Las estimaciones dependen de los datos introducidos.</small></section></div>
+<section id="compare" hidden></section>
+<section id="log" hidden><h2>Cuaderno de la granja</h2><p>Anota el cierre de cada mes y la procedencia de los precios. Cada fila es independiente del simulador. Exporta el registro antes de cerrar.</p>
+<form id="entry"><div class="inputs">
+<label>Mes<input type="month" required name="month"></label><label>Proyecto<select name="lot"><option>Gallinas</option><option>Codornices</option><option>Pollos</option></select></label>
+<label>Unidades vendidas, docenas o kg<input name="units" type="number" step="any" min="0" required></label><label>Ingresos (€)<input name="sales" type="number" step=".01" min="0" required></label>
+<label>Pagos totales (€)<input name="cost" type="number" min="0" step=".01" required></label><label>Pienso (€/kg)<input name="feed" type="number" step="any" min="0" required></label>
+<label>Zona y fuente del precio<input name="source" placeholder="Municipio, proveedor o factura" maxlength="100" required></label><label>Existencias de pienso (kg)<input name="stock" type="number" step="any" min="0" required></label></div>
+<p></p><button class="primary">Añadir registro</button></form><div id="rows"></div>
+<h3>Precios de referencia</h3><p>Compara el mismo periodo, categoría, moneda y unidad. Un precio en origen por 100 kg no equivale al precio de venta por docena. Guarda por separado la oferta de tu comprador y la factura del pienso.</p>
+<a href="https://agriculture.ec.europa.eu/document/download/9bdf9842-1eb6-41a2-8845-49738b812b2b_en?filename=eggs-dashboard_en.pdf">Panel europeo del mercado del huevo (PDF)</a></section>
+<section id="learn" hidden><h2>Del primer lote a la venta</h2>
+<h3>1 · Valida la demanda</h3><p>Pregunta a tres compradores cuántas docenas admitirían por semana y a qué precio. Calcula el volumen mensual comprometido y compáralo con tu previsión. No cuentes como ingreso el huevo que no vendas.</p>
+<a href="https://granjarentable.com/curso.html">Curso de iniciación</a> · <a href="https://granjarentable.com/blog/negocio-venta-huevos-consumo.html">Venta de huevos</a>
+<h3>2 · Comprueba la viabilidad en España y Canarias</h3><p>Antes de invertir, describe ubicación, capacidad, especie y destino de la producción. Consulta al ayuntamiento la compatibilidad del terreno y al servicio ganadero competente qué régimen y trámites corresponden. Confirma los requisitos de venta con la autoridad alimentaria. Guarda las respuestas por escrito.</p>
+<a href="https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609">Ordenación avícola en el BOE</a> · <a href="https://sede.gobiernodecanarias.org/sede/tramites/1111">Registro ganadero de Canarias</a>
+<h3>3 · Prepara el manejo</h3><p>Contrasta el consumo previsto con el pienso gastado y los huevos vendibles de una semana. Si hay desviaciones, comprueba los registros, el desperdicio y el acceso al agua. Consulta los problemas sanitarios con tu veterinario.</p>
+<a href="https://granjarentable.com/blog/bioseguridad-10-puntos-granja.html">Bioseguridad</a> · <a href="https://granjarentable.com/blog/leer-etiqueta-pienso-aves.html">Etiqueta del pienso</a> · <a href="https://granjarentable.com/hoja-registro-puesta.html">Hoja de puesta</a>
+<h3>4 · Documenta un caso real</h3><p>Registra un mes en el cuaderno y contrasta ventas y pagos con facturas. Anota horas trabajadas, bajas y cambios de inventario. Explica las diferencias frente al plan. Antes de publicar el caso, pide permiso al titular y elimina los datos personales.</p>
+<p class="note">Ruta de aprendizaje sin acreditación oficial. Los ejemplos del simulador son didácticos. No hay casos reales verificados ni una revisión veterinaria de esta ruta.</p></section>
+<footer>Los datos se mantienen solo en esta pestaña hasta que recargues o cierres. Descarga los CSV para conservarlos. Los enlaces a recursos externos requieren internet.</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id), names=['Gallinas','Codornices','Pollos'],tabs=['plan','compare','log','learn'];
+const defaults=[[100,1.9,3,3.4,.52,2500,10,7,18,1,150,95,300],[300,1.8,1.4,.78,.65,2000,8,2,12,1,180,90,300],[200,.95,6,2.4,.59,3500,10,1.6,2,2,240,150,300]];
+const projects=defaults.map(a=>a.slice()),records=[];
+let active=0;
+const euro=n=>n.toLocaleString('es-ES',{style:'currency',currency:'EUR'}),num=n=>n.toLocaleString('es-ES',{maximumFractionDigits:2}),pct=n=>n==null?'—':num(n*100)+' %';
+function calc([n,u,p,k,f,i,y,b,c,d,w,o,target],feed=1,production=1){
+ const volume=n*u*production,sales=volume*p,spend=n*k*f*feed+w+o,initial=i+n*b;
+ const fixed=w+o+i/(12*y), contribution=u*production*p-k*f*feed-b/c;
+ const net=n*contribution-fixed,expenses=spend+i/(12*y)+n*b/c;
+ let cash=-initial,low=cash,lastNegative=initial>0?0:-1;
+ const months=[];
+ for(let m=1;m<=60;m++){
+  const receipts=m>d?sales:0, purchases=m>d+1&&(m-d-1)%c===0?n*b:0;
+  cash+=receipts-spend-purchases;
+  if(cash<-.000001)lastNegative=m;
+  low=Math.min(low,cash);
+  months.push([m,receipts,spend,purchases,receipts-spend-purchases,cash]);
+ }
+ return {net,months,initial,cash,low:-low,roi:initial?cash/initial:null,pay:!initial?'Sin inversión inicial':lastNegative>=60?'Más de 5 años o nunca':'Mes '+(lastNegative+1),minimum:contribution>0?Math.max(1,Math.ceil((target+fixed)/contribution-1e-9)):'No viable al mismo precio',balance:volume?expenses/volume:null,margin:sales?net/sales:null,volume,sales,spend}
+}
+function table(head,rows){return '<div class="scroll"><table><thead><tr>'+head.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'}
+function draw(){
+ const unit=active===2?'kg':'docenas';
+ $('species').innerHTML=names.map((s,j)=>'<button aria-pressed="'+(j===active)+'" onclick="switchLot('+j+')">'+s+'</button>').join('');
+ const labels=['Aves','Venta mensual por ave ('+unit+')','Precio por '+(active===2?'kg':'docena')+' (€)','Pienso por ave al mes (kg)','Precio del pienso (€/kg)','Instalaciones (€)','Vida útil (años)','Compra por ave (€)','Renovación cada (meses productivos)','Meses iniciales sin ventas','Trabajo mensual (€)','Otros gastos al mes (€)','Beneficio mensual deseado (€)'];
+ $('fields').innerHTML='<div class="inputs">'+labels.map((s,j)=>'<label>'+s+'<input type="number" required min="'+([0,6,8].includes(j)?1:0)+'" max="'+(j===9?60:j===1&&active!==2?2.59:1e8)+'" step="'+([0,6,8,9].includes(j)?1:'any')+'" value="'+projects[active][j]+'"></label>').join('')+'</div><p></p>';
+ render()
+}
+const areas=['','',''];
+function switchLot(j){if(!isValid())return;active=j;$('area').value=areas[j];draw()}
+function isValid(){return ['fields','area','budget','land'].every(id=>$(id).reportValidity())}
+function render(){
+ const valid=['fields','area','budget','land'].every(id=>$(id).checkValidity());
+ areas[active]=$('area').value;
+ $('warning').textContent=valid?'':'Revisa las casillas. Usa cifras positivas o cero, y como máximo 2,59 docenas por ponedora al mes.';
+ if(!valid){$('output').innerHTML='';return}
+ const a=projects[active]=Array.from($('fields').elements,e=>e.valueAsNumber),r=calc(a);
+ const values=[-r.initial,...r.months.map(m=>m[5])],hi=Math.max(0,...values),lo=Math.min(0,...values),y=v=>12+145*(hi-v)/(hi-lo||1);
+ const graph='<svg viewBox="0 0 520 185" role="img" aria-label="Caja acumulada a 60 meses"><path d="M10 '+y(0)+'H510" stroke="#996746" stroke-dasharray="4 4"/><polyline fill="none" stroke="#14704b" stroke-width="3" points="'+values.map((v,j)=>(10+j*500/60)+','+y(v)).join(' ')+'"/><text x="10" y="179">Inicio</text><text x="451" y="179">Mes 60</text></svg>';
+ const metrics=[['Beneficio mensual en producción',euro(r.net)],['Recuperación estimada',r.pay],['Capital mínimo para cubrir pagos',euro(r.low)],['Retorno simple a 5 años',pct(r.roi)]];
+ const scenarios=[['Base',r],['Pienso +20 %',calc(a,1.2)],['Ventas en volumen −15 %',calc(a,1,.85)],['Ambos cambios',calc(a,1.2,.85)]];
+ const annual=Array.from({length:5},(_,j)=>{const m=r.months.slice(j*12,j*12+12);return [j+1,...[1,2,3,4].map(i=>euro(m.reduce((s,row)=>s+row[i],0))),euro(m[11][5])]});
+ $('output').innerHTML='<section><h2>'+names[active]+' · '+num(a[0])+' aves</h2><div class="metrics">'+metrics.map(([k,v])=>'<div><small>'+k+'</small><strong class="'+(v.includes('-')?'bad':'')+'">'+v+'</strong></div>').join('')+'</div><h3>Caja acumulada</h3>'+graph+'<p>Desembolso inicial de '+euro(r.initial)+'. Saldo al mes 60 de <b>'+euro(r.cash)+'</b>. La línea discontinua marca el cero.</p><p>Margen en producción de '+pct(r.margin)+'. Precio de equilibrio por '+(active===2?'kg':'docena')+' de '+(r.balance==null?'importe indeterminado':euro(r.balance))+'.</p><p class="note">Para ganar '+euro(a[12])+' al mes en producción, con el mismo coste fijo y ventas proporcionales, el mínimo estimado es <b>'+ (typeof r.minimum==='number'?num(r.minimum)+' aves':r.minimum)+'</b>.</p>'+(a[10]===0?'<p class="bad">Sin coste de trabajo, el margen puede quedar sobreestimado.</p>':'')+'</section><section><h2>¿Qué pasa si cambia el mercado?</h2>'+table(['Escenario','Beneficio/mes','Recuperación'],scenarios.map(([s,t])=>[s,euro(t.net),t.pay]))+'</section><section><h2>Plan a cinco años</h2>'+table(['Año','Ventas','Gastos','Reposición','Flujo','Acumulado'],annual)+'<p></p><button onclick="exportPlan()">Descargar los 60 meses · CSV</button></section>';
+ const remaining=$('budget').valueAsNumber-r.low,space=a[0]*$('area').valueAsNumber;
+ const diff=$('land').valueAsNumber-space;
+ const msg=[Number.isFinite(remaining)?(remaining<0?'Faltan '+euro(-remaining)+' para cubrir los cierres mensuales.':'Reserva sobre el mínimo de caja de '+euro(remaining)+'.'):'',Number.isFinite(space)?'Superficie estimada de '+num(space)+' m².':'',Number.isFinite(diff)?(diff<0?'Faltan '+num(-diff)+' m².':'Quedan '+num(diff)+' m² libres.'):''].join(' ');
+ if(msg.trim())$('output').firstElementChild.insertAdjacentHTML('beforeend','<p class="note">'+msg+'</p>');
+}
+function csv(file,rows){
+ const body=rows.map(row=>row.map(v=>'"'+(typeof v==='number'?String(Math.round(v*1000000)/1000000).replace('.',','):String(v).replace(/^([\s]*[=+@-])/,"'$1").replaceAll('"','""'))+'"').join(';')).join('\r\n');
+ const link=document.createElement('a');link.href=URL.createObjectURL(new Blob(['\ufeff',body],{type:'text/csv;charset=utf-8'}));link.download=file+'.csv';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
+function exportPlan(){const r=calc(projects[active]);csv(names[active],[['Mes','Ventas EUR','Gastos EUR','Compra aves e instalación EUR','Flujo EUR','Acumulado EUR'],[0,0,0,r.initial,-r.initial,-r.initial],...r.months])}
+function show(j){
+ if(!isValid())return;
+ tabs.forEach((s,i)=>{$(s).hidden=i!==j;$('nav').children[i].setAttribute('aria-pressed',i===j)});
+ if(j===1)$('compare').innerHTML='<h2>Compara los tres planes</h2><p>Cambia las cifras de cada especie en el simulador. Los ejemplos son ficticios y tienen tamaños distintos. Compara los recursos y el tiempo que requiere cada opción.</p>'+table(['Proyecto','Aves','Inversión','Beneficio/mes','Retorno 5 años','Recuperación','Caja final'],projects.map((a,i)=>{const r=calc(a);return [names[i],a[0],euro(r.initial),euro(r.net),pct(r.roi),r.pay,euro(r.cash)]}))+'<h3>Prueba de resistencia</h3>'+table(['Proyecto','Capital necesario con ambos cambios','Caja final'],projects.map((a,i)=>{const r=calc(a,1.2,.85);return [names[i],euro(r.low),euro(r.cash)]}))+'<p>Pienso un 20 % más caro y volumen vendido un 15 % menor durante todo el periodo.</p>'
+}
+const headings=['Mes','Proyecto','Docenas o kg','Ventas €','Pagos €','Flujo €','€/unidad','Pienso €/kg','Zona y fuente','Stock kg'];
+$('entry').onsubmit=e=>{
+ e.preventDefault();const f=new FormData(e.target),get=k=>f.get(k),u=+get('units'),v=+get('sales');
+ const rec=[get('month'),get('lot'),u,v,+get('cost'),v-get('cost'),u?v/u:'—',+get('feed'),get('source'),+get('stock')];
+ const i=records.findIndex(t=>t[0]===rec[0]&&t[1]===rec[1]);
+ if(i>=0&&!confirm('¿Sustituir el cierre de ese mes y proyecto?'))return;
+ if(i>=0)records[i]=rec;else records.push(rec);
+ records.sort((a,b)=>a[0].localeCompare(b[0]));
+ $('rows').innerHTML=table(headings,records.map(r=>r.map(v=>typeof v==='number'?num(v):v.replaceAll('&','&amp;').replaceAll('<','&lt;'))))+'<button onclick="csv(\'Cuaderno\',[headings,...records])">Descargar registro · CSV</button>';e.target.reset()
+};
+$('nav').innerHTML=['Simulador','Comparar lotes','Cuaderno y precios','Formación y trámites'].map((s,i)=>'<button onclick="show('+i+')">'+s+'</button>').join('');
+$('reset').onclick=()=>{if(confirm('¿Recuperar los datos ficticios de este lote?')){projects[active]=defaults[active].slice();draw()}};
+$('fields').oninput=render;$('fields').onsubmit=e=>e.preventDefault();draw();show(0)
+</script></html>
