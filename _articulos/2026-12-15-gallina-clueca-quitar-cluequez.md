@@ -100,5 +100,6 @@ No lo hagas. La fuente veterinaria consultada lo califica de cruel. El método c
 - University of Maine Cooperative Extension, [Bulletin 2072: Hatching Your Own Chicks](https://extension.umaine.edu/publications/2072e/).
 - University of Maryland Extension, [Hatching Eggs at Home, FS-1114, 2020](http://extension.umd.edu/sites/extension.umd.edu/files/publications/HatchingEggsAtHome_FS-1114_ada.pdf).
 - PoultryDVM, [Broodiness in Chickens](https://www.poultrydvm.com/condition/broodiness).
+- The Webinar Vet, [seminario veterinario sobre problemas comunes de cría en pollos de traspatio](https://es.thewebinarvet.com/videos/common-husbandry-issues-and-the-approach-to-post-mortem-examination-of-backyard-chickens).
 
 Fuentes consultadas el 15 de diciembre de 2026. Cuando discrepan en plazos, esta guía da el rango y no promete un resultado.
