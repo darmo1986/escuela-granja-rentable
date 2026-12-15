@@ -217,6 +217,14 @@ def bloque_video(medio, credito_html, esc):
     )
 
 
+TITULOS_CORTOS = {
+    "arbor-acres-plus": "Pollo Arbor Acres Plus: peso y manejo | Granja Rentable",
+    "hubbard-efficiency-plus": "Pollo Hubbard Efficiency Plus: peso y manejo | Granja Rentable",
+    "hubbard-redbro-ja57": "Pollo Hubbard Redbro y JA57: peso y manejo | Granja Rentable",
+    "sasso": "Pollo Sasso: peso, conversión y manejo | Granja Rentable",
+}
+
+
 def pagina(slug, cuerpo, medio, piezas, razas):
     head_fijo, cabecera, pie = piezas
     esc = razas.esc
@@ -224,6 +232,8 @@ def pagina(slug, cuerpo, medio, piezas, razas):
     nombre = medio["nombre"]
     url = f"{SITIO}/pollos/{slug}.html"
     titulo = f"{h1}: peso, conversión y manejo | Granja Rentable"
+    # Títulos acortados a 65 caracteres o menos (Calidad, 15 dic 2026).
+    titulo = TITULOS_CORTOS.get(slug, titulo)
     desc = razas.meta_desc(razas.intro(cuerpo))
     img_abs = f"{SITIO}/{medio['foto']}"
     ld = {
