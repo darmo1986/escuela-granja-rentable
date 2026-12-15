@@ -1173,7 +1173,7 @@ def main(argv=None):
         rf"<loc>{re.escape(SITIO)}/razas/([^<]+)\.html</loc><lastmod>([^<]+)</lastmod>", s))
     s = re.sub(r"\s*<url><loc>https://granjarentable.com/razas/[^<]*</loc>.*?</url>", "", s)
     nuevas = "\n".join(
-        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{max(fechas_existentes.get(slug, ""), (datos.get("actualizado") or datos.get("fecha") or FECHA_DEFECTO)) if not medios[slug].get("comparar") else FECHA_HUB}</lastmod></url>"
+        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{max(fechas_existentes.get(slug, ''), (datos.get('actualizado') or datos.get('fecha') or FECHA_DEFECTO)) if not medios[slug].get('comparar') else FECHA_HUB}</lastmod></url>"
         for slug, datos, _ in fichas)
     nuevas = f"<url><loc>{SITIO}/razas/huevos-por-color.html</loc><lastmod>{FECHA_HUB}</lastmod></url>\n" + nuevas
     nuevas = "".join(f"<url><loc>{SITIO}/razas/mejores-razas-{x}.html</loc><lastmod>2026-12-15</lastmod></url>\n" for x in ("clima-calido", "doble-proposito", "patio-pequeno")) + nuevas
