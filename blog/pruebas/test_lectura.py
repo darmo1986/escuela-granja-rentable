@@ -64,7 +64,11 @@ class Lectura(unittest.TestCase):
 
     def test_renueva_activos_de_los_buscadores_y_portada(self):
         for path in ['js/hero.js','css/inicio.css','js/blog-buscar.js','js/fichas-buscar.js']:
-            version = {'js/hero.js': g.VERSION_PORTADA, 'css/inicio.css': g.VERSION_CSS_PORTADA}.get(path, g.VERSION_ACTIVOS)
+            # js/fichas-buscar.js conserva su propia versión desde el comparador de razas
+            # (blog/generar.py, poner_version), igual que en razas.html y pollos-engorde.html.
+            propias = {'js/hero.js': g.VERSION_PORTADA, 'css/inicio.css': g.VERSION_CSS_PORTADA,
+                       'js/fichas-buscar.js': '20261128-comparar-razas'}
+            version = propias.get(path, g.VERSION_ACTIVOS)
             self.assertIn(f'{path}?v={version}', g.poner_version(f'<script src="{path}?v=antiguo"></script>'))
 
 

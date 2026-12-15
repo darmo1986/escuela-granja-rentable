@@ -18,7 +18,7 @@ El frío no mata por el termómetro, mata por el manejo: pollitos amontonados qu
 
 ## Calor según la edad: la primera semana manda
 
-Los pollitos recién nacidos no regulan su temperatura y necesitan calor externo constante. Como referencia general, la primera semana se trabaja con unos 32-33 °C a la altura del pollito bajo la fuente de calor, bajando unos 2-3 °C por semana hasta llegar a la temperatura ambiente que los animales ya toleran con su plumaje, hacia la tercera o cuarta semana. Repasa los cuidados de esos primeros días en la [guía de los primeros 30 días](blog/criar-pollitos-30-dias.html).
+Los pollitos recién nacidos no regulan su temperatura y necesitan calor externo constante. Como referencia general, la primera semana se trabaja con unos 32-33 °C a la altura del pollito bajo la fuente de calor, bajando unos 2-3 °C por semana hasta llegar a la temperatura ambiente que los animales ya toleran con su plumaje, hacia la tercera o cuarta semana. Repasa los cuidados de esos primeros días en la [guía de los primeros 30 días](criar-pollitos-30-dias.html).
 
 Más importante que el número exacto es leer a los animales: repartidos de forma pareja y activos, la temperatura está bien; amontonados y piando fuerte bajo la lámpara, tienen frío; pegados a los bordes, jadeando o con las alas separadas, tienen calor. Ajusta la altura de la lámpara o la potencia de la criadora según lo que veas, no solo según el termómetro.
 
@@ -26,7 +26,7 @@ Más importante que el número exacto es leer a los animales: repartidos de form
 
 Ventilar es obligatorio porque el amoniaco y la humedad se acumulan, pero el aire frío directo sobre los pollitos es enemigo. Cierra rendijas y huecos a su altura, sobre todo de noche, y ventila por aberturas altas para que el aire se mezcle antes de bajar. Si la lona o la cortina ondea a la altura de los animales, ahí hay una corriente que corregir.
 
-En invierno conviene reducir el espacio inicial con cercos o paneles para que el calor rinda, ampliándolo a medida que crecen. Eso sí, sin apretarlos: la [densidad correcta por metro](blog/densidad-pollos-engorde-metro.html) también cuenta para que el calor corporal del grupo ayude sin llegar al hacinamiento.
+En invierno conviene reducir el espacio inicial con cercos o paneles para que el calor rinda, ampliándolo a medida que crecen. Eso sí, sin apretarlos: la [densidad correcta por metro](densidad-pollos-engorde-metro.html) también cuenta para que el calor corporal del grupo ayude sin llegar al hacinamiento.
 
 ## Cama seca y gruesa: el aislamiento que no falla
 
@@ -38,7 +38,7 @@ Revisa los bebederos con más frecuencia en invierno: el agua muy fría reduce e
 
 Con frío, el ave gasta más energía en mantenerse caliente, así que el comedero no debe quedarse vacío y el pienso debe estar siempre accesible. No se trata de cambiar la dieta por tu cuenta, sino de no fallar en lo básico: comida disponible, agua limpia y horas de luz adecuadas a su edad para que coman lo que necesitan.
 
-Vigila estas señales cada mañana: amontonamiento persistente, pollitos con las patas frías, crecimiento disparejo dentro del lote y cama húmeda en parches. Si el lote crece disparejo, empieza a [controlar el peso semanal](blog/peso-pollos-engorde-seguimiento.html) para separar a los atrasados y corregir a tiempo. Con calor seguro, sin corrientes y con cama seca, el invierno pasa sin frenar el engorde.
+Vigila estas señales cada mañana: amontonamiento persistente, pollitos con las patas frías, crecimiento disparejo dentro del lote y cama húmeda en parches. Si el lote crece disparejo, empieza a [controlar el peso semanal](peso-pollos-engorde-seguimiento.html) para separar a los atrasados y corregir a tiempo. Con calor seguro, sin corrientes y con cama seca, el invierno pasa sin frenar el engorde.
 
 ## Material que te hace falta para controlar el ambiente de los pollos de engorde
 

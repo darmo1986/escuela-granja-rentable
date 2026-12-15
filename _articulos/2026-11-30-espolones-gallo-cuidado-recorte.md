@@ -20,7 +20,7 @@ Los espolones son esas puntas duras que crecen en la parte trasera de las patas 
 
 El espolón es un arma natural: el gallo lo usa para defenderse y para imponerse ante otros machos. Por eso no conviene quitarlo del todo ni dejar al gallo sin defensa, sobre todo si vive suelto donde hay depredadores. El objetivo del cuidado es mantenerlo en un largo manejable, no eliminarlo.
 
-Hay tres señales de que toca actuar: las gallinas aparecen con heridas en los costados o el lomo después de la monta, el espolón se curva tanto que apunta de nuevo hacia la pata, o el gallo cojea y se engancha al caminar. Si no hay ninguna de estas señales, lo mejor es dejarlo tranquilo y revisarlo dentro de la [revisión de salud](enfermedades.html) habitual del gallinero.
+Hay tres señales de que toca actuar: las gallinas aparecen con heridas en los costados o el lomo después de la monta, el espolón se curva tanto que apunta de nuevo hacia la pata, o el gallo cojea y se engancha al caminar. Si no hay ninguna de estas señales, lo mejor es dejarlo tranquilo y revisarlo dentro de la [revisión de salud](../enfermedades.html) habitual del gallinero.
 
 ## Cómo recortar sin hacer daño
 
@@ -30,7 +30,7 @@ Con una lima gruesa o una sierra pequeña puedes rebajar la punta poco a poco ha
 
 ## Qué no hacer
 
-No arranques el espolón retorciéndolo ni lo cortes al ras de la pata: además del dolor y el sangrado, lo dejas sin defensa durante semanas. Tampoco recortes a un gallo enfermo o estresado por un cambio reciente de gallinero; espera a que esté tranquilo y recuperado, como se recomienda al [introducir aves nuevas](guias.html). Y si las heridas a las gallinas se repiten aun con espolones cortos, el problema puede ser un gallo demasiado pesado o brusco para ese lote: en ese caso conviene revisar los [criterios de selección](razas.html) antes de quedarte con él como reproductor.
+No arranques el espolón retorciéndolo ni lo cortes al ras de la pata: además del dolor y el sangrado, lo dejas sin defensa durante semanas. Tampoco recortes a un gallo enfermo o estresado por un cambio reciente de gallinero; espera a que esté tranquilo y recuperado, como se recomienda al [introducir aves nuevas](../guias.html). Y si las heridas a las gallinas se repiten aun con espolones cortos, el problema puede ser un gallo demasiado pesado o brusco para ese lote: en ese caso conviene revisar los [criterios de selección](../razas.html) antes de quedarte con él como reproductor.
 
 Con una revisión cada pocos meses y un recorte ligero cuando haga falta, los espolones dejan de ser un peligro y el gallo sigue cumpliendo su papel en el gallinero sin hacer daño.
 

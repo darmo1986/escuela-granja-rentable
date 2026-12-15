@@ -18,7 +18,7 @@ Las codornices japonesas suelen empezar a poner entre las 6 y 8 semanas de vida 
 
 ## La luz: el motivo más común
 
-Las codornices necesitan unas 14 a 16 horas de luz al día para poner con regularidad. En otoño e invierno, cuando el día se acorta, la puesta cae aunque todo lo demás esté bien. Es el mismo mecanismo que regula a las gallinas y se explica en las [guías de manejo](guias.html): sin estímulo lumínico suficiente, el ovario simplemente se pausa.
+Las codornices necesitan unas 14 a 16 horas de luz al día para poner con regularidad. En otoño e invierno, cuando el día se acorta, la puesta cae aunque todo lo demás esté bien. Es el mismo mecanismo que regula a las gallinas y se explica en las [guías de manejo](../guias.html): sin estímulo lumínico suficiente, el ovario simplemente se pausa.
 
 Si el alojamiento recibe menos de 14 horas de luz, añade una bombilla cálida de baja intensidad con temporizador para completar hasta las 15 o 16 horas. Mantén un horario fijo, porque los cambios bruscos de encendido y apagado estresan más que ayudan. Y evita la luz directa e intensa toda la noche: necesitan su descanso oscuro para mantenerse sanas.
 
@@ -26,7 +26,7 @@ Si el alojamiento recibe menos de 14 horas de luz, añade una bombilla cálida d
 
 Una codorniz menor de 6 semanas aún no está lista, y una hembra de más de 18 meses baja su ritmo de forma natural por edad. Si compraste aves adultas sin conocer su edad, dales unas semanas de adaptación antes de juzgar: el traslado frena la puesta y la recuperan poco a poco.
 
-También influye la estirpe: las líneas ponedoras seleccionadas rinden mucho más que las de ornamentación o las mixtas. Si vas a reponer, revisa las [razas y líneas](razas.html) y pregunta al criador por la edad real y el historial de puesta de sus reproductoras.
+También influye la estirpe: las líneas ponedoras seleccionadas rinden mucho más que las de ornamentación o las mixtas. Si vas a reponer, revisa las [razas y líneas](../razas.html) y pregunta al criador por la edad real y el historial de puesta de sus reproductoras.
 
 ## Pienso y agua: el segundo sospechoso
 
@@ -36,7 +36,7 @@ Comprueba que el pienso corresponde a ponedoras, que está fresco y que siempre 
 
 ## Estrés, espacio y manejo
 
-Las codornices son muy sensibles al estrés: ruidos fuertes, traslados, cambios de grupo, exceso de machos o un alojamiento sobrecargado paran la puesta. Un exceso de machos (más de uno por cada 3-5 hembras) genera persecuciones constantes y huevos rotos o escondidos. Revisa la densidad y la proporción del grupo con la guía de [espacio por ave](guia-espacio.html) y separa a los machos agresivos.
+Las codornices son muy sensibles al estrés: ruidos fuertes, traslados, cambios de grupo, exceso de machos o un alojamiento sobrecargado paran la puesta. Un exceso de machos (más de uno por cada 3-5 hembras) genera persecuciones constantes y huevos rotos o escondidos. Revisa la densidad y la proporción del grupo con la guía de [espacio por ave](../guia-espacio.html) y separa a los machos agresivos.
 
 El frío intenso, las corrientes de aire y los sustos nocturnos por depredadores también cuentan. Un alojamiento tranquilo, seco, ventilado pero sin corrientes, con cama limpia y nidos o rincones oscuros donde poner, recupera puestas que parecían perdidas.
 

@@ -22,13 +22,13 @@ Los huevos de codorniz se quedan en el suelo del alojamiento, entre las patas de
 
 Lleva un recipiente bajo y acolchado con papel o un paño: las cáscaras moteadas son bonitas pero finas, y un cubo duro las convierte en tortilla antes de llegar a la cocina. Desecha directamente los huevos rotos o con grietas visibles; no van a la nevera ni se "aprovechan": una grieta es una puerta abierta a las bacterias.
 
-Si la recogida sale casi siempre sucia, el problema no son los huevos sino la cama. Una [cama limpia y seca en el alojamiento](blog/codornices-limpieza-cama.html) reduce a la mitad el trabajo de limpieza posterior, así que la recogida empieza por el manejo, no por el trapo.
+Si la recogida sale casi siempre sucia, el problema no son los huevos sino la cama. Una [cama limpia y seca en el alojamiento](codornices-limpieza-cama.html) reduce a la mitad el trabajo de limpieza posterior, así que la recogida empieza por el manejo, no por el trapo.
 
 ## Limpiar sin estropear la cutícula
 
 El huevo sale recubierto de una cutícula invisible que lo protege de la entrada de microbios. Frotar con estropajo o lavar con agua fría la destruye, y entonces el huevo se conserva peor que sucio. La regla es: lo que salga en seco, en seco.
 
-Pasa un paño seco o un cepillo suave para quitar polvo y restos de cama. Solo si hay manchas pegadas (excrementos, barro) usa un paño apenas húmedo con agua tibia — más caliente que el huevo, nunca fría — y seca después. Los huevos muy sucios de forma habitual avisan de un problema de manejo; los mismos principios para [evitar y limpiar los huevos sucios](blog/huevos-sucios-evitar-limpiar.html) valen aquí, adaptados al tamaño.
+Pasa un paño seco o un cepillo suave para quitar polvo y restos de cama. Solo si hay manchas pegadas (excrementos, barro) usa un paño apenas húmedo con agua tibia — más caliente que el huevo, nunca fría — y seca después. Los huevos muy sucios de forma habitual avisan de un problema de manejo; los mismos principios para [evitar y limpiar los huevos sucios](huevos-sucios-evitar-limpiar.html) valen aquí, adaptados al tamaño.
 
 No laves tandas enteras "por si acaso" ni los sumerjas en agua: el huevo de codorniz se enfría rápido y el agua entra por los poros al contraerse el contenido. Limpieza mínima y selectiva, solo donde hace falta.
 
@@ -38,7 +38,7 @@ Guarda los huevos en un lugar fresco (la nevera, en su huevera o recipiente, con
 
 Anota la fecha de recogida en cada tanda con un lápiz o una etiqueta: los huevos de codorniz se mezclan unos con otros con facilidad y sin fecha acabas adivinando. Consume o vende primero los más antiguos, siempre. Como referencia, bien refrigerados se mantienen en buen estado unas dos o tres semanas; si dudas de uno, la prueba del vaso de agua (el que flota, fuera) no falla.
 
-Si la puesta baja de golpe y no es un problema de conservación, revisa las [causas por las que las codornices dejan de poner](blog/codornices-no-ponen-causas.html): luz, alimentación, estrés o muda suelen estar detrás antes que la edad.
+Si la puesta baja de golpe y no es un problema de conservación, revisa las [causas por las que las codornices dejan de poner](codornices-no-ponen-causas.html): luz, alimentación, estrés o muda suelen estar detrás antes que la edad.
 
 ## La rutina de cinco minutos
 
