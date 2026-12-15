@@ -2098,10 +2098,29 @@ def clave_indice_raza(nombre):
     return "".join(c for c in unicodedata.normalize("NFD", nombre.casefold()) if not unicodedata.combining(c))
 
 
+# Las condiciones no se publican; tampoco el formulario que exige aceptarlas.
+# Las fuentes se guardan sin cambios. No se retiran enlaces externos de afiliación.
+RUTAS_AFILIADOS_OCULTAS = {"afiliados.html", "afiliados-condiciones.html"}
+RUTA_AFILIADA_INTERNA = r"(?:https?://granjarentable\.com/|(?:\.\.?/)*/*)afiliados(?:-condiciones)?\.html"
+ENLACE_AFILIADO_INTERNO = (
+    r"""<a\b[^>]*\bhref\s*=\s*(["'])""" + RUTA_AFILIADA_INTERNA
+    + r"""(?:[?#][^"']*)?\1[^>]*>.*?</a>"""
+)
+
+
+def quitar_enlaces_afiliacion_propia(html):
+    html = re.sub(r"<li\b[^>]*>\s*" + ENLACE_AFILIADO_INTERNO + r"\s*</li>", "", html, flags=re.I | re.S)
+    return re.sub(ENLACE_AFILIADO_INTERNO, "", html, flags=re.I | re.S)
+
+
 def actualizar_sitemap(texto, entradas):
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
     if any(loc == SITIO + "/razas/" for loc, _ in entradas):
         texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/razas/</loc>.*?</url>", "", texto, flags=re.S)
+    for ruta in RUTAS_AFILIADOS_OCULTAS:
+        loc = SITIO + "/" + ruta
+        texto = re.sub(r"\s*<url>\s*<loc>" + re.escape(loc) + r"</loc>.*?</url>", "", texto, flags=re.S)
+    entradas = [e for e in entradas if e[0] not in {SITIO + "/" + r for r in RUTAS_AFILIADOS_OCULTAS}]
     # La tienda de afiliados (/tienda/ y sus fichas) se conserva.
     # Solo se retiran las fichas viejas de producto físico en /producto/.
     texto = re.sub(
@@ -2177,6 +2196,8 @@ def planificar(raiz, incluir_borradores=False):
     archivos = {}
     try:
         for rel, ruta in paginas_html(raiz):
+            if rel in RUTAS_AFILIADOS_OCULTAS:
+                continue
             nuevo, _ = aplicar_menu(ruta.read_text(encoding="utf-8"), rel, menu_html, pie_html, hay_posts)
             if rel == "index.html":
                 nuevo = actualizar_portada(nuevo, visibles)
@@ -2318,7 +2339,16 @@ def planificar(raiz, incluir_borradores=False):
         if not rel.endswith(".html"):
             continue
         html = colocar_banners(rel, html, raiz, por_rel.get(rel))
-        archivos[rel] = html
+        archivos[rel] = quitar_enlaces_afiliacion_propia(html)
+    # HTML editorial estático que no pasa por la plantilla (p. ej. guías fijas).
+    for ruta in blog.glob("*.html"):
+        rel = f"blog/{ruta.name}"
+        if rel in archivos or rel in borrar:
+            continue
+        html = ruta.read_text(encoding="utf-8")
+        nuevo = quitar_enlaces_afiliacion_propia(html)
+        if nuevo != html:
+            archivos[rel] = nuevo
     return errores, archivos, borrar
 
 

@@ -19,6 +19,8 @@ exclude:
   - apps-script/Codigo.gs
   - apps-script/*.html
   - _archivo-tienda
+  - afiliados-condiciones.html
+  - afiliados.html
   - _articulos
   - blog/plantillas
   - blog/pruebas
