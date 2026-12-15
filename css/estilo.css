@@ -176,10 +176,21 @@ main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 18px 0 28
     gap: 4px; padding: 4px 3px;
   }
   .nav a.nav-extra { display: none; }
+  .nav-row:has(> a + .nav-more) { gap: 0; }
+  .nav-row > a:has(+ .nav-more) { border-start-end-radius: 0; border-end-end-radius: 0; }
   .nav-row > a + .nav-more {
-    display: inline-flex; width: 44px; min-width: 44px; height: 44px; min-height: 44px;
-    padding: 0; align-self: center; justify-content: center;
+    display: inline-flex; width: 44px; min-width: 44px; min-height: 44px;
+    padding: 0; align-items: center; justify-content: center; cursor: pointer;
+    color: #fff; background: rgba(255,255,255,.08); border: 0;
+    border-inline-start: 1px solid rgba(255,255,255,.35); border-radius: 0 14px 14px 0;
   }
+  .nav-row > a + .nav-more:is(:hover, [aria-expanded="true"]) { background: rgba(255,255,255,.2); }
+  .nav-row > a + .nav-more:focus-visible { outline-offset: -3px; }
+  html[data-tema="claro"] .nav-row > a + .nav-more {
+    color: #0F3D1C; background: #E7F3EA; border-inline-start-color: #9AB7A2;
+  }
+  html[data-tema="claro"] .nav-row > a + .nav-more:is(:hover, [aria-expanded="true"]) { background: #D7EBDD; }
+  html[data-tema="claro"] .nav-row > a + .nav-more:focus-visible { outline-color: #1F5E2E; }
   .nav-label { font-size: .78rem; white-space: nowrap; }
   .nav-ico, .nav-ico svg { width: 16px; height: 16px; }
   .nav-sub .nav-soon { color: #5c6b60; background: transparent; min-height: 48px; font-size: 1rem; }
@@ -213,7 +224,8 @@ html[data-tema="claro"] .brand-mark .logo-for-light { display: block; }
 html[data-tema="claro"] .brand { color: #0F3D1C; background: transparent; }
 html[data-tema="claro"] .nav a,
 html[data-tema="claro"] .nav-parent,
-html[data-tema="claro"] .nav-redes { color: #0F3D1C; background: #E7F3EA; }
+html[data-tema="claro"] .nav-redes,
+html[data-tema="claro"] .nav-solo { color: #0F3D1C; background: #E7F3EA; }
 html[data-tema="claro"] .nav a,
 html[data-tema="claro"] .nav-parent,
 html[data-tema="claro"] .nav-sub a { background: #E7F3EA; }
@@ -1072,7 +1084,8 @@ main { padding: 22px 0 44px; }
 .top .nav a.nav-wa:hover { background: #f4fff8; }
 html[data-tema="claro"] .top .nav a:hover,
 html[data-tema="claro"] .top .nav-redes:hover,
-html[data-tema="claro"] .top .nav-parent:hover { background: #d7ebdd; }
+html[data-tema="claro"] .top .nav-parent:hover,
+html[data-tema="claro"] .top .nav-solo:is(:hover, [aria-expanded="true"]) { background: #d7ebdd; }
 @media (max-width: 1039px) {
   .top .bar {
     grid-template-columns: minmax(9.2rem, 1fr) minmax(5.5rem, 10rem) auto;
