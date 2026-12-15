@@ -46,6 +46,8 @@ def verificar_salida(destino, version, posts, categorias):
     index = destino / 'index.html'
     if not index.is_file():
         return ['Falta index.html en el sitio construido.']
+    from ocultar_afiliados import verificar_ocultos
+    errores.extend(verificar_ocultos(destino))
     html = index.read_text(encoding='utf-8')
     lector = Destacados()
     lector.feed(html)
