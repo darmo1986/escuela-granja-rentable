@@ -264,12 +264,6 @@ def pagina(slug, cuerpo, medio, piezas, razas):
                 break
         else:
             texto += "\n" + video
-    pie = pie.replace(
-        '<li><a href="../razas.html">Líneas de aves</a></li>',
-        '<li><a href="../razas.html">Líneas de aves</a></li>\n'
-        '<li><a href="../pollos-engorde.html">Pollos de engorde</a></li>',
-        1,
-    )
     return f"""<!doctype html>
 <html lang="es">
 <head>
@@ -342,80 +336,37 @@ def tarjetas(fichas, medios, razas):
             f'<a href="pollos/{slug}.html"><img src="{m["foto"]}" width="{m["w"]}" height="{m["h"]}" '
             f'loading="lazy" alt="{razas.esc(m["alt"])}"></a>\n'
             f"<figcaption>{pie}</figcaption>\n</figure></div>\n"
-            f'<div class="raza-body">\n<h3><a href="pollos/{slug}.html">{razas.esc(m["nombre"])}</a></h3>\n'
+            f'<div class="raza-body">\n<h2><a href="pollos/{slug}.html">{razas.esc(m["nombre"])}</a></h2>\n'
             f"<p>{razas.esc(extracto(razas.intro(fichas[slug]), razas.meta_desc))}</p>\n"
             f'<p class="fine"><a href="pollos/{slug}.html" aria-label="Ver la ficha{extra} de {razas.esc(m["nombre"])}">Ver la ficha{extra}</a></p>\n</div>\n</article>'
         )
     return "\n".join(html)
 
 
-def indice(razas_html, fichas, medios, razas):
-    titulo = "Pollos de engorde: ocho fichas | Granja Rentable"
-    desc = ("Ross 708, Cobb 500, Arbor Acres Plus, Indian River, Hubbard, Sasso y Kuroiler: "
-            "peso, conversión y granja, con la fuente de cada cifra.")
-    if len(desc) > 160:
-        raise SystemExit(f"descripción del índice demasiado larga ({len(desc)})")
-    url = f"{SITIO}/pollos-engorde.html"
-    html = razas_html
-    titulo_actual = re.search(r"<title>(.*?)</title>", html, re.S)
-    descripcion_actual = re.search(r'<meta name="description" content="([^"]+)">', html)
-    if not titulo_actual or not descripcion_actual:
-        raise SystemExit("faltan título o descripción en razas.html")
-    titulo_viejo = titulo_actual.group(1)
-    desc_vieja = descripcion_actual.group(1)
-    if html.count(titulo_viejo) != 3 or html.count(desc_vieja) != 3:
-        raise SystemExit("la cabecera de razas.html no tiene las 3 repeticiones de título y descripción")
-    html = html.replace(titulo_viejo, titulo).replace(desc_vieja, desc)
-    html = html.replace(f"{SITIO}/razas.html", url)
-    if html.count(url) < 2:
-        raise SystemExit("no se sustituyó la canónica del índice")
-    migas = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Razas de gallinas", "item": SITIO + "/razas.html"},
-        {"@type": "ListItem", "position": 3, "name": "Pollos de engorde", "item": url},
-    ]}
+def indice(html, fichas, medios, razas):
+    """Actualiza el catálogo dentro de su propia página, no de la de razas."""
+    def sustituir(patron, contenido, nombre):
+        nuevo, n = re.subn(patron, lambda m: m[1] + contenido + m[2], html, count=1, flags=re.S)
+        if n != 1:
+            raise SystemExit(f"falta {nombre} en pollos-engorde.html")
+        return nuevo
+
+    enlaces = "\n".join(
+        f'<li><a href="pollos/{slug}.html">{razas.esc(medios[slug]["nombre"])}</a></li>'
+        for slug in ORDEN
+    )
+    html = sustituir(r'(<nav aria-label="Ir directamente a una línea de pollos"><ul>\n).*?(\n</ul></nav>)',
+                     enlaces, "el índice de enlaces")
+    html = sustituir(r'(<div id="lista-fichas" class="raza-grid" data-fichas-lista>\n).*?(\n</div>\s*</main>)',
+                     tarjetas(fichas, medios, razas), "el catálogo")
     lista = {"@context": "https://schema.org", "@type": "ItemList", "name": "Pollos de engorde",
              "itemListElement": [
                  {"@type": "ListItem", "position": i + 1, "name": medios[slug]["nombre"],
                   "url": f"{SITIO}/pollos/{slug}.html"}
                  for i, slug in enumerate(ORDEN)]}
-    html = html.replace(
-        "</head>",
-        "<script type=\"application/ld+json\">\n"
-        + json.dumps(lista, ensure_ascii=False, indent=2)
-        + "\n</script>\n<script type=\"application/ld+json\">\n"
-        + json.dumps(migas, ensure_ascii=False)
-        + "\n</script>\n</head>",
-        1,
-    )
-    main = f"""<main id="contenido">
-<nav class="enf-migas" aria-label="Ruta"><ol>
-<li><a href="index.html">Inicio</a></li>
-<li><a href="razas.html">Razas</a></li>
-<li aria-current="page">Pollos de engorde</li>
-</ol></nav>
-<section class="page-hero">
-<p class="kicker">Pollos</p>
-<h1>Pollos de engorde</h1>
-<p>Ocho fichas con los días, el peso, la conversión y el tipo de granja que salen de las guías de las casas de genética o de los estudios citados. Si no hay una cifra fiable, la ficha lo dice y no se inventa otra.</p>
-<p>En las cinco fichas de broiler blanco, la foto y el vídeo son de un pollo de engorde blanco de tipo comercial (imagen ilustrativa). No corresponden a la línea concreta.</p>
-<p class="split"><a class="btn sec" href="razas.html#razas-gallinas">Razas de gallinas</a> <a class="btn sec" href="razas.html#gallos">Gallos y reproducción</a> <a class="btn gold" href="curso.html">Ir al curso gratis</a></p>
-</section>
-<aside class="ad-inline" data-ad-size="banner"><p class="ad-label">Publicidad</p><div class="ad-slot" data-ad-slot="banner" data-ad-size="banner"></div></aside>
-{razas.buscador_y_indice([(f"pollos/{slug}.html", medios[slug]["nombre"]) for slug in ORDEN], "crecimiento lento", "Ir directamente a una línea de pollos")}
-<div id="lista-fichas" class="raza-grid" data-fichas-lista>
-{tarjetas(fichas, medios, razas)}
-</div>
-</main>"""
-    html, n = re.subn(r"<main id=\"contenido\">.*?</main>", lambda _: main, html, count=1, flags=re.S)
-    if n != 1:
-        raise SystemExit("no se pudo sustituir el contenido del índice")
-    html = html.replace(
-        '<li><a href="pollos-engorde.html">Pollos de engorde</a></li>',
-        '<li><a href="pollos-engorde.html" aria-current="page">Pollos de engorde</a></li>',
-        1,
-    )
-    return html
+    html = sustituir(r'(<script type="application/ld\+json">\n)(?=\{\s*"@context": "https://schema.org",\s*"@type": "ItemList").*?(\n</script>)',
+                     json.dumps(lista, ensure_ascii=False, indent=2), "los datos del catálogo")
+    return html.replace(razas.bloque_menu(html), razas.menu_comun("pollos").rstrip("\n"), 1)
 
 
 def enlazar_razas(texto):
@@ -427,28 +378,25 @@ def enlazar_razas(texto):
         if ancla not in texto:
             raise SystemExit("razas.html no tiene el enlace a las 20 fichas")
         texto = texto.replace(ancla, ancla + parrafo, 1)
-    pie = '<li><a href="razas.html">Líneas de aves</a></li>'
-    extra = pie + '\n<li><a href="pollos-engorde.html">Pollos de engorde</a></li>'
-    if '<li><a href="pollos-engorde.html">Pollos de engorde</a></li>' not in texto:
-        if pie not in texto:
-            raise SystemExit("razas.html no tiene el enlace del pie a las líneas")
-        texto = texto.replace(pie, extra, 1)
+    # El pie compartido ya incluye el índice; no se recrea el pie antiguo.
+    pie = re.search(r"<!-- pie-sitio:inicio -->.*?<!-- pie-sitio:fin -->", texto, re.S)
+    if not pie or not re.search(r'href="/?pollos-engorde\.html"', pie.group(0)):
+        raise SystemExit("el pie común de razas.html no enlaza a Pollos de engorde")
     return texto
 
 
 def actualizar_sitemap():
     sm = RAIZ / "sitemap.xml"
     s = sm.read_text(encoding="utf-8")
-    s = re.sub(r"\n<url><loc>https://granjarentable.com/pollos-engorde\.html</loc>.*?</url>", "", s)
-    s = re.sub(r"\n<url><loc>https://granjarentable.com/pollos/[^<]*</loc>.*?</url>", "", s)
-    ancla = "<url><loc>https://granjarentable.com/razas/wyandotte.html</loc><lastmod>2026-11-10</lastmod></url>"
-    if ancla not in s:
-        raise SystemExit("sitemap sin el ancla de wyandotte")
-    bloque = "\n".join(
-        [f"<url><loc>{SITIO}/pollos-engorde.html</loc><lastmod>2026-11-10</lastmod></url>"]
-        + [f"<url><loc>{SITIO}/pollos/{slug}.html</loc><lastmod>2026-11-10</lastmod></url>" for slug in ORDEN]
-    )
-    sm.write_text(s.replace(ancla, ancla + "\n" + bloque, 1), encoding="utf-8")
+    rutas = ["pollos-engorde.html"] + [f"pollos/{slug}.html" for slug in ORDEN]
+    faltan = [ruta for ruta in rutas if f"<loc>{SITIO}/{ruta}</loc>" not in s]
+    if not faltan:
+        return
+    bloque = "\n".join(f"<url><loc>{SITIO}/{ruta}</loc><lastmod>2026-11-10</lastmod></url>" for ruta in faltan)
+    nuevo, n = re.subn(r"</urlset>", lambda m: bloque + "\n" + m[0], s, count=1)
+    if n != 1:
+        raise SystemExit("sitemap sin cierre de urlset")
+    sm.write_text(nuevo, encoding="utf-8")
 
 
 def comprobar(medios, fichas):
@@ -469,7 +417,7 @@ def comprobar(medios, fichas):
             errores.append(f"{slug}: queda texto interno")
         if "Sin dato fiable" in html or "Sin foto verificada" in html:
             errores.append(f"{slug}: publica una nota interna")
-        fuente = re.sub(r"(?i)sin dato fiable[^\n]*", "", fichas[slug])
+        fuente = omitir_sin_dato(fichas[slug])
         if "Sin dato" in fuente and "Sin dato" not in html:
             errores.append(f"{slug}: se perdió un «sin dato»")
         main = html.split("<main", 1)[1].split("</main>", 1)[0]
@@ -535,15 +483,18 @@ def main():
         fichas[slug] = ruta.read_text(encoding="utf-8")
         if fichas[slug].lstrip().startswith("# ") is False:
             raise SystemExit(f"{slug}: la ficha no tiene H1")
-    piezas = razas.piezas_plantilla()
+    head, cabecera, pie = razas.piezas_plantilla("pollos")
+    piezas = (head, cabecera.replace("<!-- menu:fin -->\n\n", "<!-- menu:fin -->\n"), pie)
+    hub = RAIZ / "razas.html"
+    texto_hub = enlazar_razas(hub.read_text(encoding="utf-8"))
+    catalogo = RAIZ / "pollos-engorde.html"
+    texto_catalogo = indice(catalogo.read_text(encoding="utf-8"), fichas, medios, razas)
     (RAIZ / "pollos").mkdir(exist_ok=True)
     for slug in ORDEN:
         (RAIZ / "pollos" / f"{slug}.html").write_text(
             pagina(slug, fichas[slug], medios[slug], piezas, razas), encoding="utf-8")
-    hub = RAIZ / "razas.html"
-    hub.write_text(enlazar_razas(hub.read_text(encoding="utf-8")), encoding="utf-8")
-    (RAIZ / "pollos-engorde.html").write_text(
-        indice(hub.read_text(encoding="utf-8"), fichas, medios, razas), encoding="utf-8")
+    hub.write_text(texto_hub, encoding="utf-8")
+    catalogo.write_text(texto_catalogo, encoding="utf-8")
     actualizar_sitemap()
     comprobar(medios, fichas)
     print(f"{len(ORDEN)} fichas de pollo")
