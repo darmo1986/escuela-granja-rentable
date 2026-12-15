@@ -972,19 +972,50 @@ def etiqueta_amazon(raiz):
     return tag.group(1).strip() if tag else ""
 
 
-RAZAS_BANNER_POR_TEMA = {
-    # Mismo reparto que los CTA editoriales de cada ficha (_fuentes/razas/construir.py,
-    # destino_guia): ponedoras → «Alimenta bien a tus ponedoras»; carne o doble
-    # propósito → «Cómo hacer tu propio pienso» (el banner que ya usan las lecciones
-    # y artículos de engorde); ornamentales y resto → «Guía para empezar tu granja».
-    "puesta": "alimenta",
-    "carne": "hacer",
-    "resto": "empezar",
+RAZAS_TEMA_REVISADO = {
+    # Revisión de Calidad (15 dic 2026), contrastada con el texto de cada ficha:
+    # Andaluza azul («hoy se considera sobre todo una raza ornamental o de exposición»)
+    # y Cochinchina («sobre todo se cría por su carácter y como clueca») → ornamentales;
+    # Australorp («sobre todo huevo»), Euskal Oiloa, Penedesenca («acento en el huevo»)
+    # y Pedresa («uso principal en huevos») → ponedoras.
+    "andaluza-azul": "resto",
+    "cochinchina": "resto",
+    "australorp": "puesta",
+    "euskal-oiloa": "puesta",
+    "penedesenca": "puesta",
+    "pedresa": "puesta",
+}
+
+RAZAS_CTA_POR_TEMA = {
+    "puesta": {
+        "arriba": "Para la puesta, la guía es",
+        "abajo": "Para la puesta, sigue con",
+        "abajo_la": False,
+        "ancla": "alimenta-ponedoras",
+        "nombre": "Alimenta bien a tus ponedoras",
+    },
+    "carne": {
+        "arriba": "Para carne o doble propósito, la guía es",
+        "abajo": "Para carne o doble propósito, sigue con",
+        "abajo_la": False,
+        "ancla": "pienso-hacer",
+        "nombre": "Cómo hacer tu propio pienso",
+    },
+    "resto": {
+        "arriba": "Para esta raza, la guía es",
+        "abajo": "Para esta raza, sigue con la",
+        "abajo_la": True,
+        "ancla": "guia-empezar",
+        "nombre": "Guía para empezar tu granja",
+    },
 }
 
 
-def tema_ficha_raza(html):
-    """Tema de una ficha de raza según la frase de sus CTA editoriales, o None."""
+def tema_ficha_raza(rel, html):
+    """Tema de una ficha de raza: revisión de Calidad o frase de sus CTA editoriales."""
+    slug = rel.rsplit("/", 1)[-1][:-5] if rel.endswith(".html") else ""
+    if slug in RAZAS_TEMA_REVISADO:
+        return RAZAS_TEMA_REVISADO[slug]
     ctas = " ".join(re.findall(r'<p class="gr-cta-guia">.*?</p>', html, re.S))
     if not ctas:
         return None
@@ -993,6 +1024,56 @@ def tema_ficha_raza(html):
     if "Para carne o doble propósito, la guía es" in ctas:
         return "carne"
     return "resto"
+
+
+def ajustar_cta_raza(rel, html):
+    """Deja los dos CTA de texto y el banner de foto de la ficha con el ebook de su tema.
+
+    Así el texto coincide con el banner compacto, también si construir.py vuelve a
+    escribir la ficha con el reparto anterior.
+    """
+    if not (rel.startswith("razas/") and rel.endswith(".html")):
+        return html
+    if rel.startswith("razas/mejores-razas-"):
+        return html  # comparativas por objetivo: su CTA propio no se toca
+    if 'class="gr-cta-guia"' not in html:
+        return html
+    tema = tema_ficha_raza(rel, html)
+    if tema not in RAZAS_CTA_POR_TEMA:
+        return html
+    datos = RAZAS_CTA_POR_TEMA[tema]
+
+    def cta(m):
+        bloque = m.group(0)
+        arriba = "utm_content=arriba" in bloque
+        if arriba:
+            nuevo = (f'<p class="gr-cta-guia">{datos["arriba"]} <a href="../ebooks/?utm_source=web&amp;utm_medium=ficha'
+                     f'&amp;utm_campaign=razas&amp;utm_content=arriba#{datos["ancla"]}">{datos["nombre"]}</a>'
+                     ', a 3,00 USD en la página de ebooks.</p>')
+        else:
+            nuevo = (f'<p class="gr-cta-guia">{datos["abajo"]} <a href="../ebooks/?utm_source=web&amp;utm_medium=ficha'
+                     f'&amp;utm_campaign=razas&amp;utm_content=abajo#{datos["ancla"]}">{datos["nombre"]}</a>.</p>')
+        if "utm_content=" not in bloque:
+            return bloque
+        return nuevo
+
+    html = re.sub(r'<p class="gr-cta-guia">.*?</p>', cta, html, flags=re.S)
+    html = re.sub(
+        r'(<p class="gr-banner-foto"><a href="../ebooks/\?utm_source=web&amp;utm_medium=ficha&amp;utm_campaign=razas'
+        r'&amp;utm_content=arriba#)[a-z-]+("><img src="../img/banners/razas/banner-ebooks)',
+        lambda m: m.group(1) + datos["ancla"] + m.group(2),
+        html,
+    )
+    return html
+
+
+RAZAS_BANNER_POR_TEMA = {
+    # ponedoras → «Alimenta bien a tus ponedoras»; carne o doble propósito →
+    # «Cómo hacer tu propio pienso»; ornamentales y resto → «Guía para empezar tu granja».
+    "puesta": "alimenta",
+    "carne": "hacer",
+    "resto": "empezar",
+}
 
 
 def ebook_y_amazon(rel, post=None, html=""):
@@ -1005,7 +1086,7 @@ def ebook_y_amazon(rel, post=None, html=""):
     if rel in ("curso.html", "guias.html", "faq.html", "app.html", "razas.html"):
         return "empezar", None
     if rel.startswith("razas/"):
-        tema = tema_ficha_raza(html)
+        tema = tema_ficha_raza(rel, html)
         return RAZAS_BANNER_POR_TEMA.get(tema, "empezar"), None
     if rel.startswith("calculadora"):
         return "empezar", None
@@ -2254,6 +2335,7 @@ def planificar(raiz, incluir_borradores=False):
     for rel, html in list(archivos.items()):
         if not rel.endswith(".html"):
             continue
+        html = ajustar_cta_raza(rel, html)
         html = colocar_banners(rel, html, raiz, por_rel.get(rel))
         archivos[rel] = html
     return errores, archivos, borrar
