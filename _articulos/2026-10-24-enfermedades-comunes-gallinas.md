@@ -78,7 +78,7 @@ Cuarentena de toda ave nueva, limpieza (cama seca, bebederos lavados y gallinero
 
 ### ¿Cuándo debo llamar al veterinario?
 
-Si hay varias bajas en pocos días, si la puesta cae de golpe sin explicación o si ves síntomas nerviosos, como cuello torcido o parálisis. Algunas enfermedades como Newcastle son de declaración obligatoria.
+Si hay varias bajas en pocos días, si la puesta cae de golpe sin explicación o si ves síntomas nerviosos, como cuello torcido o parálisis, llama a un veterinario avícola. Algunas enfermedades como Newcastle son de declaración obligatoria: aísla a las aves y avisa a las autoridades de sanidad animal.
 
 ## Material que te hace falta para la higiene y la separación de aves
 
