@@ -972,15 +972,41 @@ def etiqueta_amazon(raiz):
     return tag.group(1).strip() if tag else ""
 
 
-def ebook_y_amazon(rel, post=None):
+RAZAS_BANNER_POR_TEMA = {
+    # Mismo reparto que los CTA editoriales de cada ficha (_fuentes/razas/construir.py,
+    # destino_guia): ponedoras → «Alimenta bien a tus ponedoras»; carne o doble
+    # propósito → «Cómo hacer tu propio pienso» (el banner que ya usan las lecciones
+    # y artículos de engorde); ornamentales y resto → «Guía para empezar tu granja».
+    "puesta": "alimenta",
+    "carne": "hacer",
+    "resto": "empezar",
+}
+
+
+def tema_ficha_raza(html):
+    """Tema de una ficha de raza según la frase de sus CTA editoriales, o None."""
+    ctas = " ".join(re.findall(r'<p class="gr-cta-guia">.*?</p>', html, re.S))
+    if not ctas:
+        return None
+    if "Para la puesta, la guía es" in ctas or "Para cuidar la puesta, la guía es" in ctas:
+        return "puesta"
+    if "Para carne o doble propósito, la guía es" in ctas:
+        return "carne"
+    return "resto"
+
+
+def ebook_y_amazon(rel, post=None, html=""):
     if rel in ("index.html", "blog/index.html") or rel.startswith("blog/pagina-"):
         return "pack", None
     if rel in ("blog/gallinas-ponedoras.html", "blog/pollos-de-engorde.html",
                "blog/incubacion.html", "blog/salud.html", "blog/alimentacion.html",
                "blog/negocios-con-gallinas.html", "blog/cuidados-codornices.html"):
         return "pack", None
-    if rel in ("curso.html", "guias.html", "faq.html", "app.html", "razas.html") or rel.startswith("razas/"):
+    if rel in ("curso.html", "guias.html", "faq.html", "app.html", "razas.html"):
         return "empezar", None
+    if rel.startswith("razas/"):
+        tema = tema_ficha_raza(html)
+        return RAZAS_BANNER_POR_TEMA.get(tema, "empezar"), None
     if rel.startswith("calculadora"):
         return "empezar", None
     if rel.startswith("guia-incubadora") or rel == "lecciones/l03.html":
@@ -1419,7 +1445,7 @@ def colocar_banners(rel, html, raiz, post=None):
     if not pagina_con_banner(rel) or "</main>" not in html:
         return html
     html = quitar_banners(html)
-    clave, amazon_tema = ebook_y_amazon(rel, post)
+    clave, amazon_tema = ebook_y_amazon(rel, post, html)
     tag = etiqueta_amazon(raiz)
     raiz_url = raiz_de(rel)
     recursos = bool(post and RECURSOS_ARTICULO.get(post.get("slug") or ""))

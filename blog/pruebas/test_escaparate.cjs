@@ -10,7 +10,8 @@ const shop = read('tienda/index.html');
 const ebooks = read('ebooks/index.html');
 const catalogSize = JSON.parse(read('tienda/catalogo.json')).length;
 
-for (const [name, html, expectedBooks] of [['portada', home, 7], ['recomendados', landing, 6]]) {
+// La portada muestra los once ebooks desde el 15 dic 2026: siete a la venta y cuatro de proteína en «Próximamente».
+for (const [name, html, expectedBooks] of [['portada', home, 11], ['recomendados', landing, 6]]) {
   const amazon = [...html.matchAll(/<a class="gr-venta-card"[^>]*>/g)].map(m => m[0]);
   const libros = [...html.matchAll(/<a class="gr-venta-card gr-venta-ebook"[^>]*>/g)].map(m => m[0]);
   assert.equal(amazon.length, 7, name + ': siete productos');
@@ -36,6 +37,23 @@ for (const [name, html, expectedBooks] of [['portada', home, 7], ['recomendados'
   assert.ok(html.includes('js/registro-banners.js'), 'registro de clics: ' + name);
 }
 assert.ok(home.includes('gr-ventas-busqueda') && home.includes('js/banners-ventas.js'));
+{
+  const carril = home.match(/<div class="gr-ventas-carril gr-ventas-carril-ebooks"[\s\S]*?<\/div>/)?.[0] || '';
+  assert.match(carril, /aria-label="Once ebooks de avicultura"/, 'el carril de ebooks de la portada nombra los once');
+  const proximos = ['grillos', 'mosca-soldado', 'gusanos', 'plantas-proteicas'];
+  for (const id of proximos) {
+    const card = carril.match(new RegExp('<a class="gr-venta-card gr-venta-ebook"[^>]*href="ebooks/#' + id + '"[\\s\\S]*?<\\/a>'))?.[0];
+    assert.ok(card, 'la portada muestra el ebook de proteína ' + id);
+    assert.match(card, /<small>Próximamente<\/small>/, id + ': se anuncia como próximamente');
+    assert.doesNotMatch(card, /Pago seguro|stripe|Pagar/i, id + ': sin pago desde la portada');
+    const ficha = ebooks.match(new RegExp('<section[^>]*id="' + id + '"[\\s\\S]*?<\\/section>'))?.[0] || '';
+    assert.match(ficha, /Próximamente/, id + ': la ficha sigue en próximamente');
+  }
+  for (const card of carril.matchAll(/<a class="gr-venta-card gr-venta-ebook"[\s\S]*?<\/a>/g)) {
+    const id = card[0].match(/href="ebooks\/#([^"]+)"/)?.[1];
+    if (!proximos.includes(id)) assert.match(card[0], /Pago seguro en la web/, id + ': ebook a la venta');
+  }
+}
 assert.equal((shop.match(/id="t-rapida"/g) || []).length, 1, 'un único buscador rápido');
 assert.ok(shop.includes('Buscar entre ' + catalogSize + ' productos'), 'el buscador indica el tamaño del catálogo');
 assert.equal([...shop.matchAll(/ data-t-card data-cat=/g)].length, catalogSize);
@@ -265,7 +283,7 @@ vm.runInNewContext(merchSiteSource.slice(conversionStart, conversionEnd) + '\ngl
 assert.match(conversionContext.convertir(24.99, true), /488 MXN · 22,81 €.*27 de noviembre de 2026/);
 assert.match(conversionContext.convertir(14.99, true), /292 MXN · 13,68 €.*sin envío ni impuestos/);
 assert.match(conversionContext.convertir(24.99, false), /459 MXN · 22,33 €.*El cargo sigue en USD/);
-console.log('Escaparate: 7 Amazon por página, 7 ebooks en portada y 6 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
+console.log('Escaparate: 7 Amazon por página, 11 ebooks en portada y 6 en recomendados, imágenes, clics, fichas del catálogo, buscador, idioma y Adsterra comprobados.');
 
 const botiquin = read('tienda/c/salud-y-botiquin/index.html');
 const catalogo = read('tienda/catalogo.json');
