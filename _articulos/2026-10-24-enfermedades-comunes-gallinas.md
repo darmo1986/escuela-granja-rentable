@@ -62,6 +62,24 @@ Un gallinero limpio, seco y bien ventilado previene la mayoría de los problemas
 
 Si hay varias bajas en pocos días, si la puesta cae de golpe sin explicación o si ves síntomas nerviosos (cuello torcido, parálisis), no lo dudes: llama a un veterinario avícola. Algunas enfermedades como Newcastle son de declaración obligatoria y solo un profesional puede confirmarlas con análisis. Llevar un registro de síntomas y fechas ayuda mucho al diagnóstico.
 
+## Preguntas frecuentes
+
+### ¿Qué hago si una gallina tiene síntomas de coriza?
+
+Aísla a las enfermas, porque es muy contagiosa. El tratamiento lo decide y lo receta el veterinario tras ver a las aves.
+
+### ¿La viruela aviar tiene cura?
+
+No tiene cura directa. Separa a las aves afectadas y pide al veterinario que te indique cómo cuidar las lesiones para que no se infecten.
+
+### ¿Cuáles son las reglas básicas para prevenir enfermedades?
+
+Cuarentena de toda ave nueva, limpieza (cama seca, bebederos lavados y gallinero desinfectado entre lotes), vacunación según indique el veterinario y observación diaria.
+
+### ¿Cuándo debo llamar al veterinario?
+
+Si hay varias bajas en pocos días, si la puesta cae de golpe sin explicación o si ves síntomas nerviosos, como cuello torcido o parálisis. Algunas enfermedades como Newcastle son de declaración obligatoria.
+
 ## Material que te hace falta para la higiene y la separación de aves
 
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.

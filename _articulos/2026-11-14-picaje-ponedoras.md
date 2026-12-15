@@ -71,6 +71,24 @@ El picaje es un mensaje del lote. Escucharlo a tiempo, con espacio, luz suave, p
 
 Si quieres aprender manejo y salud de ponedoras paso a paso, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te acompaña desde la primera pollita.
 
+## Preguntas frecuentes
+
+### ¿Cuál es la causa más frecuente del picaje?
+
+Poco espacio es la causa número uno. Más espacio por gallina, perchas suficientes y un corral donde moverse bajan el picaje más que cualquier otro cambio.
+
+### ¿Qué hago si una gallina tiene una herida que sangra?
+
+Ante sangre, lo primero es separar a la herida en un espacio tranquilo, limpio y con agua y pienso, hasta que la herida cierre. No la devuelvas al lote con la herida abierta.
+
+### ¿La falta de proteína puede provocar picaje?
+
+Sí. Una ponedora necesita del 16 al 18 % de proteína en su alimento. Con menos, las gallinas buscan proteína donde pueden, y las plumas son proteína.
+
+### ¿Todo desplume es picaje?
+
+No. La muda deja zonas peladas de forma simétrica y sin heridas, y los ácaros dejan piel irritada y plumas rotas. Si el desplume es simétrico y sin agresoras visibles, piensa en muda o parásitos antes que en picaje.
+
 ## Material que te hace falta para organizar el espacio y el enriquecimiento
 
 Estos accesorios complementan las medidas de manejo, sin sustituir la revisión de las causas del picaje.

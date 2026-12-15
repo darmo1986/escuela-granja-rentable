@@ -81,6 +81,24 @@ Pide al proveedor el historial sanitario y conserva la documentación. El calend
 
 Salir al exterior o retirar la calefacción no es un paso obligatorio al cumplir 25 o 30 días. Valora las aves, las condiciones ambientales y la protección de la instalación. Si observas debilidad marcada, dificultad respiratoria, falta de ingesta o bajas, solicita ayuda veterinaria; no esperes al siguiente cambio de semana.
 
+## Preguntas frecuentes
+
+### ¿Qué temperatura necesitan los pollitos al principio?
+
+La Universidad de Minnesota propone como referencia inicial 90–95 °F, aproximadamente 32–35 °C, y una reducción gradual de unos 5 °F, aproximadamente 2,8 °C, por semana. Son referencias de crianza, no consignas universales: observa a los pollitos y sigue las instrucciones del sistema de calefacción.
+
+### ¿Cómo sé si los pollitos tienen frío o calor?
+
+La distribución aporta información: amontonarse bajo el calor o alejarse de él puede señalar incomodidad térmica. Comprueba también agua, aire y funcionamiento del equipo.
+
+### ¿Hay que cambiar el pienso en la cuarta semana?
+
+No cambies siempre a crecimiento en la cuarta semana: comprueba la etiqueta, el programa del proveedor y el destino del lote.
+
+### ¿A los 30 días hay que sacar a los pollitos fuera o quitar la calefacción?
+
+Salir al exterior o retirar la calefacción no es un paso obligatorio al cumplir 25 o 30 días. Valora las aves, las condiciones ambientales y la protección de la instalación.
+
 ## Fuentes y alcance
 
 [Universidad de Minnesota: pollitas de puesta](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets) y [pollos de engorde](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-meat). Referencias para calor, observación, alojamiento y alimentación. La lista de recepción y la hoja de seguimiento son una propuesta editorial para organizar comprobaciones, no un ensayo de crianza ni un calendario veterinario.

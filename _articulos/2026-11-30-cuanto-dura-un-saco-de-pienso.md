@@ -52,6 +52,20 @@ Si el reparto solo pasa los jueves, cuenta hasta el jueves en que realmente pued
 
 Anota la fecha de apertura, los kilos restantes y la fecha de entrega en tu [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). Si estás comparando dos marcas, puedes [ver dos páginas de muestra de Cómo elegir el pienso](../ebooks/#pienso-elegir). La muestra enseña qué buscar en la etiqueta antes de decidir si comprar la guía completa de 86 páginas por 3,00 USD.
 
+## Preguntas frecuentes
+
+### ¿Cómo sé cuánto pienso gasta mi lote?
+
+Pesa las existencias dos veces, con una semana de diferencia y a la misma hora, y suma cualquier compra que haya entrado entre ambas fechas. El pienso gastado en siete días es el del inicio más el recibido menos el del final; divídelo entre 7 para obtener el gasto medio diario.
+
+### ¿Cuántos días dura un saco de pienso?
+
+Divide los kilos del saco entre los kilos diarios de todo el lote. Por ejemplo, si el lote gasta 1,25 kg al día, un saco de 20 kg dura 16 días y uno de 25 kg dura 20 días. Si el saco está empezado, pesa lo que queda.
+
+### ¿Cuándo hago el pedido de pienso?
+
+Suma el plazo real de tu proveedor y el margen que quieres reservar. Si el reparto tarda tres días y quieres un día más de margen, necesitas cubrir cuatro días; con un gasto de 1,25 kg diarios, haces el pedido cuando queden 5 kg.
+
 ## Material que te hace falta para almacenar el pienso y controlar su consumo
 
 Estos equipos ayudan a organizar el saco y el consumo, pero no sustituyen pesar las cantidades ni revisar la ración.

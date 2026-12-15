@@ -82,6 +82,24 @@ Una cáscara firme es la suma de una dieta correcta, un gallinero tranquilo y ga
 
 Si quieres profundizar en alimentación y manejo de ponedoras, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te explica cada etapa de la puesta con vídeo.
 
+## Preguntas frecuentes
+
+### ¿Por qué mis gallinas ponen huevos blandos o con la cáscara fina?
+
+La cáscara es casi todo calcio. Cuando el calcio, la vitamina D3 o las condiciones del gallinero no acompañan, la cáscara sale débil. También influyen la edad, el estrés y algunas enfermedades.
+
+### ¿Cómo se ofrece la conchilla de ostra?
+
+Aparte, en un recipiente separado, para que cada gallina tome lo que necesite, y en partícula gruesa, en trocitos de 2 a 4 milímetros, que se disuelven despacio y cubren la noche. Nunca mezclada con el pienso.
+
+### ¿Dar más calcio arregla la cáscara?
+
+No. Más del 5 por ciento de calcio en la dieta total puede dañar los riñones y empeorar la absorción de otros minerales. El objetivo es asegurar el aporte correcto, en la forma correcta y en el momento correcto.
+
+### ¿Cuánto tarda en mejorar la cáscara?
+
+La cáscara tarda días en responder, porque los huevos que se forman hoy se empezaron ayer. El plan de esta guía dura 14 días: al final se compara el registro de huevos blandos o rotos.
+
 ## Material que te hace falta para revisar la alimentación de las ponedoras
 
 Estas referencias permiten valorar aportes nutricionales distintos sin confundirlos con una solución a los defectos de cáscara.

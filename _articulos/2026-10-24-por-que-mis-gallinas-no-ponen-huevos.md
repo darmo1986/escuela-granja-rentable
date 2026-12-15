@@ -89,6 +89,24 @@ No uses una cifra de huevos por semana como objetivo de tu corral. Durante siete
 
 Si vienes de un vídeo del canal, la página de destino de este tema es [desde YouTube: puesta](../youtube/puesta.html).
 
+## Preguntas frecuentes
+
+### ¿Por dónde empiezo si mis gallinas dejan de poner?
+
+No cambies el pienso, la luz y el corral el mismo día. Empieza por tres cosas que se ven sin diagnosticar una enfermedad: el largo del día, la muda y la edad del lote. Anota siete días antes de comprar otro saco.
+
+### ¿La muda hace que las gallinas dejen de poner?
+
+Si es época de pluma nueva y casi no hay huevos, la energía se está yendo a la pluma. No fuerces la puesta.
+
+### ¿Qué hago si todas las gallinas paran a la vez y además hay síntomas?
+
+Si todo el lote para a la vez y además hay diarrea, estornudos, secreción o aves abatidas, no lo atribuyas a la luz. Separa las que están peor, no des un tratamiento universal y llama al veterinario.
+
+### ¿Una gallina clueca deja de poner?
+
+Una gallina clueca se queda en el nido, erizada, y no pone mientras empolla. Y a veces sí ponen, pero no donde miras.
+
 ## Material que te hace falta para revisar los nidales y la dieta de puesta
 
 Estos materiales pueden servir para el manejo, pero no sustituyen la investigación de una caída de puesta.
