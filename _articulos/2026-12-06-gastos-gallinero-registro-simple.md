@@ -20,19 +20,19 @@ La mayoría de los gallineros pequeños no pierden dinero por un gasto grande, s
 
 Un cuaderno o una hoja con cuatro columnas sirve para empezar: fecha, concepto, gasto y entrada. En concepto escribe con detalle suficiente para entenderlo un mes después ("saco de pienso de 25 kg", no solo "pienso"). En entradas anota lo que el gallinero produce o genera: docenas vendidas o consumidas en casa, pollitas vendidas, gallinaza entregada. Si consumes los huevos en casa, anótalos también como entrada valorada a precio de mercado: eso que no compras también cuenta.
 
-Separa los gastos en tres grupos para que la revisión tenga sentido: alimentación (pienso, granos, suplementos), que suele ser el gasto mayor — por eso conviene saber [cuánto rinde un saco de pienso](blog/cuanto-dura-un-saco-de-pienso.html) antes de culpar al precio; instalaciones y equipo (mallas, bebederos, comederos, reparaciones); y sanidad y manejo (vacunas, desparasitantes, cama, transporte). Cuando un mes se dispara el gasto, estos grupos te dicen dónde mirar primero.
+Separa los gastos en tres grupos para que la revisión tenga sentido: alimentación (pienso, granos, suplementos), que suele ser el gasto mayor — por eso conviene saber [cuánto rinde un saco de pienso](cuanto-dura-un-saco-de-pienso.html) antes de culpar al precio; instalaciones y equipo (mallas, bebederos, comederos, reparaciones); y sanidad y manejo (vacunas, desparasitantes, cama, transporte). Cuando un mes se dispara el gasto, estos grupos te dicen dónde mirar primero.
 
 ## La rutina semanal: cinco minutos bastan
 
 El registro falla cuando se deja para "el fin de semana" y luego nadie recuerda los importes. La rutina que funciona es anotar en el momento o una vez por semana, siempre el mismo día. Guarda los tickets de compra en una caja o hazles foto con el móvil: el papel se pierde y la memoria redondea hacia abajo.
 
-Anota también la producción semanal de huevos junto a los gastos. Sin ese dato no hay forma de relacionar lo que gastas con lo que el gallinero devuelve. Si vendes parte de la producción, este registro es la base para [vender huevos con los costes claros](blog/negocio-venta-huevos-consumo.html): sabrás cuánto te cuesta cada docena antes de ponerle precio.
+Anota también la producción semanal de huevos junto a los gastos. Sin ese dato no hay forma de relacionar lo que gastas con lo que el gallinero devuelve. Si vendes parte de la producción, este registro es la base para [vender huevos con los costes claros](negocio-venta-huevos-consumo.html): sabrás cuánto te cuesta cada docena antes de ponerle precio.
 
 ## Revisión de fin de mes: tres preguntas
 
 Una vez al mes, suma cada grupo de gastos y las entradas, y respóndete tres preguntas. Primera: ¿cuánto gasté en total y en qué grupo se fue más? Segunda: ¿cuánto produjo el gallinero (huevos, ventas, autoconsumo)? Tercera: ¿hay algún gasto que se repite y puedo reducir (desperdicio de pienso, bebederos que gotean, compras pequeñas con transporte caro)?
 
-Si el grupo de alimentación se come casi todo, revisa el desperdicio antes que la marca del pienso: comederos mal regulados y ratas tiran más dinero que la diferencia entre dos sacos. El [coste de mantener unas gallinas](blog/coste-mantener-10-gallinas.html) te da una referencia para comparar tus números con un caso calculado paso a paso.
+Si el grupo de alimentación se come casi todo, revisa el desperdicio antes que la marca del pienso: comederos mal regulados y ratas tiran más dinero que la diferencia entre dos sacos. El [coste de mantener unas gallinas](coste-mantener-10-gallinas.html) te da una referencia para comparar tus números con un caso calculado paso a paso.
 
 ## Errores comunes del cuaderno
 
