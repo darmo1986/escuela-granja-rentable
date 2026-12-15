@@ -47,7 +47,7 @@ El parásito completa su ciclo en la cama húmeda y vuelve al pollito cuando pic
 ## Qué hacer si aparece
 
 - Avisa a tu **veterinario** el primer día: él decidirá si hay que tratar a todo el lote o solo a los afectados, y con qué producto. **No trates por tu cuenta**: los que «se ven bien» pueden estar incubándola sin síntomas.
-- Refuerza con vitaminas (sobre todo K y complejo B) tras el tratamiento, según indique el producto.
+- Después del tratamiento, sigue lo que indique el veterinario.
 - Baja la densidad y seca la cama el mismo día: sin eso, el ciclo se repite a la semana siguiente.
 
 La coccidiosis no se elimina de una granja: se convive con ella manteniendo la carga baja. Cama seca, densidad justa y actuar el primer día son el 90 % del control.
