@@ -16,8 +16,10 @@ class EbooksVenta(unittest.TestCase):
         self.menu = MENU.read_text(encoding="utf-8")
 
     def test_siete_ebooks_a_tres_y_premium_a_29(self):
-        self.assertIn("Cada ebook disponible cuesta 3,00 USD. Y si quieres ayuda personal, el asesoramiento Premium cuesta 29 € al mes.", self.html)
+        self.assertIn("Cada ebook disponible cuesta 3,00 USD.", self.html)
         self.assertIn('href="../premium.html"', self.html)
+        self.assertIn("sin renovación automática", self.html)
+        self.assertNotIn("29 € al mes", self.html)
         self.assertNotIn("No hay portada", self.html)
         self.assertNotIn("guia-avicultura", self.html)
         self.assertNotIn("dado de alta", self.html)
