@@ -1,7 +1,7 @@
 ---
-titulo: "Ventilación y amoniaco en el gallinero: tabla para 10, 100 y 1.000 gallinas"
-titulo_seo: "Ventilación del gallinero y amoniaco: caudal para 10, 100 y 1.000 gallinas"
-descripcion: "Cuánto aire necesita un gallinero según la temperatura, cómo medir el amoniaco a la altura de las gallinas y cómo trazar la ruta del aire sin mezclar superficie, caudal y aberturas."
+titulo: "Ventilación y amoniaco: tabla para 10, 100 y 1.000 gallinas"
+titulo_seo: "Amoniaco y ventilación: caudal para 10, 100 y 1.000 gallinas"
+descripcion: "Cuánto aire necesita un gallinero según la temperatura, cómo medir el amoniaco a la altura de las gallinas y cómo trazar la ruta del aire."
 categoria: ponedoras
 fecha: 2026-12-15
 borrador: false
