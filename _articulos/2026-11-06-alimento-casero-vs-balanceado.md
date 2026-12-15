@@ -109,6 +109,24 @@ Un insecto, una lombriz o un forraje no convierten una mezcla casera en pienso c
 
 Si quieres aprender a formular raciones y a leer una etiqueta de alimento, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) dedica lecciones completas a la alimentación de ponedoras.
 
+## Preguntas frecuentes
+
+### ¿Puedo alimentar a mis gallinas solo con comida casera?
+
+Lo casero, solo, casi nunca alcanza. El modelo que mejor funciona es mixto: balanceado como base y casero como complemento.
+
+### ¿Qué proporción de balanceado y casero se recomienda?
+
+El 80 al 90 por ciento de la dieta es balanceado de ponedoras, y el 10 al 20 por ciento restante es casero: verduras, hortalizas, restos de fruta, hierba y pastoreo.
+
+### ¿Cuándo conviene dar el alimento casero?
+
+A media mañana o por la tarde, después de que las gallinas ya comieron su ración base. Si se da por la mañana antes del balanceado, las gallinas se llenan con lo sabroso y dejan el alimento completo.
+
+### ¿Dónde se pone el calcio?
+
+Siempre aparte: conchilla de ostra molida o cáscara de huevo triturada y tostada en un recipiente separado, para que cada gallina tome lo que necesite. Nunca mezclado con el pienso.
+
 ## Material que te hace falta para organizar una alimentación equilibrada
 
 Compara alimentos de puesta y mantén separados los complementos que correspondan.

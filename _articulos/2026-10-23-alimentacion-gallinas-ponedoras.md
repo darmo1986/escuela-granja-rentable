@@ -66,6 +66,24 @@ Sin agua la puesta se resiente, pero esta guía no fija mililitros. Revisa el be
 
 Si el vídeo del que vienes hablaba de pienso o de ahorrar saco, el destino es [desde YouTube: alimentación](../youtube/alimentacion.html).
 
+## Preguntas frecuentes
+
+### ¿Qué pienso deben comer las gallinas ponedoras?
+
+Un pienso de puesta, no de pollitos ni de engorde, con agua limpia siempre disponible. Los restos de cocina y el pasto son un complemento, no la comida del día.
+
+### ¿Cuánto come al día una gallina ponedora?
+
+La calculadora de rentabilidad de esta web usa, para un ave de tamaño medio en puesta, un rango orientativo de 110–125 g al día y 16–17 % de proteína. Son rangos: pesa lo que sale del saco y léelo en la etiqueta.
+
+### ¿Dónde va la conchilla?
+
+El calcio de la dieta es el de la fórmula del pienso de puesta. La conchilla, si la ofreces, va aparte y a libre disposición.
+
+### ¿Cómo se calcula el coste de pienso por docena?
+
+Anota en un periodo los kilos que echaste (K), el precio por kilo de ese saco (P) y los huevos enteros que sí puedes vender o comer (H); los rotos no entran en H. El coste de pienso por docena es (P × K) / (H / 12). Es solo el pienso, no el beneficio.
+
 ## Material que te hace falta para organizar la alimentación y el agua de las ponedoras
 
 El equipo ayuda a reducir pérdidas y facilitar el acceso, pero no sustituye revisar la ración y la salud del lote.

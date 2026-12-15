@@ -52,6 +52,24 @@ El parásito completa su ciclo en la cama húmeda y vuelve al pollito cuando pic
 
 La coccidiosis no se elimina de una granja: se convive con ella manteniendo la carga baja. Cama seca, densidad justa y actuar el primer día son el 90 % del control.
 
+## Preguntas frecuentes
+
+### ¿Cómo se reconoce la coccidiosis en los pollitos?
+
+Pollitos erizados y con aspecto de «bola», con las alas caídas, diarrea acuosa a veces con sangre, que dejan de acercarse al comedero y se quedan junto a la fuente de calor. La edad típica es de 3 a 6 semanas.
+
+### ¿Sirve un antibiótico contra la coccidiosis?
+
+No. La coccidiosis la causa un protozoo, no una bacteria, y el antibiótico no le hace nada. Solo un veterinario puede confirmar el diagnóstico e indicar el tratamiento. No mediques por tu cuenta.
+
+### ¿Cómo se previene la coccidiosis?
+
+Con la cama seca siempre, sobre todo junto al bebedero, una densidad correcta, agua limpia a diario y bebederos sin cama dentro. Consulta con tu veterinario si en tu zona conviene un pienso de arranque con protección preventiva.
+
+### ¿Qué hago si aparece la coccidiosis?
+
+Avisa a tu veterinario el primer día y no trates por tu cuenta: los que «se ven bien» pueden estar incubándola sin síntomas. Baja la densidad y seca la cama el mismo día; sin eso, el ciclo se repite a la semana siguiente.
+
 ## Fuentes
 
 - Merck Veterinary Manual: "Coccidiosis in Poultry" (etiología, diagnóstico por flotación fecal y examen histopatológico, control). https://merckvetmanual.com/poultry/coccidiosis/overview-of-coccidiosis-in-poultry

@@ -82,6 +82,24 @@ Un gallinero seco, con baño de polvo y revisiones periódicas, tiene muchos men
 
 Si quieres aprender el manejo sanitario completo, con calendario y rutinas de limpieza, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te lo explica paso a paso.
 
+## Preguntas frecuentes
+
+### ¿Cómo sé si mis gallinas tienen ácaro rojo?
+
+Revisa las perchas de noche con una linterna y pasa un papel blanco por debajo: los puntos rojos que se mueven son ácaros. También aparecen manchas rojizas o grises en las grietas de la madera.
+
+### ¿En qué se diferencian los piojos del ácaro rojo?
+
+Los piojos viven toda su vida sobre la gallina y se ven a simple vista si separas las plumas, junto a racimos de liendres en la base de la pluma. El ácaro rojo vive en el gallinero y sale de noche, así que de día casi nunca se ve en el ave.
+
+### ¿Cómo sé si la cama está demasiado húmeda?
+
+Aprieta un puñado de cama: si al soltarlo queda una bola compacta y húmeda, está demasiado mojada; la cama sana se deshace y huele a tierra seca. Si notas olor a amoníaco, tus gallinas lo respiran todo el día.
+
+### ¿Cuánto tiempo debe estar en cuarentena un ave nueva?
+
+De 2 a 3 semanas, con revisión de plumas antes de juntarla con el lote.
+
 ## Material que te hace falta para la higiene y el manejo de la cama
 
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
