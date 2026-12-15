@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Siete ebooks activos a 3,00 USD con consentimiento individual y Premium separado."""
 import re
+from html import unescape
 import unittest
 from pathlib import Path
 
@@ -116,6 +117,19 @@ class EbooksVenta(unittest.TestCase):
         self.assertEqual(self.html.count("Próximamente</button>"), 4)
         bruto = PAGINA.read_text(encoding="utf-8")
         datos = json.loads(re.search(r'<script type="application/ld[+]json">(.*?)</script>', bruto, re.S).group(1))
+        if datos.get("@type") == "CollectionPage":
+            lista = datos["mainEntity"]
+            self.assertEqual(lista["@type"], "ItemList")
+            elementos = lista["itemListElement"]
+            self.assertEqual(lista["numberOfItems"], len(elementos))
+            self.assertEqual(len(elementos), 11)
+            visibles = re.findall(r'<section class="ebook-venta" id="([^"]+)">.*?<h2[^>]*>(.*?)</h2>', self.html, re.S)
+            self.assertEqual(
+                [(n["url"].rsplit("#", 1)[1], n["name"]) for n in elementos],
+                [(slug, unescape(titulo)) for slug, titulo in visibles],
+            )
+            self.assertEqual([n["position"] for n in elementos], list(range(1, 12)))
+            return
         productos = [n for n in datos["@graph"] if n["@type"] == "Product"]
         self.assertEqual(len(productos), 11)
         for n in productos:

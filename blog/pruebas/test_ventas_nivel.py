@@ -70,9 +70,18 @@ class VentasNivel(unittest.TestCase):
             html,
         )
         self.assertIn("La tarjeta sigue cobrando 3,00 USD.", html)
-        bloque = re.search(r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@graph":\[\{"@type":"Product".*?})</script>', html)
-        self.assertIsNotNone(bloque)
-        datos = json.loads(bloque.group(1))
+        bloques = re.findall(r'<script type="application/ld[+]json">(.*?)</script>', visible, re.S)
+        self.assertEqual(len(bloques), 1)
+        datos = json.loads(bloques[0])
+        if datos.get("@type") == "CollectionPage":
+            lista = datos["mainEntity"]
+            self.assertEqual(lista["@type"], "ItemList")
+            self.assertEqual(lista["numberOfItems"], 11)
+            self.assertEqual(
+                [o["url"].rsplit("#", 1)[1] for o in lista["itemListElement"]],
+                [*ACTIVOS, *PROXIMOS],
+            )
+            return
         ofertas = [n for n in datos["@graph"] if n["@type"] == "Product"]
         self.assertEqual(len(ofertas), 11)
         self.assertTrue(all(o["offers"]["price"] == "3.00" and o["offers"]["priceCurrency"] == "USD" for o in ofertas))
