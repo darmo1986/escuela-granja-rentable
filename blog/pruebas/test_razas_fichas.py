@@ -60,7 +60,7 @@ class RazasFichas(unittest.TestCase):
 
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
-            if ruta.name == "huevos-por-color.html":
+            if ruta.name == "huevos-por-color.html" or ruta.name.startswith("mejores-razas-"):
                 continue
             html = ruta.read_text(encoding="utf-8")
             self.assertLessEqual(html.count("gr-banner-foto"), 2, ruta.name)
@@ -153,7 +153,7 @@ class RazasFichas(unittest.TestCase):
     def test_las_fuentes_son_enlaces_limpios(self):
         rotas = []
         for ruta in (ROOT / "razas").glob("*.html"):
-            if ruta.name == "huevos-por-color.html":
+            if ruta.name == "huevos-por-color.html" or ruta.name.startswith("mejores-razas-"):
                 continue
             html = ruta.read_text(encoding="utf-8")
             if "](<a href=" in html or "[texto](" in html:
@@ -229,7 +229,7 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("huevos-por-color.html", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
         medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
         for ruta in (ROOT / "razas").glob("*.html"):
-            if ruta.name == "huevos-por-color.html":
+            if ruta.name == "huevos-por-color.html" or ruta.name.startswith("mejores-razas-"):
                 continue
             ficha = ruta.read_text(encoding="utf-8")
             if medios[ruta.stem].get("sin_color_documentado"):
@@ -280,7 +280,7 @@ class RazasFichas(unittest.TestCase):
         descripciones = []
         faq = {"leghorn", "rhode-island-red", "sussex", "australorp", "plymouth-rock", "orpington", "brahma", "marans", "araucana", "castellana-negra"}
         for ruta in (ROOT / "razas").glob("*.html"):
-            if ruta.name == "huevos-por-color.html":
+            if ruta.name == "huevos-por-color.html" or ruta.name.startswith("mejores-razas-"):
                 continue
             html = ruta.read_text(encoding="utf-8")
             titulo = re.search(r"<title>(.*?)</title>", html).group(1)
@@ -319,7 +319,11 @@ class RazasFichas(unittest.TestCase):
             descripciones.append(desc)
         for slug, destino, otro in (
             ("leghorn", "#alimenta-ponedoras", "#guia-empezar"),
-            ("sussex", "#guia-empezar", "#alimenta-ponedoras"),
+            # Desde el 15 dic 2026 las fichas de carne o doble propósito recomiendan
+            # «Cómo hacer tu propio pienso», igual que su banner compacto.
+            ("sussex", "#pienso-hacer", "#alimenta-ponedoras"),
+            ("andaluza-azul", "#guia-empezar", "#alimenta-ponedoras"),
+            ("australorp", "#alimenta-ponedoras", "#guia-empezar"),
         ):
             html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
             # A common compact promotion can recommend a different ebook.
