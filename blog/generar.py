@@ -42,7 +42,7 @@ CLAVES = {
     "titulo", "titulo_seo", "descripcion", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
-    "noindex",
+    "noindex", "autor_tipo", "amazon_directo",
 }
 CATEGORIAS = (
     ("ponedoras", "Gallinas ponedoras", "gallinas-ponedoras", "empezar"),
@@ -680,6 +680,10 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores):
         raise Fallo(f"{origen}: relacionados admite como mucho 3 artículos.")
     autor = campo(datos, "autor") or AUTOR
     exigir_limpio(autor, origen, "autor")
+    autor_tipo = campo(datos, "autor_tipo") or "Person"
+    if autor_tipo not in ("Person", "Organization"):
+        raise Fallo(f"{origen}: autor_tipo tiene que ser Person u Organization.")
+    amazon_directo = a_bool(datos["amazon_directo"], origen, "amazon_directo") if "amazon_directo" in datos else True
     noindex = False
     if "noindex" in datos and str(datos.get("noindex", "")).strip() != "":
         noindex = a_bool(datos["noindex"], origen, "noindex")
@@ -729,6 +733,8 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores):
         "imagen_alt": imagen_alt,
         "imagen_credito_html": imagen_credito_html,
         "autor": autor,
+        "autor_tipo": autor_tipo,
+        "amazon_directo": amazon_directo,
         "noindex": noindex,
         "faq": extraer_faq(cuerpo),
         "video": video,
@@ -1447,7 +1453,7 @@ def colocar_banners(rel, html, raiz, post=None):
             cortes.append((arriba, carrusel))
         html = _volcar_cortes(html, cortes)
         return asegurar_script_banners(marcar_lateral(html, False), rel)
-    if tag and amazon_tema and not es_listado(rel) and not recursos:
+    if tag and amazon_tema and not es_listado(rel) and not recursos and (not post or post.get("amazon_directo", True)):
         cortes.append((punto_cierre(html), html_banner_amazon(amazon_tema, tag, "cierre")))
     html = _volcar_cortes(html, cortes)
     return asegurar_script_banners(marcar_lateral(html, False), rel)
@@ -1929,7 +1935,7 @@ def ld_articulo(post, canonical):
         "datePublished": post["fecha"].isoformat(),
         "dateModified": post["actualizado"].isoformat(),
         "inLanguage": "es-419",
-        "author": {"@type": "Person", "name": post.get("autor") or AUTOR},
+        "author": {"@type": post.get("autor_tipo", "Person"), "name": post.get("autor") or AUTOR},
         "publisher": {
             "@type": "Organization",
             "name": EDITOR,
