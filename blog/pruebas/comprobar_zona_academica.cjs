@@ -57,10 +57,12 @@ const formulas=Array.from(html.matchAll(/data-indicador><h3>[^<]*<\/h3><p>([^<]+
 assert.equal(formulas.length,opciones.length);
 selector.value=opciones[0];
 selector.selectedIndex=0;
+const especies=[...html.match(/<section id="especies">[\s\S]*?<\/section>/)[0].matchAll(/<h3>([^<]+)<\/h3>/g)].map(m=>({textContent:m[1],closest:()=>null}));
+const seccion={id:'especies',querySelector:()=>({textContent:'Indicadores por especie'}),querySelectorAll:q=>q.includes('article.ac-card h3')?especies:[]};
 const document={
   createElement:tag=>new Elemento(tag),
   querySelector:id=>dom[id.slice(1)],
-  querySelectorAll:query=>query==='[data-indicador] p' ? formulas : []
+  querySelectorAll:query=>query==='[data-indicador] p' ? formulas : query==='.ac-main>section'?[seccion]:[]
 };
 const scripts=Array.from(html.matchAll(/<script>([\s\S]*?)<\/script>/g), m=>m[1]);
 assert.equal(scripts.length,2);
@@ -68,6 +70,15 @@ for (const code of scripts) vm.runInNewContext(code,{document},{timeout:2000});
 assert.equal(calculo.hidden,false);
 assert.equal(cobertura.hidden,false);
 
+assert.equal(especies.length,3);
+for (const [i,consulta] of ['POLLO','reproductora','japonesa codorniz'].entries()) {
+  dom['tema-academico'].value=consulta;
+  dom['tema-academico'].emit('input');
+  const results=dom['tema-resultados'].querySelectorAll('a');
+  assert.equal(results.length,1);
+  assert.equal(results[0].href,'#especies-entrada-'+i);
+  assert.equal(results[0].textContent,especies[i].textContent);
+}
 let casos=0;
 function probar(indicador, valores, esperado){
   selector.selectedIndex=opciones.indexOf(indicador);
@@ -137,4 +148,12 @@ revisarCobertura([100,12,13],/no pueden superar a las observadas/);
 revisarCobertura([100,12,''],/Faltan recuentos/);
 revisarCobertura([100,'12,5',1],/Usa solo enteros/);
 revisarCobertura([1000000,1,1],/menos del 0,01 %/);
+probar('muerte',[9999999,10000000],'Más de 99,9999 %.');
+probar('puesta',[10000001,10000000],'Más de 100 % (revisa');
+probar('conversion',['01.600',1],'Sin dato.');
+revisarCobertura([100,80,12],/Sin evaluar · 20. Recuento posible de 12 a 32 sobre 100/);
+revisarCobertura([100,45,9],/9 a 64 sobre 100/);
+revisarCobertura([100,100,2],/Evaluación completa/);
+revisarCobertura([1000000,999999,999998],/más del 99,99 %.*más del 99,99 %.*999998 a 999999/);
+revisarCobertura([9007199254740991,9007199254740990,9007199254740990],/9007199254740990 a 9007199254740991/);
 console.log('Zona académica · '+casos+' casos de indicadores y cobertura superados.');
