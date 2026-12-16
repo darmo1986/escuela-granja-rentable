@@ -119,3 +119,54 @@ for (const [id, nombre] of opciones) {
 elegir('');
 assert.match(elementos.resultado.textContent, /Elige la especie/);
 console.log('Datos del lote. ' + casos + ' comprobaciones de entradas, seis grupos, borrado y ejemplo exclusivo de reproductoras de gallina.');
+
+// El segundo formulario separa la tanda completa y su subconjunto evaluable.
+const tanda = html.match(/<form class="aportes" id="cierre-tanda"[\s\S]*?<script>([\s\S]*?)<\/script>/);
+assert.ok(tanda);
+const idsTanda = [...tanda[0].matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
+const dom = Object.fromEntries(idsTanda.map(id=>[id,{
+  value:'', setAttribute(k,v){this[k]=v;}, focus(){}, addEventListener(tipo,fn){this[tipo]=fn;}
+}]));
+assert.doesNotMatch(tanda[1],/fetch\(|XMLHttpRequest|localStorage|sessionStorage|document\.cookie/);
+vm.runInNewContext(tanda[1], {document:{getElementById:id=>dom[id]}});
+const formT=dom['cierre-tanda'], especie=dom['especie-tanda'], resultado=dom['informe-tanda'];
+const inputsT=['colocados','nacidos','evaluables','clasificados','vinculados'].map(id=>dom[id]);
+const evt={preventDefault(){}};
+const grupoT=(valor,etiqueta)=>{
+  especie.value=valor;
+  especie.selectedOptions=[{textContent:etiqueta}];
+  especie.change();
+  assert.ok(inputsT.every(x=>x.value==='' && x.disabled===!valor));
+  assert.equal(dom['ejemplo-tanda'].hidden,valor!=='gallina');
+};
+const revisarT=(datos,esperado)=>{
+  inputsT.forEach((v,i)=>{v.value=String(datos[i]??'');});
+  formT.input({target:inputsT[0]});
+  assert.match(resultado.textContent,/Datos modificados/);
+  formT.submit(evt);
+  assert.match(resultado.textContent.replace(/\u00a0/g,' '),esperado,JSON.stringify(datos)+' → '+resultado.textContent);
+  assert.equal(inputsT.some(el=>el['aria-invalid']==='true'),resultado.textContent.startsWith('Revisa'));
+};
+assert.equal(formT.hidden,false);
+assert.ok(inputsT.every(x=>x.disabled));
+grupoT('gallina','Gallina reproductora');
+dom['ejemplo-tanda'].click();
+assert.match(resultado.textContent.replace(/\u00a0/g,' '),/84 % \(84 de 100\).*60 %.*90 %.*sin dato.*40.*Falta el recuento/s);
+revisarT([100,88,100,95,88],/88 %.*100 %.*95 %.*92,63 %/s);
+revisarT([100,84,100,90,84],/84 %.*100 %.*90 %.*93,33 %/s);
+revisarT([100,84,60,54,38],/70,37 %.*fuera del subconjunto · 46/s);
+revisarT([100,84,60,54,30],/^Revisa.*restantes/);
+revisarT([100,0,0,0,0],/0 %.*0 %.*sin dato.*sin dato/s);
+revisarT([100,0],/0 %.*sin dato.*sin dato.*sin dato/s);
+revisarT([1000000,1,999999],/menos del 0,01 %.*más del 99,99 %/s);
+const invalidosT=[[0,0],[1,2],[5],[2,1,3],[2,1,1,2],[3,1,'',0],[2,1,1,'',1],[10,0,5,4,1],[10,6,6,3,4],['1e2',1],['-2',1],['2.0',1],['1,0',1],['9007199254740992',0]];
+for(const datos of invalidosT) revisarT(datos,/^Revisa/);
+grupoT('japonesa','Codorniz japonesa reproductora');
+dom['ejemplo-tanda'].click();
+assert.ok(inputsT.every(el=>el.value===''));
+revisarT([20,13,16,14,12],/^Codorniz japonesa.*65 %.*80 %.*87,5 %.*85,71 %/s);
+formT.reset(evt);
+assert.ok(inputsT.every(el=>el.value==='' && el['aria-invalid']==='false'));
+assert.equal(especie.value,'japonesa');
+grupoT('','');
+console.log('Cierre de incubación · '+(9+invalidosT.length)+' casos de recuentos, subconjuntos, precisión y cambios de especie.');

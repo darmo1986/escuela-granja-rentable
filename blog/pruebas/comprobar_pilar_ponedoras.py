@@ -107,5 +107,48 @@ class PilarPonedoras(unittest.TestCase):
             self.assertIn(nombre, ETIQUETAS)
             self.assertLessEqual(set(elemento.attrib), set(ETIQUETAS[nombre].split()))
 
+
+    def test_turno_y_clasificadora_compartida(self):
+        pilar = (RAIZ / CARPETA / PILAR).read_text(encoding="utf-8")
+        modulos, minutos, personas = 2, 90, 2
+        trabajo = modulos * (20 + 55 + 35)
+        disponible = minutos * personas
+        maquina = modulos * 35
+        for dato in [f"{trabajo} minutos de trabajo", f"aportan {disponible} minutos",
+                     f"Faltan {trabajo - disponible}", f"necesita {maquina} minutos",
+                     f"más tardar en el minuto {minutos - maquina}",
+                     f"como pronto en el minuto {30 + maquina}"]:
+            self.assertIn(dato, pilar)
+
+    def test_pollos_densidad_por_nave_y_retraso(self):
+        texto = (RAIZ / CARPETA / "pollos-engorde.html").read_text(encoding="utf-8")
+
+        def densidad(aves, kg, metros):
+            return format(aves * Decimal(kg) / metros, ".2f").replace(".", ",")
+
+        a, b, peso, superficie = 16000, 14000, "2.5", 1200
+        nave_a, nave_b = [densidad(n, peso, superficie) for n in (a, b)]
+        media = densidad(a + b, peso, 2 * superficie)
+        self.assertIn(f"{nave_a} y {nave_b} kg/m²", texto)
+        self.assertIn(f"El conjunto da {media} kg/m²", texto)
+        antes, despues = [densidad(10000, kg, 800) for kg in ("2.5", "2.7")]
+        self.assertIn(f"de {antes} a {despues} kg/m²", texto)
+        minimo = (10000 * Decimal("2.7") / 33).to_integral_value(rounding="ROUND_CEILING")
+        self.assertIn(f"{minimo} m² útiles", texto)
+        self.assertIn(f"Faltarían {minimo - 800} m²", texto)
+
+    def test_trampillas_ponedoras(self):
+        pagina = (RAIZ / CARPETA / GALLINAS).read_text(encoding="utf-8")
+        apertura = 5000 * 2 // 1000
+        self.assertIn(f"5.000 se necesitan {apertura} m de apertura", pagina)
+        self.assertIn(f"40 cm de ancho útil, hacen falta {apertura * 100 // 40}.", pagina)
+
+    def test_referencias_de_las_cuatro_guias(self):
+        acta = (RAIZ / "_fuentes" / CARPETA / "auditoria-enlaces-20261216.md").read_text(encoding="utf-8")
+        for pagina in [PILAR, GALLINAS, "pollos-engorde.html", "codornices.html"]:
+            for enlace in Modulo(pagina).enlaces:
+                if enlace.startswith("https://"):
+                    self.assertIn(f"]({enlace})", acta, f"Falta cotejar la referencia en {pagina}")
+
 if __name__ == '__main__':
     unittest.main()

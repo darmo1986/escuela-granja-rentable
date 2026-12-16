@@ -24,9 +24,9 @@
 <link rel="icon" href="favicon.ico">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon.png" sizes="64x64" type="image/png">
-<link rel="stylesheet" href="css/estilo.css?v=20261214-menu"><link rel="stylesheet" href="css/fichas-salud.css?v=20261216-fichas">
+<link rel="stylesheet" href="css/estilo.css?v=20261215-desplegables"><link rel="stylesheet" href="css/fichas-salud.css?v=20261216-parte">
 <script src="js/boot.js?v=20261214-nav"></script>
-<noscript><style>header.top{position:static}.enf-buscador input,.enf-buscador button,.enf-buscador label{display:none}</style></noscript>
+<noscript><style>header.top{position:static}.top .nav-more,.top .nav-toggle,.top .pais-bar,.enf-buscador input,.enf-buscador button,.enf-buscador label{display:none!important}@media screen{.skip{display:block;position:static;text-align:center;padding:.85rem;font-weight:bold;text-decoration:underline}}</style></noscript>
 </head>
 <body data-root="">
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -143,7 +143,7 @@
 <header class="page-hero">
 <p class="kicker">Zona de enfermedades</p>
 <h1>Salud de gallinas, pollos y codornices japonesas</h1></header>
-<div id="aviso-urgente"><aside class="enf-oficial" aria-label="Aviso urgente"><p><strong>Muertes repentinas o varias aves enfermas de golpe:</strong> avisa de inmediato al servicio oficial de sanidad animal, sea cual sea la especie. No toques aves enfermas ni cadáveres. No muevas aves, huevos, cama ni material. No esperes a identificar la causa en esta web.</p><p><strong>Dónde avisar:</strong> en España, contacta con el <a href="https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/directorio_ccaa_sanidad_animal">servicio veterinario oficial de tu comunidad autónoma (directorio MAPA)</a>. En Colombia, contacta con tu <a href="https://www.ica.gov.co/atencion-al-ciudadano/canales-de-atencion">oficina del ICA</a>. En Perú, comunica la sospecha de influenza aviar a la oficina local del <a href="https://www.senasa.gob.pe/senasacontigo/senasa-coordina-con-gobiernos-locales-para-una-deteccion-temprana-de-la-influenza-aviar-en-aves-domesticas/">SENASA (orientación del 30 de noviembre de 2022)</a>. En otros países, llama al servicio veterinario oficial de tu localidad. Canales oficiales consultados el <time datetime="2026-12-16">16 de diciembre de 2026</time>.</p><p><a href="https://www.woah.org/app/uploads/2023/09/es-hpai-poster-farmers.pdf#page=1">OMSA · Señales de alerta y notificación en aves de corral (PDF)</a></p><p><strong>Para leer:</strong> <a href="enfermedades/gripe-aviar.html">Gripe aviar</a> y <a href="enfermedades/newcastle.html">Newcastle</a>.</p></aside>
+<div id="aviso-urgente"><aside class="enf-oficial" aria-label="Aviso urgente"><p><strong>Muertes repentinas o varias aves enfermas de golpe:</strong> avisa de inmediato al servicio oficial de sanidad animal, sea cual sea la especie. No toques aves enfermas ni cadáveres. No muevas aves, huevos, cama ni material. No esperes a identificar la causa en esta web.</p><p><strong>Dónde avisar:</strong> llama al servicio veterinario oficial de tu localidad. Para localizarlo en España consulta el <a href="https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/directorio_ccaa_sanidad_animal">directorio autonómico del MAPA</a> y en Colombia los <a href="https://www.ica.gov.co/atencion-al-ciudadano/canales-de-atencion">canales del ICA</a>.</p><p>Si sospechas de <strong>influenza aviar</strong>, estos organismos indican cómo avisar en su territorio.</p><ul class="enf-canales"><li><a href="https://www.argentina.gob.ar/senasa/influenza-aviar">Argentina · Senasa</a></li><li><a href="https://www.sag.gob.cl/ambitos-de-accion/influenza-aviar-ia">Chile · SAG</a></li><li><a href="https://www.ica.gov.co/noticias/ica-medidas-prevencion-influenza-aviar">Colombia · ICA</a></li><li><a href="https://www.gob.pe/institucion/senasa/campa%C3%B1as/18061-influenza-aviar">Perú · SENASA</a></li></ul><p class="fine">Enlaces consultados el <time datetime="2026-12-16">16 de diciembre de 2026</time>. Sigue las indicaciones de la autoridad de tu zona.</p><p><a href="https://www.woah.org/app/uploads/2023/09/es-hpai-poster-farmers.pdf#page=1">OMSA · Señales de alerta y notificación en aves de corral (PDF)</a></p><p><strong>Para leer:</strong> <a href="enfermedades/gripe-aviar.html">Gripe aviar</a> y <a href="enfermedades/newcastle.html">Newcastle</a>.</p></aside>
 </div>
 <p>Elige tu especie para reconocer señales, revisar la prevención y preparar la llamada al veterinario. Las fichas de codorniz japonesa están separadas de las de gallinas y pollos. Esta selección está pendiente de revisión veterinaria y no cubre patos ni pavos.</p>
 <p class="enf-aviso">Información orientativa para aprender. No es un diagnóstico ni un tratamiento. Si un ave está enferma, llama al veterinario. Si varias enferman o mueren de golpe, avisa antes a sanidad animal y no muevas aves, huevos ni material.</p>
@@ -165,8 +165,8 @@
 </ul>
 </details>
 <div class="enf-zona-main">
-<nav class="enf-filtros" aria-label="Orientación por especie y producción"><a class="btn sec" href="#engorde">Pollos de engorde</a><a class="btn sec" href="#ponedoras">Gallinas ponedoras</a><a class="btn sec" href="#codornices">Codornices</a><a class="btn sec" href="#parte-lote">Preparar la llamada</a><a class="btn sec" href="#bienestar-por-fase">Bienestar por fase</a></nav>
-<noscript><p>El filtro necesita JavaScript. Puedes consultar todas las fichas por categoría o por especie.</p></noscript><section class="panel enf-buscador" aria-labelledby="enf-que">
+<nav class="enf-filtros" aria-label="Orientación por especie y producción"><a class="btn sec" href="#engorde">Pollos de engorde</a><a class="btn sec" href="#ponedoras">Gallinas ponedoras</a><a class="btn sec" href="#codornices">Codornices</a><a class="btn sec" href="#parte-lote">Preparar la llamada</a><a class="btn sec" href="#hoja-recinto">Parte para imprimir</a><a class="btn sec" href="#bienestar-por-fase">Bienestar por fase</a></nav>
+<noscript><p>El filtro necesita JavaScript. Consulta las <a href="#enf-categorias">diez categorías</a> o elige <a href="#especies">tu grupo de aves</a>.</p></noscript><section class="panel enf-buscador" aria-labelledby="enf-que">
 <h2 id="enf-que">Buscar fichas por signos en gallinas y pollos</h2>
 <p>La lista es parcial. El buscador de gallinas y pollos no diagnostica ni ordena probabilidades. Un único resultado no identifica la causa. Las <a href="#codornices">codornices tienen orientación propia</a>.</p>
 <div class="enf-filtros" id="enf-sintomas">
@@ -188,9 +188,9 @@
 <label class="enf-label" for="enf-buscar">Signo o palabra clave</label>
 <input id="enf-buscar" class="enf-buscar" type="search" placeholder="Cara hinchada, ácaro, pollito…" autocomplete="off">
 <div class="enf-filtros" id="enf-etiquetas">
-<button type="button" class="btn sec" data-etiqueta="sintomas">Síntomas</button>
-<button type="button" class="btn sec" data-etiqueta="prevencion">Prevención</button>
-<button type="button" class="btn sec" data-etiqueta="cuidados-de-apoyo">Cuidados de apoyo</button>
+<button type="button" class="btn sec" aria-pressed="false" data-etiqueta="sintomas">Síntomas</button>
+<button type="button" class="btn sec" aria-pressed="false" data-etiqueta="prevencion">Prevención</button>
+<button type="button" class="btn sec" aria-pressed="false" data-etiqueta="cuidados-de-apoyo">Cuidados de apoyo</button>
 </div>
 <p><button type="button" class="btn sec" id="enf-limpiar">Limpiar búsqueda</button> <span id="enf-cuenta" role="status" class="fine"></span></p>
 </section>
@@ -385,7 +385,7 @@
 <ul class="badges"><li>Síntomas</li><li>Prevención</li></ul>
 </article>
 </div>
-<p id="enf-nota" class="enf-margen" aria-live="polite" hidden></p><h2>Las diez categorías</h2>
+<p id="enf-nota" class="enf-margen" aria-live="polite" hidden></p><h2 id="enf-categorias" tabindex="-1">Las diez categorías</h2>
 <p class="fine">Hay 29 fichas orientativas pendientes de revisión veterinaria. Elige una categoría según la especie y la etapa.</p>
 <div class="enf-cats">
 <a class="enf-cat" data-cat="respiratorias" href="enfermedades/categoria/respiratorias.html"><span class="enf-cat-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M5 16h5l2.2-5 3.2 10 2.4-5H27"/></svg></span><span><strong>Respiratorias</strong><span class="fine">5 fichas orientativas</span></span></a>
@@ -412,8 +412,32 @@
 <p>En el mismo lote de ponedoras y con dos jornadas completas, ayer se recogieron 40 huevos y se descartaron 2. Hoy se recogieron 40 y se descartaron 7. Los huevos no descartados pasaron de 38 a 33, pero el total recogido no bajó. En la llamada describe el motivo de los descartes si lo conoces. Estas cuentas no identifican una enfermedad ni determinan si los huevos son seguros.</p>
 <h3>Prevención: no pierdas de vista el alojamiento</h3>
 <p>En las revisiones habituales, anota dónde se repite el problema. En <a href="#engorde">pollos de engorde</a>, localiza la cama húmeda y las dificultades de acceso al agua. En <a href="#ponedoras">ponedoras</a>, diferencia cambios de plumaje y heridas visibles de las variaciones de puesta. En <a href="#codornices">codorniz japonesa</a>, registra golpes tras sobresaltos y obstáculos del recinto. En cada apartado encontrarás la evaluación de bienestar de la EFSA para ese grupo.</p>
-<p class="fine">Plantilla para copiar en tu cuaderno: «Recinto y grupo: … · Fecha y hora: … · Desde cuándo: … · Presentes: … · Observadas: … · Con cambios: … · Bajas y periodo: … · Qué cambió respecto a ayer: … · Sin medir: …».</p>
+<h3>Qué revisar antes de que haya una alerta</h3>
+<p>En la rutina diaria, limita el acceso a la zona de las aves y evita que las aves silvestres alcancen su agua o alimento. La <a href="https://www.woah.org/app/uploads/2023/09/es-hpai-poster-farmers.pdf#page=1">guía de la OMSA sobre influenza aviar (PDF)</a> explica estas medidas. Acuerda con tu veterinario quién dará el aviso si tú no estás y deja a mano los contactos locales.</p>
+<p><a href="#hoja-recinto">Ir al parte por recinto para imprimir</a></p>
 <p><a href="#enf-que">Volver a la búsqueda de gallinas y pollos</a></p>
+</section>
+<section id="hoja-recinto" class="panel" aria-labelledby="enf-hoja" tabindex="-1">
+<h2 id="enf-hoja">Parte para el veterinario · un recinto y un grupo por hoja</h2>
+<p><strong>La llamada va primero.</strong> Ante muertes repentinas o varias aves enfermas de golpe, <a href="#aviso-urgente">avisa de inmediato a sanidad animal</a> y al veterinario. Usa solo registros previos y observaciones a distancia. No toques ni traslades aves o material.</p>
+<p class="enf-pantalla"><a href="#hoja-recinto">Selecciona esta hoja</a> y elige «Imprimir» en el menú del navegador. Comprueba la vista previa o copia los campos en tu cuaderno. La página no recoge los datos del parte.</p>
+<dl class="enf-hoja">
+<dt>Fecha, hora y ubicación del recinto</dt><dd>Código de nave o corral y localidad.</dd>
+<dt>Grupo y etapa</dt><dd>Especie, lote, edad con unidad y destino productivo.</dd>
+<dt>Primer cambio observado</dt><dd>Qué ocurrió, desde cuándo y en qué zona. Si desconoces el inicio, anota cuándo lo viste por primera vez.</dd>
+<dt>Recuento a la misma hora</dt><dd>Presentes, observadas y, de las observadas, cuántas mostraban cambios. Anota aparte las bajas y su periodo.</dd>
+<dt>Registro anterior y actual</dt><dd>Compara el mismo grupo y periodos iguales. Usa «sin medir» para datos ausentes. Reserva el cero para recuentos hechos.</dd>
+<dt>Contacto con sanidad animal y con el veterinario</dt><dd>Hora, servicio y referencia de cada aviso. Distingue un mensaje enviado de una respuesta recibida.</dd>
+<dt>Seguimiento acordado</dt><dd>Qué dato quedó por aclarar, quién volverá a llamar y cuándo.</dd>
+</dl>
+<h3>Qué añadir según el grupo</h3>
+<ul>
+<li><strong>Pollos de engorde.</strong> Días desde la llegada y etapa. Separa las bajas de recepción de las posteriores en la nave.</li>
+<li><strong>Gallinas ponedoras.</strong> Gallinas presentes, huevos recogidos y cuántos de esos huevos se descartaron en el mismo periodo.</li>
+<li><strong>Codorniz japonesa.</strong> En puesta indica la recogida por recinto. Para carne, el grupo de edad. En reproducción, el código de la tanda y su lote de origen.</li>
+</ul>
+<p class="fine">Granja Rentable · Plantilla educativa. No sustituye una notificación oficial ni la valoración veterinaria.</p>
+<p class="enf-pantalla"><a href="#parte-lote">Ver el ejemplo de puesta</a> · <a href="#especies">Consultar fuentes por especie</a> · <a href="#enf-categorias">Volver a las categorías</a></p>
 </section>
 <section class="panel" id="bienestar-por-fase" aria-labelledby="enf-bienestar" style="scroll-margin-top:8rem"><h2 id="enf-bienestar">Bienestar por especie y fase</h2><p>Estas fichas orientativas están pendientes de revisión veterinaria. No forman parte del buscador de enfermedades ni identifican la causa de los signos.</p><h3>Pollos de engorde</h3><ul><li><a href="enfermedades/bienestar-pollo-engorde-arranque-agua.html">Acceso al agua al arrancar pollos de engorde</a> <span class="fine">· llegada y arranque</span></li><li><a href="enfermedades/bienestar-pollo-engorde-crecimiento-cojera.html">Cojera durante el crecimiento del pollo</a> <span class="fine">· crecimiento</span></li><li><a href="enfermedades/bienestar-pollo-engorde-final-calor.html">Señales de calor al final del engorde</a> <span class="fine">· acabado</span></li><li><a href="enfermedades/bienestar-pollo-engorde-sindrome-ascitico.html">Frío temprano y registro ambiental en engorde</a> <span class="fine">· seguimiento del lote</span></li></ul><h3>Gallinas</h3><ul><li><a href="enfermedades/bienestar-gallina-ponedora-picaje.html">Picaje y daño de plumaje en ponedoras</a> <span class="fine">· puesta</span></li></ul><h3>Codorniz japonesa</h3><ul><li><a href="enfermedades/bienestar-codorniz-japonesa-golpes-recinto.html">Golpes en el recinto de la codorniz japonesa</a> <span class="fine">· cualquier fase</span></li><li><a href="enfermedades/bienestar-codorniz-japonesa-picaje-reproductoras.html">Picaje en codornices japonesas reproductoras</a> <span class="fine">· reproducción</span></li><li><a href="enfermedades/bienestar-codorniz-japonesa-lesiones-plantares.html">Lesiones plantares en codorniz japonesa</a> <span class="fine">· puesta</span></li></ul></section>
 <section class="panel" id="especies" aria-labelledby="enf-especies">
@@ -429,7 +453,7 @@
 <p>Observa desde fuera del corral si alguno ha dejado de caminar con el grupo o tiene dificultades para llegar al agua. Anota en qué zona ocurre y si la cama está húmeda o compactada. Una cojera puede tener distintas causas. No la atribuyas a una lesión concreta solo por la forma de caminar.</p>
 <p>La <a href="https://www.efsa.europa.eu/es/plain-language-summary/welfare-broilers-farm">EFSA, en su evaluación de los pollos de engorde</a>, relaciona la movilidad y las lesiones de las patas con las condiciones del alojamiento. Para aves jóvenes consulta también las fichas de <a href="enfermedades/categoria/pollitos.html">cría de pollitos de gallina</a>.</p>
 <h3 id="ponedoras">Gallinas ponedoras · huevos</h3>
-<p>Registra cuántas gallinas había y cuántos huevos recogiste, incluidos los descartes. Apunta aparte las heridas visibles y los cambios de plumaje que describe la <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7789">EFSA para ponedoras</a>. Una caída de producción en el lote y una gallina que puja repetidamente son observaciones diferentes. Esta última necesita atención veterinaria urgente.</p>
+<p>Registra cuántas gallinas había y cuántos huevos recogiste, incluidos los descartes. Apunta aparte las heridas visibles y los cambios de plumaje que describe la <a href="https://www.efsa.europa.eu/sites/default/files/2023-02/7789-pls-laying-hens.pdf#page=2" hreflang="en">EFSA para ponedoras (PDF en inglés, p. 2)</a>. Una caída de producción en el lote y una gallina que puja repetidamente son observaciones diferentes. Esta última necesita atención veterinaria urgente.</p>
 <p>Consulta los <a href="enfermedades/categoria/puesta.html">problemas individuales de puesta</a>. Si el aviso se refiere a huevos de consumo, revisa la <a href="enfermedades/salmonela-ponedoras.html">trazabilidad de la partida</a>.</p>
 <h3 id="codornices">Codorniz japonesa · puesta, engorde o reproducción</h3>
 <p>Consulta las <a href="enfermedades/categoria/codorniz.html">fichas de codorniz japonesa</a>. El buscador de gallinas y pollos queda separado de este grupo.</p>

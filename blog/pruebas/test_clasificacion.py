@@ -48,6 +48,27 @@ class Etiquetas(unittest.TestCase):
         self.assertNotIn("Pavos", salida)
         self.assertEqual(len(indice(salida)), 1)
 
+    def test_navegacion_sin_categorias_vacias(self):
+        menu = g.categorias_nav("", [{"categoria": "engorde"}])
+        self.assertIn("Pollos de engorde (1)", menu)
+        self.assertNotIn("(0)", menu)
+        self.assertEqual(menu.count("href="), 2)
+
+    def test_navegacion_profesional_sin_javascript(self):
+        self.assertEqual(g.ruta_profesional([]), "")
+        datos = [
+            {"titulo": "Escalas", "href": "/granja-avicola-escalas/"},
+            {"titulo": "A < B", "href": "/material-profesional/equipo-codornices.html"},
+            {"titulo": "Clima", "href": "/material-profesional/clima-de-nave.html"}
+        ]
+        nav = g.ruta_profesional(datos)
+        self.assertEqual(nav.count("<li>"), 3)
+        self.assertLess(nav.index("Clima"), nav.index("A &lt; B"))
+        self.assertLess(nav.index("A &lt; B"), nav.index("Escalas"))
+        self.assertNotIn("Clima", g.ruta_profesional(datos, "codornices"))
+        self.assertNotIn("equipo-codornices", g.ruta_profesional(datos, "engorde"))
+        self.assertFalse(g.ruta_profesional(datos, "gallos"))
+
     def test_recursos_excluidos(self):
         pagina = '<link rel="canonical" href="' + g.SITIO + '/razas/prueba.html"><h1>Raza</h1>'
         for extra in ('<meta name="robots" content="noindex">', '<meta http-equiv="refresh" content="0">'):
@@ -67,6 +88,8 @@ class Etiquetas(unittest.TestCase):
                 recursos = g.recursos_busqueda(RAIZ, {rel: pagina + extra})
                 limpio, altas = g.sitemap_profesional(texto, recursos)
                 self.assertEqual(g.actualizar_sitemap(limpio, altas).count(url), cantidad)
+                nav = g.ruta_profesional(recursos)
+                self.assertEqual(nav.count('href="' + url[len(g.SITIO):] + '"'), cantidad)
                 if cantidad:
                     lectura = next(f for f in recursos if g.SITIO + f["href"] == url)
                     self.assertEqual(lectura["nivel"], [g.NIVELES[n] for n in niveles])

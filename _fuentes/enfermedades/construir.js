@@ -95,7 +95,13 @@ function lista(items) {
 }
 
 function rutasParaAvisar() {
-  return '<p><strong>Dónde avisar:</strong> en España, contacta con el <a href="https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/directorio_ccaa_sanidad_animal">servicio veterinario oficial de tu comunidad autónoma (directorio MAPA)</a>. En Colombia, contacta con tu <a href="https://www.ica.gov.co/atencion-al-ciudadano/canales-de-atencion">oficina del ICA</a>. En Perú, comunica la sospecha de influenza aviar a la oficina local del <a href="https://www.senasa.gob.pe/senasacontigo/senasa-coordina-con-gobiernos-locales-para-una-deteccion-temprana-de-la-influenza-aviar-en-aves-domesticas/">SENASA (orientación del 30 de noviembre de 2022)</a>. En otros países, llama al servicio veterinario oficial de tu localidad. Canales oficiales consultados el <time datetime="2026-12-16">16 de diciembre de 2026</time>.</p>';
+  return '<p><strong>Dónde avisar:</strong> llama al servicio veterinario oficial de tu localidad. Para localizarlo en España consulta el <a href="https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/directorio_ccaa_sanidad_animal">directorio autonómico del MAPA</a> y en Colombia los <a href="https://www.ica.gov.co/atencion-al-ciudadano/canales-de-atencion">canales del ICA</a>.</p>'
+    + '<p>Si sospechas de <strong>influenza aviar</strong>, estos organismos indican cómo avisar en su territorio.</p>'
+    + '<ul class="enf-canales"><li><a href="https://www.argentina.gob.ar/senasa/influenza-aviar">Argentina · Senasa</a></li>'
+    + '<li><a href="https://www.sag.gob.cl/ambitos-de-accion/influenza-aviar-ia">Chile · SAG</a></li>'
+    + '<li><a href="https://www.ica.gov.co/noticias/ica-medidas-prevencion-influenza-aviar">Colombia · ICA</a></li>'
+    + '<li><a href="https://www.gob.pe/institucion/senasa/campa%C3%B1as/18061-influenza-aviar">Perú · SENASA</a></li></ul>'
+    + '<p class="fine">Enlaces consultados el <time datetime="2026-12-16">16 de diciembre de 2026</time>. Sigue las indicaciones de la autoridad de tu zona.</p>';
 }
 
 function avisoBreve(root) {
@@ -120,7 +126,7 @@ function orientacionPorEspecie() {
 <p>Observa desde fuera del corral si alguno ha dejado de caminar con el grupo o tiene dificultades para llegar al agua. Anota en qué zona ocurre y si la cama está húmeda o compactada. Una cojera puede tener distintas causas. No la atribuyas a una lesión concreta solo por la forma de caminar.</p>
 <p>La <a href="https://www.efsa.europa.eu/es/plain-language-summary/welfare-broilers-farm">EFSA, en su evaluación de los pollos de engorde</a>, relaciona la movilidad y las lesiones de las patas con las condiciones del alojamiento. Para aves jóvenes consulta también las fichas de <a href="enfermedades/categoria/pollitos.html">cría de pollitos de gallina</a>.</p>
 <h3 id="ponedoras">Gallinas ponedoras · huevos</h3>
-<p>Registra cuántas gallinas había y cuántos huevos recogiste, incluidos los descartes. Apunta aparte las heridas visibles y los cambios de plumaje que describe la <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7789">EFSA para ponedoras</a>. Una caída de producción en el lote y una gallina que puja repetidamente son observaciones diferentes. Esta última necesita atención veterinaria urgente.</p>
+<p>Registra cuántas gallinas había y cuántos huevos recogiste, incluidos los descartes. Apunta aparte las heridas visibles y los cambios de plumaje que describe la <a href="https://www.efsa.europa.eu/sites/default/files/2023-02/7789-pls-laying-hens.pdf#page=2" hreflang="en">EFSA para ponedoras (PDF en inglés, p. 2)</a>. Una caída de producción en el lote y una gallina que puja repetidamente son observaciones diferentes. Esta última necesita atención veterinaria urgente.</p>
 <p>Consulta los <a href="enfermedades/categoria/puesta.html">problemas individuales de puesta</a>. Si el aviso se refiere a huevos de consumo, revisa la <a href="enfermedades/salmonela-ponedoras.html">trazabilidad de la partida</a>.</p>
 <h3 id="codornices">Codorniz japonesa · puesta, engorde o reproducción</h3>
 <p>Consulta las <a href="enfermedades/categoria/codorniz.html">fichas de codorniz japonesa</a>. El buscador de gallinas y pollos queda separado de este grupo.</p>
@@ -154,7 +160,7 @@ function head(opts) {
   var tituloPestana = opts.tabTitle || opts.title;
   var root = opts.root;
   var canon = SITIO + opts.path;
-  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>' + esc(tituloPestana) + '</title>\n<meta name="description" content="' + esc(opts.description) + '">\n<link rel="canonical" href="' + esc(canon) + '">\n<meta name="robots" content="noindex,follow">\n<meta property="og:url" content="' + esc(canon) + '">\n<meta property="og:type" content="' + (opts.article ? "article" : "website") + '">\n<meta property="og:title" content="' + esc(opts.title) + '">\n<meta property="og:description" content="' + esc(opts.description) + '">\n<meta property="og:image" content="' + SITIO + '/img/og-default.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:locale" content="es_419">\n<meta property="og:image:alt" content="Gallinas en un gallinero de Granja Rentable">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="' + esc(opts.title) + '">\n<meta name="twitter:description" content="' + esc(opts.description) + '">\n<meta name="twitter:image" content="' + SITIO + '/img/og-default.jpg">\n<meta name="theme-color" content="#1F5E2E">\n' + (ICONO ? relativize(ICONO, root) + "\n" : "") + '<link rel="icon" href="' + root + 'img/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="' + root + 'img/favicon.png" sizes="64x64" type="image/png">\n' + relativize(ESTILO, root) + '<link rel="stylesheet" href="' + root + 'css/fichas-salud.css?v=20261216-fichas">' + '\n' + relativize(ARRANQUE, root) + '\n' + '<noscript><style>header.top{position:static}.enf-buscador input,.enf-buscador button,.enf-buscador label{display:none}</style></noscript>\n'  + "</head>\n";
+  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>' + esc(tituloPestana) + '</title>\n<meta name="description" content="' + esc(opts.description) + '">\n<link rel="canonical" href="' + esc(canon) + '">\n<meta name="robots" content="noindex,follow">\n<meta property="og:url" content="' + esc(canon) + '">\n<meta property="og:type" content="' + (opts.article ? "article" : "website") + '">\n<meta property="og:title" content="' + esc(opts.title) + '">\n<meta property="og:description" content="' + esc(opts.description) + '">\n<meta property="og:image" content="' + SITIO + '/img/og-default.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:locale" content="es_419">\n<meta property="og:image:alt" content="Gallinas en un gallinero de Granja Rentable">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="' + esc(opts.title) + '">\n<meta name="twitter:description" content="' + esc(opts.description) + '">\n<meta name="twitter:image" content="' + SITIO + '/img/og-default.jpg">\n<meta name="theme-color" content="#1F5E2E">\n' + (ICONO ? relativize(ICONO, root) + "\n" : "") + '<link rel="icon" href="' + root + 'img/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="' + root + 'img/favicon.png" sizes="64x64" type="image/png">\n' + relativize(ESTILO, root) + '<link rel="stylesheet" href="' + root + 'css/fichas-salud.css?v=20261216-parte">' + '\n' + relativize(ARRANQUE, root) + '\n' + '<noscript><style>header.top{position:static}.top .nav-more,.top .nav-toggle,.top .pais-bar,.enf-buscador input,.enf-buscador button,.enf-buscador label{display:none!important}@media screen{.skip{display:block;position:static;text-align:center;padding:.85rem;font-weight:bold;text-decoration:underline}}</style></noscript>\n'  + "</head>\n";
 }
 
 function scripts(root, extra) {
@@ -285,7 +291,8 @@ function ficha(art) {
   }
   var conRegistro = (art.registro || []).length > 0;
   cuerpo += "<h2>" + (conRegistro ? "Cuándo llamar y a quién avisar" : "Cuándo ir al veterinario") + "</h2>\n" + lista(art.veterinario);
-  if (conRegistro) cuerpo += "<h2>Qué datos comunicar</h2>\n" + lista(art.registro);
+  if (conRegistro) cuerpo += "<h2>Qué datos comunicar</h2>\n" + lista(art.registro)
+    + '<p>Si ya avisaste, puedes usar el <a href="../enfermedades.html#hoja-recinto">parte por recinto para imprimir</a> y anotar con quién hablaste.</p>';
   cuerpo += '<h2>Huevos, carne y cadáveres</h2><p>' + esc(SEGURIDAD) + '</p>';
   cuerpo += '<h2>Fuentes de consulta</h2><p>' + esc(FUENTES) + '</p>\n<ul>\n' + art.fuentes.map(function (ref) {
     return '<li><a href="' + esc(ref.url) + '">' + esc(ref.nombre) + '</a> · ' + esc(ref.respalda) + ' Consulta del <time datetime="' + esc(ref.consultada) + '">' + esc(ref.consultada) + '</time>.</li>';
@@ -373,11 +380,37 @@ function fichaBienestar(f) {
     '<aside class="enf-oficial" aria-label="Aviso urgente"><p><strong>Si varias aves enferman de golpe o hay muertes repentinas:</strong> avisa de inmediato al servicio oficial local. No toques aves enfermas o cadáveres ni muevas aves, huevos, cama o material. <a href="' + vuelta + '#aviso-urgente">Consultar vías de aviso</a>.</p></aside>' +
     '<article class="panel"><h2>Qué observar</h2><p>' + esc(f.observar) + '</p><h2>Prevención en el manejo</h2><p>' + esc(f.prevenir) + '</p><h2>Qué hacer y cuándo llamar</h2><p>' + esc(f.consulta) + '</p>' +
     (f.ficha ? '<p><a href="' + esc(f.ficha) + '.html">' + esc(porId(f.ficha).titulo) + ' · ficha en revisión</a></p>' : '') +
-    '<p><a href="' + vuelta + '#parte-lote">Preparar el parte del lote</a></p><h2>Fuente técnica</h2><p><a href="' + esc(f.url) + '">' + esc(f.fuente) + '</a>' +
+    '<p><a href="' + vuelta + '#parte-lote">Preparar el parte del lote</a> · <a href="' + vuelta + '#hoja-recinto">Ver hoja para imprimir</a></p><h2>Fuente técnica</h2><p><a href="' + esc(f.url) + '">' + esc(f.fuente) + '</a>' +
     (f.urlComplementaria ? '.</p><p><a href="' + esc(f.urlComplementaria) + '">' + esc(f.fuenteComplementaria) + '</a>' : '') +
     '. No implica revisión o respaldo de la web.</p></article>' +
     '<p><a href="' + vuelta + '#bienestar-por-fase">Volver a bienestar por especie y fase</a></p>';
   return pagina({root:"../",path:"/" + rutaBienestar(f),title:f.titulo,description:f.descripcion,main});
+}
+
+// Sin formulario, almacenamiento ni dependencia de los filtros de signos.
+function hojaRecinto() {
+  return `<section id="hoja-recinto" class="panel" aria-labelledby="enf-hoja" tabindex="-1">
+<h2 id="enf-hoja">Parte para el veterinario · un recinto y un grupo por hoja</h2>
+<p><strong>La llamada va primero.</strong> Ante muertes repentinas o varias aves enfermas de golpe, <a href="#aviso-urgente">avisa de inmediato a sanidad animal</a> y al veterinario. Usa solo registros previos y observaciones a distancia. No toques ni traslades aves o material.</p>
+<p class="enf-pantalla"><a href="#hoja-recinto">Selecciona esta hoja</a> y elige «Imprimir» en el menú del navegador. Comprueba la vista previa o copia los campos en tu cuaderno. La página no recoge los datos del parte.</p>
+<dl class="enf-hoja">
+<dt>Fecha, hora y ubicación del recinto</dt><dd>Código de nave o corral y localidad.</dd>
+<dt>Grupo y etapa</dt><dd>Especie, lote, edad con unidad y destino productivo.</dd>
+<dt>Primer cambio observado</dt><dd>Qué ocurrió, desde cuándo y en qué zona. Si desconoces el inicio, anota cuándo lo viste por primera vez.</dd>
+<dt>Recuento a la misma hora</dt><dd>Presentes, observadas y, de las observadas, cuántas mostraban cambios. Anota aparte las bajas y su periodo.</dd>
+<dt>Registro anterior y actual</dt><dd>Compara el mismo grupo y periodos iguales. Usa «sin medir» para datos ausentes. Reserva el cero para recuentos hechos.</dd>
+<dt>Contacto con sanidad animal y con el veterinario</dt><dd>Hora, servicio y referencia de cada aviso. Distingue un mensaje enviado de una respuesta recibida.</dd>
+<dt>Seguimiento acordado</dt><dd>Qué dato quedó por aclarar, quién volverá a llamar y cuándo.</dd>
+</dl>
+<h3>Qué añadir según el grupo</h3>
+<ul>
+<li><strong>Pollos de engorde.</strong> Días desde la llegada y etapa. Separa las bajas de recepción de las posteriores en la nave.</li>
+<li><strong>Gallinas ponedoras.</strong> Gallinas presentes, huevos recogidos y cuántos de esos huevos se descartaron en el mismo periodo.</li>
+<li><strong>Codorniz japonesa.</strong> En puesta indica la recogida por recinto. Para carne, el grupo de edad. En reproducción, el código de la tanda y su lote de origen.</li>
+</ul>
+<p class="fine">Granja Rentable · Plantilla educativa. No sustituye una notificación oficial ni la valoración veterinaria.</p>
+<p class="enf-pantalla"><a href="#parte-lote">Ver el ejemplo de puesta</a> · <a href="#especies">Consultar fuentes por especie</a> · <a href="#enf-categorias">Volver a las categorías</a></p>
+</section>\n`;
 }
 
 function indice() {
@@ -385,7 +418,7 @@ function indice() {
     return '<button type="button" class="btn sec" data-sintoma="' + esc(s.id) + '" data-nota="' + esc(s.nota) + '" data-alarma="' + esc(s.alarma ? s.textoAlarma : "") + '" aria-pressed="false">' + esc(s.texto) + "</button>";
   }).join("\n");
   var etiquetas = data.etiquetas.map(function (e) {
-    return '<button type="button" class="btn sec" data-etiqueta="' + esc(e.id) + '">' + esc(e.nombre) + "</button>";
+    return '<button type="button" class="btn sec" aria-pressed="false" data-etiqueta="' + esc(e.id) + '">' + esc(e.nombre) + "</button>";
   }).join("\n");
   var resultados = publicados().filter(a => a.categoria !== "codorniz").map(function (art) {
     return tarjeta(art, "enfermedades/" + art.id + ".html");
@@ -397,12 +430,12 @@ function indice() {
     return '<a class="enf-cat" data-cat="' + esc(cat.id) + '" href="enfermedades/categoria/' + esc(cat.id) + '.html">' + inner + "</a>";
   }).join("\n");
   var cuerpo = "";
-  cuerpo += '<nav class="enf-filtros" aria-label="Orientación por especie y producción"><a class="btn sec" href="#engorde">Pollos de engorde</a><a class="btn sec" href="#ponedoras">Gallinas ponedoras</a><a class="btn sec" href="#codornices">Codornices</a><a class="btn sec" href="#parte-lote">Preparar la llamada</a><a class="btn sec" href="#bienestar-por-fase">Bienestar por fase</a></nav>\n';
-  cuerpo += '<noscript><p>El filtro necesita JavaScript. Puedes consultar todas las fichas por categoría o por especie.</p></noscript><section class="panel enf-buscador" aria-labelledby="enf-que">\n<h2 id="enf-que">Buscar fichas por signos en gallinas y pollos</h2>\n<p>La lista es parcial. El buscador de gallinas y pollos no diagnostica ni ordena probabilidades. Un único resultado no identifica la causa. Las <a href="#codornices">codornices tienen orientación propia</a>.</p>\n<div class="enf-filtros" id="enf-sintomas">\n' + sintomas + '\n</div>\n<label class="enf-label" for="enf-buscar">Signo o palabra clave</label>\n<input id="enf-buscar" class="enf-buscar" type="search" placeholder="Cara hinchada, ácaro, pollito…" autocomplete="off">\n<div class="enf-filtros" id="enf-etiquetas">\n' + etiquetas + '\n</div>\n<p><button type="button" class="btn sec" id="enf-limpiar">Limpiar búsqueda</button> <span id="enf-cuenta" role="status" class="fine"></span></p>\n</section>\n';
+  cuerpo += '<nav class="enf-filtros" aria-label="Orientación por especie y producción"><a class="btn sec" href="#engorde">Pollos de engorde</a><a class="btn sec" href="#ponedoras">Gallinas ponedoras</a><a class="btn sec" href="#codornices">Codornices</a><a class="btn sec" href="#parte-lote">Preparar la llamada</a><a class="btn sec" href="#hoja-recinto">Parte para imprimir</a><a class="btn sec" href="#bienestar-por-fase">Bienestar por fase</a></nav>\n';
+  cuerpo += '<noscript><p>El filtro necesita JavaScript. Consulta las <a href="#enf-categorias">diez categorías</a> o elige <a href="#especies">tu grupo de aves</a>.</p></noscript><section class="panel enf-buscador" aria-labelledby="enf-que">\n<h2 id="enf-que">Buscar fichas por signos en gallinas y pollos</h2>\n<p>La lista es parcial. El buscador de gallinas y pollos no diagnostica ni ordena probabilidades. Un único resultado no identifica la causa. Las <a href="#codornices">codornices tienen orientación propia</a>.</p>\n<div class="enf-filtros" id="enf-sintomas">\n' + sintomas + '\n</div>\n<label class="enf-label" for="enf-buscar">Signo o palabra clave</label>\n<input id="enf-buscar" class="enf-buscar" type="search" placeholder="Cara hinchada, ácaro, pollito…" autocomplete="off">\n<div class="enf-filtros" id="enf-etiquetas">\n' + etiquetas + '\n</div>\n<p><button type="button" class="btn sec" id="enf-limpiar">Limpiar búsqueda</button> <span id="enf-cuenta" role="status" class="fine"></span></p>\n</section>\n';
   cuerpo += '<div id="enf-consejo" tabindex="-1" class="enf-alerta" role="alert" hidden><strong id="enf-alarma"></strong> ' + esc(ALARMA) + ' <a href="#aviso-urgente">Dónde avisar</a></div>';
   cuerpo += '<div id="enf-resultados" class="enf-grid" hidden>\n' + resultados + "</div>\n";
   cuerpo += '<p id="enf-nota" class="enf-margen" aria-live="polite" hidden></p>';
-  cuerpo += "<h2>Las diez categorías</h2>\n<p class=\"fine\">Hay " + publicados().length + " fichas orientativas pendientes de revisión veterinaria. Elige una categoría según la especie y la etapa.</p>\n";
+  cuerpo += "<h2 id=\"enf-categorias\" tabindex=\"-1\">Las diez categorías</h2>\n<p class=\"fine\">Hay " + publicados().length + " fichas orientativas pendientes de revisión veterinaria. Elige una categoría según la especie y la etapa.</p>\n";
   cuerpo += '<div class="enf-cats">\n' + cats + "\n</div>\n";
   cuerpo += `<section class="panel" id="parte-lote" aria-labelledby="enf-parte" tabindex="-1" style="scroll-margin-top:8rem">
 <h2 id="enf-parte">Qué contar al veterinario cuando cambia el lote</h2>
@@ -417,9 +450,12 @@ function indice() {
 <p>En el mismo lote de ponedoras y con dos jornadas completas, ayer se recogieron 40 huevos y se descartaron 2. Hoy se recogieron 40 y se descartaron 7. Los huevos no descartados pasaron de 38 a 33, pero el total recogido no bajó. En la llamada describe el motivo de los descartes si lo conoces. Estas cuentas no identifican una enfermedad ni determinan si los huevos son seguros.</p>
 <h3>Prevención: no pierdas de vista el alojamiento</h3>
 <p>En las revisiones habituales, anota dónde se repite el problema. En <a href="#engorde">pollos de engorde</a>, localiza la cama húmeda y las dificultades de acceso al agua. En <a href="#ponedoras">ponedoras</a>, diferencia cambios de plumaje y heridas visibles de las variaciones de puesta. En <a href="#codornices">codorniz japonesa</a>, registra golpes tras sobresaltos y obstáculos del recinto. En cada apartado encontrarás la evaluación de bienestar de la EFSA para ese grupo.</p>
-<p class="fine">Plantilla para copiar en tu cuaderno: «Recinto y grupo: … · Fecha y hora: … · Desde cuándo: … · Presentes: … · Observadas: … · Con cambios: … · Bajas y periodo: … · Qué cambió respecto a ayer: … · Sin medir: …».</p>
+<h3>Qué revisar antes de que haya una alerta</h3>
+<p>En la rutina diaria, limita el acceso a la zona de las aves y evita que las aves silvestres alcancen su agua o alimento. La <a href="https://www.woah.org/app/uploads/2023/09/es-hpai-poster-farmers.pdf#page=1">guía de la OMSA sobre influenza aviar (PDF)</a> explica estas medidas. Acuerda con tu veterinario quién dará el aviso si tú no estás y deja a mano los contactos locales.</p>
+<p><a href="#hoja-recinto">Ir al parte por recinto para imprimir</a></p>
 <p><a href="#enf-que">Volver a la búsqueda de gallinas y pollos</a></p>
 </section>\n`;
+  cuerpo += hojaRecinto();
   cuerpo += indiceBienestar();
   cuerpo += orientacionPorEspecie();
   var main = migas([

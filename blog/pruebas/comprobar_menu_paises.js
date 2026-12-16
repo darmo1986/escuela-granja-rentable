@@ -121,3 +121,32 @@ assert.ok(html.includes('src="/img/logo-claro.svg"'));
 assert.ok(html.includes('<link rel="canonical" href="https://granjarentable.com/normativa-avicola/index.html">'));
 assert.ok(html.includes('<meta name="robots" content="index,follow">'));
 assert.doesNotMatch(html, /noindex/i);
+
+// Verifica que cada fuente complementaria permanezca junto a la ficha correspondiente.
+// Esta prueba es local. No mide ni la disponibilidad ni la vigencia de las normas.
+const porPais = new Map([...html.matchAll(/<(article|section)\b[^>]* id="([^"]+)"[^>]*>([\s\S]*?)<\/\1>/g)]
+  .map(([, , id, cuerpo]) => [id, cuerpo]));
+for (const [pais, origenes] of [
+  ['colombia', ['normograma.invima.gov.co', 'www.ica.gov.co/preguntas-frecuentes/']],
+  ['ecuador', ['www.registroficial.gob.ec', 'esacc.corteconstitucional.gob.ec/storage/', 'www.agrocalidad.gob.ec/wp-content/uploads/2025/04/']],
+  ['el-salvador', ['www.mag.gob.sv', 'asp.salud.gob.sv']],
+  ['costa-rica', ['www.senasa.go.cr', 'www.pgrweb.go.cr']],
+  ['guatemala', ['apps.maga.gob.gt', 'mail.tramites.gob.gt/servicio/2964/']]
+]) {
+  const fuentes = [...porPais.get(pais).matchAll(/href="(https:\/\/[^"]+)"/g)].map(m => new URL(m[1]));
+  for (const prefijo of origenes) {
+    const {hostname, pathname} = new URL('https://' + prefijo);
+    assert.ok(fuentes.some(u => u.hostname === hostname && u.pathname.startsWith(pathname)), pais + ' · ' + prefijo);
+  }
+}
+const ecuador = porPais.get('ecuador');
+assert.match(ecuador, /agricultura familiar campesina/i);
+assert.match(ecuador, /#page=16"/);
+assert.match(ecuador, /#page=40"/);
+const filas = [...ecuador.matchAll(/<tr>(<td[\s\S]*?)<\/tr>/g)].map(m =>
+  [...m[1].matchAll(/<td data-campo="[^"]+">([^<]+)<\/td>/g)].map(c => c[1]));
+assert.deepEqual(filas.map(fila => fila.slice(1)), [
+  ['1 a 100', 'Sí / No'], ['101 a 1.000', 'Sí / Sí'], ['1.001 a 10.000', 'Sí / Sí'],
+  ['10.001 a 22.500', 'Sí / Sí'], ['22.501 a 150.000', 'Sí / Sí'], ['Más de 150.000', 'Sí / Sí']
+]);
+console.log('Cinco fichas con fuentes complementarias. Seis tramos de Ecuador con nota AFC.');

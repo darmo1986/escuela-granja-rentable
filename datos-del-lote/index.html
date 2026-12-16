@@ -53,6 +53,8 @@ summary{cursor:pointer;font-weight:650;padding:.4rem 0;min-height:44px}
 .aportes>label{margin-bottom:1rem}
 .aportes input[aria-invalid="true"]{border:2px solid #9d2922;background:#fff2ec}
 .acciones{margin:1rem 0}
+#informe-tanda{white-space:pre-line}
+.aportes [hidden],form.aportes[hidden]{display:none!important}
 .resultado{background:#fff;border-left:.3rem solid var(--g);padding:.85rem;font-variant-numeric:tabular-nums}
 @media(max-width:600px){
 
@@ -193,12 +195,13 @@ textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-
 <a href="#nutricion">Nutrición</a>
 <a href="#calcular">Calculadora de aportes</a>
 <a href="#incubacion">Incubación</a>
+<a href="#tanda">Comprobar una tanda</a>
 <a href="#caso">Dos lotes simulados</a>
 <a href="#ficha">Ficha imprimible</a>
 </nav>
 <div class="intro">
 <p>Un lote de gallinas produjo 16 huevos más y aun así su tasa de puesta fue menor. El <a href="#caso">ejemplo de los lotes A y B</a> muestra cómo influye el número de aves presentes cada día.</p>
-<p><strong>Qué puedes hacer aquí.</strong> La calculadora estima el consumo medio y los aportes de un pienso. La puesta, la conversión y la incubación se calculan a mano con los ejemplos. La ficha imprimible se rellena por separado.</p>
+<p><strong>Qué puedes hacer aquí.</strong> Calcula el consumo medio y los aportes de un pienso, comprueba los recuentos de incubación y sigue los ejemplos de puesta y conversión. La ficha imprimible se rellena por separado.</p>
 <p>Material educativo de Granja Rentable. Juan es creador educativo de avicultura. No es veterinario ni avicultor en activo. Cotejo documental de ChatGPT del <time datetime="2026-12-16">16 de diciembre de 2026</time>. Sigue pendiente la revisión veterinaria. Esta guía se limita a registros y cálculos. Consulta a un profesional para un diagnóstico, una formulación o una valoración nutricional.</p>
 </div>
 <section id="indicadores"><h2>1. Qué medir en cada lote</h2>
@@ -207,7 +210,7 @@ textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-
 <article><h3>Pollo de engorde · Carne</h3>
 <p>Para calcular la conversión, divide los kg de pienso consumido por los kg de peso vivo ganados en el mismo período. Anota el criterio para las bajas. En 360 machos de la línea parental Ross 308, entre los días 14 y 35, los investigadores utilizaron el peso de las aves muertas o retiradas para ajustar los resultados.</p>
 <p>Si un informe no indica ese ajuste, comprueba el método antes de comparar. El peso vivo ganado y el peso de la canal son magnitudes diferentes.</p>
-<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9092981/pdf/#page=1">Macelline y cols. (2022), métodos y tabla 5</a> · DOI 10.1016/j.aninu.2022.01.003.</p>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S2405654522000191">Macelline y cols. (2022), métodos y tabla 5</a> · DOI 10.1016/j.aninu.2022.01.003.</p>
 <a href="/blog/conversion-alimenticia-pollos-engorde.html">Revisar la conversión en pollos</a></article>
 <article><h3>Gallina · Huevo de mesa</h3>
 <p>Registra la puesta total, los descartes y los huevos aptos. Una caída de ventas puede venir de más descartes aunque la puesta sea estable. Usa los <a href="#puesta">censos de ponedoras</a> y consulta el <a href="#ensayo">ensayo en Lohmann Brown Classic</a> para ver cómo se midió el consumo.</p>
@@ -237,7 +240,7 @@ textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-
 <p>Para estimar el aporte medio del grupo, necesitas el consumo de pienso y la composición de ese mismo alimento. Al <a href="/blog/leer-etiqueta-pienso-aves.html">leer la etiqueta del pienso</a>, comprueba si el análisis corresponde al alimento tal como se ofrece o a su materia seca. Si el análisis está en materia seca, para calcular a mano multiplica los kilos consumidos por la fracción medida de materia seca antes de aplicar la concentración. En la calculadora introduce únicamente concentraciones sobre pienso tal como se ofrece.</p>
 <div class="grid">
 <article><h3>Lisina y metionina</h3><p>Multiplica los kg consumidos por ave y día por los mg del aminoácido por kg de pienso. Obtendrás <strong>mg/ave-día</strong>. Cada punto porcentual supone 10.000 mg/kg. En el ejemplo ficticio del lote A, un 0,79 % equivale a 7.900 mg/kg.</p><p>Distingue aminoácidos totales y digestibles. Compara valores digestibles con el mismo método. Si la etiqueta solo informa de metionina + cistina, no puedes deducir cuánta metionina aporta por separado.</p></article>
-<article><h3>Energía metabolizable</h3><p>Multiplica los kg consumidos por ave y día por las kcal/kg para obtener <strong>kcal/ave-día</strong>. Conserva el sistema de energía declarado. La sigla EMAn identifica la energía metabolizable aparente corregida por balance de nitrógeno, definida en el <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9092981/pdf/#page=1">estudio de Macelline y colaboradores</a> como AMEn en inglés.</p><p>Si el análisis indica únicamente energía bruta, deja la EMAn sin calcular. Para dos piensos del mismo grupo y período, calcula el aporte de cada uno según su consumo y suma los aportes si las bases coinciden. Usa los cálculos manuales para este caso.</p></article>
+<article><h3>Energía metabolizable</h3><p>Multiplica los kg consumidos por ave y día por las kcal/kg para obtener <strong>kcal/ave-día</strong>. Conserva el sistema de energía declarado. La sigla EMAn identifica la energía metabolizable aparente corregida por balance de nitrógeno, definida en el <a href="https://www.sciencedirect.com/science/article/pii/S2405654522000191">estudio de Macelline y colaboradores</a> como AMEn en inglés.</p><p>Si el análisis indica únicamente energía bruta, deja la EMAn sin calcular. Para dos piensos del mismo grupo y período, calcula el aporte de cada uno según su consumo y suma los aportes si las bases coinciden. Usa los cálculos manuales para este caso.</p></article>
 </div>
 <details><summary>Codorniz japonesa de puesta · Cómo leer la energía de un ensayo</summary>
 <p>En un ensayo con 540 hembras de codorniz japonesa de la línea Fujikura, <a href="https://link.springer.com/article/10.1007/s11250-026-05412-z">Ton y colaboradores (2026)</a> separaron dos fases de puesta en la tabla 2, de 60 a 172 y de 173 a 285 días de edad. En la segunda fase, la relación entre energía de la dieta y consumo de pienso varió según el nivel de lisina digestible. Una media general oculta esa interacción.</p>
@@ -398,7 +401,7 @@ textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-
 <tr><th scope="row">Energía</th><td>239 kcal</td><td>236 kcal</td></tr>
 <tr><th scope="row">Lisina digestible</th><td>627 mg</td><td>617 mg</td></tr>
 </tbody></table>
-<p id="fuente-ensayo"><strong>Fuente de las medias y los valores de <em>p</em>.</strong> Scappaticcio y colaboradores (2022), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9563188/pdf/#page=4">tabla 2, página 4 del PDF</a>, <em>Poultry Science</em> 101(12), 102197. <a href="https://www.sciencedirect.com/science/article/pii/S0032579122004862">DOI 10.1016/j.psj.2022.102197</a>.</p>
+<p id="fuente-ensayo"><strong>Fuente de las medias y los valores de <em>p</em>.</strong> Scappaticcio y colaboradores (2022), <a href="https://www.sciencedirect.com/science/article/pii/S0032579122004862">tabla 2, columna de EMAn</a>, <em>Poultry Science</em> 101(12), 102197. DOI 10.1016/j.psj.2022.102197.</p>
 <p>Con el pienso más concentrado, las aves consumieron 2,7 g menos de alimento al día (<em>p</em> = 0,003). Para la energía ingerida (<em>p</em> = 0,210) y la lisina digestible ingerida (<em>p</em> = 0,093), el ensayo no detectó una diferencia al nivel del 5 % en esta fase. Esto tampoco demuestra equivalencia entre dietas.</p>
 <details><summary>Cómo contrastar una etiqueta con las referencias</summary>
 <p>En las páginas 14 y 15 de la <a href="https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20SPN.pdf#page=14">guía comercial Hy-Line Brown de diciembre de 2025 (PDF)</a>, localiza un aminoácido por día y después su concentración para distintos consumos. Comprueba la fase, la línea genética y si estás leyendo la fila de aminoácidos digestibles o totales.</p>
@@ -414,6 +417,107 @@ textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-
 </dl>
 <details><summary>Qué hacer si faltan datos de parte de la tanda</summary><p>En un ejemplo ficticio con gallinas reproductoras nacen 84 pollitos de 100 huevos colocados. Solo hay 60 huevos evaluables y 54 se clasifican como fértiles. Puedes comunicar el 84 % de nacidos por colocados y el 90 % de fertilidad aparente con una cobertura del 60 %. Si desconoces cuántos de esos 54 dieron un pollito, la tasa por fértiles es <strong>no calculable</strong>. Dividir 84 entre 54 mezclaría dos grupos y daría un imposible 155,6 %.</p></details>
 <p>Si un denominador es cero, se desconoce o no se puede asociar al numerador, deja el resultado como <strong>no calculable</strong>. En el estudio de <a href="https://www.pure.ed.ac.uk/ws/portalfiles/portal/202550193/1_s2.0_S0032579121000961_main.pdf">Makanjuola y colaboradores (2021), <em>Poultry Science</em> 100(5), 101062, DOI 10.1016/j.psj.2021.101062</a>, se analizó la incubabilidad sobre fértiles de una línea pura de reproductoras de engorde. Tras depurar los datos se analizaron <strong>188.099 registros semanales de 11.729 gallinas</strong>. El resumen cita además <strong>38.260 registros de pedigrí</strong>. Son datos genealógicos que deben distinguirse del número de gallinas analizadas.</p>
+<h3 id="tanda">Comprobar el cierre de una tanda</h3>
+<p>Usa una tanda cerrada, una especie y un único criterio de nacimiento. Registra cuántos huevos colocaste y cuántos dieron una cría viva al cierre. En este ejercicio se cuenta un nacimiento como máximo por huevo. Aparta cualquier caso que requiera otro criterio.</p>
+<p>Los tres recuentos de clasificación son opcionales. Si falta el vínculo entre el huevo y el nacimiento, deja el último campo vacío. Un cero significa que lo comprobaste. La herramienta conserva las tasas que sí se pueden calcular y explica cuáles faltan.</p>
+<form class="aportes" id="cierre-tanda" hidden autocomplete="off">
+<label>Especie de la tanda
+<select id="especie-tanda">
+<option value="">Elige la especie</option>
+<option value="gallina">Gallina reproductora</option>
+<option value="japonesa">Codorniz japonesa reproductora</option>
+</select></label>
+<p id="ayuda-tanda">Anota huevos enteros, sin puntos ni comas. Cambiar de especie borra los recuentos. El cálculo se realiza en este dispositivo.</p>
+<div class="grid">
+<label>Huevos colocados<input id="colocados" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+<label>Nacimientos de toda la tanda<input id="nacidos" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+<label>Huevos evaluables<input id="evaluables" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+<label>Clasificados como fértiles entre los evaluables<input id="clasificados" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+<label>Nacimientos identificados dentro de esos fértiles aparentes<input id="vinculados" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+</div>
+<p class="acciones"><button type="submit">Revisar la tanda</button><button type="button" id="ejemplo-tanda" hidden>Probar la muestra parcial de gallinas</button><button type="reset">Limpiar recuentos</button></p>
+<p class="resultado" role="status" aria-live="polite" aria-atomic="true" id="informe-tanda">Elige una especie para empezar.</p>
+</form>
+<noscript><p>Usa las tres fórmulas anteriores. Comprueba que los nacimientos del subconjunto y los demás sumen el total, y que en cada grupo haya al menos tantos huevos como nacimientos.</p></noscript>
+<details><summary>Cómo detectar una cuenta imposible aunque todos los porcentajes parezcan válidos</summary>
+<p>Ejemplo simulado de una tanda de gallina. De 100 huevos colocados nacen 84 pollitos. Se clasificaron 54 huevos como fértiles. Si asignas solo 30 nacimientos a esos 54, quedarían 54 nacimientos para los otros 46 huevos. Hay una discrepancia en la identificación o en el recuento. Revisa la relación entre tanda, bandeja y registro de salida antes de informar.</p>
+<p>Para aplicar esta comprobación a codorniz japonesa abre una tanda independiente de esa especie. Mantén separados el registro de línea, la fecha de colocación y el cierre. Los ejemplos de gallina y las medias de investigación no se cargan en sus campos.</p>
+</details>
+<script>
+(function () {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const form = byId('cierre-tanda');
+  const group = byId('especie-tanda');
+  const fields = ['colocados','nacidos','evaluables','clasificados','vinculados'].map(byId);
+  const example = byId('ejemplo-tanda');
+  const out = byId('informe-tanda');
+  const percent = new Intl.NumberFormat('es',{style:'percent',maximumFractionDigits:2});
+  const clear = () => fields.forEach(el => el.setAttribute('aria-invalid','false'));
+  function error(message, ...ids) {
+    ids.forEach(i => fields[i].setAttribute('aria-invalid','true'));
+    if (ids.length) fields[ids[0]].focus();
+    else group.focus();
+    out.textContent = 'Revisa la tanda. ' + message;
+  }
+  function rate(n,d) {
+    if (n === null || !d) return 'sin dato';
+    const ratio = n / d;
+    const label = n > 0 && ratio < 0.0001 ? 'menos del 0,01 %' :
+      n < d && ratio > 0.9999 ? 'más del 99,99 %' : percent.format(ratio);
+    return label + ' (' + n + ' de ' + d + ')';
+  }
+  function calculate() {
+    clear();
+    if (!group.value) return error('Selecciona una especie.');
+    const values = fields.map(el => {
+      const t = el.value.trim();
+      if (!t) return null;
+      return /^\d+$/.test(t) && Number.isSafeInteger(Number(t)) ? Number(t) : NaN;
+    });
+    const invalid = values.findIndex(Number.isNaN);
+    if (invalid !== -1) return error('Usa un entero no negativo sin separadores.',invalid);
+    const [set,born,checked,fertile,linked] = values;
+    if (!set) return error('Falta un total de huevos colocados mayor que cero.',0);
+    if (born === null || born > set) return error('Anota los nacimientos sin superar el total colocado.',1);
+    if (checked > set) return error('Los evaluables superan a los colocados.',2);
+    if (fertile !== null && (checked === null || fertile > checked))
+      return error('Indica los evaluables y cuenta solo los clasificados como fértiles dentro de ellos.',2,3);
+    if (linked !== null && (fertile === null || linked > fertile || linked > born))
+      return error('Los nacimientos vinculados necesitan un grupo clasificado y no pueden superar ese grupo ni el total de nacimientos.',4,3);
+    if (linked !== null && born - linked > set - fertile)
+      return error('Los nacimientos restantes superan a los huevos fuera del grupo de fértiles aparentes.',4,1,3);
+    const lines = [
+      group.selectedOptions[0].textContent,
+      'Nacidos por colocados · ' + rate(born,set),
+      'Cobertura · ' + rate(checked,set),
+      'Fertilidad aparente · ' + rate(fertile,checked),
+      'Nacidos por fértiles aparentes · ' + rate(linked,fertile)
+    ];
+    if (checked !== null) lines.push('Huevos sin resultado evaluable · ' + (set - checked));
+    if (fertile > 0 && linked === null) lines.push('Falta el recuento de nacimientos vinculados a los fértiles aparentes.');
+    if (linked !== null && born > linked) lines.push('Nacimientos fuera del subconjunto · ' + (born - linked) + '. Comprueba su origen y conserva la clasificación original.');
+    out.textContent = lines.join('\n');
+  }
+  function reset() {
+    clear();
+    example.hidden = group.value !== 'gallina';
+    fields.forEach(el => {el.value=''; el.disabled=!group.value;});
+    out.textContent = group.value ? 'Completa el recuento de la tanda.' : 'Elige una especie para empezar.';
+  }
+  group.addEventListener('change',reset);
+  form.addEventListener('reset',e => {e.preventDefault();reset();});
+  form.addEventListener('input',e => {if (e.target !== group) {clear();out.textContent='Datos modificados. Vuelve a revisar la tanda.';}});
+  form.addEventListener('submit',e => {e.preventDefault();calculate();});
+  example.addEventListener('click',() => {
+    if (group.value !== 'gallina') return;
+    fields.forEach((el,i) => {el.value=['100','84','60','54',''][i];});
+    calculate();
+  });
+  reset();
+  form.hidden = false;
+}());
+</script>
 <p>Para la venta, consulta la <a href="/blog/negocio-venta-huevos-fertiles.html">guía de huevos para incubar</a>.</p>
 </section>
 <section id="incubacion-codorniz"><h3>Codorniz japonesa · Huevos para incubar</h3>

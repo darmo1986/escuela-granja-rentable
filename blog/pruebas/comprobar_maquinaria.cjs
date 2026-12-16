@@ -68,7 +68,25 @@ const jpeg = fs.readFileSync(path.join(root,'img/material-profesional/calefactor
 assert.equal(require('node:crypto').createHash('sha256').update(jpeg).digest('hex'),
   '047d2d7481d1a0e8007f4385fdc42f6b05ba635048f0721c8ee1498651caa4ca');
 const amounts=cards.filter(c=>c.includes('€'));
-assert.equal(amounts.length,2);
+assert.equal(amounts.length,4);
+for (const [model,code,price,shop,url,condition] of [
+  ['Exafan EX50-1','FAB05030062','769,51 € (EUR), IVA incluido','Berclima · España','https://www.berclima.net/ventilador-gran-caudal-exafan-ex50-1cv','6 aspas malla'],
+  ['ERMAF GP70','GP0702100','2.228,92 € (EUR)','Hodowca · Polonia','https://sklep.hodowca.agro.pl/en_GB/p/Ermaf-GP70-kW-gas-heater/585','1.812,13 € netos']
+]) {
+  const card=amounts.find(card=>card.includes('<h4>'+model));
+  const evidence=card?.match(/<p class="eq-evidence">(.+?)<\/p>/)?.[1];
+  for (const field of [code,price,'href="'+url+'">'+shop+'</a>',condition,'<time datetime="2026-12-16">16/12/2026</time>']) {
+    assert(evidence?.includes(field),model+' · '+field);
+  }
+}
+assert.match(html,/No se han incorporado fotografías de los doce modelos concretos/);
+const experience=html.match(/<aside class="eq-note" aria-labelledby="experiencia-gamebird">([\s\S]+?)<\/aside>/)?.[1];
+for (const field of ['Head Farm Steward','Chism Heritage Farm','No consta que se tratara de la PLUCKER-PG actual','ni que la prueba se hiciera con codornices']) {
+  assert(experience?.includes(field),field);
+}
+for (const article of ['04/18/featherman-initial-thoughts/','04/22/featherman-product-review/']) {
+  assert(experience?.includes('href="https://chismheritagefarm.com/2012/'+article+'"'),article);
+}
 for (const [model,price,url] of [['9900','1.876,78 €','-p-42547.html'],['148/1-2','549,00 €','-p-42386.html']]) {
   const offer=amounts.find(card=>card.includes(model));
   assert(offer && offer.includes(price) && offer.includes(url) && offer.includes('2026-12-16'),model);
@@ -86,7 +104,7 @@ for (const id of targets) {
   assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length, 1);
 }
 if (!process.env.PLAYWRIGHT_MODULE) {
-  console.log('HTML estático: seis anclas, noindex/canonical, modelos, fotos locales con créditos y dos precios fechados; sin JavaScript.');
+  console.log('HTML estático: seis anclas, noindex/canonical, modelos, fotos locales con créditos, cuatro precios fechados y testimonio histórico atribuido. Sin JavaScript.');
   process.exit(0);
 }
 const {chromium} = require(process.env.PLAYWRIGHT_MODULE);

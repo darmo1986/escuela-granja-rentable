@@ -18,6 +18,7 @@ RUTAS = ['/material-profesional/' + nombre + '.html' for nombre in (
 class Lectura(HTMLParser):
     def __init__(self, path):
         super().__init__()
+        self.pasos = []
         self.ids, self.destinos, self.enlaces, self.actual = [], [], [], []
         self.canonicals, self.robots, self.titulos = [], [], []
         self.tablas, self.leyendas, self.serie = 0, 0, False
@@ -38,6 +39,8 @@ class Lectura(HTMLParser):
             self.robots.append(d['content'])
         if tag == 'meta' and d.get('name') == 'description':
             assert 0 < len(d['content']) <= 150
+        if tag == 'a' and d.get('rel') in ('prev', 'next'):
+            self.pasos.append((d['rel'], d['href']))
         if tag == 'a' and self.serie and d.get('href') in RUTAS:
             self.enlaces.append(d['href'])
             if d.get('aria-current') == 'page':
@@ -58,16 +61,21 @@ class Lectura(HTMLParser):
 
 def comprobar(integrada):
     locs = {n.text for n in ET.parse(ROOT / "sitemap.xml").findall('.//{*}loc')}
+    fuentes = set()
     for ruta in RUTAS if integrada else RUTAS[1:6]:
         pagina = Lectura(ROOT / ruta[1:])
         assert pagina.canonicals == [SITE + ruta] and SITE + ruta not in locs, ruta
         assert len(pagina.titulos) == 1 and pagina.robots == ['noindex,follow'], ruta
         if ruta not in RUTAS[1:6]:
             continue
+        n = RUTAS.index(ruta)
+        assert pagina.pasos == [('prev', RUTAS[n-1]), ('next', RUTAS[n+1])], ruta
         assert pagina.enlaces == RUTAS and pagina.actual == [ruta], ruta
         assert len(pagina.ids) == len(set(pagina.ids)), ruta
         assert pagina.tablas == pagina.leyendas > 0, ruta
-        assert len(set(d for d in pagina.destinos if d.startswith('https://') and not d.startswith(SITE))) >= 3, ruta
+        citas = {d for d in pagina.destinos if d.startswith('https://') and not d.startswith(SITE)}
+        assert len(citas) >= 3, ruta
+        fuentes.update(citas)
         for href in pagina.destinos:
             assert href.startswith(('/', '#', 'https://')), (ruta, href)
             if href.startswith('#'):
@@ -80,6 +88,10 @@ def comprobar(integrada):
                 assert destino.is_file(), (ruta, href)
                 if url.fragment:
                     assert url.fragment in Lectura(destino).ids, (ruta, href)
+    inventario = (ROOT / '_documentacion/fuentes-equipos-20261216.md').read_text(encoding="utf-8")
+    for url in fuentes:
+        assert f']({url})' in inventario, ('Fuente sin documentar', url)
+    print(f'{len(fuentes)} destinos externos en el inventario de fuentes.')
     print('Cinco originales, tablas, orden y metadatos correctos.' +
           (' Diez guías y destinos internos comprobados.' if integrada else ''))
 

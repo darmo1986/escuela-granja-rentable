@@ -53,7 +53,7 @@ for p in html+anexos:
    f=root/unquote(x.path.lstrip('/'))
    if f.is_dir(): f=f/'index.html'
    if not f.exists():miss.add((str(p.relative_to(root)),x.path))
-   elif x.fragment and x.path.startswith('/enfermedades/') and f.suffix=='.html' and x.fragment not in Parser(f.read_text()).ids:broken.add((x.path,x.fragment))
+   elif x.fragment and (x.path=='/enfermedades.html' or x.path.startswith('/enfermedades/')) and f.suffix=='.html' and x.fragment not in Parser(f.read_text()).ids:broken.add((x.path,x.fragment))
    ct+=1
 if miss or broken: print('missing',sorted({url for path,url in miss}),'broken',broken)
 assert not miss and not broken
@@ -128,7 +128,15 @@ for p,ficha in fichas.items():
  assert indice.count(marca)==1,p
  assert (marca in grupo)==(ficha['categoria']=='codorniz'),p
  assert (marca in buscador)==(ficha['categoria']!='codorniz'),p
-assert 'senasa.gob.pe/' in indice
+# El directorio y los canales de influenza aviar no son intercambiables.
+for p in (portada,root/'enfermedades/categoria/viricas.html',root/'enfermedades/gripe-aviar.html',root/'enfermedades/newcastle.html'):
+ aviso=aviso_unico(p.read_text())
+ rutas=Parser(aviso).enlaces
+ for host in ('www.mapa.gob.es','www.ica.gov.co','www.argentina.gob.ar','www.sag.gob.cl','www.gob.pe'):
+  assert any(urlparse(url).hostname==host for url in rutas), (p,host)
+ assert 'https://www.gob.pe/institucion/senasa/campa%C3%B1as/18061-influenza-aviar' in rutas
+ assert aviso.index('influenza aviar') < aviso.index('class="enf-canales"')
+ assert not re.search(r'(?:mailto:|tel:)', aviso, re.I)
 assert indice.index('id="enf-consejo"') < indice.index('id="enf-resultados"') < indice.index('id="enf-nota"')
 assert len(re.findall('data-sintoma="',indice))==len(datos['sintomas'])==14
 for signo in datos['sintomas']:
@@ -161,6 +169,20 @@ assert not re.search(r'<(?:form|input|textarea|script)\b', parte, re.I)
 for ancla in ('aviso-urgente','engorde','ponedoras','codornices','enf-que'):
  assert f'#{ancla}' in Parser(parte).enlaces and indice.count(f'id="{ancla}"')==1, ancla
 print("Parte de observación por recinto, retorno y vías de aviso correctos")
+
+# El parte imprimible es accesible sin JS y sin recopilar información.
+assert indice.count('id="hoja-recinto"')==1 and '#hoja-recinto' in Parser(parte).enlaces
+assert indice.index('id="aviso-urgente"') < indice.index('href="#hoja-recinto"')
+hoja=indice.split('id="hoja-recinto"',1)[1].split('</section>',1)[0]
+assert '<dl class="enf-hoja">' in hoja and hoja.count('<dt>')==hoja.count('<dd>')==7
+assert not re.search(r'<(?:form|input|textarea|script|button)\b|\bhidden\b|contenteditable',hoja,re.I)
+for nombre in ('Pollos de engorde','Gallinas ponedoras','Codorniz japonesa','sin medir','Seguimiento acordado'):
+ assert nombre in hoja, nombre
+assert '#aviso-urgente' in Parser(hoja).enlaces
+for archivo in [*fichas,*anexos]:
+ assert '../enfermedades.html#hoja-recinto' in Parser(archivo.read_text()).enlaces,archivo
+assert any('#enf-categorias' in Parser(x).enlaces for x in re.findall(r'<noscript>(.*?)</noscript>',indice,re.S))
+print('Parte estático, acceso por categoría sin JS y 37 enlaces a la hoja de registro comprobados')
 
 bienestar=json.loads((root/'_fuentes/enfermedades/bienestar.json').read_text())
 assert len(bienestar)==8 and len({f['slug'] for f in bienestar})==8

@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0F3D1C">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/estilo.css?v=20261215-desplegables">
-<link rel="stylesheet" href="/material-profesional/lectura.css?v=20261216">
+<link rel="stylesheet" href="/material-profesional/lectura.css?v=20261216-revision">
 </head>
 <body>
 <a class="skip" href="#lectura">Saltar a la lectura</a>
@@ -18,7 +18,7 @@
 <a class="brand" href="/"><span class="brand-mark"><img src="/img/logo-claro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
 <nav aria-label="Lecturas"><a href="/guias.html">Guías</a><a href="/blog/">Artículos</a><a href="#serie">Las 10 guías</a></nav>
 </div></header>
-<main class="serie" id="lectura">
+<main class="serie" id="lectura" tabindex="-1">
 <article>
 <div class="inicio">
 <p class="paso">Material profesional · 03 de 10</p>
@@ -58,13 +58,13 @@
 </tbody>
 </table>
 <p><strong>La oferta necesita una revisión del trazado.</strong> El cálculo por grupos da 502 puntos. Si se pueden redistribuir 17 del sector B y sigue garantizado el acceso en todo el corral, aún falta uno en A. Si el recorrido de B es fijo, pide el coste de añadir los 18 que faltan en A. Antes de decidir, sitúa las barreras, comederos y extremos de las líneas en el plano. Un punto instalado al otro lado de una división no cuenta para esas gallinas.</p>
-<p>En pollos de engorde cambia la comprobación. El <a href="https://www.boe.es/eli/es/rd/2010/05/20/692/con">Real Decreto 692/2010, artículo 2 y anexo I, punto 1</a>, exige dentro de su ámbito minimizar derrames y mantener una altura que permita beber en todas las fases de crecimiento. Ese apartado no fija una relación de diez pollos por tetina. Comprueba las exclusiones por capacidad y sistema. Fuente del BOE revisada el 16 de diciembre de 2026.</p>
+<p>En pollos de engorde cambia la comprobación. El <a href="https://www.boe.es/eli/es/rd/2010/05/20/692/con">Real Decreto 692/2010, artículo 2 y anexo I, punto 1</a>, exige dentro de su ámbito minimizar derrames y mantener una altura que permita beber en todas las fases de crecimiento. Ese apartado no fija una relación de diez pollos por tetina. El artículo 2.2 excluye, entre otros supuestos, las explotaciones con capacidad autorizada inferior a 500 pollos y la producción ecológica de pollos. Comprueba la capacidad autorizada de la explotación, aunque el lote actual sea menor. Fuente del BOE revisada el 16 de diciembre de 2026.</p>
 
 
 
 <h2 id="paso-3">Separa el cabezal del regulador de cada línea</h2>
 <p>El cabezal recibe el agua de la red. En la <a href="https://www.lubing.de/wp-content/uploads/2026/10/0810-1_Main-Water-Supply_RGB.pdf#page=2">ficha 0810-1 de LUBING, página 2</a>, el conjunto integra contador, reductora de presión y filtro. La tabla indica un intervalo admisible de 0,3 a 4 bar para el cabezal. Sin dosificador, declara caudales máximos de 2.500 l/h para la versión de ¾ de pulgada y de 4.000 l/h para la de una pulgada. La configuración de los componentes modifica el caudal disponible.</p>
-<p>Más adelante, el <a href="https://www.lubing.de/wp-content/uploads/2026/05/0816-1-Floor-watering-Broiler.pdf#page=2">esquema 0816-1 para pollos de engorde, página 2</a>, identifica el regulador de la línea y el indicador de columna de agua. Una lectura en bar en el cabezal y otra en centímetros de columna en el lateral describen puntos distintos del circuito. No ajustes la tetina con el valor de entrada del cabezal. Ambas fichas del fabricante se consultaron el 16 de diciembre de 2026. Si necesitas localizar otra edición, en las <a href="https://www.lubing.de/en/downloads/">descargas oficiales de LUBING</a> busca las referencias 0810-1, 0812-1 y 0816-1.</p>
+<p>Más adelante, el <a href="https://www.lubing.de/wp-content/uploads/2026/05/0816-1-Floor-watering-Broiler.pdf#page=2">esquema 0816-1 para pollos de engorde, página 2</a>, identifica el regulador de la línea y el indicador de columna de agua. Una lectura en bar en el cabezal y otra en centímetros de columna en el lateral describen puntos distintos del circuito. No ajustes la tetina con el valor de entrada del cabezal. Ambas fichas del fabricante se consultaron el 16 de diciembre de 2026. Si un enlace no abre o necesitas localizar otra edición, en las <a href="https://www.lubing.de/en/downloads/">descargas oficiales de LUBING</a> busca las referencias 0810-1, 0812-1 y 0816-1.</p>
 <p><strong>Prueba de capacidad con una demanda simulada.</strong> Supón que el técnico ha calculado 2.800 l/h simultáneos. El cabezal de ¾ de pulgada quedaría 300 l/h por debajo incluso en su máximo de catálogo. El de una pulgada merece estudiarse, pero para aceptarlo hace falta comprobar el caudal y la presión al final de las líneas con los consumos simultáneos previstos. Pide la curva del conjunto ofertado, incluidos filtro y accesorios.</p>
 
 
@@ -82,7 +82,11 @@
 
 </div>
 </article>
-<nav class="orden" id="serie" aria-labelledby="lecturas"><h2 id="lecturas">Equipos y saltos de escala</h2>
+<nav class="pasar" aria-label="Continuar por la serie">
+<a rel="prev" href="/material-profesional/clima-de-nave.html"><small>Anterior · 02</small> Clima y alarmas</a>
+<a rel="next" href="/material-profesional/recogida-clasificacion-huevos.html"><small>Siguiente · 04</small> Recogida y clasificación de huevos</a>
+</nav>
+<nav class="orden" id="serie" tabindex="-1" aria-labelledby="lecturas"><h2 id="lecturas">Equipos y saltos de escala</h2>
 <ol>
 <li><a href="/material-profesional/alimentacion-automatica.html">Silo y alimentación automática</a></li>
 <li><a href="/material-profesional/clima-de-nave.html">Clima y alarmas</a></li>

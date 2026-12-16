@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#0F3D1C">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/estilo.css?v=20261215-desplegables">
-<link rel="stylesheet" href="/material-profesional/lectura.css?v=20261216">
+<link rel="stylesheet" href="/material-profesional/lectura.css?v=20261216-revision">
 </head>
 <body>
 <a class="skip" href="#lectura">Saltar a la lectura</a>
@@ -18,7 +18,7 @@
 <a class="brand" href="/"><span class="brand-mark"><img src="/img/logo-claro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
 <nav aria-label="Lecturas"><a href="/guias.html">Guías</a><a href="/blog/">Artículos</a><a href="#serie">Las 10 guías</a></nav>
 </div></header>
-<main class="serie" id="lectura">
+<main class="serie" id="lectura" tabindex="-1">
 <article>
 <div class="inicio">
 <p class="paso">Material profesional · 04 de 10</p>
@@ -35,7 +35,8 @@
 <ul>
 <li><strong>Clasificación comercial.</strong> Dentro del régimen general, la clasificación, el embalaje, el reembalaje y el etiquetado de los estuches corresponden a centros de embalaje autorizados. Según proceda, el equipo debe permitir observar cada huevo, medir la cámara de aire, clasificar por peso, pesar con balanzas homologadas y marcar. La autoridad competente autoriza el centro y le asigna un código. Fuente consultada el 16 de diciembre de 2026, <a href="https://boe.es/buscar/doc.php?id=DOUE-L-2023-81564">Reglamento de Ejecución (UE) 2023/2466, artículo 3</a>.</li>
 <li><strong>Marcado en España.</strong> La regla general sitúa el marcado en la explotación de origen. Para aplicar la excepción del primer centro de embalaje, el centro debe solicitarla y obtener la autorización correspondiente, sujeta a condiciones y controles. Comprueba con la autoridad autonómica el caso de tu explotación y el acuerdo con el centro. Fuente consultada el 16 de diciembre de 2026, <a href="https://www.boe.es/eli/es/rd/2024/10/08/1027/con">Real Decreto 1027/2024, artículos 2, 3 y 11</a>.</li>
-<li><strong>Venta directa.</strong> El artículo 1, apartados 2 y 3, del mismo <a href="https://www.boe.es/eli/es/rd/2024/10/08/1027/con">real decreto español</a> contempla determinados supuestos de venta al consumidor en la explotación, a domicilio en la región de producción o en mercado público local. En esos supuestos no se puede utilizar la clasificación por calidad y peso. El mercado público local tiene reglas propias de marcado. Verifica tu canal antes de ofertar calibres.</li>
+<li><strong>Venta directa.</strong> El artículo 1, apartados 2 y 3, del mismo <a href="https://www.boe.es/eli/es/rd/2024/10/08/1027/con">real decreto español</a> contempla determinados supuestos de venta al consumidor en la explotación, a domicilio en la región de producción o en mercado público local. En esos supuestos no se puede utilizar la clasificación por calidad y peso. Para la venta a domicilio importa dónde se hizo la compra. Si solo repartes un pedido que ya se había comprado, el artículo 2.c lo deja fuera de esa definición.</li>
+<li><strong>Mercado público local.</strong> Según el <a href="https://www.boe.es/eli/es/rd/2024/10/08/1027/con">artículo 5.2 del Real Decreto 1027/2024</a>, cuando el productor vende allí al consumidor final dentro de la región de producción, la excepción de marcado exige dos condiciones. La explotación debe tener como máximo 50 ponedoras. Además, deben figurar de forma visible y legible en el punto de venta el nombre y apellidos del productor o la razón social y, en ambos casos, la dirección de la explotación. Esta excepción solo afecta al marcado. Comprueba los demás requisitos de venta con la autoridad competente.</li>
 </ul>
 <p>En otros países hay que identificar quién puede clasificar, marcar y embalar, y para qué canal. La <a href="/normativa-avicola/index.html">guía por país y escala</a> indica hasta dónde se ha documentado cada trámite.</p>
 
@@ -66,7 +67,7 @@
 <h2 id="paso-4">Comprueba calidad y peso por separado</h2>
 <p>Un huevo pesado puede quedar fuera de la categoría A. Entre otros requisitos, esa categoría exige que cáscara y cutícula estén limpias, intactas y tengan forma normal. El paso por una cinta motorizada no acredita ese estado. En la Unión Europea, cuando se separan por tamaño los huevos de categoría A, los cortes son los siguientes.</p>
 <table>
-<caption>Clasificación por peso. <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81561">Reglamento Delegado (UE) 2023/2465, artículos 1, 3 y 5</a>, con la <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81397&amp;lang=es">corrección de la denominación XL</a>. Consulta del 16 de diciembre de 2026.</caption>
+<caption>Clasificación por peso. <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81561">Reglamento Delegado (UE) 2023/2465, artículos 1, 2, 3 y 5</a>, con la <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-81397&amp;lang=es">corrección de la denominación XL</a>. Consulta del 16 de diciembre de 2026.</caption>
 <thead><tr><th scope="col">Calibre</th><th scope="col">Peso individual</th><th scope="col">Ejemplo en el límite</th></tr></thead>
 <tbody>
 <tr><th scope="row">S</th><td data-campo="Peso individual">Menos de 53 g</td><td data-campo="Ejemplo en el límite">52,9 g entra en S</td></tr>
@@ -86,12 +87,17 @@
 <li>En tres horas de turno, la salida terminada fue de <strong>3.273 huevos/h</strong>, redondeada al entero más próximo.</li>
 <li>Los 260 huevos restantes incluyen producto en tránsito y producto pendiente de revisión. Para calcular roturas hacen falta el recuento específico de rotos y el total inspeccionado en el mismo punto.</li>
 </ul>
-<p>Conserva el registro de la prueba con el código de lote, la procedencia, la ventana de puesta, los formatos, las paradas por motivo y los conteos de entrada y salida. Para un centro de embalaje, el <a href="https://boe.es/buscar/doc.php?id=DOUE-L-2023-81564">artículo 7 del Reglamento de Ejecución (UE) 2023/2466</a>, consultado el 16 de diciembre de 2026, detalla además los registros exigidos por sistema de cría y día. Para comparar ofertas, guarda la hoja del ensayo junto al presupuesto. El ensayo por sí solo no cubre el registro obligatorio.</p>
+<p>Conserva el registro de la prueba con el código de lote, la procedencia, la ventana de puesta, los formatos, las paradas por motivo y los conteos de entrada y salida. Para un centro de embalaje, el <a href="https://boe.es/buscar/doc.php?id=DOUE-L-2023-81564">artículo 7 del Reglamento de Ejecución (UE) 2023/2466</a>, consultado el 16 de diciembre de 2026, detalla además los registros exigidos por sistema de cría y día. El centro tiene que actualizar semanalmente el registro de existencias.</p>
+<p>Guarda la hoja de la prueba con la oferta y separa los registros obligatorios. El artículo 8, corregido por el <a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2024-80662">Reglamento de Ejecución (UE) 2024/1270, artículo 1, punto 6</a>, exige conservar los registros del artículo 7 al menos doce meses desde su creación. Ese plazo se refiere a los registros legales del centro. La hoja del ensayo no los sustituye.</p>
 <p>Para ajustar tu compromiso con el comprador a la producción que realmente puedes entregar, consulta la guía de <a href="/blog/negocio-venta-huevos-consumo.html">pedidos y margen del huevo de consumo</a>.</p>
 
 </div>
 </article>
-<nav class="orden" id="serie" aria-labelledby="lecturas"><h2 id="lecturas">Equipos y saltos de escala</h2>
+<nav class="pasar" aria-label="Continuar por la serie">
+<a rel="prev" href="/material-profesional/lineas-de-bebederos.html"><small>Anterior · 03</small> Líneas de bebederos</a>
+<a rel="next" href="/material-profesional/incubacion-por-tandas.html"><small>Siguiente · 05</small> Incubación por tandas</a>
+</nav>
+<nav class="orden" id="serie" tabindex="-1" aria-labelledby="lecturas"><h2 id="lecturas">Equipos y saltos de escala</h2>
 <ol>
 <li><a href="/material-profesional/alimentacion-automatica.html">Silo y alimentación automática</a></li>
 <li><a href="/material-profesional/clima-de-nave.html">Clima y alarmas</a></li>

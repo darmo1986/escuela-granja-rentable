@@ -11,20 +11,34 @@ Las fichas y documentos están enlazados en la guía. Las cifras se refieren a v
 - El [catálogo de Colony 2+](https://www.bigdutchmanusa.com/wp-content/uploads/2025/10/Colony-2_Eng.pdf#page=6) indica 500 mm para Standard y 245 mm para la variante de pared. La [unidad de arrastre EggTrax](https://cdn.bigdutchman.com/fileadmin/content/egg/products/es/Manejo-de-gallinas-ponedoras-Sistemas-de-recoleccion-de-huevos-Big-Dutchman-es.pdf#page=2) se comprueba por separado del cierre basculante. Para huevo fértil se usa [Relax 2, pág. 13](https://cdn.bigdutchman.com/fileadmin/content/poultry/products/en/Poultry-growing-Broiler-breeder-management-Big-Dutchman-en.pdf#page=13). En el ejemplo, 9/180 menos 4/200 son tres puntos porcentuales entre muestras diferentes. Queda por investigar el origen de la diferencia.
 - La [D8 de Marel, págs. 5 y 8](https://marel.com/media/4qdfhhe3/p3_frommanualtoautomatedprocessing_es.pdf#page=8) es una máquina de línea para pollo. El [Gamebird PLUCKER-PG de Featherman](https://www.feathermanequipment.com/shop/pluckers/featherman-gamebird-plucker/) identifica expresamente la codorniz. Las Cylindra 9900 y 9920 de River Systems la excluyen. Piumina 148/1-2 y Plucker.eu DIT 80 se tratan como formatos distintos. En el ejemplo por lotes, 100 canales sin repaso en 90 minutos dan 66,7 por hora.
 
+## Segunda comprobación sobre la cabeza 1e8c4c97
+
+Se revisaron las 33 direcciones externas originales, contando los destinos de página de los PDF por separado. Se pudo recuperar contenido en 31, incluida la foto de USDA a través de su álbum. Recuperar una página no garantiza la vigencia de todos sus datos. Los dos PDF que no se pudieron abrir directamente en el lector se conservan como referencias originales y quedan señalados para comprobación manual.
+
+- **EM50.** La [copia del manual de Munters, tabla 16, página 32](https://manuals.plus/m/fb4358118a4f1abccef99762702383ae6369444c606a5cdee3d31d6d0b1c334d.pdf#page=32) confirma los tres caudales y presiones en la columna de 1,5 hp. No sustituir la presión intermedia por la de folletos de terceros. La [ficha de la serie](https://www.climatecontrolairtreatment.com/emea/en/products/air-outlet/exhaust-fans/munters-euroemme-em/) identifica el producto.
+- **Siroc Pure 80.** El [folleto de Roxell alojado por FarmMark](https://www.farmmark.com.au/wp-content/uploads/2021/10/heating-range-roxell-infographic-web-EN.pdf#page=2) distingue potencia nominal y térmica. El [apartado de especificaciones del distribuidor británico](https://www.nationalheatershops.co.uk/p/roxell-siroc-pure-80-gas-farm-heater) coincide en 80 kW, 73,2 kW, 7.500 m³/h y 870 W. El precio visible en la misma página corresponde a otro producto, Thermobile ITLS 80. Se descarta.
+- **Gamebird.** Los requisitos eléctricos que figuran juntos en la ficha comercial de Featherman no son coherentes. Se omiten y se pide comprobar la placa con el fabricante.
+
 ## Observaciones de tienda
 
-Se consultaron las fichas visibles de AgriEuro España el 16/12/2026, contrastando código y moneda en la página del artículo. El precio visible de Cylindra difería de una copia antigua de búsqueda. Se usó el valor de la tienda.
+El 16/12/2026 se abrieron las cuatro fichas de venta en el navegador y se contrastaron código, importe y moneda. Se anotó la opción visible sin realizar compras. La consulta identifica mercado y vendedor, pero no acredita disponibilidad, tarifa futura ni coste instalado.
 
-| Referencia | Precio observado en EUR con IVA | Ficha del vendedor |
+| Variante consultada | Precio visible en EUR | Tienda y comprobación |
 |---|---:|---|
-| River Systems Cylindra 9900 | 1.876,78 € | [AgriEuro 42547](https://www.agrieuro.es/river-systems-cylindra-desplumadora-circular-p-42547.html) |
-| River Systems Piumina Standard 24, 148/1-2 | 549,00 € | [AgriEuro 42386](https://www.agrieuro.es/river-systems-piumina-standard-24-desplumadora-de-rodillos-p-42386.html) |
+| Exafan EX50-1 de 1 CV, FAB05030062 | 769,51 € con IVA | [Berclima](https://www.berclima.net/ventilador-gran-caudal-exafan-ex50-1cv), [España](https://www.berclima.net/berclima). Opción seleccionada «Galvanizado / Inox 6 aspas malla», una unidad. La base mostrada fue 635,96 €. No se traslada a otras aspas o persianas. |
+| ERMAF GP70 ACU, GP0702100 | 2.228,92 € | [Hodowca, artículo 585](https://sklep.hodowca.agro.pl/en_GB/p/Ermaf-GP70-kW-gas-heater/585), [Polonia](https://sklep.hodowca.agro.pl/pl/i/Contact-and-company-details/9). La versión inglesa en EUR separa precio y neto de 1.812,13 €. La descripción cita consumos para dos gases. Solo la referencia de GLP coincide con Resideo. No se atribuye tipo impositivo al país de destino. |
+| River Systems Cylindra 9900 | 1.876,78 € con IVA | [AgriEuro España, 42547](https://www.agrieuro.es/river-systems-cylindra-desplumadora-circular-p-42547.html). Se reabrió el producto y se comprobó el valor de tienda frente a una copia anterior de búsqueda. |
+| River Systems Piumina Standard 24, 148/1-2 | 549,00 € con IVA | [AgriEuro España, 42386](https://www.agrieuro.es/river-systems-piumina-standard-24-desplumadora-de-rodillos-p-42386.html). Se comprobó la referencia completa del modelo. |
 
-Las [condiciones de AgriEuro](https://www.agrieuro.es/guia-de-compra.html) detallan la entrega en España peninsular. No se cuenta instalación o puesta en marcha, ni se afirma el precio para Canarias, Baleares u otros mercados. Revalidar ambos importes antes de publicar. Se excluyeron puntuaciones comerciales de servicio y repuestos y cualquier opinión sin autor, modelo y fecha verificables.
+Las [condiciones de AgriEuro](https://www.agrieuro.es/guia-de-compra.html) detallan la entrega en España peninsular. No se afirma el mismo precio para Canarias, Baleares u otros mercados. Revalidar los cuatro importes antes de publicar. Los impuestos del destino y los portes de la [DIT 80](https://www.plucker.eu/product/poultry-plucking-machine-dit80/) no se pudieron determinar. Se excluye su importe. La [ficha griega del EM50](https://www.poultryplus.gr/en/ventilation/em50-hp-15-f-3-ph-400-v50-339) devolvió 403 en el navegador y se descartó. Tampoco se incorporan valoraciones de servicio ni puntuaciones sin autor, modelo y fecha verificables.
+
+## Testimonio histórico
+
+Se consultaron el 16/12/2026 tres entradas de Chism Heritage Farm firmadas con el seudónimo Head Farm Steward. La [primera, del 18/04/2012](https://chismheritagefarm.com/2012/04/18/featherman-initial-thoughts/), identifica la Gamebird y menciona la limpieza. La [segunda, del 22/04/2012](https://chismheritagefarm.com/2012/04/22/featherman-product-review/), compara el resultado según el tamaño de lote. Estas dos entradas identifican expresamente la Gamebird. Se resumen como un solo testimonio de época, sin atribuirlo a la referencia actual o a una prueba en codorniz. Se excluye el [seguimiento del 29/06/2012](https://chismheritagefarm.com/2012/06/29/featherman-product-review-update/) porque habla de la desplumadora sin precisar el modelo. No se copian imágenes ni se asignan estrellas.
 
 ## Fotografías de contexto
 
-Se contrastaron las páginas de procedencia y sus licencias. Ninguna foto se presenta como imagen comercial del modelo reseñado. Se conservan los ficheros del PR sin cambios.
+Las cuatro fotos de la rama conservan sus créditos y ficheros originales. No se localizó permiso de reproducción ni licencia aplicable a fotos que identificasen de forma comprobable estos doce modelos. Se deja constancia en la guía. Se excluyen imágenes de catálogo, tiendas y reseñas sin permiso documentado. No se generaron sustitutos.
 
 - [Poultry House Fans](https://commons.wikimedia.org/wiki/File:Poultry_House_Fans.jpg), Janet Guynn / Alabama Extension, CC0 1.0, 900 × 646 WebP redimensionada.
 - [20110421-RD-LSC-0515, Molnar Farm](https://www.flickr.com/photos/usdagov/5647673996/in/album-72157626560716666), Lance Cheung / USDA, [CC BY-ND 2.0](https://creativecommons.org/licenses/by-nd/2.0/). JPEG 1024 × 678 de la rama. Se conserva entero, sin recortes, filtros ni recodificación. La prueba protege los bytes del archivo de partida.
@@ -33,6 +47,6 @@ Se contrastaron las páginas de procedencia y sus licencias. Ninguna foto se pre
 
 ## Pruebas
 
-`node blog/pruebas/comprobar_maquinaria.cjs` comprueba el HTML, seis destinos, doce modelos y referencias, tres cálculos, créditos de las cuatro fotos, integridad del JPEG sin derivados, precios por código, canonical y directiva robots.
+`node blog/pruebas/comprobar_maquinaria.cjs` comprueba el HTML, seis destinos, doce modelos y referencias, tres cálculos, créditos de las cuatro fotos, integridad del JPEG sin derivados, cuatro precios por código, enlaces del testimonio, advertencia sobre derechos, canonical y directiva robots.
 
 Con `PLAYWRIGHT_MODULE=/ruta/a/playwright` y `CHROMIUM=/ruta/a/chromium`, además de `pdfinfo` y `pdftotext`, el mismo comando prueba 320, 390, 768 y 1366 px, imágenes, teclado sin JavaScript y la impresión de una sola hoja A4. Para guardar la impresión de prueba, indicar `MACHINERY_PDF_PATH`. La prueba estática se ejecuta por separado del recorrido en navegador. Verificar de nuevo tras integrar la plantilla y antes de abrir la indexación.
