@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Normativa avícola por país y escala | Granja Rentable</title>
-<meta name="description" content="Trámites oficiales verificados para gallinas y huevos en 10 países, con umbrales solo cuando la norma los da. Revisado el 15 de diciembre de 2026.">
+<meta name="description" content="Trámites oficiales verificados para gallinas y huevos en 10 países, con umbrales solo cuando la norma los da. Fechas de revisión en cada ficha.">
 <link rel="canonical" href="https://granjarentable.com/normativa-avicola/index.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="article">
@@ -14,31 +14,38 @@
 <meta property="og:image" content="https://granjarentable.com/img/og-default.jpg">
 <meta property="og:locale" content="es_419">
 <link rel="icon" href="/favicon.ico">
-<link rel="stylesheet" href="/css/estilo.css?v=20261214-menu">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/estilo.css?v=20261215-desplegables">
+<script src="../js/boot.js?v=20261214-nav"></script>
 <style>
 /* Misma tipografía y paleta que la portada. */
 :root{color-scheme:light}
-body{overflow-wrap:anywhere}
-a{text-underline-offset:.2em}
-a:hover{text-decoration-thickness:2px}
-:where(article,section,nav,main)[id]{scroll-margin-top:1rem}
+#contenido,.cabecera-norma{overflow-wrap:anywhere}
+#contenido a{text-underline-offset:.2em}
+#contenido a:hover{text-decoration-thickness:2px}
+/* La barra global tiene dos filas en pantalla ancha. Los destinos quedan debajo. */
+#contenido,#contenido [id]{scroll-margin-top:10rem}
+@media (max-width:1039px){
+  #contenido,#contenido [id]{scroll-margin-top:5rem}
+  html:not(.js) .top{position:static}
+}
+@media (max-width:719px){
+  .top .pais-bar select{padding:6px 2px 6px 6px}
+  .top .brand-mark{margin-right:3px}
+}
+html:not(.js) .top .nav-more,html:not(.js) .top .nav-toggle,html:not(.js) .top .pais-bar{display:none}
+html:not(.js) .skip{position:static;display:inline-flex;align-items:center;min-height:44px}
 .marco{width:min(1120px,calc(100% - 32px));margin-left:auto;margin-right:auto}
 .cabecera-norma{background:linear-gradient(112deg,var(--gd),#103e27 68%,var(--g));color:white;border-bottom:3px solid var(--gold);position:relative;isolation:isolate}
 .surcos{position:absolute;right:0;bottom:0;width:min(36rem,60%);opacity:.22;z-index:-1;pointer-events:none}
-.cabecera-norma .marco{display:grid;grid-template-columns:auto 1fr;gap:.9rem 1.65rem;align-items:center;padding:clamp(1.25rem,3vw,2.4rem) 0}
-.sello{display:block;grid-row:1/3;border-radius:20%;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold);margin:5px}
-.sello img{display:block;width:clamp(5rem,10vw,8rem);height:auto;border-radius:inherit;background:#fff}
-.cabecera-norma a{color:white;font-weight:650;text-decoration:none}
-.cabecera-norma a:focus-visible{outline-color:white;box-shadow:none}
-.cabecera-norma nav{display:flex;flex-wrap:wrap;gap:.35rem .65rem;font-size:.95rem;align-items:center}
-.cabecera-norma nav a{margin-right:.7rem;min-height:44px;display:inline-flex;align-items:center}
-.cabecera-norma nav a:hover{text-decoration:underline}
-.cabecera-norma nav a:last-child{margin-left:auto;background:#f8e9b5;color:var(--gd);padding:.5rem .85rem;border-radius:.65rem}
+.cabecera-norma .marco{padding:clamp(1.25rem,3vw,2.4rem) 0}
+.cabecera-norma .regreso{display:inline-flex;align-items:center;min-height:44px;color:white;font-size:.95rem;font-weight:650;text-underline-offset:.2em;margin-bottom:.3rem}
+.cabecera-norma .regreso:focus-visible{outline-color:white;box-shadow:none}
 .cabecera-norma p{color:#f4d988;font-size:.83rem;font-weight:750;letter-spacing:.065em;text-transform:uppercase;margin:0 0 .45rem}
 .cabecera-norma h1{color:white;font:700 clamp(1.95rem,3.8vw,3rem)/1.12 var(--font-serif);margin:0;max-width:36ch;letter-spacing:-.02em}
 #contenido{display:grid;grid-template-columns:minmax(0,1fr);gap:1.35rem;align-items:start}
 #paises,.bloque,.panel,article{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);margin:0;padding:clamp(1rem,3vw,1.9rem)}
-#paises{padding:1.15rem;scroll-margin-top:1rem}
+#paises{padding:1.15rem}
 #paises h2{display:flex;align-items:center;gap:.55rem;font-size:1.32rem;margin:0 0 1rem}
 #paises h2 svg{margin-right:.3rem;color:var(--g);flex:none}
 #paises form{margin:0 0 .8rem}
@@ -60,7 +67,7 @@ a:hover{text-decoration-thickness:2px}
 .fichas h2{font-family:var(--font-serif);font-size:clamp(1.55rem,3.5vw,2rem);line-height:1.2;letter-spacing:-.015em;border-left:5px solid var(--gold);padding-left:.7rem;margin:0 0 1rem}
 .fichas p{line-height:1.7;margin-bottom:1.05rem}
 .fichas p:last-child{margin-bottom:0}
-.fichas .note,.mut{font-size:.96rem;color:var(--muted);padding:1rem 1.15rem;border-radius:.8rem}
+.fichas .note,.fichas .mut{font-size:.96rem;color:var(--muted);padding:1rem 1.15rem;border-radius:.8rem}
 .fichas .note{background:var(--gl);color:var(--gd)}
 .fichas .mut{background:var(--cream)}
 .fichas strong{color:var(--gd);font-weight:700}
@@ -73,8 +80,6 @@ article a[href^="https"]{font-weight:600}
 .volver{font-size:.91rem;gap:.45rem;text-decoration:none}
 .volver:hover{text-decoration:underline}
 .volver span{margin-right:.35rem;background:var(--gl);border-radius:50%;width:1.8rem;line-height:1.8rem;text-align:center}
-.pie-norma{border-top:1px solid var(--line);padding:1.1rem 0}
-.pie-norma .mut{margin:0;padding:0}
 table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.5;margin:1.2rem 0}
 th,td{text-align:left;padding:.8rem;vertical-align:top;border:1px solid #c6d6cc}
 th{background:var(--g);color:white}
@@ -86,15 +91,9 @@ tbody tr:nth-child(even){background:var(--gl)}
   .fichas article>p:not(.mut),#especies>p{padding-inline-start:.85rem}
 }
 @media screen and (min-width:60rem) and (min-height:55rem){
-  #paises{position:sticky;top:1rem}
+  #paises{position:sticky;top:10rem;max-height:calc(100vh - 11rem);overflow:auto}
 }
 @media screen and (max-width:46rem){
-  .cabecera-norma .marco{gap:1rem}
-  .cabecera-norma .sello{grid-row:1}
-  .cabecera-norma .sello img{width:4rem}
-  .cabecera-norma nav{justify-content:flex-end;column-gap:.45rem}
-  .cabecera-norma nav a:last-child{margin-left:0}
-  .cabecera-norma .titular{grid-column:1/-1}
   .cabecera-norma p{font-size:.73rem}
   .surcos{width:90%}
   #contenido{padding-top:1rem}
@@ -108,8 +107,6 @@ tbody tr:nth-child(even){background:var(--gl)}
   td::before{display:block;content:attr(data-campo);font-size:.84rem;font-weight:700;color:var(--g);margin-bottom:.18rem}
 }
 @media screen and (max-width:27rem){
-  .cabecera-norma nav{font-size:.9rem}
-  .cabecera-norma nav a:last-child{display:none}
   #lista-paises{grid-template-columns:repeat(2,minmax(0,1fr))}
   #lista-paises a{padding:.55rem;font-size:.86rem}
 }
@@ -118,35 +115,131 @@ tbody tr:nth-child(even){background:var(--gl)}
   .cabecera-norma,.fichas article,.panel,.bloque,.fichas :target{background:white;border:0;box-shadow:none;padding:.25rem 0}
   .cabecera-norma h1,.cabecera-norma p,th{color:black;background:white}
   .cabecera-norma .marco{padding:0 0 1rem}
-  .cabecera-norma .sello{grid-row:1;box-shadow:none}
-  .cabecera-norma .sello img{width:4.5rem}
-  .surcos,.cabecera-norma nav,#paises,.volver{display:none}
+  .surcos,.cabecera-norma .regreso,#paises,.volver,.skip{display:none!important}
   .fichas h2{break-after:avoid}
   tr,li{break-inside:avoid}
 }
 </style>
 </head>
-<body>
-<a href="#paises" class="skip">Saltar al menú de países</a>
-<header class="cabecera-norma">
+<body data-root="../">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header class="top">
+<div class="bar wrap">
+<a class="brand" href="../index.html"><span class="brand-mark"><img class="logo-for-dark" src="../img/logo-claro.svg" alt="" width="44" height="44"><img class="logo-for-light" src="../img/logo-oscuro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
+<div class="top-actions">
+<a class="btn head-link" href="../afiliados.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 14.2a3.4 3.4 0 1 0 0-6.8 3.4 3.4 0 0 0 0 6.8zm10.2.4a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zM4.8 25.2c.4-3.6 3.2-5.6 6.2-5.6s5.8 2 6.2 5.6H4.8zm10.2-.2c-.2-2.2.4-4.2 1.8-5.4 1.2-.4 2.6-.6 4-.2 2.4.6 3.8 2.4 4.2 5.6h-10z"/></svg></span><span>Afiliados</span></a>
+<a class="btn head-link" href="../registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span>Regístrate</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+</div>
+<label class="pais-bar"><span class="sr">País</span>
+<select class="js-pais" aria-label="Tu país">
+<optgroup label="Donde más nos ven">
+<option value="MX">México</option>
+<option value="US">Estados Unidos</option>
+<option value="CO">Colombia</option>
+<option value="PE">Perú</option>
+<option value="ES" selected>España</option>
+<option value="AR">Argentina</option>
+<option value="VE">Venezuela</option>
+<option value="EC">Ecuador</option>
+<option value="DO">República Dominicana</option>
+<option value="CL">Chile</option>
+</optgroup>
+<optgroup label="También">
+<option value="PY">Paraguay</option>
+<option value="UY">Uruguay</option>
+<option value="BO">Bolivia</option>
+<option value="GT">Guatemala</option>
+<option value="HN">Honduras</option>
+<option value="SV">El Salvador</option>
+<option value="NI">Nicaragua</option>
+<option value="CR">Costa Rica</option>
+<option value="PA">Panamá</option>
+</optgroup>
+</select></label>
+<nav id="site-nav" class="nav" aria-label="Principal">
+<!-- menu:inicio -->
+<a data-nav="inicio" href="/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 14.5 16 6l10 8.5V26h-6.2v-7.2h-7.6V26H6V14.5z"/></svg></span><span class="nav-label">Inicio</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="razas" href="/razas.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.2 21.6c.2-3.4 2.6-6 6.2-6.4 1.5-2.3 1.6-4.6.4-6.8-1.3.3-2.5.2-3.6-.5-1-.7-1.7-1.8-1.8-3.4 2 .9 3.5 1.8 4.4 3 1.3 1.8 1.4 3.9.5 6.2 1.3.5 2.2 1.4 2.6 2.7.5 1.6.2 3.2-.7 4.4-.9 1.2-2.3 1.9-4.2 2.1h-4.2c-2.2-.2-3.8-1.6-3.6-4.3zM22.4 12.2c1.2.4 2 .8 2.4 1.6.6 1.1.5 2.4-.1 3.8.7.5 1.1 1.2 1.2 2.1.2 1.4-.3 2.5-1.2 3.2-1 .8-2.2 1.1-3.6 1.1h-.4c.8-.8 1.3-1.8 1.4-3 .1-1-.2-1.9-.8-2.6.6-1.1.8-2.2.5-3.4-.2-.8-.6-1.5-1.2-2l1.8-.8z"/></svg></span><span class="nav-label">Razas</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-razas" aria-haspopup="true" aria-label="Abrir Razas"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-razas">
+<a href="/razas.html#razas-gallinas">Todas las razas de gallinas</a>
+<a data-nav="pollos" href="/pollos-engorde.html">Pollos de engorde</a>
+<a href="/razas.html#gallos">Gallos</a>
+<a href="/razas.html#comparar-razas">Comparar razas</a>
+<a data-nav="test-razas" href="/test-razas.html">¿Qué raza me conviene?</a>
+<a data-nav="criaderos" href="/criaderos.html">Criaderos por país</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="guias" href="/guias.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Guías</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-guias" aria-haspopup="true" aria-label="Abrir Guías"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-guias">
+<a href="/guias.html">Guías prácticas</a>
+<a data-nav="articulos" href="/blog/">Artículos</a>
+<a href="/blog/proteina.html">Proteína y forraje</a>
+<a data-nav="enfermedades" href="/enfermedades.html">Enfermedades</a>
+<a data-nav="curso" href="/curso.html">Curso gratis</a>
+<a data-nav="recursos-video" href="/youtube/">Recursos de los vídeos</a>
+</div>
+</div>
+<a class="nav-ebooks" data-nav="ebooks" href="/ebooks/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Ebooks</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="herramientas" aria-expanded="false" aria-controls="nav-herramientas" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 8h8v8H6zm12 0h8v8h-8zM6 20h8v6H6zm12 0h8v6h-8z"/></svg></span><span class="nav-label">Herramientas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-herramientas">
+<a data-nav="calculadora" href="/calculadora.html">Calculadora de rentabilidad</a>
+<a data-nav="calculadoras" href="/calculadoras.html">Calculadoras y calendario</a>
+<a data-nav="hoja-puesta" href="/hoja-registro-puesta.html">Hoja semanal de puesta</a>
+<a data-nav="app" href="/app.html">Aplicaciones</a>
+<a data-nav="descargas" href="/descargas/">Descargas gratis</a>
+<a data-nav="juegos" href="/juegos.html">Juegos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="tienda" href="/tienda/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4.5 13.2 16 4.2l11.5 9v14.2h-23V13.2zm2.6 1.4V25h17.8V14.6L16 7.4 7.1 14.6zM12.2 25v-6.4h7.6V25h-7.6z"/></svg></span><span class="nav-label">Tienda</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-tienda" aria-haspopup="true" aria-label="Abrir Tienda"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-tienda">
+<a href="/tienda/">Material avícola en Amazon</a>
+<a data-nav="comparativas" href="/comparativas.html">Comparativas con vídeo</a>
+<a data-nav="merchandising" href="/tienda/merchandising/">Ropa y regalos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="contacto" href="/contacto.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="3.3" fill="currentColor"/><circle cx="23" cy="7.5" r="3.3" fill="currentColor"/><circle cx="23" cy="24.5" r="3.3" fill="currentColor"/><path d="M11.1 14.6 20 8.8M11.1 17.4 20 23.2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="nav-label">Contacto</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-contacto" aria-haspopup="true" aria-label="Abrir Contacto"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-contacto">
+<a href="/faq.html">Preguntas frecuentes</a>
+<a href="/contacto.html#whatsapp">Redes y WhatsApp</a>
+</div>
+</div>
+<!-- menu:fin -->
+</nav>
+</div>
+</header>
+<p id="ref-note" class="ref-note" hidden></p>
+<div class="cabecera-norma">
   <svg class="surcos" aria-hidden="true" focusable="false" viewBox="0 0 520 126" fill="none" stroke="#f4d988" stroke-width="1.5">
     <path d="M0 126Q145 21 395 126M50 126Q177 43 370 126M102 126Q202 63 343 126M158 126Q227 85 310 126"/>
     <path d="M317 98Q403 42 520 51M340 106Q420 58 520 67M362 114Q436 75 520 84M384 123Q455 91 520 101M416 126Q467 108 520 117"/>
     <path d="M356 76a43 43 0 0 1 77-20"/>
   </svg>
   <div class="marco">
-    <a class="sello" href="/" aria-label="Granja Rentable, inicio"><img src="/img/logo-claro.svg" alt="Granja Rentable" width="128" height="128"></a>
-    <nav aria-label="Principal">
-      <a href="/guias.html">Guías</a>
-      <a href="/blog/">Artículos</a>
-      <a href="#paises">Elegir país ↓</a>
-    </nav>
-    <div class="titular">
-      <p>Guía de trámites · Huevo de gallina para consumo</p>
-      <h1>Normativa avícola por país y escala</h1>
-    </div>
+    <a class="regreso" href="/guias.html"><span aria-hidden="true">←&nbsp;</span>Volver a Guías</a>
+    <p>Guía de trámites · Huevo de gallina para consumo</p>
+    <h1>Normativa avícola por país y escala</h1>
   </div>
-</header>
+</div>
 <main id="contenido">
   <nav id="paises" aria-labelledby="elegir" tabindex="-1">
     <h2 id="elegir">
@@ -235,7 +328,7 @@ tbody tr:nth-child(even){background:var(--gl)}
 </article>
 
 <article id="peru" tabindex="-1"><h2>Perú</h2>
-<p><strong>Organismo:</strong> SENASA, Direcciones Ejecutivas. <strong>Revisión:</strong> 15-12-2026. El procedimiento PRO-SCEE-05 regula la Autorización Sanitaria de Apertura y Funcionamiento (ASAF) de granjas avícolas y plantas de incubación, al amparo del Reglamento del Sistema Sanitario Avícola (D.S. 029-2007-AG y modificatorias). En la evaluación documentaria se verifica, entre otros, RUC en estado activo, tasa del TUPA, planos y capacidad instalada, y médico veterinario responsable y autorizado; después hay inspección de condiciones técnicas sanitarias. <strong>Esta ficha no afirma un umbral de aves ni una exención de crianza familiar</strong>: no se verificó aquí, así que confirma tu categoría con la Dirección Ejecutiva de tu jurisdicción antes de vender o invertir.</p>
+<p><strong>Organismo:</strong> SENASA, Direcciones Ejecutivas. <strong>Revisión:</strong> 16-12-2026. El procedimiento PRO-SCEE-05 regula la Autorización Sanitaria de Apertura y Funcionamiento (ASAF) de granjas avícolas y plantas de incubación, al amparo del Reglamento del Sistema Sanitario Avícola (D.S. 029-2007-AG y modificatorias). En la solicitud inicial se comprueban el RUC activo, la tasa del TUPA y la documentación del veterinario responsable. Se verifica también la acreditación del veterinario autorizado. Solo para granjas, el apartado 6.3.1.3 exige cotejar la superficie de los galpones con los planos y calcular la capacidad instalada. Después hay inspección sanitaria. La renovación tiene requisitos específicos. <strong>Esta ficha no afirma un umbral de aves ni una exención de crianza familiar</strong>: no se verificó aquí, así que confirma tu categoría con la Dirección Ejecutiva de tu jurisdicción antes de vender o invertir.</p>
 <ul>
 <li><a href="https://www.gob.pe/institucion/senasa/normas-legales/1050290-029-2007-ag-020-2009-ag">gob.pe: Reglamento del Sistema Sanitario Avícola</a></li>
 <li><a href="https://www.senasa.gob.pe/senasa/wp-content/uploads/jer/SAN_AVI/PRO-SCEE-05_Autorizaci%C3%B3n%20de%20granjas%20av%C3%ADcolas%20y%20plantas%20de%20incubaci%C3%B3n_Rev01.pdf">SENASA: procedimiento de autorización de granjas avícolas (PDF)</a></li>
@@ -301,9 +394,9 @@ tbody tr:nth-child(even){background:var(--gl)}
 </section>
 
 <p class="bloque">Cuando tengas claro cómo puedes vender, compara canales en la <a href="/blog/negocio-venta-huevos-consumo.html">guía de venta de huevos de consumo</a> y calcula tus costes con la <a href="/calculadora.html">calculadora del lote</a>.</p>
+<p class="mut">Orientación educativa, no asesoramiento jurídico ni veterinario. Cada ficha indica las fuentes oficiales y su fecha de revisión.</p>
 </div>
 </main>
-<footer class="marco pie-norma"><p class="mut">Orientación educativa, no asesoramiento jurídico ni veterinario. Fuentes oficiales enlazadas en cada ficha; revisión editorial del 15 de diciembre de 2026.</p></footer>
 <script>
 (() => {
   const menu = document.getElementById('paises');
@@ -364,5 +457,90 @@ tbody tr:nth-child(even){background:var(--gl)}
   form.hidden = false;
 })();
 </script>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div>
+<p class="foot-brand">Granja Rentable</p>
+<p>Juan Pablo González García<br>NIF 78701119H<br>Calle Juan Rumeu García 6 bajo<br>38008 Santa Cruz de Tenerife, España</p>
+<p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
+</div>
+<div>
+<!-- pie-sitio:inicio -->
+<div class="foot-grupos">
+<div>
+<p class="foot-brand">Razas</p>
+<ul>
+<li><a href="/razas.html">Razas de gallinas</a></li>
+<li><a href="/pollos-engorde.html">Pollos de engorde</a></li>
+<li><a href="/razas.html#gallos">Gallos</a></li>
+<li><a href="/razas.html#comparar-razas">Comparar razas</a></li>
+<li><a href="/test-razas.html">¿Qué raza me conviene?</a></li>
+<li><a href="/criaderos.html">Criaderos por país</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Guías</p>
+<ul>
+<li><a href="/guias.html">Guías prácticas</a></li>
+<li><a href="/blog/">Artículos</a></li>
+<li><a href="/blog/proteina.html">Proteína y forraje</a></li>
+<li><a href="/enfermedades.html">Enfermedades</a></li>
+<li><a href="/curso.html">Curso gratis</a></li>
+<li><a href="/youtube/">Recursos de los vídeos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Ebooks y tienda</p>
+<ul>
+<li><a href="/ebooks/">Ebooks</a></li>
+<li><a href="/tienda/">Material avícola en Amazon</a></li>
+<li><a href="/comparativas.html">Comparativas con vídeo</a></li>
+<li><a href="/tienda/merchandising/">Ropa y regalos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Herramientas</p>
+<ul>
+<li><a href="/calculadora.html">Calculadora de rentabilidad</a></li>
+<li><a href="/calculadoras.html">Calculadoras y calendario</a></li>
+<li><a href="/hoja-registro-puesta.html">Hoja semanal de puesta</a></li>
+<li><a href="/lista.html">Lista y calendario</a></li>
+<li><a href="/app.html">Aplicaciones</a></li>
+<li><a href="/descargas/">Descargas gratis</a></li>
+<li><a href="/juegos.html">Juegos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Sobre y legal</p>
+<ul>
+<li><a href="/quienes-somos.html">Quiénes somos</a></li>
+<li><a href="/contacto.html">Contacto</a></li>
+<li><a href="/faq.html">Preguntas frecuentes</a></li>
+<li><a href="/cuenta.html">Mi cuenta</a></li>
+<li><a href="/afiliados.html">Afiliados</a></li>
+<li><a href="/registro.html">Regístrate</a></li>
+<li><a href="/aviso-legal.html">Aviso legal</a></li>
+<li><a href="/privacidad.html">Privacidad</a></li>
+<li><a href="/cookies.html">Cookies</a></li>
+<li><a href="/condiciones-venta.html">Condiciones de venta</a></li>
+<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>
+<li><a href="#" data-cookie-config>Configurar cookies</a></li>
+<li><a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp +34 656 267 726</a></li>
+<li><a data-social="youtube" href="https://www.youtube.com/@GranjaRentable">YouTube</a></li>
+<li><a data-social="facebook" href="https://www.facebook.com/GranjaRentable">Facebook</a></li>
+<li><a data-social="instagram" href="https://www.instagram.com/granjarentable">Instagram</a></li>
+<li><a data-social="x" href="https://x.com/juanpab10242455">X</a></li>
+<li><a data-social="tiktok" href="https://www.tiktok.com/@granjarentable">TikTok</a></li>
+</ul>
+</div>
+</div>
+<!-- pie-sitio:fin -->
+</div>
+</div>
+<p class="copy wrap">© 2026 Granja Rentable.</p>
+</footer>
+<script src="../js/config.js?v=20261214-nav"></script>
+<script src="../js/app.js?v=20261214-nav"></script>
+<script src="../js/site.js?v=20261214-nav"></script>
 </body>
 </html>
