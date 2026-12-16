@@ -2125,7 +2125,11 @@ def entradas_guias_html(raiz, generadas):
     # páginas redirigidas ni documentos que excluyan a los buscadores.
     for rel in GUIAS_HTML_SITEMAP:
         ruta = raiz / rel
-        if rel in generadas or not ruta.is_file():
+        # Solo una guía de blog/ puede venir ya generada por un artículo.
+        # Fuera de blog/ el planificador mete todo el HTML en `generadas`
+        # para aplicarle menú y pie (p. ej. normativa-avicola/), así que
+        # descartarla por estar ahí la dejaba siempre fuera del sitemap.
+        if (rel.startswith("blog/") and rel in generadas) or not ruta.is_file():
             continue
         url = SITIO + "/" + rel
         meta = MetadatosSitemap()
@@ -2136,12 +2140,28 @@ def entradas_guias_html(raiz, generadas):
 
 
 def actualizar_sitemap(texto, entradas):
+    # Una sola vez por URL, conservando la primera entrada de la tanda.
+    vistas = set()
+    unicas = []
+    for loc, lastmod in entradas:
+        if loc not in vistas:
+            vistas.add(loc)
+            unicas.append((loc, lastmod))
+    entradas = unicas
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
     # La tienda de afiliados (/tienda/ y sus fichas) se conserva.
     # Solo se retiran las fichas viejas de producto físico en /producto/.
     texto = re.sub(
         r"\s*<url>\s*<loc>https://granjarentable.com/producto/[^<]*</loc>.*?</url>",
         "", texto, flags=re.S)
+    # Retirar también el bloque previo de cada URL que se va a añadir
+    # (las de fuera de blog/, como normativa, no salían en las dos
+    # limpiezas de arriba y se duplicarían al regenerar). Solo sale
+    # lo que se vuelve a añadir justo debajo: no se pierde ninguna URL.
+    for loc, _ in entradas:
+        texto = re.sub(
+            r"\s*<url>\s*<loc>" + re.escape(loc) + r"</loc>.*?</url>",
+            "", texto, flags=re.S)
     bloque = []
     for loc, lastmod in entradas:
         if lastmod:
