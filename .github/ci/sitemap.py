@@ -14,7 +14,7 @@ NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 RETIROS = Path(".github/ci/sitemap-retiros.tsv")
 MARCADOR = Path("blog/pruebas/test_sitemap_guias_autonomas.py")
 RETIRABLE = re.compile(
-    re.escape(ORIGEN) + r"/(?:enfermedades/[a-z\d-]+|blog/coriza-infecciosa-moquillo-ojos)\.html\Z"
+    re.escape(ORIGEN) + r"/(?:enfermedades|enfermedades/[a-z\d-]+|blog/coriza-infecciosa-moquillo-ojos)\.html\Z"
 )
 
 

@@ -49,6 +49,18 @@
       "menu": "Pollitos",
       "nombre": "Pollitos",
       "nota": "Frío o exceso de calor en la criadora, ombligo y cloaca sucia. Si hay sangre en las heces o varias bajas, llama el mismo día."
+    },
+    {
+      "id": "codorniz",
+      "menu": "Codorniz",
+      "nombre": "Codorniz japonesa",
+      "nota": "Fichas específicas de Coturnix japonica. Consulta por separado las señales de esta especie y las de gallinas y pollos. El colín de Virginia es otra especie."
+    },
+    {
+      "id": "engorde-fases",
+      "menu": "Engorde por fases",
+      "nombre": "Pollos de engorde por fases",
+      "nota": "Primera semana, crecimiento y fase final. La edad orienta la llamada, nunca diagnostica."
     }
   ],
   "etiquetas": [
@@ -74,10 +86,12 @@
         "micoplasma",
         "bronquitis",
         "gripe-aviar",
-        "newcastle"
+        "newcastle",
+        "laringotraqueitis",
+        "colera-aviar"
       ],
       "alarma": true,
-      "nota": "También puede ser laringotraqueítis, cólera aviar, metapneumovirus o carencia de vitamina A, sin ficha todavía.",
+      "nota": "También puede ser metapneumovirus o carencia de vitamina A, sin ficha todavía. El orden no indica probabilidad.",
       "textoAlarma": "Si enferman varias de golpe, hay hinchazón o dificultad para respirar, llama a sanidad animal antes de mover nada."
     },
     {
@@ -86,7 +100,12 @@
       "oficial": true,
       "articulos": [
         "gripe-aviar",
-        "newcastle"
+        "newcastle",
+        "colera-aviar",
+        "enteritis-necrotica",
+        "colibacilosis",
+        "muerte-subita-engorde",
+        "ascitis-engorde"
       ],
       "alarma": true,
       "nota": "No es un signo para comparar fichas: es un aviso. Otras causas graves tampoco tienen ficha aún.",
@@ -113,10 +132,12 @@
         "coccidiosis",
         "digestivas",
         "pollitos",
-        "lombrices"
+        "lombrices",
+        "gumboro",
+        "enteritis-necrotica"
       ],
       "alarma": true,
-      "nota": "La sangre en las heces no es solo coccidiosis. Hay causas intestinales graves sin ficha todavía, y en pollitos la llamada es el mismo día.",
+      "nota": "La sangre en las heces no es solo coccidiosis. En pollitos y engorde, un salto de bajas es llamada el mismo día.",
       "textoAlarma": "Si hay bajas repentinas o varias aves afectadas a la vez, avisa a sanidad animal y al veterinario. Si ves sangre, llama sin demora."
     },
     {
@@ -165,10 +186,14 @@
         "digestivas",
         "coccidiosis",
         "lombrices",
-        "bronquitis"
+        "bronquitis",
+        "gumboro",
+        "salmonela-ponedoras",
+        "colera-aviar",
+        "enteritis-necrotica"
       ],
       "alarma": true,
-      "nota": "Una deposición cecal blanda ocasional puede ser normal; el cambio repetido es la señal.",
+      "nota": "Una deposición cecal blanda ocasional puede ser normal. Salmonella está aquí por huevos y personas: a menudo no da signos y la diarrea no la identifica.",
       "textoAlarma": "Si hay sangre o el ave no bebe, llama al veterinario sin demora. Ante bajas repentinas, avisa también a sanidad animal."
     },
     {
@@ -214,7 +239,9 @@
         "sarna-patas",
         "marek",
         "micoplasma",
-        "carencias"
+        "carencias",
+        "colera-aviar",
+        "colibacilosis"
       ],
       "alarma": true,
       "nota": "Cojera no es solo la planta del pie: articulaciones, hueso, nervios y ración también cuentan.",
@@ -225,7 +252,8 @@
       "texto": "Escamas levantadas en las patas",
       "articulos": [
         "sarna-patas",
-        "pododermatitis"
+        "pododermatitis",
+        "viruela-aviar"
       ],
       "alarma": false,
       "nota": "No todas las lesiones de las patas son sarna, y el ácaro no se ve sin microscopio.",
@@ -238,7 +266,11 @@
         "pollitos",
         "coccidiosis",
         "digestivas",
-        "carencias"
+        "carencias",
+        "gumboro",
+        "colibacilosis",
+        "enteritis-necrotica",
+        "primera-semana-engorde"
       ],
       "alarma": true,
       "nota": "En pollitos el ambiente se revisa primero, pero varias bajas son diagnóstico veterinario, no ensayo casero.",
@@ -326,7 +358,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria.",
+      "registro": [
+        "Primer cambio en ojos o cara y momento en que se observó",
+        "Aves afectadas por recinto y cambios de consumo",
+        "Entradas recientes de aves y procedencia"
+      ]
     },
     {
       "id": "micoplasma",
@@ -359,7 +396,7 @@
       "veterinario": [
         "Llama si los estornudos persisten, hay espuma en los ojos o enferman varias. Indica si entraron aves nuevas y cuándo empezaron los signos.",
         "Si hay dificultad para respirar, debilidad marcada o muertes inesperadas, pide atención urgente. No des por hecho que se trata de micoplasmosis.",
-        "El tratamiento veterinario puede aliviar signos, pero no elimina la infección por M. gallisepticum. Por eso la conversación con el veterinario no es solo qué dar hoy, sino qué hacer con ese lote, con las incorporaciones y con los huevos para incubar."
+        "Pregunta cómo afecta la situación al lote, a las incorporaciones previstas y a los huevos destinados a incubación. Que mejoren los signos no basta para decidir sobre los movimientos."
       ],
       "relacionados": [
         "coriza",
@@ -395,7 +432,12 @@
         "texto": "Está en la lista de enfermedades de aves de la OMSA. Qué hay que notificar, quién y cuándo depende del país y del tipo de explotación: pregunta al veterinario o al servicio oficial de tu zona si en tu caso hay obligación local. Esta ficha no afirma la obligación de ningún país concreto. La lista incluye por separado la infección por Mycoplasma gallisepticum y la infección por Mycoplasma synoviae.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Edad y origen de cada grupo",
+        "Inicio y evolución de los ruidos respiratorios",
+        "Cambios de movilidad y de puesta por lote, si corresponde"
+      ]
     },
     {
       "id": "bronquitis",
@@ -428,7 +470,7 @@
       "veterinario": [
         "Llama si coinciden problemas respiratorios y caída de puesta, o si los signos se extienden. Indica cuándo empezaron y cómo han cambiado los huevos.",
         "Si hay respiración con esfuerzo o muertes repentinas, llama de urgencia. Los signos pueden corresponder a otras enfermedades que también exigen atención rápida.",
-        "La forma respiratoria se parece a la de otros agentes y requiere confirmación de laboratorio. Ningún medicamento cambia el curso de la infección vírica; lo que el veterinario valora es el apoyo, las infecciones bacterianas que la complican y el plan sanitario de la zona."
+        "Los signos respiratorios se parecen a los de otras enfermedades. El veterinario decide qué comprobaciones hacen falta y cómo valorar las posibles complicaciones."
       ],
       "relacionados": [
         "coriza",
@@ -464,7 +506,12 @@
         "texto": "Está en la lista de enfermedades de aves de la OMSA. Qué hay que notificar, quién y cuándo depende del país y del tipo de explotación: pregunta al veterinario o al servicio oficial de tu zona si en tu caso hay obligación local. Esta ficha no afirma la obligación de ningún país concreto. La bronquitis infecciosa aviar está en esa lista.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Día de inicio de los cambios respiratorios",
+        "Consumo diario de agua y pienso por grupo",
+        "En ponedoras, recuento de huevos y alteraciones de cáscara"
+      ]
     },
     {
       "id": "gripe-aviar",
@@ -532,7 +579,12 @@
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
       "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
-      "detallePersonas": "La gripe aviar puede pasar a las personas. Suele ser esporádico y en un contexto concreto: el riesgo es para quien está en contacto estrecho y repetido con aves infectadas o con entornos muy contaminados. No toques aves enfermas ni cadáveres, ni limpies el gallinero sospechoso por tu cuenta. Si tuviste contacto y aparecen síntomas, consulta a un servicio de salud y menciona la exposición a aves."
+      "detallePersonas": "La gripe aviar puede pasar a las personas. Suele ser esporádico y en un contexto concreto: el riesgo es para quien está en contacto estrecho y repetido con aves infectadas o con entornos muy contaminados. No toques aves enfermas ni cadáveres, ni limpies el gallinero sospechoso por tu cuenta. Si tuviste contacto y aparecen síntomas, consulta a un servicio de salud y menciona la exposición a aves.",
+      "registro": [
+        "Ubicación y contacto para la llamada inmediata",
+        "Especie y recuento aproximado desde un lugar seguro",
+        "Última observación sin cambios y hora de la alarma, si se conocen"
+      ]
     },
     {
       "id": "newcastle",
@@ -564,7 +616,7 @@
       "veterinario": [
         "Avisa sin demora al servicio veterinario oficial y al veterinario. Indica cuándo empezaron los signos, cuántas aves están afectadas y si hubo movimientos recientes.",
         "No manipules aves muertas ni intentes confirmar el caso en casa. Sigue las instrucciones sanitarias sobre qué hacer mientras llega ayuda.",
-        "No hay tratamiento que esta web pueda dar ni remedio casero. Lo que se hace con un foco lo decide la autoridad de cada país."
+        "Sigue las indicaciones del servicio oficial. Las decisiones sobre un foco corresponden a la autoridad de cada país."
       ],
       "relacionados": [
         "gripe-aviar",
@@ -607,7 +659,12 @@
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
       "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
-      "detallePersonas": "Los virus de Newcastle pueden producir una conjuntivitis transitoria en personas, descrita sobre todo en personal de laboratorio y equipos de vacunación expuestos a grandes cantidades de virus. No es el riesgo principal de esta enfermedad, pero es otra razón para no manipular aves enfermas ni cadáveres."
+      "detallePersonas": "Los virus de Newcastle pueden producir una conjuntivitis transitoria en personas, descrita sobre todo en personal de laboratorio y equipos de vacunación expuestos a grandes cantidades de virus. No es el riesgo principal de esta enfermedad, pero es otra razón para no manipular aves enfermas ni cadáveres.",
+      "registro": [
+        "Lugar del aviso y contacto del responsable",
+        "Especie, tamaño aproximado del lote y bajas ya conocidas",
+        "Alteraciones observadas a distancia y momento de aparición"
+      ]
     },
     {
       "id": "marek",
@@ -641,7 +698,7 @@
       "veterinario": [
         "Consulta al ver una cojera progresiva, parálisis o cambios en el ojo. Cuenta si hay más aves afectadas y si son de la misma edad.",
         "Si no puede levantarse, llegar al agua o tiene respiración difícil, pide atención urgente. Si varios animales enferman o mueren de golpe, llama antes de moverlos.",
-        "No hay cura casera ni tratamiento que esta web pueda dar. El diagnóstico se apoya en la historia, los signos y el examen veterinario, y a menudo en el laboratorio, porque otras enfermedades con tumores se le parecen."
+        "La historia del lote y el examen veterinario ayudan a estudiar el problema. Otros trastornos pueden causar signos parecidos y puede hacer falta confirmación de laboratorio."
       ],
       "relacionados": [
         "newcastle",
@@ -677,7 +734,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Edad del grupo y fecha de los primeros cambios de movilidad",
+        "Aves afectadas y evolución en cada recinto",
+        "Procedencia del lote y antecedentes anotados por el veterinario"
+      ]
     },
     {
       "id": "coccidiosis",
@@ -750,15 +812,20 @@
       "cuidadosDeApoyo": [
         "Observa si los pollitos se amontonan y comunica al veterinario cómo está la cama y si hay problemas de acceso al agua.",
         "Acerca el agua y la comida para que el pollito débil alcance. Cambia el agua si se ensucia.",
-        "Los ooquistes recién eliminados necesitan madurar fuera del ave para ser infectantes, y la humedad les ayuda. Cama seca y bebederos sin fugas bajan la presión, pero el manejo práctico no puede impedir la infección: limpiar no es controlar del todo.",
-        "El vinagre, el ajo, el orégano, el yogur y las hierbas no curan la coccidiosis. No los uses como tratamiento ni prepares una mezcla."
+        "Anota si hay humedad en la cama o fugas en los bebederos. El aspecto limpio de la instalación no descarta un problema.",
+        "Evita remedios caseros y mezclas improvisadas. Solicita orientación profesional."
       ],
       "nivelOficial": {
         "nivel": "sin-aviso-especifico",
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria.",
+      "registro": [
+        "Edad y grupo de origen",
+        "Cambios observados en heces, consumo y bajas por día",
+        "Estado de la cama e incidencias de agua por zona"
+      ]
     },
     {
       "id": "acaro-rojo",
@@ -827,15 +894,20 @@
       "urgencia": "Consulta si hay palidez o cae la puesta. Ante bajas repentinas avisa de inmediato a sanidad animal y al veterinario.",
       "personas": "El ácaro rojo y el ácaro del norte pueden picar a las personas. No confundas esas picaduras con una infestación por piojos de las aves.",
       "cuidadosDeApoyo": [
-        "Limpia a fondo: saca la cama, cepilla grietas, lava perchas y nidales con agua caliente y déjalo secar al sol. Eso baja la carga. No promete dejar el gallinero a cero.",
-        "Repite la limpieza, porque los huevos del ácaro no mueren todos a la primera pasada."
+        "Revisa con el responsable del alojamiento la limpieza de grietas, perchas y nidales. Anota qué zonas siguen siendo difíciles de inspeccionar.",
+        "Registra los hallazgos posteriores en los mismos puntos. Una sola revisión sin avistamientos no confirma que el problema haya desaparecido."
       ],
       "nivelOficial": {
         "nivel": "sin-aviso-especifico",
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria.",
+      "registro": [
+        "Zona del gallinero y hora de las observaciones previas",
+        "Descanso del lote y cambios de comportamiento",
+        "Últimos cambios de perchas o nidales"
+      ]
     },
     {
       "id": "piojos",
@@ -908,7 +980,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Localización de las alteraciones visibles del plumaje",
+        "Número de aves observadas y número con cambios",
+        "Inicio del rascado o deterioro del plumaje por recinto"
+      ]
     },
     {
       "id": "lombrices",
@@ -926,7 +1003,7 @@
       "reconocer": [
         "Helminto es el nombre técnico. Aquí entran nematodos, los gusanos redondos, y cestodos, las tenias. No es un solo bicho ni un solo ciclo.",
         "Observa el peso y el apetito del lote, no solo el aspecto de una deposición. Apatía, plumaje descuidado o menor puesta pueden tener otras causas.",
-        "Si ves algo parecido a un gusano en las heces, toma una foto y pregunta al veterinario cómo aportar una muestra. No ver gusanos tampoco descarta el problema.",
+        "Si ves algo parecido a un gusano en las heces, describe lo observado desde una distancia segura. No ver gusanos tampoco descarta el problema.",
         "En aves jóvenes, apunta si unas dejan de crecer al ritmo de sus compañeras."
       ],
       "contagio": [
@@ -942,7 +1019,7 @@
       "veterinario": [
         "Consulta si varias aves pierden peso, hay diarrea persistente o ves parásitos en las heces. El veterinario puede decidir si conviene analizar una muestra.",
         "La sangre en las heces, el decaimiento marcado o el rechazo de agua requieren atención el mismo día. No asumas que se trata de lombrices.",
-        "Ver huevos en las heces confirma que hay gusanos, pero normalmente no dice la especie, y no verlos en una muestra tampoco descarta que los haya, porque la eliminación es intermitente. Identificar el parásito es lo que permite recomendar algo con sentido."
+        "Los resultados aislados tienen límites. Pide al veterinario que los interprete junto con la evolución del peso, el consumo y el historial del lote."
       ],
       "relacionados": [
         "coccidiosis",
@@ -978,7 +1055,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Cambios en el peso ya registrado y en el consumo",
+        "Edad del grupo y acceso a parques",
+        "Cambios de terreno y evolución de las heces"
+      ]
     },
     {
       "id": "digestivas",
@@ -1046,7 +1128,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada. Esta ficha describe señales, no una enfermedad concreta: detrás puede haber causas muy distintas, incluidas enfermedades de aviso oficial.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Día y hora del primer cambio observado en las heces",
+        "Consumo medido, averías y fugas de agua",
+        "Referencia del pienso y fecha del último cambio"
+      ]
     },
     {
       "id": "carencias",
@@ -1122,7 +1209,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Tipo y destino del lote",
+        "Etiqueta, partida y fecha de apertura del pienso",
+        "Consumo registrado y otros alimentos que recibe el grupo"
+      ]
     },
     {
       "id": "huevo-retenido",
@@ -1192,7 +1284,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Hora en que empezaste a observar esfuerzo",
+        "Último huevo atribuible a esa gallina, si se conoce",
+        "Cambios de postura y actividad observados sin sujetarla"
+      ]
     },
     {
       "id": "prolapso",
@@ -1226,7 +1323,7 @@
         "Llama al veterinario de inmediato. Si hay picaje, pregunta cómo proteger a la gallina mientras llega la ayuda.",
         "No empujes el tejido hacia dentro ni lo manipules. No esperes a ver si se resuelve por sí solo.",
         "Si sangra, está muy débil o el tejido cambia de color, comunica esos signos al veterinario al solicitar atención urgente.",
-        "Sé honesto contigo mismo con el pronóstico: la fuente de extensión consultada dice que es improbable que una gallina con prolapso se recupere. Esta web no te ordena nada; el veterinario valora si hay tratamiento posible o si lo humanitario es la eutanasia, y esa valoración es urgente porque el picaje y el tejido expuesto empeoran en poco tiempo."
+        "Explica si has observado picaje, sangrado o tejido expuesto. El veterinario debe valorar con urgencia el estado de la gallina y su bienestar."
       ],
       "relacionados": [
         "huevo-retenido",
@@ -1263,7 +1360,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Momento en que advertiste la alteración visible",
+        "Sangrado o picaje observado desde fuera",
+        "Antecedentes recientes de puesta, si constan"
+      ]
     },
     {
       "id": "pododermatitis",
@@ -1345,7 +1447,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Dificultades para desplazarse o acceder al agua",
+        "Zonas húmedas o compactadas en el suelo",
+        "Estado de apoyos y perchas por recinto"
+      ]
     },
     {
       "id": "sarna-patas",
@@ -1418,7 +1525,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Fecha del primer cambio visible en las escamas",
+        "Patas afectadas y cambios al caminar",
+        "Otras aves con alteraciones similares y entradas recientes"
+      ]
     },
     {
       "id": "pollitos",
@@ -1491,7 +1603,12 @@
         "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada. Esta ficha describe señales, no una enfermedad concreta: detrás puede haber causas muy distintas, incluidas enfermedades de aviso oficial.",
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
-      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha.",
+      "registro": [
+        "Origen, edad y hora de llegada por tanda",
+        "Diferencia entre las bajas al llegar y las posteriores",
+        "Distribución del grupo e incidencias de acceso al agua"
+      ]
     },
     {
       "id": "gumboro",
@@ -1663,6 +1780,757 @@
         "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
       },
       "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria. No consta una fecha verificable de primera publicación de esta ficha."
+    },
+    {
+      "id": "laringotraqueitis",
+      "categoria": "respiratorias",
+      "titulo": "Laringotraqueítis infecciosa",
+      "resumen": "La tos, el cuello estirado y el esfuerzo para respirar en gallinas y pollos pueden acompañar a varias enfermedades graves. Explica cómo empezaron y a cuántas aves afectan.",
+      "metaTitulo": "Laringotraqueítis en gallinas | Granja Rentable",
+      "metaDescripcion": "Registra cambios de respiración, tos y caída de consumo o puesta por corral. Cuándo llamar ante sospecha de laringotraqueítis.",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "poblacion": "gallinas",
+      "alcance": "Gallinas y pollos. La fuente también la describe en faisanes y pavos reales, pero esta ficha no traslada sus signos a codornices, patos ni pavos de granja.",
+      "urgencia": "Si un ave respira con esfuerzo, llama de inmediato al veterinario. Si son varias de golpe o hay bajas repentinas, avisa ya a sanidad animal.",
+      "personas": "El Manual MSD no describe riesgo zoonótico para la laringotraqueítis. Los signos por sí solos no excluyen otras enfermedades. Evita el contacto y avisa.",
+      "reconocer": [
+        "Forma grave: dificultad respiratoria, tos, ruidos al respirar, boqueo y cuello estirado. Puede expulsarse moco con sangre.",
+        "Forma leve: secreción nasal u ocular, conjuntivitis y ruidos respiratorios suaves. Los signos respiratorios no identifican la causa.",
+        "Puede bajar el consumo y la puesta. Gripe aviar, Newcastle, bronquitis, coriza y la forma húmeda de la viruela pueden verse parecido."
+      ],
+      "contagio": [
+        "Contacto directo con aves infectadas y con cama, equipo o ropa contaminados. También se describe difusión por el aire entre granjas cercanas.",
+        "Tras recuperarse, el ave puede quedar portadora de por vida y eliminar virus en situaciones de estrés. No se describe transmisión por el huevo."
+      ],
+      "prevenir": [
+        "Lote cerrado y cuarentena real de incorporaciones, sin compartir equipo ni calzado entre corrales.",
+        "No mezcles aves recuperadas de un brote respiratorio con aves nuevas sin hablar antes con el veterinario."
+      ],
+      "veterinario": [
+        "Comunica edad, número de aves afectadas, bajas, caída de consumo o puesta y cuándo empezó.",
+        "No muevas aves ni material mientras esperas instrucciones si hay varias enfermas o muertes repentinas.",
+        "La confirmación es veterinaria y de laboratorio. Mirar la garganta en casa no diagnostica."
+      ],
+      "registro": [
+        "Fecha de inicio y aves afectadas por corral",
+        "Bajas y caída de consumo o puesta",
+        "Entradas recientes de aves, visitas y equipo compartido"
+      ],
+      "relacionados": [
+        "coriza",
+        "bronquitis",
+        "gripe-aviar",
+        "newcastle"
+      ],
+      "nivelOficial": {
+        "nivel": "lista-segun-pais",
+        "texto": "Está en la lista de enfermedades de aves de la OMSA. Qué hay que notificar, quién y cuándo depende del país y del tipo de explotación: pregunta al veterinario o al servicio oficial de tu zona si en tu caso hay obligación local. Esta ficha no afirma la obligación de ningún país concreto. La lista incluye la laringotraqueítis infecciosa aviar.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "fuentes": [
+        {
+          "nombre": "Manual veterinario MSD · Laringotraqueítis infecciosa en aves de corral",
+          "url": "https://www.msdvetmanual.com/poultry/infectious-laryngotracheitis/infectious-laryngotracheitis",
+          "respalda": "Agente, formas grave y leve, contagio, portadores y ausencia de riesgo zoonótico descrito.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "Universidad de Florida, IFAS Extension · Common Poultry Diseases, p. 4",
+          "url": "https://edis.ifas.ufl.edu/publication/PS044/pdf#page=4",
+          "respalda": "Secreción ocular y dificultad respiratoria descritas en aves de corral.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves, leída el 2026-12-16. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+    },
+    {
+      "id": "colera-aviar",
+      "categoria": "respiratorias",
+      "titulo": "Cólera aviar",
+      "resumen": "Puede haber bajas repentinas sin señales previas. En otros casos se observan barbillas o articulaciones hinchadas. Una muerte repentina exige avisar de inmediato.",
+      "metaTitulo": "Cólera aviar en gallinas | Granja Rentable",
+      "metaDescripcion": "Qué comunicar ante muertes repentinas o inflamación de barbillas y articulaciones en gallinas. Aviso inmediato y prevención.",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "poblacion": "gallinas",
+      "alcance": "Gallinas domésticas. Registra la edad de las aves y separa los datos de ponedoras y reproductoras. Esta ficha no cubre patos, pavos ni codornices.",
+      "urgencia": "Si encuentras aves muertas de forma repentina, avisa de inmediato a sanidad animal y al veterinario, antes de tocar o mover nada.",
+      "personas": "No manipules cadáveres ni aves enfermas. La valoración del riesgo corresponde a los servicios oficiales.",
+      "reconocer": [
+        "Aguda: a menudo lo primero es encontrar muchas aves muertas sin signos previos, con mortalidad que sube deprisa.",
+        "Casos más largos: apatía, falta de apetito, moco por la boca, plumas erizadas, diarrea y respiración acelerada.",
+        "Crónica: hinchazón de barbillas, articulaciones, tendones o plantas, cojera, conjuntivitis y a veces cuello torcido.",
+        "Otras bacterias y enfermedades graves pueden dar un cuadro indistinguible a simple vista."
+      ],
+      "contagio": [
+        "Secreciones de boca, nariz y ojos que contaminan el entorno. Cajas, sacos, calzado y equipo también mueven la bacteria.",
+        "Aves crónicamente infectadas y portadoras sin signos son fuente importante. Aves silvestres y otros animales pueden introducirla. No parece transmitirse por el huevo."
+      ],
+      "prevenir": [
+        "Excluye roedores, aves silvestres y mascotas de las naves y del pienso, y asegura agua y alimento.",
+        "Lote cerrado, equipo propio por corral y calzado de la granja."
+      ],
+      "veterinario": [
+        "Ante bajas repentinas no esperes a ver si se repite: avisa a sanidad animal y al veterinario y sigue sus instrucciones sobre cadáveres.",
+        "Cuenta edades, bajas por corral, acceso de aves silvestres o roedores y entradas recientes."
+      ],
+      "registro": [
+        "Bajas por corral y hora en que se encontraron",
+        "Edad y origen del lote",
+        "Contacto con aves silvestres, roedores, visitas o equipo"
+      ],
+      "relacionados": [
+        "gripe-aviar",
+        "newcastle",
+        "coriza",
+        "colibacilosis"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "fuentes": [
+        {
+          "nombre": "Manual veterinario MSD · Cólera aviar",
+          "url": "https://www.msdvetmanual.com/poultry/fowl-cholera/fowl-cholera",
+          "respalda": "Agente, susceptibilidad, contagio, formas aguda y crónica y bioseguridad.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "Universidad de Florida, IFAS Extension · Common Poultry Diseases, p. 9",
+          "url": "https://edis.ifas.ufl.edu/publication/PS044/pdf#page=9",
+          "respalda": "Bajas inesperadas en la presentación aguda e inflamación de barbillas o articulaciones en casos más prolongados.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves, leída el 2026-12-16. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+    },
+    {
+      "id": "viruela-aviar",
+      "categoria": "patas",
+      "titulo": "Viruela aviar",
+      "resumen": "Las costras en zonas sin plumas pueden parecerse a otras lesiones. Si ves dificultades para comer o respirar, pide ayuda sin intentar examinar la boca.",
+      "metaTitulo": "Viruela aviar en gallinas | Granja Rentable",
+      "metaDescripcion": "Dónde aparecen lesiones visibles, qué cambios de consumo registrar y cuándo pedir ayuda ante dificultades para comer o respirar en gallinas.",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "poblacion": "gallinas",
+      "alcance": "Gallinas domésticas. Las lesiones cutáneas pueden tener causas diferentes en otras especies. Limita la consulta a este grupo.",
+      "urgencia": "Urgente si no puede comer o respirar, tiene los ojos cerrados o son varias las afectadas.",
+      "personas": "La fuente la describe como infección de aves. Aun así, no manipules costras ni cadáveres y lávate las manos tras trabajar con el lote.",
+      "reconocer": [
+        "Forma cutánea: nódulos en piel sin plumas, como cresta, barbillas, párpados y patas, que progresan a costras gruesas.",
+        "Forma diftérica o húmeda: lesiones en boca, esófago, laringe o tráquea, con dificultad para comer o respirar.",
+        "Suele extenderse despacio por el lote y puede bajar la puesta. Arañazos, picaje y otras lesiones de piel pueden confundirse al principio."
+      ],
+      "contagio": [
+        "Contacto del virus con abrasiones de la piel y con costras desprendidas del entorno.",
+        "Mosquitos y otros insectos picadores pueden moverlo entre aves."
+      ],
+      "prevenir": [
+        "Reduce agua estancada y refugios de insectos alrededor de la nave, sin improvisar productos sobre las aves.",
+        "No arranques costras ni compartas equipo entre corrales con lesiones y corrales sanos.",
+        "Anota los lugares donde aparecen los primeros casos y qué grupos tienen acceso a esos espacios."
+      ],
+      "veterinario": [
+        "Llama si hay lesiones en la boca, respiración difícil, ojos cerrados o caída clara de consumo.",
+        "Envía fotos nítidas sin manipular las lesiones y cuenta cuántas aves las tienen y desde cuándo."
+      ],
+      "registro": [
+        "Aves con lesiones y localización visible",
+        "Consumo y puesta del lote",
+        "Presencia de insectos y entradas recientes"
+      ],
+      "relacionados": [
+        "laringotraqueitis",
+        "coriza",
+        "piojos"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "fuentes": [
+        {
+          "nombre": "Manual veterinario MSD · Viruela aviar en gallinas y pavos",
+          "url": "https://www.msdvetmanual.com/poultry/fowlpox/fowlpox-in-chickens-and-turkeys",
+          "respalda": "Formas cutánea y diftérica, curso lento, contagio por abrasiones e insectos.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "UC Davis, School of Veterinary Medicine · Fowl Pox",
+          "url": "https://www.vetmed.ucdavis.edu/sites/g/files/dgvnsk491/files/inline-files/Marek-s-Fowl-Pox-ENG.pdf",
+          "respalda": "Formas cutánea y húmeda, y papel de los mosquitos.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves, leída el 2026-12-16. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+    },
+    {
+      "id": "colibacilosis",
+      "categoria": "digestivas",
+      "titulo": "Colibacilosis",
+      "resumen": "Las manifestaciones asociadas a E. coli varían con la edad y la fase de producción. Separa los datos de pollitos, engorde y puesta para la consulta.",
+      "metaTitulo": "Colibacilosis en aves de corral | Granja Rentable",
+      "metaDescripcion": "Cómo organizar por edad los avisos sobre pollitos, pollos de engorde y ponedoras. Antecedentes respiratorios, ventilación y cambios de consumo.",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "poblacion": "gallinas",
+      "alcance": "Pollos y gallinas, con cuadros distintos en pollitos, engorde y ponedoras. No extrapoles a codornices, patos ni pavos.",
+      "urgencia": "Llama el mismo día si suben las bajas, hay pollitos apagados o varias ponedoras dejan de comer.",
+      "personas": "Higiene de manos, agua y huevos: no consumas huevos de un lote en alerta sin indicación de la autoridad o del veterinario.",
+      "reconocer": [
+        "Los signos son inespecíficos y varían con la edad, los órganos afectados y las enfermedades que coinciden.",
+        "En pollitos puede asociarse a infección del ombligo y del saco vitelino. En ponedoras, a problemas del aparato reproductor y peritonitis.",
+        "A menudo aparece tras micoplasmosis, bronquitis, mala calidad del aire u otro estrés: encontrarla no cierra la causa de fondo."
+      ],
+      "contagio": [
+        "Hay muchas bacterias en el ambiente por contaminación fecal. La primera exposición puede venir de huevos infectados o contaminados.",
+        "Entra por vías respiratorias, heridas de piel, cloaca, mucosa intestinal dañada u ombligo."
+      ],
+      "prevenir": [
+        "Agua en sistema cerrado y líneas limpias, ventilación que baje amoníaco y polvo, y cama con humedad controlada.",
+        "Control de roedores e insectos y huevos de incubar limpios y de origen conocido.",
+        "Conserva la cronología de cambios de cama, averías de ventilación y alertas respiratorias para revisarla con el veterinario."
+      ],
+      "veterinario": [
+        "Comunica edad, bajas, consumo, ventilación, cama y enfermedades respiratorias recientes.",
+        "La confirmación y cualquier decisión terapéutica son veterinarias y de laboratorio."
+      ],
+      "registro": [
+        "Edad, bajas y consumo por nave",
+        "Estado de cama, agua y ventilación",
+        "Brote respiratorio o estrés previo"
+      ],
+      "relacionados": [
+        "pollitos",
+        "micoplasma",
+        "bronquitis",
+        "digestivas"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "fuentes": [
+        {
+          "nombre": "Manual veterinario MSD · Colibacilosis en aves de corral",
+          "url": "https://www.msdvetmanual.com/poultry/colibacillosis/colibacillosis-in-poultry",
+          "respalda": "APEC, cuadros por edad, puertas de entrada, factores predisponentes y manejo preventivo.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "Universidad de California, Agriculture and Natural Resources · Colibacillosis, p. 38",
+          "url": "https://class.ucanr.edu/sites/default/files/2019-04/301669.pdf#page=38",
+          "respalda": "Variedad de manifestaciones en gallinas y relación con problemas respiratorios previos.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves, leída el 2026-12-16. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+    },
+    {
+      "id": "enteritis-necrotica",
+      "categoria": "digestivas",
+      "titulo": "Enteritis necrótica en engorde",
+      "resumen": "En pollos de engorde jóvenes, un aumento brusco de las bajas puede ser el primer cambio visible. Avisa de inmediato y ten a mano el historial de consumo por nave.",
+      "metaTitulo": "Enteritis necrótica en pollos | Granja Rentable",
+      "metaDescripcion": "Qué datos de cada nave debes comunicar ante bajas repentinas en pollos de engorde y qué antecedentes de alimentación conviene conservar.",
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "poblacion": "engorde",
+      "alcance": "Pollos de engorde jóvenes sobre cama, el grupo principal de la fuente. No traslades cifras ni manejo a codornices, patos ni pavos.",
+      "urgencia": "Si suben las bajas, llama enseguida al veterinario. Ante muertes repentinas o varias aves afectadas de golpe, avisa de inmediato a sanidad animal.",
+      "personas": "No manipules cadáveres ni muevas cama o material hasta recibir instrucciones. Mantén la higiene de manos y calzado.",
+      "reconocer": [
+        "A menudo el único signo del lote es un aumento repentino de la mortalidad.",
+        "Puede haber menos consumo de pienso, decaimiento, plumas erizadas y diarrea. Estos cambios pueden durar muy poco.",
+        "Se confunde con coccidiosis y con otras causas de bajas rápidas. El aspecto externo no la confirma."
+      ],
+      "contagio": [
+        "Se asocia al sobrecrecimiento intestinal de Clostridium perfringens, una bacteria del entorno y del intestino.",
+        "El daño intestinal previo, en especial la coccidiosis, y ciertos cambios de ración pueden predisponer según la fuente."
+      ],
+      "prevenir": [
+        "Controla la coccidiosis con el plan que decida tu veterinario y mantén cama seca y bebederos sin fugas.",
+        "Registra consumo, agua, bajas y cambios de pienso por nave para detectar el salto pronto.",
+        "No cambies la ración ni añadas productos por una ficha de internet durante un brote."
+      ],
+      "veterinario": [
+        "Comunica edad exacta, bajas de los últimos días, consumo, cama y antecedentes de coccidiosis.",
+        "No abras aves muertas ni las traslades por tu cuenta: sigue las instrucciones del veterinario o del servicio oficial."
+      ],
+      "registro": [
+        "Edad y bajas diarias por nave",
+        "Consumo de pienso y agua",
+        "Cama, cambio de pienso y coccidiosis previa"
+      ],
+      "relacionados": [
+        "coccidiosis",
+        "pollitos",
+        "digestivas",
+        "colibacilosis"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura en la lista de aves de la OMSA consultada para esta ficha. Eso no descarta normas locales ni cambia lo importante: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "fuentes": [
+        {
+          "nombre": "Manual veterinario MSD · Enteritis necrótica en aves de corral",
+          "url": "https://www.msdvetmanual.com/poultry/necrotic-enteritis/necrotic-enteritis-in-poultry",
+          "respalda": "Grupo afectado, salto de mortalidad, signos breves y papel de la coccidiosis.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "Universidad de Florida, IFAS Extension · Common Poultry Diseases, p. 10",
+          "url": "https://edis.ifas.ufl.edu/publication/PS044/pdf#page=10",
+          "respalda": "Cambios en el consumo, diarrea y mortalidad en pollos de engorde.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves, leída el 2026-12-16. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+    },
+    {
+      "id": "coccidiosis-codorniz-japonesa",
+      "categoria": "codorniz",
+      "titulo": "Coccidiosis en codorniz japonesa",
+      "resumen": "En codorniz japonesa se han descrito infecciones mixtas por Eimeria. Para informar al veterinario separa los datos de cada recinto y del destino del grupo.",
+      "metaTitulo": "Coccidiosis en codorniz | Granja Rentable",
+      "metaDescripcion": "Cambios de consumo y bajas por recinto en codorniz japonesa. Límites de la observación y del estudio sobre Eimeria en Coturnix japonica.",
+      "poblacion": "codorniz",
+      "alcance": "Codorniz japonesa de granja (Coturnix japonica). La investigación de Poultry Science estudió esta especie. No uses las cifras de la gallina ni las del colín de Virginia.",
+      "urgencia": "Si aumentan las bajas o ves sangre en las heces, consulta de inmediato. Ante muertes repentinas o varias aves enfermas de golpe, avisa ya a sanidad animal.",
+      "personas": "Mantén la higiene de manos y calzado. No muevas cama ni material entre recintos hasta recibir instrucciones.",
+      "reconocer": [
+        "Compara la actividad, el consumo y las bajas de hoy con los del mismo recinto y la misma franja horaria. Anota cualquier cambio en las heces sin manipularlas.",
+        "Estos cambios tienen varias explicaciones. Ni el aspecto de las heces ni una foto permiten atribuirlos a una especie concreta de Eimeria.",
+        "Si llevas puesta y engorde, informa de los dos grupos por separado. Una caída de producción en ponedoras no describe el estado de las aves jóvenes."
+      ],
+      "contagio": [
+        "El Manual MSD describe la exposición a través del entorno contaminado y la especificidad de muchos coccidios respecto de su hospedador. Evita compartir equipo entre recintos.",
+        "El estudio de 2024 en codorniz japonesa describe infecciones mixtas y dificultades para identificar las especies implicadas. El veterinario decide qué comprobaciones hacen falta en tu lote."
+      ],
+      "prevenir": [
+        "Revisa fugas de bebederos y el estado de la cama cuando el alojamiento la utilice.",
+        "Conserva un registro por recinto, edad y destino. Indica si el contador de agua es compartido o si falta una medición."
+      ],
+      "veterinario": [
+        "Comunica especie exacta, edad, sistema (suelo o jaula), bajas por día y cambios de cama o pienso.",
+        "Pregunta qué necesita el laboratorio. No recojas ni envíes material por tu cuenta."
+      ],
+      "registro": [
+        "Edad y bajas diarias por recinto",
+        "Sistema y estado de la cama",
+        "Consumo de pienso y agua"
+      ],
+      "relacionados": [
+        "lesiones-codorniz-japonesa"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Poultry Science (2024) · Differential diagnosis of Eimeria species in farmed Japanese quails (Coturnix japonica)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38232616/",
+          "respalda": "Estudio específico en codorniz japonesa de granja. Infecciones mixtas y límites para identificar la especie de Eimeria en el estudio.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "Manual veterinario MSD · Coccidiosis en aves de corral",
+          "url": "https://www.msdvetmanual.com/poultry/coccidiosis-in-poultry/coccidiosis-in-poultry",
+          "respalda": "Coccidios en general específicos del hospedador.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura con ese nombre en la lista de aves de la OMSA consultada para estas fichas el 2026-12-16. Eso no descarta normas locales: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+    },
+    {
+      "id": "lesiones-codorniz-japonesa",
+      "categoria": "codorniz",
+      "titulo": "Lesiones y vuelo de pánico en codorniz",
+      "resumen": "Cómo distinguir lo que viste de una posible causa al informar de golpes, heridas o problemas al caminar en codorniz japonesa.",
+      "metaTitulo": "Lesiones en codorniz japonesa | Granja Rentable",
+      "metaDescripcion": "Qué anotar tras un golpe o una lesión en codorniz japonesa. Cómo valorar altura, refugio y composición del grupo según la EFSA.",
+      "poblacion": "codorniz",
+      "alcance": "Codorniz japonesa criada en granja para puesta, reproducción o carne. El dictamen de la EFSA de 2023 excluye caza, transporte y sacrificio.",
+      "urgencia": "Si el ave sangra, no puede sostenerse o ha dejado de comer, pide atención veterinaria urgente.",
+      "personas": "Observa desde fuera del recinto. Evita sobresaltar al grupo y no intentes provocar un salto para comprobar la altura.",
+      "reconocer": [
+        "Anota por separado los saltos o choques que viste, las heridas visibles y las dificultades para moverse. Si encontraste una lesión sin ver el golpe, indica que desconoces la causa.",
+        "Distingue si los incidentes se repiten en una zona o si aparecieron tras un cambio en el grupo. En aves maduras registra si hubo persecuciones o agresiones observadas."
+      ],
+      "contagio": [
+        "La EFSA relaciona las lesiones con el espacio libre para el vuelo vertical de escape, los obstáculos y la posibilidad de refugiarse.",
+        "En su evaluación de esta especie, la EFSA propone 150 cm de altura mínima para reducir el riesgo al saltar y volar si el ave se asusta. También debe poder entrar una persona para inspeccionar. Es una recomendación de bienestar con incertidumbre, sin valor de umbral legal universal.",
+        "En grupos maduros importa la proporción de machos y hembras. No deduzcas una proporción adecuada solo del número de lesiones."
+      ],
+      "prevenir": [
+        "Revisa con un técnico los refugios, la cama seca y suelta, el material para baños de polvo y el espacio útil.",
+        "Conserva un plano sencillo del recinto y marca los puntos de los incidentes para revisar el diseño sin desplazar a las aves."
+      ],
+      "veterinario": [
+        "Comunica dónde ocurrió, qué cambios presenciaste y cuántas aves presentan lesiones. No esperes a completar el registro para llamar.",
+        "Si ya dispones de fotos del recinto, tenlas a mano. No fuerces el movimiento de un ave lesionada."
+      ],
+      "registro": [
+        "Lesiones por recinto y fecha",
+        "Altura, suelo y refugios",
+        "Tamaño de grupo y proporción de sexos"
+      ],
+      "relacionados": [
+        "coccidiosis-codorniz-japonesa"
+      ],
+      "fuentes": [
+        {
+          "nombre": "EFSA (2023) · Bienestar de la codorniz en granja, resumen en lenguaje sencillo",
+          "url": "https://www.efsa.europa.eu/en/plain-language-summary/welfare-quail-farm",
+          "respalda": "150 cm, refugio, cama seca, baño de polvo, grupo y proporción de sexos; limitaciones e incertidumbre declaradas.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "EFSA · Welfare of ducks, geese and quail on farm (2023), dictamen 7992",
+          "url": "https://www.efsa.europa.eu/en/efsajournal/pub/7992",
+          "respalda": "Dictamen que sustenta el resumen anterior. Apartado de codorniz japonesa, consecuencias del alojamiento para el bienestar y límites de la evidencia.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura con ese nombre en la lista de aves de la OMSA consultada para estas fichas el 2026-12-16. Eso no descarta normas locales: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria.",
+      "recursos": [
+        {
+          "nombre": "Golpes en el recinto de la codorniz japonesa",
+          "url": "/enfermedades/bienestar-codorniz-japonesa-golpes-recinto.html"
+        },
+        {
+          "nombre": "Picaje en codornices japonesas reproductoras",
+          "url": "/enfermedades/bienestar-codorniz-japonesa-picaje-reproductoras.html"
+        },
+        {
+          "nombre": "Lesiones plantares en codorniz japonesa",
+          "url": "/enfermedades/bienestar-codorniz-japonesa-lesiones-plantares.html"
+        }
+      ]
+    },
+    {
+      "id": "primera-semana-engorde",
+      "categoria": "engorde-fases",
+      "titulo": "Primera semana del pollo de engorde",
+      "resumen": "En la primera semana importa cuándo se detectó el primer cambio. Comunica si llegó algún pollito inactivo y qué ocurrió después en cada zona de la nave.",
+      "metaTitulo": "Primera semana del pollo de engorde | Granja Rentable",
+      "metaDescripcion": "Registro desde la llegada de los pollitos. Cómo distinguir las bajas de recepción de las posteriores y qué cambios comunicar al veterinario.",
+      "poblacion": "engorde-inicial",
+      "alcance": "Pollitos de gallina de engorde en sus primeros días. La exposición inicial puede venir de la incubadora o de huevos contaminados, según MSD.",
+      "urgencia": "Llama al veterinario si aumentan las bajas desde la llegada. Ante muertes repentinas o varios pollitos enfermos de golpe, avisa de inmediato a sanidad animal.",
+      "personas": "Mantén la higiene de manos y calzado. Evita mezclar lotes o compartir material entre naves.",
+      "reconocer": [
+        "Observa desde fuera si hay pollitos inactivos o que se apartan del grupo. Anota si el cambio ya se veía al llegar o apareció después.",
+        "Comunica cualquier alteración del ombligo ya observada. No manipules los pollitos para buscarla. La onfalitis es una posibilidad entre varias y el aspecto no identifica la causa.",
+        "Separa las bajas registradas a la recepción de las ocurridas en la nave. Indica si el primer recuento cubre solo parte de un día."
+      ],
+      "contagio": [
+        "Los problemas de los primeros días pueden relacionarse con el origen del huevo o con la incubación. La fecha de aparición por sí sola no determina el origen.",
+        "Revisa con el responsable del lote qué datos hay del transporte, la recepción y el ambiente en la nave. Registra los huecos en la información."
+      ],
+      "prevenir": [
+        "Agua y líneas saneadas, ventilación que limite amoníaco y polvo, cama con humedad controlada y control de plagas.",
+        "Registra origen, hora de llegada, temperatura, bajas por día y consumo desde el día uno."
+      ],
+      "veterinario": [
+        "Comunica incubadora, reproductoras si consta, transporte, bajas por día y condiciones de cría.",
+        "No abras aves ni envíes material sin instrucciones del veterinario."
+      ],
+      "registro": [
+        "Origen y llegada del lote",
+        "Bajas diarias días 1-7",
+        "Temperatura, cama y agua"
+      ],
+      "relacionados": [
+        "colibacilosis",
+        "pollitos",
+        "enteritis-necrotica"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Manual veterinario MSD · Colibacillosis in Poultry",
+          "url": "https://www.msdvetmanual.com/poultry/colibacillosis/colibacillosis-in-poultry",
+          "respalda": "Ombligo/saco vitelino en jóvenes, vías de entrada, signos inespecíficos y manejo preventivo.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "Universidad de Florida, IFAS Extension · Common Poultry Diseases, p. 10",
+          "url": "https://edis.ifas.ufl.edu/publication/PS044/pdf#page=10",
+          "respalda": "Apartado sobre onfalitis. Describe inactividad y alteraciones del ombligo en pollitos recién nacidos.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura con ese nombre en la lista de aves de la OMSA consultada para estas fichas el 2026-12-16. Eso no descarta normas locales: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria.",
+      "recursos": [
+        {
+          "nombre": "Acceso al agua al arrancar pollos de engorde",
+          "url": "/enfermedades/bienestar-pollo-engorde-arranque-agua.html"
+        }
+      ]
+    },
+    {
+      "id": "muerte-subita-engorde",
+      "categoria": "engorde-fases",
+      "titulo": "Muerte súbita durante el crecimiento",
+      "resumen": "Un pollo de buen aspecto puede morir de forma repentina. La posición en que lo encuentras no identifica el síndrome. Avisa de inmediato antes de tocar o mover nada.",
+      "metaTitulo": "Muerte súbita en pollos de engorde | Granja Rentable",
+      "metaDescripcion": "Por qué la posición del pollo y la edad del lote no confirman el síndrome de muerte súbita. Aviso inmediato y registro de la última observación.",
+      "poblacion": "engorde-crecimiento",
+      "alcance": "Pollos de engorde jóvenes de crecimiento rápido. MSD lo describe desde el día 3, con pico habitual entre 2 y 4 semanas y más en machos.",
+      "urgencia": "Varias muertas de golpe no se atribuyen a esta ficha: aviso a sanidad animal y veterinario antes de mover nada.",
+      "personas": "No manipules cadáveres ni muevas material hasta recibir instrucciones.",
+      "reconocer": [
+        "Sin señales previas: ave de buen aspecto que muere rápido, a menudo boca arriba, también de lado o sobre el pecho.",
+        "Causa mal comprendida. Se relaciona con arritmias y contribuyen nutrición, genética y ambiente.",
+        "La posición boca arriba no es exclusiva: MSD cita también taponamiento, asfixia y ascitis."
+      ],
+      "contagio": [
+        "El síndrome de muerte súbita se asocia a varios factores. La edad y el ritmo de crecimiento sirven para contextualizar el aviso.",
+        "El intervalo de mayor frecuencia descrito en la fuente no descarta otras causas ni establece una edad de seguridad. Las muertes repentinas exigen aviso oficial inmediato."
+      ],
+      "prevenir": [
+        "Acuerda con el veterinario y el especialista en nutrición cómo revisar la evolución del crecimiento según la línea y la edad. Evita cambios improvisados de ración o luz.",
+        "Registra edad, sexo si consta, peso, bajas diarias y cambios de pienso o luz."
+      ],
+      "veterinario": [
+        "Avisa sin esperar a completar los registros. Separa la hora del último recuento sin cambios de la hora a la que encontraste las bajas.",
+        "Comparte, si ya están disponibles, la curva de peso y consumo, los cambios de pienso y cualquier signo respiratorio o digestivo en el grupo. No abras ni traslades cadáveres."
+      ],
+      "registro": [
+        "Bajas por día y edad exacta",
+        "Peso y consumo",
+        "Pienso, luz y cambios recientes"
+      ],
+      "relacionados": [
+        "ascitis-engorde",
+        "enteritis-necrotica",
+        "gripe-aviar",
+        "newcastle"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Manual veterinario MSD · Sudden Death Syndrome of Broiler Chickens",
+          "url": "https://www.msdvetmanual.com/poultry/sudden-death-syndrome-of-broiler-chickens/sudden-death-syndrome-of-broiler-chickens",
+          "respalda": "Edad, pico 2-4 semanas, sin señales previas, causa incierta y diferenciales de la posición.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "Defra · Bienestar de pollos de engorde, Inglaterra, apartado 24",
+          "url": "https://www.gov.uk/government/publications/poultry-on-farm-welfare/broiler-meat-chickens-welfare-recommendations",
+          "respalda": "Revisión de la alimentación con profesionales en función de la línea y la edad, en el contexto de la muerte súbita. Referencia técnica de Inglaterra. Las obligaciones locales se consultan en cada país.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura con ese nombre en la lista de aves de la OMSA consultada para estas fichas el 2026-12-16. Eso no descarta normas locales: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria."
+    },
+    {
+      "id": "ascitis-engorde",
+      "categoria": "engorde-fases",
+      "titulo": "Ascitis al final del engorde",
+      "resumen": "En la fase final conviene tener a mano el historial de la nave desde la llegada del lote. La respiración acelerada y las bajas repentinas requieren atención inmediata.",
+      "metaTitulo": "Ascitis en pollos de engorde | Granja Rentable",
+      "metaDescripcion": "Dificultad respiratoria al final del engorde. Qué avisar de inmediato y cómo contextualizar el historial térmico del lote sin deducir la causa.",
+      "poblacion": "engorde-final",
+      "alcance": "Pollos de carne de crecimiento rápido. Según el Manual de Merck, también puede afectar a aves más jóvenes.",
+      "urgencia": "Si ves dificultad para respirar, coloración azulada o colapso, llama de inmediato al veterinario. Avisa también a sanidad animal ante bajas repentinas o varios afectados de golpe.",
+      "personas": "No manipules cadáveres. Sigue las instrucciones del servicio oficial y mantén la higiene de manos y calzado.",
+      "reconocer": [
+        "Puede haber respiración rápida, color azulado o menor actividad. Observa en reposo y evita forzar a las aves a caminar.",
+        "El tamaño del pollo por sí solo no permite identificar el problema. El abdomen no siempre parece abultado y puede haber bajas sin señales previas."
+      ],
+      "contagio": [
+        "El Manual de Merck describe un desequilibrio entre la demanda de oxígeno y la capacidad del sistema circulatorio. El frío temprano y la altitud son datos relevantes para la consulta.",
+        "En las condiciones descritas, la mortalidad aparece con mayor frecuencia después de las cinco semanas. También puede afectar a aves más jóvenes. La edad del pollo no confirma ni excluye la causa."
+      ],
+      "prevenir": [
+        "Revisa con el responsable del alojamiento los registros de temperatura, ventilación, polvo y alarmas desde la recepción.",
+        "Las decisiones sobre nutrición y crecimiento corresponden al equipo que conoce la línea y las condiciones de la explotación."
+      ],
+      "veterinario": [
+        "Comunica la edad de las aves, el número de afectadas, las bajas por día y si hubo dificultad respiratoria en reposo.",
+        "Indica la altitud y cualquier incidencia de calefacción o ventilación que conste en el registro, incluso de las primeras semanas. No retrases el aviso mientras buscas los datos."
+      ],
+      "registro": [
+        "Temperatura de las 3 primeras semanas",
+        "Bajas por edad y sexo",
+        "Ventilación, polvo y altitud"
+      ],
+      "relacionados": [
+        "muerte-subita-engorde",
+        "primera-semana-engorde",
+        "colibacilosis"
+      ],
+      "fuentes": [
+        {
+          "nombre": "Merck Veterinary Manual · Ascites Syndrome in Poultry",
+          "url": "https://www.merckvetmanual.com/poultry/miscellaneous-conditions-of-poultry/ascites-syndrome-in-poultry",
+          "respalda": "Mecanismo, frío temprano, altitud, mortalidad tras 5 semanas y prevención ambiental.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "Defra · Bienestar de pollos de engorde, Inglaterra, apartado 69",
+          "url": "https://www.gov.uk/government/publications/poultry-on-farm-welfare/broiler-meat-chickens-welfare-recommendations",
+          "respalda": "Relación entre el frío y la susceptibilidad a la ascitis. Importancia del ambiente en la nave. Referencia técnica de Inglaterra. Las obligaciones locales se consultan en cada país.",
+          "consultada": "2026-12-16"
+        },
+        {
+          "nombre": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)",
+          "url": "https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm",
+          "respalda": "Situación en la lista internacional de enfermedades de las aves. Las obligaciones locales se consultan con la autoridad de cada país.",
+          "consultada": "2026-12-16"
+        }
+      ],
+      "etiquetas": [
+        "sintomas",
+        "prevencion"
+      ],
+      "nivelOficial": {
+        "nivel": "sin-aviso-especifico",
+        "texto": "No figura con ese nombre en la lista de aves de la OMSA consultada para estas fichas el 2026-12-16. Eso no descarta normas locales: si varias aves enferman o mueren de golpe, avisa a sanidad animal antes de mover nada.",
+        "fuente": "OMSA, Código Sanitario para los Animales Terrestres, capítulo 1.3, artículo 1.3.3 (actualización adoptada en 2024)"
+      },
+      "estado": "borrador",
+      "decisionSEO": "B",
+      "actualizado": "2026-12-16",
+      "notaEditorial": "Editado por Granja Rentable, proyecto educativo de Juan, creador de contenido educativo de avicultura. Juan no es veterinario ni avicultor en activo. Este proyecto no ofrece un servicio veterinario y no hay revisor veterinario nombrado. Revisión editorial: 2026-12-16. Próxima revisión prevista: 2027-06-15, o antes si cambia una fuente oficial. La revisión editorial no es una revisión veterinaria.",
+      "recursos": [
+        {
+          "nombre": "Frío temprano y registro ambiental en engorde",
+          "url": "/enfermedades/bienestar-pollo-engorde-sindrome-ascitico.html"
+        }
+      ]
     }
   ],
   "poblaciones": {
@@ -1672,6 +2540,13 @@
     "cria": "Pollitos de gallina · cría",
     "cria-crecimiento": "Pollitos de gallina y pollos jóvenes · cría y crecimiento",
     "mixta": "Gallinas domésticas · crecimiento y puesta",
-    "alerta": "Gallinas y pollos · alerta en cualquier etapa"
-  }
+    "alerta": "Gallinas y pollos · alerta en cualquier etapa",
+    "engorde": "Pollos de engorde · crecimiento",
+    "codorniz": "Codorniz japonesa (Coturnix japonica)",
+    "engorde-inicial": "Pollos de engorde · primera semana",
+    "engorde-crecimiento": "Pollos de engorde · crecimiento",
+    "engorde-final": "Pollos de engorde · fase final"
+  },
+  "indexacionVerificada": false,
+  "notaIndexacion": "Sección pendiente de revisión veterinaria nominativa y verificable. Cualquier publicación requiere además aprobación editorial."
 }

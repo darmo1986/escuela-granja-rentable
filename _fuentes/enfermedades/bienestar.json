@@ -8,7 +8,8 @@
     "prevenir": "Revisa por dónde salta el grupo y localiza elementos rígidos o salientes en esa trayectoria. Valora con un técnico la configuración completa del recinto: altura libre, seguridad e inspección. No apliques una medida de un diseño distinto sin revisar el conjunto.",
     "consulta": "Anota de dónde salió el sobresalto y en qué recinto ocurrió. Si un ave sangra, no se sostiene o respira con dificultad, solicita atención veterinaria urgente; no la obligues a caminar.",
     "fuente": "EFSA, opinión sobre bienestar de patos, gansos y codornices, secciones de lesiones y movimiento, para Coturnix japonica",
-    "url": "https://doi.org/10.2903/j.efsa.2023.7992"
+    "url": "https://doi.org/10.2903/j.efsa.2023.7992",
+    "ficha": "lesiones-codorniz-japonesa"
   },
   {
     "slug": "codorniz-japonesa-picaje-reproductoras",
@@ -19,7 +20,8 @@
     "prevenir": "En la revisión habitual, apunta cambios de composición del grupo y recursos que puedan monopolizarse. Evalúa con el veterinario el alojamiento y la compatibilidad del grupo. No copies proporciones, densidades o intervenciones de gallinas.",
     "consulta": "Si se repiten las persecuciones o hay lesiones, consulta al veterinario y describe qué aves, dónde y desde cuándo. Las heridas extensas, el sangrado, el colapso o la falta de acceso efectivo al agua requieren atención urgente.",
     "fuente": "EFSA, opinión sobre bienestar de codorniz japonesa, secciones de estrés de grupo y lesiones en reproductoras",
-    "url": "https://doi.org/10.2903/j.efsa.2023.7992"
+    "url": "https://doi.org/10.2903/j.efsa.2023.7992",
+    "ficha": "lesiones-codorniz-japonesa"
   },
   {
     "slug": "pollo-engorde-arranque-agua",
@@ -32,7 +34,8 @@
     "fuente": "Aviagen, Ross Broiler Management Handbook, revisión comercial de preparación de nave y recepción de pollitos",
     "url": "https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf#page=24",
     "fuenteComplementaria": "Aviagen, guía de bolsillo Ross: observaciones de recepción y aspecto de los pollitos",
-    "urlComplementaria": "https://aa-na.aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-PocketGuide-EN.pdf#page=15"
+    "urlComplementaria": "https://aa-na.aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-PocketGuide-EN.pdf#page=15",
+    "ficha": "primera-semana-engorde"
   },
   {
     "slug": "pollo-engorde-crecimiento-cojera",
@@ -78,19 +81,21 @@
     "fuente": "Estudio original en codornices japonesas de puesta, European Poultry Science (2025): suelo y estado de los dedos y almohadillas",
     "url": "https://doi.org/10.1016/j.eups.2025.100004",
     "fuenteComplementaria": "EFSA, opinión sobre bienestar de codorniz japonesa: lesiones de piel y calidad del suelo",
-    "urlComplementaria": "https://doi.org/10.2903/j.efsa.2023.7992"
+    "urlComplementaria": "https://doi.org/10.2903/j.efsa.2023.7992",
+    "ficha": "lesiones-codorniz-japonesa"
   },
   {
     "slug": "pollo-engorde-sindrome-ascitico",
-    "titulo": "Síndrome ascítico en pollos de engorde",
+    "titulo": "Frío temprano y registro ambiental en engorde",
     "grupo": "Pollo de engorde · seguimiento del lote",
-    "descripcion": "Síndrome ascítico en pollo de engorde: signos inespecíficos, vigilancia ambiental y cuándo consultar al veterinario.",
-    "observar": "La ascitis es acumulación de líquido en el abdomen. En pollos de engorde puede acompañar un problema circulatorio. Desde fuera del corral, anota si ves abdomen abultado, respiración rápida en reposo o menor actividad. Ninguno de estos signos confirma el síndrome, y no todos los pollos afectados muestran el abdomen abultado.",
+    "descripcion": "Cómo ordenar los registros de frío y ventilación del pollo de engorde y comunicarlos si cambia la respiración o aparecen bajas.",
+    "observar": "Para reconstruir una incidencia usa los registros que ya tienes. Separa la zona de la nave, la hora, la lectura real y la temperatura programada. Anota si el sensor dejó de registrar o si la alarma correspondía a otro recinto. Una alarma no demuestra cuánto frío pasó el lote.",
     "prevenir": "Registra cambios bruscos de temperatura y revisa con el responsable el funcionamiento habitual de calefacción, ventilación y alarmas. Un ensayo en una línea de engorde encontró mayor incidencia bajo frío en las condiciones estudiadas. No permite fijar temperaturas universales ni afirmar que la ventilación por sí sola prevenga el síndrome.",
-    "consulta": "Pide valoración veterinaria si ves respiración rápida persistente o aumento del volumen abdominal. Busca atención inmediata ante dificultad respiratoria intensa, colapso o un grupo afectado de forma repentina. Si hay mortalidad súbita, no la atribuyas a ascitis ni demores la vía oficial de aviso.",
+    "consulta": "Ante dificultad respiratoria, colapso o bajas repentinas, llama de inmediato sin esperar a revisar el historial. Después, indica la edad que tenía el grupo durante la incidencia y cuándo se observaron los primeros cambios. La coincidencia en el tiempo no demuestra que el frío haya causado las bajas.",
     "fuente": "Manual veterinario de Merck, Billy M. Hargis: hallazgos observables en pollos de engorde con síndrome ascítico",
     "url": "https://www.merckvetmanual.com/poultry/miscellaneous-conditions-of-poultry/ascites-syndrome-in-poultry",
     "fuenteComplementaria": "Bendheim y colaboradores, Avian Pathology (1992): ensayo en pollos de engorde",
-    "urlComplementaria": "https://pubmed.ncbi.nlm.nih.gov/18670953/"
+    "urlComplementaria": "https://pubmed.ncbi.nlm.nih.gov/18670953/",
+    "ficha": "ascitis-engorde"
   }
 ]

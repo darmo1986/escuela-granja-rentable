@@ -916,7 +916,7 @@ def poner_version(html):
         if nombre == "css/estilo.css":
             version = VERSION_ESTILO
         if nombre in {"js/blog-buscar.js", "css/blog-buscar.css", "css/blog.css"}:
-            version = "20261216-filtros"
+            version = "20261216-lecturas"
         if nombre == "js/fichas-buscar.js":
             version = "20261128-comparar-razas"
         if nombre == "css/fichas-buscar.css":
@@ -2280,7 +2280,42 @@ class DatosLectura(MetadatosSitemap):
             self.en_titulo = False
 
 
+# Solo hay filtro para recursos que realmente se construyen y admiten indexación.
+# El orden del programa de lectura es independiente de la fecha de cada artículo.
+AVES_LOTE = ["pollos", "gallinas", "codornices"]
+NAVES = ["mediana", "grande-profesional"]
+ESCALAS = ["pequena", *NAVES]
+PROFESIONALES = {
+    # Ruta local: sección, aves tratadas, temas y escenarios editoriales de escala.
+    "material-profesional/alimentacion-automatica.html": ("Material y equipos", AVES_LOTE, ["material", "alimentacion"], NAVES),
+    "material-profesional/clima-de-nave.html": ("Material y equipos", ["pollos", "gallinas"], ["material", "instalaciones"], NAVES),
+    "material-profesional/lineas-de-bebederos.html": ("Material y equipos", ["pollos", "gallinas"], ["material", "manejo"], NAVES),
+    "material-profesional/recogida-clasificacion-huevos.html": ("Material y equipos", ["gallinas"], ["material", "negocio-profesional"], NAVES),
+    "material-profesional/incubacion-por-tandas.html": ("Material y equipos", ["gallinas", "codornices"], ["material", "incubacion"], ["pequena", "mediana"]),
+    "material-profesional/equipo-codornices.html": ("Material y equipos", ["codornices"], ["material", "instalaciones"], ["mediana"]),
+    "material-profesional/maquinaria-de-nave.html": ("Material y equipos", AVES_LOTE, ["material", "instalaciones"], NAVES),
+    "granja-avicola-escalas/index.html": ("Saltos de escala", AVES_LOTE, ["negocio-profesional"], ESCALAS),
+    "granja-avicola-escalas/gallinas-ponedoras.html": ("Saltos de escala", ["gallinas"], ["negocio-profesional", "instalaciones"], ESCALAS),
+    "granja-avicola-escalas/pollos-engorde.html": ("Saltos de escala", ["pollos"], ["negocio-profesional", "instalaciones"], ESCALAS),
+    "granja-avicola-escalas/codornices.html": ("Saltos de escala", ["codornices"], ["negocio-profesional", "instalaciones"], ESCALAS),
+    "datos-del-lote/index.html": ("Datos del lote", AVES_LOTE, ["calculadoras", "manejo"], ["todos"]),
+    "zona-academica-avicola/index.html": ("Zona académica", AVES_LOTE, ["calculadoras", "salud"], ["todos"]),
+}
+
+
+def sitemap_profesional(texto, recursos):
+    """Solo administrar las direcciones exactas del registro y sus dos formas de índice."""
+    urls = {"/" + ruta for ruta in PROFESIONALES}
+    urls.update({ruta[:-10] for ruta in urls if ruta.endswith("/index.html")})
+    for ruta in sorted(urls):
+        loc = re.escape(SITIO + ruta)
+        texto = re.sub(r"\s*<url>\s*<loc>" + loc + r"</loc>.*?</url>", "", texto, flags=re.S)
+    return texto, [(SITIO + f["href"], None) for f in recursos if f["href"] in urls]
+
+
 def tipo_lectura(rel):
+    if rel in PROFESIONALES:
+        return PROFESIONALES[rel][:3]
     if rel in GUIAS_HEREDADAS:
         clave, especies, temas = GUIAS_HEREDADAS[rel]
         return CATS[clave]["nombre"], especies, temas
@@ -2329,7 +2364,8 @@ def recursos_busqueda(raiz, archivos):
         recursos.append({
             "titulo": titulo, "descripcion": datos.descripcion, "categoria": grupo,
             "especies": [ESPECIES[e] for e in especies], "temas": [TEMAS[t] for t in temas],
-            "nivel": "", "href": url[len(SITIO):],
+            "nivel": [NIVELES[n] for n in PROFESIONALES[rel][3]] if rel in PROFESIONALES else "",
+            "href": url[len(SITIO):],
         })
     return recursos
 
@@ -2363,7 +2399,7 @@ def buscador_blog(posts, recursos=()):
             vistos.add(recurso["href"])
     filtros = filtro_blog("categoria", "Sección", sorted({f["categoria"] for f in indice}))
     for clave, etiqueta, tabla in (("especies", "Ave", ESPECIES), ("temas", "Tema", TEMAS), ("nivel", "Nivel", NIVELES)):
-        presentes = {x for f in indice for x in ([f[clave]] if clave == "nivel" else f[clave])}
+        presentes = {x for f in indice for x in (f[clave] if isinstance(f[clave], list) else [f[clave]])}
         filtros += filtro_blog(clave, etiqueta, [v for v in tabla.values() if v in presentes])
     return ('''<form class="panel blog-buscador" role="search" aria-label="Buscar en Granja Rentable" data-blog-buscar hidden>
 <label for="buscar-articulo">Buscar artículos y recursos</label>
@@ -2379,7 +2415,7 @@ def buscador_blog(posts, recursos=()):
 '''
             + '<script type="application/json" data-blog-indice>'
             + json_seguro(indice) + '</script>\n'
-            + '<script defer src="../js/blog-buscar.js?v=20261216-filtros"></script>\n')
+            + '<script defer src="../js/blog-buscar.js?v=20261216-lecturas"></script>\n')
 
 
 def secciones_nivel(grupo):
@@ -2541,7 +2577,8 @@ def planificar(raiz, incluir_borradores=False):
     entradas.extend(entradas_guias_html(raiz, archivos))
     sitemap = raiz / "sitemap.xml"
     if sitemap.is_file():
-        archivos["sitemap.xml"] = actualizar_sitemap(sitemap.read_text(encoding="utf-8"), entradas)
+        texto, profesionales = sitemap_profesional(sitemap.read_text(encoding="utf-8"), recursos)
+        archivos["sitemap.xml"] = actualizar_sitemap(texto, entradas + profesionales)
     else:
         errores.append("No está sitemap.xml.")
     borrar = []
@@ -2564,6 +2601,10 @@ def planificar(raiz, incluir_borradores=False):
             continue
         html = ajustar_cta_raza(rel, html)
         html = colocar_banners(rel, html, raiz, por_rel.get(rel))
+        if rel in ("index.html", "guias.html"):
+            # El ensamblado añade un salto por pasada en estas uniones.
+            # Normalizar solo sus separadores, conservando el resto del HTML.
+            html = re.sub(r'\n{3,}(?=<(?:nav|section|div)\b)', "\n\n", html)
         archivos[rel] = html
     return errores, archivos, borrar
 

@@ -13,7 +13,9 @@ activas={a['categoria'] for a in completas.values()}
 categorias={root/f"enfermedades/categoria/{c['id']}.html":c['id'] for c in datos['categorias']}
 html=[portada,*categorias,*fichas]
 assert datos['indexacionClinica'] is False
-indexables={portada}
+assert datos['indexacionVerificada'] is False
+assert len(fichas)==29 and len(categorias)==len(activas)==10 and len(html)==40
+indexables=set()
 locs=[n.text.strip() for n in X.parse(root/'sitemap.xml').getroot().findall('.//{*}loc')]
 class Parser(HTMLParser):
  def __init__(self,s):
@@ -25,8 +27,13 @@ class Parser(HTMLParser):
   if t=='a' and a.get('href'):self.enlaces.add(a['href'])
   if t in ('a','img','script','link'):self.urls.extend(a[k] for k in ('href','src') if a.get(k))
 miss=set(); broken=set(); ct=0
-for p in html:
+bienestar=json.loads((root/'_fuentes/enfermedades/bienestar.json').read_text())
+anexos=[root/f"enfermedades/bienestar-{a['slug']}.html" for a in bienestar]
+assert len(set(html+anexos))==48
+for p in html+anexos:
  t=p.read_text(); z=Parser(t)
+ assert t.count('<h1>')==1 and 'undefined' not in t and 'application/ld+json' not in t,p
+ assert 'adsbygoogle' not in t,p
  url='https://granjarentable.com/'+p.relative_to(root).as_posix()
  assert z.canonical==[url],p
  assert z.robots==['index,follow' if p in indexables else 'noindex,follow'],p
@@ -48,15 +55,14 @@ for p in html:
    if not f.exists():miss.add((str(p.relative_to(root)),x.path))
    elif x.fragment and x.path.startswith('/enfermedades/') and f.suffix=='.html' and x.fragment not in Parser(f.read_text()).ids:broken.add((x.path,x.fragment))
    ct+=1
-if miss or broken: print('missing',miss,'broken',broken)
+if miss or broken: print('missing',sorted({url for path,url in miss}),'broken',broken)
 assert not miss and not broken
 for p,ficha in completas.items():
  t=p.read_text()
  assert 'Fuentes de consulta' in t and 'veterinario' in t and 'enf-ph' not in t and 'en preparación' not in t and 'notaEditorial' not in t
  lectura=re.search('<article class="enf-lectura">.*?</article>',t,re.S)[0]
- if ficha["id"]=="bronquitis":
-  lectura=lectura.replace("Ningún medicamento cambia el curso de la infección vírica", "")
  assert not re.search('antibiótico|medicamento|dosis',lectura,re.I),p
+ assert len(ficha['registro'])>=3,p
  if ficha.get('registro'):
   assert '<h2>Qué datos comunicar</h2>' in t and all(x in unescape(t) for x in ficha['registro']),p
   assert all(fuente['url'] in Parser(t).enlaces for fuente in ficha['fuentes']),p
@@ -69,7 +75,7 @@ for p,ficha in completas.items():
  revision=date.fromisoformat(ficha['actualizado']).isoformat()
  assert 'Ficha en revisión editorial' in t and 'application/ld+json' not in t,p
  assert f'<time datetime="{revision}">{revision}</time>' in t,p
-print(len(completas),'fichas completas,',len(activas),'categorías activas,',len(html),'páginas,',ct,'referencias internas comprobadas,',len(indexables),'URLs únicas en sitemap')
+print(len(completas),'fichas en borrador,',len(activas),'categorías activas,',len(html+anexos),'páginas,',ct,'referencias internas comprobadas,',len(indexables),'URLs únicas en sitemap')
 
 # El aviso urgente se representa como HTML y nunca depende del filtro.
 def aviso_unico(t):
@@ -115,6 +121,14 @@ for p,ficha in completas.items():
   assert '<p class="enf-alcance"><strong>'+etiqueta+'</strong></p>' in unescape(t),archivo
 print('Ámbito de cada ficha y tarjeta, avisos de urgencia y rutas por especie correctos')
 
+buscador=indice.split('id="enf-resultados"',1)[1].split('id="enf-nota"',1)[0]
+grupo=indice.split('id="enf-codorniz"',1)[1].split('</section>',1)[0]
+for p,ficha in fichas.items():
+ marca='data-enf="'+ficha['id']+'"'
+ assert indice.count(marca)==1,p
+ assert (marca in grupo)==(ficha['categoria']=='codorniz'),p
+ assert (marca in buscador)==(ficha['categoria']!='codorniz'),p
+assert 'senasa.gob.pe/' in indice
 assert indice.index('id="enf-consejo"') < indice.index('id="enf-resultados"') < indice.index('id="enf-nota"')
 assert len(re.findall('data-sintoma="',indice))==len(datos['sintomas'])==14
 for signo in datos['sintomas']:
@@ -159,6 +173,9 @@ for f in bienestar:
  assert rel in Parser(indice).enlaces and parser.canonical==[url]
  assert parser.robots==['noindex,follow'] and url not in locs
  assert pagina.count('aria-label="Aviso urgente"')==1
+ if f.get('ficha'):
+  assert f['ficha']+'.html' in parser.enlaces
+  assert '/'+rel in Parser((root/'enfermedades'/(f['ficha']+'.html')).read_text()).enlaces
  if f.get('urlComplementaria'): assert f['urlComplementaria'] in parser.enlaces
  assert f['url'] in parser.enlaces and 'Pendiente de revisión veterinaria' in pagina
  for destino in ('aviso-urgente','parte-lote','bienestar-por-fase'):

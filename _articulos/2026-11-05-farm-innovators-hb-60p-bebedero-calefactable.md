@@ -14,7 +14,7 @@ relacionados:
 
 ## Farm Innovators HB-60P: guía del bebedero
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: comparación de fichas y manuales oficiales; no se realizó una prueba bajo condiciones de clima.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: comparación de fichas y manuales oficiales; no se realizó una prueba bajo condiciones de clima.*
 
 El HB-60P combina un depósito para aves y un calentador eléctrico. Según la ficha de Farm Innovators, tiene capacidad de 2 galones, consume 60 W, incorpora termostato y tres nipples laterales; el fabricante anuncia que puede acomodar hasta 15 aves. Esa cifra depende del lote y no debe interpretarse como garantía de que el agua alcance durante un número fijo de días.
 

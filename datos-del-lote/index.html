@@ -10,30 +10,24 @@
 <meta name="theme-color" content="#1F5E2E">
 <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/estilo.css?v=20261214-menu">
+<script src="../js/boot.js?v=20261214-nav"></script>
 <style>
+@media (max-width:1039px){html:not(.js) .top{position:static}}
 body{overflow-wrap:anywhere}
 .wrap{margin:0 auto}
 a{text-underline-offset:.2em}
 .cabecera{background:linear-gradient(112deg,var(--gd),#103e27 68%,var(--g));color:white;border-bottom:3px solid var(--gold)}
-.cabecera .wrap{padding:1.6rem 0;display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:1rem 1.65rem}
-.sello{display:block;grid-row:1/3;border-radius:20%;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold);margin:5px}
-.sello img{display:block;width:clamp(5rem,10vw,8rem);height:auto;border-radius:inherit;background:#fff}
-.cabecera a{color:white;font-weight:650;text-decoration:none}
-.cabecera a:hover{text-decoration:underline}
-.cabecera a:focus-visible{outline-color:white;box-shadow:none}
-.cabecera nav,.ruta,.acciones{display:flex;flex-wrap:wrap;align-items:center}
-.cabecera nav{font-size:.95rem}
-.cabecera nav a:not(:last-child){margin-right:1.45rem}
+.cabecera .wrap{padding:1.6rem 0}
+
+.ruta,.acciones{display:flex;flex-wrap:wrap;align-items:center}
 .ruta a,.acciones button{margin:0 .45rem .45rem 0}
-.cabecera nav a,.ruta a{display:inline-flex;align-items:center;min-height:44px}
-.cabecera nav a:last-child{margin-left:auto;background:#f8e9b5;color:var(--gd);padding:.5rem .85rem;border-radius:.65rem}
 .cabecera p{color:#f4d988;font-size:.83rem;font-weight:750;letter-spacing:.065em;text-transform:uppercase;margin:0 0 .45rem}
 .cabecera h1{color:white;font:700 clamp(1.95rem,3.8vw,3rem)/1.12 var(--font-serif);margin:0;letter-spacing:-.02em}
 .ruta a{background:var(--paper);color:var(--gd);font-weight:650;font-size:.93rem;text-decoration:none;padding:.55rem .8rem;border:1px solid var(--line);border-radius:.7rem}
 .ruta a:hover{background:var(--gl);text-decoration:underline}
 .intro,section>p,section>dl,section>ol{max-width:76ch}
 .intro{margin:1rem 0}.intro p:last-child{color:var(--muted);font-size:.94rem}
-section{margin:2.4rem 0}main [id]{scroll-margin-top:1rem}
+section{margin:2.4rem 0}main [id]{scroll-margin-top:7rem}
 h2{font:700 clamp(1.5rem,3vw,2.1rem)/1.15 var(--font-serif)}
 h3{margin:.25rem 0 .5rem}h3[id]{margin-top:1.8rem}
 .grid{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr)}
@@ -42,13 +36,13 @@ article,.note,.sheet,.step,.aportes,details{padding:clamp(1rem,2.5vw,1.4rem);bac
 article h3:not(:first-child){margin-top:1.5rem}
 article p:last-child,.aportes p:last-child,details p:last-child{margin-bottom:0}
 .note{background:#fff5da;border-color:#deb578}.step{margin:.65rem 0}.step dt{font-weight:750;color:var(--gd)}.step dd{margin:.25rem 0 0}
-li{margin-bottom:.65rem}
-label{display:block;font-weight:650;font-size:.95rem}
-select,input,textarea{display:block;margin-top:.25rem;max-width:100%;font-size:1rem;font-weight:400;background:#fff;border-color:#628574}
-input:disabled{background:#f2f5ee}footer{padding:1rem 0 3rem;border-top:1px solid var(--line)}
-small{display:block;margin:.75rem 0}
-button{background:var(--g);color:white;min-height:44px;cursor:pointer;padding:.55rem .85rem;border:none;border-radius:.65rem;font:inherit;font-weight:700}
-button:hover{background:var(--gd)}
+main li{margin-bottom:.65rem}
+main label{display:block;font-weight:650;font-size:.95rem}
+main select,main input,main textarea{display:block;margin-top:.25rem;max-width:100%;font-size:1rem;font-weight:400;background:#fff;border-color:#628574}
+input:disabled{background:#f2f5ee}
+main small{display:block;margin:.75rem 0}
+main button{background:var(--g);color:white;min-height:44px;cursor:pointer;padding:.55rem .85rem;border:none;border-radius:.65rem;font:inherit;font-weight:700}
+main button:hover{background:var(--gd)}
 caption{text-align:left;font-weight:bold;margin:0 0 .4rem}
 table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums;background:var(--paper)}
 th,td{text-align:left;padding:.65rem;border-bottom:1px solid #c9d6c7;vertical-align:top}th:first-child{width:36%}thead{background:#dcecdc;color:var(--gd)}tbody th{font-weight:650}
@@ -61,28 +55,134 @@ summary{cursor:pointer;font-weight:650;padding:.4rem 0;min-height:44px}
 .acciones{margin:1rem 0}
 .resultado{background:#fff;border-left:.3rem solid var(--g);padding:.85rem;font-variant-numeric:tabular-nums}
 @media(max-width:600px){
-.cabecera .wrap{gap:.9rem}.cabecera nav{grid-column:1/-1}.cabecera nav a:not(:last-child){margin-right:.9rem}.sello{grid-row:2}.sello img{width:3.7rem}
-.cabecera p{font-size:.72rem}.cabecera nav a:last-child{margin-left:0}
-th,td{font-size:.875rem;padding:.45rem .25rem}select{font-size:1rem;padding-left:.35rem;padding-right:.35rem}
+
+.cabecera p{font-size:.72rem}
+th,td{font-size:.875rem;padding:.45rem .25rem}main select{font-size:1rem;padding-left:.35rem;padding-right:.35rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:719px){.top .pais-bar select{padding:6px 2px 6px 6px}.top .brand-mark{margin-right:3px}}
+#ficha .marca-impresa{display:none}
 @page{size:A4;margin:13mm}
 @media print{
+ #ficha .marca-impresa{display:block;color:#1F5E2E;font:700 9pt/1.35 sans-serif;letter-spacing:.03em;margin:0 0 8pt;border-bottom:1pt solid #1F5E2E;padding:0 0 5pt}
 body{background:white;color:black;font:10pt/1.28 sans-serif}
-header,.skip,.ruta,.intro,section:not(#ficha),footer,button,small{display:none!important}
+body>*:not(main),main>*:not(#ficha),#ficha button,#ficha small{display:none!important}
 main,#ficha,.sheet{margin:0;width:100%;padding:0;border:none;box-shadow:none;background:white}
 .grid{grid-template-columns:1fr 1fr;gap:7pt}
 h2{font-size:17pt}label{font-size:9pt}input,textarea{font:10pt/1.25 monospace;min-height:23pt;padding:3pt;border:1px solid #666}
-textarea{height:63pt}#ficha p{font-size:9pt}
+textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-height:20pt;line-height:1.2}#ficha p{font-size:9pt}
 }
 </style>
 </head>
-<body>
+<body data-root="../">
 <a href="#contenido" class="skip">Saltar al contenido</a>
+<header class="top">
+<div class="bar wrap">
+<a class="brand" href="../index.html"><span class="brand-mark"><img class="logo-for-dark" src="../img/logo-claro.svg" alt="" width="44" height="44"><img class="logo-for-light" src="../img/logo-oscuro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
+<div class="top-actions">
+<a class="btn head-link" href="../afiliados.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 14.2a3.4 3.4 0 1 0 0-6.8 3.4 3.4 0 0 0 0 6.8zm10.2.4a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zM4.8 25.2c.4-3.6 3.2-5.6 6.2-5.6s5.8 2 6.2 5.6H4.8zm10.2-.2c-.2-2.2.4-4.2 1.8-5.4 1.2-.4 2.6-.6 4-.2 2.4.6 3.8 2.4 4.2 5.6h-10z"/></svg></span><span>Afiliados</span></a>
+<a class="btn head-link" href="../registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span>Regístrate</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+</div>
+<label class="pais-bar"><span class="sr">País</span>
+<select class="js-pais" aria-label="Tu país">
+<optgroup label="Donde más nos ven">
+<option value="MX">México</option>
+<option value="US">Estados Unidos</option>
+<option value="CO">Colombia</option>
+<option value="PE">Perú</option>
+<option value="ES" selected>España</option>
+<option value="AR">Argentina</option>
+<option value="VE">Venezuela</option>
+<option value="EC">Ecuador</option>
+<option value="DO">República Dominicana</option>
+<option value="CL">Chile</option>
+</optgroup>
+<optgroup label="También">
+<option value="PY">Paraguay</option>
+<option value="UY">Uruguay</option>
+<option value="BO">Bolivia</option>
+<option value="GT">Guatemala</option>
+<option value="HN">Honduras</option>
+<option value="SV">El Salvador</option>
+<option value="NI">Nicaragua</option>
+<option value="CR">Costa Rica</option>
+<option value="PA">Panamá</option>
+</optgroup>
+</select></label>
+<nav id="site-nav" class="nav" aria-label="Principal">
+<!-- menu:inicio -->
+<a data-nav="inicio" href="/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 14.5 16 6l10 8.5V26h-6.2v-7.2h-7.6V26H6V14.5z"/></svg></span><span class="nav-label">Inicio</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="razas" href="/razas.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.2 21.6c.2-3.4 2.6-6 6.2-6.4 1.5-2.3 1.6-4.6.4-6.8-1.3.3-2.5.2-3.6-.5-1-.7-1.7-1.8-1.8-3.4 2 .9 3.5 1.8 4.4 3 1.3 1.8 1.4 3.9.5 6.2 1.3.5 2.2 1.4 2.6 2.7.5 1.6.2 3.2-.7 4.4-.9 1.2-2.3 1.9-4.2 2.1h-4.2c-2.2-.2-3.8-1.6-3.6-4.3zM22.4 12.2c1.2.4 2 .8 2.4 1.6.6 1.1.5 2.4-.1 3.8.7.5 1.1 1.2 1.2 2.1.2 1.4-.3 2.5-1.2 3.2-1 .8-2.2 1.1-3.6 1.1h-.4c.8-.8 1.3-1.8 1.4-3 .1-1-.2-1.9-.8-2.6.6-1.1.8-2.2.5-3.4-.2-.8-.6-1.5-1.2-2l1.8-.8z"/></svg></span><span class="nav-label">Razas</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-razas" aria-haspopup="true" aria-label="Abrir Razas"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-razas">
+<a href="/razas.html#razas-gallinas">Todas las razas de gallinas</a>
+<a data-nav="pollos" href="/pollos-engorde.html">Pollos de engorde</a>
+<a href="/razas.html#gallos">Gallos</a>
+<a href="/razas.html#comparar-razas">Comparar razas</a>
+<a data-nav="test-razas" href="/test-razas.html">¿Qué raza me conviene?</a>
+<a data-nav="criaderos" href="/criaderos.html">Criaderos por país</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="guias" href="/guias.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Guías</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-guias" aria-haspopup="true" aria-label="Abrir Guías"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-guias">
+<a href="/guias.html">Guías prácticas</a>
+<a data-nav="articulos" href="/blog/">Artículos</a>
+<a href="/blog/proteina.html">Proteína y forraje</a>
+<a data-nav="enfermedades" href="/enfermedades.html">Enfermedades</a>
+<a data-nav="curso" href="/curso.html">Curso gratis</a>
+<a data-nav="recursos-video" href="/youtube/">Recursos de los vídeos</a>
+</div>
+</div>
+<a class="nav-ebooks" data-nav="ebooks" href="/ebooks/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Ebooks</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="herramientas" aria-expanded="false" aria-controls="nav-herramientas" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 8h8v8H6zm12 0h8v8h-8zM6 20h8v6H6zm12 0h8v6h-8z"/></svg></span><span class="nav-label">Herramientas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-herramientas">
+<a data-nav="calculadora" href="/calculadora.html">Calculadora de rentabilidad</a>
+<a data-nav="calculadoras" href="/calculadoras.html">Calculadoras y calendario</a>
+<a data-nav="hoja-puesta" href="/hoja-registro-puesta.html">Hoja semanal de puesta</a>
+<a data-nav="app" href="/app.html">Aplicaciones</a>
+<a data-nav="descargas" href="/descargas/">Descargas gratis</a>
+<a data-nav="juegos" href="/juegos.html">Juegos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="tienda" href="/tienda/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4.5 13.2 16 4.2l11.5 9v14.2h-23V13.2zm2.6 1.4V25h17.8V14.6L16 7.4 7.1 14.6zM12.2 25v-6.4h7.6V25h-7.6z"/></svg></span><span class="nav-label">Tienda</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-tienda" aria-haspopup="true" aria-label="Abrir Tienda"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-tienda">
+<a href="/tienda/">Material avícola en Amazon</a>
+<a data-nav="comparativas" href="/comparativas.html">Comparativas con vídeo</a>
+<a data-nav="merchandising" href="/tienda/merchandising/">Ropa y regalos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="contacto" href="/contacto.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="3.3" fill="currentColor"/><circle cx="23" cy="7.5" r="3.3" fill="currentColor"/><circle cx="23" cy="24.5" r="3.3" fill="currentColor"/><path d="M11.1 14.6 20 8.8M11.1 17.4 20 23.2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="nav-label">Contacto</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-contacto" aria-haspopup="true" aria-label="Abrir Contacto"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-contacto">
+<a href="/faq.html">Preguntas frecuentes</a>
+<a href="/contacto.html#whatsapp">Redes y WhatsApp</a>
+</div>
+</div>
+<!-- menu:fin -->
+</nav>
+</div>
+</header>
+<p id="ref-note" class="ref-note" hidden></p>
 <header class="cabecera">
 <div class="wrap">
-<a class="sello" href="/" aria-label="Granja Rentable, inicio"><img src="/img/logo-claro.svg" alt="Granja Rentable" width="128" height="128"></a>
-<nav aria-label="Principal"><a href="/">Inicio</a><a href="/guias.html">Guías</a><a href="/blog/">Artículos</a><a href="#ficha">Ficha imprimible</a></nav>
 <div><p>Granja Rentable · Cuaderno de campo</p><h1>Datos del lote avícola</h1></div>
 </div>
 </header>
@@ -94,6 +194,7 @@ textarea{height:63pt}#ficha p{font-size:9pt}
 <a href="#calcular">Calculadora de aportes</a>
 <a href="#incubacion">Incubación</a>
 <a href="#caso">Dos lotes simulados</a>
+<a href="#ficha">Ficha imprimible</a>
 </nav>
 <div class="intro">
 <p>Un lote de gallinas produjo 16 huevos más y aun así su tasa de puesta fue menor. El <a href="#caso">ejemplo de los lotes A y B</a> muestra cómo influye el número de aves presentes cada día.</p>
@@ -106,7 +207,7 @@ textarea{height:63pt}#ficha p{font-size:9pt}
 <article><h3>Pollo de engorde · Carne</h3>
 <p>Para calcular la conversión, divide los kg de pienso consumido por los kg de peso vivo ganados en el mismo período. Anota el criterio para las bajas. En 360 machos de la línea parental Ross 308, entre los días 14 y 35, los investigadores utilizaron el peso de las aves muertas o retiradas para ajustar los resultados.</p>
 <p>Si un informe no indica ese ajuste, comprueba el método antes de comparar. El peso vivo ganado y el peso de la canal son magnitudes diferentes.</p>
-<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9092981/">Macelline y cols. (2022), métodos y tabla 5</a> · DOI 10.1016/j.aninu.2022.01.003.</p>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9092981/pdf/#page=1">Macelline y cols. (2022), métodos y tabla 5</a> · DOI 10.1016/j.aninu.2022.01.003.</p>
 <a href="/blog/conversion-alimenticia-pollos-engorde.html">Revisar la conversión en pollos</a></article>
 <article><h3>Gallina · Huevo de mesa</h3>
 <p>Registra la puesta total, los descartes y los huevos aptos. Una caída de ventas puede venir de más descartes aunque la puesta sea estable. Usa los <a href="#puesta">censos de ponedoras</a> y consulta el <a href="#ensayo">ensayo en Lohmann Brown Classic</a> para ver cómo se midió el consumo.</p>
@@ -136,7 +237,7 @@ textarea{height:63pt}#ficha p{font-size:9pt}
 <p>Para estimar el aporte medio del grupo, necesitas el consumo de pienso y la composición de ese mismo alimento. Al <a href="/blog/leer-etiqueta-pienso-aves.html">leer la etiqueta del pienso</a>, comprueba si el análisis corresponde al alimento tal como se ofrece o a su materia seca. Si el análisis está en materia seca, para calcular a mano multiplica los kilos consumidos por la fracción medida de materia seca antes de aplicar la concentración. En la calculadora introduce únicamente concentraciones sobre pienso tal como se ofrece.</p>
 <div class="grid">
 <article><h3>Lisina y metionina</h3><p>Multiplica los kg consumidos por ave y día por los mg del aminoácido por kg de pienso. Obtendrás <strong>mg/ave-día</strong>. Cada punto porcentual supone 10.000 mg/kg. En el ejemplo ficticio del lote A, un 0,79 % equivale a 7.900 mg/kg.</p><p>Distingue aminoácidos totales y digestibles. Compara valores digestibles con el mismo método. Si la etiqueta solo informa de metionina + cistina, no puedes deducir cuánta metionina aporta por separado.</p></article>
-<article><h3>Energía metabolizable</h3><p>Multiplica los kg consumidos por ave y día por las kcal/kg para obtener <strong>kcal/ave-día</strong>. Conserva el sistema de energía declarado. La sigla EMAn identifica la energía metabolizable aparente corregida por balance de nitrógeno, definida en el <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9092981/">estudio de Macelline y colaboradores</a> como AMEn en inglés.</p><p>Si el análisis indica únicamente energía bruta, deja la EMAn sin calcular. Para dos piensos del mismo grupo y período, calcula el aporte de cada uno según su consumo y suma los aportes si las bases coinciden. Usa los cálculos manuales para este caso.</p></article>
+<article><h3>Energía metabolizable</h3><p>Multiplica los kg consumidos por ave y día por las kcal/kg para obtener <strong>kcal/ave-día</strong>. Conserva el sistema de energía declarado. La sigla EMAn identifica la energía metabolizable aparente corregida por balance de nitrógeno, definida en el <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9092981/pdf/#page=1">estudio de Macelline y colaboradores</a> como AMEn en inglés.</p><p>Si el análisis indica únicamente energía bruta, deja la EMAn sin calcular. Para dos piensos del mismo grupo y período, calcula el aporte de cada uno según su consumo y suma los aportes si las bases coinciden. Usa los cálculos manuales para este caso.</p></article>
 </div>
 <details><summary>Codorniz japonesa de puesta · Cómo leer la energía de un ensayo</summary>
 <p>En un ensayo con 540 hembras de codorniz japonesa de la línea Fujikura, <a href="https://link.springer.com/article/10.1007/s11250-026-05412-z">Ton y colaboradores (2026)</a> separaron dos fases de puesta en la tabla 2, de 60 a 172 y de 173 a 285 días de edad. En la segunda fase, la relación entre energía de la dieta y consumo de pienso varió según el nivel de lisina digestible. Una media general oculta esa interacción.</p>
@@ -297,11 +398,11 @@ textarea{height:63pt}#ficha p{font-size:9pt}
 <tr><th scope="row">Energía</th><td>239 kcal</td><td>236 kcal</td></tr>
 <tr><th scope="row">Lisina digestible</th><td>627 mg</td><td>617 mg</td></tr>
 </tbody></table>
-<p id="fuente-ensayo"><strong>Fuente de las medias y los valores de <em>p</em>.</strong> Scappaticcio y colaboradores (2022), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9563188/pdf/#page=4">tabla 2, página 4 del PDF</a>, <em>Poultry Science</em> 101(12), 102197. <a href="https://pubmed.ncbi.nlm.nih.gov/36244207/">DOI 10.1016/j.psj.2022.102197</a>.</p>
+<p id="fuente-ensayo"><strong>Fuente de las medias y los valores de <em>p</em>.</strong> Scappaticcio y colaboradores (2022), <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9563188/pdf/#page=4">tabla 2, página 4 del PDF</a>, <em>Poultry Science</em> 101(12), 102197. <a href="https://www.sciencedirect.com/science/article/pii/S0032579122004862">DOI 10.1016/j.psj.2022.102197</a>.</p>
 <p>Con el pienso más concentrado, las aves consumieron 2,7 g menos de alimento al día (<em>p</em> = 0,003). Para la energía ingerida (<em>p</em> = 0,210) y la lisina digestible ingerida (<em>p</em> = 0,093), el ensayo no detectó una diferencia al nivel del 5 % en esta fase. Esto tampoco demuestra equivalencia entre dietas.</p>
 <details><summary>Cómo contrastar una etiqueta con las referencias</summary>
 <p>En las páginas 14 y 15 de la <a href="https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20SPN.pdf#page=14">guía comercial Hy-Line Brown de diciembre de 2025 (PDF)</a>, localiza un aminoácido por día y después su concentración para distintos consumos. Comprueba la fase, la línea genética y si estás leyendo la fila de aminoácidos digestibles o totales.</p>
-<p>La revisión de <a href="https://pubmed.ncbi.nlm.nih.gov/33770542/">Macelline y colaboradores (2021), <em>Poultry Science</em>, DOI 10.1016/j.psj.2021.101036</a>, documenta cómo varían las estimaciones según la edad, la genética, la dieta y el método. Un promedio del lote tampoco permite conocer el consumo de cada gallina.</p>
+<p>La revisión de <a href="https://www.sciencedirect.com/science/article/pii/S0032579121000705">Macelline y colaboradores (2021), <em>Poultry Science</em>, DOI 10.1016/j.psj.2021.101036</a>, documenta cómo varían las estimaciones según la edad, la genética, la dieta y el método. Un promedio del lote tampoco permite conocer el consumo de cada gallina.</p>
 </details>
 </section>
 <section id="incubacion"><h2>3. ¿Qué proporción de la tanda llegó a nacer?</h2>
@@ -348,9 +449,11 @@ textarea{height:63pt}#ficha p{font-size:9pt}
 </div>
 <p>Ambas listas permiten evaluar si los autores describen el estudio con detalle suficiente. No descartan sesgos. Con una sola nave por dieta, el efecto de la nave y el de la dieta quedan confundidos aunque midas miles de gallinas.</p>
 <details><summary>Cómo comparar observaciones de bienestar con muestras desiguales</summary><p>En otra auditoría simulada, se observó pérdida marcada de plumaje en 12 de 80 ponedoras de una nave y 8 de 25 de otra. Las proporciones son del 15 % y del 32 %. La primera tiene más casos observados, pero la segunda tiene mayor proporción en su muestra. Verifica selección, zona corporal, escala y concordancia entre observadores antes de extrapolar los resultados.</p></details>
-<p>Los dictámenes de la EFSA (2023) describen indicadores como el estado del plumaje en <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7789">ponedoras (DOI 10.2903/j.efsa.2023.7789)</a> (<a href="https://www.efsa.europa.eu/en/plain-language-summary/welfare-laying-hens">resumen oficial</a>) y la locomoción en <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7788">pollos de engorde (DOI 10.2903/j.efsa.2023.7788)</a> (<a href="https://www.efsa.europa.eu/sites/default/files/2023-02/efs2-7788.pdf">texto íntegro en PDF</a>). Comprueba si la población y el alojamiento son comparables. Un indicador aislado no identifica la causa ni establece por sí solo un requisito legal.</p>
+<p>Los dictámenes de la EFSA (2023) describen indicadores como el estado del plumaje en <a href="https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7789">ponedoras (DOI 10.2903/j.efsa.2023.7789)</a> (<a href="https://www.efsa.europa.eu/sites/default/files/2023-02/7789-pls-laying-hens.pdf">resumen oficial en PDF</a>) y la locomoción en <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7788">pollos de engorde (DOI 10.2903/j.efsa.2023.7788)</a> (<a href="https://www.efsa.europa.eu/es/plain-language-summary/welfare-broilers-farm">resumen oficial en español</a>). Comprueba si la población y el alojamiento son comparables. Un indicador aislado no identifica la causa ni establece por sí solo un requisito legal.</p>
 </section>
-<section id="ficha"><h2>Ficha de datos del lote</h2>
+<section id="ficha">
+<p class="marca-impresa">Granja Rentable · granjarentable.com/datos-del-lote/ · 16/12/2026</p>
+<h2>Ficha de datos del lote</h2>
 <p>Registra una especie, un destino y un lote por ficha. Añade otra por cada tanda. En engorde, anota los pesajes y la unidad. En puesta, distingue el total de huevos de los vendibles. Marca «no aplica» donde corresponda. Usa códigos anónimos. Completa esta ficha por separado. No copia los datos de la calculadora ni guarda un historial.</p>
 <div class="sheet"><div class="grid">
 <label>Especie y destino del producto<input maxlength="24" autocomplete="off"></label>
@@ -373,5 +476,88 @@ textarea{height:63pt}#ficha p{font-size:9pt}
 <button type="button" onclick="window.print()">Imprimir ficha o guardar en PDF</button></div>
 </section>
 </main>
-<footer class="wrap">Granja Rentable · Cotejo documental de ChatGPT del <time datetime="2026-12-16">16 de diciembre de 2026</time>. Material educativo pendiente de revisión veterinaria. No sustituye una evaluación profesional.</footer>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div>
+<p class="foot-brand">Granja Rentable</p>
+<p>Juan Pablo González García<br>NIF 78701119H<br>Calle Juan Rumeu García 6 bajo<br>38008 Santa Cruz de Tenerife, España</p>
+<p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
+</div>
+<div>
+<!-- pie-sitio:inicio -->
+<div class="foot-grupos">
+<div>
+<p class="foot-brand">Razas</p>
+<ul>
+<li><a href="/razas.html">Razas de gallinas</a></li>
+<li><a href="/pollos-engorde.html">Pollos de engorde</a></li>
+<li><a href="/razas.html#gallos">Gallos</a></li>
+<li><a href="/razas.html#comparar-razas">Comparar razas</a></li>
+<li><a href="/test-razas.html">¿Qué raza me conviene?</a></li>
+<li><a href="/criaderos.html">Criaderos por país</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Guías</p>
+<ul>
+<li><a href="/guias.html">Guías prácticas</a></li>
+<li><a href="/blog/">Artículos</a></li>
+<li><a href="/blog/proteina.html">Proteína y forraje</a></li>
+<li><a href="/enfermedades.html">Enfermedades</a></li>
+<li><a href="/curso.html">Curso gratis</a></li>
+<li><a href="/youtube/">Recursos de los vídeos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Ebooks y tienda</p>
+<ul>
+<li><a href="/ebooks/">Ebooks</a></li>
+<li><a href="/tienda/">Material avícola en Amazon</a></li>
+<li><a href="/comparativas.html">Comparativas con vídeo</a></li>
+<li><a href="/tienda/merchandising/">Ropa y regalos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Herramientas</p>
+<ul>
+<li><a href="/calculadora.html">Calculadora de rentabilidad</a></li>
+<li><a href="/calculadoras.html">Calculadoras y calendario</a></li>
+<li><a href="/hoja-registro-puesta.html">Hoja semanal de puesta</a></li>
+<li><a href="/lista.html">Lista y calendario</a></li>
+<li><a href="/app.html">Aplicaciones</a></li>
+<li><a href="/descargas/">Descargas gratis</a></li>
+<li><a href="/juegos.html">Juegos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Sobre y legal</p>
+<ul>
+<li><a href="/quienes-somos.html">Quiénes somos</a></li>
+<li><a href="/contacto.html">Contacto</a></li>
+<li><a href="/faq.html">Preguntas frecuentes</a></li>
+<li><a href="/cuenta.html">Mi cuenta</a></li>
+<li><a href="/afiliados.html">Afiliados</a></li>
+<li><a href="/registro.html">Regístrate</a></li>
+<li><a href="/aviso-legal.html">Aviso legal</a></li>
+<li><a href="/privacidad.html">Privacidad</a></li>
+<li><a href="/cookies.html">Cookies</a></li>
+<li><a href="/condiciones-venta.html">Condiciones de venta</a></li>
+<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>
+<li><a href="#" data-cookie-config>Configurar cookies</a></li>
+<li><a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp +34 656 267 726</a></li>
+<li><a data-social="youtube" href="https://www.youtube.com/@GranjaRentable">YouTube</a></li>
+<li><a data-social="facebook" href="https://www.facebook.com/GranjaRentable">Facebook</a></li>
+<li><a data-social="instagram" href="https://www.instagram.com/granjarentable">Instagram</a></li>
+<li><a data-social="x" href="https://x.com/juanpab10242455">X</a></li>
+<li><a data-social="tiktok" href="https://www.tiktok.com/@granjarentable">TikTok</a></li>
+</ul>
+</div>
+</div>
+<!-- pie-sitio:fin -->
+</div>
+</div>
+<p class="copy wrap">© 2026 Granja Rentable.</p>
+</footer>
+<script src="../js/config.js?v=20261214-nav"></script>
+<script src="../js/site.js?v=20261214-nav"></script>
 </body></html>

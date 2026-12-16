@@ -114,3 +114,10 @@ location.hash = '#paises';
 window.hashchange();
 assert.deepEqual(actual(), []);
 console.log(fichas.length, 'fichas iniciales y', parciales.length, 'parciales enlazadas sin JS. Correctas la búsqueda, la navegación y la selección por ancla.');
+
+assert.deepEqual(html.match(/<h1[^>]*>.*?<\/h1>/gs), ['<h1>Normativa avícola por país y escala</h1>']);
+for (const tag of ['header','footer','main']) assert.equal(html.match(new RegExp('<'+tag+'[ >]','g'))?.length, 1, tag);
+assert.ok(html.includes('src="/img/logo-claro.svg"'));
+assert.ok(html.includes('<link rel="canonical" href="https://granjarentable.com/normativa-avicola/index.html">'));
+assert.ok(html.includes('<meta name="robots" content="index,follow">'));
+assert.doesNotMatch(html, /noindex/i);

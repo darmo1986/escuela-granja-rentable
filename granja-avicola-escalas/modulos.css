@@ -1,6 +1,6 @@
 @font-face{font-family:Inter;src:url('/css/fuentes/inter-latin.woff2') format('woff2');font-weight:400 800;font-display:swap}
 @font-face{font-family:'Source Serif 4';src:url('/css/fuentes/source-serif-4-latin.woff2') format('woff2');font-weight:400 700;font-display:swap}
-:root{--ink:#1a2820;--green:#1f5e2e;--deep:#0f3d1c;--mint:#e7f3ea;--gold:#e5c363;--line:#d5ded2;--paper:#fffcf6;--muted:#3a4c43}
+:root{--ink:#1a2820;--green:#1f5e2e;--deep:#0f3d1c;--mint:#e7f3ea;--gold:#c4a035;--gold-ink:#2b2205;--line:#e3dace;--paper:#fffcf6;--muted:#3a4c43}
 *{box-sizing:border-box}
 body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.65 Inter,system-ui,sans-serif;overflow-wrap:anywhere}
 :focus-visible{outline:3px solid #aa5700;outline-offset:4px}
@@ -15,7 +15,7 @@ header{background:#fff;border-bottom:1px solid var(--line)}
 .brand{text-decoration:none;letter-spacing:-.03em;font-size:1.26rem;color:var(--deep);font-weight:800}
 .brand img{border-radius:50%}
 nav a,.button{display:inline-flex;align-items:center;min-height:44px}
-.bar nav{gap:1.2rem}
+.bar nav{gap:1.2rem;max-width:100%}
 .hero{margin:1.5rem 0 1rem;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(1.2rem,4vw,3rem);align-items:center;padding:clamp(1.3rem,4.7vw,3.8rem);border-radius:1.5rem;background:linear-gradient(123deg,var(--deep),var(--green));color:white}
 h1,h2{font-family:'Source Serif 4',Georgia,serif;line-height:1.09;letter-spacing:-.035em;margin:.4rem 0 1rem}
 h1{font-size:clamp(2rem,5vw,3.55rem);text-wrap:balance;color:white}
@@ -25,7 +25,7 @@ p{margin:.65rem 0;max-width:76ch}
 .mark{font-size:.77rem;letter-spacing:.11em;text-transform:uppercase;font-weight:800;color:var(--green)}
 .hero .mark{color:#f4d683}
 .button,.sections a{padding:.62rem 1rem;border-radius:.65rem;font:inherit;font-weight:700;line-height:1.4;border:1px solid var(--green);cursor:pointer;text-decoration:none}
-.button{background:var(--gold);color:var(--deep);margin-top:.6rem;border:none}
+.button{background:var(--gold);color:var(--gold-ink);margin-top:.6rem;border:none}
 .button:hover{background:#f9dd8b}
 .hero :focus-visible{outline-color:white}
 .sections a{background:white;color:var(--green);border:1px solid var(--line)}
@@ -34,14 +34,14 @@ p{margin:.65rem 0;max-width:76ch}
 .chart svg{display:block;width:100%;height:auto}
 .chart figcaption{font-size:.92rem;color:#eff8ef;padding:.55rem .25rem .25rem}
 .chart text{font:650 17px Inter,system-ui,sans-serif;fill:white}
-.chart .value{font-size:22px;fill:var(--gold);font-weight:750}
+.chart .value{font-size:22px;fill:#f4d683;font-weight:750}
 .sections{font-size:.94rem;gap:.5rem}
 section{margin:3.3rem 0;scroll-margin-top:1.4rem}
 .three,.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.2rem 0}
 .two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .card,.memo{background:white;border:1px solid var(--line);border-radius:1rem;padding:clamp(1rem,2.5vw,1.55rem)}
 .card p:last-child,.memo p:last-child{margin-bottom:0}
-.num{display:inline-grid;place-items:center;background:var(--mint);color:var(--green);height:2.4rem;font-weight:800;border-radius:.65rem;padding:0 .7rem}
+.num{display:inline-grid;place-items:center;background:var(--mint);color:var(--green);min-height:2.4rem;font-weight:800;border-radius:.65rem;padding:0 .7rem}
 .card h3{color:var(--deep)}
 .memo{background:var(--mint);border:none;margin-top:1rem}
 .alert{background:#f9f0d7;border-left:4px solid #b48916;padding:.9rem 1.2rem;border-radius:0 .7rem .7rem 0}
@@ -71,6 +71,9 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0 2.5rem}
  .hero,.three{grid-template-columns:1fr}
  .hero .chart{max-width:32rem}
  .three{gap:.7rem}
+}
+@media screen and (max-width:68rem){
+ caption{display:block;width:100%}
  table,tbody,tr,th,td{display:block;width:100%}
  thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
  table{background:transparent}
@@ -83,7 +86,16 @@ footer{border-top:1px solid var(--line);padding:1.3rem 0 2.5rem}
  .hero{margin-top:.8rem}.chart{padding:1rem}
  .bar nav,.sections{gap:.6rem}
  .sections a{padding:.6rem .7rem}
+ .bar nav{width:100%;justify-content:space-between}
+ ol,ul{padding-inline-start:1.25rem}
+ .card,.memo,.check{padding:1rem}
+ .num{max-width:100%}
  section{margin:2.5rem 0}
+}
+@media(max-width:23rem){
+ .bar nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 .6rem}
+ .bar nav a{justify-content:center}
+ .sections a{width:100%}
 }
 @media print{
  .skip,nav,.button,.chart,footer a{display:none!important}

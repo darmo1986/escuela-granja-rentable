@@ -1,24 +1,85 @@
 {
   "encargo": 22,
-  "variante": "A",
+  "variante": "Serie profesional, salud y normativa. Compilación aislada",
   "base": "eca6b964b0d5e12e2b808a765a7c22d2b5291319",
-  "arbol_flujos_de_contenido": "d53c52a86e7dcc3b8734a6b81c78dffaf1fb1c3a",
   "heads": {
-    "638": "2ebe4186d7ad56c6648557736a2a3cda67e217f7",
-    "648": "67c210b15cd9c546ccdafa25bd2ad22065adc07c",
-    "650": "ea79101f3cbc16bd214857500903bf5dfb1107e1",
+    "638": "cca1ec38b4ce207f6e909c5f5e4b7a0e7f4dd1d3",
+    "648": "c1987ede1321de93c1f9912887a4110008c9fef5",
     "651": "a8e6edd7a5983d7c23876e1e17ba796d1c4320b5",
-    "652": "abafee7fb76067c6e0a7d7226e32a03ec71bce6f",
-    "654": "089f613b7abb2f185952464794617422b281c6e0",
-    "655": "ded6cdac16d8e5de21e921d2ce486a07dc4209d8",
-    "657": "cde5a3d9a78188d89f1080fb74f49cbc552a23bd",
+    "652": "5f0b644d5b70f18e0cb4acd6d601edc05e7f6ed6",
+    "653": "dd2eff1473ce361c452306d19516ef469a8e78f7",
+    "654": "cc018adcd534051ab0415d017c9c264ce2ac9b71",
+    "655": "b667df626aba4810f54138600cf75dd28bc7342d",
+    "656": "a4c72ef62dc0fe75a03901afd13d012531b1c459",
+    "657": "7b546684374cf7a9dc7746e439064c9d7648ca65",
     "659": "ac351b69817271e0e8e6a57a9eb214fa91e2dbd3",
-    "660": "699f66b678b99499870d642df9a1907cd6c39dab",
-    "661": "5f982fd0f653a8efca4a47ad91f30148b611b1ea"
+    "660": "1e8c4c97115703f7a90cdef80731952bcebc58d1",
+    "661": "cf9e623e094376da1e1f905471d635824fbe3e98",
+    "662": "6438bdbd8496d9f60ee3ac8bc051133d51ae3281"
   },
   "frente_normativa": "651+654, absorbe 659; no aplica 650",
-  "omitido": "sitemap.xml se regenera; no se usan salidas XML anteriores",
+  "omitido": "No se aplica #650 ni #658. #659 ya está recogido por #651. El XML se comprueba después de cada generación.",
   "rutas_delta": [
+    [
+      "_articulos/2026-11-05-brinsea-ecoglow-600-placa-calor-pollitos.md",
+      "1daf16f2ba8caac2b41940501be191d753423557",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-copas-lilclucker-bebedero-montaje-presion.md",
+      "c66619e25ea19de58745824022c53f148425e3d3",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-farm-innovators-hb-60p-bebedero-calefactable.md",
+      "b27f8eb00ee6666da59c5394ad7d1ba33dbb2af1",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-govee-h5075-higrometro-bluetooth-limites.md",
+      "a18c774a6d1b303bc0ea0cfac9df4c38be665ba2",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-grandpas-feeders-comedero-pedal-guia.md",
+      "a5728603b81c6ae38917c4147083f8c2a6df7355",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-guantes-rapicca-16-pulgadas-medidas-limites.md",
+      "e100f7f3c8f63f6547de1051c9504863a20b7d16",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-harris-farms-nurture-right-360-guia.md",
+      "65b3126e36a05a20e88257d1e0c52b22b1332c6a",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-kat-sense-covered-rat-trap-datos-verificar.md",
+      "1589344c474a4c8f154c0d8c0bd33dc1bac4a47c",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-malla-land-guard-media-pulgada-gallinero.md",
+      "e8610f6544ddb599cab3b6f67de7162736ad40aa",
+      "100644",
+      656
+    ],
+    [
+      "_articulos/2026-11-05-manna-pro-fresh-flakes-cama-pino-aves.md",
+      "4d787036909d2345f831fdf3c554c1232ac6363b",
+      "100644",
+      656
+    ],
     [
       "_articulos/2026-12-08-coriza-infecciosa-moquillo-ojos.md",
       "b7d257495edc83fdb72610d913af2527f195a383",
@@ -87,7 +148,7 @@
     ],
     [
       "_documentacion/datos-lote-20261216.md",
-      "2e3b3dd675c90333705486dd9fabdca425c76c95",
+      "2a17d18baa9600b05a3b99b52f6254fe4ecc1de5",
       "100644",
       648
     ],
@@ -98,8 +159,20 @@
       657
     ],
     [
+      "_documentacion/licencias/alimentacion-automatica-20261216.md",
+      "8b4b42c676ff78d046d9b989308b4c998034cdac",
+      "100644",
+      653
+    ],
+    [
+      "_documentacion/listado-profesional-20261216.md",
+      "e1030f1644b785f4a9f703f9e3061469d754cb47",
+      "100644",
+      657
+    ],
+    [
       "_documentacion/maquinaria-de-nave-20261216.md",
-      "90d1dd33b503c60364c4bca7378a2f3e0f9f0dc1",
+      "2622edb8483577bddad04883dbc2d43c6b4f73fc",
       "100644",
       660
     ],
@@ -116,46 +189,52 @@
       652
     ],
     [
+      "_fuentes/enfermedades/LEEME.md",
+      "2da49132a9004771b1ef51421a5b0ac1d7848ae2",
+      "100644",
+      638
+    ],
+    [
       "_fuentes/enfermedades/articulos.json",
-      "f0b20404c7c623824a01034db228ca959de016ad",
+      "900a7ec4db6cb3787415396eb4a37fb46a054c33",
       "100644",
       638
     ],
     [
       "_fuentes/enfermedades/auditoria-20261216.md",
-      "c01f9e71a39683f3b3e6d8c9970ea85817ac59d0",
+      "efcc4638bc213bdf39c39b3073725384fcbdd33e",
       "100644",
       638
     ],
     [
       "_fuentes/enfermedades/bienestar.json",
-      "7fb6a48bf0798905ca44d148e90e7cd44048cf9a",
+      "4bc4c282ba09bd3ec41b73eef9f62f0d572d2a4d",
       "100644",
       638
     ],
     [
       "_fuentes/enfermedades/conciliacion-paquete-29-20261216.md",
-      "12d11e7a2a05747ac1308ddd9fb112f6d582f845",
+      "16279d04c48cac9ce59162f2917d47b8c8403c99",
       "100644",
       638
     ],
     [
       "_fuentes/enfermedades/construir.js",
-      "1c7e2aabefee400ba61b814a8bbf6d630134677d",
-      "100644",
-      638
-    ],
-    [
-      "_fuentes/enfermedades/LEEME.md",
-      "0c9ec4843975388910dbb0337db032f854a1504c",
+      "52a5eb35760186d124ef66542a418240abad454e",
       "100644",
       638
     ],
     [
       "_fuentes/enfermedades/validar.js",
-      "f53d3348bacce21d225f54ab47ecfd73a622e174",
+      "24241819b54758ae390ab073acf537026ea3a8dd",
       "100644",
       638
+    ],
+    [
+      "_fuentes/granja-avicola-escalas/cotejo-escalas-20261216.md",
+      "0863fa4de80cbc22a90c25b7f4a66831506b1639",
+      "100644",
+      655
     ],
     [
       "_fuentes/granja-avicola-escalas/propuesta-gallinas-ponedoras-no-publicar.md",
@@ -176,22 +255,82 @@
       655
     ],
     [
+      "blog/README.md",
+      "79d2d4aa39bf9fa354dc2e32c34005aa71f8e25e",
+      "100644",
+      652
+    ],
+    [
+      "blog/brinsea-ecoglow-600-placa-calor-pollitos.html",
+      "092b95f832bbd8dca9b41926faa3e50504af9838",
+      "100644",
+      656
+    ],
+    [
+      "blog/copas-lilclucker-bebedero-montaje-presion.html",
+      "3d9266bd65cc5b4672c6fcc51f7b6f351103ae54",
+      "100644",
+      656
+    ],
+    [
       "blog/coriza-infecciosa-moquillo-ojos.html",
       "82346ccba65922ce4de2b7fc3a3629d55ade517c",
       "100644",
       638
     ],
     [
-      "blog/generar.py",
-      "414f586e0c4c34eccdcd20b6e4103be7082f8f8c",
+      "blog/farm-innovators-hb-60p-bebedero-calefactable.html",
+      "d18e49aba23774c57d42ba318917129b2b82716b",
       "100644",
-      "651/659+652"
+      656
+    ],
+    [
+      "blog/generar.py",
+      "65beed68b8529b74895d62eb21bece70c4504f3a",
+      "100644",
+      "651+652"
+    ],
+    [
+      "blog/govee-h5075-higrometro-bluetooth-limites.html",
+      "ac4f4c34db33295006bbe384ad23bf00818e7168",
+      "100644",
+      656
+    ],
+    [
+      "blog/grandpas-feeders-comedero-pedal-guia.html",
+      "b01450238420be298bca76788355e6cdd48f458b",
+      "100644",
+      656
+    ],
+    [
+      "blog/harris-farms-nurture-right-360-guia.html",
+      "c758c48add8a6852ccac4515701c3639d0fa280a",
+      "100644",
+      656
+    ],
+    [
+      "blog/malla-land-guard-media-pulgada-gallinero.html",
+      "c385179a1c1796a9ce245ddf649893be007817e5",
+      "100644",
+      656
+    ],
+    [
+      "blog/manna-pro-fresh-flakes-cama-pino-aves.html",
+      "c5ab51935997f21c4be4844cadfe0778b5312987",
+      "100644",
+      656
     ],
     [
       "blog/plantillas/clasificacion.json",
       "c72104ae20e26d9a3fa85bc59be9cc9ece5435e7",
       "100644",
       652
+    ],
+    [
+      "blog/pruebas/comprobar_alimentacion_automatica.cjs",
+      "0781987e7c6b6ff17a65fb9aaf3375e14f104767",
+      "100644",
+      653
     ],
     [
       "blog/pruebas/comprobar_aportes.js",
@@ -201,7 +340,7 @@
     ],
     [
       "blog/pruebas/comprobar_enfermedades.py",
-      "c976d7ae4208cd7302ff15a06897409745460d76",
+      "4913f89295d6f65712bca5c0f08ce0cf719676ed",
       "100644",
       638
     ],
@@ -213,25 +352,37 @@
     ],
     [
       "blog/pruebas/comprobar_maquinaria.cjs",
-      "e1414aace9cb234e05eba2e02c532cb0f2c7831b",
+      "f2cf2f7c8a5ee2d82ac87b58166a7bc44d452c29",
       "100644",
       660
     ],
     [
       "blog/pruebas/comprobar_menu_paises.js",
-      "52c80610b4b74556f3be6fd29c934d15b0ec99a3",
+      "4dc69de27e8df7a583b3dc7a7dbd10318d16ec73",
       "100644",
       654
     ],
     [
       "blog/pruebas/comprobar_pilar_ponedoras.py",
-      "879e7659c22ec277d5466dd0731cee15aa6df923",
+      "3001cda89f1b2efded3b4f088f19e9e99b9ca863",
       "100644",
       655
     ],
     [
+      "blog/pruebas/comprobar_serie_profesional.py",
+      "4da03e59fd0f6cf5191c483f1846ccf7936e6594",
+      "100644",
+      657
+    ],
+    [
+      "blog/pruebas/comprobar_zona_academica.cjs",
+      "9920191eba02f3ed56cec9313088e13044bc67cb",
+      "100644",
+      661
+    ],
+    [
       "blog/pruebas/test_clasificacion.py",
-      "d1bf3a2c6cfad8012f51a6ce6b04f4f95193465a",
+      "dfc9098dc8cb962fa08b6083e1ff450b824ac91d",
       "100644",
       652
     ],
@@ -249,15 +400,9 @@
     ],
     [
       "blog/pruebas/validar_salud.js",
-      "2d9f2a49f6524e3a2bbc8e3de5a171a3217e3a35",
+      "7d3d23d1b1825cc81431c2305d8b1cc936f95173",
       "100644",
       638
-    ],
-    [
-      "blog/README.md",
-      "79d2d4aa39bf9fa354dc2e32c34005aa71f8e25e",
-      "100644",
-      652
     ],
     [
       "css/blog-buscar.css",
@@ -273,253 +418,325 @@
     ],
     [
       "css/fichas-salud.css",
-      "f77e96cf8cab1bcab469270bcd6ce27fa6742a12",
+      "21a2e7629b76502294c734cf3d82553d35e94637",
       "100644",
       638
     ],
     [
       "datos-del-lote/index.html",
-      "22525eab60f040d49e950e319c5e0dd943f83e99",
+      "92095fc0099e4aed74241b8a6c9ed49af9e5c4bb",
       "100644",
       648
     ],
     [
       "enfermedades.html",
-      "ab24d0efbeedb5f195e0b255877c0b44a6ec5f32",
+      "876d14f2ddfa6c5316283598453e5d11a5f90503",
       "100644",
       638
     ],
     [
       "enfermedades/acaro-rojo.html",
-      "deaa7b1b468853a918a697ae3a6733c1f78cfca6",
+      "b6c271eac7913b39588e9bd56c825ff15fcb0db1",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/ascitis-engorde.html",
+      "d7d5c53a916a709416c2e13b3c4c1fa39a153fc4",
       "100644",
       638
     ],
     [
       "enfermedades/bienestar-codorniz-japonesa-golpes-recinto.html",
-      "77fc9a4dec4f79ccfd7b98dba356ead05b793093",
+      "40343758bdd2f46afa323326ceced82edc6dd6c6",
       "100644",
       638
     ],
     [
       "enfermedades/bienestar-codorniz-japonesa-lesiones-plantares.html",
-      "85a7e094f9c534b41bf20da00447b0fbfd3c0c9d",
+      "490667cff4fee47efa42763bb8d7f48c15f62abf",
       "100644",
       638
     ],
     [
       "enfermedades/bienestar-codorniz-japonesa-picaje-reproductoras.html",
-      "1379579d396df4d2e859a270516974a29860dc1c",
+      "d187d78962c4d5cfe5f499c5b4093ba7b1f9c4cd",
       "100644",
       638
     ],
     [
       "enfermedades/bienestar-gallina-ponedora-picaje.html",
-      "4639909b0b41d37696911ba5e8ac2a040dfb7cbe",
+      "1890d2088baf066d5bc3fc2221257e043bfcfe4e",
       "100644",
       638
     ],
     [
       "enfermedades/bienestar-pollo-engorde-arranque-agua.html",
-      "a7eb79c144e14d4df5511602f4d385e1444c7afa",
+      "4371a5607069d9faa2a38c064ddfadbbb5027b40",
       "100644",
       638
     ],
     [
       "enfermedades/bienestar-pollo-engorde-crecimiento-cojera.html",
-      "e65b7e6ba8526589bfba91ca6d1f238d704989fb",
+      "76206652619eb801dc438251dacf2edcf1768bee",
       "100644",
       638
     ],
     [
       "enfermedades/bienestar-pollo-engorde-final-calor.html",
-      "f70f3cf1e02a11c4a2b3dfd387b39d7c683426b1",
+      "a0ec33f807e190a663c22f08918a86d68217643f",
       "100644",
       638
     ],
     [
       "enfermedades/bienestar-pollo-engorde-sindrome-ascitico.html",
-      "21e0c2516bd30f1097bfbc2ea1eeb0627e54f9b0",
+      "b93cf4c89a52974884764c712627b66ed7564637",
       "100644",
       638
     ],
     [
       "enfermedades/bronquitis.html",
-      "cb1b8bc57f59ac687130d4d0ee6bc7bdd9c94211",
+      "8791146f6628a55b57652026d2fa82c7847a44f2",
       "100644",
       638
     ],
     [
       "enfermedades/carencias.html",
-      "22d34579b85adf4075807ef3a931837a4e8b17b3",
+      "0bbae1bc0abafa20a7464b30766c0f362e2d273f",
       "100644",
       638
     ],
     [
       "enfermedades/categoria/carencias.html",
-      "117f042af005270f272f8d03b3b615384d2e64e8",
+      "09d8b3293b17315c201b15a1405786a76821f86f",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/categoria/codorniz.html",
+      "b8d547a2c870adc0403db05928d85b269b9795ec",
       "100644",
       638
     ],
     [
       "enfermedades/categoria/digestivas.html",
-      "ccac2f5ffc65f435b22db0c2fb5a3c5d1549b57f",
+      "937332782de8e26171f2459d12f6b9081e2fcddf",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/categoria/engorde-fases.html",
+      "6f46001916085835d8981755499d9b48c1a8cd0c",
       "100644",
       638
     ],
     [
       "enfermedades/categoria/parasitarias.html",
-      "09ed0f108c2e06c305fd8ae49005f9f2776183a2",
+      "3e6ac865122b37fe23128f3b1cb10b238b80ee9e",
       "100644",
       638
     ],
     [
       "enfermedades/categoria/patas.html",
-      "ea42977521d957a844966785952a8474838db6b7",
+      "b3ea76446ffdc72241646b1e44f9894b59685ff8",
       "100644",
       638
     ],
     [
       "enfermedades/categoria/pollitos.html",
-      "b9e2b3180409aa3d2aca743690427a960cda6122",
+      "64e4135c355e9ff419c729efeccfa01ab6bdde69",
       "100644",
       638
     ],
     [
       "enfermedades/categoria/puesta.html",
-      "94c89ea78923a59f81a418d685512109f434312e",
+      "7a6fd0bf7bf4423c61817bc9b21e86175dd4e1c2",
       "100644",
       638
     ],
     [
       "enfermedades/categoria/respiratorias.html",
-      "26c14fab59921a290356203b3aa2c9b63b419d89",
+      "84bfa9be3fb36cce7d608071cb9cde804a293f2f",
       "100644",
       638
     ],
     [
       "enfermedades/categoria/viricas.html",
-      "b0944ac54288dac39d681eed65b1ec3d2368f579",
+      "6b15d6b72103a7b42aed1569d601b25a807f2b29",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/coccidiosis-codorniz-japonesa.html",
+      "08d268b994f9316cf6ae04790713ed567079a320",
       "100644",
       638
     ],
     [
       "enfermedades/coccidiosis.html",
-      "718877d9491f18fb3bcb3494d5b2ab9e916a7744",
+      "3382be9076c2fc535925315026716ff286fc6057",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/colera-aviar.html",
+      "09b23e08a0f51951b7511ef9fb87c0b420185c9b",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/colibacilosis.html",
+      "07fc231633a84f7c2c54f1e6955b18a71c034550",
       "100644",
       638
     ],
     [
       "enfermedades/coriza.html",
-      "a79d075884c70d43c5b9497e253177ed65a4e915",
+      "95f02f9db5d288fd2651dbe219ea7b5f29c8831f",
       "100644",
       638
     ],
     [
       "enfermedades/digestivas.html",
-      "ebc0463f22adfc7da4d368e0659979f133664d2a",
+      "fe7460957276b1e85b946b23ed5d5ff9bd9850dd",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/enteritis-necrotica.html",
+      "cf9e8ef91c055662f0448b3fd6b7025d85656b3c",
       "100644",
       638
     ],
     [
       "enfermedades/gripe-aviar.html",
-      "b3584b8d86ccee735f3b58c47bd1279dbabb4e1b",
+      "36be0f1f4b71b2407b7edc3bc6333710a4b0e1f4",
       "100644",
       638
     ],
     [
       "enfermedades/gumboro.html",
-      "7762c71baad417ec7052a3c9bc321f2ecda2990b",
+      "4b4e69349ad46bba9f5169900976aa5589abc7de",
       "100644",
       638
     ],
     [
       "enfermedades/huevo-retenido.html",
-      "17b270be611153d5ad4cbaafbec7d1b0882ded82",
+      "8339021554470c8b75769b73865a5b9903436410",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/laringotraqueitis.html",
+      "6ad01d0fa357e4b8e19307d4c66a83545ef65805",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/lesiones-codorniz-japonesa.html",
+      "f9eb2e2861b0b689b7c407ac246e777c1ef9b9f4",
       "100644",
       638
     ],
     [
       "enfermedades/lombrices.html",
-      "8f1a44aee1c2fc9a6d66110ee2e3c0eeb6821f13",
+      "8a463f650e16bf5ebc25efbff795fca5d6afbd13",
       "100644",
       638
     ],
     [
       "enfermedades/marek.html",
-      "3e9f3f637f85fa974022c37e5696577d5aff8671",
+      "1bb7288d3bf79c41bcdc0971a10378bc359c8a65",
       "100644",
       638
     ],
     [
       "enfermedades/micoplasma.html",
-      "e816e221d7c2de5256e8810a9a036debdd0fec33",
+      "2db93b957e335bc758a6cacba8da5e6635fa8225",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/muerte-subita-engorde.html",
+      "53bdcfb924a75b0788cbd92ef1780a5eeede5ec8",
       "100644",
       638
     ],
     [
       "enfermedades/newcastle.html",
-      "6639083095d32ca8a9bdf33df8d09dc397b5b901",
+      "e7f1d3d49f508be72883b044a8690323b085c0d5",
       "100644",
       638
     ],
     [
       "enfermedades/piojos.html",
-      "2c2cf827fab8649899f95d8800c5cd1136dd78c5",
+      "d316ae0b391d2c640e22f4e74b6c7cb0fc5903ae",
       "100644",
       638
     ],
     [
       "enfermedades/pododermatitis.html",
-      "7888e0cae4a82ab1eed3bdb7150d4f5cd5e62e6d",
+      "697a273326c9ba43b0f49bd24e17307097bfcff0",
       "100644",
       638
     ],
     [
       "enfermedades/pollitos.html",
-      "f31f3bae9cf9f6ca4d6dd295cf6193b1be6e357c",
+      "786a195d2f79645babb24c3e45d5e43f3131af20",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/primera-semana-engorde.html",
+      "a553b00ff0e5f596fc3f0436c2351ee63580649f",
       "100644",
       638
     ],
     [
       "enfermedades/prolapso.html",
-      "f6be5e1a3318d346ba98ed4004e4b791323da8ec",
+      "8c39ca5ab410ea109bd9dcadebfd5b67c67e26ff",
       "100644",
       638
     ],
     [
       "enfermedades/salmonela-ponedoras.html",
-      "456ab1f9154d07d30707bb56a70f2b28dec35fed",
+      "e7d90b78d9aff87b916e11086e25488efdb17bc2",
       "100644",
       638
     ],
     [
       "enfermedades/sarna-patas.html",
-      "ae5df1b45e808263c3cf94ebf511ca7f59468b53",
+      "85a2c229f055a1b269605ff0fe8c5c1a30040a17",
+      "100644",
+      638
+    ],
+    [
+      "enfermedades/viruela-aviar.html",
+      "594a979b85c44a9c563691170c1514168f9faa95",
       "100644",
       638
     ],
     [
       "granja-avicola-escalas/codornices.html",
-      "4c7719e0e8972bb1974c6527d7dab3575c403367",
+      "1a0ee621466afa55ed448f9662472a5e71147e05",
       "100644",
       655
     ],
     [
       "granja-avicola-escalas/gallinas-ponedoras.html",
-      "68a1945ff110611dea18685344708344b6295c40",
+      "737d0bf0383afd475c71f10b52c3bfc94bebd780",
       "100644",
       655
     ],
     [
       "granja-avicola-escalas/index.html",
-      "d930c45762fce6225ba70c7f8c2941cb292945e0",
+      "53beec23f8d646375babc8f4cb446ee158ebd92b",
       "100644",
       655
     ],
     [
       "granja-avicola-escalas/modulos.css",
-      "00742e26a6a00bfd761b44db268cb5e43d9c74fa",
+      "81d0dfde84636ec0ba272de89ac409bb09df3f2c",
       "100644",
       655
     ],
@@ -531,7 +748,7 @@
     ],
     [
       "granja-avicola-escalas/pollos-engorde.html",
-      "86d0ace4d7e82db04ff972e53ce64f0f8fd250dd",
+      "1a5f000911113b8a1b706a62f0a9bc0aa479856a",
       "100644",
       655
     ],
@@ -567,7 +784,7 @@
     ],
     [
       "js/blog-buscar.js",
-      "06d011328c9b633d0bd8d6d911365bc4d77f2a20",
+      "2b695476111431966986d49683b70dbd91cc2ee3",
       "100644",
       652
     ],
@@ -578,20 +795,68 @@
       638
     ],
     [
+      "material-profesional/alimentacion-automatica.html",
+      "e46a4ad76491e4b55c3335a1240ac1a7a8b0ff04",
+      "100644",
+      653
+    ],
+    [
+      "material-profesional/clima-de-nave.html",
+      "0562b4bb2eefc64d4c0dd41b4d20cdeb23b2ae06",
+      "100644",
+      657
+    ],
+    [
+      "material-profesional/equipo-codornices.html",
+      "af5a2c6b26e462cc398bd82600b92db441751686",
+      "100644",
+      657
+    ],
+    [
+      "material-profesional/incubacion-por-tandas.html",
+      "9cd13a38c91cdcf2970c9527353e37bc28fe0321",
+      "100644",
+      657
+    ],
+    [
+      "material-profesional/lectura.css",
+      "91d3484e8061c90e271781ca1e01b9d263ec55e6",
+      "100644",
+      657
+    ],
+    [
+      "material-profesional/lineas-de-bebederos.html",
+      "474258fd5526bdb27f11d09680ed1ae52626cf39",
+      "100644",
+      657
+    ],
+    [
       "material-profesional/maquinaria-de-nave.html",
-      "3cc6c15e2c170dca00a8ce60cf811eab425bfbeb",
+      "9067c3dc07a301ea09cfbc8011318b64648322a7",
       "100644",
       660
+    ],
+    [
+      "material-profesional/recogida-clasificacion-huevos.html",
+      "ca5b60bd18aac128b7ba5672280e9379e8dc40f0",
+      "100644",
+      657
     ],
     [
       "normativa-avicola/index.html",
       "10372236ee93d2678fadb71ee198490240b52e14",
       "100644",
-      "651+654 git merge-file limpio"
+      654
+    ],
+    [
+      "sitemap.xml",
+      "00c783db800033ded04646a31fc828486e737dda",
+      "100644",
+      638
     ],
     [
       "zona-academica-avicola/index.html",
-      "96db25814a263e59a82732ea971cad5de58100d7",
+      "bf58e9b60addc558b58248888d4032f46ff67c6e",
       "100644",
       661
     ]

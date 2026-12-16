@@ -86,7 +86,12 @@
       var levels = document.querySelector('[data-blog-filtro="nivel"]');
       var labels = levels ? Array.from(levels.options, function (o) { return o.value; }).slice(1) : [];
       labels.push('');
-      matches.sort(function (a, b) { return labels.indexOf(a.data.nivel) - labels.indexOf(b.data.nivel); });
+      function firstLevel(entry) {
+        var label = entry.data.nivel;
+        var index = labels.indexOf(Array.isArray(label) ? label[0] : label);
+        return index >= 0 ? index : labels.length;
+      }
+      matches.sort(function (a, b) { return firstLevel(a) - firstLevel(b); });
     } else if (term && !sort) {
       matches.sort(function (a, b) { return relevance(b) - relevance(a) || a.index - b.index; });
     }
@@ -104,7 +109,7 @@
       article.className = 'panel blog-resultado';
       var category = document.createElement('p');
       category.className = 'kicker';
-      category.textContent = [entry.data.categoria, entry.data.nivel].filter(Boolean).join(' · ');
+      category.textContent = [entry.data.categoria, [].concat(entry.data.nivel).join(' · ')].filter(Boolean).join(' · ');
       var heading = document.createElement('h2');
       var link = document.createElement('a');
       link.href = entry.data.href;

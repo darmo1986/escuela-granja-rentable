@@ -103,8 +103,8 @@ function validarFuentes(a) {
   exigir(oficial, "Falta referencia a la lista oficial de la OMSA " + a.id);
 }
 
-module.exports = function validar(data) {
-  exigir(data?.indexacionClinica === false,
+module.exports = function validar(data, bienestar = []) {
+  exigir(data?.indexacionClinica === false && data.indexacionVerificada === false,
     "Indexación clínica bloqueada: falta revisión veterinaria real, nominativa y verificable");
   exigir(texto(data.aviso) && /no es un diagnóstico ni un tratamiento/i.test(data.aviso) &&
     /sanidad animal/i.test(data.aviso) && /no muevas/i.test(data.aviso), "Aviso común incompleto");
@@ -119,11 +119,15 @@ module.exports = function validar(data) {
     exigir(!RECLAMO.test([c.nombre, c.menu, c.nota].join(" ")), "Promesa de cobertura " + c.id);
   }
   exigir(data.poblaciones && typeof data.poblaciones === "object", "Faltan poblaciones");
+  const codornices = new Set(data.articulos.filter(a => a.poblacion === "codorniz").map(a => a.id));
+  const fases = new Set(["engorde-inicial", "engorde-crecimiento", "engorde-final"]);
   for (const a of data.articulos) {
-    exigir(!tiene(a, "indexacionClinica") || a.indexacionClinica === false,
+    exigir(["indexacionClinica", "indexacionVerificada"].every(k => !tiene(a, k) || a[k] === false),
       "Indexación clínica bloqueada en " + a.id + ": falta revisión veterinaria verificable");
     exigir(categorias.has(a.categoria), "Categoría " + a.id);
     exigir(tiene(data.poblaciones, a.poblacion) && texto(data.poblaciones[a.poblacion]), "Especie " + a.id);
+    exigir((a.categoria === "codorniz") === codornices.has(a.id), "Especie en categoría " + a.id);
+    exigir((a.categoria === "engorde-fases") === fases.has(a.poblacion), "Especie o fase de engorde " + a.id);
     exigir(!tiene(a, "declaracion") && !tiene(a, "natural"), "Campo antiguo en " + a.id);
     exigir(["A", "B", "C"].includes(a.decisionSEO) && a.estado === (a.decisionSEO === "B" ? "borrador" : "publicada"),
       "Decisión SEO y estado incompatibles " + a.id);
@@ -148,7 +152,7 @@ module.exports = function validar(data) {
     validarFuentes(a);
     exigir(a.etiquetas.includes(APOYO) === Boolean(a.cuidadosDeApoyo?.length), "Etiqueta y cuidados incompatibles " + a.id);
     for (const img of a.imagenes || []) exigir(texto(img.alt) && !img.src && !img.url, "Imagen o alt " + a.id);
-    for (const r of a.relacionados || []) exigir(r !== a.id && fichas.has(r), "Relacionado " + a.id);
+    for (const r of a.relacionados || []) exigir(r !== a.id && fichas.has(r) && codornices.has(r) === codornices.has(a.id), "Relacionado " + a.id);
     for (const r of a.recursos || []) exigir(texto(r.nombre) && /^\/[a-z0-9-]+(?:\/[a-z0-9-]+)*\.html(?:#[a-z0-9-]+)?$/.test(r.url) &&
       !/vacun/i.test(r.url), "Recurso interno " + a.id);
   }
@@ -157,7 +161,19 @@ module.exports = function validar(data) {
     exigir(texto(s.texto) && texto(s.nota) && typeof s.alarma === "boolean", "Signo o alarma incompleta " + s.id);
     if (SIGNOS.includes(s.id)) exigir(s.alarma === !["plumas", "escamas"].includes(s.id), "Alarma incorrecta " + s.id);
     exigir(s.alarma ? texto(s.textoAlarma) : !s.textoAlarma, "Signo sin alarma coherente " + s.id);
-    exigir(lista(s.articulos, 2) && unicos(s.articulos) && s.articulos.every(id => fichas.has(id)), "Referencias del signo " + s.id);
+    exigir(lista(s.articulos, 2) && unicos(s.articulos) && s.articulos.every(id => fichas.has(id) && !codornices.has(id)), "Referencias del signo " + s.id);
+  }
+  exigir(data.categorias.every(c => data.articulos.some(a => a.categoria === c.id)), "Categoría sin fichas");
+  exigir([...fases].every(p => data.articulos.some(a => a.poblacion === p)), "Falta una fase de engorde");
+  for (const anexo of bienestar) {
+    exigir(["indexacionClinica", "indexacionVerificada"].every(k => !tiene(anexo, k) || anexo[k] === false),
+      "Indexación clínica bloqueada en bienestar " + anexo.slug);
+    if (anexo.ficha) {
+      const especie = anexo.grupo.startsWith("Codorniz japonesa");
+      exigir(fichas.has(anexo.ficha) && codornices.has(anexo.ficha) === especie, "Enlace del anexo " + anexo.slug);
+    }
+    revisarTextos(anexo, "bienestar." + anexo.slug);
   }
   revisarTextos(data, "datos");
+  exigir(data.articulos.every(a => lista(a.registro, 3) && a.registro.every(texto)), "Registro insuficiente");
 };

@@ -34,17 +34,55 @@ class PilarPonedoras(unittest.TestCase):
                         self.assertIn(enlace[1:], m.ids)
                     else:
                         self.assertTrue(enlace.startswith(("/", "https://")), enlace)
-        for entrada in ["guias.html", "sitemap.xml", "blog/generar.py"]:
+        # El registro editorial de #652 puede conocer la ruta. Ningún enlace, índice ni ficha pública debe exponerla.
+        for entrada in ["guias.html", "sitemap.xml", "index.html", "blog/index.html"]:
             f = RAIZ / entrada
             if f.exists():
-                self.assertNotIn("granja-avicola-escalas/", f.read_text())
+                self.assertFalse("granja-avicola-escalas/" in f.read_text(), entrada)
+        for f in (RAIZ / "blog").glob("*.html"):
+            self.assertFalse("granja-avicola-escalas/" in f.read_text(), f.name)
 
     def test_especies_disponibles_y_retorno(self):
         m = Modulo(PILAR)
         for destino in [GALLINAS, "pollos-engorde.html", "codornices.html"]:
             self.assertIn(f"/{CARPETA}/{destino}", m.enlaces)
             self.assertTrue((RAIZ / CARPETA / destino).is_file())
-        self.assertIn(f"/{CARPETA}/{PILAR}", Modulo(GALLINAS).enlaces)
+            pagina = Modulo(destino)
+            self.assertIn(f"/{CARPETA}/{PILAR}", pagina.enlaces)
+            self.assertEqual(pagina.robots, ["noindex,follow"])
+
+    def test_equipos_y_capacidad_ponedoras(self):
+        filas = Modulo(GALLINAS).tablas['tabla-equipos'][1:]
+        self.assertEqual([cantidad(f[0]) for f in filas], [500, 5000, 20000])
+        for plazas, comedero, continuo, boquillas, capacidad in filas:
+            n = int(cantidad(plazas))
+            self.assertEqual(cantidad(comedero, ' m'), n * Decimal('0.10'))
+            self.assertEqual(cantidad(continuo, ' m'), n * Decimal('0.025'))
+            self.assertEqual(cantidad(boquillas), (n + 9) // 10)
+            self.assertEqual(cantidad(capacidad, ' UGM'), n * Decimal('0.005'))
+
+    def test_registros_por_fase(self):
+        filas = Modulo('pollos-engorde.html').tablas['tabla-fases'][1:]
+        self.assertEqual([f[0] for f in filas], ['Antes de la llegada', 'Arranque',
+                                              'Crecimiento', 'Acabado y salida'])
+        for fila in filas:
+            self.assertEqual(len(fila), 3)
+            self.assertTrue(all(fila))
+
+    def test_agua_ross_ejemplo_de_un_dia(self):
+        pagina = (RAIZ / CARPETA / 'pollos-engorde.html').read_text()
+        self.assertIn('1.500 kg de pienso en un día a 21 °C', pagina)
+        self.assertIn('1,6 a 1,8 litros de agua por kg', pagina)
+        litros = [format(int(1500 * Decimal(v)), ',').replace(',', '.') for v in ('1.6', '1.8')]
+        self.assertIn(f'de {litros[0]} a {litros[1]} litros', pagina)
+
+    def test_bano_de_polvo_por_recinto(self):
+        pagina = (RAIZ / CARPETA / 'codornices.html').read_text()
+        suelo = Modulo('codornices.html').tablas['tabla-suelo'][1]
+        total = 20 * max(25 * 32, 1155) / Decimal(10000)
+        diferencia = total - cantidad(suelo[-1], ' m²')
+        for v in [total, diferencia]:
+            self.assertIn(str(v).replace('.', ',') + ' m²', pagina)
 
     def test_minimos_ponedoras_y_no_redondear_abajo(self):
         filas = Modulo(GALLINAS).tablas['tabla-ponedoras'][1:]

@@ -13,12 +13,67 @@ const files = {
 };
 const route = '/material-profesional/maquinaria-de-nave.html';
 const html = fs.readFileSync(path.join(root, files[route][1]), 'utf8');
-const targets = ['ventilacion','calefaccion','nidos','desplumadora','ficha'];
+const targets = ['ventilacion','calefaccion','acta-clima','nidos','desplumadora','ficha'];
 const photos=[...html.matchAll(/src="(\/img\/material-profesional\/[a-z\d-]+\.(?:webp|jpg))"/g)].map(m=>m[1]);
 assert(photos.length === 4 && new Set(photos).size === photos.length);
 for (const photo of photos) files[photo]=[photo.endsWith('.jpg')?'image/jpeg':'image/webp',photo.slice(1)];
 const modelCount = (html.match(/<h4>/g)||[]).length;
-assert.equal(modelCount,10);
+assert.equal(modelCount,12);
+assert.equal((html.match(/<h1>/g)||[]).length,1);
+assert.equal((html.match(/<h4>/g)||[]).length,(html.match(/class="eq-model"/g)||[]).length);
+assert.doesNotMatch(html,/suysegala\.com|EM-UM-EN\.pdf/);
+const sources = [
+  ['Exafan EX50-1','38.600 m³/h a 0 Pa','exafan.com/sites/'],
+  ['Munters Euroemme EM50','33.800 m³/h a 50 Pa','munters.com/globalassets/'],
+  ['ERMAF GP70','GP0702100','resideo.com/'],
+  ['Roxell Siroc Pure 80','73,2 kW','roxell.com/sites/'],
+  ['Big Dutchman Colony 2+ Standard','EggTrax','bigdutchmanusa.com/'],
+  ['Big Dutchman Relax 2','reproductoras','cdn.bigdutchman.com/'],
+  ['Marel D8','500 a 1.000 pollos por hora','marel.com/'],
+  ['Featherman Gamebird','codorniz','feathermanequipment.com/shop/'],
+  ['River Systems Cylindra 9900','excluye codornices','riversystems.it/es/'],
+  ['River Systems Cylindra Basica 9920','excluye codornices','riversystems.it/en/'],
+  ['Plucker.eu DIT 80','15 kg','plucker.eu/product/'],
+  ['River Systems Piumina Standard 24','0,25 kW','riversystems.it/en/']
+];
+const cards = [...html.matchAll(/<div class="eq-model">([\s\S]+?)<\/div>/g)].map(m=>m[1]);
+for (const [model,spec,source] of sources) {
+  const match=cards.filter(card=>card.includes('<h4>'+model));
+  assert.equal(match.length,1,model);
+  assert(match[0].includes(spec) && match[0].includes(source),model);
+}
+const examples = [
+  [100*(42400-33800)/42400,'20,3 % menos'],
+  [100*(9/180-4/200),'3 puntos porcentuales'],
+  [(110-10)/(90/60),'66,7 canales por hora']
+];
+for (const [value,result] of examples) {
+  assert.equal(Math.round(value*10)/10,parseFloat(result.replace(',','.')));
+  assert(html.includes(result),result);
+}
+const credits=[
+  ['ventiladores-nave-janet-guynn.webp','Janet Guynn','Poultry_House_Fans.jpg','publicdomain/zero/1.0/'],
+  ['calefactor-lance-cheung.jpg','Lance Cheung','5647673996','licenses/by-nd/2.0/'],
+  ['cinta-huevos-farm-transparency.webp','Farm Transparency Project','5726569ccd5ca5edd006','licenses/by/4.0/'],
+  ['desplumadora-anna-frodesiak.webp','Anna Frodesiak','Poultry_plucking_machine_01.jpg','publicdomain/zero/1.0/']
+];
+const figures=[...html.matchAll(/<figure class="eq-photo">([\s\S]+?)<\/figure>/g)].map(m=>m[1]);
+for (const [file,author,source,licence] of credits) {
+  const photo=figures.find(x=>x.includes(file));
+  assert(photo && photo.includes(author) && photo.includes(source) && photo.includes('creativecommons.org/'+licence),file);
+  assert(fs.existsSync(path.join(root,'img/material-profesional',file)),file);
+}
+// El JPEG con licencia BY-ND debe conservar los bytes recibidos.
+const jpeg = fs.readFileSync(path.join(root,'img/material-profesional/calefactor-lance-cheung.jpg'));
+assert.equal(require('node:crypto').createHash('sha256').update(jpeg).digest('hex'),
+  '047d2d7481d1a0e8007f4385fdc42f6b05ba635048f0721c8ee1498651caa4ca');
+const amounts=cards.filter(c=>c.includes('€'));
+assert.equal(amounts.length,2);
+for (const [model,price,url] of [['9900','1.876,78 €','-p-42547.html'],['148/1-2','549,00 €','-p-42386.html']]) {
+  const offer=amounts.find(card=>card.includes(model));
+  assert(offer && offer.includes(price) && offer.includes(url) && offer.includes('2026-12-16'),model);
+  assert(html.includes('<td>'+price+'</td>'),price);
+}
 assert.match(html, /1\.876,78 € \(EUR\), IVA incluido, AgriEuro España/);
 assert.match(html, /549,00 € \(EUR\), IVA incluido, AgriEuro España/);
 assert.match(html, /<time datetime="2026-12-16">16\/12\/2026<\/time>/);
@@ -31,7 +86,7 @@ for (const id of targets) {
   assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length, 1);
 }
 if (!process.env.PLAYWRIGHT_MODULE) {
-  console.log('HTML estático: cinco anclas, noindex/canonical, modelos, fotos locales y precio fechado; sin JavaScript.');
+  console.log('HTML estático: seis anclas, noindex/canonical, modelos, fotos locales con créditos y dos precios fechados; sin JavaScript.');
   process.exit(0);
 }
 const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
@@ -89,11 +144,12 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
         assert.match(info,/^Page size:\s+\d+\S* x \d+\S* pts \(A4\)$/m);
         const pdfText=execFileSync('pdftotext',['-','-'],{input:pdf,encoding:'utf8'});
         for (const label of ['Oferta A','Oferta B','No contratar hasta verificar']) assert(pdfText.includes(label));
-        assert(!pdfText.includes('Ventilación: compara caudal'));
+        assert(pdfText.includes('Coste instalado'));
+        assert(!pdfText.includes('Ventilación a la presión'));
         if (process.env.MACHINERY_PDF_PATH) fs.writeFileSync(process.env.MACHINERY_PDF_PATH,pdf);
       }
       await page.close();
-      console.log(width+' px: sin JavaScript ni desbordamiento, marca/estilo 200, cinco anclas de teclado.');
+      console.log(width+' px: sin JavaScript ni desbordamiento, marca/estilo 200, seis anclas de teclado.');
     }
     console.log('Impresión 1×A4: ambas ofertas y último campo; se excluye el cuerpo de la guía.');
   } finally { if(browser) await browser.close(); local.close(); }

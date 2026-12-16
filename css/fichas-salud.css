@@ -22,3 +22,13 @@
  .wa-float{display:none!important}
  #aviso-urgente .enf-oficial{font-size:1rem;line-height:1.45}
 }
+
+#engorde,#ponedoras,#codornices,#enf-que,#enf-codorniz,#especies{scroll-margin-top:8rem}
+.enf-filtros .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#enf-resultados[hidden],#enf-resultados .enf-card[hidden]{display:none}
+#enf-codorniz{margin:1rem 0}
+.enf-zona-main :where(li,p,td) a:not(.btn){text-decoration:underline;text-underline-offset:.18em}
+.enf-zona-main :where(h2,h3){text-wrap:balance}
+@media(min-width:900px){
+ .enf-zona .enf-sub{max-height:calc(100vh - 9rem);overflow:auto}
+}

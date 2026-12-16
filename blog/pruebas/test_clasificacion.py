@@ -55,6 +55,24 @@ class Etiquetas(unittest.TestCase):
             self.assertFalse(any(f["href"] == "/razas/prueba.html" for f in datos))
 
 
+    def test_serie_profesional_solo_si_es_publica(self):
+        for rel, (grupo, especies, temas, niveles) in g.PROFESIONALES.items():
+            url = g.SITIO + "/" + rel
+            if rel.startswith(("datos-del-lote/", "zona-academica-avicola/")):
+                url = url[:-10]
+            pagina = f'<link rel="canonical" href="{url}"><h1>Lectura</h1>'
+            texto = "<urlset><url><loc>" + url + "</loc></url></urlset>"
+            for extra, cantidad in (("", 1), ('<meta name="robots" content="noindex,follow">', 0),
+                                    ('<meta http-equiv="refresh" content="0">', 0)):
+                recursos = g.recursos_busqueda(RAIZ, {rel: pagina + extra})
+                limpio, altas = g.sitemap_profesional(texto, recursos)
+                self.assertEqual(g.actualizar_sitemap(limpio, altas).count(url), cantidad)
+                if cantidad:
+                    lectura = next(f for f in recursos if g.SITIO + f["href"] == url)
+                    self.assertEqual(lectura["nivel"], [g.NIVELES[n] for n in niveles])
+                    self.assertEqual(lectura["especies"], [g.ESPECIES[n] for n in especies])
+
+
 class Salida(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -92,8 +110,14 @@ class Salida(unittest.TestCase):
 
     def test_recursos_reales_y_sitemap_limpio(self):
         for ruta in (*g.GUIAS_HEREDADAS, "guias.html", "calculadoras.html", "normativa-avicola/index.html",
-                     "razas.html", "enfermedades.html"):
+                     "razas.html"):
             self.assertIn("/" + ruta, self.rutas)
+        salud = json.loads((RAIZ / "_fuentes/enfermedades/articulos.json").read_text(encoding="utf-8"))
+        if salud.get("indexacionVerificada") is False:
+            self.assertIs(salud.get("indexacionClinica"), False)
+            self.assertNotIn("/enfermedades.html", self.rutas)
+        else:
+            self.assertIn("/enfermedades.html", self.rutas)
         xml = ElementTree.fromstring(self.archivos["sitemap.xml"])
         for loc in xml.findall(".//{*}loc"):
             if loc.text.startswith(g.SITIO + "/blog/"):

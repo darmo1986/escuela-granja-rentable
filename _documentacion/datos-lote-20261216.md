@@ -74,3 +74,10 @@ El analizador admite hasta 18 caracteres y 6 decimales. Se presentan hasta 3 dec
 - En Qt WebEngine, con CSS y logo locales, se probaron anchos de 320, 390, 768 y 1366 píxeles sin desbordamiento horizontal del documento. Se verificaron el ejemplo, la entrada española de energía con decimales, el rechazo de un valor de escala incorrecta y el reinicio al cambiar de grupo.
 - Comprobadas las anclas, los identificadores y las referencias de accesibilidad del HTML. Los enlaces a otras páginas del sitio figuran en el sitemap de la copia base. Las rutas de datos del lote y veterinaria avícola están fuera de ese mapa. Verificar de nuevo tras integrar la rama de trabajo y antes de cualquier publicación.
 - Estas pruebas locales no acreditan el funcionamiento de la impresión en todos los navegadores ni la disponibilidad futura de enlaces externos. El visto bueno editorial y la revisión profesional siguen pendientes.
+
+
+## Segunda comprobación documental · 16 de diciembre de 2026
+
+Se cotejó la tabla 2 de Scappaticcio en la [página del editor](https://www.sciencedirect.com/science/article/pii/S0032579122004862) y en el PDF, al encontrar una comprobación de navegador en PubMed. Coinciden las tres parejas de medias y los tres valores de p de la columna de energía. Se enlaza también la [revisión de aminoácidos de Macelline](https://www.sciencedirect.com/science/article/pii/S0032579121000705) en la editorial y su [trabajo de 2022 sobre pollos](https://pmc.ncbi.nlm.nih.gov/articles/PMC9092981/pdf/#page=1) en el PDF académico. La cifra de gallinas reproductoras y los registros de pedigrí se contrastaron con el PDF de la Universidad de Edimburgo. Las referencias de la EFSA incluyen el dictamen de ponedoras de Wiley, su resumen en PDF y el resumen oficial de pollos en español.
+
+Se conserva el cálculo nutricional únicamente en esta página. La biblioteca de consulta del PR #661 enlaza al formulario desde otra ruta. Ambas propuestas continúan fuera del sitemap en espera de revisión. No se asigna a un veterinario la comprobación realizada por la herramienta.

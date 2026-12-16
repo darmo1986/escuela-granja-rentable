@@ -4,7 +4,7 @@ on:
   pull_request:
     branches: [main]
   push:
-    branches: [ci-encargo22-a-20261216]
+    branches: [ci-verificacion-profesional-20261216]
 
 permissions:
   contents: read
@@ -59,18 +59,23 @@ jobs:
           (cd baseline && python3 blog/generar.py)
           (cd candidate && node _fuentes/enfermedades/construir.js && python3 blog/generar.py)
           cp candidate/sitemap.xml "$RUNNER_TEMP/verificacion-ci/sitemap-primera.xml"
+          (cd candidate && sha256sum enfermedades*.html enfermedades/*.html enfermedades/categoria/*.html blog/*.html sitemap.xml index.html datos-del-lote/*.html zona-academica-avicola/*.html normativa-avicola/*.html material-profesional/*.html granja-avicola-escalas/*.html guias.html) > "$RUNNER_TEMP/verificacion-ci/ronda.sha256"
           (cd candidate && node _fuentes/enfermedades/construir.js && python3 blog/generar.py)
           cp candidate/sitemap.xml "$RUNNER_TEMP/verificacion-ci/sitemap-segunda.xml"
           (
             cd candidate
-            node blog/pruebas/validar_salud.js
+            sha256sum --quiet --check "$RUNNER_TEMP/verificacion-ci/ronda.sha256"
+            node blog/pruebas/validar_salud.js --html
             python3 blog/pruebas/comprobar_enfermedades.py
             python3 blog/pruebas/test_clasificacion.py
             node blog/pruebas/test_clientes_lectura.cjs
             node blog/pruebas/comprobar_aportes.js
+            node blog/pruebas/comprobar_zona_academica.cjs
             python3 blog/pruebas/comprobar_escalas.py
             python3 blog/pruebas/comprobar_pilar_ponedoras.py
             node blog/pruebas/comprobar_menu_paises.js
+            node blog/pruebas/comprobar_alimentacion_automatica.cjs
+            python3 blog/pruebas/comprobar_serie_profesional.py --integrada
           )
 
       - name: Compilar Pages con Jekyll, sin desplegar

@@ -1,33 +1,38 @@
-# Maquinaria de nave: alcance de revisión
+# Maquinaria de nave · revisión del 16 de diciembre de 2026
 
-Guía hermana de «Alimentación automática» (#653); no depende de esa rama y reutiliza la hoja de estilo y el logo del sitio. El HTML se deja en `noindex,follow`. No se añade al sitemap ni a Guías, ni se cambian navegación, generadores, catálogo o páginas ya publicadas. El código de prueba y esta nota quedan fuera del sitio construido por Pages.
+Borrador independiente del artículo de puesta en marcha y de la guía de alimentación automática. Conserva la dirección, la hoja de estilo, el logo y las cuatro imágenes locales del PR #660. Mantiene `noindex,follow` mientras se revisa. Pendiente de autorización editorial para retirar esa directiva y comprobar la ruta publicada, sus enlaces de entrada y su aparición única en el sitemap.
 
-## Qué revisar
-- **Ventilación:** comparar caudal a presión equivalente, con accesorios y punto de trabajo documentados por el instalador. Se enlaza la guía existente de ventilación y amoniaco en vez de copiar su dimensionamiento.
-- **Calefacción:** distinguir calor entregado de potencia de entrada, pedir consumo y uniformidad en la nave real y documentar las condiciones de seguridad.
-- **Nidos para ponedoras:** cinta motorizada, no lavadora; distinguir huevos observados, sucios, fisurados y de suelo. Los porcentajes de muestras independientes no prueban causalidad.
-- **Desplumadora:** área de procesado separada, rendimiento neto con paradas, repaso e higiene. No sustituye una autorización local ni la ingeniería de seguridad. Las capacidades no se extrapolan entre especies.
+## Verificación documental
 
-Las fichas de fabricante se enlazan para corroborar la existencia del diseño y del manual, sin recomendar marcas, citar precios o adjudicar eficacia. La referencia de OSHA se identifica como estadounidense. El esquema es HTML original, sin recursos de terceros.
+Las fichas y documentos están enlazados en la guía. Las cifras se refieren a variantes concretas. Las pruebas de recepción y los ejemplos son ejercicios editoriales. La revisión de fuentes no certifica el funcionamiento de ninguna instalación.
 
-## QA reproducible
-`node blog/pruebas/comprobar_maquinaria.cjs` comprueba canonical, noindex y anclas. Con `PLAYWRIGHT_MODULE=/ruta/a/playwright CHROMIUM=/ruta/a/chromium`, y `pdfinfo` y `pdftotext` disponibles, el mismo comando comprueba anchos 320/390/768/1366, activos, navegación teclado sin JavaScript y la impresión A4. Para inspección visual se puede conservar el PDF indicando `MACHINERY_PDF_PATH` en la prueba. Antes de activar la ruta, auditar enlaces, revisión editorial y seguridad local, y verificar la salida de Pages.
+- El [catálogo de Exafan, pág. 2](https://exafan.com/sites/default/files/2023-04/Cat%C3%A1logo%20ventilaci%C3%B3n%20_ESP%20ventiladores%20EX.pdf#page=2) identifica 0 Pa en la cabecera de la tabla del EX50-1. Sustituye la copia de un tercero. La [tabla 16 del manual EM50, pág. 32](https://www.munters.com/globalassets/inriver/manual/em50_manual_usemaintenance_en2.pdf#page=32) documenta tres caudales para el motor de 1,5 hp. Al pasar de 0 a 50 Pa el descenso relativo al primer valor es 20,3 %.
+- El [catálogo ERMAF de Resideo, pág. 14](https://www.resideo.com/emea/en/-/media/EMEA%20Site%20Cluster/EMEA/Documents/Ermaf%20brochure%202025-2026.pdf/?rv=12b948d3f29c4e37b03384d45e10ef87#page=14) distingue GP0702100 de GLP y GP0701100 de gas natural. Se eliminan consumos y caudales que no se pudieron vincular a la variante con esta tabla. La [ficha de Roxell](https://www.roxell.com/sites/default/files/roxell/TD_Siroc%20Pure_EN.pdf#page=1) distingue carga, capacidad térmica, caudal y consumo eléctrico del Siroc Pure 80.
+- El [catálogo de Colony 2+](https://www.bigdutchmanusa.com/wp-content/uploads/2025/10/Colony-2_Eng.pdf#page=6) indica 500 mm para Standard y 245 mm para la variante de pared. La [unidad de arrastre EggTrax](https://cdn.bigdutchman.com/fileadmin/content/egg/products/es/Manejo-de-gallinas-ponedoras-Sistemas-de-recoleccion-de-huevos-Big-Dutchman-es.pdf#page=2) se comprueba por separado del cierre basculante. Para huevo fértil se usa [Relax 2, pág. 13](https://cdn.bigdutchman.com/fileadmin/content/poultry/products/en/Poultry-growing-Broiler-breeder-management-Big-Dutchman-en.pdf#page=13). En el ejemplo, 9/180 menos 4/200 son tres puntos porcentuales entre muestras diferentes. Queda por investigar el origen de la diferencia.
+- La [D8 de Marel, págs. 5 y 8](https://marel.com/media/4qdfhhe3/p3_frommanualtoautomatedprocessing_es.pdf#page=8) es una máquina de línea para pollo. El [Gamebird PLUCKER-PG de Featherman](https://www.feathermanequipment.com/shop/pluckers/featherman-gamebird-plucker/) identifica expresamente la codorniz. Las Cylindra 9900 y 9920 de River Systems la excluyen. Piumina 148/1-2 y Plucker.eu DIT 80 se tratan como formatos distintos. En el ejemplo por lotes, 100 canales sin repaso en 90 minutos dan 66,7 por hora.
 
-## Modelos y evidencias añadidos
+## Observaciones de tienda
 
-Cotejo documental de 16/12/2026. Se distinguen capacidades de catálogo, versiones, condiciones y límites de extrapolación. Diez fichas: Exafan EX50-1 y Munters Euroemme EM50 de 1,5 hp; ERMAF GP70 ACU y Roxell Siroc Pure 80; Big Dutchman Colony 2+ Standard y Relax 2; River Cylindra 9900 y 9920, River Piumina Standard 24 (148/1-2) y Plucker.eu DIT 80. Las fichas primarias, manuales y fuentes de apoyo están enlazados en el HTML; no se atribuye al fabricante el distribuidor del PDF de Exafan. En EM50 no se usa la tabla de la variante ErP. En GP70 se omiten los consumos discrepantes de dos documentos del fabricante. En Relax 2 no se traslada la velocidad del Relax original. En DIT 80 no se publican aves/h de ficha ni del distribuidor.
+Se consultaron las fichas visibles de AgriEuro España el 16/12/2026, contrastando código y moneda en la página del artículo. El precio visible de Cylindra difería de una copia antigua de búsqueda. Se usó el valor de la tienda.
 
-### Precios y reseñas
+| Referencia | Precio observado en EUR con IVA | Ficha del vendedor |
+|---|---:|---|
+| River Systems Cylindra 9900 | 1.876,78 € | [AgriEuro 42547](https://www.agrieuro.es/river-systems-cylindra-desplumadora-circular-p-42547.html) |
+| River Systems Piumina Standard 24, 148/1-2 | 549,00 € | [AgriEuro 42386](https://www.agrieuro.es/river-systems-piumina-standard-24-desplumadora-de-rodillos-p-42386.html) |
 
-Solo dos observaciones directas de AgriEuro España para el 16/12/2026: 1.876,78 EUR, Cylindra 9900; 549,00 EUR, Piumina 148/1-2. IVA incluido y envío incluido según las condiciones del vendedor para destino peninsular; no aplicable por inferencia a Canarias ni cotización, stock o precio futuros. Se comparan formatos, no rendimiento equivalente. No se publica un precio cuando faltan territorio, impuestos, portes o variante exacta. Las comprobaciones documentales incluyen distribuidores con precios de ventilación, calefacción y desplumadoras que no garantizan coste total comparable para el destino. No se incluyen testimonios ni puntuaciones sin reseñas verificables.
+Las [condiciones de AgriEuro](https://www.agrieuro.es/guia-de-compra.html) detallan la entrega en España peninsular. No se cuenta instalación o puesta en marcha, ni se afirma el precio para Canarias, Baleares u otros mercados. Revalidar ambos importes antes de publicar. Se excluyeron puntuaciones comerciales de servicio y repuestos y cualquier opinión sin autor, modelo y fecha verificables.
 
-### Derechos de imágenes
+## Fotografías de contexto
 
-- [Poultry House Fans](https://commons.wikimedia.org/wiki/File:Poultry_House_Fans.jpg), Janet Guynn / Alabama Extension, CC0 1.0; 900 × 646 WebP, redimensionada sin recorte.
-- [Calefactor en nave](https://www.flickr.com/photos/usdagov/5647673996/), Lance Cheung / USDA, CC BY-ND 2.0; JPEG íntegro 1024 × 678 tal como se sirve en origen, sin filtros, recorte, recodificación ni edición.
-- [Cinta de recogida](https://www.farmtransparency.org/photos/5726569ccd5ca5edd006), Farm Transparency Project, CC BY 4.0; 900 × 600 WebP, recodificada sin recorte. Contexto: sistema de jaulas en Australia, 2013, no se ve el nido ni el motor.
-- [Poultry plucking machine 01](https://commons.wikimedia.org/wiki/File:Poultry_plucking_machine_01.jpg), Anna Frodesiak, CC0 1.0; 900 × 888 WebP, redimensionada sin recorte.
+Se contrastaron las páginas de procedencia y sus licencias. Ninguna foto se presenta como imagen comercial del modelo reseñado. Se conservan los ficheros del PR sin cambios.
 
-Las fotografías muestran contextos reales, no los modelos analizados ni acreditan la seguridad de la instalación. No se copiaron fotos comerciales; la ficha del fabricante puede mostrar imágenes del modelo bajo sus condiciones.
+- [Poultry House Fans](https://commons.wikimedia.org/wiki/File:Poultry_House_Fans.jpg), Janet Guynn / Alabama Extension, CC0 1.0, 900 × 646 WebP redimensionada.
+- [20110421-RD-LSC-0515, Molnar Farm](https://www.flickr.com/photos/usdagov/5647673996/in/album-72157626560716666), Lance Cheung / USDA, [CC BY-ND 2.0](https://creativecommons.org/licenses/by-nd/2.0/). JPEG 1024 × 678 de la rama. Se conserva entero, sin recortes, filtros ni recodificación. La prueba protege los bytes del archivo de partida.
+- [Cinta de recogida](https://www.farmtransparency.org/photos/5726569ccd5ca5edd006), Farm Transparency Project, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), 900 × 600 WebP redimensionada y convertida. Sistema de jaulas en Australia, 2013. No se ve el nido ni el motor.
+- [Poultry plucking machine 01](https://commons.wikimedia.org/wiki/File:Poultry_plucking_machine_01.jpg), Anna Frodesiak, CC0 1.0, 900 × 888 WebP redimensionada.
 
-La prueba opcional de Chromium comprueba la carga y dimensiones de las cuatro imágenes locales, además de teclado, anchura e impresión. Un técnico competente debe validar la selección, seguridad y pruebas de aceptación antes de uso en una nave concreta; comprobar cuerpos de precio y disponibilidad justo antes de publicar.
+## Pruebas
+
+`node blog/pruebas/comprobar_maquinaria.cjs` comprueba el HTML, seis destinos, doce modelos y referencias, tres cálculos, créditos de las cuatro fotos, integridad del JPEG sin derivados, precios por código, canonical y directiva robots.
+
+Con `PLAYWRIGHT_MODULE=/ruta/a/playwright` y `CHROMIUM=/ruta/a/chromium`, además de `pdfinfo` y `pdftotext`, el mismo comando prueba 320, 390, 768 y 1366 px, imágenes, teclado sin JavaScript y la impresión de una sola hoja A4. Para guardar la impresión de prueba, indicar `MACHINERY_PDF_PATH`. La prueba estática se ejecuta por separado del recorrido en navegador. Verificar de nuevo tras integrar la plantilla y antes de abrir la indexación.
