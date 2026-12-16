@@ -8,14 +8,14 @@
     "651": "a8e6edd7a5983d7c23876e1e17ba796d1c4320b5",
     "652": "5f0b644d5b70f18e0cb4acd6d601edc05e7f6ed6",
     "653": "dd2eff1473ce361c452306d19516ef469a8e78f7",
-    "654": "cc018adcd534051ab0415d017c9c264ce2ac9b71",
+    "654": "1f34fded2d55f6a440bae2e5db86971b49ae4ec1",
     "655": "b667df626aba4810f54138600cf75dd28bc7342d",
     "656": "a4c72ef62dc0fe75a03901afd13d012531b1c459",
     "657": "7b546684374cf7a9dc7746e439064c9d7648ca65",
     "659": "ac351b69817271e0e8e6a57a9eb214fa91e2dbd3",
     "660": "1e8c4c97115703f7a90cdef80731952bcebc58d1",
     "661": "cf9e623e094376da1e1f905471d635824fbe3e98",
-    "662": "6438bdbd8496d9f60ee3ac8bc051133d51ae3281"
+    "662": "5dd704ca0712fe77dd5e1ecdf8f10b580f5242b1"
   },
   "frente_normativa": "651+654, absorbe 659; no aplica 650",
   "omitido": "No se aplica #650 ni #658. #659 ya está recogido por #651. El XML se comprueba después de cada generación.",
@@ -147,6 +147,12 @@
       657
     ],
     [
+      "_documentacion/acceso-normativa-20261216.md",
+      "b6cafdc836103d2a2c75b73b88bf3458cefeaf38",
+      "100644",
+      654
+    ],
+    [
       "_documentacion/datos-lote-20261216.md",
       "2a17d18baa9600b05a3b99b52f6254fe4ecc1de5",
       "100644",
@@ -179,6 +185,24 @@
     [
       "_documentacion/normativa-parcial-20261216.md",
       "fde896704be086b8ce9ee4840fa0d12348a6a8ef",
+      "100644",
+      654
+    ],
+    [
+      "_documentacion/paises-centro.md",
+      "4162f8daf696e1e1176a32a2cba34af685399c38",
+      "100644",
+      654
+    ],
+    [
+      "_documentacion/paises-resto.md",
+      "b3e4f0a3f459d2c459f300ea19db0c6b73ac4417",
+      "100644",
+      654
+    ],
+    [
+      "_documentacion/paises-sur.md",
+      "dd0ac9dc8bafb42a51dd82cbfd376e09172d5659",
       "100644",
       654
     ],
@@ -844,7 +868,7 @@
     ],
     [
       "normativa-avicola/index.html",
-      "10372236ee93d2678fadb71ee198490240b52e14",
+      "609e93ef0f5307eea3d1166e11187914f7ce5467",
       "100644",
       654
     ],

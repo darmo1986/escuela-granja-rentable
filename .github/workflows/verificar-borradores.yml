@@ -57,7 +57,8 @@ jobs:
           mkdir -p "$RUNNER_TEMP/verificacion-ci"
           cp candidate/.github/ci/encargo22-referencias.json "$RUNNER_TEMP/verificacion-ci/referencias.json"
           (cd baseline && python3 blog/generar.py)
-          (cd candidate && node _fuentes/enfermedades/construir.js && python3 blog/generar.py)
+          # Primera pasada igual que la publicación, leyendo el HTML ya comprometido.
+          (cd candidate && python3 blog/generar.py)
           cp candidate/sitemap.xml "$RUNNER_TEMP/verificacion-ci/sitemap-primera.xml"
           (cd candidate && sha256sum enfermedades*.html enfermedades/*.html enfermedades/categoria/*.html blog/*.html sitemap.xml index.html datos-del-lote/*.html zona-academica-avicola/*.html normativa-avicola/*.html material-profesional/*.html granja-avicola-escalas/*.html guias.html) > "$RUNNER_TEMP/verificacion-ci/ronda.sha256"
           (cd candidate && node _fuentes/enfermedades/construir.js && python3 blog/generar.py)
