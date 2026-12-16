@@ -62,13 +62,12 @@ async function impresion(page,ruta) {
           }
         }
         for(const width of widths){
+          await page.setViewportSize({width,height:820});
           if(comun){
-            await page.setViewportSize({width,height:820});
             const logo=page.locator('header.top .brand img:visible');
             assert.equal(await logo.count(),1,ruta+' logo visible '+width);
             assert(await logo.evaluate(img=>img.complete && img.naturalWidth>0),ruta+' logo cargado');
           }
-          await page.setViewportSize({width,height:820});
           const doc = await page.evaluate(async()=>{
             await document.fonts.ready;
             return [innerWidth,document.documentElement.scrollWidth];
@@ -85,6 +84,14 @@ async function impresion(page,ruta) {
             assert.equal(await boton.getAttribute('aria-expanded'),estado,ruta+' menú móvil');
             assert.equal(await page.locator('#site-nav').evaluate(n=>n.classList.contains('is-open')),estado==='true');
           }
+        }
+        if(['/material-profesional/alimentacion-automatica.html','/granja-avicola-escalas/index.html'].includes(ruta)){
+          const acceso=page.locator('main a[href="/blog/#rutas-profesionales"]');
+          assert.equal(await acceso.count(),1);
+          await acceso.click();
+          await page.waitForURL(origin+'/blog/#rutas-profesionales');
+          assert(await page.locator('#rutas-profesionales').isVisible());
+          assert.equal(await page.locator('[aria-labelledby="rutas-profesionales"] a').count(),13);
         }
         if(ruta==='/guias.html'){
           const tarjetas=page.locator('a[data-guide]:visible');

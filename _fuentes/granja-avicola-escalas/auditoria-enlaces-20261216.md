@@ -35,6 +35,6 @@ La extracción directa de algunos PDF exigió JavaScript o devolvió un error. S
 ## Comprobaciones antes de integrar
 
 - Ejecutar `python3 blog/pruebas/comprobar_escalas.py -v` y `python3 blog/pruebas/comprobar_pilar_ponedoras.py -v`. La prueba de referencias detecta enlaces añadidos sin reflejo en esta matriz. No sustituye a la lectura ni comprueba la red.
-- Comprobar juntos #653, #657 y #660. El pilar enlaza a alimentación automática, maquinaria y al índice de la serie en `/material-profesional/clima-de-nave.html#serie`. Mantener las cuatro páginas de #655 juntas y verificar también la ruta de normativa.
+- Antes de este pilar deben estar presentes #652, #653 y #660. El pilar enlaza a alimentación automática, maquinaria y al índice de lecturas disponibles en `/blog/#rutas-profesionales`. La navegación del pilar funciona aunque las cinco guías de #657 todavía no se hayan incorporado. Mantener las cuatro páginas de #655 juntas y verificar también la ruta de normativa.
 - Las cuatro páginas llevan la cabecera, el menú y el pie de la web. En la rama de revisión se usa `index,follow` para ensayar el estado propuesto de estas guías educativas. No se ha desplegado esta versión. Los apartados clínicos se gestionan por separado.
 - Con la integración de Guías y sitemap, generar el blog y ejecutar `GR_INTEGRADA=1 python3 blog/pruebas/comprobar_escalas.py -v`. El control exige las cuatro rutas canónicas una sola vez en Guías y en el XML. La aprobación editorial y la revisión técnica y jurídica siguen pendientes.
