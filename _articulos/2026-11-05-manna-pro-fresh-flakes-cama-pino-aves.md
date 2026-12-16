@@ -15,7 +15,7 @@ relacionados:
 
 ## Manna Pro Fresh Flakes: cama de pino para aves
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: revisión de documentación del fabricante y recurso universitario; no se probó el producto.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: revisión de documentación del fabricante y recurso universitario; no se probó el producto.*
 
 La cama se selecciona por el tipo de alojamiento, la facilidad de limpieza y el costo de reposición; el material por sí solo no reemplaza la ventilación ni la revisión de zonas húmedas. Manna Pro Fresh Flakes es un sustrato de virutas de pino destinado por el fabricante a gallineros y cajas nido. Manna Pro indica retirar la cama anterior, dejar que el piso se seque por completo después de limpiarlo y extender una capa de 2 pulgadas ([instrucciones del producto](https://mannapro.com/products/fresh-flakes-poultry-bedding)).
 

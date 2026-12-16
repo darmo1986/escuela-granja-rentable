@@ -13,7 +13,7 @@ relacionados:
 
 ## Govee H5075: higrómetro Bluetooth y límites
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: documentación del fabricante/manual; no se probó la precisión ni conectividad en un gallinero o incubadora.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: documentación del fabricante/manual; no se probó la precisión ni conectividad en un gallinero o incubadora.*
 
 El Govee H5075 es un monitor interior de temperatura y humedad con conexión Bluetooth. La ficha oficial de Govee publica precisión declarada de ±0,32 °C y ±3 %RH, uso con dos pilas AAA y un alcance de hasta 50 m/164 ft en espacio abierto y sin obstáculos ([ficha estadounidense](https://us.govee.com/products/govee-bluetooth-hygrometer-thermometer-h5075)). El manual declara rangos de operación de 0–50 °C y 0–99 %RH, y advierte que no se sumerja ni desmonte ([manual H5075](https://m.media-amazon.com/images/I/B1V0BhbJ3-L.pdf?ref=dp_product_quick_view)).
 

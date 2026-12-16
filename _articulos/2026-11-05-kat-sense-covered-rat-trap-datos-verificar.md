@@ -17,7 +17,7 @@ relacionados:
 
 ## Kat Sense Covered Rat Trap: datos por verificar
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: revisión de fabricante y fuentes de salud pública; no se probó ni identificó la variante exacta.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: revisión de fabricante y fuentes de salud pública; no se probó ni identificó la variante exacta.*
 
 No es responsable recomendar una trampa si no se puede confirmar qué modelo se está vendiendo ni cómo se usa. El catálogo llama al artículo "Kat Sense Covered Rat Trap" y lo describe como cubierto, pero el [catálogo oficial de Kat Sense](https://katsense.com/product.html) consultado no ofrece una ficha que identifique inequívocamente ese nombre y sus especificaciones. Tampoco se encontró un manual oficial que confirme mecanismo, cebo permitido, dimensiones, armado, limpieza o retirada de una captura. Por eso este texto es una guía provisional de seguridad, no una reseña del producto.
 
