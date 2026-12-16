@@ -37,7 +37,7 @@ La granja trabaja con dos lotes de reproductoras, Norte y Sur. Por cómo se orga
 | --- | --- | --- |
 | Norte, 2 días | 72 de 80 (90 %) | 19 de 20 (95 %) |
 | Sur, 7 días | 12 de 20 (60 %) | 52 de 80 (65 %) |
-| Total real | 84 de 100 (84 %) | 71 de 100 (71 %) |
+| Total observado | 84 de 100 (84 %) | 71 de 100 (71 %) |
 
 *Caso didáctico de Granja Rentable con datos ficticios. Los períodos elegidos para el ejemplo no son recomendaciones de almacenamiento.*
 
@@ -52,7 +52,7 @@ Prueba con un reparto hipotético del 50 % de cada origen en ambas tandas. Multi
 - Tanda 1 con mezcla fija. 0,5 × 90 % + 0,5 × 60 % = **75 %**.
 - Tanda 2 con mezcla fija. 0,5 × 95 % + 0,5 × 65 % = **80 %**.
 
-El resultado ajustado sube cinco puntos porcentuales, mientras el observado baja trece. El 50 % se eligió para el ejercicio. Puedes usar como referencia la distribución habitual de entradas si la documentas y la mantienes fija. Si en una tanda no hubo huevos de un grupo, su tasa queda sin calcular. Para comparar, limita el análisis a los grupos presentes en ambas y declara cuáles dejaste fuera.
+El resultado ajustado sube cinco puntos porcentuales, mientras el observado baja trece. El 50 % se eligió para el ejercicio. Puedes usar como referencia la distribución habitual de entradas si la documentas y la mantienes fija. Si en una tanda no hubo huevos de un grupo, su tasa queda sin calcular. Compara solo los grupos presentes en ambas, ajusta sus pesos para que vuelvan a sumar el 100 % y declara cuáles dejaste fuera. Si no queda ningún grupo común, no puedes hacer esta comparación.
 
 Conviene mirar también los recuentos pequeños. En la segunda tanda de Norte, un nacimiento menos habría dado 18 de 20, justo el 90 % de la primera. Dos tandas y una diferencia de un ave en ese grupo dan poca base para atribuir una mejora a un cambio de equipo.
 
@@ -60,9 +60,9 @@ Conviene mirar también los recuentos pequeños. En la segunda tanda de Norte, u
 
 Hay una pregunta que la tabla no puede resolver. ¿Qué habría pasado con los huevos de Norte tras siete días de almacenamiento? Faltan tanto esa combinación como la de Sur con dos días. Cualquier diferencia entre los dos grupos mezcla procedencia y tiempo de guarda.
 
-En codorniz japonesa, [Hyánková y Starosta](https://pubmed.ncbi.nlm.nih.gov/23281752/) estudiaron dos líneas seleccionadas y dos duraciones de almacenamiento. Encontraron diferencias en los nacimientos sobre huevos fértiles asociadas tanto a la línea como al tiempo de guarda. Su indicador tiene una base distinta de los nacidos sobre colocados de nuestra tabla.
+En codorniz japonesa, [Hyánková y Starosta](https://vuzv.cz/en/publications/divergent-selection-for-shape-of-growth-curve-in-japanese-quail-6-hatching-time-hatchability-and-embryo-mortality) estudiaron dos líneas seleccionadas y dos duraciones de almacenamiento. Encontraron diferencias en los nacimientos sobre huevos fértiles asociadas tanto a la línea como al tiempo de guarda. Su indicador tiene una base distinta de los nacidos sobre colocados de nuestra tabla.
 
-[Abou-Kassem y colaboradores](https://pubmed.ncbi.nlm.nih.gov/38669822/) distribuyeron 1.260 huevos de codorniz japonesa en tres grupos de peso y cuatro tiempos de almacenamiento. El diseño muestra por qué interesa conservar también el peso de entrada cuando se dispone de él. Si una procedencia envía sistemáticamente huevos de distinto tamaño, conviene dejarlo reflejado antes de interpretar una diferencia.
+[Abou-Kassem y colaboradores](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063647/pdf/#page=1) distribuyeron 1.260 huevos de codorniz japonesa en tres grupos de peso y cuatro tiempos de almacenamiento. A diferencia del ejemplo de Norte y Sur, cada grupo de peso estaba representado en los cuatro tiempos, con 105 huevos en cada una de las doce combinaciones. El diseño muestra por qué interesa conservar también el peso de entrada cuando se dispone de él. Si una procedencia envía sistemáticamente huevos de distinto tamaño, conviene dejarlo reflejado antes de interpretar una diferencia.
 
 ## Cuando solo se conoce la fertilidad de parte de la tanda
 

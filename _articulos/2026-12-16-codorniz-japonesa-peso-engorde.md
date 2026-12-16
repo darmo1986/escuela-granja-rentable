@@ -43,18 +43,18 @@ Anota la fecha de nacimiento, la edad exacta en días, la línea genética y el 
 
 *Fuente de las cuatro medias de peso vivo en gramos, Haqani y colaboradores (2021). Cada grupo parental de la tabla incluía 50 aves por sexo. Se omiten los cruces y los errores estándar. Son resultados de esas líneas.*
 
-En otra población, [Kaya Başar y Narinç](https://pmc.ncbi.nlm.nih.gov/articles/PMC10251980/) registraron a las seis semanas 211,16 g de media en hembras y 201,57 g en machos. Hasta la distancia entre ambos sexos cambia de un estudio a otro. Para valorar tu lote, busca primero registros anteriores de la misma línea, sexo y edad con el mismo sistema de pesaje.
+En otra población, [Kaya Başar y Narinç](https://www.mdpi.com/2076-2615/13/11/1765) registraron a las seis semanas 211,16 g de media en hembras y 201,57 g en machos. Hasta la distancia entre ambos sexos cambia de un estudio a otro. Para valorar tu lote, busca primero registros anteriores de la misma línea, sexo y edad con el mismo sistema de pesaje.
 
 ## Cómo repartir la muestra entre recintos
 
 Imagina una granja con 240 codornices de la misma edad y línea. El primer recinto tiene 90, el segundo 90 y el tercero 60. Si para una comprobación eliges pesar 24, un reparto proporcional asigna **9, 9 y 6 aves**, respectivamente. La regla es multiplicar el tamaño de la muestra por la fracción del censo que vive en cada recinto.
 
-El [manual de estadística del INE, capítulo 13, apartado 3](https://www.ine.es/ine/oposiciones/temario_2021/manual_basico_estadistica.pdf#page=109) explica este reparto. Las 24 aves son un ejemplo de cálculo. La cantidad necesaria para estimar la media con una precisión determinada dependerá de la variabilidad observada y del margen de error que puedas aceptar.
+El [manual de estadística del INE, capítulo 13, apartado 3](https://ine.es/ine/oposiciones/temario_2021/manual_basico_estadistica.pdf#page=109) explica este reparto. Las 24 aves son un ejemplo de cálculo. La cantidad necesaria para estimar la media con una precisión determinada dependerá de la variabilidad observada y del margen de error que puedas aceptar.
 
 1. Prepara la selección antes de ver los pesos. Si hay identificadores individuales, sortéalos por recinto sin repetir. Si solo puedes cubrir zonas, distribuye los pesajes por todo el recinto y deja constancia de esa limitación.
 2. Mantén un horario comparable respecto a las rutinas habituales de alimentación. Comprueba el cero de la báscula, descuenta el recipiente y verifica la lectura con una masa de referencia conocida. Anota si el equipo cambia entre jornadas.
 3. Registra cada peso en gramos con el código de recinto y la fecha. Evita elegir siempre las aves más cercanas a la puerta. Si una parte del alojamiento quedó sin muestrear, indícalo antes de presentar la media.
-4. Si muestreas la misma cantidad por recinto pese a tener censos distintos, pondera cada media por el número real de aves del recinto. Suma esos productos y divide por el censo total. Necesitas datos de todos los recintos.
+4. Si muestreas la misma cantidad por recinto pese a tener censos distintos, pondera cada media por el número real de aves del recinto. Suma esos productos y divide por el censo total. Necesitas datos de todos los recintos. Si sus medias fueran 140, 150 y 170 g, la media ponderada sería (90 × 140 + 90 × 150 + 60 × 170) ÷ 240 = **151,25 g**. La media simple de los tres recintos, 153,33 g, da demasiado peso al más pequeño.
 
 **Cuidado con los cambios de composición.** Supón que las medias se mantienen en 146 g para los machos y 170 g para las hembras. Una muestra con dos machos por hembra promedia 154 g. Otra con dos hembras por macho alcanza 162 g. Los ocho gramos de diferencia se explican por quién entró en la muestra.
 

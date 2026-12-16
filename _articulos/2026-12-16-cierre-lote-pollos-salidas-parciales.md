@@ -14,7 +14,7 @@ borrador: true
 imagen: "img/blog/fotoperiodo-gallinas-ponedoras.webp"
 imagen_og: "img/blog/fotoperiodo-gallinas-ponedoras-og.webp"
 imagen_alt: "Interior de una nave avícola con iluminación LED y líneas de bebederos"
-imagen_credito: "Foto: Happydept, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agro-oven_led.jpg). Adaptada de tamaño y encuadre. Foto de contexto: no muestra el lote ficticio ni identifica la orientación productiva de las aves."
+imagen_credito: "Foto: Happydept, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Agro-oven_led.jpg). Adaptación de tamaño y encuadre bajo la misma licencia. La imagen ilustra una nave avícola sin identificar su orientación productiva."
 autor: "Granja Rentable"
 relacionados:
   - peso-pollos-engorde-seguimiento
@@ -22,15 +22,15 @@ relacionados:
   - conversion-alimenticia-pollos-engorde
 fuentes:
   - "N. Sarnino, A. C. Berge, I. Chantziaras y J. Dewulf (2022). Animals 12, 1521. DOI 10.3390/ani12121521."
-  - "B. Yushanaji y colaboradores (2026). Animals 16, 1778, apartado de cálculo de los índices de crecimiento. DOI 10.3390/ani16121778."
+  - "B. Yushanaji y colaboradores (2026). Animals 16, 1778, apartado 2.2 sobre el cálculo de los índices de crecimiento. DOI 10.3390/ani16121778."
   - "Cierre simulado, tablas e indicadores de gestión de Granja Rentable. Revisión documental del 16 de diciembre de 2026."
 ---
 
-El último albarán de la nave indica 2,600 kg por pollo. La hoja de cierre asigna ese peso a las 9.900 aves entregadas durante el ciclo. Al sumar los kilos de los dos albaranes faltan 1.500 kg. ¿Dónde están?
+El último albarán de la nave indica 2,600 kg por pollo. La hoja de cierre asigna ese peso a las 9.900 aves entregadas durante el ciclo y arroja 25.740 kg. Los dos albaranes juntos suman 24.240 kg. ¿De dónde salen los 1.500 kg de diferencia?
 
 Los 3.000 pollos que salieron una semana antes pesaban, por término medio, 500 gramos menos. Al valorar todas las aves con el último peso se añadieron 3.000 × 0,500 = **1.500 kg que nunca salieron de la nave**.
 
-Este ejercicio reconstruye un lote de pollos de engorde a partir de sus documentos. Las cantidades y fechas son ficticias. La decisión de organizar salidas parciales requiere valorar también la bioseguridad. [Sarnino y colaboradores](https://pubmed.ncbi.nlm.nih.gov/35739858/) estudiaron las implicaciones económicas de prescindir de esta práctica en un modelo de producción concreto. Aquí trabajamos con salidas ya realizadas.
+Este ejercicio reconstruye un lote de pollos de engorde a partir de sus documentos. Las cantidades y fechas son ficticias. La decisión de organizar salidas parciales requiere valorar también la bioseguridad. [Sarnino y colaboradores](https://www.mdpi.com/2076-2615/12/12/1521) simularon qué ocurría en una nave belga al prescindir de una salida del 25 % del lote el día 35. El porcentaje de su estudio y sus resultados económicos dependen de aquel escenario. Aquí trabajamos con salidas ya realizadas.
 
 ## Primero deben cuadrar las aves
 
@@ -65,7 +65,7 @@ Si el responsable quiere saber qué producción obtuvo por cada pollo que alojó
 
 ## Cuántos días de presencia sumó el lote
 
-Una nave puede tardar 42 días en vaciarse aunque una parte de los pollos solo permanezca 35. Para tener en cuenta ese reparto, suma las aves presentes en cada jornada. El trabajo de [Yushanaji y colaboradores](https://www.mdpi.com/2076-2615/16/12/1778) explica el cálculo de las aves-día por periodo con ajuste por bajas. Aquí dividimos el calendario cada vez que cambia el censo, incluidas las entregas.
+Una nave puede tardar 42 días en vaciarse aunque una parte de los pollos solo permanezca 35. Para tener en cuenta ese reparto, suma las aves presentes en cada jornada. El trabajo de [Yushanaji y colaboradores](https://www.mdpi.com/2076-2615/16/12/1778) explica en el apartado 2.2 el cálculo de las aves-día por corral y periodo con ajuste por bajas. Para este cierre hemos adaptado la cuenta al calendario de entregas. Cada vez que cambia el censo, abrimos un tramo nuevo.
 
 En el ejercicio todos los movimientos ocurren al final del día. Por eso se toma el censo de apertura de cada jornada.
 
@@ -81,7 +81,7 @@ En un registro real utiliza el día de cada movimiento. Si conoces únicamente e
 
 El encargado de producción puede expresar el resultado en **kg vivos entregados por 1.000 aves-día**. En este ciclo son 24.240 × 1.000 ÷ 395.800 = 61,24 kg. El indicador relaciona las entregas con la presencia de aves. Para calcular la ganancia diaria de peso harían falta además los pesos de partida y el seguimiento de los grupos.
 
-Quien planifica la ocupación necesita contar también el tiempo entre lotes. Supongamos que la nave tiene 10.500 plazas en el registro interno de planificación y transcurren 50 días entre la entrada de este lote y la del siguiente. Son 42 días con aves y 8 días de nave vacía, sin atribuir a esas cifras ningún valor normativo.
+Quien planifica la ocupación necesita contar también el tiempo entre lotes. Supongamos que la nave tiene 10.500 plazas en el registro interno de planificación y transcurren 50 días entre la entrada de este lote y la del siguiente. Son 42 días con aves y 8 días de nave vacía, como supuesto de cálculo. Antes de programar la siguiente entrada confirma qué condiciones y plazos se aplican a tu explotación.
 
 Al multiplicar 10.500 plazas por 50 días obtenemos 525.000 plazas-día. Con los mismos 24.240 kg, la nave entregó **46,17 kg por 1.000 plazas-día**. Para comparar ciclos completos conserva el criterio de plazas y mide siempre de entrada a entrada. Si todavía desconoces la fecha de la nueva entrada, deja este último indicador abierto.
 

@@ -1,0 +1,18 @@
+# Codorniz japonesa · tres borradores del 16 de diciembre de 2026
+
+Revisión de los originales Markdown de #657. Son piezas distintas de la serie de diez guías. Cálculos simulados para aprender a interpretar registros. Se conservan las rutas y `borrador: true`.
+
+| Artículo | Fuentes contrastadas y límites |
+|---|---|
+| Comparar tandas | [Hyánková y Starosta, 2012](https://vuzv.cz/en/publications/divergent-selection-for-shape-of-growth-curve-in-japanese-quail-6-hatching-time-hatchability-and-embryo-mortality). Se cotejó el resumen de su instituto y el [registro bibliográfico](https://pubmed.ncbi.nlm.nih.gov/23281752/). El PDF del instituto no abrió. El denominador del estudio son los huevos fértiles. [Abou-Kassem et al., 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11063647/pdf/#page=1), diseño y métodos. Las doce combinaciones de 105 huevos suman 1.260. Se omiten los límites de peso del grupo intermedio por una discrepancia entre resumen y métodos. [Stanford, apartados 1 y 2](https://plato.stanford.edu/entries/paradox-simpson/) explica la inversión de la asociación en el total. |
+| Peso de engorde | [Haqani et al., tablas 2 y 3](https://www.jstage.jst.go.jp/article/jpsa/58/2/58_0200020/_html/-char/en), semana 6, 50 aves por sexo y línea parental. Medias LS de 190,49 y 161,08 g y NS de 127,26 y 105,18 g. [Kaya Başar y Narinç, sección 3.1 y tabla 1](https://www.mdpi.com/2076-2615/13/11/1765), otra población, 211,16 y 201,57 g. [INE, capítulo 13, apartado 3](https://ine.es/ine/oposiciones/temario_2021/manual_basico_estadistica.pdf#page=109), reparto proporcional. [NIST](https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm), CV muestral expresado como porcentaje para pesos positivos. |
+| Puesta por hembra-día | [Habibi et al., Growth Performance](https://pmc.ncbi.nlm.nih.gov/articles/PMC10757023/), huevos del día por hembra viva. La suma semanal de hembras-día es la ponderación del ejemplo. [Barreto et al., Material e Métodos](https://www.scielo.br/j/rbz/a/pt99yg7R5V9sZZk7W4Y4ZrC/?ilang=en&lang=pt), 250 codornices y exclusiones por defectos en ese ensayo. La venta exige comprobar aparte los requisitos del canal. |
+
+## Cuentas y comprobaciones
+
+- Tandas observadas del 84 % y 71 %. Al fijar la composición, 75 % y 80 %. Entre los 56 clasificados como fértiles, 45 nacimientos vinculados dan el 80,4 %.
+- Muestra de 9, 9 y 6 aves. Nueva media ponderada de 151,25 g frente a 153,33 g sin ponderar. Las dos series del ejercicio dan CV del 2,11 % y del 10,54 % con desviación muestral.
+- Puesta del 80 % con 404 huevos y 505 hembras-día. Las tres tasas sin ponderar promedian 79,58 %. Tras 20 descartes quedan 32 docenas.
+- Se repitieron las operaciones con Python y se comprobó el plan local del generador. Pasaron los límites de título y descripción, cinco tablas, tamaños WebP, enlaces internos y relacionados. Los tres borradores quedaron fuera del HTML público y del sitemap.
+- Las fichas de [polluelos de una semana](https://commons.wikimedia.org/wiki/File:1_week_old_Japanese_quail_chicks_02.JPG), [polluelos de dos semanas](https://commons.wikimedia.org/wiki/File:2_week_old_Japanese_quail_chicks_1.JPG) y [huevos](https://commons.wikimedia.org/wiki/File:Pair_of_Japanese_quail_eggs.JPG) acreditan a © BrokenSphere / Wikimedia Commons y ofrecen [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Se mantienen los créditos y las menciones de adaptación existentes.
+- El lector directo encontró comprobaciones automáticas en NCBI y falló con el PDF del INE. Se leyeron los pasajes originales a través de los resultados indexados de esas instituciones. El acceso desde cada país sigue pendiente de prueba.

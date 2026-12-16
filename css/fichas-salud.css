@@ -59,3 +59,9 @@
  #hoja-recinto:target dd{padding-bottom:10mm;border-color:#444}
  #hoja-recinto:target a::after{content:none}
 }
+
+/* Mantener el nombre del país y la marca legibles en el menú compacto. */
+@media(max-width:719px){
+  .top .pais-bar select{padding:6px 2px 6px 6px}
+  .top .brand-mark{margin-right:3px}
+}

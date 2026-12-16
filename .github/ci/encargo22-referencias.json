@@ -3,17 +3,17 @@
   "variante": "Segunda revisión, validación de fuentes, anclas y sitemap. Construcción aislada",
   "base": "eca6b964b0d5e12e2b808a765a7c22d2b5291319",
   "heads": {
-    "638": "59657b5706aad1d9a925f962c125577561360949",
+    "638": "b6881e8a2e3cc9996205087e5347b20b30d965cf",
     "648": "b969fef45c8b5d889e3d1c85068ea4e0a1d63b04",
     "651": "a8e6edd7a5983d7c23876e1e17ba796d1c4320b5",
-    "652": "5d80ab662cfacb5b28eddbe4359148edd49bd761",
+    "652": "4177bfe46fc3db7693f3464a477116ce0278723f",
     "653": "cb72a5abed3f5506b1e962e7a87c721f7d659497",
     "654": "6328a3cafb85127a5be438aeb68576eecc46a601",
     "655": "6e1f1d0840dee73264513d4abed0368cd1de138f",
     "656": "a4c72ef62dc0fe75a03901afd13d012531b1c459",
-    "657": "7d3c0e91366935c2c016a2cc45b6d2f22ef2e6f1",
+    "657": "8739e9377d451c4df25bc305640f965cae8e0a40",
     "659": "ac351b69817271e0e8e6a57a9eb214fa91e2dbd3",
-    "660": "abb04a322e9cbfcfe22e37414b6b89b7d2ac1e9a",
+    "660": "e8fd901e35eb9f5b43d7d17572769a1eaaedd618",
     "661": "4bd7e32f10de5691f27ceb2e57d91c8b76f602c9",
     "662": "bf661e974005f1cb85c083db9f78832758a9fa3b"
   },
@@ -88,61 +88,61 @@
     ],
     [
       "_articulos/2026-12-16-cierre-lote-pollos-salidas-parciales.md",
-      "de42afbb8490fd488bdda07214281056b632927b",
+      "97850f3c0027f4f607bf3f6b260c7f5c1af60400",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-codorniz-japonesa-comparar-tandas-incubacion.md",
-      "6d9f6b3a21ce4a1fa1650116ef428e551cd33d46",
+      "b9202aa98a5f87d70d52d191c288f4cee53f6b7b",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-codorniz-japonesa-peso-engorde.md",
-      "02c1ad86e6bf841efcbadac858c2be320732687a",
+      "1951dee8cc4c93597cd1215781340fa57375962c",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-codorniz-japonesa-puesta-hembra-dia.md",
-      "a49b67d8b59d3d842c2d11cdc560ef2e806d5196",
+      "47356ecbfc4ce1cb3d9d04c3c9326d39cf23a6be",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-consumo-agua-pollos-contador-fugas.md",
-      "b6f0fdd8e106c2cdcf1295497da3c5b0049703c1",
+      "80faab7763cfcfb1808889a065370d977625a04b",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-energia-metabolizable-piensos-pollos-engorde.md",
-      "fe33a21bdc20f201588466f170ce2f296e0e3802",
+      "f24297355fe665b55377f1fe189417add873ebc7",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-lisina-metionina-consumo-ponedoras.md",
-      "4a11c642631f161096740a674bbc6009f9d39556",
+      "d1b1da1ab5782f57d7bba3431263c0e22a0be8c4",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-masa-huevo-conversion-kilo-docena.md",
-      "f3bce7c53988dc2bf6edbed880ee22713f43800c",
+      "dec428a6336c64f1d88f392cd2d0db016d94bf64",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-resistencia-cascara-roturas-recogida.md",
-      "ddb1c73ab895c4c15df2b6090f23cd1022ff7c5c",
+      "2788f16bd0f50b370e915e44bda7aab5f0a98f8d",
       "100644",
       657
     ],
     [
       "_articulos/2026-12-16-ventana-nacimiento-pollitos-gallina.md",
-      "c5bde76e882b6c30ddadfd37ea376b9f969245a6",
+      "c9eac35bd0859ce65173237dc145b0e1d11b9138",
       "100644",
       657
     ],
@@ -177,6 +177,30 @@
       657
     ],
     [
+      "_documentacion/fuentes-posts-aportes.md",
+      "43af8f84b279e3723800bcbbe4545452514ee941",
+      "100644",
+      657
+    ],
+    [
+      "_documentacion/fuentes-posts-codorniz.md",
+      "a6d1127c77a39a2a676b8e61271f6007cbd7a754",
+      "100644",
+      657
+    ],
+    [
+      "_documentacion/fuentes-posts-huevos.md",
+      "40a6953031bee2bc2838125e86883817d1339264",
+      "100644",
+      657
+    ],
+    [
+      "_documentacion/fuentes-posts-pollos.md",
+      "56b38e27df141e4fda14ff7e5ef5f5444e0883d1",
+      "100644",
+      657
+    ],
+    [
       "_documentacion/licencias/alimentacion-automatica-20261216.md",
       "8b4b42c676ff78d046d9b989308b4c998034cdac",
       "100644",
@@ -190,7 +214,7 @@
     ],
     [
       "_documentacion/maquinaria-de-nave-20261216.md",
-      "3a7a6d1bb0b54c01a2baae2eef045c1e3e284b88",
+      "7112218dbbb30354f3872329219639a119eb66ab",
       "100644",
       660
     ],
@@ -223,6 +247,12 @@
       "dd0ac9dc8bafb42a51dd82cbfd376e09172d5659",
       "100644",
       654
+    ],
+    [
+      "_documentacion/revision-originales-20261216.md",
+      "9b51aa3aea9c4a7f8beacfde849fb06eb6b4cd7a",
+      "100644",
+      657
     ],
     [
       "_documentacion/zona-academica-revision-20261216.md",
@@ -406,7 +436,7 @@
     ],
     [
       "blog/pruebas/comprobar_maquinaria.cjs",
-      "4240e4022cfd218ceb5f01bbcf69429115d8e96d",
+      "8e866978d85c583e37e4de3ba9921073c20fca81",
       "100644",
       660
     ],
@@ -415,6 +445,12 @@
       "9b57a2ca4d78d17741c5c960e5740b07dad05951",
       "100644",
       654
+    ],
+    [
+      "blog/pruebas/comprobar_originales.py",
+      "155b037b412c742990d71a05b4b3117012c00586",
+      "100644",
+      657
     ],
     [
       "blog/pruebas/comprobar_pilar_ponedoras.py",
@@ -466,13 +502,13 @@
     ],
     [
       "css/blog.css",
-      "4061b6ad0fa5b44b0c9b69f6cc213710f4f20a86",
+      "123b9a2534dd99cbd203ff28a46a64f3c2eb839f",
       "100644",
       652
     ],
     [
       "css/fichas-salud.css",
-      "c7e9de307aced7d4f5993b1c0ebc3cc17bb47896",
+      "8f8f31c058140eb89f9c8fd603fa5cfc887a2cca",
       "100644",
       638
     ],
@@ -886,7 +922,7 @@
     ],
     [
       "material-profesional/maquinaria-de-nave.html",
-      "3211fa81637930e0d184c7bdaa4735eb9227fcfb",
+      "0ef27cd02c84cdc5b7da50c9f925e54cb2dfa3ab",
       "100644",
       660
     ],

@@ -15,7 +15,7 @@ borrador: true
 imagen: "img/blog/negocio-venta-huevos-consumo.webp"
 imagen_og: "img/blog/negocio-venta-huevos-consumo-og.webp"
 imagen_alt: "Huevos de gallina en una huevera de cartón sobre una tabla, con uno abierto"
-imagen_credito: "Foto: Krzysztof Golik, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Egg_cartons_with_chicken_eggs_01.jpg). Versiones web adaptadas de tamaño, formato y márgenes; se conserva la licencia indicada."
+imagen_credito: "Foto: Krzysztof Golik, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Egg_cartons_with_chicken_eggs_01.jpg). Versiones web adaptadas de tamaño, formato y márgenes bajo la misma licencia."
 autor: "Granja Rentable"
 relacionados:
   - registros-granja-avicola
@@ -74,7 +74,7 @@ Los dos lotes dieron 61 docenas antes de clasificar. Con ese denominador, ambos 
 
 ## Cómo detectar una cuenta que no cuadra
 
-Utiliza el peso de una docena como comprobación independiente. En B, doce huevos de 64 g suman 0,768 kg. Multiplica 0,768 por la conversión por kg sin redondear, 84 ÷ 43,008. Debes recuperar 1,50 kg de pienso por docena. Si la diferencia supera el redondeo, revisa la tara, las fechas y si utilizaste los mismos huevos en las dos divisiones.
+Comprueba que las dos conversiones sean coherentes. En B, una docena pesa de media 12 × 64 g = 0,768 kg. Multiplica 0,768 por la conversión por kg sin redondear, 84 ÷ 43,008. Debes recuperar 1,50 kg de pienso por docena. Si la diferencia supera el redondeo, revisa las unidades, las fechas y si utilizaste los mismos huevos en las dos divisiones. Ambas cuentas pueden coincidir aunque hayas olvidado descontar la tara. Para comprobarla, pesa los envases vacíos y contrasta el peso neto con el parte de clasificación.
 
 Si el censo cambia durante la semana, suma las gallinas vivas de cada día. En A son 840 gallinas-día. Dividir 40.320 g entre 840 da 48 g de huevo vendible por gallina y día. En B salen 51,2 g. Esta medida permite comparar lotes de tamaños distintos manteniendo visible el efecto de los descartes.
 

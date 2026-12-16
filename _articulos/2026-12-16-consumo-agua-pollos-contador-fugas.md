@@ -15,14 +15,14 @@ borrador: true
 imagen: "img/blog/calor-tropical-amoniaco-gallinero-foto.webp"
 imagen_og: "img/blog/calor-tropical-amoniaco-gallinero-foto-og.webp"
 imagen_alt: "Pollos blancos apiñados a la sombra de un túnel de lona, junto a un bebedero de campana rojo"
-imagen_credito: "Foto: Geoffrey McKim, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chickens_seeking_shade.jpg) Imagen adaptada de tamaño y encuadre."
+imagen_credito: "Foto: Geoffrey McKim, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Chickens_seeking_shade.jpg) Adaptación de tamaño y encuadre bajo la misma licencia."
 autor: "Granja Rentable"
 relacionados:
   - agua-pollos-engorde-bebederos-manejo
   - registros-granja-avicola
   - frio-pollos-engorde-calor-manejo
 fuentes:
-  - "Cobb-Vantress. Guía de manejo de pollos de engorde, diciembre de 2018, apartado 1.8.2, medidores de agua."
+  - "Cobb. Guía de manejo de pollos de engorde en inglés, apartado 8.8, Water Meters, página impresa 64."
   - "B. D. Fairchild. Universidad de Georgia, boletín 1301 sobre agua de bebida en avicultura, revisado el 14 de abril de 2015."
   - "B. Fairchild, E. Shepherd, C. Ritz y M. Czarick. Universidad de Georgia, Poultry Housing Tips 22 (6), mayo de 2010, página 4."
   - "Casos y tabla de Granja Rentable. Revisión documental del 16 de diciembre de 2026."
@@ -55,11 +55,11 @@ Si el controlador conserva el histórico, recupera el registro de las seis y con
 
 ### ¿Qué más pasó por el contador?
 
-El parte de mantenimiento recoge una purga de 60 litros medida el miércoles por la mañana. El operario confirma que el agua de la purga pasó por ese contador. La guía de Cobb de 2018, en el apartado sobre medidores, recomienda mantener fija la hora de lectura y separar el agua empleada en las purgas.
+El parte de mantenimiento recoge una purga de 60 litros medida el miércoles por la mañana. El operario confirma que el agua de la purga pasó por ese contador. La [guía de manejo de Cobb](https://www.cobbgenetics.com/resource/47) recomienda leer el contador a la misma hora cada día y excluir el agua de las purgas. Puedes consultarlo en el apartado 8.8, página 64 de la guía en inglés.
 
-En las 48 horas pasaron 660 + 360 = 1.020 litros. Una vez descontados los 60 litros documentados quedan 960, equivalentes a una media de 480 litros cada 24 horas. Si la purga hubiera tomado agua antes del contador, restarla aquí habría creado un descenso ficticio.
+En las 48 horas pasaron 660 + 360 = 1.020 litros. Una vez descontados los 60 litros documentados quedan 960, equivalentes a una media de 480 litros cada 24 horas. Si el agua de la purga hubiera pasado por una derivación que evita el contador, restarla aquí habría creado un descenso ficticio.
 
-La media coincide con el primer día. Seguimos sin saber cómo se repartieron los 960 litros entre las dos jornadas ni cuánto se derramó en la nave.
+La media coincide con el primer día. Para comprobar cuánto importa el horario, imagina dos repartos de esos 960 litros. Un día de 420 y otro de 540 darían la misma media que dos días de 480. Los registros disponibles no permiten elegir entre ellos ni saber cuánto se derramó en la nave.
 
 ## Cómo buscar una fuga cuando hay contadores por zonas
 

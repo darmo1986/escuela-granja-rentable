@@ -57,7 +57,7 @@ Si únicamente consta una humedad máxima garantizada, conserva esa distinción.
 
 Durante cuatro días se sigue a dos grupos de 500 pollos de la misma edad y fase. El censo se mantiene estable. En cada grupo hay 500 × 4 = 2.000 aves-día. Un ave presente un día aporta una unidad a esa suma.
 
-En cada nave se pesa el pienso al inicio y al cierre. Al saldo inicial se le suman las entradas y se le restan el saldo final y las pérdidas recogidas y pesadas. El resultado estima lo consumido. Cualquier derrame sin medir sigue dentro de la cuenta.
+En cada nave se registran las existencias de pienso al inicio y al cierre. En la tabla se han tratado ambos saldos como si procedieran de pesajes. Al saldo inicial se le suman las entradas y se le restan el saldo final y las pérdidas recogidas y pesadas. El resultado estima lo consumido. Cualquier derrame sin medir sigue dentro de la cuenta.
 
 | Dato de los cuatro días | Grupo A | Grupo B |
 | --- | --- | --- |
@@ -75,12 +75,12 @@ La última fila sale de multiplicar los kilos consumidos por las kcal/kg tal cua
 
 ## ¿Puede cambiar el resultado al revisar el silo?
 
-Supón que el saldo final de B se estimó a ojo. Al pesarlo aparecen 32 kg donde se habían apuntado 37. Los cinco kilos de diferencia elevan el consumo estimado a 195 kg. La cuenta pasa a **300,3 kcal por ave y día**, prácticamente el valor de A. La precisión de la báscula importa más aquí que añadir un decimal a la tabla.
+Al revisar los partes descubres que el saldo final de B se estimó a ojo. Al pesarlo aparecen 32 kg donde se habían apuntado 37. Los cinco kilos de diferencia elevan el consumo estimado a 195 kg. La cuenta pasa a **300,3 kcal por ave y día**, prácticamente el valor de A. La precisión de la báscula importa más aquí que añadir un decimal a la tabla.
 
 Tampoco se puede atribuir a la fórmula del pienso la diferencia observada entre dos naves. Para interpretar el rendimiento tendrías que revisar, entre otras cosas, el peso inicial, las condiciones ambientales y la calidad de los registros.
 
 ## Dónde cortar la serie cuando cambia la fase
 
-[Song y colaboradores](https://pmc.ncbi.nlm.nih.gov/articles/PMC10029845/) estudiaron ingredientes en pollos de engorde de 11 a 14 y de 25 a 28 días. Encontraron mayor energía metabolizable del maíz en el grupo de más edad. En las dos muestras de harina de trigo estudiadas no detectaron ese mismo efecto de la edad. El ensayo trata de ingredientes y deja abierta la respuesta para un pienso completo concreto.
+[Song y colaboradores](https://academic.oup.com/jas/article-abstract/doi/10.1093/jas/skad051/7043221) estudiaron ingredientes en pollos de engorde de 11 a 14 y de 25 a 28 días. El estudio informa de energía metabolizable (EM). En la muestra de maíz el valor fue mayor en el grupo de más edad. En las dos muestras de harina de trigo estudiadas no detectaron ese mismo efecto de la edad. El ensayo compara ingredientes. Sus resultados no permiten corregir por edad la EMAn de un pienso completo.
 
 Abre un registro por [fase de alimentación](/blog/alimentacion-pollos-engorde-fases.html) y por entrega. Si durante la transición quedan dos piensos mezclados en el silo y desconoces la proporción, marca el intervalo como «mezcla sin cuantificar». Guarda los kilos totales y evita asignarles el valor energético de la última entrega. Cuando quieras valorar si el aporte cubre las necesidades del lote, lleva las fichas y los consumos a un especialista en nutrición avícola.

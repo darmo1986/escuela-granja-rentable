@@ -23,7 +23,7 @@ relacionados:
   - codornices-ponedoras-cuidados
   - registros-granja-avicola
 fuentes:
-  - "Habibi y colaboradores (2024). Poultry Science, 103(2), 103295, p. 3. DOI 10.1016/j.psj.2023.103295."
+  - "Habibi y colaboradores (2024). Poultry Science, 103(2), 103295, apartado Growth Performance. DOI 10.1016/j.psj.2023.103295."
   - "Barreto y colaboradores (2007). Revista Brasileira de Zootecnia, 36(1), Material e Métodos. DOI 10.1590/S1516-35982007000100010."
 ---
 
@@ -35,7 +35,7 @@ Vamos a cerrar la semana de un grupo ficticio de codornices japonesas (*Coturnix
 
 Una hembra presente durante un día aporta una hembra-día. Diez hembras durante tres días completos aportan 30. Cuenta todas las hembras vivas del grupo de puesta, incluidas las que ese día no pusieron. Deja aparte los machos, la recría y otros lotes cuyos huevos no entran en la recogida.
 
-[Habibi y colaboradores, página 3 del estudio en codorniz japonesa](https://pmc.ncbi.nlm.nih.gov/articles/PMC10757023/pdf/#page=3), calculan la puesta diaria dividiendo los huevos del día entre las hembras vivas de ese día y multiplicando por 100. Para resumir varios días con censos distintos, suma primero los recuentos.
+En el apartado *Growth Performance* de su estudio en codorniz japonesa, [Habibi y colaboradores](https://pmc.ncbi.nlm.nih.gov/articles/PMC10757023/) calculan la puesta diaria dividiendo los huevos del día entre las hembras vivas de ese día y multiplicando por 100. Para resumir varios días con censos distintos, suma primero los recuentos.
 
 **Puesta del período (%) = 100 × huevos registrados ÷ suma de las hembras presentes cada día.**
 
@@ -54,7 +54,7 @@ En este ejemplo, 15 hembras salen antes del comienzo de la jornada del jueves y 
 
 *Tabla y cálculos de Granja Rentable con datos ficticios. Los porcentajes sirven para practicar el registro.*
 
-La puesta es 100 × 404 ÷ 505 = **80 %**. Usar las 80 hembras del domingo para toda la semana habría añadido 55 hembras-día inexistentes. También es engañoso promediar directamente los tres porcentajes de la tabla, porque cada tramo incluye un número distinto de hembras-día.
+La puesta es 100 × 404 ÷ 505 = **80 %**. Usar las 80 hembras del domingo para toda la semana habría añadido 55 hembras-día inexistentes. Por tramos, los resultados son 180 ÷ 225 = 80 %, 90 ÷ 120 = 75 % y 134 ÷ 160 = 83,75 %. La media simple de esos tres porcentajes daría 79,58 % porque asigna la misma importancia a 225 hembras-día que a 120 o a 160.
 
 El sábado y el domingo dieron más huevos por hembra-día que el jueves y el viernes. Como entraron 20 hembras, queda por saber cuánto cambió la producción de las que ya estaban. Si la recogida fue conjunta, conserva el resultado del grupo y deja sin calcular el de cada procedencia.
 
@@ -62,7 +62,7 @@ El sábado y el domingo dieron más huevos por hembra-día que el jueves y el vi
 
 [Barreto y colaboradores](https://www.scielo.br/j/rbz/a/pt99yg7R5V9sZZk7W4Y4ZrC/?ilang=en&lang=pt) registraron por separado la producción total y los defectos en un ensayo con 250 codornices japonesas. Entre los huevos que excluyeron figuraban los rotos, los fisurados y los anormales. Es un criterio de aquel estudio. La aptitud comercial de tus huevos depende de los requisitos aplicables a tu producto y canal.
 
-En el ejercicio suponemos que los otros 384 huevos cumplen los requisitos del pedido y que ninguno está reservado. Cada descarte se cuenta una sola vez, aunque tenga dos defectos.
+En el ejercicio, de 404 huevos se apartan 20. Suponemos que los 384 restantes cumplen los requisitos del pedido y que ninguno está reservado. Cada descarte se cuenta una sola vez, aunque tenga dos defectos.
 
 - **Porcentaje descartado sobre la recogida.** 100 × 20 ÷ 404 = 4,95 %.
 - **Huevos disponibles por cada 100 hembras-día.** 100 × 384 ÷ 505 = 76,04.

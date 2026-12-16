@@ -21,12 +21,12 @@ const modelCount = (html.match(/<h4>/g)||[]).length;
 assert.equal(modelCount,12);
 assert.equal((html.match(/<h1>/g)||[]).length,1);
 assert.equal((html.match(/<h4>/g)||[]).length,(html.match(/class="eq-model"/g)||[]).length);
-assert.doesNotMatch(html,/suysegala\.com|EM-UM-EN\.pdf/);
+assert.doesNotMatch(html,/suysegala\.com|em50_manual_usemaintenance_en2\.pdf/);
 const sources = [
   ['Exafan EX50-1','38.600 m³/h a 0 Pa','exafan.com/sites/'],
-  ['Munters Euroemme EM50','33.800 m³/h a 50 Pa','munters.com/globalassets/'],
+  ['Munters Euroemme EM50','33.800 m³/h a 50 Pa','https://www.climatecontrolairtreatment.com/emea/wp-content/uploads/sites/climatecontrol/2026/07/EM-UM-EN.pdf#page=45'],
   ['ERMAF GP70','GP0702100','resideo.com/'],
-  ['Roxell Siroc Pure 80','73,2 kW','roxell.com/sites/'],
+  ['Roxell Siroc Pure 80','73,2 kW','https://www.roxell.com/sites/default/files/roxell/TD_Siroc%20Pure_EN.pdf#page=1'],
   ['Big Dutchman Colony 2+ Standard','EggTrax','bigdutchmanusa.com/'],
   ['Big Dutchman Relax 2','reproductoras','cdn.bigdutchman.com/'],
   ['Marel D8','500 a 1.000 pollos por hora','marel.com/'],
@@ -41,6 +41,16 @@ for (const [model,spec,source] of sources) {
   const match=cards.filter(card=>card.includes('<h4>'+model));
   assert.equal(match.length,1,model);
   assert(match[0].includes(spec) && match[0].includes(source),model);
+}
+const fan=cards.find(card=>card.includes('<h4>Munters Euroemme EM50'));
+for (const field of ['apartado 8.2','página 43 impresa (45 del PDF)','tabla inferior','EM50 de seis aspas y 1,5 hp',
+                     '42.400 m³/h a 0 Pa','38.400 m³/h a 25 Pa','EM50 ErP','EM50 E-line','User Manual',
+                     'https://www.climatecontrolairtreatment.com/emea/en/products/air-outlet/exhaust-fans/munters-euroemme-em/']) {
+  assert(fan.includes(field),'EM50 · '+field);
+}
+const heater=cards.find(card=>card.includes('<h4>Roxell Siroc Pure 80'));
+for (const field of ['80 kW de carga nominal','7.500 m³/h','870 W']) {
+  assert(heater.includes(field),'Siroc Pure 80 · '+field);
 }
 const examples = [
   [100*(42400-33800)/42400,'20,3 % menos'],

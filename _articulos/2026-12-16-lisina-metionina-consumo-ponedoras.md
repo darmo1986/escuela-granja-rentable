@@ -14,7 +14,7 @@ borrador: true
 imagen: "img/blog/empezar-con-10-gallinas-ponedoras.webp"
 imagen_og: "img/blog/empezar-con-10-gallinas-ponedoras-og.webp"
 imagen_alt: "Lote de gallinas ponedoras pardas en el corral de una granja pequeña"
-imagen_credito: "Foto: Sinikka Halme, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Free-range_chickens_on_Ross%C3%B6_Orust_Sweden_01.jpg) Imagen adaptada de tamaño y encuadre."
+imagen_credito: "Foto: Sinikka Halme, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Free-range_chickens_on_Ross%C3%B6_Orust_Sweden_01.jpg). Recorte, cambio de tamaño y conversión a WebP bajo la misma licencia."
 autor: "Granja Rentable"
 relacionados:
   - leer-etiqueta-pienso-aves
@@ -22,6 +22,7 @@ relacionados:
   - alimentacion-gallinas-ponedoras
 fuentes:
   - "S. A. Adedokun y cols. (2009). British Poultry Science 50, 350–358. DOI 10.1080/00071660902951321."
+  - "M. S. Kang y cols. (2026). Poultry Science 105, 106154. DOI 10.1016/j.psj.2025.106154."
   - "Hy-Line International. Guía de rendimiento de ponedoras comerciales Hy-Line Brown, diciembre de 2025, páginas 14 y 15."
   - "Ejercicio y cálculos de Granja Rentable. Revisión documental del 16 de diciembre de 2026."
 ---
@@ -34,7 +35,9 @@ Hay dos datos que pueden moverse en sentidos opuestos. La ficha técnica indica 
 
 Busca la palabra que acompaña a cada valor. La lisina **total** incluye toda la lisina presente en el pienso. La lisina **digestible ileal estandarizada** se calcula teniendo en cuenta la digestibilidad hasta el final del intestino delgado y corrigiendo por las pérdidas basales de aminoácidos que proceden del propio animal. En documentos en inglés verás las siglas SID.
 
-[Adedokun y colaboradores](https://pubmed.ncbi.nlm.nih.gov/19637035/) compararon seis ingredientes en ponedoras y otros grupos de aves. Encontraron diferencias de digestibilidad según el ingrediente y el tipo de ave. Por eso, aplicar un descuento fijo a la lisina total de cualquier saco puede darte una cifra engañosa.
+[Adedokun y colaboradores](https://scholars.uky.edu/en/publications/comparison-of-amino-acid-digestibility-of-feed-ingredients-in-bro/) compararon seis ingredientes en ponedoras y otros grupos de aves. Encontraron diferencias entre tipos de ave para algunos ingredientes y resultados similares para otros.
+
+La edad también importa. [Kang y colaboradores](https://www.sciencedirect.com/science/article/pii/S003257912501394X) estudiaron gallinas Hy-Line Brown con la misma fórmula de maíz y harina de soja a las 30, 50 y 70 semanas. En ese ensayo, la digestibilidad ileal estandarizada de la lisina y la metionina fue menor a las 70 semanas que a las 30. Aplicar un descuento fijo al contenido total de cualquier saco puede darte una cifra engañosa.
 
 La [guía comercial Hy-Line Brown, páginas 14 y 15](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20SPN.pdf#page=14), muestra cómo leer estas bases. Distingue los aportes por día de las concentraciones del alimento, separa los aminoácidos totales de los digestibles y presenta distintas columnas según el consumo. Es una referencia para esa línea y fase de puesta.
 
@@ -72,7 +75,7 @@ En este caso ficticio de Granja Rentable, 50 ponedoras de huevo de mesa estuvier
 | Metionina digestible | 240 mg | 152 mg | 392 mg |
 | EMAn | 164,4 kcal | 112,8 kcal | 277,2 kcal |
 
-La segunda semana hubo **62 mg menos de lisina y 48 mg menos de metionina por gallina y día**. Un promedio simple de los dos porcentajes de lisina habría dado 0,80 %. Al ponderarlos por los kilos de cada pienso, el resultado es 0,796 %. En este ejemplo, redondear antes de terminar añade 4 mg diarios a la cuenta.
+La segunda semana hubo **62 mg menos de lisina y 48 mg menos de metionina por gallina y día**. Un promedio simple daría el mismo peso a los dos piensos, aunque se consumieron 21 kg de uno y 14 kg del otro. La concentración media de lisina, ponderada por kilos, es (21 × 0,78 + 14 × 0,82) ÷ 35 = 0,796 %. Redondearla a 0,80 % antes de multiplicar por los 100 g diarios daría 800 mg en lugar de 796 mg.
 
 ## Cuánto explica el consumo y cuánto la composición
 

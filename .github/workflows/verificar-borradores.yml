@@ -79,6 +79,7 @@ jobs:
             node blog/pruebas/comprobar_menu_paises.js
             node blog/pruebas/comprobar_alimentacion_automatica.cjs
             python3 blog/pruebas/comprobar_serie_profesional.py --integrada
+            python3 blog/pruebas/comprobar_originales.py
           )
 
       - name: Compilar Pages con Jekyll, sin desplegar
@@ -102,6 +103,20 @@ jobs:
           python3 candidate/.github/ci/enlaces_editoriales.py candidate/_site | tee -a "$RUNNER_TEMP/verificacion-ci/informe.md"
           python3 candidate/.github/ci/encargo22-artefacto.py candidate | tee -a "$RUNNER_TEMP/verificacion-ci/informe.md"
           sha256sum candidate/_site/sitemap.xml | tee -a "$RUNNER_TEMP/verificacion-ci/informe.md"
+
+      - name: Probar anchos, formularios, teclado y vistas A4 en Chrome local
+        working-directory: candidate
+        run: |
+          export CHROMIUM="$(command -v google-chrome)"
+          test -x "$CHROMIUM"
+          if ! command -v pdfinfo || ! command -v pdftotext; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install -y --no-install-recommends poppler-utils
+          fi
+          npm install --prefix "$RUNNER_TEMP/lector" --ignore-scripts --no-save --no-audit --no-fund playwright-core@1.55.0
+          export PLAYWRIGHT_MODULE="$RUNNER_TEMP/lector/node_modules/playwright-core"
+          node .github/ci/movil.cjs
+          node blog/pruebas/comprobar_maquinaria.cjs
 
       - name: Resumen de ejecución
         if: always()

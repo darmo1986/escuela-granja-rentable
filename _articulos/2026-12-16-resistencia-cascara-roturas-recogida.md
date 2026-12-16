@@ -36,7 +36,7 @@ Esta pregunta se puede estudiar con bandejas identificadas y una hoja de recuent
 
 El **porcentaje de rotura** indica cuántos huevos presentaron daños bajo las condiciones de esa recogida. Depende de la resistencia de cada huevo, de los golpes que recibe y de lo bien que logres detectar las fisuras.
 
-La **fuerza de rotura** expresa la carga que soporta un huevo en un ensayo definido. [Muhammad y colaboradores](https://www.mdpi.com/2076-2615/11/6/1681) utilizaron un equipo de compresión y anotaron la fuerza máxima en newtons (N) al fracturarse cada huevo. También midieron el espesor con un micrómetro en tres zonas de la cáscara. Cada medición responde a una pregunta diferente.
+La **fuerza de rotura** expresa la carga que soporta un huevo en un ensayo definido. [Muhammad y colaboradores](https://www.mdpi.com/2076-2615/11/6/1681) utilizaron un equipo de compresión y anotaron la fuerza máxima en newtons (N) al fracturarse cada huevo. En ese estudio, el equipo avanzaba a 5 mm por minuto. Con un micrómetro midieron el espesor de la cáscara en el centro y en cada extremo. Cada medición responde a una pregunta diferente.
 
 Si encargas ensayos, pide por escrito el método, la orientación del huevo, la velocidad de compresión, la unidad, el número de huevos y los resultados individuales. Conserva también la fecha de puesta, la edad de las gallinas y el peso de los huevos. Compara muestras de características similares medidas con el mismo procedimiento. Un valor de espesor en milímetros no se puede convertir directamente en fuerza de rotura.
 
@@ -59,13 +59,13 @@ Reduce la manipulación adicional durante el control. Si solo utilizas luz de in
 
 Ejercicio ficticio elaborado por Granja Rentable. Se siguieron ocho bandejas de 30 huevos, se apartó cada huevo dañado en el punto donde se detectó y no hubo otras retiradas.
 
-| Control | Revisados | Daños nuevos | Pasan intactos | Daños sobre revisados |
+| Control | Revisados | Daños recién detectados | Sin daño visible | Daños sobre revisados |
 | --- | --- | --- | --- | --- |
 | Al recoger | 240 | 5 | 235 | 2,08 % |
 | Al llegar a la mesa | 235 | 3 | 232 | 1,28 % |
 | Tras envasar | 232 | 8 | 224 | 3,45 % |
 
-En el último control se detectaron ocho daños entre los 232 huevos que llegaron aparentemente intactos. La tasa del tramo es 8 ÷ 232 × 100 = 3,45 %. Esos mismos ocho representan la mitad de los 16 daños de la jornada. La primera cifra permite comparar tramos y la segunda ayuda a priorizar dónde investigar.
+En el último control se detectaron ocho huevos con daño entre los 232 huevos que llegaron aparentemente intactos. La tasa del tramo es 8 ÷ 232 × 100 = 3,45 %. Esos mismos ocho representan la mitad de los 16 daños de la jornada. La primera cifra permite comparar tramos y la segunda ayuda a priorizar dónde investigar.
 
 En el recorrido completo se detectaron 16 daños entre 240 huevos, un **6,67 %**. Si sumas los tres porcentajes de la tabla, obtendrás un resultado distinto porque cambia el denominador. La comprobación más rápida consiste en sumar 5 + 3 + 8 + 224. Tienen que aparecer los 240 huevos iniciales.
 
@@ -75,8 +75,8 @@ Si se pierde una bandeja del seguimiento, apunta en qué punto ocurrió. Deja si
 
 En el ejemplo, empieza por observar la mesa de envasado. Anota si los ocho daños se concentran en una fila del cartón, en un tamaño de huevo o después de un cambio de bandeja. Si aparecen sobre todo en un borde, comprueba el apoyo de esa bandeja y el espacio disponible. Repite el seguimiento con una sola modificación y en varios turnos comparables.
 
-En líneas automáticas, [Joh y colaboradores](https://www.ekjps.org/archive/view_article?pid=kjps-50-1-23) utilizaron un huevo electrónico para registrar las fuerzas durante la recogida en 12 granjas comerciales. El dispositivo permite localizar impactos en las transferencias. Para relacionarlos con el daño real en tu línea, contrasta sus registros con el recuento de fisuras por tramo.
+En líneas automáticas, [Joh y colaboradores](https://www.ekjps.org/archive/view_article?pid=kjps-50-1-23) usaron huevos electrónicos con acelerómetros en 12 granjas comerciales de ponedoras. Los sensores registraron los impactos en múltiplos de la aceleración de la gravedad (g). Así puedes localizar un golpe entre dos cintas, pero esa lectura no equivale a la fuerza en newtons que mide el ensayo de compresión. Para relacionarlos con el daño real en tu línea, contrasta sus registros con el recuento de fisuras por tramo.
 
 Si la mayor parte del daño ya se detecta en la primera recogida, revisa el estado de los [nidales y sus superficies](/blog/nidos-gallinas-ponedoras.html). Si además cambia bruscamente el aspecto de las cáscaras o la puesta del lote, comparte los registros con el veterinario avícola. La tasa de rotura por sí sola no identifica una carencia nutricional ni una enfermedad.
 
-Guarda en tu [registro de granja](/blog/registros-granja-avicola.html) la fecha, el lote, el turno, el código de bandeja, las unidades que entraron, los daños nuevos, las otras retiradas y los huevos que salieron de cada tramo. Así podrás comprobar si la mejora se mantiene cuando cambie el turno.
+Guarda en tu [registro de granja](/blog/registros-granja-avicola.html) la fecha, el lote, el turno, el código de bandeja, las unidades que entraron, los daños recién detectados, las otras retiradas y los huevos que salieron de cada tramo. Así podrás comprobar si la mejora se mantiene cuando cambie el turno.

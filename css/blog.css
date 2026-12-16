@@ -116,3 +116,9 @@ main > section { margin-top: 2rem; }
 @media screen and (max-width: 1039px) {
   html:not(.js) body[data-root="../"] > header.top { position: static; }
 }
+
+/* Mantener el nombre del país y la marca legibles en el menú compacto. */
+@media(max-width:719px){
+  .top .pais-bar select{padding:6px 2px 6px 6px}
+  .top .brand-mark{margin-right:3px}
+}
