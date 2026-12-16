@@ -14,7 +14,7 @@ NS = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
 RETIROS = Path(".github/ci/sitemap-retiros.tsv")
 MARCADOR = Path("blog/pruebas/test_sitemap_guias_autonomas.py")
 RETIRABLE = re.compile(
-    re.escape(ORIGEN) + r"/(?:enfermedades|enfermedades/[a-z\d-]+|blog/coriza-infecciosa-moquillo-ojos)\.html\Z"
+    re.escape(ORIGEN) + r"/(?:enfermedades|enfermedades/(?:acaro-rojo|coccidiosis|coriza)|blog/coriza-infecciosa-moquillo-ojos)\.html\Z"
 )
 
 
@@ -106,7 +106,9 @@ def comprobar(base, candidata, primera):
     errores.extend(f"Excepción nueva sin pérdida correspondiente: {u}" for u in sorted(sin_efecto))
     for url in sorted(bajas & nuevas_autorizaciones):
         html = salida / url.removeprefix(ORIGEN + "/")
-        if html.is_file():
+        if not html.is_file():
+            errores.append(f"Retiro clínico sin HTML de revisión: {url}")
+        else:
             meta = Metadatos()
             meta.feed(html.read_text(encoding="utf-8"))
             if not meta.noindex:

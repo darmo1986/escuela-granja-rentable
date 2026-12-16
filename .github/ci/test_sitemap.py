@@ -79,6 +79,7 @@ class PruebasSitemap(unittest.TestCase):
         excepcion = f"{ENFERMEDAD}\tRetenida para revisión veterinaria.\n"
         self.escribir(self.candidata / sitemap.RETIROS, excepcion)
         html = self.salida / "enfermedades/coriza.html"
+        self.assertTrue(any("sin HTML de revisión" in x for x in self.analizar()))
         self.escribir(html, '<meta name="robots" content="index,follow">')
         self.assertTrue(any("indexable" in x for x in self.analizar()))
         self.escribir(html, '<meta name="robots" content="noindex,follow">')
@@ -91,6 +92,13 @@ class PruebasSitemap(unittest.TestCase):
         self.escribir(self.candidata / sitemap.RETIROS, f"{ENFERMEDAD}\tNo debe quedar sin efecto.\n")
         self.assertTrue(any("sin pérdida correspondiente" in x for x in self.analizar()))
         self.escribir(self.candidata / sitemap.RETIROS, sitemap.ORIGEN + "/enfermedades/*\tNo se admiten patrones.\n")
+        with self.assertRaisesRegex(ValueError, "inválido"):
+            self.analizar()
+
+    def test_otras_fichas_no_admiten_excepcion(self):
+        self.construir(TIENDA)
+        self.escribir(self.candidata / sitemap.RETIROS,
+                      sitemap.ORIGEN + "/enfermedades/otra.html\tNo se autorizó esta baja.\n")
         with self.assertRaisesRegex(ValueError, "inválido"):
             self.analizar()
 

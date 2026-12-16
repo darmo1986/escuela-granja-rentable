@@ -45,6 +45,7 @@ jobs:
           python3 _fuentes/tienda/limpiar_destinos.py
           python3 _fuentes/tienda/test_diferir_listado.py
           python3 .github/ci/test_sitemap.py
+          python3 .github/ci/test_enlaces.py
           if test -f blog/pruebas/test_sitemap_guias_autonomas.py; then
             python3 blog/pruebas/test_sitemap_guias_autonomas.py
           fi
@@ -79,6 +80,7 @@ jobs:
           python3 candidate/.github/ci/sitemap.py baseline candidate "$RUNNER_TEMP/verificacion-ci/sitemap-primera.xml" \
             | tee "$RUNNER_TEMP/verificacion-ci/informe.md"
           python3 candidate/.github/ci/salud-artefacto.py candidate | tee -a "$RUNNER_TEMP/verificacion-ci/informe.md"
+          python3 candidate/.github/ci/enlaces_editoriales.py candidate/_site | tee -a "$RUNNER_TEMP/verificacion-ci/informe.md"
 
       - name: Resumen de ejecución
         if: always()
