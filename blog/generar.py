@@ -2125,7 +2125,9 @@ def entradas_guias_html(raiz, generadas):
     # páginas redirigidas ni documentos que excluyan a los buscadores.
     for rel in GUIAS_HTML_SITEMAP:
         ruta = raiz / rel
-        if rel in generadas or not ruta.is_file():
+        # Fuera de blog/ las páginas reciben menú y pie, pero no una
+        # entrada de artículo. También deben pasar el filtro de metadatos.
+        if (rel.startswith("blog/") and rel in generadas) or not ruta.is_file():
             continue
         url = SITIO + "/" + rel
         meta = MetadatosSitemap()
@@ -2136,6 +2138,16 @@ def entradas_guias_html(raiz, generadas):
 
 
 def actualizar_sitemap(texto, entradas):
+    # Conservar la primera fecha cuando coinciden dos fuentes.
+    unicas = {}
+    for loc, lastmod in entradas:
+        unicas.setdefault(loc, lastmod)
+    # Limpiar también las bajas: una guía autónoma puede perder su
+    # canonical, pasar a noindex o desaparecer entre dos generaciones.
+    for rel in GUIAS_HTML_SITEMAP:
+        if not rel.startswith("blog/"):
+            loc = re.escape(SITIO + "/" + rel)
+            texto = re.sub(r"\s*<url>\s*<loc>" + loc + r"</loc>.*?</url>", "", texto, flags=re.S)
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
     # La tienda de afiliados (/tienda/ y sus fichas) se conserva.
     # Solo se retiran las fichas viejas de producto físico en /producto/.
@@ -2143,7 +2155,7 @@ def actualizar_sitemap(texto, entradas):
         r"\s*<url>\s*<loc>https://granjarentable.com/producto/[^<]*</loc>.*?</url>",
         "", texto, flags=re.S)
     bloque = []
-    for loc, lastmod in entradas:
+    for loc, lastmod in unicas.items():
         if lastmod:
             bloque.append(f"<url><loc>{loc}</loc><lastmod>{lastmod}</lastmod></url>")
         else:
