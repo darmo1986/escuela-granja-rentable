@@ -96,6 +96,35 @@ class Generador(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp)
 
+    def test_carrusel_ultimo_articulo_publico_y_su_control(self):
+        portada = self.tmp / "index.html"
+        markers = (
+            '<div class="gr-slide" data-slide></div>\n'
+            '<!-- inicio-hero-noticia:inicio --><!-- inicio-hero-noticia:fin -->\n'
+            '<button data-hero-dot></button>'
+            '<!-- inicio-hero-noticia-dot:inicio --><!-- inicio-hero-noticia-dot:fin -->'
+        )
+        portada.write_text(portada.read_text(encoding="utf-8") + markers, encoding="utf-8")
+        post(self.tmp, "2026-11-02-anterior.md", fecha="2026-11-02")
+        post(self.tmp, "2026-11-03-reciente.md", fecha="2026-11-03", titulo="Reciente & público")
+        post(self.tmp, "2026-11-04-oculto.md", fecha="2026-11-04", noindex=True)
+        post(self.tmp, "2026-11-05-borrador.md", fecha="2026-11-05", borrador="true")
+        errores, archivos, _ = generar.planificar(self.tmp, incluir_borradores=True)
+        self.assertEqual([], errores)
+        html = archivos["index.html"]
+        self.assertIn('href="blog/reciente.html"', html)
+        self.assertIn("Reciente &amp; público", html)
+        self.assertNotIn('href="blog/oculto.html"', html)
+        self.assertNotIn('href="blog/borrador.html"', html)
+        self.assertEqual(2, html.count(" data-slide"))
+        self.assertEqual(2, html.count(" data-hero-dot"))
+        portada.write_text(html, encoding="utf-8")
+        self.assertEqual(html, generar.planificar(self.tmp, incluir_borradores=True)[1]["index.html"])
+        sin_publicos = generar.actualizar_hero_noticia(html, [])
+        self.assertNotIn("ÚLTIMO ARTÍCULO", sin_publicos)
+        self.assertEqual(1, sin_publicos.count(" data-slide"))
+        self.assertEqual(1, sin_publicos.count(" data-hero-dot"))
+
     def test_borrador_no_sale_y_el_menu_si(self):
         post(self.tmp, "2026-11-02-ovoscopia.md", borrador="true")
         errores = generar.generar(self.tmp)

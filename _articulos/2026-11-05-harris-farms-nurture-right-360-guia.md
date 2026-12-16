@@ -35,7 +35,7 @@ Conclusión documental: compárala por visibilidad, volteo y rutina de agua; no 
 
 ### Ver en Amazon
 
-[Consultar la ficha exacta en Amazon](https://www.amazon.com/dp/B0793HHZ1L?tag=granjarentabl-20)
+[Consultar la ficha exacta en Amazon](/tienda/p/incubadora-nurture-right-360-de-harris-farms-22-huevos/)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar la ficha antes de comprar.*
 

@@ -39,6 +39,6 @@ Conclusión documental: puede entrar en una comparación si tu objetivo es contr
 
 ### Ver en Amazon
 
-[Consultar la ficha exacta en Amazon — variante Standard](https://www.amazon.com/dp/B00TXW0UQK?tag=granjarentabl-20)
+[Consultar la ficha exacta en Amazon — variante Standard](/tienda/p/comedero-de-pedal-grandpa-s-feeders-20-lb-antirratas/)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN de la variante Standard verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar la ficha antes de comprar.*

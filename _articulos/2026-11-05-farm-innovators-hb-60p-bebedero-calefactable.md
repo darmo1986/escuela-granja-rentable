@@ -33,7 +33,7 @@ Conclusión documental: el HB-60P puede ser candidato si necesitas calefacción 
 
 ### Ver en Amazon
 
-[Consultar la ficha exacta en Amazon](https://www.amazon.com/dp/B07CRHYKJF?tag=granjarentabl-20)
+[Consultar la ficha exacta en Amazon](/tienda/p/bebedero-calefactado-farm-innovators-hb-60p-con-tetinas-2-gal/)
 
 *Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar la ficha antes de comprar.*
 
