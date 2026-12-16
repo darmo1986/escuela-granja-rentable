@@ -78,6 +78,7 @@ jobs:
         run: |
           python3 candidate/.github/ci/sitemap.py baseline candidate "$RUNNER_TEMP/verificacion-ci/sitemap-primera.xml" \
             | tee "$RUNNER_TEMP/verificacion-ci/informe.md"
+          python3 candidate/.github/ci/salud-artefacto.py candidate | tee -a "$RUNNER_TEMP/verificacion-ci/informe.md"
 
       - name: Resumen de ejecución
         if: always()

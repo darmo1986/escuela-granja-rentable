@@ -12,3 +12,7 @@ Usa `sitemap-retiros.tsv` solo para una retirada clínica revisada. Anota en la 
 - `python3 .github/ci/test_sitemap.py`: siete casos de sitemap sobre archivos de prueba, sin red.
 - `python3 .github/ci/sitemap.py BASE CANDIDATA PRIMER_XML`: espera sitemap generado de base, XML de candidata de primera y segunda pasadas y salida real de Jekyll en `CANDIDATA/_site`.
 - El navegador y la revisión clínica no se consideran verificados por esta CI. El HTML de Normativa se comprueba por presencia, canonical y robots; el resto de QA visual se registra por borrador.
+
+## Control sanitario en la salida real
+
+La regla se activa si el inventario declara `indexacionClinica: false`. Deriva todas las fichas clínicas, categorías y páginas de bienestar desde los inventarios, añade coriza del blog y excluye la portada. Exige HTML construido con `noindex` y ausencia en el XML incluso para una ficha nueva. Una prueba negativa demuestra que faltar del XML no basta si el HTML sigue indexable. Solo la huella exacta del inventario histórico puede carecer del marcador; si aparece un inventario distinto sin él o con otro valor, el control falla en lugar de omitirlo. La lista genérica de retiros del XML se mantiene vacía.
