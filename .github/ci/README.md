@@ -15,4 +15,8 @@ Usa `sitemap-retiros.tsv` solo para una retirada clínica revisada. Anota en la 
 
 ## Control sanitario en la salida real
 
-La regla se activa si el inventario declara `indexacionClinica: false`. Deriva todas las fichas clínicas, categorías y páginas de bienestar desde los inventarios, añade coriza del blog y excluye la portada. Exige HTML construido con `noindex` y ausencia en el XML incluso para una ficha nueva. Una prueba negativa demuestra que faltar del XML no basta si el HTML sigue indexable. Solo la huella exacta del inventario histórico puede carecer del marcador; si aparece un inventario distinto sin él o con otro valor, el control falla en lugar de omitirlo. La lista genérica de retiros del XML se mantiene vacía.
+El inventario actual del #638 exige los dos marcadores en falso, `indexacionClinica` e `indexacionVerificada`. El control identifica 29 fichas, 10 categorías y 8 anexos de bienestar. Añade la portada sanitaria y coriza del blog. Las 49 rutas deben estar presentes con `noindex` en la salida de Jekyll y ausentes del XML. La única excepción a los marcadores corresponde a la huella exacta del inventario histórico.
+
+La lista genérica de retiros del XML permanece vacía. La candidata de integración lleva cinco bajas con motivo individual. Para ensayar el cambio sobre una base que incluya esas direcciones, usar las mismas filas solo si corresponden a bajas reales del XML de esa base. El verificador rechaza una excepción que no se aplica. Antes de incorporar los cambios, jefe maestro debe revisar ese contraste y los HTML retenidos.
+
+Para revisar las cifras y las autorizaciones exactas, consultar el manifiesto `encargo22-referencias.json` y el fichero `sitemap-retiros.tsv` de la rama de prueba `ci-verificacion-profesional-20261216`. La rama reúne varios PR únicamente para construir y contrastar la salida, sin desplegar. No se debe integrar la rama de prueba.
