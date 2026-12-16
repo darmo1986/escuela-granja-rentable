@@ -20,7 +20,10 @@
 /* Las variables, fuentes, marca y botones son los del sitio. Reglas propias de esta guía. */
 .eq-bar {background:var(--g);color:#fff}
 .eq-bar .wrap,.eq-bar nav,.eq-links,.eq-buttons {display:flex;align-items:center;gap:.55rem 1rem;flex-wrap:wrap}
-.eq-bar .wrap {justify-content:space-between;padding-block:.65rem}
+.eq-bar .wrap {justify-content:space-between;width:min(65rem,94%);padding:.65rem 0}
+.eq-bar .brand,.eq-bar nav {gap:0}
+.eq-bar .brand-mark {margin-right:.45rem}
+.eq-bar nav a + a {margin-left:1rem}
 .eq-bar nav a {color:white;font-weight:650;font-size:.95rem;display:inline-flex;align-items:center;min-height:44px}
 .eq-bar :focus-visible {outline-color:var(--gold);box-shadow:none}
 .eq {width:min(1040px,calc(100% - 1.5rem));padding-top:1.2rem;overflow-wrap:anywhere}
@@ -254,8 +257,8 @@
 <caption>Fuentes de fabricante consultadas el 16 de diciembre de 2026. La verificación se limita al documento indicado en cada fila.</caption>
 <thead><tr><th scope="col">Fuente y modelo</th><th scope="col">Diferencia documentada</th><th scope="col">Qué confirmar en tu oferta</th></tr></thead>
 <tbody>
-<tr><th scope="row"><a href="https://cdn.bigdutchman.com/fileadmin/content/egg-poultry-pig/products/es/Manejo-de-aves-Manejo-de-cerdos-Almacenamiento-y-transporte-de-pienso-Big-Dutchman-es.pdf#page=2">Big Dutchman · Silos y SiloCheck AIR (PDF)</a></th><td data-campo="Diferencia documentada">El catálogo distingue chapa galvanizada y plástico reforzado con fibra de vidrio. SiloCheck AIR estima volumen por radar. UniScale y QuadScale son sistemas de pesaje.</td><td data-campo="Qué confirmar">¿El inventario se pesa o se calcula a partir del nivel? Si cambia el pienso, ¿cómo se corrige la densidad?</td></tr>
-<tr><th scope="row"><a href="https://cdn.bigdutchman.com/fileadmin/content/egg-poultry-pig/products/es/Manejo-de-aves-Manejo-de-cerdos-Almacenamiento-y-transporte-de-pienso-Big-Dutchman-es.pdf">Big Dutchman · FlexVey 75 (PDF)</a></th><td data-campo="Diferencia documentada">La tabla de espirales declara 1.900 kg/h a 0° y 1.500 kg/h a 45° con una densidad aparente de 0,65 t/m³.</td><td data-campo="Qué confirmar">Pide el caudal previsto para tu recorrido y tu pienso. No uses la cifra horizontal para una subida.</td></tr>
+<tr><th scope="row"><a href="https://cdn.bigdutchman.com/fileadmin/content/egg-poultry-pig/products/es/Manejo-de-aves-Manejo-de-cerdos-Almacenamiento-y-transporte-de-pienso-Big-Dutchman-es.pdf#page=2">Big Dutchman · Silos y SiloCheck AIR (PDF, pp. 2–3)</a></th><td data-campo="Diferencia documentada">El catálogo distingue chapa galvanizada y plástico reforzado con fibra de vidrio. SiloCheck AIR estima volumen por radar. UniScale y QuadScale son sistemas de pesaje.</td><td data-campo="Qué confirmar">¿El inventario se pesa o se calcula a partir del nivel? Si cambia el pienso, ¿cómo se corrige la densidad?</td></tr>
+<tr><th scope="row"><a href="https://cdn.bigdutchman.com/fileadmin/content/egg-poultry-pig/products/es/Manejo-de-aves-Manejo-de-cerdos-Almacenamiento-y-transporte-de-pienso-Big-Dutchman-es.pdf#page=4">Big Dutchman · FlexVey 75 (PDF)</a></th><td data-campo="Diferencia documentada">La tabla de espirales declara 1.900 kg/h a 0° y 1.500 kg/h a 45° con una densidad aparente de 0,65 t/m³.</td><td data-campo="Qué confirmar">Pide el caudal previsto para tu recorrido y tu pienso. No uses la cifra horizontal para una subida.</td></tr>
 <tr><th scope="row"><a href="https://www.choretime.com/product/flex-auger-fill-systems-for-broilers/">Chore-Time · FLEX-AUGER</a></th><td data-campo="Diferencia documentada">La ficha para pollos de engorde presenta una espiral sin eje. Distingue las versiones 90 Standard, High Speed y Extra High Speed.</td><td data-campo="Qué confirmar">¿Qué versión figura en el presupuesto y qué tolvas alimentará al mismo tiempo?</td></tr>
 <tr><th scope="row"><a href="https://www.bigdutchman.com/es/productos/engorde-de-aves/engorde-de-pollos/fluxx-330-360/">Big Dutchman · FLUXX 330 y 360</a></th><td data-campo="Diferencia documentada">Para pollos de engorde, la rejilla del 330 puede tener 5 o 14 brazos. La del 360 puede tener 8 o 16.</td><td data-campo="Qué confirmar">Además del diámetro, identifica la rejilla y la bandeja concretas y comprueba el acceso en cada fase.</td></tr>
 <tr><th scope="row"><a href="https://www.roxell.com/sites/default/files/roxell/TD_MiniMax_EN_USA.pdf#page=1">Roxell · MiniMax (PDF, EE. UU.)</a></th><td data-campo="Diferencia documentada">La ficha estadounidense combina 14 brazos con plato poco profundo o 10 con plato profundo.</td><td data-campo="Qué confirmar">¿La variante que se vende en tu país mantiene esa combinación? Pide la referencia local.</td></tr>
@@ -318,6 +321,7 @@
 <p>Juan es creador educativo de avicultura. No es veterinario, instalador ni avicultor en activo. No ha probado estos equipos para la guía. Si detectas un cambio, <a href="/contacto.html">envíanos una corrección</a> con modelo, variante, país, documento oficial y fecha.</p>
 <h3>Para revisar la nave completa</h3>
 <ul>
+<li><a href="/material-profesional/clima-de-nave.html#serie">Ver las diez guías de equipos y escalas</a></li>
 <li><a href="/blog/ventilacion-amoniaco-gallinero.html">Ventilación y amoniaco en el gallinero</a></li>
 <li><a href="/blog/agua-pollos-engorde-bebederos-manejo.html">Agua y bebederos en pollos de engorde</a></li>
 <li><a href="/blog/cuanto-cuesta-producir-docena-huevos.html">Coste por docena de huevos</a></li>
