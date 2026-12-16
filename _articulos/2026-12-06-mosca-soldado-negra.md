@@ -77,6 +77,8 @@ No. 14–16 días es el crecimiento con comida y temperatura favorables en la gu
 
 No. Es la proteína bruta en seco de una comparación publicada. Tu dieta y el agua de la larva cambian el número. No sustituye al pienso.
 
+Vídeo de Granja Rentable: [Cría Mosca Soldado Negra para Alimentar Gallinas](https://www.youtube.com/watch?v=YICOV2i7utw)
+
 ## Si quieres ordenar la ración completa
 
 Estas páginas son gratuitas. Todavía no hay un ebook de proteína ni de estos cultivos. Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras). El pienso completo sigue siendo la ración.

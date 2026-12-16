@@ -78,6 +78,8 @@ No. Es proteína bruta en seco, y la planta fresca está cerca del 5–7 % de ma
 
 Cuando haya tapiz de sobra, dentro del intervalo de duplicación de 3–10 días si las condiciones acompañan. Si el agua está fría, no esperes ese ritmo.
 
+Vídeo de Granja Rentable: [Azolla, the plant that doubles every 48 hours and cuts down on feed costs](https://www.youtube.com/watch?v=KDstkvMuWR8)
+
 ## Si quieres ordenar la ración completa
 
 Estas páginas son gratuitas. Todavía no hay un ebook de proteína ni de estos cultivos. Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras). El pienso completo sigue siendo la ración.

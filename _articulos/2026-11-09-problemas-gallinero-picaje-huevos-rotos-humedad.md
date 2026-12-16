@@ -389,6 +389,8 @@ Si quieres profundizar en alimentación, agua e instalaciones, en los [**ebooks 
 
 **Metodología editorial:** Las referencias de temperatura, signos de estrés térmico, factores de picaje y prevención del consumo de huevos proceden de las fuentes citadas y son orientaciones generales, no datos medidos en una granja concreta. El artículo no incluye tratamientos, dosis ni porcentajes de incidencia.
 
+Vídeo de Granja Rentable: [Gallinas que se comen los huevos: por qué pasa y cómo frenarlo en el nidal](https://www.youtube.com/watch?v=VXUQFXMA338)
+
 **Nota editorial:** Esta guía es divulgativa. No sustituye la valoración de un veterinario, el diagnóstico de laboratorio ni las obligaciones de notificación sanitaria aplicables en tu comunidad autónoma o país.
 
 ## Material que te hace falta para mejorar el manejo del gallinero
