@@ -1,0 +1,67 @@
+.enf-zona-main{min-width:0;overflow-wrap:anywhere}
+.enf-resumen{width:100%;margin:1rem 0;border-collapse:collapse}
+.enf-resumen th,.enf-resumen td{text-align:left;vertical-align:top;padding:.65rem;border:1px solid var(--line);white-space:normal}
+.enf-resumen th{background:var(--gl);color:var(--gd)}
+.enf-resumen caption{text-align:left;font-weight:bold}
+.enf-oficial a{color:inherit;text-decoration:underline}
+.enf-oficial p{margin:.35em 0}
+.enf-alerta{border-left:4px solid var(--danger);padding:.8rem;background:#fff2ee;color:#791f23}
+.enf-margen{padding:.75rem;background:var(--gl);border-radius:.7rem}
+.enf-filtros button{white-space:normal;overflow-wrap:anywhere;text-align:left;max-width:100%;margin:.15rem}
+.enf-oficial,.enf-lectura{overflow-wrap:anywhere}
+#enf-consejo[hidden],#enf-nota[hidden]{display:none}
+@media(max-width:580px){
+ .enf-resumen,.enf-resumen tr,.enf-resumen tbody,.enf-resumen td,.enf-resumen th{display:block;width:100%;box-sizing:border-box}
+ .enf-zona .enf-sub{order:2}
+ .enf-zona-main{width:100%}
+ .enf-resumen caption{display:block}
+}
+#contenido,#enf-consejo,#aviso-urgente{scroll-margin-top:8rem}
+#enf-consejo:focus{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:580px){
+ .wa-float{display:none!important}
+ #aviso-urgente .enf-oficial{font-size:1rem;line-height:1.45}
+}
+
+#engorde,#ponedoras,#codornices,#enf-que,#enf-codorniz,#especies{scroll-margin-top:8rem}
+.enf-filtros .btn{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#enf-resultados[hidden],#enf-resultados .enf-card[hidden]{display:none}
+#enf-codorniz{margin:1rem 0}
+.enf-zona-main :where(li,p,td) a:not(.btn){text-decoration:underline;text-underline-offset:.18em}
+.enf-zona-main :where(h2,h3){text-wrap:balance}
+@media(min-width:900px){
+ .enf-zona .enf-sub{max-height:calc(100vh - 9rem);overflow:auto}
+}
+
+.enf-oficial .fine{color:inherit}
+.enf-canales{display:flex;flex-wrap:wrap;gap:0;margin:.5rem 0;padding:0;list-style:none}
+.enf-canales a{display:inline-flex;align-items:center;min-height:44px;margin:0 .6rem .4rem 0;padding:.45rem .6rem;border:1px solid currentColor;border-radius:.55rem;text-underline-offset:.18em}
+.enf-canales a:focus-visible,#hoja-recinto a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+#enf-categorias,#hoja-recinto{scroll-margin-top:8rem}
+.enf-hoja{margin:1rem 0}
+.enf-hoja dt{font-weight:bold;color:var(--gd);margin:.7rem 0 .1rem}
+.enf-hoja dd{margin:0;padding:0 0 .6rem;border-bottom:1px solid var(--line)}
+/* Se aísla la plantilla únicamente si se ha elegido su enlace. */
+@media print{
+ body:has(#hoja-recinto:target) > :not(main),
+ main:has(#hoja-recinto:target) > :not(.enf-zona),
+ .enf-zona:has(#hoja-recinto:target) > :not(.enf-zona-main),
+ .enf-zona-main:has(#hoja-recinto:target) > :not(#hoja-recinto),
+ #hoja-recinto .enf-pantalla{display:none!important}
+ body:has(#hoja-recinto:target),main:has(#hoja-recinto:target),.enf-zona:has(#hoja-recinto:target),#hoja-recinto:target{
+  display:block!important;width:auto!important;max-width:none!important;margin:0!important;padding:0!important;border:none;box-shadow:none;background:#fff
+ }
+ #hoja-recinto:target *{font-size:10pt;line-height:1.2;color:#111;break-inside:avoid}
+ #hoja-recinto:target h2{margin:0 0 2mm;font-size:15pt}
+ #hoja-recinto:target h3{margin:3mm 0 1mm;font-size:12pt}
+ #hoja-recinto:target :is(dl,p,li,ul){margin:1.5mm 0}
+ #hoja-recinto:target dt{margin:2mm 0 .5mm}
+ #hoja-recinto:target dd{padding-bottom:10mm;border-color:#444}
+ #hoja-recinto:target a::after{content:none}
+}
+
+/* Mantener el nombre del país y la marca legibles en el menú compacto. */
+@media(max-width:719px){
+  .top .pais-bar select{padding:6px 2px 6px 6px}
+  .top .brand-mark{margin-right:3px}
+}

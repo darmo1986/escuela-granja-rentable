@@ -36,6 +36,15 @@ class CatalogoPollosTest(unittest.TestCase):
         self.assertNotIn('id="filtrar-ficha"', nuevo)
         self.assertIn('data-nav="pollos" aria-current="page"', nuevo)
 
+    def test_plantilla_comun_excluye_los_recursos_de_salud(self):
+        for clave in ("razas", "pollos"):
+            head, cabecera, pie = self.razas.piezas_plantilla(clave)
+            self.assertIn("js/boot.js", head)
+            self.assertIn("css/estilo.css", head)
+            self.assertNotIn("<main", cabecera)
+            for marca in ("fichas-salud.css", "enfermedades.js", "application/ld+json", "enf-buscador"):
+                self.assertNotIn(marca, head + cabecera + pie)
+
     def test_fichas_marcan_pollos_y_no_reviven_notas_internas(self):
         piezas = self.razas.piezas_plantilla("pollos")
         for slug in P.ORDEN:

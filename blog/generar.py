@@ -1524,6 +1524,10 @@ def asegurar_script_banners(html, rel):
     return poner_version(html)
 
 
+def salud_en_revision(post):
+    return bool(post and post.get("categoria") == "salud" and post.get("noindex"))
+
+
 def colocar_banners(rel, html, raiz, post=None):
     """Guía compacta tras el título. Adsterra va en el primer tercio, en el flujo.
 
@@ -1534,6 +1538,8 @@ def colocar_banners(rel, html, raiz, post=None):
     if not pagina_con_banner(rel) or "</main>" not in html:
         return html
     html = quitar_banners(html)
+    if salud_en_revision(post):
+        return html
     clave, amazon_tema = ebook_y_amazon(rel, post, html)
     tag = etiqueta_amazon(raiz)
     raiz_url = raiz_de(rel)
@@ -1843,6 +1849,9 @@ def html_cierre(slug, raiz):
 
 
 def html_post(post, publicados, catalogo, raiz_sitio, activo):
+    # Las fichas de salud pendientes de revisión se mantienen sin publicidad.
+    if salud_en_revision(post):
+        activo = False
     raiz = "../"
     migas = (f'<p class="crumbs"><a href="{raiz}index.html">Inicio</a> › '
              f'<a href="/blog/">Artículos</a> › '
@@ -1901,6 +1910,8 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
                  '<button class="btn sec" type="button" data-post-copiar>Copiar enlace</button>'
                  '<button class="btn sec" type="button" data-post-imprimir>Imprimir artículo</button>'
                  '<span role="status" aria-live="polite" data-post-estado></span></div>')
+    if salud_en_revision(post):
+        cierre = ""
     return (cabeza + "\n" + anuncio("banner", activo) + "\n" + foto + "\n"
             + controles + "\n" + indice + '\n<div class="panel prose post-body">\n' + cuerpo + "\n" + video + "\n" + recursos + "\n" + cierre + guia + "\n" + red + "\n" + fuentes
             + '\n<p class="post-volver"><a href="#contenido">Volver al inicio del artículo ↑</a></p>'
@@ -2362,7 +2373,11 @@ def planificar(raiz, incluir_borradores=False):
         if not rel.endswith(".html"):
             continue
         html = ajustar_cta_raza(rel, html)
-        html = colocar_banners(rel, html, raiz, por_rel.get(rel))
+        post = por_rel.get(rel)
+        if salud_en_revision(post):
+            html = html.replace('</head>', '<noscript><style>header.top{position:static}</style></noscript>\n</head>', 1)
+            html = html.replace('<main id="contenido">', '<main id="contenido" tabindex="-1" style="scroll-margin-top:8rem">', 1)
+        html = colocar_banners(rel, html, raiz, post)
         archivos[rel] = html
     return errores, archivos, borrar
 
