@@ -31,6 +31,12 @@
 .ac-sheet label{display:block;font-weight:650;margin:.4rem 0}
 .ac-sheet input,.ac-sheet textarea{width:100%;margin-top:.2rem;font-size:1rem}
 .ac-sheet small{display:block}
+.ac-calc .ac-grid{margin:.65rem 0}
+.ac-calc label{font-weight:650}
+.ac-calc input{display:block;width:100%;margin-top:.25rem;font-size:1rem}
+.ac-calc button{min-height:44px;background:var(--gd,#173d2b);color:white;border:0;border-radius:.5rem;padding:.4rem .8rem;font:inherit;font-weight:650;cursor:pointer;margin:.25rem .25rem .25rem 0}
+.ac-calc [aria-invalid=true]{border:2px solid #a32d25}
+.ac-calc output{display:block;padding:.65rem;background:#edf5ee;margin-top:.6rem;white-space:pre-line}
 .ac-main :focus-visible,.ac-hero :focus-visible{outline:3px solid #946b10;outline-offset:3px}
 footer.ac-wrap{padding:1.25rem 0;border-top:1px solid #aebfb2}
 @page{size:A4;margin:13mm}
@@ -53,7 +59,7 @@ footer.ac-wrap{padding:1.25rem 0;border-top:1px solid #aebfb2}
 </div></header>
 <main id="contenido" class="ac-main">
 <nav aria-label="En esta página">
-<a href="#criterio">Método</a><a href="#especies">Por especie</a><a href="#ejemplo">Caso resuelto</a><a href="#bioseguridad">Bioseguridad</a><a href="#glosario">Glosario</a><a href="#ficha">Ficha A4</a><a href="#fuentes">Fuentes</a>
+<a href="#criterio">Método</a><a href="#especies">Por especie</a><a href="#ejemplo">Caso resuelto</a><a href="#cobertura">Proporción y cobertura</a><a href="#bioseguridad">Bioseguridad</a><a href="#glosario">Glosario</a><a href="#ficha">Ficha A4</a><a href="#fuentes">Fuentes</a>
 </nav>
 <section id="criterio">
 <h2>De la pregunta al resultado interpretable</h2>
@@ -80,6 +86,57 @@ footer.ac-wrap{padding:1.25rem 0;border-top:1px solid #aebfb2}
 <p>Ejemplo simulado de una observación binaria de bienestar en dos semanas: 12 de 80 aves evaluadas la primera y 9 de 45 la segunda. La proporción observada pasa de 15 % a 20 %, aunque el recuento baja. Si las dos semanas tenían 100 aves elegibles, la cobertura cae de 80 % a 45 %.</p>
 <p>Conclusión defendible: <strong>la proporción aumentó entre las aves evaluadas</strong>. No sabemos si aumentó en el conjunto. Antes de decidir, verifica si cambiaron el corral observado, el criterio, el observador o el sistema de selección. Para describir el grupo no evaluado, registra «desconocido», no «sin hallazgo».</p>
 </section>
+<section id="cobertura">
+<h2>Calcula la proporción observada y la cobertura</h2>
+<p>Usa <strong>una sola vez cada ave</strong>, del mismo recinto o cohorte y en la misma ventana (anota inicio y cierre). Define primero el hallazgo que vas a contar. «Presentes» son las aves elegibles en esa ventana; «observadas», las realmente evaluadas; «con el hallazgo», las observadas que cumplen esa definición. No uses aquí recuentos de visitas ni sumas de varios días que repitan las mismas aves.</p>
+<p><strong>A mano:</strong> proporción observada = aves con el hallazgo ÷ observadas × 100. Cobertura = observadas ÷ presentes × 100. Con cero observadas no se da una proporción: registra «0 aves observadas» y el total presente, si lo conoces. Sin datos no anotes cero. Estos resultados no identifican una causa ni son un diagnóstico.</p>
+<noscript><p>El cálculo interactivo necesita JavaScript. Puedes usar las fórmulas anteriores y comprobarlas con el caso resuelto: 12 de 80 observadas entre 100 presentes son 15 % de proporción observada y 80 % de cobertura.</p></noscript>
+<form id="cobertura-form" class="ac-card ac-calc" hidden>
+<p id="cobertura-ayuda">Usa números enteros sin puntos ni comas. El ejemplo usa datos simulados y se calcula en esta página sin enviar ni guardar nada.</p>
+<div class="ac-grid">
+<label>Aves presentes<input name="presentes" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+<label>Aves observadas<input name="observadas" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+<label>Observadas con el hallazgo<input name="hallazgo" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+</div>
+<button type="submit">Calcular</button>
+<button type="button" id="cobertura-ejemplo">Ejemplo simulado</button>
+<button type="reset">Limpiar</button>
+<output id="cobertura-resultado" role="status" aria-live="polite" aria-atomic="true">Introduce los recuentos.</output>
+</form>
+</section>
+<script>
+(() => {
+  const form=document.querySelector('#cobertura-form');
+  const inputs=['presentes','observadas','hallazgo'].map(n=>form.elements.namedItem(n));
+  const result=document.querySelector('#cobertura-resultado');
+  const fmt=new Intl.NumberFormat('es',{style:'percent',maximumFractionDigits:2});
+  const clear=()=>inputs.forEach(input=>input.removeAttribute('aria-invalid'));
+  function report(msg,bad=[]) {
+    bad.forEach(n=>inputs[n].setAttribute('aria-invalid','true'));
+    if(bad.length) inputs[bad[0]].focus();
+    result.textContent=msg;
+  }
+  function calculate() {
+    clear();
+    const raw=inputs.map(i=>i.value.trim());
+    const n=raw.map(x=>/^\d+$/.test(x)&&Number.isSafeInteger(Number(x))?Number(x):null);
+    const invalid=n.flatMap((v,i)=>raw[i]!==''&&v===null?[i]:[]);
+    if(invalid.length) return report('Usa solo enteros no negativos sin separadores y dentro del rango de cálculo.',invalid);
+    const [presentes,observadas,hallazgo]=n;
+    if(presentes!==null&&observadas!==null&&observadas>presentes) return report('Las observadas no pueden superar a las presentes.',[1]);
+    if(observadas!==null&&hallazgo!==null&&hallazgo>observadas) return report('Las aves con el hallazgo no pueden superar a las observadas.',[2]);
+    if(observadas===0) return report(presentes===null?'0 aves observadas. No se calcula ningún porcentaje; falta el total de presentes.':`0 aves observadas de ${presentes} presentes. No se calcula ningún porcentaje.`);
+    const missing=n.flatMap((v,i)=>v===null?[i]:[]);
+    if(missing.length) return report('Faltan recuentos. No se calcula ningún porcentaje. Si un valor medido es cero, escribe 0.',missing);
+    report(`Proporción observada: ${fmt.format(hallazgo/observadas)} (${hallazgo} de ${observadas}).\nCobertura: ${fmt.format(observadas/presentes)} (${observadas} de ${presentes}).`);
+  }
+  form.addEventListener('submit',e=>{e.preventDefault();calculate()});
+  form.addEventListener('input',()=>{clear();result.textContent='Recuentos modificados. Pulsa Calcular para actualizar.'});
+  form.addEventListener('reset',()=>{clear();result.textContent='Introduce los recuentos.'});
+  document.querySelector('#cobertura-ejemplo').addEventListener('click',()=>{inputs.forEach((v,i)=>v.value=[100,80,12][i]);calculate()});
+  form.hidden=false;
+})();
+</script>
 <section id="bioseguridad">
 <h2>Bioseguridad: qué dejar documentado</h2>
 <p>Organiza responsables, registro de visitas y movimientos, mantenimiento de instalaciones, formación del personal y forma de contactar con el equipo veterinario y la autoridad competente. Registra el alcance de cada revisión, la fecha y quién debe confirmar el cierre. La ausencia de una incidencia registrada no prueba que no ocurriera.</p>
