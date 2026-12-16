@@ -42,7 +42,7 @@ CLAVES = {
     "titulo", "titulo_seo", "descripcion", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
-    "noindex",
+    "noindex", "especies", "temas", "nivel",
 }
 CATEGORIAS = (
     ("ponedoras", "Gallinas ponedoras", "gallinas-ponedoras", "empezar"),
@@ -56,6 +56,20 @@ CATEGORIAS = (
 )
 CATS = {c[0]: {"nombre": c[1], "slug": c[2], "guia": c[3]} for c in CATEGORIAS}
 SLUGS_CAT = {c[2] for c in CATEGORIAS}
+ESPECIES = {
+    "pollos": "Pollos", "gallinas": "Gallinas", "codornices": "Codornices",
+    "patos": "Patos", "pavos": "Pavos", "general": "Avicultura general",
+}
+TEMAS = {
+    "empezar": "Primeros pasos", "alimentacion": "Alimentación", "incubacion": "Incubación",
+    "salud": "Salud", "instalaciones": "Instalaciones", "manejo": "Manejo",
+    "negocio-profesional": "Negocio profesional", "normativa": "Normativa",
+    "material": "Material y equipos", "calculadoras": "Calculadoras", "razas-huevos": "Razas y huevos",
+}
+NIVELES = {
+    "inicio": "Inicio", "pequena": "Pequeña explotación", "mediana": "Mediana explotación",
+    "grande-profesional": "Gran explotación", "todos": "Para cualquier escala",
+}
 GUIAS = {
     "empezar": (
         "guia-empezar.html",
@@ -96,7 +110,7 @@ TITULO_MAX_EXTRA = {
     "cuanto-cuesta-producir-docena-huevos": 70,
     "problemas-gallinero-picaje-huevos-rotos-humedad": 90,
 }
-VERSION_ACTIVOS = "20261214-nav"
+VERSION_ACTIVOS = "20261216-categorias"
 VERSION_ESTILO = "20261215-desplegables"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
@@ -555,12 +569,56 @@ def revisar_imagen(raiz, rel, ancho, alto, origen, etiqueta):
         raise Fallo(f"{origen}: {etiqueta} ({rel}) mide {visto} y tiene que medir {ancho}×{alto}.")
 
 
+def clasificar(datos, origen, anterior=None, exigir=False):
+    """El front matter prevalece sobre la migración inicial. No se infiere nada por slug."""
+    anterior = anterior or {}
+    etiquetas = {}
+    for campo, tabla in (("especies", ESPECIES), ("temas", TEMAS), ("nivel", NIVELES)):
+        if campo not in datos and campo not in anterior:
+            if exigir:
+                raise Fallo(f"{origen}: falta {campo} para publicar.")
+            etiquetas[campo] = "" if campo == "nivel" else []
+            continue
+        valor = datos.get(campo, anterior.get(campo))
+        if campo == "nivel":
+            if not isinstance(valor, str) or valor not in tabla:
+                raise Fallo(f"{origen}: nivel debe ser uno de {', '.join(tabla)}.")
+        elif not isinstance(valor, list) or not valor or any(
+                not isinstance(e, str) or e not in tabla for e in valor):
+            raise Fallo(f"{origen}: {campo} debe ser una lista con valores de {', '.join(tabla)}.")
+        elif len(set(valor)) != len(valor):
+            raise Fallo(f"{origen}: {campo} contiene valores repetidos.")
+        elif campo == "temas" and len(valor) > 3:
+            raise Fallo(f"{origen}: temas admite como máximo 3 valores.")
+        etiquetas[campo] = valor
+    return etiquetas
+
+
+def clasificacion_anterior(raiz):
+    ruta = raiz / "blog" / "plantillas" / "clasificacion.json"
+    try:
+        fichas = json.loads(ruta.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        raise Fallo(f"No se pudo leer blog/plantillas/clasificacion.json: {exc}") from exc
+    if not isinstance(fichas, dict):
+        raise Fallo("clasificacion.json debe contener un objeto por dirección de artículo.")
+    for slug, ficha in fichas.items():
+        if not isinstance(ficha, dict) or set(ficha) != {"especies", "temas", "nivel"}:
+            raise Fallo(f"clasificacion.json: metadatos incompletos o desconocidos en {slug}.")
+        clasificar(ficha, "clasificacion.json · " + slug, exigir=True)
+    return fichas
+
+
 def cargar_posts(raiz, incluir_borradores):
     carpeta = raiz / CARPETA_POSTS
     errores = []
     posts = []
     if not carpeta.is_dir():
         return posts, errores
+    try:
+        anteriores = clasificacion_anterior(raiz)
+    except Fallo as exc:
+        return [], [str(exc)]
     catalogo = cargar_catalogo(raiz)
     vistos = set()
     for ruta in sorted(carpeta.glob("*.md")):
@@ -574,7 +632,7 @@ def cargar_posts(raiz, incluir_borradores):
             errores.append(f"{origen}: el archivo no está en UTF-8.")
             continue
         try:
-            post = normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores)
+            post = normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, anteriores)
         except Fallo as exc:
             errores.append(str(exc))
             continue
@@ -609,7 +667,7 @@ def exigir_limpio(texto, origen, nombre):
         raise Fallo(f"{origen}: escribe «pollos de engorde», no «pollo de carne» ni «broiler».")
 
 
-def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores):
+def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, anteriores=None):
     nombre = ruta.stem
     coincidencia = re.fullmatch(r"(\d{4}-\d{2}-\d{2})-(.+)", nombre)
     slug = coincidencia.group(2) if coincidencia else nombre
@@ -631,7 +689,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores):
     exigir_limpio(descripcion, origen, "la descripcion")
     cat = campo(datos, "categoria")
     if cat not in CATS:
-        raise Fallo(f"{origen}: categoria tiene que ser ponedoras, engorde, incubacion, salud, alimentacion, negocios o codornices.")
+        raise Fallo(f"{origen}: categoria tiene que ser una de estas opciones: {', '.join(CATS)}.")
     if "fecha" not in datos or not str(datos.get("fecha", "")).strip():
         raise Fallo(f"{origen}: falta la fecha.")
     fecha = a_fecha(datos["fecha"], origen, "fecha")
@@ -713,7 +771,13 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores):
         candidata = imagen[:-5] + "-800.webp"
         if (raiz / candidata).is_file():
             imagen_800 = candidata
+    # El formato antiguo no tenía estos tres campos. No inferirlos del título.
+    # Si hay ficha o algún campo, validar el conjunto completo antes de publicar.
+    ficha = (anteriores or {}).get(slug)
+    tiene_campos = ficha is not None or any(k in datos for k in ("especies", "temas", "nivel"))
+    etiquetas = clasificar(datos, origen, ficha, exigir=not borrador and tiene_campos)
     return {
+        **etiquetas,
         "origen": origen,
         "slug": slug,
         "titulo": titulo,
@@ -1647,18 +1711,24 @@ def tarjeta(post, raiz):
 <div class="pcard-body">
 <p class="pcard-cat">{esc(CATS[post["categoria"]]["nombre"])}</p>
 <h3><a href="{esc(href)}">{esc(post["titulo"])}</a></h3>
-<p class="post-meta">{("Basado en la lección " + esc(post["leccion"].upper()) + " · ") if post["leccion"] else ""}Lectura corta</p>
+<p class="post-meta">{("Basado en la lección " + esc(post["leccion"].upper()) + " · ") if post["leccion"] else ""}Lectura aprox. {minutos_lectura(post["html"])} min</p>
 <p>{esc(post["descripcion"])}</p>
 <a class="post-more" href="{esc(href)}">Leer artículo →</a>
 </div>
 </article>'''
 
 
-def categorias_nav(actual):
+def categorias_nav(actual, posts=None):
     enlaces = ['<a href="/blog/"' + (' aria-current="page"' if actual == "" else "") + '>Todos</a>']
-    for clave, meta in ((c[0], CATS[c[0]]) for c in CATEGORIAS):
+    prioridad = ("engorde", "ponedoras", "codornices")
+    for clave in (*prioridad, *(c for c in CATS if c not in prioridad)):
+        meta = CATS[clave]
+        cantidad = None if posts is None else sum(p["categoria"] == clave for p in posts)
+        if cantidad == 0:
+            continue
+        total = "" if cantidad is None else f" ({cantidad})"
         marca = ' aria-current="page"' if actual == clave else ""
-        enlaces.append(f'<a href="/blog/{esc(meta["slug"])}.html"{marca}>{esc(meta["nombre"])}</a>')
+        enlaces.append(f'<a href="/blog/{esc(meta["slug"])}.html"{marca}>{esc(meta["nombre"])}{total}</a>')
     return '<nav class="cats" aria-label="Categorías del blog">\n' + "\n".join(enlaces) + "\n</nav>"
 
 
@@ -1680,7 +1750,7 @@ def bloque_curso(raiz):
 
 def relacionados(post, publicados):
     # Un artículo noindex (borrador visible o ficha retirada) no sale en relacionados.
-    publicados = [p for p in publicados if not p.get("noindex")]
+    publicados = [p for p in publicados if not p.get("noindex") and p.get("publicar", True)]
     por_slug = {p["slug"]: p for p in publicados}
     elegidos = []
     vistos = {post["slug"]}
@@ -1691,13 +1761,20 @@ def relacionados(post, publicados):
             vistos.add(otro["slug"])
     if len(elegidos) >= 3:
         return elegidos[:3]
-    misma = [p for p in publicados if p["slug"] not in vistos and p["categoria"] == post["categoria"]]
-    otros = [p for p in publicados if p["slug"] not in vistos and p["categoria"] != post["categoria"]]
-    for candidato in misma + otros:
-        elegidos.append(candidato)
-        if len(elegidos) == 3:
-            break
-    return elegidos
+    # Se respetan primero las lecturas escogidas por el editor. En caso de
+    # empate, sorted conserva el orden de publicación del listado original.
+    especies = set(post.get("especies", []))
+    temas = set(post.get("temas", []))
+
+    def afinidad(otro):
+        comparte_especie = bool((especies - {"general"}).intersection(otro.get("especies", [])))
+        comunes = len(temas.intersection(otro.get("temas", [])))
+        misma_categoria = otro["categoria"] == post["categoria"]
+        mismo_nivel = bool(post.get("nivel")) and post["nivel"] == otro.get("nivel")
+        return 5 * comparte_especie + 4 * comunes + 3 * misma_categoria + mismo_nivel
+
+    candidatos = (p for p in publicados if p["slug"] not in vistos)
+    return elegidos + sorted(candidatos, key=afinidad, reverse=True)[:3 - len(elegidos)]
 
 
 RECURSOS_ARTICULO = {
@@ -1844,11 +1921,14 @@ def html_cierre(slug, raiz):
 
 def html_post(post, publicados, catalogo, raiz_sitio, activo):
     raiz = "../"
-    migas = (f'<p class="crumbs"><a href="{raiz}index.html">Inicio</a> › '
+    migas = ('<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › '
              f'<a href="/blog/">Artículos</a> › '
-             f'<a href="{esc(CATS[post["categoria"]]["slug"])}.html">{esc(CATS[post["categoria"]]["nombre"])}</a></p>')
+             f'<a href="{esc(CATS[post["categoria"]]["slug"])}.html">{esc(CATS[post["categoria"]]["nombre"])}</a> › '
+             f'<span aria-current="page">{esc(post["titulo"])}</span></nav>')
     meta = fecha_larga(post["fecha"]) + " · " + esc(post.get("autor") or AUTOR)
     meta += f' · Lectura aprox.: {minutos_lectura(post["html"])} min'
+    if post.get("nivel"):
+        meta += " · " + esc(NIVELES[post["nivel"]])
     if post["actualizado"] != post["fecha"]:
         meta += " · Revisado el " + fecha_larga(post["actualizado"])
     if post["leccion"]:
@@ -1975,14 +2055,15 @@ def listado(posts, pagina, cortes):
     total_paginas = len(cortes)
     if not corte:
         return '<p class="blog-vacio">Todavía no hay artículos publicados. Cada texto se revisa antes de salir aquí.</p>'
-    html = '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../") for p in corte) + "\n</div>"
+    html = (f'<h2>Artículos por fecha · Página {pagina} de {total_paginas}</h2>\n'
+            '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../") for p in corte) + "\n</div>")
     if total_paginas > 1:
         enlaces = []
         if pagina > 1:
             anterior = "/blog/" if pagina == 2 else f"/blog/pagina-{pagina - 1}.html"
-            enlaces.append(f'<a class="btn sec" href="{anterior}">Artículos anteriores</a>')
+            enlaces.append(f'<a class="btn sec" href="{anterior}">Más recientes</a>')
         if pagina < total_paginas:
-            enlaces.append(f'<a class="btn sec" href="/blog/pagina-{pagina + 1}.html">Ver más artículos</a>')
+            enlaces.append(f'<a class="btn sec" href="/blog/pagina-{pagina + 1}.html">Más antiguos</a>')
         html += '\n<p class="split">' + " ".join(enlaces) + "</p>"
     return html
 
@@ -2061,6 +2142,7 @@ def ld_articulo(post, canonical):
             {"@type": "ListItem", "position": 2, "name": "Artículos", "item": SITIO + "/blog/"},
             {"@type": "ListItem", "position": 3, "name": CATS[post["categoria"]]["nombre"],
              "item": SITIO + "/blog/" + CATS[post["categoria"]]["slug"] + ".html"},
+            {"@type": "ListItem", "position": 4, "name": post["titulo"], "item": canonical},
         ],
     }
     return ('<script type="application/ld+json">' + json_seguro(articulo) + "</script>\n"
@@ -2174,27 +2256,207 @@ def actualizar_sitemap(texto, entradas):
     return texto.replace("</urlset>", extra + "</urlset>")
 
 
-def buscador_blog(posts):
-    """Busca títulos y descripciones de artículos públicos en todas las páginas."""
+# Estas dos guías se conservan en su HTML original. No son Markdown nuevos
+# ni modifican la paginación, las fechas de los artículos o el sitemap.
+GUIAS_HEREDADAS = {
+    "blog/comprar-huevos-fertiles-envio.html": ("incubacion", ["general"], ["incubacion"]),
+    "blog/cuantos-nidales-para-gallinas.html": ("ponedoras", ["gallinas"], ["instalaciones"]),
+}
+
+
+class DatosLectura(MetadatosSitemap):
+    """Extrae solo texto editorial visible y verifica los metadatos de la página."""
+    def __init__(self):
+        super().__init__()
+        self.en_titulo = False
+        self.titulo = ""
+        self.descripcion = ""
+        self.redirige = False
+
+    def handle_starttag(self, tag, attrs):
+        super().handle_starttag(tag, attrs)
+        if tag == "h1":
+            self.en_titulo = True
+        if tag == "meta":
+            a = {k: v or "" for k, v in attrs}
+            if a.get("name", "").lower() == "description":
+                self.descripcion = a.get("content", "")
+            if a.get("http-equiv", "").lower() == "refresh":
+                self.redirige = True
+
+    def handle_data(self, datos):
+        if self.en_titulo:
+            self.titulo += datos
+
+    def handle_endtag(self, tag):
+        if tag == "h1":
+            self.en_titulo = False
+
+
+# Solo hay filtro para recursos que realmente se construyen y admiten indexación.
+# El orden del programa de lectura es independiente de la fecha de cada artículo.
+AVES_LOTE = ["pollos", "gallinas", "codornices"]
+NAVES = ["mediana", "grande-profesional"]
+PROFESIONALES = {
+    # Ruta local: sección, aves tratadas, temas y escenarios editoriales de escala.
+    "material-profesional/alimentacion-automatica.html": ("Material y equipos", AVES_LOTE, ["material", "alimentacion"], NAVES),
+    "datos-del-lote/index.html": ("Datos del lote", AVES_LOTE, ["calculadoras", "manejo"], ["todos"]),
+    "zona-academica-avicola/index.html": ("Zona académica", AVES_LOTE, ["calculadoras", "salud"], ["todos"]),
+}
+
+
+def ruta_profesional(recursos, categoria=""):
+    """Enlaces en HTML por orden editorial, exclusivamente a recursos públicos."""
+    aves = {"engorde": "pollos", "ponedoras": "gallinas", "codornices": "codornices"}
+    if categoria and categoria not in aves:
+        return ""
+    por_ruta = {f["href"]: f for f in recursos}
+    enlaces = []
+    for rel, (_, especies, _, _) in PROFESIONALES.items():
+        if categoria and aves[categoria] not in especies:
+            continue
+        ruta = "/" + rel
+        ficha = por_ruta.get(ruta)
+        if ficha is None and ruta.endswith("/index.html"):
+            ficha = por_ruta.get(ruta[:-10])
+        if ficha:
+            enlaces.append(f'<li><a href="{esc(ficha["href"])}">{esc(ficha["titulo"])}</a></li>')
+    if not enlaces:
+        return ""
+    return ('<nav class="panel blog-rutas" aria-labelledby="rutas-profesionales">'
+            '<h2 id="rutas-profesionales">Equipos y datos del lote</h2><ul>'
+            + "".join(enlaces) + "</ul></nav>")
+
+
+def sitemap_profesional(texto, recursos):
+    """Solo administrar las direcciones exactas del registro y sus dos formas de índice."""
+    urls = {"/" + ruta for ruta in PROFESIONALES}
+    urls.update({ruta[:-10] for ruta in urls if ruta.endswith("/index.html")})
+    for ruta in sorted(urls):
+        loc = re.escape(SITIO + ruta)
+        texto = re.sub(r"\s*<url>\s*<loc>" + loc + r"</loc>.*?</url>", "", texto, flags=re.S)
+    return texto, [(SITIO + f["href"], None) for f in recursos if f["href"] in urls]
+
+
+def tipo_lectura(rel):
+    if rel in PROFESIONALES:
+        return PROFESIONALES[rel][:3]
+    if rel in GUIAS_HEREDADAS:
+        clave, especies, temas = GUIAS_HEREDADAS[rel]
+        return CATS[clave]["nombre"], especies, temas
+    if rel in ("calculadora.html", "calculadoras.html", "hoja-registro-puesta.html"):
+        return "Calculadoras y registros", [], ["calculadoras"]
+    if rel.startswith("app-codornices/"):
+        return "Calculadoras y registros", ["codornices"], ["calculadoras"]
+    if rel.startswith("pollos/") or rel == "pollos-engorde.html":
+        return "Líneas de pollos", ["pollos"], ["razas-huevos"]
+    if rel.startswith("razas/") or rel == "razas.html":
+        return "Razas", [], ["razas-huevos"]
+    if rel.startswith("enfermedades/") or rel == "enfermedades.html":
+        return "Enfermedades", [], ["salud"]
+    if rel.startswith("normativa-avicola/"):
+        return "Normativa", [], ["normativa"]
+    if rel.startswith(("material-profesional/", "comparativas/")):
+        return "Material y equipos", [], ["material"]
+    if rel.startswith(("guia-", "guias/", "veterinaria-avicola/")) or rel == "guias.html":
+        return "Guías", [], []
+
+
+def recursos_busqueda(raiz, archivos):
+    """Solo rutas editoriales locales, públicas y autocanónicas. Sin red ni rastreo."""
+    recursos = []
+    estaticas = {}
+    for rel in GUIAS_HEREDADAS:
+        if (raiz / rel).is_file():
+            estaticas[rel] = (raiz / rel).read_text(encoding="utf-8")
+    for rel, pagina in sorted({**archivos, **estaticas}.items()):
+        tipo = tipo_lectura(rel)
+        if not tipo or not rel.endswith(".html"):
+            continue
+        datos = DatosLectura()
+        datos.feed(pagina)
+        datos.close()
+        if datos.noindex or datos.redirige or len(datos.canonicals) != 1:
+            continue
+        url = datos.canonicals[0]
+        propio = SITIO + "/" + rel
+        if url != propio and not (rel.endswith("/index.html") and url == propio[:-10]):
+            continue
+        titulo = " ".join(datos.titulo.split())
+        if not titulo:
+            continue
+        grupo, especies, temas = tipo
+        recursos.append({
+            "titulo": titulo, "descripcion": datos.descripcion, "categoria": grupo,
+            "especies": [ESPECIES[e] for e in especies], "temas": [TEMAS[t] for t in temas],
+            "nivel": [NIVELES[n] for n in PROFESIONALES[rel][3]] if rel in PROFESIONALES else "",
+            "href": url[len(SITIO):],
+        })
+    return recursos
+
+
+def filtro_blog(clave, etiqueta, opciones):
+    if not opciones:
+        return ""
+    return (f'<label>{esc(etiqueta)}<select data-blog-filtro="{clave}" aria-controls="resultados-articulos">'
+            '<option value="">Sin filtro</option>'
+            + "".join(f'<option value="{esc(op)}">{esc(op)}</option>' for op in opciones)
+            + '</select></label>')
+
+
+def buscador_blog(posts, recursos=()):
+    """Un único índice local. Los selectores se forman con lo que sí está publicado."""
     indice = [
         {"titulo": p["titulo"], "descripcion": p["descripcion"],
          "categoria": CATS[p["categoria"]]["nombre"],
-         "href": f"/blog/{p['slug']}.html"}
+         "especies": [ESPECIES[e] for e in p.get("especies", [])],
+         "temas": [TEMAS[t] for t in p.get("temas", [])],
+         "nivel": NIVELES.get(p.get("nivel"), ""),
+         "href": url_post(p["slug"])}
         for p in posts if p.get("publicar") and not p.get("noindex")
     ]
     if not indice:
         return ""
-    return ('''<form class="panel blog-buscador" role="search" aria-label="Buscar en todo el blog" data-blog-buscar hidden>
-<label for="buscar-articulo">Buscar en todo el blog</label>
-<p id="buscar-articulo-ayuda">Escribe un tema: pollitos, puesta, alimentación, incubación…</p>
-<div class="blog-buscador-campos"><input id="buscar-articulo" type="search" autocomplete="off" aria-describedby="buscar-articulo-ayuda" aria-controls="resultados-articulos"><button class="btn sec" type="button" data-blog-limpiar>Volver al listado</button></div>
+    vistos = {f["href"] for f in indice}
+    for recurso in recursos:
+        if recurso["href"] not in vistos:
+            indice.append(recurso)
+            vistos.add(recurso["href"])
+    filtros = filtro_blog("categoria", "Sección", sorted({f["categoria"] for f in indice}))
+    for clave, etiqueta, tabla in (("especies", "Ave", ESPECIES), ("temas", "Tema", TEMAS), ("nivel", "Nivel", NIVELES)):
+        presentes = {x for f in indice for x in (f[clave] if isinstance(f[clave], list) else [f[clave]])}
+        filtros += filtro_blog(clave, etiqueta, [v for v in tabla.values() if v in presentes])
+    return ('''<form class="panel blog-buscador" role="search" aria-label="Buscar en Granja Rentable" data-blog-buscar hidden>
+<label for="buscar-articulo">Buscar artículos y recursos</label>
+<p id="buscar-articulo-ayuda">Busca entre artículos, guías y herramientas. Combina los filtros para encontrar una lectura por ave, tema y nivel.</p>
+<div class="blog-buscador-campos"><input id="buscar-articulo" type="search" maxlength="120" autocomplete="off" aria-describedby="buscar-articulo-ayuda" aria-controls="resultados-articulos"><button class="btn sec" type="button" data-blog-limpiar>Limpiar filtros y búsqueda</button></div>
+<div class="blog-filtros">''' + filtros + '''
+<label>Orden<select data-blog-orden aria-controls="resultados-articulos">
+<option value="">Relevancia</option><option value="titulo">Título A–Z</option><option value="nivel">Por nivel</option>
+</select></label></div>
 <p role="status" aria-live="polite" aria-atomic="true" data-blog-estado></p>
 </form>
 <div id="resultados-articulos" data-blog-resultados hidden></div>
 '''
             + '<script type="application/json" data-blog-indice>'
             + json_seguro(indice) + '</script>\n'
-            + '<script defer src="../js/blog-buscar.js?v=20261112"></script>\n')
+            + '<script defer src="../js/blog-buscar.js"></script>\n')
+
+
+def secciones_nivel(grupo):
+    """Orden de lectura estable. Dentro de cada nivel, primero los más recientes."""
+    partes, enlaces = [], []
+    for nivel, nombre in [*NIVELES.items(), ("", "Otras lecturas")]:
+        bloque = [p for p in grupo if p.get("nivel", "") == nivel]
+        if not bloque:
+            continue
+        ident = "lecturas-" + (nivel or "otras")
+        enlaces.append(f'<a href="#{ident}">{esc(nombre)} ({len(bloque)})</a>')
+        partes.append(f'<section class="blog-nivel" aria-labelledby="{ident}"><h2 id="{ident}">{esc(nombre)}</h2>\n'
+                      '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../") for p in bloque) + "\n</div></section>")
+    if len(enlaces) > 1:
+        partes.insert(0, '<nav class="blog-atajos" aria-label="Ir a un nivel">' + "\n".join(enlaces) + "</nav>")
+    return "\n".join(partes)
 
 
 def planificar(raiz, incluir_borradores=False):
@@ -2244,9 +2506,10 @@ def planificar(raiz, incluir_borradores=False):
     except Fallo as exc:
         return [str(exc)], {}, []
     catalogo = cargar_catalogo(raiz)
+    recursos = recursos_busqueda(raiz, archivos)
+    busqueda = buscador_blog(visibles, recursos)
     titulo_blog = "Artículos de avicultura para tu granja | Granja Rentable"
-    descripcion_blog = ("Artículos sobre gallinas ponedoras, pollos de engorde, incubación, salud, alimentación, negocios y codornices, "
-                        "con guías prácticas y fuentes para ampliar la información.")
+    descripcion_blog = "Artículos de avicultura por especie, tema y nivel. Encuentra guías, calculadoras y lecturas para pollos de engorde, gallinas y codornices."
     og_portada = OG_PREDETERMINADA
     cortes = repartir_posts(len(visibles), POR_PAGINA) if visibles else [(0, 0)]
     paginas_indice = len(cortes)
@@ -2257,22 +2520,21 @@ def planificar(raiz, incluir_borradores=False):
             titulo_pagina = titulo_blog
             descripcion_pagina = descripcion_blog
             h1 = "Artículos de avicultura"
-            lead = "Textos cortos y prácticos para tu granja. Encontrarás explicaciones prácticas y sus fuentes de información."
+            lead = "Elige una categoría para leer por nivel o recorre las publicaciones desde la más reciente."
         else:
             titulo_pagina = f"Artículos de avicultura, página {numero} | Granja Rentable"
             descripcion_pagina = (f"Página {numero} de los artículos de avicultura de Granja Rentable: "
                                   "gallinas, pollos, incubación, salud, alimentación, negocios y codornices.")
             h1 = f"Artículos de avicultura, página {numero}"
-            lead = (f"Página {numero}. Textos cortos y prácticos para tu granja. "
-                    "Encontrarás explicaciones prácticas y sus fuentes de información.")
+            lead = "Las publicaciones siguen el orden de fecha. En cada categoría puedes elegir el nivel de lectura."
         hero = ('<section class="page-hero">\n<p class="kicker">Artículos</p>\n'
                 f"<h1>{esc(h1)}</h1>\n<p>{esc(lead)}</p>\n</section>")
         contenido = "\n".join(parte for parte in [
             hero,
             anuncio("banner", activo),
-            categorias_nav(""),
-            buscador_blog(visibles),
-            '<div data-blog-listado>\n' + listado(visibles, numero, cortes) + "\n</div>",
+            categorias_nav("", visibles),
+            busqueda,
+            '<div data-blog-listado>\n' + listado(visibles, numero, cortes) + (ruta_profesional(recursos) if numero == 1 else "") + "\n</div>",
             html_banner_tienda("../", "amazon-shop-blog-listado", "blog-listado"),
             bloque_guias("../"),
             '<div data-publicidad-discreta></div>' if numero == 1 else '',
@@ -2282,32 +2544,46 @@ def planificar(raiz, incluir_borradores=False):
         archivos[rel] = envolver(
             shell, rel, titulo_pagina, descripcion_pagina, canonical,
             "index,follow" if visibles else "noindex,follow", "website",
-            og_portada, OG_PREDETERMINADA_ALT, ld_blog() + '<link rel="stylesheet" href="../css/blog-buscar.css?v=20261112"><link rel="stylesheet" href="../css/banners-ventas.css?v=20261127-amazon-shop">', contenido, menu_html, pie_html)
+            og_portada, OG_PREDETERMINADA_ALT, ld_blog() + '<link rel="stylesheet" href="../css/blog-buscar.css"><link rel="stylesheet" href="../css/banners-ventas.css?v=20261127-amazon-shop">', contenido, menu_html, pie_html)
     for clave, meta in ((c[0], CATS[c[0]]) for c in CATEGORIAS):
         grupo = [p for p in visibles if p["categoria"] == clave]
         indexable = len(grupo) >= MINIMO_CATEGORIA and clave not in CATEGORIAS_NOINDEX
         con_anuncios = activo and clave not in CATEGORIAS_NOINDEX
         rel = f"blog/{meta['slug']}.html"
+        # Conservar las ocho direcciones históricas incluso en un despliegue limpio.
+        # Una categoría sin lecturas remite al blog, sin índice vacío ni enlaces desde el menú.
+        if not grupo:
+            archivos[rel] = (
+                '<!doctype html><html lang="es"><head><meta charset="utf-8">'
+                '<meta name="viewport" content="width=device-width, initial-scale=1">'
+                '<meta name="robots" content="noindex,follow">'
+                '<meta http-equiv="refresh" content="0;url=/blog/">'
+                f'<link rel="canonical" href="{SITIO}/blog/">'
+                '<title>Artículos de avicultura | Granja Rentable</title></head>'
+                '<body><a href="/blog/">Ver todos los artículos de avicultura</a></body></html>\n')
+            continue
         canonical = SITIO + "/blog/" + meta["slug"] + ".html"
         titulo = f"{meta['nombre']} | Artículos | Granja Rentable"
-        descripcion = f"Artículos de {meta['nombre'].lower()} para granjas pequeñas, con guías prácticas y fuentes para ampliar la información."
-        hero = (f'<section class="page-hero">\n<p class="crumbs"><a href="../index.html">Inicio</a> › <a href="/blog/">Artículos</a></p>\n'
+        descripcion = f"Lecturas de {meta['nombre'].lower()} agrupadas por nivel. Dentro de cada grupo aparecen primero las más recientes."
+        hero = (f'<section class="page-hero">\n<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › <a href="/blog/">Artículos</a> › '
+                f'<span aria-current="page">{esc(meta["nombre"])}</span></nav>\n'
                 f'<p class="kicker">Artículos</p>\n<h1>{esc(meta["nombre"])}</h1>\n'
                 f'<p>{esc(descripcion)}</p>\n</section>')
-        if grupo:
-            rejilla = '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../") for p in grupo) + "\n</div>"
-        else:
-            rejilla = '<p class="blog-vacio">Todavía no hay artículos publicados en esta categoría.</p>'
+        rejilla = secciones_nivel(grupo) + ruta_profesional(recursos, clave)
+        for lectura in recursos:
+            if lectura["categoria"] == meta["nombre"]:
+                rejilla += (f'<p class="panel">Guía complementaria · <a href="{esc(lectura["href"])}">'
+                            f'{esc(lectura["titulo"])}</a></p>')
         contenido = "\n".join(parte for parte in [
-            hero, anuncio("banner", con_anuncios), categorias_nav(clave),
-            buscador_blog(visibles), '<div data-blog-listado>\n' + rejilla + "\n</div>",
+            hero, anuncio("banner", con_anuncios), categorias_nav(clave, visibles),
+            busqueda, '<div data-blog-listado>\n' + rejilla + "\n</div>",
             html_banner_tienda("../", "amazon-shop-blog-listado", "blog-listado"),
             bloque_guias("../"), bloque_curso("../"), anuncio("rect", con_anuncios),
         ] if parte)
         archivos[rel] = envolver(
             shell, rel, titulo, descripcion, canonical,
             "index,follow" if indexable else "noindex,follow",
-            "website", og_portada, OG_PREDETERMINADA_ALT, ld_categoria(meta) + '<link rel="stylesheet" href="../css/blog-buscar.css?v=20261112"><link rel="stylesheet" href="../css/banners-ventas.css?v=20261127-amazon-shop">',
+            "website", og_portada, OG_PREDETERMINADA_ALT, ld_categoria(meta) + '<link rel="stylesheet" href="../css/blog-buscar.css"><link rel="stylesheet" href="../css/banners-ventas.css?v=20261127-amazon-shop">',
             contenido, menu_html, pie_html)
     for post in publicados:
         rel = f"blog/{post['slug']}.html"
@@ -2340,7 +2616,8 @@ def planificar(raiz, incluir_borradores=False):
     entradas.extend(entradas_guias_html(raiz, archivos))
     sitemap = raiz / "sitemap.xml"
     if sitemap.is_file():
-        archivos["sitemap.xml"] = actualizar_sitemap(sitemap.read_text(encoding="utf-8"), entradas)
+        texto, profesionales = sitemap_profesional(sitemap.read_text(encoding="utf-8"), recursos)
+        archivos["sitemap.xml"] = actualizar_sitemap(texto, entradas + profesionales)
     else:
         errores.append("No está sitemap.xml.")
     borrar = []

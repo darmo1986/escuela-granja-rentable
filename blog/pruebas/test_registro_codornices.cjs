@@ -51,21 +51,31 @@ const vm = require("node:vm");
 const runtime = require("node:fs").readFileSync(require.resolve("../../app-codornices/registro.js"),"utf8");
 function simulatedTab(mode, files, confirm, id) {
  const ids = {};
- const mk = () => ({value:"",textContent:"",children:[],events:{},append(...x){this.children.push(...x);},replaceChildren(...x){this.children=x;},addEventListener(k,v){this.events[k]=v;},focus(){}});
+ // Los rótulos de moneda actualizan el nodo de texto de la etiqueta.
+ const mk = () => ({
+  value:"",firstChild:{nodeValue:""},children:[],events:{},
+  get textContent(){return this.firstChild.nodeValue;},
+  set textContent(text){this.firstChild.nodeValue=text;},
+  append(...x){this.children.push(...x);},
+  replaceChildren(...x){this.children=x;},
+  addEventListener(k,v){this.events[k]=v;},focus(){}
+ });
  const el = k => ids[k] ||= mk();
  function form(name,keys) {
   const f=el(name);f.elements=Object.fromEntries(keys.map(k=>[k,mk()]));
   f.reset=()=>Object.values(f.elements).forEach(x=>{x.value="";x.valueAsNumber=NaN;});
   return f;
  }
- const alta=form("alta",["name","start","initial"]);
- const reg=form("registro",["date","notes",...fields(mode).map(([id])=>id)]);
+ const alta=form("alta",["name","start","initial","currency"]);
+ const reg=form("registro",["date","notes","health",...fields(mode).map(([id])=>id)]);
+ form("ficha-form",["profileId","name","birth","sex","tag","color","code","price","value","notes"]);
  const store={getItem:k=>files.get(k)??null,setItem:(k,v)=>files.set(k,v)};
- vm.runInNewContext(runtime,{TextEncoder,document:{body:{dataset:{registro:mode}},createElement:mk,getElementById:el},
+ const win={location:new URL("https://granjarentable.com/app-codornices/"+mode+"/"),addEventListener(key,handler){this[key]=handler;}};
+ vm.runInNewContext(runtime,{window:win,location:win.location,TextEncoder,document:{body:{dataset:{registro:mode}},createElement:mk,getElementById:el},
   localStorage:store,crypto:{randomUUID:()=>id},confirm,navigator:{locks:{request:async (_key,run)=>run()}}});
  const fire=(e,k)=>e.events[k]({currentTarget:e,target:e,preventDefault(){}});
  return {
-  create:async()=>{alta.elements.name.value="Lote";alta.elements.start.value=start;alta.elements.initial.value="40";await fire(alta,"submit");},
+  create:async()=>{alta.elements.currency.value="EUR";alta.elements.name.value="Lote";alta.elements.start.value=start;alta.elements.initial.value="40";await fire(alta,"submit");},
   save:async(date,val)=>{reg.elements.date.value=date;const f=reg.elements[mode==="huevos"?"huevos":"bajas"];f.value=String(val);f.valueAsNumber=val;await fire(reg,"submit");return f.value;},
   imported:async reader=>{const f=el("restaurar");f.files=[{size:100,text:reader}];await fire(f,"change");},
   message:()=>el("estado").textContent,
@@ -75,6 +85,7 @@ test("dos pestañas: no se pierde el día guardado y las entradas se conservan",
  for (const mode of ["huevos","carne"]) {
   const files=new Map(), k="gr-codornices-v1-"+mode;
   const a=simulatedTab(mode,files,()=>true,"lote-1");await a.create();
+  assert.equal(JSON.parse(files.get(k)).lots[0].currency,"EUR");
   const b=simulatedTab(mode,files,()=>true,"lote-2");
   await a.save(start,8);
   assert.equal(await b.save("2026-11-24",9),"9");assert.match(b.message(),/otra pestaña/);
