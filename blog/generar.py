@@ -2102,6 +2102,7 @@ def paginas_html(raiz):
 GUIAS_HTML_SITEMAP = (
     "blog/comprar-huevos-fertiles-envio.html",
     "blog/cuantos-nidales-para-gallinas.html",
+    "normativa-avicola/index.html",
 )
 
 
