@@ -1595,6 +1595,9 @@ def colocar_banners(rel, html, raiz, post=None):
     lo rellena js/app.js solo con consentimiento. El enlace de Amazon, si toca,
     queda al final y también quieto.
     """
+    # Las vistas previas editoriales se leen sin publicidad ni afiliación.
+    if post and post.get("borrador"):
+        return quitar_banners(html)
     if not pagina_con_banner(rel) or "</main>" not in html:
         return html
     html = quitar_banners(html)
@@ -1975,7 +1978,7 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
     recursos = RECURSOS_ARTICULO.get(post["slug"], "")
     if recursos:
         recursos += '<script defer src="../js/recursos-articulo.js"></script>'
-    cierre = html_cierre(post["slug"], raiz)
+    cierre = "" if post.get("borrador") else html_cierre(post["slug"], raiz)
     cuerpo, indice = indice_articulo(post["html"])
     controles = ('<div class="post-acciones" data-post-acciones hidden>'
                  '<button class="btn sec" type="button" data-post-copiar>Copiar enlace</button>'
@@ -2605,7 +2608,7 @@ def planificar(raiz, incluir_borradores=False):
         archivos[rel] = envolver(
             shell, rel, titulo, post["descripcion"], canonical, robots, "article",
             SITIO + "/" + post["imagen_og"], post["imagen_alt"], extra,
-            html_post(post, publicados, catalogo, raiz, activo), menu_html, pie_html)
+            html_post(post, publicados, catalogo, raiz, activo and not post["borrador"]), menu_html, pie_html)
     entradas = []
     if publicados:
         fuente_fecha = visibles or publicados

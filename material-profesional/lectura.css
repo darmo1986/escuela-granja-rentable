@@ -1,0 +1,83 @@
+/* Lecturas de equipos de nave. Colores y familias proceden de estilo.css. */
+@media(max-width:1039px){
+ html:not(.js) .top{position:static}
+ html:not(.js) .nav-toggle,html:not(.js) .nav-more,html:not(.js) .pais-bar{display:none}
+}
+@media(max-width:719px){
+ .top .pais-bar select{padding:6px 2px 6px 6px}
+ .top .brand-mark{margin-right:3px}
+}
+.serie .ruta-serie{margin:0 0 .65rem;font-size:.95rem;line-height:1.35}
+.serie .ruta-serie a,.serie .cierre-serie a{display:inline-flex;align-items:center;min-height:44px}
+.serie .ruta-serie a:first-child{margin-right:1rem}
+.serie{width:min(65rem,94%);margin:1rem auto;padding:0;overflow-wrap:anywhere}
+.serie,.serie [id]{scroll-margin-top:9rem}
+.serie :is(p,ol,ul){max-width:45rem}
+.serie a{font-weight:650;text-underline-offset:.18em}
+.serie .inicio,.serie .contenido,.serie .orden{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);margin-bottom:1.15rem;padding:clamp(1rem,3vw,2.25rem)}
+.serie .inicio{background:linear-gradient(112deg,var(--gd),var(--g));color:white;border:0}
+.serie .inicio p,.serie .inicio h1{margin:.35rem 0;color:white}
+.serie .inicio h1,.serie h2{font-family:var(--font-serif);line-height:1.13;text-wrap:balance;letter-spacing:-.025em}
+.serie .inicio h1{max-width:22em;font-size:clamp(1.95rem,4.7vw,3.35rem)}
+.serie .inicio .paso{color:#ffe09a;text-transform:uppercase;font-size:.81rem;letter-spacing:.085em;font-weight:800}
+.serie .inicio .fecha{font-size:.92rem;margin-top:.85rem}
+.serie p,.serie li{line-height:1.68}
+.serie .contenido>p:first-child{font-size:1.13rem;color:var(--gd);font-weight:600;margin-top:0}
+.serie h2{color:var(--gd);margin:1.65rem 0 .72rem;font-size:clamp(1.5rem,3vw,2.05rem);max-width:39rem}
+.serie .contenido h2{padding-top:1.5rem;border-top:1px solid var(--line)}
+.serie .orden h2{margin-top:0}
+.serie ul,.serie ol{padding-left:1.35rem}
+.serie li+li{margin-top:.45rem}
+.serie figure{margin:1.25rem 0}
+.serie figure svg{display:block;width:min(100%,25rem);height:auto;margin:auto}
+.serie figcaption,.serie caption{font-size:.92rem;line-height:1.55;color:var(--muted);text-align:left;padding:.8rem 0}
+.serie table{border-collapse:collapse;line-height:1.55;width:100%;margin:1.25rem 0;font-size:.98rem}
+.serie th,.serie td{border:1px solid var(--line);text-align:left;padding:.72rem;vertical-align:top}
+.serie thead th{background:var(--gd);color:white}
+.serie tbody th{background:var(--gl);color:var(--gd)}
+.serie .atajos{margin:1rem 0;background:var(--gl);border-left:4px solid var(--gm);border-radius:.5rem;padding:.75rem 1rem}
+.serie .atajos summary{cursor:pointer;min-height:44px;padding:.5rem 0;color:var(--gd);font-weight:700}
+.serie .atajos a{display:block;padding:.35rem 0}
+.serie .orden ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;list-style:none;padding:0;max-width:none;counter-reset:unidad}
+.serie .orden li{margin:0;counter-increment:unidad}
+.serie .orden li a{display:flex;align-items:center;border:1px solid var(--line);border-radius:.6rem;line-height:1.4;padding:.7rem;min-height:100%}
+.serie .orden li a::before{content:counter(unidad,decimal-leading-zero);flex:none;white-space:nowrap;color:var(--gd);font-variant-numeric:tabular-nums;background:var(--gl);margin-right:.6rem;padding:.3rem;border-radius:.35rem}
+.serie .orden [aria-current]{background:var(--gd);color:white}
+.serie .orden a:hover{outline:2px solid var(--gold)}
+.serie fieldset{margin:.8rem 0;min-width:0;border:1px solid var(--g);padding:1rem;border-radius:.65rem;background:var(--gl)}
+.serie legend{font-weight:700;color:var(--gd);background:var(--paper);padding:0 .45rem;border-radius:.4rem}
+.serie label,.serie output{display:block;padding:.7rem 0;max-width:43rem;line-height:1.5}
+.serie input,.serie textarea{font:inherit;max-width:100%;background:white;color:var(--ink);border:1px solid var(--muted);border-radius:.4rem;padding:.6rem}
+.serie input:not([type]),.serie textarea{display:block;margin:.5rem 0 0;width:100%}
+.serie input[type=checkbox]{width:1.25rem;height:1.25rem;vertical-align:middle;accent-color:var(--g)}
+.serie output{font-weight:700}
+.serie [hidden]{display:none!important}
+.serie .cierre-serie{padding:0 0 1rem;color:var(--muted)}
+.serie .pasar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-bottom:1.15rem}
+.serie .pasar a{display:block;color:var(--gd);background:var(--gl);border:1px solid var(--line);border-radius:.7rem;padding:.85rem 1rem;line-height:1.5}
+.serie .pasar small{display:block;font-weight:500}
+.serie a:focus-visible,.serie summary:focus-visible,.serie .pasar a:hover{outline:3px solid var(--g);outline-offset:2px}
+.serie .texto-impreso{display:none}
+@media(max-width:740px){
+ .serie .pasar{grid-template-columns:1fr}
+ .serie .orden ol{grid-template-columns:1fr}
+ .serie table,.serie tbody,.serie caption,.serie tr,.serie tbody th,.serie td{display:block;width:100%}
+ .serie thead{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}
+ .serie tr{margin-bottom:1rem;border:1px solid var(--line);border-radius:.7rem;overflow:hidden}
+ .serie tbody th,.serie td{border:0}
+ .serie td+td{border-top:1px solid var(--line)}
+ .serie td::before{content:attr(data-campo);display:block;font-weight:700;color:var(--gd);font-size:.9rem}
+}
+@media print{
+ body>:not(main),.serie .ruta-serie,.serie .pasar,.serie .orden,.serie .atajos,.serie .btn,.serie .cierre-serie{display:none!important}
+ .serie,.serie .contenido,.serie .inicio{padding:0;width:100%;background:white;box-shadow:none;border:0}
+ .serie .inicio *{color:black!important}
+ .serie tr,.serie figure,.serie fieldset{break-inside:avoid}
+ .serie h2{break-after:avoid}
+ .serie textarea{height:8em}
+ .serie .con-texto input:not([type]),.serie .con-texto textarea{display:none}
+ .serie .con-texto .texto-impreso{display:block;border:1px solid;padding:.4rem;min-height:2rem;white-space:pre-wrap;overflow-wrap:anywhere}
+ .serie .con-texto textarea+.texto-impreso{min-height:6rem}
+ .solo-acta .serie .inicio,.solo-acta .contenido>:not(#acta){display:none}
+ .solo-acta #acta::before{content:"Granja Rentable · Recepción de clima de nave";font-weight:700}
+}
