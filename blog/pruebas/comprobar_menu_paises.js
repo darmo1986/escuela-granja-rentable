@@ -6,6 +6,34 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const html = fs.readFileSync(path.resolve(__dirname, '../../normativa-avicola/index.html'), 'utf8');
+// Exigir una sola carcasa, también después de regenerar la página.
+// La marca intercambia una imagen clara y otra oscura mediante el CSS del sitio.
+assert.deepEqual(html.match(/<h1[^>]*>.*?<\/h1>/gs), ['<h1>Normativa avícola por país y escala</h1>']);
+for (const tag of ['header','footer','main']) assert.equal(html.match(new RegExp('<'+tag+'[ >]','g'))?.length, 1, tag);
+for (const token of ['<body data-root="../">', '<header class="top">', '<footer class="foot">', '<nav id="site-nav"',
+  'aria-controls="site-nav"', 'class="brand"', 'class="brand-mark"', 'class="logo-for-dark"', 'class="logo-for-light"',
+  'src="../img/logo-claro.svg"', 'src="../img/logo-oscuro.svg"', 'class="js-pais"', 'class="foot-grupos"',
+  'class="regreso" href="/guias.html"', 'id="ref-note"']) {
+  assert.equal(html.split(token).length - 1, 1, token);
+}
+for (const nombre of ['menu', 'pie-sitio']) {
+  for (const extremo of ['inicio','fin']) {
+    const marca = '<!-- ' + nombre + ':' + extremo + ' -->';
+    assert.equal(html.split(marca).length - 1, 1, marca);
+  }
+  const plantilla = fs.readFileSync(path.resolve(__dirname, '../plantillas', nombre + '.html'), 'utf8');
+  const limpio = s => s.replace(/ aria-current="page"/g, '').trim();
+  assert.ok(limpio(html).includes(limpio(plantilla.replace(/@@RAIZ@@/g, '../'))), nombre);
+}
+assert.deepEqual([...html.matchAll(/<script\b[^>]* src="([^"?]+)[^"]*"/g)].map(m => m[1]),
+  ['../js/boot.js','../js/config.js','../js/app.js','../js/site.js']);
+assert.ok(html.indexOf('../js/boot.js') < html.indexOf('</head>'));
+assert.ok(html.indexOf('../js/site.js') > html.indexOf('</footer>'));
+assert.equal(html.match(/<link rel="canonical"/g)?.length, 1);
+assert.ok(html.includes('<link rel="canonical" href="https://granjarentable.com/normativa-avicola/index.html">'));
+assert.ok(html.includes('<meta name="robots" content="index,follow">'));
+assert.doesNotMatch(html, /noindex|class="sello"|pie-norma/i);
+
 const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(m => m[1]);
 assert.equal(ids.length, new Set(ids).size);
 for (const [, destino] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(destino), destino);
@@ -45,6 +73,10 @@ assert.equal(factores.size, 0);
 assert.match(html, /<form id="buscador"[^>]* hidden>/);
 const lista = html.match(/<ul id="lista-paises">([\s\S]*?)<\/ul>/)[1];
 assert.doesNotMatch(lista, /hidden/);
+
+const peru = html.match(/<article id="peru"[^>]*>([\s\S]*?)<\/article>/)[1];
+assert.match(peru, /Solo para granjas, el apartado 6\.3\.1\.3/);
+assert.match(peru, /senasa\.gob\.pe[^"]*PRO-SCEE-05/);
 
 const controles = {};
 for (const id of ['paises', 'buscador', 'buscar-pais', 'resultado']) {
@@ -115,13 +147,6 @@ window.hashchange();
 assert.deepEqual(actual(), []);
 console.log(fichas.length, 'fichas iniciales y', parciales.length, 'parciales enlazadas sin JS. Correctas la búsqueda, la navegación y la selección por ancla.');
 
-assert.deepEqual(html.match(/<h1[^>]*>.*?<\/h1>/gs), ['<h1>Normativa avícola por país y escala</h1>']);
-for (const tag of ['header','footer','main']) assert.equal(html.match(new RegExp('<'+tag+'[ >]','g'))?.length, 1, tag);
-assert.ok(html.includes('src="/img/logo-claro.svg"'));
-assert.ok(html.includes('<link rel="canonical" href="https://granjarentable.com/normativa-avicola/index.html">'));
-assert.ok(html.includes('<meta name="robots" content="index,follow">'));
-assert.doesNotMatch(html, /noindex/i);
-
 // Verifica que cada fuente complementaria permanezca junto a la ficha correspondiente.
 // Esta prueba es local. No mide ni la disponibilidad ni la vigencia de las normas.
 const porPais = new Map([...html.matchAll(/<(article|section)\b[^>]* id="([^"]+)"[^>]*>([\s\S]*?)<\/\1>/g)]
@@ -140,6 +165,7 @@ for (const [pais, origenes] of [
   }
 }
 const ecuador = porPais.get('ecuador');
+assert.match(ecuador, /CZPM-F significa Certificado Zoosanitario de Producción y Movilidad – Funcionamiento/);
 assert.match(ecuador, /agricultura familiar campesina/i);
 assert.match(ecuador, /#page=16"/);
 assert.match(ecuador, /#page=40"/);

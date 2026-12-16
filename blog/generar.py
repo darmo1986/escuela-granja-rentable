@@ -150,6 +150,9 @@ def clave_nav(rel):
     rel = rel.replace("\\", "/")
     if rel.startswith("blog/"):
         return "articulos"
+    if rel.startswith(("normativa-avicola/", "granja-avicola-escalas/", "material-profesional/",
+                       "datos-del-lote/", "zona-academica-avicola/")):
+        return "guias"
     base = rel.split("/")[-1]
     carpeta = rel.split("/")[0] if "/" in rel else ""
     if rel == "tienda/merchandising/index.html":
@@ -2498,6 +2501,11 @@ def planificar(raiz, incluir_borradores=False):
             nuevo, _ = aplicar_menu(ruta.read_text(encoding="utf-8"), rel, menu_html, pie_html, hay_posts)
             if rel == "index.html":
                 nuevo = actualizar_portada(nuevo, visibles)
+            elif rel == "guias.html":
+                # El contador estático y el filtro de guias.js parten de las mismas tarjetas.
+                cantidad = len(re.findall(r'<a\b[^>]*\sdata-guide(?=[\s=>])', nuevo))
+                nuevo = re.sub(r'(<p id="resultado-guias"[^>]*>)[^<]*(</p>)',
+                               lambda m: m[1] + f"{cantidad} guías disponibles" + m[2], nuevo, count=1)
             archivos[rel] = nuevo
     except Fallo as exc:
         return [str(exc)], {}, []

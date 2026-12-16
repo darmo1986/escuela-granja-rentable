@@ -45,6 +45,11 @@ class SitemapGuias(unittest.TestCase):
             ruta.unlink()
             regenerar(segunda, 0)
 
+    def test_seccion_del_menu(self):
+        self.assertEqual(g.clave_nav("normativa-avicola/index.html"), "guias")
+        self.assertEqual(g.clave_nav("granja-avicola-escalas/pollos-engorde.html"), "guias")
+        self.assertEqual(g.clave_nav("pollos-engorde.html"), "pollos")
+
     def test_no_repetir_articulo_generado(self):
         rel = "blog/cuantos-nidales-para-gallinas.html"
         with TemporaryDirectory() as carpeta:

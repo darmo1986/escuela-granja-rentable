@@ -44,7 +44,7 @@ El ensayo de compresión destruye la muestra. Reserva para él huevos selecciona
 
 ## Sigue una misma tanda sin perder huevos por el camino
 
-En un estudio de huevos de consumo, [Mertens y colaboradores](https://pubmed.ncbi.nlm.nih.gov/16977856/) siguieron 1.500 huevos en cada una de cuatro cadenas de producción. Las gallinas eran Bovans Goldline de 45 semanas. El equipo volvió a examinar los huevos en puntos sucesivos y encontró que la clasificación y el envasado merecían especial atención.
+En un estudio de huevos de consumo, [Mertens y colaboradores](https://www.sciencedirect.com/science/article/pii/S0032579119440571) siguieron 1.500 huevos en cada una de cuatro cadenas de producción. Las gallinas eran Bovans Goldline en mitad de la puesta. El equipo volvió a examinar los huevos en puntos sucesivos y encontró que la clasificación y el envasado merecían especial atención.
 
 La propuesta que sigue adapta esa idea a una recogida manual. Puedes empezar con una tanda completa si manejas pocos huevos. En una explotación grande, selecciona de antemano bandejas de distintos sectores y momentos del turno. Para comparar franjas horarias con volúmenes desiguales, registra los resultados de cada franja por separado.
 

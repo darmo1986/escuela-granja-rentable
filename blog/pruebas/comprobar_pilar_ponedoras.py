@@ -18,12 +18,12 @@ ETIQUETAS = {
 }
 
 class PilarPonedoras(unittest.TestCase):
-    def test_paginas_aisladas(self):
+    def test_paginas_canonicas(self):
         for archivo in [PILAR, GALLINAS]:
             with self.subTest(archivo=archivo):
                 m = Modulo(archivo)
                 self.assertEqual(m.canonicas, [SITIO + CARPETA + "/" + archivo])
-                self.assertEqual(m.robots, ["noindex,follow"])
+                self.assertEqual(m.robots, ["index,follow"])
                 self.assertEqual(len(m.ids), len(set(m.ids)))
                 self.assertEqual(len(m.titulos), 1)
                 self.assertLessEqual(len(m.titulos[0]), 60)
@@ -34,13 +34,6 @@ class PilarPonedoras(unittest.TestCase):
                         self.assertIn(enlace[1:], m.ids)
                     else:
                         self.assertTrue(enlace.startswith(("/", "https://")), enlace)
-        # El registro editorial de #652 puede conocer la ruta. Ningún enlace, índice ni ficha pública debe exponerla.
-        for entrada in ["guias.html", "sitemap.xml", "index.html", "blog/index.html"]:
-            f = RAIZ / entrada
-            if f.exists():
-                self.assertFalse("granja-avicola-escalas/" in f.read_text(), entrada)
-        for f in (RAIZ / "blog").glob("*.html"):
-            self.assertFalse("granja-avicola-escalas/" in f.read_text(), f.name)
 
     def test_especies_disponibles_y_retorno(self):
         m = Modulo(PILAR)
@@ -49,7 +42,7 @@ class PilarPonedoras(unittest.TestCase):
             self.assertTrue((RAIZ / CARPETA / destino).is_file())
             pagina = Modulo(destino)
             self.assertIn(f"/{CARPETA}/{PILAR}", pagina.enlaces)
-            self.assertEqual(pagina.robots, ["noindex,follow"])
+            self.assertEqual(pagina.robots, ["index,follow"])
 
     def test_equipos_y_capacidad_ponedoras(self):
         filas = Modulo(GALLINAS).tablas['tabla-equipos'][1:]

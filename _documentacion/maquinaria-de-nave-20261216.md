@@ -1,6 +1,6 @@
 # Maquinaria de nave · revisión del 16 de diciembre de 2026
 
-Borrador independiente del artículo de puesta en marcha y de la guía de alimentación automática. Conserva la dirección, la hoja de estilo, el logo y las cuatro imágenes locales del PR #660. Mantiene `noindex,follow` mientras se revisa. Pendiente de autorización editorial para retirar esa directiva y comprobar la ruta publicada, sus enlaces de entrada y su aparición única en el sitemap.
+Borrador independiente del artículo de puesta en marcha y de la guía de alimentación automática. Conserva la dirección, los modelos, los precios con fecha y las cuatro imágenes locales del PR #660. La cabecera y el pie se han sustituido por los componentes del sitio.
 
 ## Verificación documental
 
@@ -51,4 +51,12 @@ El [manual Euroemme EM, página 2 del PDF](https://www.climatecontrolairtreatmen
 
 `node blog/pruebas/comprobar_maquinaria.cjs` comprueba el HTML, seis destinos, doce modelos y referencias, tres cálculos, créditos de las cuatro fotos, integridad del JPEG sin derivados, cuatro precios por código, enlaces del testimonio, advertencia sobre derechos, canonical y directiva robots.
 
-Con `PLAYWRIGHT_MODULE=/ruta/a/playwright` y `CHROMIUM=/ruta/a/chromium`, además de `pdfinfo` y `pdftotext`, el mismo comando prueba 320, 390, 768 y 1366 px, imágenes, teclado sin JavaScript y la impresión de una sola hoja A4. Para guardar la impresión de prueba, indicar `MACHINERY_PDF_PATH`. La prueba estática se ejecuta por separado del recorrido en navegador. Verificar de nuevo tras integrar la plantilla y antes de abrir la indexación.
+Con `PLAYWRIGHT_MODULE=/ruta/a/playwright` y `CHROMIUM=/ruta/a/chromium`, además de `pdfinfo` y `pdftotext`, el mismo comando prueba 320, 390, 768 y 1366 px, imágenes, teclado sin JavaScript y la impresión de una sola hoja A4. Para guardar la impresión de prueba, indicar `MACHINERY_PDF_PATH`. La prueba estática se ejecuta por separado del recorrido en navegador. El control de impresión exige que el menú y el pie no ocupen espacio en el PDF.
+
+## Integración en la página de Guías
+
+La ruta `/material-profesional/maquinaria-de-nave.html` conserva su canónica y declara `index,follow` en la rama de trabajo. Esto prepara la sección para su futura integración. La publicación requiere el visto bueno de jefe maestro.
+
+Se ejecutó `node blog/pruebas/comprobar_maquinaria.cjs` antes y después de generar en una copia local. Se cotejaron el menú y el pie con las plantillas y se verificó la carga de boot.js, config.js, app.js y site.js. En Qt WebEngine, con y sin los scripts locales, el ancho de la página quedó dentro de 320, 390, 768 y 1366 píxeles. En móvil se comprobó la apertura y el cierre del menú con JavaScript. No se modificaron los programas globales.
+
+Dos pasadas del generador en la copia conjunta conservaron el HTML y dejaron una única entrada de esta dirección en el XML. El control de integración debe comprobar también el acceso desde Guías, el sitemap y el HTML que entrega Jekyll con las ramas vigentes. La prueba local no acredita la indexación en buscadores.

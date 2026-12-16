@@ -1,20 +1,20 @@
 {
   "encargo": 22,
-  "variante": "Segunda revisión, validación de fuentes, anclas y sitemap. Construcción aislada",
+  "variante": "Verificación aislada tras actualizar las bases de #654 y #657. Normativa, carcasa global y 13 rutas educativas en Guías, Artículos y sitemap.",
   "base": "eca6b964b0d5e12e2b808a765a7c22d2b5291319",
   "heads": {
     "638": "b6881e8a2e3cc9996205087e5347b20b30d965cf",
-    "648": "b969fef45c8b5d889e3d1c85068ea4e0a1d63b04",
-    "651": "a8e6edd7a5983d7c23876e1e17ba796d1c4320b5",
-    "652": "4177bfe46fc3db7693f3464a477116ce0278723f",
-    "653": "cb72a5abed3f5506b1e962e7a87c721f7d659497",
-    "654": "6328a3cafb85127a5be438aeb68576eecc46a601",
-    "655": "6e1f1d0840dee73264513d4abed0368cd1de138f",
+    "648": "9055f0523e10ef250b21b9a4c50ae9f147290baf",
+    "651": "e82137242ca2172b60c5284f44a9a56223813180",
+    "652": "d8bbc0271230e45d3e734e85da92631d5f3bc4de",
+    "653": "c3d59768ccd1c701717d41280a8c276d0d593ba2",
+    "654": "f9393196a34b0af4a83394d42b795211b009295a",
+    "655": "c142afc9ed23b82c29e98a38af9e86c40fb600ea",
     "656": "a4c72ef62dc0fe75a03901afd13d012531b1c459",
-    "657": "8739e9377d451c4df25bc305640f965cae8e0a40",
+    "657": "d00345f55cfa39a75db36df783ddad48753aad0a",
     "659": "ac351b69817271e0e8e6a57a9eb214fa91e2dbd3",
-    "660": "e8fd901e35eb9f5b43d7d17572769a1eaaedd618",
-    "661": "4bd7e32f10de5691f27ceb2e57d91c8b76f602c9",
+    "660": "144d069fe277c0cfe36c52d82a85fd21e8fc9307",
+    "661": "3703fcd8cd2e394204dcc41c2e8a6034ae5af89b",
     "662": "bf661e974005f1cb85c083db9f78832758a9fa3b"
   },
   "frente_normativa": "651+654, absorbe 659; no aplica 650",
@@ -94,9 +94,9 @@
     ],
     [
       "_articulos/2026-12-16-codorniz-japonesa-comparar-tandas-incubacion.md",
-      "b9202aa98a5f87d70d52d191c288f4cee53f6b7b",
+      "03ec832f288c5202f4f9878584668ff8790faae2",
       "100644",
-      657
+      "657"
     ],
     [
       "_articulos/2026-12-16-codorniz-japonesa-peso-engorde.md",
@@ -136,9 +136,9 @@
     ],
     [
       "_articulos/2026-12-16-resistencia-cascara-roturas-recogida.md",
-      "2788f16bd0f50b370e915e44bda7aab5f0a98f8d",
+      "f26c752b42d58abdcf9128cdf62ba9d9144812b6",
       "100644",
-      657
+      "657"
     ],
     [
       "_articulos/2026-12-16-ventana-nacimiento-pollitos-gallina.md",
@@ -154,9 +154,9 @@
     ],
     [
       "_documentacion/datos-lote-20261216.md",
-      "338faeae4293e82db5fe9c2da6e6422b128f75aa",
+      "4c656f1c1091daccf8135db6db4f92de7595bd2b",
       "100644",
-      648
+      "648"
     ],
     [
       "_documentacion/diez-articulos-avicultura-20261216.md",
@@ -166,9 +166,9 @@
     ],
     [
       "_documentacion/fuentes-alimentacion-automatica-20261216.md",
-      "9106de7930b19827bab91cb39be1f8d9f3636db8",
+      "794b9024a1de8167418563f7463c68c9b274edfe",
       "100644",
-      653
+      "653"
     ],
     [
       "_documentacion/fuentes-equipos-20261216.md",
@@ -214,9 +214,9 @@
     ],
     [
       "_documentacion/maquinaria-de-nave-20261216.md",
-      "7112218dbbb30354f3872329219639a119eb66ab",
+      "368d8968d1109fbf34fb3ecaa22bad5589614794",
       "100644",
-      660
+      "660"
     ],
     [
       "_documentacion/normativa-parcial-20261216.md",
@@ -249,6 +249,18 @@
       654
     ],
     [
+      "_documentacion/rebase-fuentes-normativa-20261216.md",
+      "6d5dc28bea44a4d7a855d71a4c92996cd14028ea",
+      "100644",
+      "654"
+    ],
+    [
+      "_documentacion/rebase-fuentes-serie-20261216.md",
+      "7335af0768a06ebcc88bb6f1120917eab793f5eb",
+      "100644",
+      "657"
+    ],
+    [
       "_documentacion/revision-originales-20261216.md",
       "9b51aa3aea9c4a7f8beacfde849fb06eb6b4cd7a",
       "100644",
@@ -256,9 +268,9 @@
     ],
     [
       "_documentacion/zona-academica-revision-20261216.md",
-      "727c2ea357017fa7880a16ea45086540bb1608d5",
+      "9de09c67f16714f827cc3d6600d990cd72ce079e",
       "100644",
-      661
+      "661"
     ],
     [
       "_fuentes/auditoria-clasificacion-20261216.tsv",
@@ -310,9 +322,9 @@
     ],
     [
       "_fuentes/granja-avicola-escalas/auditoria-enlaces-20261216.md",
-      "b28bbb3c3d1af1f86fbb7a09f209ad4f1104c7ba",
+      "6e3c7e6255ce3af2586c78460d8ba0df5e8cce00",
       "100644",
-      655
+      "655"
     ],
     [
       "_fuentes/granja-avicola-escalas/cotejo-escalas-20261216.md",
@@ -370,7 +382,7 @@
     ],
     [
       "blog/generar.py",
-      "3a438d988ebca7ad07f37b5459939a3e4362f27f",
+      "e533b6df5d0f88bfaffbfc0e4169413465785771",
       "100644",
       "651+652"
     ],
@@ -412,15 +424,15 @@
     ],
     [
       "blog/pruebas/comprobar_alimentacion_automatica.cjs",
-      "0781987e7c6b6ff17a65fb9aaf3375e14f104767",
+      "c409f20db9457b0ffb20bda9180610cf3aaeb895",
       "100644",
-      653
+      "653"
     ],
     [
       "blog/pruebas/comprobar_aportes.js",
-      "6764d49de2d995a47480c7e935d1d1887d6b2440",
+      "7acadcea7d2c11c745410342b5e1452beaeccdaa",
       "100644",
-      648
+      "648"
     ],
     [
       "blog/pruebas/comprobar_enfermedades.py",
@@ -430,21 +442,21 @@
     ],
     [
       "blog/pruebas/comprobar_escalas.py",
-      "225934c28ef2cbd11f3a52d5cd45452943ed707d",
+      "cc07f47a90632a80a13406654dfacce13f1655f4",
       "100644",
-      655
+      "655"
     ],
     [
       "blog/pruebas/comprobar_maquinaria.cjs",
-      "8e866978d85c583e37e4de3ba9921073c20fca81",
+      "8e4471d1693c8772c85880c3f1e903a76dbd97f9",
       "100644",
-      660
+      "660"
     ],
     [
       "blog/pruebas/comprobar_menu_paises.js",
-      "9b57a2ca4d78d17741c5c960e5740b07dad05951",
+      "81c98041b2a5f5b527a8e3e16c0f06b8f6a5ee13",
       "100644",
-      654
+      "651+654"
     ],
     [
       "blog/pruebas/comprobar_originales.py",
@@ -454,27 +466,27 @@
     ],
     [
       "blog/pruebas/comprobar_pilar_ponedoras.py",
-      "85aab5d5c4f4e43b2d4c81ce519c9c5acaae2789",
+      "5c2c40752ab5783746401e817a0a8c7f12f7260b",
       "100644",
-      655
+      "655"
     ],
     [
       "blog/pruebas/comprobar_serie_profesional.py",
-      "7f1e6244b4a8fd04079ba74b7fb2c039c03b5de1",
+      "cab2d3c69bc29f2d6ddd700233279fe5d23da727",
       "100644",
-      657
+      "657"
     ],
     [
       "blog/pruebas/comprobar_zona_academica.cjs",
-      "272d5d8ebaabb998b5a8a9443acee228d5fa555a",
+      "d59b1f6fad67d21d290c76cd65a1dc655d8a1844",
       "100644",
-      661
+      "661"
     ],
     [
       "blog/pruebas/test_clasificacion.py",
-      "464611e5dc68886d74e98580276adf7b3368dee6",
+      "41099fe0a2f9ad2a835aa78d229e7343d8e694ea",
       "100644",
-      652
+      "652"
     ],
     [
       "blog/pruebas/test_clientes_lectura.cjs",
@@ -484,9 +496,9 @@
     ],
     [
       "blog/pruebas/test_sitemap_guias_autonomas.py",
-      "3c94ae1929f45204cb05f57ef863afb8b7a07eb6",
+      "06bbd969e72d6af88fb6e0ff3ded4ef757c7be00",
       "100644",
-      651
+      "651"
     ],
     [
       "blog/pruebas/validar_salud.js",
@@ -514,9 +526,9 @@
     ],
     [
       "datos-del-lote/index.html",
-      "c9ed740da4e4cfadc7bbb1b1f6a1a3eba51576b1",
+      "1ffed34d030f56f8e09cc6e43924112e306799b3",
       "100644",
-      648
+      "648"
     ],
     [
       "enfermedades.html",
@@ -808,27 +820,27 @@
     ],
     [
       "granja-avicola-escalas/codornices.html",
-      "031f32648b945761026acb722628dee0c567b495",
+      "1b1926d5827aebf67e6cf29c21f074346196ae47",
       "100644",
-      655
+      "655"
     ],
     [
       "granja-avicola-escalas/gallinas-ponedoras.html",
-      "e897fa3eeab9fdbfee7b7a981c78179af1454d86",
+      "dc4ac66a8d42f4f2d7e30e16566b4ba2600a043c",
       "100644",
-      655
+      "655"
     ],
     [
       "granja-avicola-escalas/index.html",
-      "4fe950f0ed3dcbce55adcee9b815b05d2d38968b",
+      "d6b9e94fb3f7f6b01d438623c9dd2a7590a2f64d",
       "100644",
-      655
+      "655"
     ],
     [
       "granja-avicola-escalas/modulos.css",
-      "81d0dfde84636ec0ba272de89ac409bb09df3f2c",
+      "088e5f52281d259be3cc9107fbe2adcba6e63eb2",
       "100644",
-      655
+      "655"
     ],
     [
       "granja-avicola-escalas/plano-esquema-gallinas-mediana.svg",
@@ -838,15 +850,15 @@
     ],
     [
       "granja-avicola-escalas/pollos-engorde.html",
-      "cea5e79b8b25752a610faa23a1d74ec75fbf85aa",
+      "aecdb0df73e0f122f8b89bb489e590517d29bbb4",
       "100644",
-      655
+      "655"
     ],
     [
       "guias.html",
-      "17b30d1cbb736ceab305f34b6f170c6053614a6a",
+      "c06ae62f3a07e83450b18cc8416e84081fbae355",
       "100644",
-      651
+      "648+651+653+655+657+660+661"
     ],
     [
       "img/material-profesional/calefactor-lance-cheung.jpg",
@@ -886,69 +898,69 @@
     ],
     [
       "material-profesional/alimentacion-automatica.html",
-      "38cc9d03f239068fc643aa0ae982dc84bfe25f0e",
+      "c820e71e6f5bafc6b49f2d35aae41938e51bd133",
       "100644",
-      653
+      "653"
     ],
     [
       "material-profesional/clima-de-nave.html",
-      "54ce35f75eec61a5820ae250a06a31e786457512",
+      "5edf2967a1094301f3cda940ccfeac8ea31443f2",
       "100644",
-      657
+      "657"
     ],
     [
       "material-profesional/equipo-codornices.html",
-      "e481a3ba218e6ba50ccf6f0ae755418385518ea4",
+      "b3fa1c92b75fc6fa2b985a66ae5c2eeaca01fd16",
       "100644",
-      657
+      "657"
     ],
     [
       "material-profesional/incubacion-por-tandas.html",
-      "09815dbea51a97cb353d4ee0b849a2b06bac1d4c",
+      "dd89fdfbea65ca673f6e28a76b514dd06ef598f9",
       "100644",
-      657
+      "657"
     ],
     [
       "material-profesional/lectura.css",
-      "6607c755d3332ac7149f123b43ea934bdf74a073",
+      "010a9adc0bda0a58618482ae5704ef9ae0b3a081",
       "100644",
-      657
+      "657"
     ],
     [
       "material-profesional/lineas-de-bebederos.html",
-      "da13242ba58cd7d490a5d8236f86bd294e44a619",
+      "63daf06a312bbcc603710721e6e2bd3227a22bf0",
       "100644",
-      657
+      "657"
     ],
     [
       "material-profesional/maquinaria-de-nave.html",
-      "0ef27cd02c84cdc5b7da50c9f925e54cb2dfa3ab",
+      "0c2c34112709fcedb0485769875e2007dddd8752",
       "100644",
-      660
+      "660"
     ],
     [
       "material-profesional/recogida-clasificacion-huevos.html",
-      "5ef32126bbba635e17851e8b1b2679d287fad453",
+      "baf83a6d83cf9b6f33306e2a2040c2b26803ce8b",
       "100644",
-      657
+      "657"
     ],
     [
       "normativa-avicola/index.html",
-      "2bd1fe3f27206a233c6161b792df33b3999a8812",
+      "690e504f6d703b496cedc9cea74097223d305e94",
       "100644",
-      654
+      "651+654"
     ],
     [
       "sitemap.xml",
-      "00c783db800033ded04646a31fc828486e737dda",
+      "3c69e2a4e84192489c3c006140409297766acb72",
       "100644",
-      638
+      "638+648+651+653+655+657+660+661"
     ],
     [
       "zona-academica-avicola/index.html",
-      "255756cc931b564a66ca1e9ca93db3d5fe75944d",
+      "5d8c1adc84437673b26b2ebed5da3798f6ff12a4",
       "100644",
-      661
+      "661"
     ]
   ]
 }

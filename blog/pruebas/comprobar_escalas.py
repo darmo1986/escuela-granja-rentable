@@ -1,5 +1,8 @@
 """Verifica los ejemplos y la navegación de las dos guías, sin escribir en el sitio."""
+from collections import Counter
 from decimal import Decimal
+import os
+from xml.etree import ElementTree as ET
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -16,6 +19,8 @@ class Modulo(HTMLParser):
         self.tablas, self.ids, self.enlaces = {}, [], []
         self.canonicas, self.robots, self.titulos = [], [], []
         self.descripciones = []
+        self.estructura = Counter()
+        self.contenido = self.cabeza = False
         self.celda = self.tabla = None
         self.titulo = False
         self.feed((RAIZ / CARPETA / archivo).read_text(encoding="utf-8"))
@@ -25,7 +30,23 @@ class Modulo(HTMLParser):
         datos = dict(attrs)
         if "id" in datos:
             self.ids.append(datos["id"])
-        if tag == "a":
+        if tag == "head":
+            self.cabeza = True
+        if tag == "main":
+            self.contenido = True
+        if tag in {"header", "main", "footer", "h1"}:
+            self.estructura[tag] += 1
+        for clase in set(datos.get("class", "").split()) & {"top", "foot", "brand", "nav-toggle"}:
+            self.estructura[clase] += 1
+        if tag == "script":
+            src = urlsplit(datos.get("src", "")).path
+            if src.endswith(("/js/boot.js", "/js/config.js", "/js/app.js", "/js/site.js")):
+                self.estructura[Path(src).name] += 1
+                if self.cabeza:
+                    self.estructura["head:" + Path(src).name] += 1
+        if tag == "link" and urlsplit(datos.get("href", "")).path.endswith("/css/estilo.css"):
+            self.estructura["estilo.css"] += 1
+        if tag == "a" and self.contenido:
             self.enlaces.append(datos["href"])
         if tag == "link" and datos.get("rel") == "canonical":
             self.canonicas.append(datos["href"])
@@ -49,7 +70,14 @@ class Modulo(HTMLParser):
         if self.celda is not None:
             self.celda += datos
 
+    def handle_comment(self, data):
+        self.estructura[data.strip()] += 1
+
     def handle_endtag(self, tag):
+        if tag == "head":
+            self.cabeza = False
+        if tag == "main":
+            self.contenido = False
         if tag == "title":
             self.titulo = False
         if tag in ("td", "th") and self.celda is not None:
@@ -66,8 +94,10 @@ def cantidad(texto, unidad=""):
 
 
 class Escalas(unittest.TestCase):
+    archivos = ("index.html", "gallinas-ponedoras.html", "pollos-engorde.html", "codornices.html")
+
     def test_navegacion(self):
-        for archivo in ("pollos-engorde.html", "codornices.html"):
+        for archivo in self.archivos:
             m = Modulo(archivo)
             self.assertEqual(len(m.ids), len(set(m.ids)))
             self.assertEqual(m.canonicas, [SITIO + CARPETA + "/" + archivo])
@@ -75,7 +105,13 @@ class Escalas(unittest.TestCase):
             self.assertTrue(0 < len(m.titulos[0]) <= 60)
             self.assertEqual(len(m.descripciones), 1)
             self.assertTrue(0 < len(m.descripciones[0]) <= 150)
-            self.assertIn(m.robots, (["noindex,follow"], ["index,follow"]))
+            self.assertEqual(m.robots, ["index,follow"])
+            self.assertIn("/guias.html", m.enlaces)
+            self.assertEqual(m.ids.count("site-nav"), 1)
+            for marca in ("header", "top", "main", "foot", "footer", "brand", "nav-toggle", "h1",
+                          "boot.js", "head:boot.js", "config.js", "app.js", "site.js", "estilo.css",
+                          "menu:inicio", "menu:fin", "pie-sitio:inicio", "pie-sitio:fin"):
+                self.assertEqual(m.estructura[marca], 1, (archivo, marca))
             for href in m.enlaces:
                 url = urlsplit(href)
                 if href.startswith("#"):
@@ -85,6 +121,25 @@ class Escalas(unittest.TestCase):
                 else:
                     self.assertTrue(href.startswith("/"), href)
             self.assertIn("/normativa-avicola/index.html", m.enlaces)
+
+    @unittest.skipUnless(os.environ.get("GR_INTEGRADA") == "1", "Requiere Guías y XML generados en conjunto")
+    def test_guias_y_sitemap(self):
+        class Guias(HTMLParser):
+            def handle_starttag(self, tag, attrs):
+                datos = dict(attrs)
+                if tag == "a" and "data-guide" in datos:
+                    enlaces.append(datos["href"].lstrip("/"))
+
+        enlaces = []
+        guias = Guias()
+        guias.feed((RAIZ / "guias.html").read_text(encoding="utf-8"))
+        guias.close()
+        urls = [e.text for e in ET.parse(RAIZ / "sitemap.xml").iterfind(".//{*}loc")]
+        for archivo in self.archivos:
+            destino = f"{CARPETA}/{archivo}"
+            self.assertEqual(enlaces.count(destino), 1, destino)
+            self.assertEqual(urls.count(SITIO + destino), 1, destino)
+        self.assertNotIn(SITIO + CARPETA + "/", urls)
 
     def test_pollos(self):
         filas = Modulo("pollos-engorde.html").tablas["tabla-pollos"][1:]

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Aserciones del Encargo 22 sobre el artefacto, sin activar ningún borrador."""
 from pathlib import Path
+import json
 import re
 import sys
 from urllib.parse import urljoin
@@ -39,7 +40,7 @@ class PaginaNormativa(Metadatos):
             self.titulos += 1
         if tag == "header":
             self.cabecera = visible
-        if self.cabecera and tag == "img" and visible and datos.get("src") == "/img/logo-claro.svg":
+        if self.cabecera and tag == "img" and visible and urljoin(NORMATIVA, datos.get("src", "")) == ORIGEN + "/img/logo-claro.svg":
             self.logo = True
         if tag == "ul" and datos.get("id") == "lista-paises":
             self.selector = visible
@@ -83,23 +84,54 @@ def main(path):
     sitio = raiz / "_site"
     mapa = xml_urls(sitio / "sitemap.xml")
     errores = comprobar_normativa(sitio, mapa)
-    for pagina in PAGINAS:
+    guias = (sitio / "guias.html").read_text(encoding="utf-8")
+    enlaces = re.findall(r'<a\b[^>]*\bdata-guide href="([^"]+)"', guias)
+    if len(enlaces) != 43 or len(set(enlaces)) != 43 or ">43 guías disponibles</p>" not in guias:
+        errores.append("Se requieren 43 guías únicas y su recuento en el HTML estático.")
+    directorio = (sitio / "blog/index.html").read_text(encoding="utf-8")
+    datos = re.search(r'<script type="application/json" data-blog-indice>(.*?)</script>', directorio, re.S)
+    destinos = [registro["href"] for registro in json.loads(datos[1])] if datos else []
+    plantillas = {}
+    for clave in ["menu", "pie-sitio"]:
+        archivo = raiz / "blog/plantillas" / (clave + ".html")
+        plantillas[clave] = archivo.read_text(encoding="utf-8").strip().replace("@@RAIZ@@", "../")
+    previstas = set()
+    for pagina in (*PAGINAS, "normativa-avicola/index.html"):
         ruta = sitio / pagina
         if not ruta.is_file():
-            errores.append(f"No existe el borrador en el HTML construido: {pagina}")
+            errores.append(f"No existe la página en el HTML construido: {pagina}")
             continue
         meta = Metadatos()
-        meta.feed(ruta.read_text(encoding="utf-8"))
-        url = ORIGEN + "/" + pagina
-        alternativas = {url}
+        texto = ruta.read_text(encoding="utf-8")
+        meta.feed(texto)
+        meta.close()
+        destino = pagina.removesuffix("index.html") if pagina in (
+            "datos-del-lote/index.html", "zona-academica-avicola/index.html") else pagina
+        url = ORIGEN + "/" + destino
+        previstas.add(url)
+        if meta.noindex or meta.canonicals != [url] or mapa[url] != 1:
+            errores.append(f"Revisar robots, canonical o XML de {pagina}.")
         if pagina.endswith("/index.html"):
-            alternativas.add(ORIGEN + "/" + pagina.removesuffix("index.html"))
-        if not meta.noindex:
-            errores.append(f"Borrador sin noindex: {pagina}")
-        if alternativas.intersection(mapa):
-            errores.append(f"Borrador incluido en el sitemap: {pagina}")
-        if len(meta.canonicals) != 1 or not meta.canonicals[0] or urljoin(url, meta.canonicals[0]) not in alternativas:
-            errores.append(f"Canonical no reconocida para {pagina}: {meta.canonicals}")
+            alias = {ORIGEN + "/" + pagina, ORIGEN + "/" + pagina.removesuffix("index.html")}
+            if (alias - {url}).intersection(mapa):
+                errores.append(f"Alias duplicado en el sitemap de {pagina}.")
+        if enlaces.count(destino) != 1:
+            errores.append(f"Falta o se repite la tarjeta de Guías de {pagina}.")
+        if pagina in PAGINAS and destinos.count("/" + destino) != 1:
+            errores.append(f"Falta o se repite la entrada de búsqueda de {pagina}.")
+        for patron in (r'<header class="top">', r'<a class="brand"', r'<nav id="site-nav"',
+                       r'<main\b', r'<h1\b', r'<footer class="foot">', r'<button class="nav-toggle"',
+                       r'data-nav="guias" aria-current="page"', r'img/logo-claro\.svg', r'img/logo-oscuro\.svg'):
+            if len(re.findall(patron, texto)) != 1:
+                errores.append(f"Revisar {patron} en {pagina}.")
+        for nombre in ["boot", "config", "app", "site"]:
+            patron = rf'<script\b[^>]*src="\.\./js/{nombre}\.js(?:\?[^"]*)?"'
+            if len(re.findall(patron, texto)) != 1 or not (sitio / f"js/{nombre}.js").is_file():
+                errores.append(f"Comprobar el script global {nombre} en {pagina}.")
+        for clave, plantilla in plantillas.items():
+            bloques = re.findall(f"<!-- {clave}:inicio -->.*?<!-- {clave}:fin -->", texto, re.S)
+            if len(bloques) != 1 or bloques[0].replace(' aria-current="page"', '') != plantilla:
+                errores.append(f"El bloque {clave} difiere de la plantilla del sitio en {pagina}.")
     candidatos = (raiz / ".github/ci/encargo22-articulos.txt").read_text(encoding="utf-8").splitlines()
     if not candidatos or len(candidatos) != len(set(candidatos)):
         errores.append("Inventario de originales del #657 vacío o con duplicados.")
@@ -119,7 +151,7 @@ def main(path):
     base = xml_urls(Path("baseline/sitemap.xml"))
     altas = sorted(mapa.keys() - base.keys())
     bajas = sorted(base.keys() - mapa.keys())
-    if altas != [NORMATIVA]:
+    if set(altas) != previstas:
         errores.append(f"Altas imprevistas: {altas}")
     if set(bajas) != leer_retiros(raiz).keys():
         errores.append(f"Las bajas no coinciden con la lista exacta: {bajas}")
@@ -129,7 +161,8 @@ def main(path):
         errores.append("Cambió el inventario de tienda.")
     print("### Revisión del Encargo 22 en el HTML construido")
     print("- Normativa: URL única, canonical, indexabilidad, H1, logo y selector de países.")
-    print(f"- {len(PAGINAS)} rutas de borrador comprobadas por presencia, canonical, noindex y exclusión XML.")
+    print(f"- {len(PAGINAS)} rutas educativas con canonical, XML y acceso desde Guías y Artículos.")
+    print(f"- {len(enlaces)} guías estáticas y {len(previstas)} páginas con las plantillas comunes.")
     print(f"- {len(candidatos)} originales auditados del #657, sin generar ficha pública.")
     print(f"- Rutas de tienda: {tienda_base} → {tienda}, sin pérdida ni reemplazo.")
     for url in altas:

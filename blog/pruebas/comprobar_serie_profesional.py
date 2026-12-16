@@ -1,5 +1,6 @@
-"""Verifica los cinco originales y, con --integrada, sus enlaces tras generar el blog."""
+"""Valida las guías 2–6. Con --integrada comprueba la serie y el XML ya generados."""
 import argparse
+from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -22,11 +23,25 @@ class Lectura(HTMLParser):
         self.ids, self.destinos, self.enlaces, self.actual = [], [], [], []
         self.canonicals, self.robots, self.titulos = [], [], []
         self.tablas, self.leyendas, self.serie = 0, 0, False
+        self.etiquetas, self.clases, self.marcas = Counter(), Counter(), Counter()
+        self.scripts = []
+        self.head = self.main = False
         self.feed(path.read_text(encoding="utf-8"))
         self.close()
 
+    def handle_comment(self, data):
+        self.marcas[data.strip()] += 1
+
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
+        self.etiquetas[tag] += 1
+        self.clases.update(d.get('class', '').split())
+        if tag == 'head':
+            self.head = True
+        if tag == 'main':
+            self.main = True
+        if tag == 'script' and d.get('src'):
+            self.scripts.append((urlsplit(d['src']).path, self.head))
         if 'id' in d:
             self.ids.append(d['id'])
         if tag == 'nav':
@@ -51,23 +66,43 @@ class Lectura(HTMLParser):
             self.leyendas += 1
         if tag == 'td' and self.tablas and 'data-campo' not in d:
             self.leyendas = -100
-        if tag in ('link', 'a', 'img'):
+        # Los perfiles sociales del pie no son citas documentales de la guía.
+        if tag == 'link' or (self.main and tag in ('a', 'img')):
             self.destinos.append(d.get('href') or d.get('src', ''))
 
     def handle_endtag(self, tag):
+        if tag == 'head':
+            self.head = False
+        if tag == 'main':
+            self.main = False
         if tag == 'nav':
             self.serie = False
 
 
 def comprobar(integrada):
-    locs = {n.text for n in ET.parse(ROOT / "sitemap.xml").findall('.//{*}loc')}
+    if integrada:
+        locs = Counter(n.text for n in ET.parse(ROOT / "sitemap.xml").findall('.//{*}loc'))
     fuentes = set()
     for ruta in RUTAS if integrada else RUTAS[1:6]:
         pagina = Lectura(ROOT / ruta[1:])
-        assert pagina.canonicals == [SITE + ruta] and SITE + ruta not in locs, ruta
-        assert len(pagina.titulos) == 1 and pagina.robots == ['noindex,follow'], ruta
+        assert pagina.canonicals == [SITE + ruta], ruta
+        assert len(pagina.titulos) == 1 and pagina.robots == ['index,follow'], ruta
+        if integrada:
+            assert locs[SITE + ruta] == 1, (ruta, locs[SITE + ruta])
+            if ruta.endswith('/index.html'):
+                assert locs[SITE + ruta[:-10]] == 0, 'Índice duplicado en el sitemap'
         if ruta not in RUTAS[1:6]:
             continue
+        for tag in ('header', 'main', 'footer'):
+            assert pagina.etiquetas[tag] == 1, (ruta, tag)
+        for clase in ('top', 'brand', 'brand-mark', 'logo-for-dark', 'logo-for-light', 'nav-toggle', 'foot'):
+            assert pagina.clases[clase] == 1, (ruta, clase)
+        for marca in ('menu:inicio', 'menu:fin', 'pie-sitio:inicio', 'pie-sitio:fin'):
+            assert pagina.marcas[marca] == 1, (ruta, marca)
+        assert pagina.ids.count('site-nav') == 1, ruta
+        scripts = ['boot.js', 'config.js', 'app.js', 'site.js']
+        assert pagina.scripts == [('../js/' + s, s == 'boot.js') for s in scripts], (ruta, pagina.scripts)
+        assert '/guias.html' in pagina.destinos and '#serie' in pagina.destinos, ruta
         n = RUTAS.index(ruta)
         assert pagina.pasos == [('prev', RUTAS[n-1]), ('next', RUTAS[n+1])], ruta
         assert pagina.enlaces == RUTAS and pagina.actual == [ruta], ruta
@@ -92,8 +127,8 @@ def comprobar(integrada):
     for url in fuentes:
         assert f']({url})' in inventario, ('Fuente sin documentar', url)
     print(f'{len(fuentes)} destinos externos en el inventario de fuentes.')
-    print('Cinco originales, tablas, orden y metadatos correctos.' +
-          (' Diez guías y destinos internos comprobados.' if integrada else ''))
+    print('Cinco originales con cabecera, menú, pie, scripts globales, tablas y orden correctos.' +
+          (' Diez guías en el XML sin duplicados y destinos internos comprobados.' if integrada else ''))
 
 
 if __name__ == '__main__':

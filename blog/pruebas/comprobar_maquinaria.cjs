@@ -9,6 +9,7 @@ const files = {
   '/material-profesional/maquinaria-de-nave.html': ['text/html; charset=utf-8','material-profesional/maquinaria-de-nave.html'],
   '/css/estilo.css': ['text/css; charset=utf-8','css/estilo.css'],
   '/img/logo-claro.svg': ['image/svg+xml','img/logo-claro.svg'],
+  '/img/logo-oscuro.svg': ['image/svg+xml','img/logo-oscuro.svg'],
   '/img/favicon.svg': ['image/svg+xml','img/favicon.svg'],
 };
 const route = '/material-profesional/maquinaria-de-nave.html';
@@ -106,15 +107,31 @@ assert.match(html, /1\.876,78 € \(EUR\), IVA incluido, AgriEuro España/);
 assert.match(html, /549,00 € \(EUR\), IVA incluido, AgriEuro España/);
 assert.match(html, /<time datetime="2026-12-16">16\/12\/2026<\/time>/);
 assert.doesNotMatch(html, /€\s*2\.900|USD\s*2\.257|7\/10/);
-assert.match(html, /name="robots" content="noindex,follow"/);
+// Debe estar presente la carcasa de Granja Rentable antes y después de generar.
+for (const token of ['<header class="top">', '<nav id="site-nav"', 'class="brand-mark"',
+  '<footer class="foot">', '<!-- menu:inicio -->', '<!-- menu:fin -->',
+  '<!-- pie-sitio:inicio -->', '<!-- pie-sitio:fin -->', '<h1>', 'name="robots"', 'rel="canonical"']) {
+  assert.equal(html.split(token).length,2,token);
+}
+assert.match(html, /name="robots" content="index,follow"/);
+assert.doesNotMatch(html, /\bnoindex\b|class="eq-bar"/);
+assert.match(html, /<body data-root="\.\.\/">/);
+const scripts = [...html.matchAll(/<script\b[^>]*\bsrc="([^"?]+)[^"]*"/g)].map(m=>m[1]);
+assert.deepEqual(scripts,['../js/boot.js','../js/config.js','../js/app.js','../js/site.js']);
+assert(html.indexOf('../js/boot.js') < html.indexOf('</head>'));
+const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1];
+assert(main?.includes('href="/guias.html"'));
+assert.doesNotMatch(main, /amazon\.|adsbygoogle|data-publicidad|data-adsterra|afiliados\.html/i);
+
 assert.match(html, /rel="canonical" href="https:\/\/granjarentable\.com\/material-profesional\/maquinaria-de-nave\.html"/);
-assert.doesNotMatch(html, /<script\b|<form\b|amazon\./i);
+assert.doesNotMatch(main, /<script\b|<form\b/i);
+assert.equal((html.match(/<script\b/g)||[]).length,4);
 for (const id of targets) {
   assert.match(html, new RegExp('href="#'+id+'"'));
   assert.equal((html.match(new RegExp('id="'+id+'"','g'))||[]).length, 1);
 }
 if (!process.env.PLAYWRIGHT_MODULE) {
-  console.log('HTML estático: seis anclas, noindex/canonical, modelos, fotos locales con créditos, cuatro precios fechados y testimonio histórico atribuido. Sin JavaScript.');
+  console.log('HTML estático con menú global, seis anclas, canonical indexable, doce modelos, cuatro fotos con crédito, cuatro precios fechados y experiencia histórica atribuida.');
   process.exit(0);
 }
 const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
@@ -140,6 +157,9 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
       assert(requests.some(([p,s])=>p==='/css/estilo.css'&&s===200));
       assert(requests.some(([p,s])=>p==='/img/logo-claro.svg'&&s===200));
       assert(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth));
+      assert.equal(await page.locator('#site-nav').count(),1);
+      assert.equal(await page.locator('.brand-mark img:visible').count(),1);
+      assert.equal(await page.locator('footer.foot').count(),1);
       await page.keyboard.press('Tab');
       assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('href')),'#contenido');
       await page.keyboard.press('Enter');
@@ -164,7 +184,9 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
       for (const label of ['Oferta A','Oferta B']) assert(await page.getByRole('heading',{name:label}).isVisible());
       if (width===390) {
         await page.emulateMedia({media:'print'});
+        assert.equal(await page.locator('body > :visible').count(),1);
         assert.equal(await page.locator('main > :visible').count(),1);
+        assert.equal(await page.locator('header.top:visible, footer.foot:visible').count(),0);
         assert(await page.locator('#ficha').isVisible());
         const pdf = await page.pdf({preferCSSPageSize:true});
         const info=execFileSync('pdfinfo',['-'],{input:pdf,encoding:'utf8'});
@@ -174,6 +196,7 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
         for (const label of ['Oferta A','Oferta B','No contratar hasta verificar']) assert(pdfText.includes(label));
         assert(pdfText.includes('Coste instalado'));
         assert(!pdfText.includes('Ventilación a la presión'));
+        assert(!pdfText.includes('Guías prácticas') && !pdfText.includes('Configurar cookies'));
         if (process.env.MACHINERY_PDF_PATH) fs.writeFileSync(process.env.MACHINERY_PDF_PATH,pdf);
       }
       await page.close();

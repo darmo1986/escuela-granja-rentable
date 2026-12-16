@@ -131,6 +131,33 @@ class Salida(unittest.TestCase):
             self.assertEqual(categoria_html.count(f'<h3><a href="{ruta}">'), 1, ruta)
             self.assertEqual(categoria_html.count("data-blog-indice>"), 1)
 
+    def test_guias_visibles_y_canonicas(self):
+        directorio = self.archivos["guias.html"]
+        tarjetas = re.findall(r'<a[^>]* data-guide href="([^"]+)"', directorio)
+        self.assertIn(f">{len(tarjetas)} guías disponibles</p>", directorio)
+        self.assertEqual(len(tarjetas), len(set(tarjetas)))
+        mapa = [e.text for e in ElementTree.fromstring(self.archivos["sitemap.xml"]).findall(".//{*}loc")]
+        for rel in g.PROFESIONALES:
+            if rel not in self.archivos:
+                continue
+            with self.subTest(ruta=rel):
+                self.assertEqual(g.clave_nav(rel), "guias")
+                html = self.archivos[rel]
+                meta = g.DatosLectura()
+                meta.feed(html)
+                meta.close()
+                self.assertEqual(len(meta.canonicals), 1)
+                url = meta.canonicals[0]
+                local = url.removeprefix(g.SITIO + "/")
+                cantidad = int(not meta.noindex and not meta.redirige)
+                self.assertEqual(tarjetas.count(local), cantidad)
+                self.assertEqual(mapa.count(url), cantidad)
+                self.assertEqual(sum(f["href"] == "/" + local for f in self.indice), cantidad)
+                self.assertEqual(html.count('data-nav="guias" aria-current="page"'), 1)
+                if rel.endswith("/index.html"):
+                    alias = rel if local != rel else rel[:-10]
+                    self.assertNotIn(g.SITIO + "/" + alias, mapa)
+
     def test_recursos_reales_y_sitemap_limpio(self):
         for ruta in (*g.GUIAS_HEREDADAS, "guias.html", "calculadoras.html", "normativa-avicola/index.html",
                      "razas.html"):

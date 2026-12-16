@@ -74,7 +74,7 @@ jobs:
             node blog/pruebas/test_clientes_lectura.cjs
             node blog/pruebas/comprobar_aportes.js
             node blog/pruebas/comprobar_zona_academica.cjs
-            python3 blog/pruebas/comprobar_escalas.py
+            GR_INTEGRADA=1 python3 blog/pruebas/comprobar_escalas.py
             python3 blog/pruebas/comprobar_pilar_ponedoras.py
             node blog/pruebas/comprobar_menu_paises.js
             node blog/pruebas/comprobar_alimentacion_automatica.cjs

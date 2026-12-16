@@ -1,6 +1,6 @@
 # Zona académica avícola · comprobación del 16 de diciembre de 2026
 
-Base del borrador #661 en cf9e623e. La página conserva un H1, la atribución educativa de Juan y `noindex,follow`. La revisión es documental y de software, con ayuda de IA. Falta revisión veterinaria nominal. El enlace a la calculadora de nutrientes requiere la ruta `/datos-del-lote/#calcular` del borrador #648. Comprobar la disponibilidad de ambas rutas en la integración.
+Base del borrador #661 en cf9e623e. La página conserva un H1, la atribución educativa de Juan y `index,follow` en la rama educativa. Se añaden tarjeta de Guías y entrada en el XML sin activar contenido clínico ni publicar. La revisión es documental y de software, con ayuda de IA. Falta revisión veterinaria nominal. El enlace a la calculadora de nutrientes requiere la ruta `/datos-del-lote/#calcular` del borrador #648. Comprobar la disponibilidad de ambas rutas en la integración.
 
 ## Alcance de las referencias
 
