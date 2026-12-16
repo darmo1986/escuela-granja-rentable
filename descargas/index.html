@@ -1,13 +1,30 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hojas de registro gratis para tu granja | Granja Rentable</title><meta name="description" content="Descarga gratis las hojas de registro de Granja Rentable: puesta diaria, finanzas, salud, engorde e incubación. PDF rellenables para imprimir, con explicación de cada hoja.">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hojas de registro gratis para tu granja | Granja Rentable</title><meta name="description" content="Descarga hojas de registro para controlar el pienso y los cobros de huevos en PDF y XLSX. También hay fichas de puesta, finanzas, salud, engorde e incubación.">
 <meta property="og:title" content="Hojas de registro gratis | Granja Rentable">
-<meta property="og:description" content="Descarga gratis las hojas de registro: puesta, finanzas, salud, engorde e incubacion.">
+<meta property="og:description" content="Registra el pienso y los cobros de huevos en PDF o XLSX. Descarga también las fichas de puesta, finanzas, salud, engorde e incubación.">
 <meta property="og:image" content="https://granjarentable.com/img/logo.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Hojas de registro gratis | Granja Rentable">
-<meta name="twitter:description" content="Descarga gratis las hojas de registro: puesta, finanzas, salud, engorde e incubacion.">
-<meta name="twitter:image" content="https://granjarentable.com/img/logo.jpg"><link rel="canonical" href="https://granjarentable.com/descargas/"><meta name="robots" content="index,follow"><link rel="stylesheet" href="../css/estilo.css?v=20261214-menu"><script src="../js/boot.js?v=20261214-nav"></script><style>.tablon{max-width:68rem;margin:auto;padding:1rem}.tablon .fichas{display:flex;flex-wrap:wrap;gap:1rem}.tablon .fichas article{padding:1rem;border:1px solid #acbbad;border-radius:.65rem;flex:1 1 20rem;max-width:34rem}.tablon a{text-underline-offset:.2em}.tablon h3{margin-bottom:.3rem}</style></head>
+<meta name="twitter:description" content="Registra el pienso y los cobros de huevos en PDF o XLSX. Descarga también las fichas de puesta, finanzas, salud, engorde e incubación.">
+<meta name="twitter:image" content="https://granjarentable.com/img/logo.jpg"><link rel="canonical" href="https://granjarentable.com/descargas/"><meta name="robots" content="index,follow"><link rel="stylesheet" href="../css/estilo.css?v=20261214-menu"><script src="../js/boot.js?v=20261214-nav"></script><style>.tablon{max-width:68rem;margin:auto;padding:1rem}.tablon .fichas{display:flex;flex-wrap:wrap;gap:1rem}.tablon .fichas article{padding:1rem;border:1px solid #acbbad;border-radius:.65rem;flex:1 1 20rem;max-width:34rem}.tablon a{text-underline-offset:.2em}.tablon h3{margin-bottom:.3rem}
+.tablon .controles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.15rem;margin:1.5rem 0 2rem}
+.controles article.panel{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:clamp(1rem,2.4vw,1.5rem);border-top:4px solid var(--g);scroll-margin-top:10rem}
+.controles .kicker{margin:0 0 .4rem}
+.controles .muestra{width:100%;margin:auto 0 0;padding:.85rem 1rem;background:var(--gl);border-radius:.7rem;font-size:.98rem}
+.controles .opciones{display:flex;gap:.65rem;flex-wrap:wrap;width:100%;margin:1rem 0 .85rem}
+.controles .btn{flex:1 1 11rem;text-align:center;padding-inline:.7rem}
+.controles .lectura{font-size:.95rem;font-weight:650}
+.tablon .fichas article{min-width:0}
+@media (max-width:52rem){.tablon .controles{grid-template-columns:1fr}}
+@media (max-width:34rem){main.tablon{padding-inline:0}.controles .btn{flex-basis:100%}}
+@media (max-width:1039px){
+ html:not(.js) .top{position:static}
+ html:not(.js) .skip{position:static;display:block;padding:.8rem 1rem}
+ html:not(.js) .nav-toggle{display:none}
+ html:not(.js) .controles article.panel{scroll-margin-top:1rem}
+}
+</style></head>
 <body data-root="../">
 <a class="skip" href="#contenido">Saltar al contenido</a><header class="top">
 <div class="bar wrap">
@@ -113,8 +130,34 @@
 </nav>
 </div>
 </header>
-<main id="contenido" class="tablon"><a href="/">Granja Rentable</a><h1>Hojas de registro gratis</h1><p>Rellénalas en el móvil o imprímelas. Cada hoja sirve para una cosa distinta: elige la que necesites hoy.</p>
+<main id="contenido" class="tablon"><a href="/">Granja Rentable</a><h1>Hojas de registro gratis</h1><p>Descarga la hoja que necesites y guarda una copia para cada periodo. Los dos primeros registros se ofrecen en PDF para escribir a mano y en formato XLSX editable, con fórmulas y un ejemplo simulado en una pestaña aparte.</p>
 <div class="anuncios-arriba" data-anuncios-arriba></div>
+<div class="controles">
+<article class="panel" id="control-pienso" aria-labelledby="titulo-pienso">
+<p class="kicker">Control de almacén</p>
+<h2 id="titulo-pienso">Descuadres de pienso por partida</h2>
+<p>¿Cuánto pienso falta o sobra al pesar lo que queda? Separa cada almacén, tipo de pienso y partida. Indica qué lote de pollos, gallinas o codornices recibió cada salida.</p>
+<p>Suma las entradas al peso inicial y resta las salidas y las mermas documentadas. Compara ese saldo con el peso real. En la fila siguiente empieza con el peso que comprobaste.</p>
+<p class="muestra"><strong>Ejemplo simulado.</strong> Tenías 120 kg, entraron 50, salieron 38 y anotaste 2 de merma. Esperabas 130 kg y pesaste 128. Hay <strong>2 kg menos</strong>. Revisa los apuntes y evita descontarlos de nuevo.</p>
+<div class="opciones">
+<a class="btn" href="control-pienso.xlsx" download aria-label="XLSX · 31 filas para el inventario de pienso por partida">XLSX · 31 filas</a>
+<a class="btn sec" href="control-pienso.pdf" download aria-label="PDF · 1 página de inventario de pienso, A4 horizontal">PDF · 1 página</a>
+</div>
+<a class="lectura" href="../blog/almacenar-pienso-gallinas.html">Cómo organizar y revisar los sacos de pienso</a>
+</article>
+<article class="panel" id="pedidos-huevos" aria-labelledby="titulo-pedidos">
+<p class="kicker">Venta de huevo de mesa</p>
+<h2 id="titulo-pedidos">Cobros y reembolsos por pedido</h2>
+<p>¿Te pagan un pedido en varios plazos? Usa una copia por especie, lote, periodo y moneda. Separa los huevos de gallina y los de codorniz japonesa.</p>
+<p>En <strong>Pedidos</strong> anota lo entregado, las devoluciones y el descuento acordado. En la pestaña <strong>Cobros</strong> registra hasta 60 pagos o reembolsos, cada uno con fecha, código de pedido y referencia propia.</p>
+<p class="muestra"><strong>Ejemplo simulado.</strong> Entregaste 120 huevos y te devolvieron 6. De 48 unidades monetarias descuentas 2 y recibes dos pagos de 20 y 10. <strong>Faltan 16 por cobrar.</strong></p>
+<div class="opciones">
+<a class="btn" href="pedidos-huevos.xlsx" download aria-label="XLSX · 30 pedidos de huevos y 60 movimientos">XLSX · 30 pedidos</a>
+<a class="btn sec" href="pedidos-huevos.pdf" download aria-label="PDF · 2 páginas de pedidos y cobros de huevos, A4 horizontal">PDF · 2 páginas</a>
+</div>
+<a class="lectura" href="../blog/pedidos-semanales-huevos-lista-espera.html">Cómo organizar los pedidos de la semana</a>
+</article>
+</div>
 <div class="fichas">
 <article><h2>Hoja de puesta diaria</h2><p><strong>Para qué sirve:</strong> saber cada día cuántos huevos ponen tus gallinas, cuántas aves tienes y cuánto pienso comen. Con 31 filas, una por día del mes.</p><p><strong>Cómo se usa:</strong> anota cada noche la fecha, las aves vivas, los huevos recogidos, las bajas y los kilos de pienso. Para calcular el porcentaje de puesta del periodo, suma los huevos recogidos y, por separado, los recuentos diarios de gallinas vivas. Divide el total de huevos entre esa suma de gallinas y multiplica por 100. Por ejemplo: si recogiste 232 huevos en siete días, con 50 gallinas durante 3 días y 35 durante 4 días, el cálculo es 232 ÷ (50 × 3 + 35 × 4) × 100 = <strong>80 % de puesta</strong>.</p><p><a class="btn gold" href="hoja-puesta-diaria.pdf" download aria-label="Descargar PDF: Hoja de puesta diaria">Descargar PDF</a></p></article>
 <article><h2>Finanzas mensuales</h2><p><strong>Para qué sirve:</strong> saber si la granja deja dinero. Apuntas lo que entra por huevos y aves y lo que sale en pienso, luz y otros gastos.</p><p><strong>Cómo se usa:</strong> una línea por movimiento con fecha y concepto. Al cerrar el mes restas gastos de ingresos: si el saldo es positivo, vas bien.</p><p><a class="btn gold" href="finanzas-mensuales.pdf" download aria-label="Descargar PDF: Finanzas mensuales">Descargar PDF</a></p></article>
@@ -130,7 +173,7 @@
 <div class="wrap foot-grid">
 <div>
 <p class="foot-brand">Granja Rentable</p>
-<p>Juan Pablo González</p>
+<p>Juan Pablo González, creador educativo de avicultura</p>
 <p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
 </div>
 <div>
