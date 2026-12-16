@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "codorniz-japonesa-golpes-recinto",
+    "titulo": "Golpes en el recinto de la codorniz japonesa",
+    "grupo": "Codorniz japonesa · cualquier fase",
+    "descripcion": "Golpes tras sobresaltos y revisión del alojamiento de la codorniz japonesa, con señales observables y aviso veterinario.",
+    "observar": "Desde fuera del recinto, apunta si hubo un sobresalto seguido de un salto o choque y después apareció una lesión visible en la cabeza o dificultad para moverse. Un salto observado y una lesión observada son dos datos distintos: no atribuyas a un golpe lo que no viste.",
+    "prevenir": "Revisa por dónde salta el grupo y localiza elementos rígidos o salientes en esa trayectoria. Valora con un técnico la configuración completa del recinto: altura libre, seguridad e inspección. No apliques una medida de un diseño distinto sin revisar el conjunto.",
+    "consulta": "Anota de dónde salió el sobresalto y en qué recinto ocurrió. Si un ave sangra, no se sostiene o respira con dificultad, solicita atención veterinaria urgente; no la obligues a caminar.",
+    "fuente": "EFSA, opinión sobre bienestar de patos, gansos y codornices, secciones de lesiones y movimiento, para Coturnix japonica",
+    "url": "https://doi.org/10.2903/j.efsa.2023.7992"
+  },
+  {
+    "slug": "codorniz-japonesa-picaje-reproductoras",
+    "titulo": "Picaje en codornices japonesas reproductoras",
+    "grupo": "Codorniz japonesa · reproducción",
+    "descripcion": "Cómo registrar persecuciones, picaje y heridas en un grupo reproductor de codorniz japonesa sin confundir observación y diagnóstico.",
+    "observar": "Observa si una misma ave persigue a otra, si la víctima evita una zona o si cuesta acceder a un comedero. Anota si viste el contacto o solo encontraste pérdida de plumas o heridas en cabeza o dorso.",
+    "prevenir": "En la revisión habitual, apunta cambios de composición del grupo y recursos que puedan monopolizarse. Evalúa con el veterinario el alojamiento y la compatibilidad del grupo. No copies proporciones, densidades o intervenciones de gallinas.",
+    "consulta": "Si se repiten las persecuciones o hay lesiones, consulta al veterinario y describe qué aves, dónde y desde cuándo. Las heridas extensas, el sangrado, el colapso o la falta de acceso efectivo al agua requieren atención urgente.",
+    "fuente": "EFSA, opinión sobre bienestar de codorniz japonesa, secciones de estrés de grupo y lesiones en reproductoras",
+    "url": "https://doi.org/10.2903/j.efsa.2023.7992"
+  },
+  {
+    "slug": "pollo-engorde-arranque-agua",
+    "titulo": "Acceso al agua al arrancar pollos de engorde",
+    "grupo": "Pollo de engorde · llegada y arranque",
+    "descripcion": "Qué observar al recibir pollitos de engorde: distribución del grupo y acceso real al agua y al alimento.",
+    "observar": "Mira si los pollitos se reparten por el área, si un sector evita los bebederos y si hay espacio para acercarse. Una lectura general del contador no confirma que todos los sectores tengan acceso.",
+    "prevenir": "Antes de que llegue el lote, comprueba los bebederos de cada tramo según el fabricante, evita obstáculos y revisa que los pollitos puedan llegar al agua y al alimento. Durante el arranque vuelve a mirar la distribución del grupo.",
+    "consulta": "Si falla una línea, avisa de inmediato al responsable para restablecer el acceso seguro al agua. Comunica al veterinario si hay pollitos débiles, que no acceden al agua aun funcionando el equipo o si el problema se extiende. No fuerces la ingesta.",
+    "fuente": "Aviagen, Ross Broiler Management Handbook, revisión comercial de preparación de nave y recepción de pollitos",
+    "url": "https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf#page=24"
+  },
+  {
+    "slug": "pollo-engorde-crecimiento-cojera",
+    "titulo": "Cojera durante el crecimiento del pollo",
+    "grupo": "Pollo de engorde · crecimiento",
+    "descripcion": "Cómo observar la movilidad en el lote de pollos y preparar una consulta ante cojera o dificultad para llegar al agua.",
+    "observar": "Durante el movimiento espontáneo, observa si un pollo apoya peor una pata, se sienta repetidamente o queda atrás. Registra el sector, cuántas aves ves afectadas y si se concentran alrededor de cama húmeda. No las hagas caminar para comprobarlo.",
+    "prevenir": "En la rutina de alojamiento, identifica escapes de agua, cama húmeda o compactada y obstáculos entre descanso, comida y agua. Corrige el problema del alojamiento con el personal responsable; eso no sustituye la valoración de las aves.",
+    "consulta": "Si el cambio persiste, si hay dolor aparente o afecta a varias aves, consulta al veterinario. Si un pollo ya no se sostiene o no puede llegar al agua, busca atención urgente.",
+    "fuente": "EFSA, opinión sobre bienestar de pollos de engorde, trastornos locomotores y condiciones de cama",
+    "url": "https://doi.org/10.2903/j.efsa.2023.7788"
+  },
+  {
+    "slug": "pollo-engorde-final-calor",
+    "titulo": "Señales de calor al final del engorde",
+    "grupo": "Pollo de engorde · acabado",
+    "descripcion": "Qué observar durante calor en pollos de engorde y cómo verificar equipos sin confundir jadeo con un diagnóstico.",
+    "observar": "Anota si varias aves jadean con el pico abierto, separan las alas o se concentran en una zona. Apunta la hora y si se registró un fallo de ventilación o de agua. El jadeo por sí solo no confirma la causa.",
+    "prevenir": "Antes de episodios de calor, comprueba el funcionamiento de ventiladores, alarmas y suministro de agua con el responsable de la instalación. Comprueba varios puntos a la altura de las aves en vez de interpretar una sola lectura de la nave.",
+    "consulta": "Ante un fallo, activa el plan de contingencia previamente acordado para esa instalación y avisa al responsable. Si las aves tienen dificultad respiratoria intensa, no se sostienen o hay muertes repentinas, llama de inmediato al veterinario y sigue la vía oficial de aviso cuando corresponda.",
+    "fuente": "EFSA, opinión sobre bienestar de pollos de engorde, apartado de estrés térmico y medidas de observación",
+    "url": "https://doi.org/10.2903/j.efsa.2023.7788"
+  },
+  {
+    "slug": "gallina-ponedora-picaje",
+    "titulo": "Picaje y daño de plumaje en ponedoras",
+    "grupo": "Gallina ponedora · puesta",
+    "descripcion": "Cómo distinguir daño de plumaje, heridas visibles y picaje observado en un lote de gallinas ponedoras.",
+    "observar": "Apunta en qué zona del cuerpo ves el daño, en qué parte de la nave ocurre y si viste otra gallina picar o solo encontraste plumas rotas. No concluyas que hubo picaje solo por un cambio de plumaje.",
+    "prevenir": "Mantén y comprueba el acceso de todo el grupo a los recursos y revisa, con asesoramiento, las oportunidades de explorar y escarbar. Registra cambios de manejo recientes para comentarlos con el veterinario; no pruebes intervenciones invasivas.",
+    "consulta": "Consulta al veterinario si aumenta el daño, hay heridas o un grupo pierde el acceso a recursos. Sangrado activo, lesiones extensas o aves que no se sostienen requieren atención urgente.",
+    "fuente": "EFSA, opinión sobre bienestar de ponedoras, picaje lesivo, daños de plumaje y heridas",
+    "url": "https://doi.org/10.2903/j.efsa.2023.7789"
+  },
+  {
+    "slug": "codorniz-japonesa-lesiones-plantares",
+    "titulo": "Lesiones plantares en codorniz japonesa",
+    "grupo": "Codorniz japonesa · puesta",
+    "descripcion": "Dermatitis plantar en codornices japonesas de puesta: qué cambios anotar, revisión del suelo y cuándo consultar al veterinario.",
+    "observar": "En ponedoras de codorniz japonesa se han descrito cambios de la piel plantar como engrosamiento o lesiones. Sin sujetar al ave, anota si apoya menos un pie, reduce sus desplazamientos o ya no llega a recursos, y cualquier cambio que sea visible de forma espontánea. La cojera no basta para afirmar que haya dermatitis plantar ni para distinguir sus posibles causas.",
+    "prevenir": "Durante el manejo habitual comprueba el estado del suelo, las zonas mojadas, los escapes de agua y las superficies deterioradas. Un estudio en codornices japonesas de puesta observó peores resultados en la rejilla plástica de uno de los alojamientos comparados. No demuestra que todos los suelos de rejilla sean iguales ni que un material único prevenga todas las lesiones.",
+    "consulta": "Si la dificultad para caminar persiste o ves heridas, consúltalo con el veterinario. Si ya no se sostiene, no puede llegar al agua o tiene una herida grave, busca atención urgente. Registra el recinto, desde cuándo y cuántas aves presentan cambios. Esta ficha no aborda la posible pododermatitis bacteriana en gallinas o pollos.",
+    "fuente": "Estudio original en codornices japonesas de puesta, European Poultry Science (2025): suelo y estado de los dedos y almohadillas",
+    "url": "https://doi.org/10.1016/j.eups.2025.100004",
+    "fuenteComplementaria": "EFSA, opinión sobre bienestar de codorniz japonesa: lesiones de piel y calidad del suelo",
+    "urlComplementaria": "https://doi.org/10.2903/j.efsa.2023.7992"
+  },
+  {
+    "slug": "pollo-engorde-sindrome-ascitico",
+    "titulo": "Síndrome ascítico en pollos de engorde",
+    "grupo": "Pollo de engorde · seguimiento del lote",
+    "descripcion": "Síndrome ascítico en pollo de engorde: signos inespecíficos, vigilancia ambiental y cuándo consultar al veterinario.",
+    "observar": "La ascitis es acumulación de líquido en el abdomen. En pollos de engorde puede acompañar un problema circulatorio. Desde fuera del corral, anota si ves abdomen abultado, respiración rápida en reposo o menor actividad. Ninguno de estos signos confirma el síndrome, y no todos los pollos afectados muestran el abdomen abultado.",
+    "prevenir": "Registra cambios bruscos de temperatura y revisa con el responsable el funcionamiento habitual de calefacción, ventilación y alarmas. Un ensayo en una línea de engorde encontró mayor incidencia bajo frío en las condiciones estudiadas. No permite fijar temperaturas universales ni afirmar que la ventilación por sí sola prevenga el síndrome.",
+    "consulta": "Pide valoración veterinaria si ves respiración rápida persistente o aumento del volumen abdominal. Busca atención inmediata ante dificultad respiratoria intensa, colapso o un grupo afectado de forma repentina. Si hay mortalidad súbita, no la atribuyas a ascitis ni demores la vía oficial de aviso.",
+    "fuente": "Manual veterinario de Merck, Billy M. Hargis: hallazgos observables en pollos de engorde con síndrome ascítico",
+    "url": "https://www.merckvetmanual.com/poultry/miscellaneous-conditions-of-poultry/ascites-syndrome-in-poultry",
+    "fuenteComplementaria": "Bendheim y colaboradores, Avian Pathology (1992): ensayo en pollos de engorde",
+    "urlComplementaria": "https://pubmed.ncbi.nlm.nih.gov/18670953/"
+  }
+]

@@ -14,36 +14,190 @@
 <meta property="og:image" content="https://granjarentable.com/img/og-default.jpg">
 <meta property="og:locale" content="es_419">
 <link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/estilo.css?v=20261214-menu">
 <style>
-:root{color-scheme:light;--g:#164b32;--ink:#172a20;--mut:#41574b;--line:#c6d6cc;--pale:#edf5ee}
-*{box-sizing:border-box}body{margin:0;background:#f8faf7;color:var(--ink);font:1rem/1.6 system-ui,sans-serif}
-header,main,footer{max-width:58rem;margin:auto;padding:1rem}main{padding-bottom:2rem}
-h1{font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.1}h2{margin-top:0}
-article,.panel{margin:1rem 0;border:1px solid var(--line);border-radius:.7rem;padding:1rem 1.2rem;background:#fff}
-a{color:var(--g);text-underline-offset:.18em;overflow-wrap:anywhere}
-.note{border-left:4px solid #39784f;background:var(--pale);padding:.7rem .9rem}
-.mut{color:var(--mut)}table{width:100%;border-collapse:collapse;margin:.6rem 0}
-th,td{border:1px solid var(--line);padding:.55rem;text-align:left;vertical-align:top}
-th{background:var(--pale)}@media(max-width:640px){table,thead,tbody,tr,th,td{display:block}thead{display:none}td{border-top:0}tr{margin-bottom:.8rem;border:1px solid var(--line)}}
-:focus-visible{outline:3px solid #995900;outline-offset:3px}
-nav a{margin-right:1rem}
+/* Misma tipografía y paleta que la portada. */
+:root{color-scheme:light}
+body{overflow-wrap:anywhere}
+a{text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:where(article,section,nav,main)[id]{scroll-margin-top:1rem}
+.marco{width:min(1120px,calc(100% - 32px));margin-left:auto;margin-right:auto}
+.cabecera-norma{background:linear-gradient(112deg,var(--gd),#103e27 68%,var(--g));color:white;border-bottom:3px solid var(--gold);position:relative;isolation:isolate}
+.surcos{position:absolute;right:0;bottom:0;width:min(36rem,60%);opacity:.22;z-index:-1;pointer-events:none}
+.cabecera-norma .marco{display:grid;grid-template-columns:auto 1fr;gap:.9rem 1.65rem;align-items:center;padding:clamp(1.25rem,3vw,2.4rem) 0}
+.sello{display:block;grid-row:1/3;border-radius:20%;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--gold);margin:5px}
+.sello img{display:block;width:clamp(5rem,10vw,8rem);height:auto;border-radius:inherit;background:#fff}
+.cabecera-norma a{color:white;font-weight:650;text-decoration:none}
+.cabecera-norma a:focus-visible{outline-color:white;box-shadow:none}
+.cabecera-norma nav{display:flex;flex-wrap:wrap;gap:.35rem .65rem;font-size:.95rem;align-items:center}
+.cabecera-norma nav a{margin-right:.7rem;min-height:44px;display:inline-flex;align-items:center}
+.cabecera-norma nav a:hover{text-decoration:underline}
+.cabecera-norma nav a:last-child{margin-left:auto;background:#f8e9b5;color:var(--gd);padding:.5rem .85rem;border-radius:.65rem}
+.cabecera-norma p{color:#f4d988;font-size:.83rem;font-weight:750;letter-spacing:.065em;text-transform:uppercase;margin:0 0 .45rem}
+.cabecera-norma h1{color:white;font:700 clamp(1.95rem,3.8vw,3rem)/1.12 var(--font-serif);margin:0;max-width:36ch;letter-spacing:-.02em}
+#contenido{display:grid;grid-template-columns:minmax(0,1fr);gap:1.35rem;align-items:start}
+#paises,.bloque,.panel,article{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);margin:0;padding:clamp(1rem,3vw,1.9rem)}
+#paises{padding:1.15rem;scroll-margin-top:1rem}
+#paises h2{display:flex;align-items:center;gap:.55rem;font-size:1.32rem;margin:0 0 1rem}
+#paises h2 svg{margin-right:.3rem;color:var(--g);flex:none}
+#paises form{margin:0 0 .8rem}
+#paises label{font-size:.875rem;font-weight:650}
+.busqueda{position:relative;margin:.25rem 0 0}
+.busqueda svg{position:absolute;top:50%;left:.8rem;transform:translateY(-50%);pointer-events:none;color:var(--g)}
+#buscar-pais{display:block;box-sizing:border-box;width:100%;min-height:48px;background:white;color:var(--ink);font:inherit;font-size:1rem;border:1px solid #799280;border-radius:.7rem;padding:.65rem .6rem .65rem 2.45rem}
+#buscar-pais::placeholder{color:#516459;opacity:1}
+#resultado{margin:.45rem 0 0;color:var(--muted);font-size:.88rem}
+#resultado:empty{margin:0}
+#lista-paises{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.6rem),1fr));gap:.38rem;margin:0;padding:0;list-style:none}
+#lista-paises a{display:flex;align-items:center;justify-content:space-between;gap:.22rem;min-height:44px;height:100%;border-radius:.55rem;text-decoration:none;background:var(--gl);color:var(--gd);padding:.54rem .68rem;font-size:.94rem;line-height:1.35;font-weight:650}
+#lista-paises a::after{content:"";flex:none;width:.4rem;height:.4rem;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:.2rem}
+#lista-paises a:hover{background:#d4ead8;text-decoration:underline}
+#lista-paises a[aria-current]{background:var(--g);color:white}
+.otras-rutas{border-top:1px solid var(--line);margin-top:.9rem;padding-top:.45rem;font-size:.9rem;display:flex;flex-wrap:wrap;gap:0 .25rem}
+.otras-rutas a{margin-right:.9rem}.otras-rutas a,.volver{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+.fichas{display:grid;grid-template-columns:minmax(0,1fr);gap:1.35rem}
+.fichas h2{font-family:var(--font-serif);font-size:clamp(1.55rem,3.5vw,2rem);line-height:1.2;letter-spacing:-.015em;border-left:5px solid var(--gold);padding-left:.7rem;margin:0 0 1rem}
+.fichas p{line-height:1.7;margin-bottom:1.05rem}
+.fichas p:last-child{margin-bottom:0}
+.fichas .note,.mut{font-size:.96rem;color:var(--muted);padding:1rem 1.15rem;border-radius:.8rem}
+.fichas .note{background:var(--gl);color:var(--gd)}
+.fichas .mut{background:var(--cream)}
+.fichas strong{color:var(--gd);font-weight:700}
+.fichas :target{border-color:var(--g);box-shadow:0 0 0 2px var(--g),var(--shadow)}
+article ul,#especies ul{padding-inline-start:1.4rem;margin:1.2rem 0}
+article ul{font-size:.97rem;border-top:1px solid var(--line);padding-top:.8rem}
+.fichas li+li{margin-top:.65rem}
+.fichas li::marker{color:var(--gm)}
+article a[href^="https"]{font-weight:600}
+.volver{font-size:.91rem;gap:.45rem;text-decoration:none}
+.volver:hover{text-decoration:underline}
+.volver span{margin-right:.35rem;background:var(--gl);border-radius:50%;width:1.8rem;line-height:1.8rem;text-align:center}
+.pie-norma{border-top:1px solid var(--line);padding:1.1rem 0}
+.pie-norma .mut{margin:0;padding:0}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.5;margin:1.2rem 0}
+th,td{text-align:left;padding:.8rem;vertical-align:top;border:1px solid #c6d6cc}
+th{background:var(--g);color:white}
+td:first-child{font-weight:650;color:var(--gd)}
+tbody tr:nth-child(even){background:var(--gl)}
+@media screen and (min-width:60rem){
+  #contenido{grid-template-columns:17rem minmax(0,1fr)}
+  #lista-paises{grid-template-columns:1fr}
+  .fichas article>p:not(.mut),#especies>p{padding-inline-start:.85rem}
+}
+@media screen and (min-width:60rem) and (min-height:55rem){
+  #paises{position:sticky;top:1rem}
+}
+@media screen and (max-width:46rem){
+  .cabecera-norma .marco{gap:1rem}
+  .cabecera-norma .sello{grid-row:1}
+  .cabecera-norma .sello img{width:4rem}
+  .cabecera-norma nav{justify-content:flex-end;column-gap:.45rem}
+  .cabecera-norma nav a:last-child{margin-left:0}
+  .cabecera-norma .titular{grid-column:1/-1}
+  .cabecera-norma p{font-size:.73rem}
+  .surcos{width:90%}
+  #contenido{padding-top:1rem}
+  #paises{padding:1rem}
+  .fichas .note,.fichas .mut{padding:.8rem}
+  table,tbody,tr,th,td{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tr{border:1px solid #c6d6cc;border-radius:.65rem;margin-bottom:.75rem}
+  td{border:0;padding:.6rem .8rem}
+  td+td{border-top:1px solid #c6d6cc}
+  td::before{display:block;content:attr(data-campo);font-size:.84rem;font-weight:700;color:var(--g);margin-bottom:.18rem}
+}
+@media screen and (max-width:27rem){
+  .cabecera-norma nav{font-size:.9rem}
+  .cabecera-norma nav a:last-child{display:none}
+  #lista-paises{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #lista-paises a{padding:.55rem;font-size:.86rem}
+}
+@media print{
+  #contenido,.fichas{display:block}
+  .cabecera-norma,.fichas article,.panel,.bloque,.fichas :target{background:white;border:0;box-shadow:none;padding:.25rem 0}
+  .cabecera-norma h1,.cabecera-norma p,th{color:black;background:white}
+  .cabecera-norma .marco{padding:0 0 1rem}
+  .cabecera-norma .sello{grid-row:1;box-shadow:none}
+  .cabecera-norma .sello img{width:4.5rem}
+  .surcos,.cabecera-norma nav,#paises,.volver{display:none}
+  .fichas h2{break-after:avoid}
+  tr,li{break-inside:avoid}
+}
 </style>
 </head>
 <body>
-<header><nav aria-label="Principal"><a href="/">Granja Rentable</a><a href="/guias.html">Guías</a><a href="/blog/">Artículos</a></nav></header>
+<a href="#paises" class="skip">Saltar al menú de países</a>
+<header class="cabecera-norma">
+  <svg class="surcos" aria-hidden="true" focusable="false" viewBox="0 0 520 126" fill="none" stroke="#f4d988" stroke-width="1.5">
+    <path d="M0 126Q145 21 395 126M50 126Q177 43 370 126M102 126Q202 63 343 126M158 126Q227 85 310 126"/>
+    <path d="M317 98Q403 42 520 51M340 106Q420 58 520 67M362 114Q436 75 520 84M384 123Q455 91 520 101M416 126Q467 108 520 117"/>
+    <path d="M356 76a43 43 0 0 1 77-20"/>
+  </svg>
+  <div class="marco">
+    <a class="sello" href="/" aria-label="Granja Rentable, inicio"><img src="/img/logo-claro.svg" alt="Granja Rentable" width="128" height="128"></a>
+    <nav aria-label="Principal">
+      <a href="/guias.html">Guías</a>
+      <a href="/blog/">Artículos</a>
+      <a href="#paises">Elegir país ↓</a>
+    </nav>
+    <div class="titular">
+      <p>Guía de trámites · Huevo de gallina para consumo</p>
+      <h1>Normativa avícola por país y escala</h1>
+    </div>
+  </div>
+</header>
 <main id="contenido">
-<p class="mut">Guía de trámites · Huevo de gallina para consumo</p>
-<h1>Qué necesitas según tu país y tu escala</h1>
+  <nav id="paises" aria-labelledby="elegir" tabindex="-1">
+    <h2 id="elegir">
+      <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 22S4 14 4 9a8 8 0 0 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.8"/>
+      </svg>
+      Elige tu país
+    </h2>
+    <form id="buscador" role="search" aria-label="Países con ficha" hidden>
+      <label for="buscar-pais">Buscar en el índice</label>
+      <div class="busqueda">
+        <svg aria-hidden="true" focusable="false" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/>
+        </svg>
+        <input id="buscar-pais" type="search" maxlength="60" placeholder="Ej. México" aria-controls="lista-paises" autocomplete="off" enterkeyhint="go">
+      </div>
+      <p id="resultado" role="status" aria-live="polite"></p>
+    </form>
+    <ul id="lista-paises">
+      <li><a href="#argentina">Argentina</a></li>
+      <li><a href="#chile">Chile</a></li>
+      <li><a href="#colombia">Colombia</a></li>
+      <li><a href="#ecuador">Ecuador</a></li>
+      <li><a href="#el-salvador">El Salvador</a></li>
+      <li><a href="#espana">España</a></li>
+      <li><a href="#estados-unidos" data-alias="EEUU USA">Estados Unidos</a></li>
+      <li><a href="#mexico">México</a></li>
+      <li><a href="#peru">Perú</a></li>
+      <li><a href="#uruguay">Uruguay</a></li>
+    </ul>
+    <div class="otras-rutas">
+      <a href="#alcance">Alcance de la guía</a>
+      <a href="#especies">Comparar especies</a>
+      <a href="#pendientes">Países pendientes</a>
+    </div>
+  </nav>
+
+<div class="fichas">
+<section class="bloque" id="alcance" tabindex="-1">
+<h2>Antes de vender</h2>
 <p class="note"><strong>Alcance real de esta primera versión:</strong> 10 países con fuente oficial directa comprobada el <time datetime="2026-12-15">15 de diciembre de 2026</time> — España, Colombia, Ecuador, Perú, Argentina, Uruguay, Chile, El Salvador, México y Estados Unidos. No es todavía una guía de todos los países. Los demás quedan listados al final como pendientes, sin requisitos inventados.</p>
 <p>Cubre <strong>huevo de gallina para consumo</strong>. No traslades estas reglas a carne, aves vivas, huevos fértiles o para incubar, codornices ni certificación ecológica. El registro de la granja y las condiciones del canal de venta son comprobaciones distintas: uno no sustituye al otro. Tampoco hay un límite internacional de aves, y esta página no usa la etiqueta «industrial» cuando la norma de un país clasifica de otra manera.</p>
 <p>Granja Rentable es un proyecto de <strong>contenido educativo de avicultura</strong> de Juan, creador educativo; no es una asesoría jurídica, un servicio veterinario ni una ventanilla de trámites. Esta orientación <strong>no sustituye la asesoría local</strong> ni la confirmación escrita de la autoridad de tu región, provincia, estado o municipio, que puede añadir uso del suelo, distancias, licencias de actividad y reglas de mercado.</p>
+</section>
 
-<article id="espana"><h2>España</h2>
+<article id="espana" tabindex="-1"><h2>España</h2>
 <p><strong>Organismos:</strong> comunidad autónoma para el registro ganadero; normas estatales y de la UE para higiene y comercialización. <strong>Revisión:</strong> 15-12-2026.</p>
-<table><thead><tr><th>Categoría oficial</th><th>Umbral</th><th>Qué significa</th></tr></thead><tbody>
-<tr><td>Autoconsumo (RD 637/2021, art. 2.h)</td><td>Máximo 0,15 UGM de capacidad. En el anexo I una gallina ponedora equivale a 0,005 UGM, así que, si solo hay ponedoras, son 30 de capacidad máxima.</td><td>En ningún caso comercializa animales, carne, huevos ni otras producciones. Sus titulares deben hacer una comunicación previa para incluirse en el Registro general de explotaciones ganaderas.</td></tr>
-<tr><td>Explotación reducida (art. 2.i)</td><td>Máximo 0,75 UGM de capacidad: 150 ponedoras si solo hay ponedoras.</td><td>La definición incluye a las que comercializan la producción, y también a las de más de 0,15 y hasta 0,75 UGM que no comercializan. Vender ya no es autoconsumo.</td></tr>
-<tr><td>Resto de explotaciones avícolas</td><td>Por encima de la reducida, o según el tipo de explotación.</td><td>Salvo el autoconsumo, para inscribirse deben haber sido autorizadas previamente por la autoridad competente acreditando los requisitos del real decreto.</td></tr>
+<table><thead><tr><th scope="col">Categoría oficial</th><th scope="col">Umbral</th><th scope="col">Qué significa</th></tr></thead><tbody>
+<tr><td data-campo="Categoría oficial">Autoconsumo (RD 637/2021, art. 2.h)</td><td data-campo="Umbral">Máximo 0,15 UGM de capacidad. En el anexo I una gallina ponedora equivale a 0,005 UGM, así que, si solo hay ponedoras, son 30 de capacidad máxima.</td><td data-campo="Qué significa">En ningún caso comercializa animales, carne, huevos ni otras producciones. Sus titulares deben hacer una comunicación previa para incluirse en el Registro general de explotaciones ganaderas.</td></tr>
+<tr><td data-campo="Categoría oficial">Explotación reducida (art. 2.i)</td><td data-campo="Umbral">Máximo 0,75 UGM de capacidad: 150 ponedoras si solo hay ponedoras.</td><td data-campo="Qué significa">La definición incluye a las que comercializan la producción, y también a las de más de 0,15 y hasta 0,75 UGM que no comercializan. Vender ya no es autoconsumo.</td></tr>
+<tr><td data-campo="Categoría oficial">Resto de explotaciones avícolas</td><td data-campo="Umbral">Por encima de la reducida, o según el tipo de explotación.</td><td data-campo="Qué significa">Salvo el autoconsumo, para inscribirse deben haber sido autorizadas previamente por la autoridad competente acreditando los requisitos del real decreto.</td></tr>
 </tbody></table>
 <p>El suministro directo de huevos al consumidor final, o a comercio al por menor que suministra directamente al consumidor final, está sujeto al Reglamento (CE) 852/2004, a la parte aplicable del 853/2004 y al RD 1086/2020 (art. 20.3). Las normas de comercialización de la UE se refieren a huevos de gallina <em>Gallus gallus</em>, excepto los huevos para incubar. Antes de vender confirma con tu comunidad la categoría, el canal, el marcado o la excepción concreta que te aplique; esta ficha no da por hecha ninguna exención de marcado.</p>
 <ul>
@@ -54,61 +208,81 @@ nav a{margin-right:1rem}
 <li><a href="https://sede.gobiernodecanarias.org/sede/tramites/1111">Canarias: inscripción en el Registro de Explotaciones Ganaderas</a> (solo Canarias)</li>
 <li><a href="https://sede.comunidad.madrid/inscripciones-registro/registro-explotaciones-ganaderas">Comunidad de Madrid: Registro de Explotaciones Ganaderas</a> (solo Madrid)</li>
 </ul>
-<p class="mut">Pendiente de verificar en esta ficha: umbrales ambientales de grandes explotaciones, fiscalidad y el trámite de cada comunidad autónoma.</p></article>
+<p class="mut">Pendiente de verificar en esta ficha: umbrales ambientales de grandes explotaciones, fiscalidad y el trámite de cada comunidad autónoma.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="colombia"><h2>Colombia</h2>
+<article id="colombia" tabindex="-1"><h2>Colombia</h2>
 <p><strong>Organismo:</strong> ICA. <strong>Revisión:</strong> 15-12-2026. La Resolución ICA 3651 de 2014 se aplica a quienes se dedican a la producción y/o comercialización de aves de postura y/o levante, y define la Granja Avícola Biosegura (GAB) como el establecimiento cuya capacidad instalada permite alojar <strong>200 aves o más</strong> de la misma especie y tipo de explotación. El certificado se solicita ante la Gerencia Seccional del ICA de la jurisdicción, con datos como el número de Registro Sanitario de Predio Avícola, capacidad instalada y ocupada, y, para granjas nuevas, certificado de uso del suelo.</p>
 <p><strong>Por debajo de 200 aves esta revisión no verificó una exención</strong>: no des por libre la venta pequeña sin confirmación del ICA y de la autoridad sanitaria local.</p>
-<ul><li><a href="https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_ica_3651_2014.htm">Norma oficial: Resolución ICA 3651 de 2014, granjas de postura y/o levante</a></li></ul></article>
+<ul><li><a href="https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_ica_3651_2014.htm">Norma oficial: Resolución ICA 3651 de 2014, granjas de postura y/o levante</a></li></ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="ecuador"><h2>Ecuador</h2>
+<article id="ecuador" tabindex="-1"><h2>Ecuador</h2>
 <p><strong>Organismo:</strong> Agencia de Regulación y Control Fito y Zoosanitario (Agrocalidad). <strong>Revisión:</strong> 15-12-2026. La Resolución 0286, de 12 de noviembre de 2024, aprueba el instructivo de registro y certificación zoosanitaria de predios avícolas y categoriza por capacidad instalada:</p>
-<table><thead><tr><th>Categoría oficial</th><th>Aves</th><th>Registro / CZPM-F</th></tr></thead><tbody>
-<tr><td>Predio avícola de autoconsumo</td><td>1 a 100</td><td>Sí / No</td></tr>
-<tr><td>Traspatio comercial</td><td>101 a 1.000</td><td>Sí / Sí</td></tr>
-<tr><td>Comercial pequeña</td><td>1.001 a 10.000</td><td>Sí / Sí</td></tr>
-<tr><td>Comercial mediana</td><td>10.001 a 22.500</td><td>Sí / Sí</td></tr>
-<tr><td>Comercial grande</td><td>22.501 a 150.000</td><td>Sí / Sí</td></tr>
-<tr><td>Industrial</td><td>Más de 150.000</td><td>Sí / Sí</td></tr>
+<table><thead><tr><th scope="col">Categoría oficial</th><th scope="col">Aves</th><th scope="col">Registro / CZPM-F</th></tr></thead><tbody>
+<tr><td data-campo="Categoría oficial">Predio avícola de autoconsumo</td><td data-campo="Aves">1 a 100</td><td data-campo="Registro / CZPM-F">Sí / No</td></tr>
+<tr><td data-campo="Categoría oficial">Traspatio comercial</td><td data-campo="Aves">101 a 1.000</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
+<tr><td data-campo="Categoría oficial">Comercial pequeña</td><td data-campo="Aves">1.001 a 10.000</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
+<tr><td data-campo="Categoría oficial">Comercial mediana</td><td data-campo="Aves">10.001 a 22.500</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
+<tr><td data-campo="Categoría oficial">Comercial grande</td><td data-campo="Aves">22.501 a 150.000</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
+<tr><td data-campo="Categoría oficial">Industrial</td><td data-campo="Aves">Más de 150.000</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
 </tbody></table>
 <p>El registro del productor es gratuito y en línea en el sistema de la Agencia; autoconsumo y traspatio comercial solo pueden declarar un predio. El CZPM-F no exime de los permisos de otros entes. Ojo: la tabla es de predios avícolas en general, no solo ponedoras, y las distancias de instalación del instructivo hay que confirmarlas para tu caso antes de construir.</p>
-<ul><li><a href="https://www.agrocalidad.gob.ec/wp-content/uploads/2024/11/Resolucion-0286_Instructivo-para-el-Registro-y-Certificacion-Zoosanitaria-de-Predios-Avicolas.pdf">Agrocalidad: Resolución 0286 e instructivo de predios avícolas (PDF)</a></li></ul></article>
+<ul><li><a href="https://www.agrocalidad.gob.ec/wp-content/uploads/2024/11/Resolucion-0286_Instructivo-para-el-Registro-y-Certificacion-Zoosanitaria-de-Predios-Avicolas.pdf">Agrocalidad: Resolución 0286 e instructivo de predios avícolas (PDF)</a></li></ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="peru"><h2>Perú</h2>
+<article id="peru" tabindex="-1"><h2>Perú</h2>
 <p><strong>Organismo:</strong> SENASA, Direcciones Ejecutivas. <strong>Revisión:</strong> 15-12-2026. El procedimiento PRO-SCEE-05 regula la Autorización Sanitaria de Apertura y Funcionamiento (ASAF) de granjas avícolas y plantas de incubación, al amparo del Reglamento del Sistema Sanitario Avícola (D.S. 029-2007-AG y modificatorias). En la evaluación documentaria se verifica, entre otros, RUC en estado activo, tasa del TUPA, planos y capacidad instalada, y médico veterinario responsable y autorizado; después hay inspección de condiciones técnicas sanitarias. <strong>Esta ficha no afirma un umbral de aves ni una exención de crianza familiar</strong>: no se verificó aquí, así que confirma tu categoría con la Dirección Ejecutiva de tu jurisdicción antes de vender o invertir.</p>
 <ul>
 <li><a href="https://www.gob.pe/institucion/senasa/normas-legales/1050290-029-2007-ag-020-2009-ag">gob.pe: Reglamento del Sistema Sanitario Avícola</a></li>
 <li><a href="https://www.senasa.gob.pe/senasa/wp-content/uploads/jer/SAN_AVI/PRO-SCEE-05_Autorizaci%C3%B3n%20de%20granjas%20av%C3%ADcolas%20y%20plantas%20de%20incubaci%C3%B3n_Rev01.pdf">SENASA: procedimiento de autorización de granjas avícolas (PDF)</a></li>
-</ul></article>
+</ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="argentina"><h2>Argentina</h2>
+<article id="argentina" tabindex="-1"><h2>Argentina</h2>
 <p><strong>Organismo:</strong> SENASA, con habilitación provincial o municipal previa. <strong>Revisión:</strong> 15-12-2026. El trámite oficial de habilitación comprende los establecimientos avícolas de <strong>producción comercial</strong>, incluidos los de huevos para consumo, y pide entre otros documentos el certificado de habilitación provincial o municipal y el permiso de radicación, uso de suelo o zonificación. La página del trámite <strong>no da un umbral de aves</strong> ni resuelve el autoconsumo o la venta directa pequeña: eso hay que confirmarlo con la oficina local y bromatología.</p>
 <ul>
 <li><a href="https://www.argentina.gob.ar/servicio/habilitar-granjas-de-produccion-avicola-0">Trámite SENASA: habilitar granjas de producción avícola</a></li>
 <li><a href="https://www.argentina.gob.ar/salud/codigoalimentario">Código Alimentario Argentino</a></li>
-</ul></article>
+</ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="uruguay"><h2>Uruguay</h2>
+<article id="uruguay" tabindex="-1"><h2>Uruguay</h2>
 <p><strong>Organismo:</strong> MGAP, Dirección General de Servicios Ganaderos. <strong>Revisión:</strong> 15-12-2026 (trámite actualizado el 16-10-2026 según gub.uy). El registro y la habilitación sanitaria son obligatorios para los establecimientos de producción de huevos, entre otros, <strong>explotados con fines comerciales</strong>; se obtiene un número de registro único por granja y la refrendación sanitaria se presenta anualmente. Pide número de DICOSE y se tramita en las dependencias zonales o locales del MGAP. El trámite <strong>no publica aquí un umbral de aves</strong> para autoconsumo o venta pequeña.</p>
-<ul><li><a href="https://www.gub.uy/tramites/habilitacion-establecimientos-avicolas">Trámite MGAP: habilitación de establecimientos avícolas</a></li></ul></article>
+<ul><li><a href="https://www.gub.uy/tramites/habilitacion-establecimientos-avicolas">Trámite MGAP: habilitación de establecimientos avícolas</a></li></ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="chile"><h2>Chile</h2>
+<article id="chile" tabindex="-1"><h2>Chile</h2>
 <p><strong>Organismo verificado:</strong> SEREMI de Salud, para instalaciones de alimentos. <strong>Revisión:</strong> 15-12-2026. ChileAtiende explica la autorización sanitaria de las instalaciones que producen, elaboran, preservan, envasan, almacenan, distribuyen o expenden alimentos, solicitada en SEREMI en Línea, con documentos como autorización municipal según el plano regulador. <strong>No es un permiso general para tener aves</strong>, y esta revisión no verificó un umbral avícola chileno de autoconsumo o venta directa: confirma tenencia y canal con el municipio y la autoridad pecuaria y sanitaria.</p>
-<ul><li><a href="https://www.chileatiende.gob.cl/fichas/172-autorizacion-sanitaria-de-alimentos">ChileAtiende: autorización sanitaria para locales de alimentos</a></li></ul></article>
+<ul><li><a href="https://www.chileatiende.gob.cl/fichas/172-autorizacion-sanitaria-de-alimentos">ChileAtiende: autorización sanitaria para locales de alimentos</a></li></ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="el-salvador"><h2>El Salvador</h2>
+<article id="el-salvador" tabindex="-1"><h2>El Salvador</h2>
 <p><strong>Organismo:</strong> Ministerio de Agricultura y Ganadería. <strong>Revisión:</strong> 15-12-2026. El MAG publica la certificación sanitaria para el funcionamiento de granjas avícolas: servicio gratuito, caracterización del establecimiento, evaluación de bioseguridad y evaluación del establecimiento como mínimo dos veces al año. La ficha oficial <strong>no da un umbral de aves</strong> ni distingue aquí autoconsumo y venta directa.</p>
-<ul><li><a href="https://www.mag.gob.sv/certificacion-sanitaria-para-el-funcionamiento-de-granjas-avicolas/">MAG: certificación sanitaria de granjas avícolas</a></li></ul></article>
+<ul><li><a href="https://www.mag.gob.sv/certificacion-sanitaria-para-el-funcionamiento-de-granjas-avicolas/">MAG: certificación sanitaria de granjas avícolas</a></li></ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="mexico"><h2>México</h2>
+<article id="mexico" tabindex="-1"><h2>México</h2>
 <p><strong>Norma verificada:</strong> NOM-159-SSA1-2016, «Huevo, sus productos y derivados. Disposiciones y especificaciones sanitarias», en estado vigente en el catálogo oficial de normalización, con revisión sistemática de 2024. <strong>Revisión:</strong> 15-12-2026. Es una norma sanitaria del producto, <strong>no una licencia de venta</strong>. Esta versión no verificó todavía un umbral nacional por número de gallinas ni el trámite concreto de establecimiento y canal, así que no los afirma: confírmalos con tu municipio, la autoridad pecuaria estatal y salud estatal.</p>
-<ul><li><a href="https://platiica.economia.gob.mx/normalizacion/nom-159-ssa1-2016/">Catálogo oficial: NOM-159-SSA1-2016</a></li></ul></article>
+<ul><li><a href="https://platiica.economia.gob.mx/normalizacion/nom-159-ssa1-2016/">Catálogo oficial: NOM-159-SSA1-2016</a></li></ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<article id="estados-unidos"><h2>Estados Unidos (regla federal de la FDA)</h2>
+<article id="estados-unidos" tabindex="-1"><h2>Estados Unidos (regla federal de la FDA)</h2>
 <p><strong>Organismo:</strong> FDA. <strong>Revisión:</strong> 15-12-2026. La regla federal de prevención de <em>Salmonella</em> Enteritidis en huevos con cáscara (21 CFR parte 118) cubre al productor con <strong>3.000 ponedoras o más en una granja</strong> que no vende todos sus huevos directamente a los consumidores y produce para el mercado de mesa. Quedan exentos de esa regla quienes tienen menos de 3.000 ponedoras en una granja o venden todos sus huevos directamente a los consumidores. <strong>Esa exención es solo de esta regla federal</strong>: no resume los requisitos de tu estado, condado o municipio, ni la clasificación y el canal.</p>
-<ul><li><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production">FDA: guía de cumplimiento de la regla del huevo</a></li></ul></article>
+<ul><li><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production">FDA: guía de cumplimiento de la regla del huevo</a></li></ul>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</article>
 
-<section class="panel" id="especies"><h2>Pollos de engorde, gallinas y codornices</h2>
+<section class="panel" id="especies" tabindex="-1"><h2>Pollos de engorde, gallinas y codornices</h2>
 <p>Las fichas de arriba son de <strong>huevo de gallina para consumo</strong>, salvo donde la fuente oficial dice más. No se extrapola una regla de huevo a carne, aves vivas u otra especie. Lo que las fuentes ya leídas sí cubren, por orden de prioridad:</p>
 <ul>
 <li><strong>España, registro y categoría (RD 637/2021):</strong> el anexo I da equivalencias UGM por especie, así que autoconsumo (0,15 UGM, sin comercializar) y reducida (0,75 UGM) también se pueden calcular para pollo de engorde (0,003 UGM: 50 y 250 si solo hay pollos), codorniz reproductora y ponedora (0,0009 UGM: 166 y 833 si solo hay codornices) y codorniz de engorde (0,0004 UGM: 375 y 1.875). Si mezclas especies se suman las UGM. Esto clasifica la explotación; <strong>no autoriza por sí solo sacrificar ni vender carne</strong>, cuyo canal queda para una fase con su norma de higiene y sacrificio.</li>
@@ -116,14 +290,79 @@ nav a{margin-right:1rem}
 <li><strong>Argentina:</strong> la habilitación comercial del SENASA incluye pollos, gallinas y codornices, entre otras, criadas con fines comerciales para carne, huevos o derivados.</li>
 <li><strong>Uruguay:</strong> la habilitación del MGAP abarca producción de aves de engorde y de huevos, de todas las especies aviarias, con fines comerciales.</li>
 </ul>
-<p><strong>Fases siguientes, sin inventar:</strong> carne de pollo y codorniz país por país (hace falta la norma oficial de sacrificio, higiene y canal de cada país), huevo de codorniz (norma de producto y marcado propia; la de la UE citada es de gallina), aves vivas e incubación. <strong>Patos y pavos van después</strong> de pollos, gallinas y codornices.</p></section>
+<p><strong>Fases siguientes, sin inventar:</strong> carne de pollo y codorniz país por país (hace falta la norma oficial de sacrificio, higiene y canal de cada país), huevo de codorniz (norma de producto y marcado propia; la de la UE citada es de gallina), aves vivas e incubación. <strong>Patos y pavos van después</strong> de pollos, gallinas y codornices.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</section>
 
-<section class="panel"><h2>Países pendientes de verificación</h2>
+<section class="panel" id="pendientes" tabindex="-1"><h2>Países pendientes de verificación</h2>
 <p>Todavía sin ficha publicable en esta página, porque falta comprobar fuente oficial directa, umbrales y canal: Bolivia, Costa Rica, Cuba, Guatemala, Guinea Ecuatorial, Honduras, Nicaragua, Panamá, Paraguay, Puerto Rico, República Dominicana y Venezuela. Que no estén aquí no significa que no tengan requisitos.</p>
-<p>Para cualquier país, pide por escrito a la autoridad local: alta del predio según capacidad máxima, si puedes vender en finca, mercado o reparto, higiene, envasado y marcado, oficina o sede del trámite y vigencia. Hazlo antes de construir o invertir.</p></section>
+<p>Para cualquier país, pide por escrito a la autoridad local: alta del predio según capacidad máxima, si puedes vender en finca, mercado o reparto, higiene, envasado y marcado, oficina o sede del trámite y vigencia. Hazlo antes de construir o invertir.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</section>
 
-<p>Cuando tengas claro cómo puedes vender, compara canales en la <a href="/blog/negocio-venta-huevos-consumo.html">guía de venta de huevos de consumo</a> y calcula tus costes con la <a href="/calculadora.html">calculadora del lote</a>.</p>
+<p class="bloque">Cuando tengas claro cómo puedes vender, compara canales en la <a href="/blog/negocio-venta-huevos-consumo.html">guía de venta de huevos de consumo</a> y calcula tus costes con la <a href="/calculadora.html">calculadora del lote</a>.</p>
+</div>
 </main>
-<footer><p class="mut">Orientación educativa, no asesoramiento jurídico ni veterinario. Fuentes oficiales enlazadas en cada ficha; revisión editorial del 15 de diciembre de 2026.</p></footer>
+<footer class="marco pie-norma"><p class="mut">Orientación educativa, no asesoramiento jurídico ni veterinario. Fuentes oficiales enlazadas en cada ficha; revisión editorial del 15 de diciembre de 2026.</p></footer>
+<script>
+(() => {
+  const menu = document.getElementById('paises');
+  const form = document.getElementById('buscador');
+  const input = document.getElementById('buscar-pais');
+  const status = document.getElementById('resultado');
+  const links = Array.from(document.querySelectorAll('#lista-paises a'));
+
+  // La búsqueda solo afecta al índice. Todas las fichas permanecen visibles.
+  function normalizar(texto) {
+    return texto.toLowerCase().normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '').replace(/[.\s-]/g, '');
+  }
+  function filtrar() {
+    const consulta = normalizar(input.value);
+    const resultados = links.filter(enlace => {
+      const terminos = [enlace.textContent, enlace.dataset.alias || ''];
+      const coincide = terminos.some(nombre => normalizar(nombre).includes(consulta));
+      enlace.parentElement.hidden = !coincide;
+      return coincide;
+    });
+    let estado = '';
+    if (consulta && resultados.length === 0) {
+      estado = 'Sin coincidencias. Revisa la lista de países pendientes.';
+    } else if (consulta && resultados.length === 1) {
+      estado = 'Pulsa Intro para ir a ' + resultados[0].textContent + '.';
+    } else if (consulta) {
+      estado = resultados.length + ' países coinciden.';
+    }
+    status.textContent = estado;
+    return resultados;
+  }
+  function limpiar() {
+    input.value = '';
+    filtrar();
+  }
+  function actualizarIndice() {
+    for (const enlace of links) {
+      if (enlace.hash === location.hash) enlace.setAttribute('aria-current', 'location');
+      else enlace.removeAttribute('aria-current');
+    }
+  }
+  // Recuperar la altura del menú antes de que el navegador salte al ancla.
+  menu.addEventListener('click', evento => {
+    if (evento.target.closest('a[href^="#"]')) limpiar();
+  });
+  form.addEventListener('submit', evento => {
+    evento.preventDefault();
+    const resultados = filtrar();
+    if (resultados.length === 1) resultados[0].click();
+    else if (resultados.length > 1) resultados[0].focus();
+    else input.focus();
+  });
+  input.addEventListener('input', filtrar);
+  window.addEventListener('hashchange', actualizarIndice);
+  limpiar();
+  actualizarIndice();
+  form.hidden = false;
+})();
+</script>
 </body>
 </html>

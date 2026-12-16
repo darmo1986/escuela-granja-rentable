@@ -12,11 +12,33 @@
   var input = form.querySelector('input');
   var clear = form.querySelector('[data-blog-limpiar]');
   var status = form.querySelector('[data-blog-estado]');
+  var filters = ['categoria', 'especies', 'temas', 'nivel'].map(function (key) {
+    return { key: key, control: document.querySelector('[data-blog-filtro="' + key + '"]') };
+  }).filter(function (filter) { return filter.control; });
+  var order = document.querySelector('[data-blog-orden]');
+
+  function resetFilters() {
+    filters.forEach(function (filter) { filter.control.value = ''; });
+    if (order) order.value = '';
+  }
+
+  // Los selectores solo operan en memoria. Una URL antigua con ?q= sigue
+  // resolviendo la consulta original y conserva el país y el fragmento.
+  function matchesFilters(entry) {
+    return filters.every(function (filter) {
+      var selected = filter.control.value;
+      if (!selected) return true;
+      var field = entry.data[filter.key];
+      return Array.isArray(field) ? field.indexOf(selected) !== -1 : field === selected;
+    });
+  }
   function normalize(text) {
     return text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
   }
   entries = entries.map(function (entry, index) {
-    return { data: entry, index: index, title: normalize(entry.titulo), category: normalize(entry.categoria), search: normalize(entry.titulo + ' ' + entry.descripcion + ' ' + entry.categoria) };
+    var labels = [entry.titulo, entry.descripcion, entry.categoria, entry.nivel]
+      .concat(entry.especies || [], entry.temas || []);
+    return { data: entry, index: index, title: normalize(entry.titulo), category: normalize(entry.categoria), search: normalize(labels.join(' ')) };
   });
   function saveQuery() {
     try {
@@ -28,22 +50,25 @@
     } catch (error) { /* La búsqueda sigue funcionando si el navegador impide actualizar la URL. */ }
   }
   function restoreQuery() {
+    resetFilters();
     try { input.value = (new URL(window.location.href).searchParams.get('q') || '').slice(0, 120); }
     catch (error) { input.value = ''; }
     search();
   }
   function search() {
     var term = normalize(input.value);
-    results.replaceChildren();
-    if (!term) {
+    if (results.replaceChildren) results.replaceChildren();
+    else results.textContent = '';
+    var sort = order && order.value;
+    if (!term && !sort && !filters.some(function (filter) { return filter.control.value; })) {
       listing.hidden = false;
       results.hidden = true;
       status.textContent = '';
       return;
     }
-    var words = term.split(/\s+/);
+    var words = term ? term.split(/\s+/) : [];
     var matches = entries.filter(function (entry) {
-      return words.every(function (word) { return entry.search.indexOf(word) !== -1; });
+      return matchesFilters(entry) && words.every(function (word) { return entry.search.indexOf(word) !== -1; });
     });
     function relevance(entry) {
       var score = entry.title === term ? 1000 : entry.title.indexOf(term) !== -1 ? 200 : 0;
@@ -54,13 +79,23 @@
       });
       return score;
     }
-    matches.sort(function (a, b) { return relevance(b) - relevance(a) || a.index - b.index; });
+    if (sort === 'titulo') {
+      var collator = new Intl.Collator('es', { sensitivity: 'base', ignorePunctuation: true, numeric: true });
+      matches.sort(function (a, b) { return collator.compare(a.data.titulo, b.data.titulo); });
+    } else if (sort === 'nivel') {
+      var levels = document.querySelector('[data-blog-filtro="nivel"]');
+      var labels = levels ? Array.from(levels.options, function (o) { return o.value; }).slice(1) : [];
+      labels.push('');
+      matches.sort(function (a, b) { return labels.indexOf(a.data.nivel) - labels.indexOf(b.data.nivel); });
+    } else if (term && !sort) {
+      matches.sort(function (a, b) { return relevance(b) - relevance(a) || a.index - b.index; });
+    }
     listing.hidden = true;
     results.hidden = false;
-    status.textContent = matches.length + (matches.length === 1 ? ' artículo encontrado' : ' artículos encontrados') + ' en todo el blog.';
+    status.textContent = matches.length + (matches.length === 1 ? ' resultado' : ' resultados') + ' en artículos y recursos.';
     if (!matches.length) {
       var empty = document.createElement('p');
-      empty.textContent = 'No hay coincidencias. Prueba con menos palabras o vuelve al listado.';
+      empty.textContent = 'No hay coincidencias. Quita un filtro, prueba con menos palabras o vuelve al listado.';
       results.appendChild(empty);
       return;
     }
@@ -69,7 +104,7 @@
       article.className = 'panel blog-resultado';
       var category = document.createElement('p');
       category.className = 'kicker';
-      category.textContent = entry.data.categoria;
+      category.textContent = [entry.data.categoria, entry.data.nivel].filter(Boolean).join(' · ');
       var heading = document.createElement('h2');
       var link = document.createElement('a');
       link.href = entry.data.href;
@@ -85,7 +120,9 @@
   }
   form.addEventListener('submit', function (event) { event.preventDefault(); search(); saveQuery(); });
   input.addEventListener('input', function () { search(); saveQuery(); });
-  clear.addEventListener('click', function () { input.value = ''; search(); saveQuery(); input.focus(); });
+  filters.forEach(function (filter) { filter.control.addEventListener('change', search); });
+  if (order) order.addEventListener('change', search);
+  clear.addEventListener('click', function () { input.value = ''; resetFilters(); search(); saveQuery(); input.focus(); });
   window.addEventListener('popstate', restoreQuery);
   restoreQuery();
   form.hidden = false;

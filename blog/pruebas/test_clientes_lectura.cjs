@@ -15,10 +15,17 @@ function search(){
  const form=new E(),input=new E(),clear=new E(),status=new E(),index=new E(),listing=new E(),results=new E();
  form.querySelector=s=>s==='input'?input:s==='[data-blog-limpiar]'?clear:status;
  index.textContent=JSON.stringify([
-  {titulo:'Organiza tu granja',descripcion:'Revisa agua y pienso',categoria:'Manejo',href:'/blog/granja.html'},
-  {titulo:'Agua',descripcion:'Guía de bebida',categoria:'Cuidados',href:'/blog/agua.html'},
-  {titulo:'Agua para pollitos',descripcion:'Guía para criar',categoria:'Pollitos',href:'/blog/pollitos.html'}]);
+  {titulo:'Organiza tu granja',descripcion:'Revisa agua y pienso',categoria:'Manejo',href:'/blog/granja.html',especies:['Gallinas'],temas:['Manejo'],nivel:'Inicio'},
+  {titulo:'Agua',descripcion:'Guía de bebida',categoria:'Cuidados',href:'/blog/agua.html',especies:['Pollos','Gallinas'],temas:['Manejo','Alimentación'],nivel:'Mediana explotación'},
+  {titulo:'Agua para pollitos',descripcion:'Guía para criar',categoria:'Pollitos',href:'/blog/pollitos.html',especies:['Pollos'],temas:['Manejo'],nivel:'Inicio'},
+  {titulo:'Coste del lote',descripcion:'Gastos',categoria:'Calculadoras',href:'/calculadora.html',especies:[],temas:['Calculadoras'],nivel:''}]);
  const nodes={'[data-blog-buscar]':form,'[data-blog-indice]':index,'[data-blog-listado]':listing,'[data-blog-resultados]':results};
+ const filters={};
+ for (const key of ['categoria','especies','temas','nivel']) {
+   filters[key]=nodes['[data-blog-filtro="'+key+'"]']=new E();
+ }
+ filters.nivel.options=['','Inicio','Mediana explotación'].map(value=>({value}));
+ const order=nodes['[data-blog-orden]']=new E();
  const w=win('https://granjarentable.com/blog/?pais=MX&q=agua#contenido');
  vm.runInNewContext(source('blog-buscar.js'),{window:w,URL,document:{querySelector:s=>nodes[s],createElement:()=>new E()}});
  assert.equal(results.children[0].children[1].children[0].href,'/blog/agua.html');
@@ -27,13 +34,24 @@ function search(){
  assert.equal(new URL(w.location.href).searchParams.get('pais'),'MX');
  assert.equal(new URL(w.location.href).hash,'#contenido');
  clear.events.click();assert.equal(listing.hidden,false);assert.equal(new URL(w.location.href).searchParams.has('q'),false);
+ const hrefs=()=>results.children.map(card=>card.children[1].children[0].href);
+ const baseURL=w.location.href;
+ filters.especies.value='Pollos';filters.temas.value='Manejo';filters.nivel.value='Inicio';
+ filters.nivel.events.change();assert.deepEqual(hrefs(),['/blog/pollitos.html']);
+ filters.categoria.value='Cuidados';filters.categoria.events.change();
+ assert.match(status.textContent,/^0 /);assert.equal(w.location.href,baseURL);
+ clear.events.click();assert(input.focused);assert(Object.values(filters).every(c=>!c.value));
+ order.value='nivel';order.events.change();assert.deepEqual(hrefs(),['/blog/granja.html','/blog/pollitos.html','/blog/agua.html','/calculadora.html']);
+ order.value='titulo';order.events.change();assert.equal(hrefs()[0],'/blog/agua.html');
+ input.value='calculadora';input.events.input();assert.deepEqual(hrefs(),['/calculadora.html']);
+ clear.events.click();assert.equal(order.value,'');assert(!listing.hidden && results.hidden);
 }
 
 function fichas(){
  const input=new E(),clear=new E(),status=new E(),empty=new E(),form=new E();
  const names=['Sedosa (Silkie)','Cobb 500','Andaluza azul'];
  const descriptions=['Gallina ornamental suave','Broiler blanco rápido','Huevo blanco y doble propósito'];
- const cards=names.map((name,i)=>({hidden:false,classList:{contains:k=>k==='raza'},querySelector:s=>({textContent:s==='h3'?name:descriptions[i]})}));
+ const cards=names.map((name,i)=>({hidden:false,getAttribute:()=>null,classList:{contains:k=>k==='raza'},querySelector:s=>({textContent:s==='h3'?name:descriptions[i]})}));
  form.querySelector=s=>s==='input'?input:s==='[data-fichas-limpiar]'?clear:s==='[role="status"]'?status:empty;
  const w=win('https://granjarentable.com/razas.html?pais=CO&q=silkie#razas-gallinas');
  vm.runInNewContext(source('fichas-buscar.js'),{window:w,URL,document:{querySelector:s=>s==='[data-fichas-buscar]'?form:{children:cards}}});

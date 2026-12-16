@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""Verifica noindex de sanidad donde cuenta: la copia producida por Jekyll."""
+from pathlib import Path
+import json
+import re
+import sys
+import unittest
+
+from sitemap import Metadatos, ORIGEN, xml_urls
+
+PATRON = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+COR = "blog/coriza-infecciosa-moquillo-ojos.html"
+
+
+def rutas_inventario(clinico, bienestar):
+    def slug(value):
+        if not isinstance(value, str) or not PATRON.fullmatch(value):
+            raise ValueError(f"Slug no válido: {value!r}")
+        return value
+
+    if clinico.get("indexacionClinica") is not False:
+        raise ValueError("Este ensayo requiere indexacionClinica=false")
+    archivos = [f"enfermedades/{slug(item['id'])}.html" for item in clinico["articulos"]]
+    categorias = [f"enfermedades/categoria/{slug(item['id'])}.html" for item in clinico["categorias"]]
+    orientativas = [f"enfermedades/bienestar-{slug(item['slug'])}.html" for item in bienestar]
+    rutas = archivos + categorias + orientativas + [COR]
+    if len(rutas) != len(set(rutas)) or not archivos or not categorias or not orientativas:
+        raise ValueError("Inventario vacío o repetido")
+    return rutas, (len(archivos), len(categorias), len(orientativas))
+
+
+def pagina_retenida(ruta, texto, sitemap):
+    errores = []
+    lector = Metadatos()
+    lector.feed(texto)
+    if not lector.noindex:
+        errores.append(f"HTML de revisión sin noindex, aunque su URL falte del sitemap: {ruta}")
+    if ORIGEN + "/" + ruta in sitemap:
+        errores.append(f"URL de revisión incluida en sitemap: {ruta}")
+    return errores
+
+
+class Regresiones(unittest.TestCase):
+    def test_detecta_ficha_nueva_indexable_que_no_aparece_en_xml(self):
+        nueva = "enfermedades/bienestar-ficha-nueva-local.html"
+        self.assertTrue(pagina_retenida(nueva, '<meta name="robots" content="index,follow">', {}))
+        self.assertEqual(pagina_retenida(nueva, '<meta name="robots" content="noindex,follow">', {}), [])
+        self.assertTrue(pagina_retenida(nueva, '<meta name="robots" content="noindex,follow">', {ORIGEN + "/" + nueva}))
+
+
+def main():
+    if not unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromTestCase(Regresiones)).wasSuccessful():
+        return 1
+    candidata = Path(sys.argv[1])
+    fuentes = candidata / "_fuentes/enfermedades"
+    salida = candidata / "_site"
+    cargar = lambda archivo: json.loads((fuentes / archivo).read_text(encoding="utf-8"))
+    rutas, (articulos, categorias, orientativas) = rutas_inventario(cargar("articulos.json"), cargar("bienestar.json"))
+    mapa = xml_urls(salida / "sitemap.xml")
+    errores = []
+    for ruta in rutas:
+        archivo = salida / ruta
+        if not archivo.is_file():
+            errores.append(f"Falta HTML construido: {ruta}")
+        else:
+            errores.extend(pagina_retenida(ruta, archivo.read_text(encoding="utf-8"), mapa))
+    print("### Puerta sanitaria en HTML producido por Jekyll")
+    print(f"- {len(rutas)} rutas esperadas: {articulos} fichas clínicas, {categorias} categorías, {orientativas} de bienestar y coriza del blog.")
+    print("- La portada del catálogo no entra en el control clínico.")
+    for error in errores:
+        print(f"- Fallo: {error}")
+    if not errores:
+        print("- Todas existen, llevan noindex y están ausentes del sitemap.")
+    return bool(errores)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
