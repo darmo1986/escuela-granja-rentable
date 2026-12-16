@@ -2137,6 +2137,12 @@ def entradas_guias_html(raiz, generadas):
 
 def actualizar_sitemap(texto, entradas):
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
+    # Las guías autónomas fuera de /blog/ se regeneran también. Eliminar
+    # solo su URL exacta para no duplicarla ni conservar una baja o un noindex.
+    for rel in GUIAS_HTML_SITEMAP:
+        if not rel.startswith("blog/"):
+            loc = re.escape(SITIO + "/" + rel)
+            texto = re.sub(r"\s*<url>\s*<loc>" + loc + r"</loc>.*?</url>", "", texto, flags=re.S)
     # La tienda de afiliados (/tienda/ y sus fichas) se conserva.
     # Solo se retiran las fichas viejas de producto físico en /producto/.
     texto = re.sub(
