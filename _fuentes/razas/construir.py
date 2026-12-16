@@ -439,9 +439,9 @@ def aplicar_versiones_activos(html):
 
 def piezas_plantilla(clave="razas"):
     t = PLANTILLA.read_text(encoding="utf-8")
-    cabecera = t[t.index('<body data-root="../">'):t.index('<main id="contenido">')]
+    cabecera = t[t.index('<body data-root="../">'):t.index('<main id="contenido"')]
     pie = t[t.index("</main>") + len("</main>"):]
-    pie = pie.replace('<script src="../js/enfermedades.js"></script>\n', "")
+    pie = re.sub(r'<script src="\.\./js/enfermedades\.js(?:\?[^"]*)?"></script>\n?', "", pie)
     menu = menu_comun(clave)
     if not re.search(r"<!-- menu:inicio -->.*?<!-- menu:fin -->", cabecera, re.S):
         raise SystemExit("la plantilla de ficha no trae el bloque menu:inicio")
@@ -452,7 +452,12 @@ def piezas_plantilla(clave="razas"):
         count=1,
         flags=re.S,
     )
-    head_fijo = t[t.index('<meta name="theme-color"'):t.index('<script type="application/ld+json">')]
+    # La ficha de salud puede carecer de JSON-LD. Solo compartir la cabecera
+    # común hasta el arranque, sin estilos ni controles propios de salud.
+    inicio = t.index('<meta name="theme-color"')
+    arranque = t.index('<script src="../js/boot.js', inicio)
+    fin = t.index('</script>', arranque) + len('</script>')
+    head_fijo = re.sub(r'<link [^>]*href="\.\./css/fichas-salud\.css[^"]*"[^>]*>', "", t[inicio:fin]) + "\n"
     return (
         aplicar_versiones_activos(head_fijo),
         aplicar_versiones_activos(cabecera),
