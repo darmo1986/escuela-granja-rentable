@@ -16,7 +16,7 @@ const root=path.join(__dirname,'../..');
 const library=fs.readFileSync(path.join(root,'guias.html'),'utf8');
 const links=[...library.matchAll(/data-guide href="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(links.length,new Set(links).size);
-assert(library.includes(links.length+' guías para empezar'));
+assert(library.includes(links.length+' guías disponibles'));
 for (const name of ['forraje-hidroponico-gallinas','margen-docena-recogida-reparto','conversion-alimenticia-pollos-engorde']){
   assert(links.includes('blog/'+name+'.html'));
   assert(fs.readdirSync(path.join(root,'_articulos')).some(f=>f.endsWith('-'+name+'.md')));

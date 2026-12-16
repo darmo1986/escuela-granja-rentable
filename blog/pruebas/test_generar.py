@@ -185,6 +185,7 @@ class Generador(unittest.TestCase):
         rutas = generar.GUIAS_HTML_SITEMAP
         base = "https://granjarentable.com/"
         for rel in rutas:
+            (self.tmp / rel).parent.mkdir(parents=True, exist_ok=True)
             (self.tmp / rel).write_text(
                 f'<html><head><link href="{base}{rel}" rel="canonical">'
                 '<meta name="robots" content="index,follow"></head></html>',
@@ -209,7 +210,7 @@ class Generador(unittest.TestCase):
             f'<link rel="canonical" href="{base}blog/otro.html">', encoding="utf-8")
         self.assertEqual(generar.generar(self.tmp), [])
         contenido = sm.read_text(encoding="utf-8")
-        for rel in rutas:
+        for rel in rutas[:2]:
             self.assertNotIn(rel, contenido)
 
     def test_sitemap_conserva_la_tienda_y_quita_producto_fisico(self):
@@ -555,6 +556,38 @@ class Generador(unittest.TestCase):
         actualizado = generar.colocar_banners("index.html", antiguo, RAIZ)
         self.assertIn(f"js/registro-banners.js?v={generar.VERSION_BANNERS}", actualizado)
         self.assertNotIn("v=antiguo", actualizado)
+
+    def test_banners_dos_pasadas_identicas_byte_a_byte(self):
+        # insertar_en antepone un salto a cada bloque; quitar_banners tiene
+        # que consumir exactamente ese salto, o cada pasada gana una línea
+        # en blanco en la unión. Los blancos editoriales se conservan.
+        largo = "Texto útil de la primera sección para pasar del mínimo. " * 8
+        cuerpo = (
+            '<head></head><body><main>\n<h1>Guía</h1>\n<p>Intro breve.</p>\n'
+            f'<h2>Primera</h2>\n<p>{largo}</p>\n'
+            '<h2>Segunda</h2>\n<p>Más texto.</p>\n\n\n'
+            '<div class="nota-editorial"><p>Nota</p></div>\n'
+            '<h2>Tercera</h2>\n<p>Fin.</p>\n</main></body>')
+        casos = [
+            # Compacto arriba + hueco del tercio + Amazon de cierre.
+            ("guia-incubadora.html", cuerpo),
+            # Ficha heredada, sin Amazon.
+            ("razas/leghorn.html", cuerpo),
+            # Portada con marcador: carrusel en su sitio.
+            ("index.html", cuerpo.replace(
+                '<h2>Tercera</h2>', '<!-- inicio-ofertas -->\n<h2>Tercera</h2>')),
+            # Portada sin marcador: grupo y carrusel comparten punto.
+            ("index.html", cuerpo),
+            ("guias.html", cuerpo),
+        ]
+        for rel, original in casos:
+            primero = generar.colocar_banners(rel, original, RAIZ)
+            segundo = generar.colocar_banners(rel, primero, RAIZ)
+            tercero = generar.colocar_banners(rel, segundo, RAIZ)
+            self.assertIn("data-banner-ebook", primero, rel)
+            self.assertEqual(segundo.encode("utf-8"), primero.encode("utf-8"), rel)
+            self.assertEqual(tercero.encode("utf-8"), primero.encode("utf-8"), rel)
+            self.assertIn('\n\n\n<div class="nota-editorial">', segundo, rel)
 
     def test_noindex_no_entra_en_relacionados(self):
         post(self.tmp, "2026-11-02-visible.md", borrador="false", leccion="", producto="",

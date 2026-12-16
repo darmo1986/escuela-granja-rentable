@@ -136,6 +136,9 @@ def clave_nav(rel):
     rel = rel.replace("\\", "/")
     if rel.startswith("blog/"):
         return "articulos"
+    if rel.startswith(("normativa-avicola/", "granja-avicola-escalas/", "material-profesional/",
+                       "datos-del-lote/", "zona-academica-avicola/")):
+        return "guias"
     base = rel.split("/")[-1]
     carpeta = rel.split("/")[0] if "/" in rel else ""
     if rel == "tienda/merchandising/index.html":
@@ -1336,15 +1339,20 @@ def otras_claves(clave):
 
 
 def quitar_banners(html):
-    html = re.sub(r'[ \t]*<section class="promo-carousel"[\s\S]*?</section>', '', html)
+    # Simétrico con insertar_en/_volcar_cortes: cada bloque se inserta con
+    # exactamente un salto delante (y los que comparten punto se unen con
+    # uno), así que al retirarlo se consume ese único salto si está. Sin
+    # esto cada pasada dejaba una línea en blanco más en la unión; los
+    # blancos editoriales del resto del documento no se tocan.
+    html = re.sub(r'\n?[ \t]*<section class="promo-carousel"[\s\S]*?</section>', '', html)
     anterior = None
     while anterior != html:
         anterior = html
         html = re.sub(
-            r'[ \t]*<aside class="[^"]*\bbanner-(?:ebook|amazon)\b[^"]*"[\s\S]*?</aside>',
+            r'\n?[ \t]*<aside class="[^"]*\bbanner-(?:ebook|amazon)\b[^"]*"[\s\S]*?</aside>',
             '', html, count=1)
-    html = re.sub(r'[ \t]*<div class="anuncios-arriba"[^>]*>\s*</div>', '', html)
-    html = re.sub(r'[ \t]*<div class="anuncio-tercio"[^>]*>\s*</div>', '', html)
+    html = re.sub(r'\n?[ \t]*<div class="anuncios-arriba"[^>]*>\s*</div>', '', html)
+    html = re.sub(r'\n?[ \t]*<div class="anuncio-tercio"[^>]*>\s*</div>', '', html)
     return html
 
 
@@ -2125,7 +2133,9 @@ def entradas_guias_html(raiz, generadas):
     # páginas redirigidas ni documentos que excluyan a los buscadores.
     for rel in GUIAS_HTML_SITEMAP:
         ruta = raiz / rel
-        if rel in generadas or not ruta.is_file():
+        # Fuera de blog/ las páginas reciben menú y pie, pero no una
+        # entrada de artículo. También deben pasar el filtro de metadatos.
+        if (rel.startswith("blog/") and rel in generadas) or not ruta.is_file():
             continue
         url = SITIO + "/" + rel
         meta = MetadatosSitemap()
@@ -2136,6 +2146,16 @@ def entradas_guias_html(raiz, generadas):
 
 
 def actualizar_sitemap(texto, entradas):
+    # Conservar la primera fecha cuando coinciden dos fuentes.
+    unicas = {}
+    for loc, lastmod in entradas:
+        unicas.setdefault(loc, lastmod)
+    # Limpiar también las bajas: una guía autónoma puede perder su
+    # canonical, pasar a noindex o desaparecer entre dos generaciones.
+    for rel in GUIAS_HTML_SITEMAP:
+        if not rel.startswith("blog/"):
+            loc = re.escape(SITIO + "/" + rel)
+            texto = re.sub(r"\s*<url>\s*<loc>" + loc + r"</loc>.*?</url>", "", texto, flags=re.S)
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
     # La tienda de afiliados (/tienda/ y sus fichas) se conserva.
     # Solo se retiran las fichas viejas de producto físico en /producto/.
@@ -2143,7 +2163,7 @@ def actualizar_sitemap(texto, entradas):
         r"\s*<url>\s*<loc>https://granjarentable.com/producto/[^<]*</loc>.*?</url>",
         "", texto, flags=re.S)
     bloque = []
-    for loc, lastmod in entradas:
+    for loc, lastmod in unicas.items():
         if lastmod:
             bloque.append(f"<url><loc>{loc}</loc><lastmod>{lastmod}</lastmod></url>")
         else:
@@ -2215,6 +2235,11 @@ def planificar(raiz, incluir_borradores=False):
             nuevo, _ = aplicar_menu(ruta.read_text(encoding="utf-8"), rel, menu_html, pie_html, hay_posts)
             if rel == "index.html":
                 nuevo = actualizar_portada(nuevo, visibles)
+            elif rel == "guias.html":
+                # El contador estático y el filtro de guias.js parten de las mismas tarjetas.
+                cantidad = len(re.findall(r'<a\b[^>]*\sdata-guide(?=[\s=>])', nuevo))
+                nuevo = re.sub(r'(<p id="resultado-guias"[^>]*>)[^<]*(</p>)',
+                               lambda m: m[1] + f"{cantidad} guías disponibles" + m[2], nuevo, count=1)
             archivos[rel] = nuevo
     except Fallo as exc:
         return [str(exc)], {}, []
