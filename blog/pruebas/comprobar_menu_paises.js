@@ -52,8 +52,8 @@ const parciales = [...html.matchAll(/<section class="panel parcial" id="([^"]+)"
     assert.match(contenido, /href="https:\/\//);
     return '#' + id;
   });
-assert.deepEqual(parciales, ['#costa-rica', '#guatemala', '#nicaragua']);
-assert.equal(fichas.length, 10);
+assert.deepEqual(parciales, ['#costa-rica', '#el-salvador', '#guatemala', '#nicaragua']);
+assert.equal(fichas.length, 9);
 const capacidad = html.match(/<section [^>]+id="capacidad"[^>]*>([\s\S]*?)<\/section>/)[1];
 assert.match(capacidad, /href="https:\/\/www.boe.es\/eli\/es\/rd\/2021\/07\/27\/637\/con"/);
 // Anexo I, en diezmilésimas de UGM para evitar redondeos binarios.
@@ -154,8 +154,8 @@ const porPais = new Map([...html.matchAll(/<(article|section)\b[^>]* id="([^"]+)
 const acta = fs.readFileSync(path.resolve(__dirname, '../../_documentacion/rebase-fuentes-normativa-20261216.md'), 'utf8');
 const enlacesActa = [...acta.matchAll(/^\| ([^|]+?) \| \[.+?\]\((https:\/\/[^)]+)\) \|/gm)];
 const idPais = pais => pais.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ /g,'-');
-assert.equal(new Set(enlacesActa.map(m => m[2])).size, 34);
-assert.equal(enlacesActa.length, 34);
+assert.equal(new Set(enlacesActa.map(m => m[2])).size, 33);
+assert.equal(enlacesActa.length, 33);
 for (const hash of [...fichas, ...parciales]) {
   const pais = hash.slice(1);
   const esperados = enlacesActa.filter(m => idPais(m[1]) === pais).map(m => m[2]);
@@ -167,6 +167,8 @@ const fuentesMain = [...html.match(/<main[^>]*>([\s\S]*?)<\/main>/)[1].matchAll(
 assert.deepEqual(new Set(fuentesMain.map(m=>m[1])), new Set(enlacesActa.map(m=>m[2])));
 assert.match(porPais.get('argentina'), /233\/2026 derogó los incisos d y e/);
 assert.match(porPais.get('nicaragua'), /más de 500 aves o lo que determine el Programa/);
+assert.doesNotMatch(porPais.get('nicaragua'), /croquis|planos de construcción|Procedimiento%20para%20autorizacion/);
+assert.match(html, /Países y territorios pendientes/);
 assert.doesNotMatch(porPais.get('el-salvador'), /100 aves|tres inspecciones|asp\.salud/);
 const ecuador = porPais.get('ecuador');
 assert.match(ecuador, /CZPM-F significa Certificado Zoosanitario de Producción y Movilidad – Funcionamiento/);
@@ -179,4 +181,4 @@ assert.deepEqual(filas.map(fila => fila.slice(1)), [
   ['1 a 100', 'Sí / No'], ['101 a 1.000', 'Sí / Sí'], ['1.001 a 10.000', 'Sí / Sí'],
   ['10.001 a 22.500', 'Sí / Sí'], ['22.501 a 150.000', 'Sí / Sí'], ['Más de 150.000', 'Sí / Sí']
 ]);
-console.log('13 fichas y 34 direcciones coinciden con el acta. Seis tramos de Ecuador con nota AFC.');
+console.log('13 fichas (9 y 4 parciales) y 33 direcciones coinciden con el acta. Seis tramos de Ecuador con nota AFC.');
