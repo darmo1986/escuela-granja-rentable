@@ -27,3 +27,11 @@
 | [21](<https://www.osha.gov/sites/default/files/publications/GRAINSTORAGEFACTSHEET.pdf>) | OSHA. Riesgos en almacenamiento de grano. Contexto de seguridad laboral, sin instrucciones de intervención en el silo. |
 
 La navegación completa requiere también las guías 2–6 y 7–10. La calculadora utiliza las unidades declaradas en la página, sin consumos recomendados por especie.
+
+## Integración en la página de Guías
+
+La ruta `/material-profesional/alimentacion-automatica.html` conserva su canónica y declara `index,follow` en la rama de trabajo. Esto prepara la sección para su futura integración. La publicación requiere el visto bueno de jefe maestro.
+
+Se ejecutó `node blog/pruebas/comprobar_alimentacion_automatica.cjs` antes y después de generar en una copia local. Se cotejaron el menú y el pie con las plantillas y se verificó la carga de boot.js, config.js, app.js y site.js. En Qt WebEngine, con y sin los scripts locales, el ancho de la página quedó dentro de 320, 390, 768 y 1366 píxeles. En móvil se comprobó la apertura y el cierre del menú con JavaScript. No se modificaron los programas globales.
+
+Dos pasadas del generador en la copia conjunta conservaron el HTML y dejaron una única entrada de esta dirección en el XML. El control de integración debe comprobar también el acceso desde Guías, el sitemap y el HTML que entrega Jekyll con las ramas vigentes. La prueba local no acredita la indexación en buscadores.
