@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alimentación automática avícola: silo, sinfín y platos</title>
+<meta name="description" content="Silo, sinfín, platos o cadena para pollos y gallinas: cuándo compensa, cómo dimensionar con tus datos y cómo comparar presupuestos.">
+<link rel="canonical" href="https://granjarentable.com/material-profesional/alimentacion-automatica.html">
+<meta name="robots" content="index,follow">
+<meta property="og:url" content="https://granjarentable.com/material-profesional/alimentacion-automatica.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_419">
+<meta property="og:title" content="Alimentación automática avícola: silo, sinfín y platos">
+<meta property="og:description" content="Silo, sinfín, platos o cadena para pollos y gallinas: cuándo compensa, cómo dimensionar con tus datos y cómo comparar presupuestos.">
+<meta property="og:image" content="https://granjarentable.com/img/og-default.jpg">
+<meta name="theme-color" content="#1F5E2E">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/estilo.css?v=20261215-desplegables">
+<script src="../js/boot.js?v=20261214-nav"></script>
+<style>
+/* Las variables, fuentes, marca y botones son los del sitio. Reglas propias de esta guía. */
+@media (max-width:1039px){
+  html:not(.js) .top{position:static}
+  html:not(.js) .nav-toggle,html:not(.js) .top .nav-more,html:not(.js) .pais-bar{display:none}
+  html:not(.js) .skip{position:static;display:block;text-align:center}
+}
+@media (max-width:719px){
+  .top .pais-bar select{padding:6px 2px 6px 6px}
+  .top .brand-mark{margin-right:3px}
+}
+.wrap{margin:0 auto}
+.eq-links,.eq-buttons {display:flex;align-items:center;gap:.55rem 1rem;flex-wrap:wrap}
+.eq {width:min(1040px,calc(100% - 1.5rem));padding-top:1.2rem;overflow-wrap:anywhere}
+.eq,.eq [id] {scroll-margin-top:9rem}
+.eq section,.eq-head,.eq-end {padding:clamp(1rem,3vw,2.1rem);background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:1rem}
+.eq-head {display:grid;grid-template-columns:1.1fr 1fr;gap:1.5rem;align-items:center;box-shadow:var(--shadow);border-top:5px solid var(--gold)}
+.eq figure,.eq p:last-child {margin:0}
+.eq figure img,.eq figure svg {display:block;width:100%;height:auto;border-radius:12px}
+.eq figcaption,.eq small,.eq-review {font-size:.875rem;line-height:1.55;color:var(--muted)}
+.eq figcaption {margin-top:.6rem}
+.eq-kicker {color:var(--g);letter-spacing:.1em;text-transform:uppercase;font-size:.8rem;font-weight:800}
+.eq h1,.eq h2 {font-family:var(--font-serif);font-weight:700}
+.eq h2 {font-size:clamp(1.48rem,3vw,2rem)}
+.eq h3 {margin-top:1.5rem}
+.eq p,.eq li,.eq dd {max-width:76ch}
+.eq a {text-underline-offset:.18em}
+.eq li + li {margin-top:.55rem}
+.eq ul,.eq ol {padding-inline-start:1.4rem}
+.eq li::marker {color:var(--g);font-weight:800}
+.eq-links {margin:1rem 0 1.25rem;gap:.5rem}
+.eq-links a {background:var(--paper);border:1px solid var(--line);border-radius:.7rem;padding:.65rem .85rem;font-weight:700;text-decoration:none;font-size:.93rem}
+.eq-links a:hover,.eq-links a:focus-visible {background:var(--gl)}
+.eq-links a:first-child {background:var(--g);color:#fff}
+.eq-note,.eq-warning,.eq-box {padding:1rem 1.1rem;margin-top:1rem;border-radius:.65rem;background:var(--gl)}
+.eq-warning {background:#fff3d4;border-inline-start:4px solid var(--gold)}
+.eq-grid,.eq-inputs {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem 1.35rem}
+.eq-grid h3 {margin-top:.55rem}
+.eq table {width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.52;margin-block:1.1rem}
+.eq caption {text-align:left;color:var(--muted);padding-bottom:.7rem;font-weight:650}
+.eq th,.eq td {padding:.78rem;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.eq thead th {color:#fff;background:var(--gd)}
+.eq tbody th {min-width:9rem;color:var(--gd)}
+.eq tbody tr:nth-child(even) {background:#f4f7ed}
+.eq .eq-diagram {max-width:780px;margin:1.2rem auto}
+.eq .eq-diagram svg {background:#f6f2e7}
+.eq-formulas dt {color:var(--gd);font-weight:750;margin-top:1rem}
+.eq-formulas dd {margin:0 0 .4rem;padding-left:.9rem;border-left:3px solid var(--gold);font-variant-numeric:tabular-nums}
+.eq form {padding:clamp(.85rem,2.5vw,1.5rem);border:1px solid #bbd4c4}
+.eq form[hidden] {display:none}
+.eq form h3 {margin-top:0}
+.eq-inputs label,.eq-check {display:block;color:var(--gd);font-weight:650;font-size:.96rem}
+.eq-inputs input {display:block;width:100%;min-height:44px;padding:.65rem;font:inherit;color:var(--ink);background:white;border:1px solid #607c68;border-radius:.45rem}
+.eq-inputs input:disabled {background:#e2e8e2}
+.eq-inputs input[aria-invalid="true"] {border:2px solid var(--danger)}
+.eq-inputs .eq-check {display:flex;align-items:center;gap:.5rem;margin-block:.6rem;min-height:44px}
+.eq-buttons {gap:0;margin-inline:-.35rem}
+.eq-buttons button {margin:.3rem .35rem}
+.eq-inputs .eq-check input {min-height:0;padding:0;height:1.25rem;width:1.25rem;flex-shrink:0;margin:0}
+.eq output {display:block;white-space:pre-line;font-variant-numeric:tabular-nums;margin-top:1rem;font-weight:650}
+.eq output.error {color:var(--danger)}
+.eq-end {font-size:.95rem}
+@media (max-width:800px) {
+  .eq-head,.eq-grid,.eq-inputs {grid-template-columns:minmax(0,1fr)}
+  .eq table,.eq caption,.eq tbody,.eq tr,.eq tbody th,.eq td {display:block;width:100%}
+  .eq thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .eq tbody th {min-width:0;background:var(--gl);border-radius:.5rem .5rem 0 0}
+  .eq tr {margin-bottom:1rem}
+  .eq td::before {content:attr(data-campo);display:block;color:var(--gd);font-weight:750;font-size:.86rem}
+}
+@media (prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
+@media print {
+  body>:not(main),.eq-links,.eq-buttons {display:none!important}
+  .eq {width:100%;font-size:10pt;padding:0}
+  .eq section,.eq-head,.eq-end {border:0;box-shadow:none;padding:.25rem}
+  .eq figure,.eq tr,.eq-box {break-inside:avoid}
+  .eq h2,.eq h3 {break-after:avoid}
+  .eq thead th {color:#000}
+}
+</style>
+</head>
+<body data-root="../">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header class="top">
+<div class="bar wrap">
+<a class="brand" href="../index.html"><span class="brand-mark"><img class="logo-for-dark" src="../img/logo-claro.svg" alt="" width="44" height="44"><img class="logo-for-light" src="../img/logo-oscuro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
+<div class="top-actions">
+<a class="btn head-link" href="../afiliados.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 14.2a3.4 3.4 0 1 0 0-6.8 3.4 3.4 0 0 0 0 6.8zm10.2.4a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zM4.8 25.2c.4-3.6 3.2-5.6 6.2-5.6s5.8 2 6.2 5.6H4.8zm10.2-.2c-.2-2.2.4-4.2 1.8-5.4 1.2-.4 2.6-.6 4-.2 2.4.6 3.8 2.4 4.2 5.6h-10z"/></svg></span><span>Afiliados</span></a>
+<a class="btn head-link" href="../registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span>Regístrate</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+</div>
+<label class="pais-bar"><span class="sr">País</span>
+<select class="js-pais" aria-label="Tu país">
+<optgroup label="Donde más nos ven">
+<option value="MX">México</option>
+<option value="US">Estados Unidos</option>
+<option value="CO">Colombia</option>
+<option value="PE">Perú</option>
+<option value="ES" selected>España</option>
+<option value="AR">Argentina</option>
+<option value="VE">Venezuela</option>
+<option value="EC">Ecuador</option>
+<option value="DO">República Dominicana</option>
+<option value="CL">Chile</option>
+</optgroup>
+<optgroup label="También">
+<option value="PY">Paraguay</option>
+<option value="UY">Uruguay</option>
+<option value="BO">Bolivia</option>
+<option value="GT">Guatemala</option>
+<option value="HN">Honduras</option>
+<option value="SV">El Salvador</option>
+<option value="NI">Nicaragua</option>
+<option value="CR">Costa Rica</option>
+<option value="PA">Panamá</option>
+</optgroup>
+</select></label>
+<nav id="site-nav" class="nav" aria-label="Principal">
+<!-- menu:inicio -->
+<a data-nav="inicio" href="/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 14.5 16 6l10 8.5V26h-6.2v-7.2h-7.6V26H6V14.5z"/></svg></span><span class="nav-label">Inicio</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="razas" href="/razas.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.2 21.6c.2-3.4 2.6-6 6.2-6.4 1.5-2.3 1.6-4.6.4-6.8-1.3.3-2.5.2-3.6-.5-1-.7-1.7-1.8-1.8-3.4 2 .9 3.5 1.8 4.4 3 1.3 1.8 1.4 3.9.5 6.2 1.3.5 2.2 1.4 2.6 2.7.5 1.6.2 3.2-.7 4.4-.9 1.2-2.3 1.9-4.2 2.1h-4.2c-2.2-.2-3.8-1.6-3.6-4.3zM22.4 12.2c1.2.4 2 .8 2.4 1.6.6 1.1.5 2.4-.1 3.8.7.5 1.1 1.2 1.2 2.1.2 1.4-.3 2.5-1.2 3.2-1 .8-2.2 1.1-3.6 1.1h-.4c.8-.8 1.3-1.8 1.4-3 .1-1-.2-1.9-.8-2.6.6-1.1.8-2.2.5-3.4-.2-.8-.6-1.5-1.2-2l1.8-.8z"/></svg></span><span class="nav-label">Razas</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-razas" aria-haspopup="true" aria-label="Abrir Razas"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-razas">
+<a href="/razas.html#razas-gallinas">Todas las razas de gallinas</a>
+<a data-nav="pollos" href="/pollos-engorde.html">Pollos de engorde</a>
+<a href="/razas.html#gallos">Gallos</a>
+<a href="/razas.html#comparar-razas">Comparar razas</a>
+<a data-nav="test-razas" href="/test-razas.html">¿Qué raza me conviene?</a>
+<a data-nav="criaderos" href="/criaderos.html">Criaderos por país</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="guias" href="/guias.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Guías</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-guias" aria-haspopup="true" aria-label="Abrir Guías"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-guias">
+<a href="/guias.html">Guías prácticas</a>
+<a data-nav="articulos" href="/blog/">Artículos</a>
+<a href="/blog/proteina.html">Proteína y forraje</a>
+<a data-nav="enfermedades" href="/enfermedades.html">Enfermedades</a>
+<a data-nav="curso" href="/curso.html">Curso gratis</a>
+<a data-nav="recursos-video" href="/youtube/">Recursos de los vídeos</a>
+</div>
+</div>
+<a class="nav-ebooks" data-nav="ebooks" href="/ebooks/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Ebooks</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="herramientas" aria-expanded="false" aria-controls="nav-herramientas" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 8h8v8H6zm12 0h8v8h-8zM6 20h8v6H6zm12 0h8v6h-8z"/></svg></span><span class="nav-label">Herramientas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-herramientas">
+<a data-nav="calculadora" href="/calculadora.html">Calculadora de rentabilidad</a>
+<a data-nav="calculadoras" href="/calculadoras.html">Calculadoras y calendario</a>
+<a data-nav="hoja-puesta" href="/hoja-registro-puesta.html">Hoja semanal de puesta</a>
+<a data-nav="app" href="/app.html">Aplicaciones</a>
+<a data-nav="descargas" href="/descargas/">Descargas gratis</a>
+<a data-nav="juegos" href="/juegos.html">Juegos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="tienda" href="/tienda/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4.5 13.2 16 4.2l11.5 9v14.2h-23V13.2zm2.6 1.4V25h17.8V14.6L16 7.4 7.1 14.6zM12.2 25v-6.4h7.6V25h-7.6z"/></svg></span><span class="nav-label">Tienda</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-tienda" aria-haspopup="true" aria-label="Abrir Tienda"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-tienda">
+<a href="/tienda/">Material avícola en Amazon</a>
+<a data-nav="comparativas" href="/comparativas.html">Comparativas con vídeo</a>
+<a data-nav="merchandising" href="/tienda/merchandising/">Ropa y regalos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="contacto" href="/contacto.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="3.3" fill="currentColor"/><circle cx="23" cy="7.5" r="3.3" fill="currentColor"/><circle cx="23" cy="24.5" r="3.3" fill="currentColor"/><path d="M11.1 14.6 20 8.8M11.1 17.4 20 23.2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="nav-label">Contacto</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-contacto" aria-haspopup="true" aria-label="Abrir Contacto"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-contacto">
+<a href="/faq.html">Preguntas frecuentes</a>
+<a href="/contacto.html#whatsapp">Redes y WhatsApp</a>
+</div>
+</div>
+<!-- menu:fin -->
+</nav>
+</div>
+</header>
+<p id="ref-note" class="ref-note" hidden></p>
+<main id="contenido" tabindex="-1" class="eq">
+<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › <a href="/guias.html">Guías</a> › <span aria-current="page">Alimentación automática</span></nav>
+<article>
+<div class="eq-head">
+<div>
+<p class="eq-kicker">Material profesional avícola</p>
+<h1>Alimentación automática de nave: silo y platos</h1>
+<p>¿Te falta tiempo para mover sacos o el pienso llega tarde al final de la nave? Son dos problemas distintos. Antes de pedir un presupuesto, comprueba dónde se interrumpe el reparto y calcula cuántos días de pienso puedes almacenar.</p>
+<p><strong>Pollos de engorde y gallinas ponedoras.</strong> Consulta aparte el <a href="#codornices">caso de la codorniz</a>.</p>
+<p class="eq-review">Revisión documental del <time datetime="2026-12-16">16 de diciembre de 2026</time>. Próxima revisión prevista para el <time datetime="2027-06-16">16 de junio de 2027</time> o antes si cambian las fichas.</p>
+</div>
+<figure>
+<img src="/img/blog/alimentacion-pollos-engorde-fases.webp" width="1200" height="675" alt="Pollos de engorde comiendo en platos rojos distribuidos a lo largo de un tubo dentro de la nave.">
+<figcaption>Línea de platos en una nave de Texas. La foto ilustra el sistema sin identificar ninguno de los modelos comparados. <a href="https://www.flickr.com/photos/usdagov/9682284804/">Bob Nichols, USDA</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Recorte, ajuste de tamaño y conversión a WebP. Licencia comprobada el 16 de diciembre de 2026.</figcaption>
+</figure>
+</div>
+<nav class="eq-links" aria-label="Secciones de la guía">
+<a href="#calcular">Calcular autonomía</a><a href="#decision">Cuándo compensa</a><a href="#recorrido">Ver el recorrido</a><a href="#tipos">Comparar sistemas</a><a href="#modelos">Marcas y modelos</a><a href="#averias">Averías</a><a href="#ofertas">Pedir presupuesto</a>
+</nav>
+<section id="decision">
+<h2>Cuándo compensa pasar de los sacos al silo</h2>
+<p>Un silo resuelve el almacenamiento a granel. El sinfín desplaza el pienso y los comederos lo ponen al alcance de las aves. Mide por separado el tiempo que dedicas a recibir, mover y repartir pienso durante una semana representativa. Anota también los derrames y los puntos donde se forman colas. Así sabrás qué parte merece la inversión.</p>
+<div class="eq-grid">
+<div>
+<h3>Primero, confirma el suministro</h3>
+<ul>
+<li>¿El camión puede entrar, maniobrar y descargar? Pide al proveedor su entrega mínima, plazo y calendario de reparto.</li>
+<li>Comprueba si la entrega cabe en el espacio libre del silo cuando aún te queda la reserva.</li>
+<li>Identifica el formato del pienso y pide que el fabricante confirme su compatibilidad con el transporte y el comedero.</li>
+</ul>
+</div>
+<div>
+<h3>Después, revisa la nave</h3>
+<ul>
+<li>Consulta con un técnico la base del silo, las cargas de la suspensión, la altura libre, puertas, ventilación y paso para limpiar.</li>
+<li>Verifica la alimentación eléctrica local y qué alternativa tienes si se corta la corriente.</li>
+<li>Pide por escrito quién atiende una avería, en cuánto tiempo y dónde guarda repuestos.</li>
+</ul>
+</div>
+</div>
+<p class="eq-note"><strong>Si trabajas por temporadas</strong>, compara las horas que ahorrarías en un año con la inversión, las revisiones y los repuestos. Un lote pequeño o intermitente puede funcionar mejor con <a href="/comparativas/comederos.html">tolvas de llenado manual</a> y un espacio adecuado para <a href="/blog/almacenar-pienso-gallinas.html">guardar los sacos</a>.</p>
+</section>
+<section id="recorrido">
+<h2>Del silo al último comedero</h2>
+<p>En esta instalación de ejemplo, un transporte lleva el pienso del silo a la nave. Un segundo mecanismo lo reparte entre los platos. Un silo lleno y una tolva abastecida todavía dejan una pregunta abierta. ¿Está llegando el pienso al último plato?</p>
+<figure class="eq-diagram">
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="trazado trazado-desc" viewBox="0 0 700 295" width="700" height="295">
+<title id="trazado">Recorrido del pienso en una línea de platos suspendida</title>
+<desc id="trazado-desc">El pienso baja del silo por la salida, sube por un sinfín hasta la tolva de línea y recorre el tubo horizontal que alimenta tres platos.</desc>
+<defs>
+<pattern id="grano" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#eaba55"/><circle cx="3" cy="3" r="1.6" fill="#94600e"/><circle cx="9" cy="9" r="1.6" fill="#94600e"/></pattern>
+<g id="plato" fill="#f3a34c" stroke="#7b4214" stroke-width="3" stroke-linejoin="round"><path d="M-9 0H9V22L27 44H-27L-9 22Z"/><path d="M-38 38H38L30 53H-30Z"/><path d="M-19 38L-8 22M19 38L8 22M0 22V38" fill="none"/></g>
+</defs>
+<g fill="none" stroke="#52725c" stroke-linejoin="round">
+<path d="M16 270H684" stroke="#b6ae90" stroke-width="4"/>
+<path d="M224 266V64L353 17H654L678 38V266" stroke="#adc1af" stroke-width="5"/>
+<path d="M409 18V164M555 18V164M639 18V164" stroke-width="2.5"/>
+<path d="M45 145V266M151 145V266M45 255L151 185M151 255L45 185" stroke-width="5"/>
+<path d="M40 57L98 31L156 57V145L110 197H86L40 145Z" fill="#dbe7db" stroke-width="4"/>
+<path d="M48 94L105 83L148 93V143L106 191H90L48 143Z" fill="url(#grano)" stroke="none"/>
+<path d="M41 59H154M40 145H156M90 29H106" stroke-width="5"/>
+<path d="M86 198H112V213H86Z" fill="#426249" stroke-width="3"/>
+<path d="M104 207L288 82V104" stroke-width="20"/>
+<path d="M104 207L288 82V104" stroke="#fdfcf5" stroke-width="12"/>
+<path d="M106 204L281 86" stroke="#aa6718" stroke-width="11" stroke-dasharray="5 6"/>
+<path d="M255 98H337L309 159H283Z" fill="#dbe7db" stroke-width="4"/>
+<path d="M272 118H319L305 152H287Z" fill="url(#grano)" stroke="none"/>
+<path d="M278 161H647V181H278Z" fill="#e8efe2" stroke-width="4"/>
+<path d="M288 171H630" stroke="#aa6718" stroke-width="9" stroke-dasharray="6 6"/>
+<path d="M638 153H663V188H638Z" fill="#507658" stroke-width="3"/>
+<path d="M158 130L208 96M186 96H208L204 114M356 145H416L401 131M416 145L401 158" stroke="#1f5e2e" stroke-width="5" stroke-linecap="round"/>
+</g>
+<use href="#plato" x="355" y="181"/><use href="#plato" x="481" y="181"/><use href="#plato" x="607" y="181"/>
+<g fill="#114925" stroke="#fffaf0" stroke-width="3">
+<circle cx="94" cy="79" r="22"/><circle cx="78" cy="215" r="22"/><circle cx="202" cy="170" r="22"/><circle cx="299" cy="70" r="22"/><circle cx="489" cy="136" r="22"/><circle cx="545" cy="235" r="22"/>
+</g>
+<g fill="#fff" font-family="sans-serif" font-weight="bold" font-size="26" text-anchor="middle">
+<text x="94" y="88">1</text><text x="78" y="224">2</text><text x="202" y="179">3</text><text x="299" y="79">4</text><text x="489" y="145">5</text><text x="545" y="244">6</text>
+</g>
+</svg>
+<figcaption>Esquema propio de Granja Rentable; no es el plano de ningún fabricante ni una instrucción de instalación.</figcaption>
+</figure>
+<ol>
+<li><strong>Silo.</strong> Guarda el pienso a granel. Para convertir metros cúbicos en kilos necesitas la densidad aparente del pienso que compras.</li>
+<li><strong>Salida o bota.</strong> Une el fondo del silo al transportador. Pide una forma de confirmar el paso del pienso desde el exterior, con todas las protecciones colocadas.</li>
+<li><strong>Sinfín de transporte.</strong> Una hélice gira dentro de un tubo. Longitud, curvas, pendiente y características del pienso condicionan lo que llega a la nave por hora.</li>
+<li><strong>Tolva de línea.</strong> En diseños que la incluyen, recibe y almacena temporalmente el pienso antes del reparto.</li>
+<li><strong>Línea de distribución.</strong> En el ejemplo, una espiral interna reparte el pienso por el tubo. El motor y el sensor de parada coordinan el llenado. Comprueba en el manual qué punto controla el arranque y cuál detiene el ciclo.</li>
+<li><strong>Platos.</strong> Revisa el acceso y el llenado al inicio, en el centro y al final. La suspensión permite variar la altura a medida que crecen los pollos y liberar espacio para limpiar.</li>
+</ol>
+<p class="eq-review">Documentación de referencia · <a href="https://www.choretime.com/product/transparent-bin-transitions-for-broilers/">Salida de silo de Chore-Time</a> y <a href="https://cdn.bigdutchman.com/fileadmin/content/poultry/products/es/engorde-de-aves-AugerMatic-Big-Dutchman-es.pdf#page=2">componentes de AugerMatic de Big Dutchman (PDF)</a>.</p>
+</section>
+<section id="tipos">
+<h2>Platos, cadena o tolvas</h2>
+<table>
+<caption>Qué observar durante un reparto y qué pedir al instalador</caption>
+<thead><tr><th scope="col">Sistema</th><th scope="col">Cómo reparte</th><th scope="col">Dónde estudiarlo</th><th scope="col">Prueba en la nave</th></tr></thead>
+<tbody>
+<tr><th scope="row">Línea de platos</th><td data-campo="Cómo reparte">Cada salida del tubo abastece un plato.</td><td data-campo="Dónde estudiarlo">Pollos de engorde en suelo. La línea se ajusta al crecimiento del lote.</td><td data-campo="Prueba en la nave">Compara el llenado entre extremos y filas. Observa si las aves alcanzan el pienso sin volcarlo.</td></tr>
+<tr><th scope="row">Canal con cadena</th><td data-campo="Cómo reparte">La cadena arrastra el pienso por un canal que vuelve a la tolva.</td><td data-campo="Dónde estudiarlo">Ponedoras con un frente de comida continuo, también en distintos niveles.</td><td data-campo="Prueba en la nave">Cronometra el paso por el circuito. Revisa las esquinas y qué tramos permiten comer por uno o por ambos lados.</td></tr>
+<tr><th scope="row">Tolvas independientes</th><td data-campo="Cómo reparte">Cada depósito alimenta su propio comedero. Se rellena a mano o desde un transporte.</td><td data-campo="Dónde estudiarlo">Lotes pequeños o intermitentes, o como paso intermedio.</td><td data-campo="Prueba en la nave">Anota los minutos de reposición y limpieza, los puntos que se vacían antes y las pérdidas al suelo.</td></tr>
+</tbody>
+</table>
+<div class="eq-grid">
+<div><h3>Pollos de engorde</h3>
+<p>Compara la altura y el nivel en todos los platos al cambiar la edad o el formato del pienso. Un acceso desigual puede concentrar aves y aumentar los derrames. Para la estirpe Ross, consulta el <a href="https://ross-na.aviagen.com/assets/Tech_Center/BB_Foreign_Language_Docs/Spanish_TechDocs/Aviagen-ROSS-Broiler-Handbook-ES.pdf#page=61">manual de Aviagen de 2025, sección 5, páginas 61 y 62 (PDF)</a>.</p></div>
+<div><h3>Gallinas ponedoras</h3>
+<p>En un aviario haz la comprobación por nivel. Aclara si la oferta expresa metros de circuito o metros de borde realmente accesibles para comer. La <a href="https://seguridadycalidadalimentaria.fundacionusal.es/wp-content/uploads/guias/gobierno/Guia_BP_bA_Bienestar_animal_GRANJAS_AVICOLAS_ASEPRHU.pdf#page=30">guía de buenas prácticas de ASEPRHU, apartado 1.6.4 (PDF)</a> describe carros de tolva, cadenas y espirales.</p></div>
+</div>
+<p class="eq-note"><strong>Antes de aceptar una cifra de aves por plato o por metro</strong>, pide el modelo, la variante, la especie, la fase o el peso final y la página del manual que la justifica. La cifra puede cambiar con el acceso a la línea y la configuración del equipo.</p>
+<h3 id="codornices">Codornices · una consulta distinta</h3>
+<p>Especifica si son codornices japonesas de puesta, reproductoras o de engorde. Anota el sistema de alojamiento, el tamaño de las aves, el acceso al borde del canal y las pérdidas durante el llenado. Pide una demostración con la granulometría y el tipo de alojamiento previstos.</p>
+<p>El <a href="https://www.fdipoultryequipment.com/wp-content/uploads/2018/10/Quail-information-pamphlet.pdf">folleto de Ford Dickison para codornices (PDF)</a> describe el sistema FDI de cadena con distribución a varios niveles en jaulas de puesta y reproducción. Ese diseño específico no acredita la idoneidad de una línea de pollos, su uso en suelo ni la compatibilidad con codornices de engorde.</p>
+<p>La <a href="https://www.efsa.europa.eu/en/plain-language-summary/welfare-quail-farm">evaluación de la EFSA sobre codorniz japonesa</a> recomienda evitar las jaulas que analiza por los riesgos para el bienestar y favorecer suelos sólidos con cama en interior. Comprueba los requisitos de tu país antes de valorar una oferta. Revisa también la <a href="/blog/codornices-alimentacion-por-etapas.html">alimentación de codornices por etapas</a>.</p>
+</section>
+<section id="calcular">
+<h2>Qué capacidad útil necesitas</h2>
+<p>Trabaja con un único lote y un único pienso. Usa las aves alojadas y el consumo previsto por ave en el día de mayor demanda, contrastado con tus registros, el proveedor y la estirpe. En engorde, la media de todo el ciclo puede ocultar la demanda final.</p>
+<p>La capacidad útil es la cantidad que realmente puedes almacenar y descargar en el sistema. Si el fabricante solo expresa el volumen, pide qué parte se aprovecha y la densidad aparente del pienso que recibirás.</p>
+<form id="autonomia" class="eq-box" autocomplete="off" novalidate hidden>
+<h3>Calculadora de autonomía del silo</h3>
+<p id="datos">Introduce valores positivos sin separador de miles. Para los decimales puedes usar coma o punto. Si tienes el consumo en gramos, divide entre 1.000 antes de anotarlo en kilos. El cálculo supone consumo constante al nivel indicado y silo lleno. No guarda ni envía tus datos.</p>
+<div class="eq-inputs">
+<label>Aves alojadas<input id="aves" type="text" inputmode="numeric" maxlength="16" required aria-describedby="datos"></label>
+<label>Consumo máximo previsto (kg/ave/día)<input id="consumo" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos"></label>
+<label>Días de autonomía deseados<input id="dias" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos"></label>
+<label>Capacidad útil del silo (kg)<input id="util" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos"></label>
+<label>Reserva que quieres conservar (kg)<input id="reserva" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos"></label>
+<label class="eq-check"><input id="sin-reserva" type="checkbox">Calcular sin reservar pienso</label>
+</div>
+<div class="eq-buttons"><button class="btn" type="submit">Calcular</button><button type="reset" class="btn sec">Borrar datos</button></div>
+<output id="resultado" for="aves consumo dias util reserva sin-reserva" aria-live="polite" aria-atomic="true"></output>
+</form>
+<noscript><p>Para hacer el cálculo a mano, usa las fórmulas y los ejemplos siguientes.</p></noscript>
+<h3>Cómo se calcula</h3>
+<dl class="eq-formulas">
+<dt>Consumo del lote en kg por día</dt><dd>Aves alojadas × consumo por ave en kg al día.</dd>
+<dt>Masa estimada en kg a partir del volumen</dt><dd>Volumen útil en m³ × densidad aparente del pienso en kg/m³.</dd>
+<dt>Días de autonomía total</dt><dd>Capacidad útil en kg ÷ consumo del lote en kg por día.</dd>
+<dt>Días antes de tocar la reserva</dt><dd>(Capacidad útil en kg − reserva en kg) ÷ consumo del lote en kg por día.</dd>
+<dt>Capacidad útil necesaria en kg</dt><dd>Consumo diario del lote en kg × días deseados + reserva en kg.</dd>
+</dl>
+<p>Si quieres saber cuándo pedir con el silo ya empezado, sustituye la capacidad útil por los kilos de pienso disponibles hoy en la fórmula de días antes de tocar la reserva. Compara el resultado con el plazo de entrega de tu proveedor.</p>
+<div class="eq-grid">
+<div><h3>Ejemplo de autonomía</h3><p>Con 1.000 aves y un consumo supuesto de 0,12 kg por ave y día, el lote consumiría 120 kg diarios. Con 3.000 kg útiles y sin reservar pienso, saldrían 25 días.</p></div>
+<div><h3>Ejemplo de capacidad</h3><p>Con 5.000 aves y 0,15 kg supuestos por ave y día, el lote consumiría 750 kg diarios. Para 7 días necesitarías 5.250 kg antes de sumar la reserva.</p></div>
+</div>
+<p class="eq-warning">Los ejemplos usan datos ficticios para explicar la aritmética. No fijan raciones, tamaños de silo ni márgenes de seguridad. Las líneas, separaciones, ventilación, cargas estructurales y potencia eléctrica requieren un estudio de la nave y de las especificaciones del modelo.</p>
+</section>
+<section id="modelos">
+<h2>Qué comparar en las fichas de fabricante</h2>
+<p>Estos ejemplos sirven para hacer preguntas concretas. Pide al distribuidor la versión para tu mercado, con el código de cada pieza, tensión, frecuencia, repuestos y servicio. Las prestaciones publicadas por el fabricante pueden depender de la configuración.</p>
+<table>
+<caption>Fuentes de fabricante consultadas el 16 de diciembre de 2026. La verificación se limita al documento indicado en cada fila.</caption>
+<thead><tr><th scope="col">Fuente y modelo</th><th scope="col">Diferencia documentada</th><th scope="col">Qué confirmar en tu oferta</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://cdn.bigdutchman.com/fileadmin/content/egg-poultry-pig/products/es/Manejo-de-aves-Manejo-de-cerdos-Almacenamiento-y-transporte-de-pienso-Big-Dutchman-es.pdf#page=2">Big Dutchman · Silos y SiloCheck AIR (PDF, pp. 2–3)</a></th><td data-campo="Diferencia documentada">El catálogo distingue chapa galvanizada y plástico reforzado con fibra de vidrio. SiloCheck AIR estima volumen por radar. UniScale y QuadScale son sistemas de pesaje.</td><td data-campo="Qué confirmar">¿El inventario se pesa o se calcula a partir del nivel? Si cambia el pienso, ¿cómo se corrige la densidad?</td></tr>
+<tr><th scope="row"><a href="https://cdn.bigdutchman.com/fileadmin/content/egg-poultry-pig/products/es/Manejo-de-aves-Manejo-de-cerdos-Almacenamiento-y-transporte-de-pienso-Big-Dutchman-es.pdf#page=4">Big Dutchman · FlexVey 75 (PDF)</a></th><td data-campo="Diferencia documentada">La tabla de espirales declara 1.900 kg/h a 0° y 1.500 kg/h a 45° con una densidad aparente de 0,65 t/m³.</td><td data-campo="Qué confirmar">Pide el caudal previsto para tu recorrido y tu pienso. No uses la cifra horizontal para una subida.</td></tr>
+<tr><th scope="row"><a href="https://www.choretime.com/product/flex-auger-fill-systems-for-broilers/">Chore-Time · FLEX-AUGER</a></th><td data-campo="Diferencia documentada">La ficha para pollos de engorde presenta una espiral sin eje. Distingue las versiones 90 Standard, High Speed y Extra High Speed.</td><td data-campo="Qué confirmar">¿Qué versión figura en el presupuesto y qué tolvas alimentará al mismo tiempo?</td></tr>
+<tr><th scope="row"><a href="https://www.bigdutchman.com/es/productos/engorde-de-aves/engorde-de-pollos/fluxx-330-360/">Big Dutchman · FLUXX 330 y 360</a></th><td data-campo="Diferencia documentada">Para pollos de engorde, la rejilla del 330 puede tener 5 o 14 brazos. La del 360 puede tener 8 o 16.</td><td data-campo="Qué confirmar">Además del diámetro, identifica la rejilla y la bandeja concretas y comprueba el acceso en cada fase.</td></tr>
+<tr><th scope="row"><a href="https://www.roxell.com/sites/default/files/roxell/TD_MiniMax_EN_USA.pdf#page=1">Roxell · MiniMax (PDF, EE. UU.)</a></th><td data-campo="Diferencia documentada">La ficha estadounidense combina 14 brazos con plato poco profundo o 10 con plato profundo.</td><td data-campo="Qué confirmar">¿La variante que se vende en tu país mantiene esa combinación? Pide la referencia local.</td></tr>
+<tr><th scope="row"><a href="https://www.choretime.com/wp-content/uploads/2026/07/chore-time-broiler-feeding-systems-ct-2613-202606-hr.pdf#page=4">Chore-Time · REVOLUTION (PDF)</a></th><td data-campo="Diferencia documentada">El catálogo de engorde distingue las versiones Floor Flood y Rotary Gate, con rejillas de 8 o 12 brazos.</td><td data-campo="Qué confirmar">Pide ver cómo varía el nivel de llenado del plato y qué piezas requiere cada versión.</td></tr>
+<tr><th scope="row"><a href="https://www.val-co.com/fuze-proline-pan-feeders/">VAL-CO · FUZE ProLine</a></th><td data-campo="Diferencia documentada">El fabricante describe seis combinaciones de plato y rejilla y tres ventanas de entrada de pienso.</td><td data-campo="Qué confirmar">¿Qué combinación se incluye y cómo se inspeccionan las entradas de pienso?</td></tr>
+<tr><th scope="row"><a href="https://exafan.com/sites/default/files/2023-04/Manual_LEO_(V02)_ESP.pdf#page=5">EXAFAN · LEO V02 (PDF)</a></th><td data-campo="Diferencia documentada">En el manual V02 la forma del alimento condiciona el uso del sinfín. La tabla de cargas incluye el peso del pienso.</td><td data-campo="Qué confirmar">Contrasta la presentación de tu pienso y la revisión vigente del manual. Encarga a un técnico el cálculo completo de cargas.</td></tr>
+<tr><th scope="row"><a href="https://bigdutchman.co.za/products/automatic-chain-feeding">Big Dutchman · CHAMPION (Sudáfrica)</a></th><td data-campo="Diferencia documentada">La ficha incluye ponedoras. El circuito combina tolva, motor, esquinas, canal y cadena.</td><td data-campo="Qué confirmar">Solicita la longitud útil, recorrido de retorno, número de motores y tramos accesibles por nivel.</td></tr>
+<tr><th scope="row"><a href="https://www.facco.net/download/ab6f1b4_layerliberaspalow.pdf#page=2">Facco · Libera Ponedoras (PDF)</a></th><td data-campo="Diferencia documentada">El apartado de alimentación describe una cadena plana con distintas velocidades de distribución.</td><td data-campo="Qué confirmar">¿Cuánto tarda en completar el reparto en cada nivel de tu instalación?</td></tr>
+</tbody>
+</table>
+<p><strong>Un caso para pedir aclaración.</strong> En el <a href="https://exafan.com/sites/default/files/2023-04/Manual_Comedero_SUPERPITO%202000_V%2802%29_ESP_A4_10112016.pdf">manual SUPERPITO 2000 de EXAFAN (PDF)</a>, la dirección del archivo indica V(02) y la portada muestra V(3). Deja pendientes las especificaciones hasta que el proveedor confirme qué versión corresponde al equipo ofertado.</p>
+<p class="eq-review">Los documentos describen componentes de distintos catálogos. No acreditan que sean intercambiables entre marcas. La selección tampoco supone una prueba independiente ni una clasificación por rendimiento.</p>
+</section>
+<section id="averias">
+<h2>Qué vigilar y cómo responder a una avería</h2>
+<p>Durante el reparto, recorre la nave por una ruta segura. Anota el momento y el lugar donde aparece cada diferencia. La observación de una zona vacía sirve para acotar la revisión, pero por sí sola no identifica el fallo.</p>
+<ul>
+<li><strong>Primeros platos llenos y últimos vacíos.</strong> Señala en qué tramo cambia el nivel y si ocurre en una sola línea o en todas. Pide al servicio técnico que revise el transporte, las tolvas y la señal del control de nivel.</li>
+<li><strong>Derrame o acumulación de finos.</strong> Registra si coincidió con un cambio de pienso, altura o edad. Comprueba desde fuera si hay signos de humedad, entradas de agua o apelmazamiento.</li>
+<li><strong>Ruido, vibración o marcha irregular.</strong> Mantén al personal alejado del equipo afectado y avisa al responsable. Deja al técnico la revisión de motores, reductores, suspensión y, en los canales, tensión, esquinas y desgaste de la cadena.</li>
+<li><strong>Corte eléctrico o falta de pienso.</strong> Pon en marcha la alternativa de reparto prevista para que todas las aves sigan teniendo acceso al alimento. Comprueba antes de alojar el lote a quién llega la alarma, quién responde y con qué medios.</li>
+</ul>
+<p>Entre lotes, ajusta la limpieza y las revisiones al manual y al plan sanitario de la granja. Deja por escrito dónde están los repuestos críticos y quién puede sustituirlos. Consulta el <a href="https://www.gov.uk/government/publications/poultry-on-farm-welfare/broiler-meat-chickens-welfare-recommendations">código inglés de bienestar de pollos de engorde, apartado de equipos automáticos</a> como referencia de manejo. Las obligaciones legales dependen del país.</p>
+<p class="eq-warning"><strong>Seguridad.</strong> Una parada del motor no impide un arranque inesperado. No retires protecciones, introduzcas las manos en el mecanismo ni entres en el silo para deshacer un atasco. El personal competente debe aislar y bloquear las energías antes de intervenir conforme al manual y a la normativa local. Consulta el <a href="https://www.insst.es/stp/binvac/atrapamiento-en-un-sinfin">caso de atrapamiento documentado por el INSST</a> y la <a href="https://www.osha.gov/sites/default/files/publications/GRAINSTORAGEFACTSHEET.pdf">ficha de OSHA sobre riesgos en silos (PDF)</a>.</p>
+</section>
+<section id="ofertas">
+<h2>Cómo pedir dos presupuestos comparables</h2>
+<p>Entrega a ambos proveedores la misma descripción de la nave y exige que cada uno identifique por escrito lo incluido, lo excluido y lo pendiente de medir. Una partida que falta en una oferta debe quedar pendiente de valorar. Asignarle un coste de cero falsearía la comparación.</p>
+<ol>
+<li><strong>Nave y lote.</strong> Lugar, medidas, especie, aves alojadas, edad o peso final, formato del pienso y programa de reparto.</li>
+<li><strong>Equipos.</strong> Marca, código y variante de silo, transporte, tolvas, platos o canal, motores, control y alarmas.</li>
+<li><strong>Cantidades.</strong> Número y longitud de líneas, platos o metros de canal, soportes, suspensión y cuadro eléctrico.</li>
+<li><strong>Obra y puesta en marcha.</strong> Base del silo, instalación, conexión eléctrica, pruebas, documentación y formación.</li>
+<li><strong>Entrega y condiciones.</strong> Moneda, país, fecha y validez, transporte, descarga, impuestos y plazo.</li>
+<li><strong>Garantía.</strong> Responsable, fecha de inicio, alcance y exclusiones.</li>
+<li><strong>Asistencia.</strong> Repuestos críticos, disponibilidad, tiempo de respuesta y coste del desplazamiento.</li>
+<li><strong>Costes de uso.</strong> Consumo eléctrico, revisiones y piezas de desgaste en el mismo período.</li>
+<li><strong>Exclusiones.</strong> Presupuesto separado de cada partida necesaria que no esté incluida.</li>
+</ol>
+<h3>Dos cuentas para la negociación</h3>
+<dl class="eq-formulas">
+<dt>Inversión por ave alojada</dt>
+<dd>Total de la oferta con el mismo alcance, moneda e impuestos ÷ aves alojadas en esa nave.</dd>
+<dt>Energía por motor en kWh</dt>
+<dd>Potencia eléctrica media de entrada en kW × horas reales de marcha. Suma el resultado de cada motor y multiplica por la tarifa por kWh del período para estimar el coste variable.</dd>
+</dl>
+<p>La potencia mecánica de salida que figura en una placa puede diferir de la eléctrica que consume el motor. Si solo tienes una potencia nominal, pide una estimación a la carga prevista o una medición. Cuenta únicamente las horas de funcionamiento. Mantén separadas la inversión inicial y las facturas anuales.</p>
+<h3>Errores que conviene detectar antes de firmar</h3>
+<ul>
+<li>Comparar solo el precio del plato cuando una oferta deja fuera transporte, control o instalación.</li>
+<li>Confundir capacidad nominal, volumen útil y kilos de pienso disponibles o usar la media de todo el ciclo en el día de mayor demanda.</li>
+<li>Copiar el número de comederos de otra especie, aceptar un modelo sin variante o dar por hecho que el camión entra.</li>
+<li>Contar con asistencia sin plazo acordado o con un respaldo eléctrico que nadie ha comprobado.</li>
+</ul>
+<p class="eq-note"><strong>Precios y opiniones.</strong> En esta revisión no encontramos precios que identificaran la variante, el país, la fecha, los impuestos, el transporte y la instalación de un proyecto comparable. Tampoco contamos con testimonios autorizados y atribuibles ni con valoraciones verificables para estos equipos.</p>
+</section>
+<section class="eq-end">
+<h2>Fuentes, alcance y correcciones</h2>
+<p>La revisión del 16 de diciembre de 2026 se basa en los documentos enlazados en cada apartado y en la tabla de modelos. Las fórmulas son cálculos aritméticos de Granja Rentable. El diseño de la instalación, la electricidad, la estructura, los trabajos en altura y la normativa local requieren profesionales competentes en tu país.</p>
+<p>Juan es creador educativo de avicultura. No es veterinario, instalador ni avicultor en activo. No ha probado estos equipos para la guía. Si detectas un cambio, <a href="/contacto.html">envíanos una corrección</a> con modelo, variante, país, documento oficial y fecha.</p>
+<h3>Para revisar la nave completa</h3>
+<ul>
+<li><a href="/blog/#rutas-profesionales">Ver las guías de equipos, escalas y datos del lote</a></li>
+<li><a href="/blog/ventilacion-amoniaco-gallinero.html">Ventilación y amoniaco en el gallinero</a></li>
+<li><a href="/blog/agua-pollos-engorde-bebederos-manejo.html">Agua y bebederos en pollos de engorde</a></li>
+<li><a href="/blog/cuanto-cuesta-producir-docena-huevos.html">Coste por docena de huevos</a></li>
+<li><a href="/calculadoras.html">Calculadoras de Granja Rentable</a></li>
+</ul>
+<p><a href="#contenido">Volver al inicio de la guía</a> · <a href="/guias.html">Todas las guías</a></p>
+</section>
+</article>
+</main>
+<script>
+(() => {
+  'use strict';
+  const form = document.getElementById('autonomia');
+  const salida = document.getElementById('resultado');
+  const sinReserva = document.getElementById('sin-reserva');
+  const campos = ['aves', 'consumo', 'dias', 'util', 'reserva'].map(id => document.getElementById(id));
+  const formato = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 4, useGrouping: true });
+  const mostrar = n => n > 0 && n < 0.0001 ? 'menos de 0,0001' : formato.format(n);
+  function limpiar() {
+    salida.textContent = '';
+    salida.className = '';
+    for (const campo of campos) campo.removeAttribute('aria-invalid');
+  }
+  function cambiarReserva() {
+    const reserva = campos[4];
+    reserva.disabled = sinReserva.checked;
+    if (reserva.disabled) reserva.value = '';
+    limpiar();
+  }
+  function error(campo, texto) {
+    salida.className = 'error';
+    salida.textContent = texto;
+    campo.setAttribute('aria-invalid', 'true');
+    campo.focus();
+  }
+  form.addEventListener('input', limpiar);
+  sinReserva.addEventListener('change', cambiarReserva);
+  form.addEventListener('reset', () => {
+    campos[4].disabled = false;
+    limpiar();
+  });
+  form.addEventListener('submit', evento => {
+    evento.preventDefault();
+    limpiar();
+    const datos = [];
+    for (const campo of campos) {
+      if (campo.id === 'reserva' && sinReserva.checked) {
+        datos.push(0);
+        continue;
+      }
+      const valor = campo.value.trim().replace(',', '.');
+      const n = Number(valor);
+      if (campo.id === 'aves' && (!/^\d+$/.test(valor) || !Number.isSafeInteger(n) || n < 1)) {
+        return error(campo, 'Introduce una cantidad entera de aves mayor que cero, sin separadores.');
+      }
+      if (!/^(?:\d+(?:\.\d+)?|\.\d+)$/.test(valor) || !(n > 0) || n > Number.MAX_SAFE_INTEGER) {
+        return error(campo, campo.id === 'reserva'
+          ? 'Indica una reserva positiva o marca «Calcular sin reservar pienso».'
+          : 'Revisa el campo señalado. Escribe una cantidad positiva sin separadores de miles.');
+      }
+      datos.push(n);
+    }
+    const [aves, consumo, dias, util, reserva] = datos;
+    if (reserva > util) return error(campos[4], 'La reserva supera la capacidad útil del silo.');
+    const diario = aves * consumo;
+    const bruto = util / diario;
+    const disponible = (util - reserva) / diario;
+    const base = diario * dias;
+    const necesario = base + reserva;
+    if ([diario, bruto, disponible, base, necesario].some(n => !Number.isFinite(n) || n > Number.MAX_SAFE_INTEGER)) {
+      return error(campos[1], 'Las cifras exceden el alcance del cálculo. Revisa las unidades y los decimales.');
+    }
+    salida.textContent = [
+      'Consumo del lote · ' + mostrar(diario) + ' kg/día',
+      'Autonomía total · ' + mostrar(bruto) + ' días',
+      'Antes de tocar la reserva · ' + mostrar(disponible) + ' días',
+      'Capacidad necesaria sin reserva · ' + mostrar(base) + ' kg',
+      'Capacidad necesaria con la reserva indicada · ' + mostrar(necesario) + ' kg'
+    ].join('\n');
+  });
+  cambiarReserva();
+  form.hidden = false;
+})();
+</script>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div>
+<p class="foot-brand">Granja Rentable</p>
+<p>Juan Pablo González García<br>NIF 78701119H<br>Calle Juan Rumeu García 6 bajo<br>38008 Santa Cruz de Tenerife, España</p>
+<p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
+</div>
+<div>
+<!-- pie-sitio:inicio -->
+<div class="foot-grupos">
+<div>
+<p class="foot-brand">Razas</p>
+<ul>
+<li><a href="/razas.html">Razas de gallinas</a></li>
+<li><a href="/pollos-engorde.html">Pollos de engorde</a></li>
+<li><a href="/razas.html#gallos">Gallos</a></li>
+<li><a href="/razas.html#comparar-razas">Comparar razas</a></li>
+<li><a href="/test-razas.html">¿Qué raza me conviene?</a></li>
+<li><a href="/criaderos.html">Criaderos por país</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Guías</p>
+<ul>
+<li><a href="/guias.html">Guías prácticas</a></li>
+<li><a href="/blog/">Artículos</a></li>
+<li><a href="/blog/proteina.html">Proteína y forraje</a></li>
+<li><a href="/enfermedades.html">Enfermedades</a></li>
+<li><a href="/curso.html">Curso gratis</a></li>
+<li><a href="/youtube/">Recursos de los vídeos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Ebooks y tienda</p>
+<ul>
+<li><a href="/ebooks/">Ebooks</a></li>
+<li><a href="/tienda/">Material avícola en Amazon</a></li>
+<li><a href="/comparativas.html">Comparativas con vídeo</a></li>
+<li><a href="/tienda/merchandising/">Ropa y regalos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Herramientas</p>
+<ul>
+<li><a href="/calculadora.html">Calculadora de rentabilidad</a></li>
+<li><a href="/calculadoras.html">Calculadoras y calendario</a></li>
+<li><a href="/hoja-registro-puesta.html">Hoja semanal de puesta</a></li>
+<li><a href="/lista.html">Lista y calendario</a></li>
+<li><a href="/app.html">Aplicaciones</a></li>
+<li><a href="/descargas/">Descargas gratis</a></li>
+<li><a href="/juegos.html">Juegos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Sobre y legal</p>
+<ul>
+<li><a href="/quienes-somos.html">Quiénes somos</a></li>
+<li><a href="/contacto.html">Contacto</a></li>
+<li><a href="/faq.html">Preguntas frecuentes</a></li>
+<li><a href="/cuenta.html">Mi cuenta</a></li>
+<li><a href="/afiliados.html">Afiliados</a></li>
+<li><a href="/registro.html">Regístrate</a></li>
+<li><a href="/aviso-legal.html">Aviso legal</a></li>
+<li><a href="/privacidad.html">Privacidad</a></li>
+<li><a href="/cookies.html">Cookies</a></li>
+<li><a href="/condiciones-venta.html">Condiciones de venta</a></li>
+<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>
+<li><a href="#" data-cookie-config>Configurar cookies</a></li>
+<li><a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp +34 656 267 726</a></li>
+<li><a data-social="youtube" href="https://www.youtube.com/@GranjaRentable">YouTube</a></li>
+<li><a data-social="facebook" href="https://www.facebook.com/GranjaRentable">Facebook</a></li>
+<li><a data-social="instagram" href="https://www.instagram.com/granjarentable">Instagram</a></li>
+<li><a data-social="x" href="https://x.com/juanpab10242455">X</a></li>
+<li><a data-social="tiktok" href="https://www.tiktok.com/@granjarentable">TikTok</a></li>
+</ul>
+</div>
+</div>
+<!-- pie-sitio:fin -->
+</div>
+</div>
+<p class="copy wrap">© 2026 Granja Rentable.</p>
+</footer>
+<script src="../js/config.js?v=20261214-nav"></script>
+<script src="../js/app.js?v=20261214-nav"></script>
+<script src="../js/site.js?v=20261214-nav"></script>
+</body>
+</html>
