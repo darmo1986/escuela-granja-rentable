@@ -7,14 +7,19 @@ const assert = require('node:assert/strict');
 
 const root = path.join(__dirname, '../..');
 const html = fs.readFileSync(path.join(root, 'datos-del-lote/index.html'), 'utf8');
-assert.deepEqual(html.match(/<meta name="robots"[^>]+>/g), ['<meta name="robots" content="noindex,follow">']);
+assert.deepEqual(html.match(/<meta name="robots"[^>]+>/g), ['<meta name="robots" content="index,follow">']);
 assert.match(html, /rel="canonical" href="https:\/\/granjarentable\.com\/datos-del-lote\/"/);
 assert.doesNotMatch(html, /veterinaria-avicola|38\.260 hembras/i);
 assert.match(html, /188\.099 registros semanales de 11\.729 gallinas/);
 assert.match(html, /38\.260 registros de pedigrí/);
-const mapa = path.join(root, 'sitemap.xml');
-if (fs.existsSync(mapa)) {
-  assert.doesNotMatch(fs.readFileSync(mapa, 'utf8'), /<loc>[^<]*\/(?:datos-del-lote|veterinaria-avicola)(?:\/|<)/);
+const destino = 'datos-del-lote/';
+const mapa = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
+assert.equal(mapa.split('<loc>https://granjarentable.com/'+destino+'</loc>').length, 2);
+assert(!mapa.includes('<loc>https://granjarentable.com/'+destino+'index.html</loc>'));
+const guias = fs.readFileSync(path.join(root, 'guias.html'), 'utf8');
+assert.equal(guias.split('data-guide href="'+destino+'"').length, 2);
+for (const marca of ['<header class="top">','<footer class="foot">','id="site-nav"','class="brand"','js/boot.js','js/config.js','js/app.js','js/site.js']) {
+  assert.equal(html.split(marca).length,2,marca);
 }
 const bloque = html.match(/<div class="aportes"[\s\S]*?<script>([\s\S]*?)<\/script>/);
 assert.ok(bloque);
