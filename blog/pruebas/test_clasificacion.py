@@ -79,16 +79,17 @@ class Etiquetas(unittest.TestCase):
     def test_navegacion_profesional_sin_javascript(self):
         self.assertEqual(g.ruta_profesional([]), "")
         datos = [
-            {"titulo": "Escalas", "href": "/granja-avicola-escalas/"},
-            {"titulo": "A < B", "href": "/material-profesional/equipo-codornices.html"},
+            {"titulo": "Zona", "href": "/zona-academica-avicola/"},
+            {"titulo": "A < B", "href": "/datos-del-lote/"},
+            {"titulo": "Alimentación", "href": "/material-profesional/alimentacion-automatica.html"},
             {"titulo": "Clima", "href": "/material-profesional/clima-de-nave.html"}
         ]
         nav = g.ruta_profesional(datos)
         self.assertEqual(nav.count("<li>"), 3)
-        self.assertLess(nav.index("Clima"), nav.index("A &lt; B"))
-        self.assertLess(nav.index("A &lt; B"), nav.index("Escalas"))
-        self.assertNotIn("Clima", g.ruta_profesional(datos, "codornices"))
-        self.assertNotIn("equipo-codornices", g.ruta_profesional(datos, "engorde"))
+        self.assertLess(nav.index("Alimentación"), nav.index("A &lt; B"))
+        self.assertLess(nav.index("A &lt; B"), nav.index("Zona"))
+        self.assertNotIn("Clima", nav)
+        self.assertEqual(g.ruta_profesional(datos, "codornices").count("<li>"), 3)
         self.assertFalse(g.ruta_profesional(datos, "gallos"))
 
     def test_recursos_excluidos(self):

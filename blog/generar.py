@@ -2297,20 +2297,9 @@ class DatosLectura(MetadatosSitemap):
 # El orden del programa de lectura es independiente de la fecha de cada artículo.
 AVES_LOTE = ["pollos", "gallinas", "codornices"]
 NAVES = ["mediana", "grande-profesional"]
-ESCALAS = ["pequena", *NAVES]
 PROFESIONALES = {
     # Ruta local: sección, aves tratadas, temas y escenarios editoriales de escala.
     "material-profesional/alimentacion-automatica.html": ("Material y equipos", AVES_LOTE, ["material", "alimentacion"], NAVES),
-    "material-profesional/clima-de-nave.html": ("Material y equipos", ["pollos", "gallinas"], ["material", "instalaciones"], NAVES),
-    "material-profesional/lineas-de-bebederos.html": ("Material y equipos", ["pollos", "gallinas"], ["material", "manejo"], NAVES),
-    "material-profesional/recogida-clasificacion-huevos.html": ("Material y equipos", ["gallinas"], ["material", "negocio-profesional"], NAVES),
-    "material-profesional/incubacion-por-tandas.html": ("Material y equipos", ["gallinas", "codornices"], ["material", "incubacion"], ["pequena", "mediana"]),
-    "material-profesional/equipo-codornices.html": ("Material y equipos", ["codornices"], ["material", "instalaciones"], ["mediana"]),
-    "granja-avicola-escalas/index.html": ("Saltos de escala", AVES_LOTE, ["negocio-profesional"], ESCALAS),
-    "granja-avicola-escalas/gallinas-ponedoras.html": ("Saltos de escala", ["gallinas"], ["negocio-profesional", "instalaciones"], ESCALAS),
-    "granja-avicola-escalas/pollos-engorde.html": ("Saltos de escala", ["pollos"], ["negocio-profesional", "instalaciones"], ESCALAS),
-    "granja-avicola-escalas/codornices.html": ("Saltos de escala", ["codornices"], ["negocio-profesional", "instalaciones"], ESCALAS),
-    "material-profesional/maquinaria-de-nave.html": ("Material y equipos", AVES_LOTE, ["material", "instalaciones"], NAVES),
     "datos-del-lote/index.html": ("Datos del lote", AVES_LOTE, ["calculadoras", "manejo"], ["todos"]),
     "zona-academica-avicola/index.html": ("Zona académica", AVES_LOTE, ["calculadoras", "salud"], ["todos"]),
 }
@@ -2335,7 +2324,7 @@ def ruta_profesional(recursos, categoria=""):
     if not enlaces:
         return ""
     return ('<nav class="panel blog-rutas" aria-labelledby="rutas-profesionales">'
-            '<h2 id="rutas-profesionales">Equipos, escalas y datos del lote</h2><ul>'
+            '<h2 id="rutas-profesionales">Equipos y datos del lote</h2><ul>'
             + "".join(enlaces) + "</ul></nav>")
 
 
