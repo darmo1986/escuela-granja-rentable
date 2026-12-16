@@ -112,3 +112,7 @@ main > section { margin-top: 2rem; }
   .post-body { padding: 0; box-shadow: none; }
 }
 
+/* Sin JavaScript, el menú abierto debe desplazarse con la página del blog. */
+@media screen and (max-width: 1039px) {
+  html:not(.js) body[data-root="../"] > header.top { position: static; }
+}

@@ -1,0 +1,105 @@
+"""Prueba las fuentes y la salida del generador en memoria. No modifica la web."""
+import json
+import re
+import sys
+import unittest
+from pathlib import Path
+from xml.etree import ElementTree
+
+RAIZ = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(RAIZ / "blog"))
+import generar as g
+
+
+def indice(html):
+    return json.loads(re.search(r'data-blog-indice>(.*?)</script>', html, re.S)[1])
+
+
+class Etiquetas(unittest.TestCase):
+    def test_validacion(self):
+        legado = dict(especies=["pollos"], temas=["manejo", "salud"], nivel="inicio")
+        self.assertEqual(g.clasificar({}, "post", legado), legado)
+        self.assertEqual(g.clasificar({"nivel": "mediana"}, "post", legado)["nivel"], "mediana")
+        self.assertFalse(g.clasificar({}, "borrador")["temas"])
+        for error in ({}, {"especies": "pollos"}, {"especies": ["ave"]}, {"nivel": ["todos"]},
+                      {"nivel": "profesional"}, {"temas": []}, {"temas": ["salud", "salud"]},
+                      {"temas": ["salud", "empezar", "instalaciones", "manejo"]}):
+            with self.subTest(error=error), self.assertRaises(g.Fallo):
+                g.clasificar(error, "post", legado if error else None, exigir=True)
+
+    def test_relacionados_con_orden_editorial(self):
+        def post(slug, **cambios):
+            return {**dict(slug=slug, categoria="salud", especies=["pollos"],
+                           temas=["manejo"], nivel="todos", publicar=True), **cambios}
+        origen = post("a", relacionados=["b"])
+        candidatos = [origen, post("d", especies=["codornices"], temas=["instalaciones"]),
+                      post("c", categoria="engorde"), post("b", temas=["material"]),
+                      post("retirado", noindex=True), post("borrador", publicar=False)]
+        self.assertEqual([p["slug"] for p in g.relacionados(origen, candidatos)], ["b", "c", "d"])
+
+    def test_filtros_vacios_y_noindex(self):
+        post = dict(slug="codorniz", titulo="Codorniz", descripcion="Alojamiento",
+                    categoria="codornices", especies=["codornices"], temas=["instalaciones"],
+                    nivel="pequena", publicar=True)
+        salida = g.buscador_blog([post, {**post, "slug": "otro", "noindex": True, "especies": ["patos"]}])
+        self.assertIn("Pequeña explotación", salida)
+        self.assertNotIn("Gran explotación", salida)
+        self.assertNotIn("Patos", salida)
+        self.assertNotIn("Pavos", salida)
+        self.assertEqual(len(indice(salida)), 1)
+
+    def test_recursos_excluidos(self):
+        pagina = '<link rel="canonical" href="' + g.SITIO + '/razas/prueba.html"><h1>Raza</h1>'
+        for extra in ('<meta name="robots" content="noindex">', '<meta http-equiv="refresh" content="0">'):
+            datos = g.recursos_busqueda(RAIZ, {"razas/prueba.html": pagina + extra, "tienda/x.html": pagina})
+            self.assertFalse(any(f["href"] == "/razas/prueba.html" for f in datos))
+
+
+class Salida(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.posts, errores = g.cargar_posts(RAIZ, False)
+        if errores:
+            raise AssertionError(errores)
+        errores, cls.archivos, _ = g.planificar(RAIZ)
+        if errores:
+            raise AssertionError(errores)
+        cls.indice = indice(cls.archivos["blog/index.html"])
+        cls.rutas = {f["href"] for f in cls.indice}
+
+    def test_cobertura_y_migas(self):
+        self.assertEqual(len(self.rutas), len(self.indice))
+        self.assertEqual(len(g.CATS), 8)
+        for post in self.posts:
+            ruta = g.url_post(post["slug"])
+            if post["noindex"] or not post["publicar"]:
+                self.assertNotIn(ruta, self.rutas)
+                continue
+            self.assertTrue(post["nivel"] and post["especies"] and post["temas"], ruta)
+            self.assertIn(ruta, self.rutas)
+            categoria = "/blog/" + g.CATS[post["categoria"]]["slug"] + ".html"
+            pagina = self.archivos[ruta[1:]]
+            self.assertIn(f'<link rel="canonical" href="{g.SITIO}{ruta}">', pagina)
+            self.assertIn(f'<span aria-current="page">{g.esc(post["titulo"])}</span>', pagina)
+            bloques = [json.loads(b) for b in re.findall(r'application/ld\+json">(.*?)</script>', pagina, re.S)]
+            migas = next(b["itemListElement"] for b in bloques if b["@type"] == "BreadcrumbList")
+            self.assertEqual([p["item"] for p in migas],
+                             [g.SITIO + r for r in ["/", "/blog/", categoria, ruta]])
+            self.assertEqual([p["position"] for p in migas], [1, 2, 3, 4])
+            categoria_html = self.archivos[categoria[1:]]
+            self.assertEqual(categoria_html.count(f'<h3><a href="{ruta}">'), 1, ruta)
+            self.assertEqual(categoria_html.count("data-blog-indice>"), 1)
+
+    def test_recursos_reales_y_sitemap_limpio(self):
+        for ruta in (*g.GUIAS_HEREDADAS, "guias.html", "calculadoras.html", "normativa-avicola/index.html",
+                     "razas.html", "enfermedades.html"):
+            self.assertIn("/" + ruta, self.rutas)
+        xml = ElementTree.fromstring(self.archivos["sitemap.xml"])
+        for loc in xml.findall(".//{*}loc"):
+            if loc.text.startswith(g.SITIO + "/blog/"):
+                self.assertNotIn("?", loc.text)
+                self.assertNotIn("#", loc.text)
+
+
+if __name__ == "__main__":
+    unittest.main()

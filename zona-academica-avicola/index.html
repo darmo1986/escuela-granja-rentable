@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zona académica de avicultura | Granja Rentable</title>
+<meta name="description" content="Metodología para profesionales avícolas: controla denominadores, interpreta la evidencia por especie y documenta decisiones con una ficha imprimible.">
+<meta name="author" content="Equipo editorial Granja Rentable">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://granjarentable.com/zona-academica-avicola/">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/css/estilo.css?v=20261214-menu">
+<style>
+.ac-main,.ac-wrap{width:min(100% - 2rem,68rem);margin-inline:auto}
+.ac-hero{background:var(--gd,#173d2b);color:white;border-bottom:4px solid #d5ad50;padding:2rem 0}
+.ac-hero a,.ac-hero h1{color:white}
+.ac-hero a{display:inline-flex;align-items:center;gap:.8rem;min-height:44px;font-weight:700}
+.ac-hero img{width:3.75rem;height:3.75rem;background:white;border-radius:.65rem}
+.ac-hero h1{font-size:clamp(2rem,5vw,3rem);margin:.75rem 0 .4rem;line-height:1.13}
+.ac-hero p{max-width:65ch;margin:0;color:#f1e7c9}
+.ac-main{overflow-wrap:anywhere}
+.ac-main section{margin:2rem 0;scroll-margin:1rem}
+.ac-main p,.ac-main li{max-width:78ch}
+.ac-main nav{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.25rem 0}
+.ac-main nav a{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .65rem;background:var(--gl,#e5f2e7);color:var(--gd,#173d2b);border-radius:.5rem}
+.ac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem}
+.ac-card,.ac-note,.ac-sheet{padding:.85rem 1rem;border:1px solid #aebfb2;border-radius:.65rem;background:white;color:#1b3325}
+.ac-card h3{margin:.25rem 0 .5rem}
+.ac-note{background:#edf5ee;border-left:4px solid #287343}
+.ac-sheet{max-width:45rem}
+.ac-sheet label{display:block;font-weight:650;margin:.4rem 0}
+.ac-sheet input,.ac-sheet textarea{width:100%;margin-top:.2rem;font-size:1rem}
+.ac-sheet small{display:block}
+.ac-calc .ac-grid{margin:.65rem 0}
+.ac-calc label{font-weight:650}
+.ac-calc input{display:block;width:100%;margin-top:.25rem;font-size:1rem}
+.ac-calc button{min-height:44px;background:var(--gd,#173d2b);color:white;border:0;border-radius:.5rem;padding:.4rem .8rem;font:inherit;font-weight:650;cursor:pointer;margin:.25rem .25rem .25rem 0}
+.ac-calc [aria-invalid=true]{border:2px solid #a32d25}
+.ac-calc output{display:block;padding:.65rem;background:#edf5ee;margin-top:.6rem;white-space:pre-line}
+.ac-main :focus-visible,.ac-hero :focus-visible{outline:3px solid #946b10;outline-offset:3px}
+footer.ac-wrap{padding:1.25rem 0;border-top:1px solid #aebfb2}
+@page{size:A4;margin:13mm}
+@media print{
+ body{margin:0;background:white;color:black}
+ .ac-hero,body>a,.ac-main>nav,.ac-main>section:not(#ficha),footer.ac-wrap,#buscar-indicadores{display:none!important}
+ .ac-main{width:100%}#ficha{margin:0} .ac-sheet{border:0;padding:0;max-width:none}
+ .ac-print{display:grid;grid-template-columns:1fr 1fr;gap:6pt 12pt}
+ .ac-sheet small{display:none}
+ .ac-sheet input,.ac-sheet textarea{border:1px solid #555;box-shadow:none;outline:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="ac-hero"><div class="ac-wrap">
+<a href="/"><img src="/img/logo-claro.svg" alt="" width="60" height="60">Granja Rentable</a>
+<h1>Zona académica de avicultura</h1>
+<p>Biblioteca de consulta para profesionales de avicultura. Lee datos de lote, contrasta evidencia y documenta decisiones.</p>
+</div></header>
+<main id="contenido" class="ac-main">
+<nav aria-label="En esta página">
+<a href="#criterio">Método</a><a href="#especies">Por especie</a><a href="#ejemplo">Caso resuelto</a><a href="#cobertura">Proporción y cobertura</a><a href="#aritmetica">Indicadores de registro</a><a href="#bioseguridad">Bioseguridad</a><a href="#glosario">Glosario</a><a href="#ficha">Ficha A4</a><a href="#fuentes">Fuentes</a>
+</nav>
+<aside class="ac-card ac-calc" id="buscar-indicadores" hidden>
+<label for="tema-academico">Buscar una sección o un término</label>
+<input id="tema-academico" type="search" autocomplete="off" placeholder="Ej.: denominador, conversión, bioseguridad">
+<p id="tema-estado" role="status" aria-live="polite">Escribe una palabra. La lectura completa queda debajo.</p>
+<ul id="tema-resultados"></ul>
+</aside>
+<section id="criterio">
+<h2>De la pregunta al resultado interpretable</h2>
+<p class="ac-note">Para veterinarios avícolas, responsables técnicos y lectores avanzados. Autor: Equipo editorial Granja Rentable. Revisión documental: <time datetime="2026-12-16">16 de diciembre de 2026</time>. Pendiente de revisión profesional externa; no es una consulta ni una guía clínica.</p>
+<ol>
+<li><strong>Define la unidad antes de contar.</strong> Especie, orientación, edad, período y unidad de observación (ave, corral, nave o lote). Si el dato viene de un contador común de nave, no lo conviertas en observaciones individuales independientes.</li>
+<li><strong>Conserva las piezas de la razón.</strong> Anota numerador, denominador, unidades, procedencia de los datos y cobertura. Describe qué excluiste y por qué. «No observado» no equivale a cero.</li>
+<li><strong>Compara lo comparable.</strong> Misma definición, intervalo, población y medición. Si hay composiciones distintas por edad, sistema o procedencia, presenta primero los estratos y después el resumen, con sus pesos.</li>
+<li><strong>Separa observación, interpretación y verificación.</strong> Explica el patrón, apunta alternativas plausibles y deja por escrito lo que falta. Una diferencia observada no identifica por sí sola el motivo.</li>
+</ol>
+<p><a href="https://equator-network.org/reporting-guidelines/strobe-vet-statement/">STROBE-Vet</a> orienta cómo comunicar estudios observacionales; <a href="https://pubmed.ncbi.nlm.nih.gov/20002546/">REFLECT</a> (<a href="https://doi.org/10.1111/j.1939-1676.2009.0441.x">DOI del artículo</a>), ensayos aleatorizados en producción animal y seguridad alimentaria. No son escalas de calidad ni validan por sí solas las conclusiones de un estudio.</p>
+</section>
+<section id="especies">
+<h2>Indicadores: qué comparar por especie</h2>
+<div class="ac-grid">
+<article class="ac-card"><h3>Pollo de engorde</h3><p>Al comparar conversión (kg de pienso por kg de ganancia), anota pesaje, edad, fechas, retiros y criterio respecto a las bajas. No mezcles ganancia del lote con peso comercial entregado.</p><p><a href="/blog/conversion-alimenticia-pollos-engorde.html">Ver la guía de conversión alimenticia</a>. <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7788">EFSA 7788: bienestar de pollos de engorde</a> (<a href="https://www.efsa.europa.eu/sites/default/files/2023-02/efs2-7788.pdf">texto íntegro en PDF</a>).</p></article>
+<article class="ac-card"><h3>Gallina ponedora o reproductora</h3><p>Para puesta usa días-hembra y distingue total de huevos, vendibles e incubables. En lotes reproductores separa nacidos sobre colocados de nacidos sobre los clasificados como fértiles e indica el método de clasificación.</p><p><a href="/blog/negocio-venta-huevos-fertiles.html">Ver los dos denominadores en la guía de huevos fértiles</a>. <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7789">EFSA 7789: bienestar de ponedoras</a> (<a href="https://www.efsa.europa.eu/en/plain-language-summary/welfare-laying-hens">resumen oficial</a>).</p></article>
+<article class="ac-card"><h3>Codorniz japonesa</h3><p>Para carne conserva línea, edad, sexo y origen de los pesajes. Para puesta e incubación conserva denominadores y orientación productiva. No importes referencias de gallina ni de otras codornices.</p><p><a href="https://www.efsa.europa.eu/en/efsajournal/pub/7992">EFSA 7992: bienestar, apartado de codornices</a> (<a href="https://www.efsa.europa.eu/en/plain-language-summary/welfare-quail-farm">resumen oficial de codornices</a>). <a href="https://www.jstage.jst.go.jp/article/jpsa/58/2/58_0200020/_html/-char/en">Haqani y colaboradores: crecimiento de líneas de codorniz japonesa</a>.</p></article>
+</div>
+<p>No se ofrecen umbrales universales. Patos y pavos no están cubiertos. <strong>Datos del lote</strong>, herramienta de cálculo independiente, sigue en borrador y no está disponible en la web pública.</p>
+</section>
+<section id="ejemplo">
+<h2>Caso resuelto: no conviertas una ausencia de datos en una mejora</h2>
+<p>Ejemplo simulado de una observación binaria de bienestar en dos semanas: 12 de 80 aves evaluadas la primera y 9 de 45 la segunda. La proporción observada pasa de 15 % a 20 %, aunque el recuento baja. Si las dos semanas tenían 100 aves elegibles, la cobertura cae de 80 % a 45 %.</p>
+<p>Conclusión defendible: <strong>la proporción aumentó entre las aves evaluadas</strong>. No sabemos si aumentó en el conjunto. Antes de decidir, verifica si cambiaron el corral observado, el criterio, el observador o el sistema de selección. Para describir el grupo no evaluado, registra «desconocido», no «sin hallazgo».</p>
+</section>
+<section id="cobertura">
+<h2>Calcula la proporción observada y la cobertura</h2>
+<p>Usa <strong>una sola vez cada ave</strong>, del mismo recinto o cohorte y en la misma ventana (anota inicio y cierre). Define primero el hallazgo que vas a contar. «Presentes» son las aves elegibles en esa ventana; «observadas», las realmente evaluadas; «con el hallazgo», las observadas que cumplen esa definición. No uses aquí recuentos de visitas ni sumas de varios días que repitan las mismas aves.</p>
+<p><strong>A mano:</strong> proporción observada = aves con el hallazgo ÷ observadas × 100. Cobertura = observadas ÷ presentes × 100. Con cero observadas no se da una proporción: registra «0 aves observadas» y el total presente, si lo conoces. Sin datos no anotes cero. Estos resultados no identifican una causa ni son un diagnóstico.</p>
+<noscript><p>El cálculo interactivo necesita JavaScript. Puedes usar las fórmulas anteriores y comprobarlas con el caso resuelto: 12 de 80 observadas entre 100 presentes son 15 % de proporción observada y 80 % de cobertura.</p></noscript>
+<form id="cobertura-form" class="ac-card ac-calc" hidden>
+<p id="cobertura-ayuda">Usa números enteros sin puntos ni comas. El ejemplo usa datos simulados y se calcula en esta página sin enviar ni guardar nada.</p>
+<div class="ac-grid">
+<label>Aves presentes<input name="presentes" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+<label>Aves observadas<input name="observadas" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+<label>Observadas con el hallazgo<input name="hallazgo" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+</div>
+<button type="submit">Calcular</button>
+<button type="button" id="cobertura-ejemplo">Ejemplo simulado</button>
+<button type="reset">Limpiar</button>
+<output id="cobertura-resultado" role="status" aria-live="polite" aria-atomic="true">Introduce los recuentos.</output>
+</form>
+</section>
+<script>
+(() => {
+  const form=document.querySelector('#cobertura-form');
+  const inputs=['presentes','observadas','hallazgo'].map(n=>form.elements.namedItem(n));
+  const result=document.querySelector('#cobertura-resultado');
+  const fmt=new Intl.NumberFormat('es',{style:'percent',maximumFractionDigits:2});
+  const clear=()=>inputs.forEach(input=>input.removeAttribute('aria-invalid'));
+  function report(msg,bad=[]) {
+    bad.forEach(n=>inputs[n].setAttribute('aria-invalid','true'));
+    if(bad.length) inputs[bad[0]].focus();
+    result.textContent=msg;
+  }
+  function calculate() {
+    clear();
+    const raw=inputs.map(i=>i.value.trim());
+    const n=raw.map(x=>/^\d+$/.test(x)&&Number.isSafeInteger(Number(x))?Number(x):null);
+    const invalid=n.flatMap((v,i)=>raw[i]!==''&&v===null?[i]:[]);
+    if(invalid.length) return report('Usa solo enteros no negativos sin separadores y dentro del rango de cálculo.',invalid);
+    const [presentes,observadas,hallazgo]=n;
+    if(presentes!==null&&observadas!==null&&observadas>presentes) return report('Las observadas no pueden superar a las presentes.',[1]);
+    if(observadas!==null&&hallazgo!==null&&hallazgo>observadas) return report('Las aves con el hallazgo no pueden superar a las observadas.',[2]);
+    if(observadas===0) return report(presentes===null?'0 aves observadas. No se calcula ningún porcentaje; falta el total de presentes.':`0 aves observadas de ${presentes} presentes. No se calcula ningún porcentaje.`);
+    const missing=n.flatMap((v,i)=>v===null?[i]:[]);
+    if(missing.length) return report('Faltan recuentos. No se calcula ningún porcentaje. Si un valor medido es cero, escribe 0.',missing);
+    report(`Proporción observada: ${fmt.format(hallazgo/observadas)} (${hallazgo} de ${observadas}).\nCobertura: ${fmt.format(observadas/presentes)} (${observadas} de ${presentes}).`);
+  }
+  form.addEventListener('submit',e=>{e.preventDefault();calculate()});
+  form.addEventListener('input',()=>{clear();result.textContent='Recuentos modificados. Pulsa Calcular para actualizar.'});
+  form.addEventListener('reset',()=>{clear();result.textContent='Introduce los recuentos.'});
+  document.querySelector('#cobertura-ejemplo').addEventListener('click',()=>{inputs.forEach((v,i)=>v.value=[100,80,12][i]);calculate()});
+  form.hidden=false;
+})();
+</script>
+<section id="aritmetica">
+<h2>Indicadores de registro: fórmula, período y unidad</h2>
+<p>Conserva el período y anota si cambió el censo, el criterio de baja, el lote de origen o el método de pesaje. Los ejemplos son ficticios, no objetivos. Si un dato no existe, anota «sin dato».</p>
+<div class="ac-grid">
+<article class="ac-card" data-indicador><h3>Mortalidad del período sobre alojadas</h3><p>Muertes del período ÷ aves alojadas al inicio × 100. Solo para un lote cerrado a nuevas entradas; registra por separado traslados y otras salidas. No equivale a sumar tasas diarias. Ejemplo: 25 ÷ 1.000 = 2,5 %.</p></article>
+<article class="ac-card" data-indicador><h3>Puesta sobre hembras presentes</h3><p>Huevos recogidos ÷ suma de hembras presentes por día × 100. Ejemplo de un día: 80 ÷ 100 = 80 %. El resultado no se recorta si pasa de 100 %; comprueba el corte de recogida y el censo antes de interpretar.</p></article>
+<article class="ac-card" data-indicador><h3>Conversión de pienso en ganancia</h3><p>Kg de pienso consumido (no ofrecido) ÷ kg de ganancia. Usa el mismo grupo y período, y declara cómo tratas salidas y bajas. No atribuyas a un sexo pienso compartido con el otro. Ejemplo: 1.600 ÷ 1.000 = 1,6 kg/kg.</p></article>
+<article class="ac-card" data-indicador><h3>Masa de huevo por hembra y día</h3><p>(Huevos del período ÷ hembras-día) × peso medio en gramos del mismo conjunto de huevos. Ejemplo: 80 huevos, 100 hembras-día, 60 g por huevo = 48 g/hembra-día.</p></article>
+<article class="ac-card" data-indicador><h3>Pérdida de masa en incubación</h3><p>(Peso inicial − peso posterior) ÷ peso inicial × 100, con el mismo conjunto de huevos y fechas de pesaje anotadas. No se proponen objetivos ni ajustes de incubadora. Ejemplo: (60 − 53,4) ÷ 60 = 11 %.</p></article>
+<article class="ac-card" data-indicador><h3>Coeficiente de variación muestral</h3><p>Desviación estándar muestral (divisor n−1) ÷ media de pesos × 100. Registra n, edad y unidad. Usa dos pesos positivos o más en la misma unidad. Ejemplo: 90, 100 y 110 g dan media 100 g y CV 10 %.</p></article>
+</div>
+<p>El consumo por ave y día usa kg × 1.000 ÷ suma de censos diarios. Multiplicar aves × días solo es equivalente si el censo no cambia. El cálculo de aportes queda en el borrador independiente <strong>Datos del lote</strong>, no disponible en la web pública.</p>
+<form class="ac-card ac-calc" id="aritmetica-form" hidden>
+<label for="indicador-opcion">Indicador</label>
+<select id="indicador-opcion" aria-describedby="aritmetica-ayuda">
+<option value="muerte">Mortalidad sobre alojadas</option><option value="puesta">Puesta</option><option value="conversion">Conversión</option><option value="masa">Masa de huevo</option><option value="incubacion">Pérdida de masa</option><option value="cv">Coeficiente de variación</option>
+</select>
+<p id="aritmetica-ayuda">Escribe decimales con coma o punto, sin separadores de miles. Para varios pesos usa punto y coma. Cálculo local, sin envío ni almacenamiento.</p>
+<div id="aritmetica-campos" class="ac-grid"></div>
+<button type="submit">Calcular indicador</button><button type="button" id="aritmetica-ejemplo">Ejemplo ficticio</button><button type="reset">Limpiar</button>
+<output id="aritmetica-resultado" role="status" aria-live="polite" aria-atomic="true">Introduce los datos.</output>
+</form>
+</section>
+<section id="bioseguridad">
+<h2>Bioseguridad: qué dejar documentado</h2>
+<p>Organiza responsables, registro de visitas y movimientos, mantenimiento de instalaciones, formación del personal y forma de contactar con el equipo veterinario y la autoridad competente. Registra el alcance de cada revisión, la fecha y quién debe confirmar el cierre. La ausencia de una incidencia registrada no prueba que no ocurriera.</p>
+<p>El <a href="https://www.woah.org/es/que-hacemos/normas/codigos-y-manuales/">Código Terrestre de la OMSA</a> es una referencia internacional, no sustituye las indicaciones veterinarias ni las obligaciones locales. Esta página no propone protocolos clínicos ni procedimientos de laboratorio.</p>
+</section>
+<section id="glosario">
+<h2>Glosario para revisar un informe</h2>
+<dl>
+<dt><strong>Unidad de observación</strong></dt><dd>Aquello de lo que se obtuvo el dato. Puede ser diferente de la unidad a la que se asignó una intervención.</dd>
+<dt><strong>Días-ave o días-hembra</strong></dt><dd>Suma de las aves, o de las hembras, presentes en cada día del período observado.</dd>
+<dt><strong>Alojadas y presentes</strong></dt><dd>Alojadas: aves al inicio del período elegido. Presentes: aves elegibles en el momento o día del registro. No son denominadores intercambiables.</dd>
+<dt><strong>Denominador</strong></dt><dd>Recuento o magnitud que sirve de base a una proporción. Anota exactamente a qué grupo y período se refiere.</dd>
+<dt><strong>Cobertura</strong></dt><dd>Parte de los elegibles realmente evaluada. Se documenta aparte de la proporción con el resultado.</dd>
+<dt><strong>Confusión</strong></dt><dd>Distorsión de una asociación por diferencias entre grupos relacionadas tanto con la exposición como con el resultado.</dd>
+<dt><strong>Medida basada en el animal</strong></dt><dd>Observación sobre el ave, no un sustituto por el tamaño de la nave o la ficha de un equipo.</dd>
+</dl>
+</section>
+<section id="ficha">
+<h2>Ficha imprimible: revisión de un dato del lote</h2>
+<div class="ac-sheet">
+<p>Usa un código no identificable. Para un registro diario de lote, anota aparte fecha, edad, alojadas, presentes, bajas, pienso, agua, huevos y descartes, temperatura, cama y cambios. Si hay una urgencia, no la demores por completar la ficha. Imprime desde el menú del navegador: solo se imprime esta ficha.</p>
+<div class="ac-print">
+<label>Especie, orientación y código<input maxlength="24" autocomplete="off"></label>
+<label>Período y fase<input maxlength="24" autocomplete="off"></label>
+<label>Unidad y origen del dato<input maxlength="24" autocomplete="off"></label>
+<label>Numerador y denominador<input maxlength="24" autocomplete="off"></label>
+<label>Elegibles, evaluados y faltantes<input maxlength="24" autocomplete="off"></label>
+<label>Estrato o grupo comparado<input maxlength="24" autocomplete="off"></label>
+<label>Definición y método<input maxlength="24" autocomplete="off"></label>
+<label>Fecha de segunda revisión<input maxlength="24" autocomplete="off"></label>
+</div>
+<label>Observación, límite principal y verificación pendiente<textarea rows="4" maxlength="160" autocomplete="off"></textarea></label>
+<small>La página no envía ni guarda lo que escribas. Comprueba en la vista previa que no se recorten los campos.</small>
+</div>
+</section>
+<section id="fuentes">
+<h2>Cómo se usaron las fuentes</h2>
+<ul>
+<li>Publicaciones originales de consenso: STROBE-Vet y REFLECT justifican distinguir diseño, unidades, sesgos y transparencia, no umbrales.</li>
+<li>Dictámenes EFSA 7788, 7789 y 7992: consultados por especie como antecedentes científicos, no como requisitos legales.</li>
+<li>Haqani y colaboradores: estudio original de líneas y cruces; es una referencia contextual y no un patrón de peso universal.</li>
+<li><a href="https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm">NIST, definición estadística de CV</a>; <a href="https://www.mdpi.com/2076-2615/14/4/625">Sousa y colaboradores, sección 2.3.4</a> para masa de huevo en gallinas; <a href="https://link.springer.com/article/10.1186/s12917-025-04575-5">Próchniak y colaboradores, tabla 3</a> para distinguir intervalos de cambio de masa en huevos de codorniz. Las cifras de ejemplo de esta página son propias y no se toman de esos estudios.</li>
+<li>OMSA: se usa como referencia institucional general. No se infiere que una explotación concreta cumpla el Código.</li>
+</ul>
+</section>
+</main>
+<footer class="ac-wrap">Equipo editorial Granja Rentable · Material educativo pendiente de revisión profesional.</footer>
+<script>
+(() => {
+  const panel=document.querySelector('#buscar-indicadores'), search=document.querySelector('#tema-academico');
+  const list=document.querySelector('#tema-resultados'), status=document.querySelector('#tema-estado');
+  const entries=[...document.querySelectorAll('.ac-main>section')].flatMap(sec=>[
+    [sec.querySelector('h2').textContent,sec.id],
+    ...[...sec.querySelectorAll('dt,[data-indicador] h3')].map(e=>[e.textContent,sec.id])
+  ]);
+  const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  search.addEventListener('input',()=>{
+    list.replaceChildren();
+    const terms=normal(search.value).split(/\s+/).filter(Boolean);
+    const matches=terms.length?entries.filter(([label])=>terms.every(t=>normal(label).includes(t))):[];
+    for(const [label,id] of matches){
+      const li=document.createElement('li'), a=document.createElement('a');
+      a.textContent=label; a.href='#'+id; li.append(a); list.append(li);
+    }
+    status.textContent=terms.length?(matches.length?matches.length+' coincidencias.':'No se encontraron coincidencias.'):'Escribe una palabra. La lectura completa queda debajo.';
+  });
+  panel.hidden=false;
+
+  const form=document.querySelector('#aritmetica-form'), select=document.querySelector('#indicador-opcion');
+  const out=document.querySelector('#aritmetica-resultado'), fields=document.querySelector('#aritmetica-campos');
+  const entriesNum={
+    muerte:{labels:['Muertes en el período','Aves alojadas al inicio'], example:['25','1000'], unit:'%', fn:([n,d])=>n>d?null:100*n/d, whole:2},
+    puesta:{labels:['Huevos recogidos','Suma de hembras-día'], example:['80','100'], unit:'%', fn:([n,d])=>100*n/d, whole:2},
+    conversion:{labels:['Pienso consumido (kg)','Ganancia del lote (kg)'], example:['1600','1000'], unit:'kg/kg', fn:([n,d])=>n/d},
+    masa:{labels:['Huevos del período','Suma de hembras-día','Peso medio de huevo (g)'], example:['80','100','60'], unit:'g/hembra-día', fn:([n,d,g])=>g>0?n/d*g:null, whole:2},
+    incubacion:{labels:['Peso inicial (g)','Peso posterior (g)'], example:['60','53,4'], unit:'%', fn:([base,end])=>base>0&&end>0&&end<=base?100*(base-end)/base:null},
+    cv:{labels:['Pesos en la misma unidad, separados por ;'], example:['90;100;110'], unit:'%', fn:values=>{
+      if(values.length<2||values.some(x=>x<=0)) return null;
+      const mean=values.reduce((sum,v)=>sum+v,0)/values.length;
+      const sd=Math.sqrt(values.reduce((sum,v)=>sum+(v-mean)**2,0)/(values.length-1));
+      return 100*sd/mean;
+    }}
+  };
+  const decimal=s=>/^\d+(?:[,.]\d+)?$/.test(s.trim())?Number(s.trim().replace(',','.')):NaN;
+  const prompts=()=>[...fields.querySelectorAll('input')];
+  const format=new Intl.NumberFormat('es',{maximumFractionDigits:4});
+  function resetResult(){out.textContent='Introduce los datos.';}
+  function setup(){
+    fields.replaceChildren();
+    const key=select.value, spec=entriesNum[key];
+    spec.labels.forEach((text,i)=>{
+      const label=document.createElement('label'), input=document.createElement('input');
+      label.textContent=text; input.inputMode=key==='cv'?'text':i<spec.whole?'numeric':'decimal';
+      input.autocomplete='off'; input.maxLength=key==='cv'?3000:24;
+      input.setAttribute('aria-describedby','aritmetica-ayuda'); label.append(input); fields.append(label);
+    });
+    resetResult();
+  }
+  function calculate(){
+    const key=select.value, spec=entriesNum[key];
+    const raw=prompts().map(f=>f.value.trim());
+    const values=(key==='cv'?raw[0].split(';'):raw).map(decimal);
+    const valid=values.every(Number.isFinite)&&values.slice(0,spec.whole||0).every(Number.isSafeInteger);
+    const answer=valid?spec.fn(values):null;
+    if(!Number.isFinite(answer)){
+      out.textContent='Sin dato. Revisa que estén todos los valores, las unidades, la coherencia de los recuentos y que el denominador no sea cero.';return;
+    }
+    const value=answer>0&&answer<0.0001?'Menos de 0,0001':format.format(answer);
+    out.textContent=value+' '+spec.unit+(key==='puesta'&&answer>100?' (revisa corte y censo; no se recorta).':'.');
+  }
+  select.addEventListener('change',setup);
+  form.addEventListener('submit',e=>{e.preventDefault();calculate()});
+  form.addEventListener('input',()=>{out.textContent='Valores modificados. Pulsa Calcular indicador.'});
+  form.addEventListener('reset',e=>{e.preventDefault();setup()});
+  document.querySelector('#aritmetica-ejemplo').addEventListener('click',()=>{prompts().forEach((input,i)=>input.value=entriesNum[select.value].example[i]);calculate();});
+  setup(); form.hidden=false;
+})();
+</script>
+</body>
+</html>

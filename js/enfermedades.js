@@ -35,15 +35,21 @@
         cats[card.getAttribute("data-categoria")] = true;
       }
     });
+    var elegido = Array.from(document.querySelectorAll("[data-sintoma]")).find(function (boton) {
+      return boton.getAttribute("data-sintoma") === sintoma;
+    });
+    var alarma = elegido && elegido.getAttribute("data-alarma");
+    var nota = document.getElementById("enf-nota");
+    var alerta = document.getElementById("enf-consejo");
+    document.getElementById("enf-alarma").textContent = alarma || "";
+    alerta.hidden = !alarma;
+    nota.textContent = activo ? ((elegido ? elegido.getAttribute("data-nota") + " " : "") +
+      "Los resultados son parciales. Una sola coincidencia o ninguna no descarta otras causas. Consulta al veterinario.") : "";
+    nota.hidden = !activo;
     caja.hidden = !activo;
     document.querySelectorAll(".enf-cat").forEach(function (card) {
       card.classList.toggle("enf-cat-activa", !!(activo && cats[card.getAttribute("data-cat")]));
     });
-    var oficial = document.getElementById("enf-oficial");
-    if (oficial) {
-      var btn = sintoma && document.querySelector('[data-sintoma="' + sintoma + '"]');
-      oficial.hidden = !(btn && btn.getAttribute("data-oficial") === "1");
-    }
     var cuenta = document.getElementById("enf-cuenta");
     if (cuenta) cuenta.textContent = activo ? (n === 1 ? "1 ficha" : n + " fichas") : "";
     marca("[data-sintoma]", "data-sintoma", sintoma);
@@ -59,6 +65,11 @@
     if (!b) return;
     sintoma = toggle(sintoma, b.getAttribute("data-sintoma"));
     aplicar();
+    var alerta = document.getElementById("enf-consejo");
+    if (sintoma && !alerta.hidden) {
+      alerta.focus({preventScroll:true});
+      alerta.scrollIntoView({block:"start"});
+    }
   });
   document.getElementById("enf-etiquetas").addEventListener("click", function (ev) {
     var b = ev.target.closest("[data-etiqueta]");
