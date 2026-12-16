@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Normativa avícola por país y escala | Granja Rentable</title>
-<meta name="description" content="Trámites oficiales verificados para gallinas y huevos en 10 países, con umbrales solo cuando la norma los da. Fechas de revisión en cada ficha.">
+<meta name="description" content="Normativa avícola de 10 países, capacidad por especie en España y fichas parciales de Costa Rica, Guatemala y Nicaragua. Fuentes oficiales.">
 <link rel="canonical" href="https://granjarentable.com/normativa-avicola/index.html">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Normativa avícola por país y escala">
-<meta property="og:description" content="Trámites oficiales verificados para gallinas y huevos en 10 países, con umbrales solo cuando la norma los da.">
+<meta property="og:description" content="Trámites avícolas de 10 países y tres fichas parciales. Tabla de capacidad por especie en España.">
 <meta property="og:url" content="https://granjarentable.com/normativa-avicola/index.html">
 <meta property="og:image" content="https://granjarentable.com/img/og-default.jpg">
 <meta property="og:locale" content="es_419">
@@ -58,6 +58,12 @@ html:not(.js) .skip{position:static;display:inline-flex;align-items:center;min-h
 #lista-paises{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.6rem),1fr));gap:.38rem;margin:0;padding:0;list-style:none}
 #lista-paises a{display:flex;align-items:center;justify-content:space-between;gap:.22rem;min-height:44px;height:100%;border-radius:.55rem;text-decoration:none;background:var(--gl);color:var(--gd);padding:.54rem .68rem;font-size:.94rem;line-height:1.35;font-weight:650}
 #lista-paises a::after{content:"";flex:none;width:.4rem;height:.4rem;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:.2rem}
+#lista-paises a[data-parcial]{background:#faf0d0;color:var(--gold-ink)}
+#lista-paises a[data-parcial]:hover{background:#f6e1a1}
+.parcial h3{margin:1rem 0 .4rem}
+.parcial h3+p{padding-inline-start:.85rem}
+.parcial a[href^="https"]{font-weight:600}
+#capacidad caption,#ecuador caption{text-align:left;font-weight:700;color:var(--gd);padding-bottom:.55rem}
 #lista-paises a:hover{background:#d4ead8;text-decoration:underline}
 #lista-paises a[aria-current]{background:var(--g);color:white}
 .otras-rutas{border-top:1px solid var(--line);margin-top:.9rem;padding-top:.45rem;font-size:.9rem;display:flex;flex-wrap:wrap;gap:0 .25rem}
@@ -89,7 +95,7 @@ tbody tr:nth-child(even){background:var(--gl)}
   #lista-paises{grid-template-columns:1fr}
   .fichas article>p:not(.mut),#especies>p{padding-inline-start:.85rem}
 }
-@media screen and (min-width:60rem) and (min-height:55rem){
+@media screen and (min-width:60rem) and (min-height:71rem){
   #paises{position:sticky;top:10rem;max-height:calc(100vh - 11rem);overflow:auto}
 }
 @media screen and (max-width:46rem){
@@ -98,7 +104,7 @@ tbody tr:nth-child(even){background:var(--gl)}
   #contenido{padding-top:1rem}
   #paises{padding:1rem}
   .fichas .note,.fichas .mut{padding:.8rem}
-  table,tbody,tr,th,td{display:block}
+  table,caption,tbody,tr,th,td{display:block}
   thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   tr{border:1px solid #c6d6cc;border-radius:.65rem;margin-bottom:.75rem}
   td{border:0;padding:.6rem .8rem}
@@ -175,7 +181,7 @@ tbody tr:nth-child(even){background:var(--gl)}
 </div>
 <div class="nav-drop">
 <div class="nav-row">
-<a data-nav="guias" href="/guias.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Guías</span></a>
+<a data-nav="guias" aria-current="page" href="/guias.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Guías</span></a>
 <button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-guias" aria-haspopup="true" aria-label="Abrir Guías"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
 </div>
 <div class="nav-sub" id="nav-guias">
@@ -268,10 +274,14 @@ tbody tr:nth-child(even){background:var(--gl)}
       <li><a href="#mexico">México</a></li>
       <li><a href="#peru">Perú</a></li>
       <li><a href="#uruguay">Uruguay</a></li>
+      <li><a href="#costa-rica" data-parcial="Costa Rica">Costa Rica · Parcial</a></li>
+      <li><a href="#guatemala" data-parcial="Guatemala">Guatemala · Parcial</a></li>
+      <li><a href="#nicaragua" data-parcial="Nicaragua">Nicaragua · Parcial</a></li>
     </ul>
     <div class="otras-rutas">
       <a href="#alcance">Alcance de la guía</a>
       <a href="#especies">Comparar especies</a>
+      <a href="#capacidad">Capacidad en España</a>
       <a href="#pendientes">Países pendientes</a>
     </div>
   </nav>
@@ -279,24 +289,26 @@ tbody tr:nth-child(even){background:var(--gl)}
 <div class="fichas">
 <section class="bloque" id="alcance" tabindex="-1">
 <h2>Antes de vender</h2>
-<p class="note"><strong>Alcance real de esta primera versión:</strong> 10 países con fuente oficial directa comprobada el <time datetime="2026-12-15">15 de diciembre de 2026</time> — España, Colombia, Ecuador, Perú, Argentina, Uruguay, Chile, El Salvador, México y Estados Unidos. No es todavía una guía de todos los países. Los demás quedan listados al final como pendientes, sin requisitos inventados.</p>
-<p>Cubre <strong>huevo de gallina para consumo</strong>. No traslades estas reglas a carne, aves vivas, huevos fértiles o para incubar, codornices ni certificación ecológica. El registro de la granja y las condiciones del canal de venta son comprobaciones distintas: uno no sustituye al otro. Tampoco hay un límite internacional de aves, y esta página no usa la etiqueta «industrial» cuando la norma de un país clasifica de otra manera.</p>
-<p>Granja Rentable es un proyecto de <strong>contenido educativo de avicultura</strong> de Juan, creador educativo; no es una asesoría jurídica, un servicio veterinario ni una ventanilla de trámites. Esta orientación <strong>no sustituye la asesoría local</strong> ni la confirmación escrita de la autoridad de tu región, provincia, estado o municipio, que puede añadir uso del suelo, distancias, licencias de actividad y reglas de mercado.</p>
+<p class="note"><strong>Empieza por tres datos.</strong> Anota la especie, las plazas disponibles y cuántas aves tienes hoy. Añade dónde quieres vender. Una granja con plazas vacías puede tener una categoría distinta de la que sugiere el número de aves presentes.</p>
+<p>Estas diez fichas y los tres avances de Costa Rica, Guatemala y Nicaragua se centran en el <strong>huevo de gallina para consumo</strong>. Comprueba por separado el registro del predio y las condiciones de venta. Para carne, otras especies, aves vivas, huevos fértiles o producción ecológica, consulta las normas específicas.</p>
+<p>Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Antes de invertir, pide confirmación escrita a tu autoridad local sobre uso del suelo, distancias, licencias de actividad y condiciones de venta.</p>
+<p class="mut">Consulta documental del <time datetime="2026-12-16">16 de diciembre de 2026</time>. Cada enlace lleva a la norma o ficha oficial que respalda el dato. Las disposiciones pueden cambiar. Confirma la versión aplicable y los permisos locales con el organismo correspondiente.</p>
 </section>
 
 <article id="espana" tabindex="-1"><h2>España</h2>
-<p><strong>Organismos:</strong> comunidad autónoma para el registro ganadero; normas estatales y de la UE para higiene y comercialización. <strong>Revisión:</strong> 15-12-2026.</p>
+<p>La comunidad autónoma gestiona el registro ganadero. La capacidad máxima de la instalación se expresa en unidades de ganado mayor (UGM). Si crías más de una especie, consulta la <a href="#capacidad">tabla de equivalencias</a>.</p>
 <table><thead><tr><th scope="col">Categoría oficial</th><th scope="col">Umbral</th><th scope="col">Qué significa</th></tr></thead><tbody>
 <tr><td data-campo="Categoría oficial">Autoconsumo (RD 637/2021, art. 2.h)</td><td data-campo="Umbral">Máximo 0,15 UGM de capacidad. En el anexo I una gallina ponedora equivale a 0,005 UGM, así que, si solo hay ponedoras, son 30 de capacidad máxima.</td><td data-campo="Qué significa">En ningún caso comercializa animales, carne, huevos ni otras producciones. Sus titulares deben hacer una comunicación previa para incluirse en el Registro general de explotaciones ganaderas.</td></tr>
 <tr><td data-campo="Categoría oficial">Explotación reducida (art. 2.i)</td><td data-campo="Umbral">Máximo 0,75 UGM de capacidad: 150 ponedoras si solo hay ponedoras.</td><td data-campo="Qué significa">La definición incluye a las que comercializan la producción, y también a las de más de 0,15 y hasta 0,75 UGM que no comercializan. Vender ya no es autoconsumo.</td></tr>
 <tr><td data-campo="Categoría oficial">Resto de explotaciones avícolas</td><td data-campo="Umbral">Por encima de la reducida, o según el tipo de explotación.</td><td data-campo="Qué significa">Salvo el autoconsumo, para inscribirse deben haber sido autorizadas previamente por la autoridad competente acreditando los requisitos del real decreto.</td></tr>
 </tbody></table>
-<p>El suministro directo de huevos al consumidor final, o a comercio al por menor que suministra directamente al consumidor final, está sujeto al Reglamento (CE) 852/2004, a la parte aplicable del 853/2004 y al RD 1086/2020 (art. 20.3). Las normas de comercialización de la UE se refieren a huevos de gallina <em>Gallus gallus</em>, excepto los huevos para incubar. Antes de vender confirma con tu comunidad la categoría, el canal, el marcado o la excepción concreta que te aplique; esta ficha no da por hecha ninguna exención de marcado.</p>
+<p>El artículo 20.3 del RD 1086/2020 detalla qué normas de higiene se aplican si suministras huevos al consumidor final o a una tienda que los vende directamente al consumidor. La regulación europea de comercialización citada se refiere a huevos de gallina <em>Gallus gallus</em> y excluye los destinados a incubación.</p>
+<p><strong>¿Vendes en la propia granja o en un mercado local?</strong> Consulta los artículos 1 y 5 del RD 1027/2024 con tu comunidad autónoma. Los supuestos de marcado varían según el canal. Para el registro de autoconsumo, Canarias ofrece una declaración responsable y Madrid identifica el anexo II, modelo L, junto a la solicitud.</p>
 <ul>
 <li><a href="https://www.boe.es/eli/es/rd/2021/07/27/637/con">BOE: RD 637/2021, ordenación de granjas avícolas (texto consolidado)</a></li>
 <li><a href="https://www.boe.es/eli/es/rd/2020/12/09/1086/con">BOE: RD 1086/2020, higiene y suministro directo</a></li>
 <li><a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2024-20403">BOE: RD 1027/2024, comercialización de huevos en España</a></li>
-<li><a href="https://eur-lex.europa.eu/eli/reg_del/2023/2465/spa">EUR-Lex: Reglamento Delegado (UE) 2023/2465</a></li>
+<li><a href="https://www.boe.es/buscar/doc.php?id=DOUE-L-2023-81561">DOUE en el BOE · Reglamento Delegado (UE) 2023/2465, artículo 1</a></li>
 <li><a href="https://sede.gobiernodecanarias.org/sede/tramites/1111">Canarias: inscripción en el Registro de Explotaciones Ganaderas</a> (solo Canarias)</li>
 <li><a href="https://sede.comunidad.madrid/inscripciones-registro/registro-explotaciones-ganaderas">Comunidad de Madrid: Registro de Explotaciones Ganaderas</a> (solo Madrid)</li>
 </ul>
@@ -305,15 +317,18 @@ tbody tr:nth-child(even){background:var(--gl)}
 </article>
 
 <article id="colombia" tabindex="-1"><h2>Colombia</h2>
-<p><strong>Organismo:</strong> ICA. <strong>Revisión:</strong> 15-12-2026. La Resolución ICA 3651 de 2014 se aplica a quienes se dedican a la producción y/o comercialización de aves de postura y/o levante, y define la Granja Avícola Biosegura (GAB) como el establecimiento cuya capacidad instalada permite alojar <strong>200 aves o más</strong> de la misma especie y tipo de explotación. El certificado se solicita ante la Gerencia Seccional del ICA de la jurisdicción, con datos como el número de Registro Sanitario de Predio Avícola, capacidad instalada y ocupada, y, para granjas nuevas, certificado de uso del suelo.</p>
-<p><strong>Por debajo de 200 aves esta revisión no verificó una exención</strong>: no des por libre la venta pequeña sin confirmación del ICA y de la autoridad sanitaria local.</p>
-<ul><li><a href="https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_ica_3651_2014.htm">Norma oficial: Resolución ICA 3651 de 2014, granjas de postura y/o levante</a></li></ul>
+<p>La Resolución ICA 3651 de 2014 trata la producción y comercialización de aves de postura o levante. Su apartado 3.16 incluye entre los requisitos de una Granja Avícola Biosegura (GAB) la infraestructura de bioseguridad, los procedimientos operativos estandarizados y la capacidad instalada para alojar <strong>200 aves o más</strong> de la misma especie y tipo de explotación.</p>
+<p>El artículo 4 indica dónde solicitar el certificado. La Gerencia Seccional del ICA pide datos del registro del predio y de la capacidad, además del certificado de uso del suelo para granjas nuevas.</p>
+<p><strong>¿Qué ocurre con 200 plazas y 175 aves?</strong> La definición de la resolución toma la capacidad instalada. La respuesta del ICA en preguntas frecuentes habla de un inventario superior a 200. Presenta las dos cifras por separado, como pide el apartado 4.1.1, y solicita al ICA confirmación escrita para tu granja. Por debajo de 200 plazas tampoco se ha comprobado una exención de los requisitos de venta.</p>
+<ul><li><a href="https://normograma.invima.gov.co/normograma/compilacion/docs/resolucion_ica_3651_2014.htm">Norma oficial: Resolución ICA 3651 de 2014, granjas de postura y/o levante</a></li>
+
+<li><a href="https://www.ica.gov.co/preguntas-frecuentes/subgerencia-de-proteccion-animal/como-me-puedo-certificar-con-una-granja-avicola-bi">ICA, pregunta sobre la certificación de granjas avícolas bioseguras</a>. Distingue la Resolución 3651 para postura y levante de la 3652 para engorde.</li></ul>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <article id="ecuador" tabindex="-1"><h2>Ecuador</h2>
-<p><strong>Organismo:</strong> Agencia de Regulación y Control Fito y Zoosanitario (Agrocalidad). <strong>Revisión:</strong> 15-12-2026. La Resolución 0286, de 12 de noviembre de 2024, aprueba el instructivo de registro y certificación zoosanitaria de predios avícolas y categoriza por capacidad instalada:</p>
-<table><thead><tr><th scope="col">Categoría oficial</th><th scope="col">Aves</th><th scope="col">Registro / CZPM-F</th></tr></thead><tbody>
+<p><strong>Organismo:</strong> Agencia de Regulación y Control Fito y Zoosanitario (Agrocalidad). <strong>Revisión:</strong> 16-12-2026. La Resolución 0286, de 12 de noviembre de 2024, aprueba el instructivo de registro y certificación zoosanitaria de predios avícolas en Ecuador continental. La tabla 1 del apartado 8.6 clasifica los predios por capacidad instalada. CZPM-F significa Certificado Zoosanitario de Producción y Movilidad – Funcionamiento.</p>
+<table><caption>Predios avícolas por capacidad instalada según Agrocalidad. Regla general de registro y certificación.</caption><thead><tr><th scope="col">Categoría oficial</th><th scope="col">Aves</th><th scope="col">Registro / CZPM-F</th></tr></thead><tbody>
 <tr><td data-campo="Categoría oficial">Predio avícola de autoconsumo</td><td data-campo="Aves">1 a 100</td><td data-campo="Registro / CZPM-F">Sí / No</td></tr>
 <tr><td data-campo="Categoría oficial">Traspatio comercial</td><td data-campo="Aves">101 a 1.000</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
 <tr><td data-campo="Categoría oficial">Comercial pequeña</td><td data-campo="Aves">1.001 a 10.000</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
@@ -321,79 +336,157 @@ tbody tr:nth-child(even){background:var(--gl)}
 <tr><td data-campo="Categoría oficial">Comercial grande</td><td data-campo="Aves">22.501 a 150.000</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
 <tr><td data-campo="Categoría oficial">Industrial</td><td data-campo="Aves">Más de 150.000</td><td data-campo="Registro / CZPM-F">Sí / Sí</td></tr>
 </tbody></table>
-<p>El registro del productor es gratuito y en línea en el sistema de la Agencia; autoconsumo y traspatio comercial solo pueden declarar un predio. El CZPM-F no exime de los permisos de otros entes. Ojo: la tabla es de predios avícolas en general, no solo ponedoras, y las distancias de instalación del instructivo hay que confirmarlas para tu caso antes de construir.</p>
-<ul><li><a href="https://www.agrocalidad.gob.ec/wp-content/uploads/2024/11/Resolucion-0286_Instructivo-para-el-Registro-y-Certificacion-Zoosanitaria-de-Predios-Avicolas.pdf">Agrocalidad: Resolución 0286 e instructivo de predios avícolas (PDF)</a></li></ul>
+<p><strong>Agricultura familiar campesina (AFC).</strong> La nota de la tabla 1 exceptúa del registro ante Agrocalidad a quienes acreditan esta condición. Deben presentar el registro y certificado de productor AFC ante el Ministerio de Agricultura y Ganadería. El CZPM-F se exige según la categoría de la tabla. Tener pocas aves por sí solo no acredita la condición de AFC.</p>
+<p>El registro ordinario del productor se hace en línea y es gratuito. En autoconsumo y traspatio comercial solo se puede declarar un predio por productor (apartado 9.1). El certificado no sustituye otros permisos. Confirma con Agrocalidad las distancias exigidas antes de elegir el terreno.</p>
+<p><strong>Incubación.</strong> La misma tabla mide la capacidad de las incubadoras en huevos incubables. Clasifica como artesanal la de 200 a 5.000 huevos y como industrial la de 5.001 en adelante. Las dos categorías requieren registro y CZPM-F. Para menos de 200 huevos consulta a la Agencia. Esta clasificación no determina si puedes vender huevos de mesa.</p>
+<ul><li><a href="https://esacc.corteconstitucional.gob.ec/storage/api/v1/10_DWL_FL/eyJjYXJwZXRhIjoicm8iLCJ1dWlkIjoiYTA5NWU3ZTYtYTY1Yi00ZWZmLWI5MGEtMmIwYTA3MmNjODNmLnBkZiJ9#page=40">Registro Oficial de Ecuador, tercer suplemento 698, Resolución 0286, artículos 1 a 3 (PDF, página 40)</a>. La resolución aprueba el instructivo. Para consultar la tabla de categorías y sus excepciones, abre el anexo de Agrocalidad.</li>
+
+<li><a href="https://www.agrocalidad.gob.ec/wp-content/uploads/2025/04/Resolucion-0286-Instructivo-para-el-Registro-y-Certificacion-Zoosanitaria-de-Predios.pdf#page=16">Agrocalidad · instructivo, apartado 8.6, tabla 1 y nota sobre AFC (PDF, página 16)</a></li>
+</ul>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <article id="peru" tabindex="-1"><h2>Perú</h2>
-<p><strong>Organismo:</strong> SENASA, Direcciones Ejecutivas. <strong>Revisión:</strong> 16-12-2026. El procedimiento PRO-SCEE-05 regula la Autorización Sanitaria de Apertura y Funcionamiento (ASAF) de granjas avícolas y plantas de incubación, al amparo del Reglamento del Sistema Sanitario Avícola (D.S. 029-2007-AG y modificatorias). En la solicitud inicial se comprueban el RUC activo, la tasa del TUPA y la documentación del veterinario responsable. Se verifica también la acreditación del veterinario autorizado. Solo para granjas, el apartado 6.3.1.3 exige cotejar la superficie de los galpones con los planos y calcular la capacidad instalada. Después hay inspección sanitaria. La renovación tiene requisitos específicos. <strong>Esta ficha no afirma un umbral de aves ni una exención de crianza familiar</strong>: no se verificó aquí, así que confirma tu categoría con la Dirección Ejecutiva de tu jurisdicción antes de vender o invertir.</p>
+<p>El artículo 12 del reglamento, modificado por el D.S. 020-2009-AG, describe la Autorización Sanitaria de Apertura y Funcionamiento (ASAF) previa al inicio de actividades. Consulta a la Dirección Ejecutiva del SENASA qué trámite corresponde a tu granja o planta de incubación.</p>
+<p>El procedimiento PRO-SCEE-05, revisión 01, recoge para el alta inicial la comprobación del RUC, el pago y los documentos del veterinario responsable. Solo para granjas, el apartado 6.3.1.3 indica que se contrasten los planos y la superficie de los galpones para calcular la capacidad instalada. Los apartados 6.3.1.2 y 6.3.1.4 distinguen la renovación.</p>
+<p class="mut">Confirma la versión actual del procedimiento y su aplicación a la crianza familiar. Aquí quedan pendientes los umbrales de aves y las condiciones de venta.</p>
 <ul>
-<li><a href="https://www.gob.pe/institucion/senasa/normas-legales/1050290-029-2007-ag-020-2009-ag">gob.pe: Reglamento del Sistema Sanitario Avícola</a></li>
+<li><a href="https://www.senasa.gob.pe/senasa/descargasarchivos/jer/SAN_AVI/Peruano%20del%2001%20de%20noviembre%20del%202007.pdf#page=7">SENASA · D.S. 029-2007-AG, reglamento original (PDF, páginas 7 a 9)</a></li>
+<li><a href="https://www.senasa.gob.pe/senasa/descargasarchivos/jer/SAN_AVI/DS%2520020-2009-AG.pdf#page=2">SENASA · D.S. 020-2009-AG, modificación del artículo 12 (PDF, página 2)</a></li>
 <li><a href="https://www.senasa.gob.pe/senasa/wp-content/uploads/jer/SAN_AVI/PRO-SCEE-05_Autorizaci%C3%B3n%20de%20granjas%20av%C3%ADcolas%20y%20plantas%20de%20incubaci%C3%B3n_Rev01.pdf">SENASA: procedimiento de autorización de granjas avícolas (PDF)</a></li>
 </ul>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <article id="argentina" tabindex="-1"><h2>Argentina</h2>
-<p><strong>Organismo:</strong> SENASA, con habilitación provincial o municipal previa. <strong>Revisión:</strong> 15-12-2026. El trámite oficial de habilitación comprende los establecimientos avícolas de <strong>producción comercial</strong>, incluidos los de huevos para consumo, y pide entre otros documentos el certificado de habilitación provincial o municipal y el permiso de radicación, uso de suelo o zonificación. La página del trámite <strong>no da un umbral de aves</strong> ni resuelve el autoconsumo o la venta directa pequeña: eso hay que confirmarlo con la oficina local y bromatología.</p>
+<p>El SENASA regula la habilitación sanitaria de la producción avícola comercial, incluida la de huevos para consumo. El artículo 2 de la Resolución 1699/2019 exceptúa a la producción familiar de traspatio para autoconsumo de esa habilitación. Mantiene la inscripción en el RENSPA y las demás condiciones de los incisos e a h. La excepción no ampara la venta de huevos.</p>
+<p class="note"><strong>Qué cambió el 20 de marzo de 2026.</strong> La Resolución 233/2026 derogó los incisos d y e del artículo 4. La ficha de trámite aún enumera el permiso de radicación o uso del suelo y el certificado de habilitación provincial o municipal. La modificación suprime su acreditación ante el SENASA. Consulta al municipio y a la provincia qué obligaciones locales siguen aplicándose a tu predio.</p>
 <ul>
 <li><a href="https://www.argentina.gob.ar/servicio/habilitar-granjas-de-produccion-avicola-0">Trámite SENASA: habilitar granjas de producción avícola</a></li>
-<li><a href="https://www.argentina.gob.ar/salud/codigoalimentario">Código Alimentario Argentino</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-1699-2019-333207/actualizacion">SENASA · Resolución 1699/2019 actualizada, artículos 1, 2 y 4</a></li>
+<li><a href="https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-233-2026-424109/texto">SENASA · Resolución 233/2026, artículos 7 y 11</a></li>
 </ul>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <article id="uruguay" tabindex="-1"><h2>Uruguay</h2>
-<p><strong>Organismo:</strong> MGAP, Dirección General de Servicios Ganaderos. <strong>Revisión:</strong> 15-12-2026 (trámite actualizado el 16-10-2026 según gub.uy). El registro y la habilitación sanitaria son obligatorios para los establecimientos de producción de huevos, entre otros, <strong>explotados con fines comerciales</strong>; se obtiene un número de registro único por granja y la refrendación sanitaria se presenta anualmente. Pide número de DICOSE y se tramita en las dependencias zonales o locales del MGAP. El trámite <strong>no publica aquí un umbral de aves</strong> para autoconsumo o venta pequeña.</p>
-<ul><li><a href="https://www.gub.uy/tramites/habilitacion-establecimientos-avicolas">Trámite MGAP: habilitación de establecimientos avícolas</a></li></ul>
+<p>Para producir huevos de gallina con fines comerciales, el Decreto 396/019 establece la habilitación sanitaria previa a la inscripción en el Sistema de Monitoreo Avícola (SMA). El Ministerio de Ganadería, Agricultura y Pesca (MGAP) gestiona la habilitación. Pregunta también por la refrendación anual y la actualización de los datos del predio.</p>
+<p>El artículo 1 identifica a <em>Gallus gallus domesticus</em>. Si crías codornices, consulta el régimen específico con el MGAP. El artículo 16 remite a otras disposiciones para las demás especies comerciales.</p>
+<ul><li><a href="https://www.impo.com.uy/bases/decretos/396-2019">IMPO · Decreto 396/019, artículos 1, 2, 4 y 16</a></li></ul>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <article id="chile" tabindex="-1"><h2>Chile</h2>
-<p><strong>Organismo verificado:</strong> SEREMI de Salud, para instalaciones de alimentos. <strong>Revisión:</strong> 15-12-2026. ChileAtiende explica la autorización sanitaria de las instalaciones que producen, elaboran, preservan, envasan, almacenan, distribuyen o expenden alimentos, solicitada en SEREMI en Línea, con documentos como autorización municipal según el plano regulador. <strong>No es un permiso general para tener aves</strong>, y esta revisión no verificó un umbral avícola chileno de autoconsumo o venta directa: confirma tenencia y canal con el municipio y la autoridad pecuaria y sanitaria.</p>
-<ul><li><a href="https://www.chileatiende.gob.cl/fichas/172-autorizacion-sanitaria-de-alimentos">ChileAtiende: autorización sanitaria para locales de alimentos</a></li></ul>
+<p><strong>Registro del predio.</strong> El Servicio Agrícola y Ganadero (SAG) explica cómo presentar el Formulario de Inscripción de Establecimientos (FIE), declarar los animales y obtener el Rol Único Pecuario (RUP).</p>
+<p><strong>Instalaciones de alimentos.</strong> Los artículos 5 a 7 del Decreto 977 describen qué establecimientos necesitan autorización sanitaria y qué documentos presentar, incluida, cuando corresponda, la autorización municipal conforme al plano regulador. Consulta a la autoridad sanitaria tu modalidad de venta. Esta ficha no fija un umbral de autoconsumo.</p>
+<ul><li><a href="https://www.sag.gob.cl/tramites/solicitud-de-inscripcion-de-establecimientos-pecuarios-fie">SAG · inscripción del establecimiento pecuario</a></li>
+<li><a href="https://www.bcn.cl/leychile/navegar?idNorma=71271">Biblioteca del Congreso Nacional · Decreto 977, artículos 5 a 7</a></li></ul>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <article id="el-salvador" tabindex="-1"><h2>El Salvador</h2>
-<p><strong>Organismo:</strong> Ministerio de Agricultura y Ganadería. <strong>Revisión:</strong> 15-12-2026. El MAG publica la certificación sanitaria para el funcionamiento de granjas avícolas: servicio gratuito, caracterización del establecimiento, evaluación de bioseguridad y evaluación del establecimiento como mínimo dos veces al año. La ficha oficial <strong>no da un umbral de aves</strong> ni distingue aquí autoconsumo y venta directa.</p>
-<ul><li><a href="https://www.mag.gob.sv/certificacion-sanitaria-para-el-funcionamiento-de-granjas-avicolas/">MAG: certificación sanitaria de granjas avícolas</a></li></ul>
+<p class="mut">Revisión documental del <time datetime="2026-12-16">16 de diciembre de 2026</time>.</p>
+<h3>Certificación del Ministerio de Agricultura y Ganadería (MAG)</h3>
+<p>La <a href="https://www.mag.gob.sv/certificacion-sanitaria-para-el-funcionamiento-de-granjas-avicolas/">ficha del MAG para la certificación sanitaria de granjas avícolas</a> describe un servicio gratuito. Incluye la caracterización del establecimiento, la evaluación de bioseguridad y al menos dos evaluaciones de la granja al año. La ficha no indica un umbral de aves.</p>
+
+<p class="mut">Consulta por separado al Ministerio de Salud el permiso de instalación y funcionamiento. Falta cotejar directamente sus condiciones y los requisitos de venta de huevos.</p>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <article id="mexico" tabindex="-1"><h2>México</h2>
-<p><strong>Norma verificada:</strong> NOM-159-SSA1-2016, «Huevo, sus productos y derivados. Disposiciones y especificaciones sanitarias», en estado vigente en el catálogo oficial de normalización, con revisión sistemática de 2024. <strong>Revisión:</strong> 15-12-2026. Es una norma sanitaria del producto, <strong>no una licencia de venta</strong>. Esta versión no verificó todavía un umbral nacional por número de gallinas ni el trámite concreto de establecimiento y canal, así que no los afirma: confírmalos con tu municipio, la autoridad pecuaria estatal y salud estatal.</p>
-<ul><li><a href="https://platiica.economia.gob.mx/normalizacion/nom-159-ssa1-2016/">Catálogo oficial: NOM-159-SSA1-2016</a></li></ul>
+<p>El catálogo oficial identifica como vigente la NOM-159-SSA1-2016. Sus apartados 1.1 y 1.2 tratan el huevo y sus productos, incluido el proceso, la importación y la comercialización. El apartado 3.10 contempla también otras aves domésticas aceptadas para consumo humano.</p>
+<p>Antes de invertir, confirma con el municipio y las autoridades estatales los permisos de tu establecimiento y del canal de venta. Esta ficha no atribuye a la NOM un límite de gallinas ni una licencia para vender.</p>
+<ul><li><a href="https://platiica.economia.gob.mx/normalizacion/nom-159-ssa1-2016/">PLATIICA · ficha de la NOM-159-SSA1-2016</a></li>
+<li><a href="https://platiica.economia.gob.mx/wp-content/uploads/sites/2/PDF_Normas_Publicas/159ssa12016.pdf">Secretaría de Economía · NOM-159-SSA1-2016, apartados 1 y 3.10 (PDF)</a></li></ul>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <article id="estados-unidos" tabindex="-1"><h2>Estados Unidos (regla federal de la FDA)</h2>
-<p><strong>Organismo:</strong> FDA. <strong>Revisión:</strong> 15-12-2026. La regla federal de prevención de <em>Salmonella</em> Enteritidis en huevos con cáscara (21 CFR parte 118) cubre al productor con <strong>3.000 ponedoras o más en una granja</strong> que no vende todos sus huevos directamente a los consumidores y produce para el mercado de mesa. Quedan exentos de esa regla quienes tienen menos de 3.000 ponedoras en una granja o venden todos sus huevos directamente a los consumidores. <strong>Esa exención es solo de esta regla federal</strong>: no resume los requisitos de tu estado, condado o municipio, ni la clasificación y el canal.</p>
-<ul><li><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production">FDA: guía de cumplimiento de la regla del huevo</a></li></ul>
+<p>La sección 118.1(a) de la norma federal se aplica al productor con <strong>3.000 ponedoras o más en una misma granja</strong> que produce huevos con cáscara para consumo de mesa y no vende toda la producción directamente a los consumidores. El alcance de los requisitos depende del tratamiento de los huevos según la definición de esa norma.</p>
+<p>Si la granja tiene menos de 3.000 ponedoras o vende toda la producción directamente a los consumidores, queda fuera de ese apartado para productores. Transporte y almacenamiento se contemplan por separado en el apartado (b). Confirma las reglas estatales y locales para tu canal.</p>
+<ul><li><a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-118/section-118.1">eCFR · 21 CFR § 118.1, apartados (a) y (b)</a></li>
+<li><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/small-entity-compliance-guide-prevention-salmonella-enteritidis-shell-eggs-during-production">FDA · guía de cumplimiento, sección II.B</a></li></ul>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </article>
 
 <section class="panel" id="especies" tabindex="-1"><h2>Pollos de engorde, gallinas y codornices</h2>
 <p>Las fichas de arriba son de <strong>huevo de gallina para consumo</strong>, salvo donde la fuente oficial dice más. No se extrapola una regla de huevo a carne, aves vivas u otra especie. Lo que las fuentes ya leídas sí cubren, por orden de prioridad:</p>
 <ul>
-<li><strong>España, registro y categoría (RD 637/2021):</strong> el anexo I da equivalencias UGM por especie, así que autoconsumo (0,15 UGM, sin comercializar) y reducida (0,75 UGM) también se pueden calcular para pollo de engorde (0,003 UGM: 50 y 250 si solo hay pollos), codorniz reproductora y ponedora (0,0009 UGM: 166 y 833 si solo hay codornices) y codorniz de engorde (0,0004 UGM: 375 y 1.875). Si mezclas especies se suman las UGM. Esto clasifica la explotación; <strong>no autoriza por sí solo sacrificar ni vender carne</strong>, cuyo canal queda para una fase con su norma de higiene y sacrificio.</li>
+<li><strong>España.</strong> Consulta la <a href="#capacidad">tabla de capacidad por especie y actividad</a> para distinguir puesta, reproducción y engorde. La categoría de la granja no autoriza por sí sola el sacrificio ni la venta de carne.</li>
 <li><strong>Ecuador:</strong> el instructivo de Agrocalidad es de predios avícolas en general e incluye granjas comerciales de pollos de engorde y de otras especies, codornices entre ellas, con fines comerciales; su tabla por capacidad no es solo de ponedoras.</li>
 <li><strong>Argentina:</strong> la habilitación comercial del SENASA incluye pollos, gallinas y codornices, entre otras, criadas con fines comerciales para carne, huevos o derivados.</li>
-<li><strong>Uruguay:</strong> la habilitación del MGAP abarca producción de aves de engorde y de huevos, de todas las especies aviarias, con fines comerciales.</li>
+<li><strong>Uruguay.</strong> El <a href="#uruguay">artículo 16 del Decreto 396/019</a> distingue las demás especies comerciales de la gallina doméstica.</li>
 </ul>
-<p><strong>Fases siguientes, sin inventar:</strong> carne de pollo y codorniz país por país (hace falta la norma oficial de sacrificio, higiene y canal de cada país), huevo de codorniz (norma de producto y marcado propia; la de la UE citada es de gallina), aves vivas e incubación. <strong>Patos y pavos van después</strong> de pollos, gallinas y codornices.</p>
+<p>Si vendes carne o huevos para incubar, pregunta por separado qué autorización requiere cada producto. La capacidad autorizada del predio no resuelve esas cuestiones.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</section>
+
+<section class="panel" id="capacidad" tabindex="-1">
+<h2>España · Capacidad por ave y actividad</h2>
+<p>Cuenta todas las plazas de la instalación, incluidas las vacías. El autoconsumo admite hasta 0,15 unidades de ganado mayor (UGM) y exige que no comercialices ninguna producción. Si vendes dentro de ese límite, la explotación pasa a la categoría reducida. Consulta la <a href="#espana">ficha de España</a> para el registro y las condiciones de esa categoría, con un máximo de 0,75 UGM.</p>
+<table aria-describedby="calculo-ugm"><caption>España · Plazas máximas si toda la capacidad corresponde a una sola fila</caption>
+<thead><tr><th scope="col">Ave y actividad</th><th scope="col">UGM por plaza</th><th scope="col">Hasta 0,15 UGM</th><th scope="col">Hasta 0,75 UGM</th></tr></thead>
+<tbody>
+<tr><td data-campo="Ave y actividad">Pollo de engorde</td><td data-campo="UGM por plaza">0,003</td><td data-campo="Hasta 0,15 UGM">50</td><td data-campo="Hasta 0,75 UGM">250</td></tr>
+<tr><td data-campo="Ave y actividad">Gallina ponedora</td><td data-campo="UGM por plaza">0,005</td><td data-campo="Hasta 0,15 UGM">30</td><td data-campo="Hasta 0,75 UGM">150</td></tr>
+<tr><td data-campo="Ave y actividad">Gallina reproductora pesada</td><td data-campo="UGM por plaza">0,005</td><td data-campo="Hasta 0,15 UGM">30</td><td data-campo="Hasta 0,75 UGM">150</td></tr>
+<tr><td data-campo="Ave y actividad">Gallina reproductora ligera</td><td data-campo="UGM por plaza">0,004</td><td data-campo="Hasta 0,15 UGM">37</td><td data-campo="Hasta 0,75 UGM">187</td></tr>
+<tr><td data-campo="Ave y actividad">Codorniz reproductora o ponedora</td><td data-campo="UGM por plaza">0,0009</td><td data-campo="Hasta 0,15 UGM">166</td><td data-campo="Hasta 0,75 UGM">833</td></tr>
+<tr><td data-campo="Ave y actividad">Codorniz de engorde</td><td data-campo="UGM por plaza">0,0004</td><td data-campo="Hasta 0,15 UGM">375</td><td data-campo="Hasta 0,75 UGM">1.875</td></tr>
+</tbody></table>
+<p id="calculo-ugm"><strong>Cómo se calcula.</strong> Dividimos cada límite por las UGM de una plaza y redondeamos hacia abajo. Si hay varias categorías, multiplica las plazas de cada una por su factor y suma las UGM. No sumes los máximos de las filas.</p>
+<p>Por ejemplo, 200 plazas de codornices de puesta equivalen a 0,18 UGM. Las mismas 200 plazas solo para engorde equivalen a 0,08 UGM. El primer caso supera el límite de autoconsumo. Si vendes la producción, ninguno de los dos se considera autoconsumo.</p>
+<p class="mut">Revisión documental del <time datetime="2026-12-16">16 de diciembre de 2026</time>. El <a href="https://www.boe.es/eli/es/rd/2021/07/27/637/con">BOE, Real Decreto 637/2021, artículo 2, letras h e i, y anexo I</a> recoge los límites y las equivalencias. Granja Rentable calcula las plazas enteras. Esta tabla no acredita permiso para sacrificar ni vender.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</section>
+
+<section class="panel parcial" id="costa-rica" tabindex="-1">
+<h2>Costa Rica · Ficha parcial</h2>
+<p class="mut">Clasificación de granjas y documentos del Certificado Veterinario de Operación. Revisión documental del <time datetime="2026-12-16">16 de diciembre de 2026</time>.</p>
+<h3>Aves presentes y capacidad</h3>
+<p>El <a href="https://binasss.sa.cr/opac-ms/media/digitales/Granjas%20av%C3%ADcolas.pdf#page=2">Reglamento sobre Granjas Avícolas, Decreto 31088-S del Ministerio de Salud, artículo 3 (PDF, página 2)</a> define la subsistencia por la presencia de menos de 100 aves. Para los grupos de granja usa la capacidad de alojamiento. El grupo C abarca de 100 a 5.000 plazas, el B-2 de 5.001 a 50.000, el B-1 de 50.001 a 100.000 y el A más de 100.000. Si hay plazas vacías, indica tanto la capacidad como el número actual de aves al consultar tu categoría.</p>
+<h3>Qué documento buscar</h3>
+<p>En el <a href="https://www.senasa.go.cr/informacion/centro-de-informacion/informacion/sgc/dno/dno-pg-001-certificado-veterinario-de-operacion?format=html">Servicio Nacional de Salud Animal (SENASA), apartado Documentos del CVO</a>, busca la hoja F 01 de requisitos por actividad y el formulario F 02 para solicitar el Certificado Veterinario de Operación. Confirma cuál es tu actividad con la oficina del SENASA antes de presentar la solicitud.</p>
+<h3>Vigencia del CVO y renovación del registro</h3>
+<p>Según el <a href="https://www.pgrweb.go.cr/DOCS/NORMAS/1/VIGENTE/D/2000-2009/2005-2009/2008/FBAA/15C02A.HTML">artículo 8 del Reglamento General para el Otorgamiento del CVO, Decreto 34859-MAG</a>, el certificado conserva su vigencia mientras se cumplan los requisitos sanitarios, ambientales y administrativos. Para los establecimientos autorizados en las actividades del artículo 56 de la Ley 8495, el registro se renueva cada dos años y el canon es anual. Si pasan tres meses sin renovar el registro, el CVO vence.</p>
+<p><strong>Pendiente.</strong> Estas categorías no acreditan el derecho a vender. Falta comprobar los requisitos del huevo por especie, envase y canal de venta.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</section>
+
+<section class="panel parcial" id="guatemala" tabindex="-1">
+<h2>Guatemala · Ficha parcial</h2>
+<p class="mut">Inscripción de la unidad, huevo de mesa y transporte. Ministerio de Agricultura, Ganadería y Alimentación (MAGA). Revisión documental del <time datetime="2026-12-16">16 de diciembre de 2026</time>.</p>
+<h3>Inscripción de la unidad avícola</h3>
+<p>El <a href="https://apps.maga.gob.gt/normativas/Normativas/Download/210">Acuerdo Ministerial 131-2005, artículo 4, numerales 1 y 6 (PDF)</a> incluye la solicitud de inscripción o renovación firmada por el titular o su representante legal y el dictamen favorable de inspección del Programa Nacional de Sanidad Avícola (PROSA). Para una población de 500 a 2.999 aves, la Dirección de Sanidad Animal identifica el <a href="https://apps.maga.gob.gt/simplificacion/Formularios/Details/227">formulario de inscripción tipo D, apartado Resumen</a>. Esa franja identifica el formulario. Si tienes menos de 500 o más de 2.999, confirma el impreso con el Programa Nacional de Sanidad Avícola. No deduzcas una exención.</p>
+
+<h3>Establecimiento y vehículo</h3>
+<p>Para producir y distribuir huevos de mesa, revisa la <a href="https://apps.maga.gob.gt/simplificacion/Formularios/Details/811">licencia sanitaria de funcionamiento de la Dirección de Inocuidad, apartados Requisitos y Procedimiento</a>. La ficha indica una vigencia de un año y recoge la inspección del establecimiento.</p>
+<p>Si vas a repartir, revisa por separado la <a href="https://apps.maga.gob.gt/simplificacion/Formularios/Details/607">licencia sanitaria del vehículo, apartado Requisitos, puntos 3 y 4 de la solicitud y renovación</a>. Para el huevo, el establecimiento de origen debe tener licencia sanitaria de funcionamiento vigente. Si quien transporta el producto no cuenta con esa licencia, el MAGA pide constancia del origen autorizado.</p>
+<p><strong>Pendiente.</strong> Confirma qué gestiones corresponden a la venta en finca y a la especie que crías. No se asignan estos requisitos al huevo de codorniz ni a huevos para incubar.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
+</section>
+
+<section class="panel parcial" id="nicaragua" tabindex="-1">
+<h2>Nicaragua · Ficha parcial</h2>
+<p class="mut">Definición de granja, terreno y establecimiento existente. Instituto de Protección y Sanidad Agropecuaria (IPSA), Dirección de Salud Animal. Revisión documental del <time datetime="2026-12-16">16 de diciembre de 2026</time>.</p>
+<h3>Cómo interpretar el número de aves</h3>
+<p>La <a href="https://www.ipsa.gob.ni/Portals/0/3%20Salud%20Animal/Vigilancia%20Epidemiologica/Area%20Avicola/Legislacion/2_NTON%2011%20029%2017%20-%20NORMA%20TECNICA%20OBLIGATORIA%20NICARAGUENSE.%20REGULACION%20DE%20LA%20ACTIVIDAD%20AVICOLA.pdf#page=2">NTON 11 029-17, apartado 3.20 (PDF, página 2)</a> contempla, entre otras actividades, la postura, el engorde y la crianza. Para definir la granja avícola recoge el criterio de más de 500 aves o lo que determine el Programa. Consulta también si tienes 500 o menos. La cifra no fija una cantidad de huevos que se puedan vender.</p>
+<h3>Antes de construir</h3>
+<p>El <a href="https://www.ipsa.gob.ni/Portals/0/3%20Salud%20Animal/Vigilancia%20Epidemiologica/Area%20Avicola/Publicacion_Documentos/Procedimiento%20para%20autorizacion%20%20de%20terreno%20IPSA.pdf">IPSA, autorización de construcción de la explotación e inspección del terreno (PDF)</a> pide solicitar por escrito su inspección a la Dirección de Salud Animal, con copia a la Sección Avícola. Indica ubicación, superficie y actividad prevista. El expediente incluye el croquis del terreno y los planos de construcción.</p>
+<h3>Si la granja ya existe</h3>
+<p>Para la <a href="https://www.ipsa.gob.ni/Portals/0/3%20Salud%20Animal/Vigilancia%20Epidemiologica/Area%20Avicola/Publicacion_Documentos/Procedimiento%20para%20solicitud%20de%20inscripcion%20de%20Constancia%20%20Avicola%20IPSA.pdf">constancia de inscripción al Programa Avícola Nacional del IPSA, apartado Procedimiento (PDF)</a>, pide la inspección de la granja. Incluye la dirección, el número de galeras y el tipo de explotación. Entre los documentos figura la copia de la aprobación del terreno.</p>
+<p><strong>Pendiente.</strong> Falta verificar el sellado, el envase y el canal de venta por producto. Aquí no se establece un umbral específico para codornices.</p>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </section>
 
 <section class="panel" id="pendientes" tabindex="-1"><h2>Países pendientes de verificación</h2>
-<p>Todavía sin ficha publicable en esta página, porque falta comprobar fuente oficial directa, umbrales y canal: Bolivia, Costa Rica, Cuba, Guatemala, Guinea Ecuatorial, Honduras, Nicaragua, Panamá, Paraguay, Puerto Rico, República Dominicana y Venezuela. Que no estén aquí no significa que no tengan requisitos.</p>
+<p>Todavía sin ficha publicable en esta página, porque falta comprobar fuente oficial directa, umbrales y canal: Bolivia, Cuba, Guinea Ecuatorial, Honduras, Panamá, Paraguay, Puerto Rico, República Dominicana y Venezuela. Que no estén aquí no significa que no tengan requisitos.</p>
 <p>Para cualquier país, pide por escrito a la autoridad local: alta del predio según capacidad máxima, si puedes vender en finca, mercado o reparto, higiene, envasado y marcado, oficina o sede del trámite y vigencia. Hazlo antes de construir o invertir.</p>
 <a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver a países</a>
 </section>
 
 <p class="bloque">Cuando tengas claro cómo puedes vender, compara canales en la <a href="/blog/negocio-venta-huevos-consumo.html">guía de venta de huevos de consumo</a> y calcula tus costes con la <a href="/calculadora.html">calculadora del lote</a>.</p>
-<p class="mut">Orientación educativa, no asesoramiento jurídico ni veterinario. Cada ficha indica las fuentes oficiales y su fecha de revisión.</p>
+<p class="mut">Guía educativa de Granja Rentable. Las fuentes se cotejaron el 16 de diciembre de 2026. La autoridad competente debe confirmar los requisitos de tu caso.</p>
 </div>
 </main>
 <script>
@@ -412,7 +505,7 @@ tbody tr:nth-child(even){background:var(--gl)}
   function filtrar() {
     const consulta = normalizar(input.value);
     const resultados = links.filter(enlace => {
-      const terminos = [enlace.textContent, enlace.dataset.alias || ''];
+      const terminos = [enlace.dataset.parcial || enlace.textContent, enlace.dataset.alias || ''];
       const coincide = terminos.some(nombre => normalizar(nombre).includes(consulta));
       enlace.parentElement.hidden = !coincide;
       return coincide;

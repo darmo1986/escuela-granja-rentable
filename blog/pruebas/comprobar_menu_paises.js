@@ -43,6 +43,33 @@ const fichas = [...html.matchAll(/<article\b([^>]*)>([\s\S]*?)<\/article>/g)].ma
   assert.match(contenido, /href="https:\/\//);
   return '#' + attrs.match(/\bid="([^"]+)"/)[1];
 });
+const parciales = [...html.matchAll(/<section class="panel parcial" id="([^"]+)"[^>]*>([\s\S]*?)<\/section>/g)]
+  .map(([, id, contenido]) => {
+    assert.match(contenido, /<h2>[^<]+ · Ficha parcial<\/h2>/);
+    assert.match(contenido, /Pendiente\./);
+    assert.match(contenido, /datetime="2026-12-16"/);
+    assert.match(contenido, /href="#paises"/);
+    assert.match(contenido, /href="https:\/\//);
+    return '#' + id;
+  });
+assert.deepEqual(parciales, ['#costa-rica', '#guatemala', '#nicaragua']);
+assert.equal(fichas.length, 10);
+const capacidad = html.match(/<section [^>]+id="capacidad"[^>]*>([\s\S]*?)<\/section>/)[1];
+assert.match(capacidad, /href="https:\/\/www.boe.es\/eli\/es\/rd\/2021\/07\/27\/637\/con"/);
+// Anexo I, en diezmilésimas de UGM para evitar redondeos binarios.
+const factores = new Map([
+  ['Pollo de engorde', 30], ['Gallina ponedora', 50], ['Gallina reproductora pesada', 50],
+  ['Gallina reproductora ligera', 40], ['Codorniz reproductora o ponedora', 9], ['Codorniz de engorde', 4]
+]);
+for (const [, fila] of capacidad.matchAll(/<tr>(<td[\s\S]*?)<\/tr>/g)) {
+  const [ave, unidad, autoconsumo, reducida] = [...fila.matchAll(/<td data-campo="[^"]+">([^<]+)<\/td>/g)].map(m => m[1]);
+  const factor = factores.get(ave);
+  assert.equal(Number(unidad.replace(',', '.')), factor / 10000);
+  assert.equal(Number(autoconsumo.replace('.', '')), Math.floor(1500 / factor));
+  assert.equal(Number(reducida.replace('.', '')), Math.floor(7500 / factor));
+  factores.delete(ave);
+}
+assert.equal(factores.size, 0);
 assert.match(html, /<form id="buscador"[^>]* hidden>/);
 const lista = html.match(/<ul id="lista-paises">([\s\S]*?)<\/ul>/)[1];
 assert.doesNotMatch(lista, /hidden/);
@@ -61,7 +88,7 @@ const window = {addEventListener(tipo, fn) { this[tipo] = fn; }};
 let foco;
 input.focus = () => { foco = input; };
 const enlaces = [...lista.matchAll(/<a href="(#[^"]+)"([^>]*)>([^<]+)<\/a>/g)].map(([, hash, attrs, texto]) => ({
-  hash, textContent: texto, dataset: {alias: attrs.match(/data-alias="([^"]+)"/)?.[1]},
+  hash, textContent: texto, dataset: {parcial: attrs.match(/data-parcial="([^"]+)"/)?.[1], alias: attrs.match(/data-alias="([^"]+)"/)?.[1]},
   parentElement: {},
   setAttribute(nombre, valor) { this[nombre] = valor; },
   removeAttribute(nombre) { delete this[nombre]; },
@@ -74,7 +101,9 @@ const enlaces = [...lista.matchAll(/<a href="(#[^"]+)"([^>]*)>([^<]+)<\/a>/g)].m
   }
 }));
 assert.ok(enlaces.length > 0);
-assert.deepEqual(enlaces.map(a => a.hash).sort(), fichas.sort());
+assert.deepEqual(enlaces.filter(a => !a.dataset.parcial).map(a => a.hash).sort(), fichas.sort());
+assert.deepEqual(enlaces.filter(a => a.dataset.parcial).map(a => a.hash), parciales);
+assert.ok(enlaces.filter(a => a.dataset.parcial).every(a => a.textContent === a.dataset.parcial + ' · Parcial'));
 
 const document = {
   getElementById: id => controles[id],
@@ -96,7 +125,8 @@ function enviar() {
   assert.ok(evitado);
 }
 for (const [valor, hash] of [['mexico', '#mexico'], ['ESPAÑA', '#espana'], ['espana', '#espana'],
-  ['Peru', '#peru'], ['EE. UU.', '#estados-unidos'], ['el-salvador', '#el-salvador']]) {
+  ['Peru', '#peru'], ['EE. UU.', '#estados-unidos'], ['el-salvador', '#el-salvador'],
+  ['Costa Rica', '#costa-rica'], ['GUATEMALA', '#guatemala'], ['nicaragua', '#nicaragua']]) {
   assert.deepEqual(buscar(valor).map(a => a.hash), [hash]);
   enviar();
   assert.deepEqual(actual(), [hash]);
@@ -110,8 +140,43 @@ assert.equal(buscar('zzzz').length, 0);
 enviar();
 assert.equal(foco, input);
 assert.match(controles.resultado.textContent, /pendientes/);
-assert.equal(buscar('').length, fichas.length);
+assert.equal(buscar('parcial').length, 0);
+assert.equal(buscar('').length, fichas.length + parciales.length);
 location.hash = '#paises';
 window.hashchange();
 assert.deepEqual(actual(), []);
-console.log(fichas.length, 'fichas enlazadas sin JS. Correctas la búsqueda, la navegación y la selección por ancla.');
+console.log(fichas.length, 'fichas iniciales y', parciales.length, 'parciales enlazadas sin JS. Correctas la búsqueda, la navegación y la selección por ancla.');
+
+// Verifica que cada fuente complementaria permanezca junto a la ficha correspondiente.
+// Esta prueba es local. No mide ni la disponibilidad ni la vigencia de las normas.
+const porPais = new Map([...html.matchAll(/<(article|section)\b[^>]* id="([^"]+)"[^>]*>([\s\S]*?)<\/\1>/g)]
+  .map(([, , id, cuerpo]) => [id, cuerpo]));
+const acta = fs.readFileSync(path.resolve(__dirname, '../../_documentacion/rebase-fuentes-normativa-20261216.md'), 'utf8');
+const enlacesActa = [...acta.matchAll(/^\| ([^|]+?) \| \[.+?\]\((https:\/\/[^)]+)\) \|/gm)];
+const idPais = pais => pais.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ /g,'-');
+assert.equal(new Set(enlacesActa.map(m => m[2])).size, 34);
+assert.equal(enlacesActa.length, 34);
+for (const hash of [...fichas, ...parciales]) {
+  const pais = hash.slice(1);
+  const esperados = enlacesActa.filter(m => idPais(m[1]) === pais).map(m => m[2]);
+  assert.ok(esperados.length > 0, pais);
+  const urls = [...porPais.get(pais).matchAll(/href="(https?:\/\/[^"]+)"/g)].map(m => m[1]);
+  assert.deepEqual(urls.sort(), esperados.sort(), pais);
+}
+const fuentesMain = [...html.match(/<main[^>]*>([\s\S]*?)<\/main>/)[1].matchAll(/href="(https?:\/\/[^"]+)"/g)];
+assert.deepEqual(new Set(fuentesMain.map(m=>m[1])), new Set(enlacesActa.map(m=>m[2])));
+assert.match(porPais.get('argentina'), /233\/2026 derogó los incisos d y e/);
+assert.match(porPais.get('nicaragua'), /más de 500 aves o lo que determine el Programa/);
+assert.doesNotMatch(porPais.get('el-salvador'), /100 aves|tres inspecciones|asp\.salud/);
+const ecuador = porPais.get('ecuador');
+assert.match(ecuador, /CZPM-F significa Certificado Zoosanitario de Producción y Movilidad – Funcionamiento/);
+assert.match(ecuador, /agricultura familiar campesina/i);
+assert.match(ecuador, /#page=16"/);
+assert.match(ecuador, /#page=40"/);
+const filas = [...ecuador.matchAll(/<tr>(<td[\s\S]*?)<\/tr>/g)].map(m =>
+  [...m[1].matchAll(/<td data-campo="[^"]+">([^<]+)<\/td>/g)].map(c => c[1]));
+assert.deepEqual(filas.map(fila => fila.slice(1)), [
+  ['1 a 100', 'Sí / No'], ['101 a 1.000', 'Sí / Sí'], ['1.001 a 10.000', 'Sí / Sí'],
+  ['10.001 a 22.500', 'Sí / Sí'], ['22.501 a 150.000', 'Sí / Sí'], ['Más de 150.000', 'Sí / Sí']
+]);
+console.log('13 fichas y 34 direcciones coinciden con el acta. Seis tramos de Ecuador con nota AFC.');
