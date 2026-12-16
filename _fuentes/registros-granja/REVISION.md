@@ -22,13 +22,26 @@ Para quien vende huevos de mesa de gallina o de codorniz japonesa. Cada copia co
 - Ejemplo simulado. H-001 registra 120 − 6 = 114 huevos netos y 48 − 2 = 46 unidades monetarias. R-01 y R-02 son pagos de 20 y 10. Pendiente de H-001 = 16 y exceso = 0. Si después se reembolsan 4 y se mantiene el importe acordado, los cobros netos quedan en 26 y el nuevo pendiente en 20.
 - En el borrador se encuentra en `/descargas/#pedidos-huevos`. Tras la revisión, conviene enlazarlo después de «Lleva el control con una fila por pedido» en [pedidos semanales](../../_articulos/2026-11-24-pedidos-semanales-huevos-lista-espera.md). Texto sugerido «Cruza cada pedido con sus pagos y reembolsos».
 
-## Qué se comprobó
+## Segunda revisión del PR #663
+
+Se cotejaron los libros con la [primera cabeza auditada](https://github.com/darmo1986/escuela-granja-rentable/commit/c3de996064ab24cbd82bf82f441533a72f84ebcb). Coinciden, en las mismas celdas, las 470 fórmulas, las 16 validaciones de datos y las 19 reglas de formato condicional. No hay macros ni relaciones externas en los libros. La página identifica el formato como XLSX.
+
+| Libro | Textos fijos en la tabla compartida | Fechas numéricas | Fórmulas | Vista previa en A4 horizontal |
+| --- | --- | --- | --- | --- |
+| Inventario | 57 celdas, 34 textos distintos | 2 | 136 | Una página de inventario y una de ejemplo |
+| Pedidos y cobros | 97 celdas, 55 textos distintos | 3 | 334 | Una página de pedidos, dos de cobros y una de ejemplo |
+
+- Los textos fijos usan referencias a `sharedStrings.xml`. Las cinco fechas de ejemplo se guardan como números con formato `dd/mm/yyyy`. Se mantiene el código P-01 en la partida de pienso. Las referencias de los dos pagos son R-01 y R-02 en ambos formatos.
+- Las fórmulas conservan su resultado calculado en `v`. Se usa `t="str"` únicamente para fórmulas de estado. Una fórmula numérica sin datos devuelve una cadena vacía y conserva `<v/>` sin tipo de texto. No se asigna un cero ficticio. Los ceros calculados, como el exceso del ejemplo, se guardan como números. Se pide recalcular al abrir.
+- Se fijaron áreas de impresión, ancho de una página, cabeceras a dos líneas donde corresponde y filas repetidas para los listados. La vista previa se obtuvo con LibreOfficeDev. En el PDF independiente de pienso se identifica el ejemplo como simulado.
+
+## Pruebas reproducibles
 
 Solo se modifica una página existente. Las dos tarjetas contienen enlaces directos a los archivos y a los artículos. Los enlaces en sentido inverso quedan propuestos aquí para evitar cambios en los originales que se están auditando. No se crea otro índice. El PDF se rellena a mano y el XLSX conserva las fórmulas. Se descarta el CSV porque perdería las referencias entre pestañas, las validaciones y los avisos.
 
 En una copia de trabajo con las fuentes del blog y los recursos de esta página se ejecutó el generador dos veces. El HTML de Descargas, los siete PDF, las dos hojas de cálculo y el sitemap mantuvieron sus hash entre pasadas. El sitemap generado coincidió con el de la base generada, con 609 direcciones, 304 de tienda y una sola entrada de Descargas. Las rutas de esta prueba pertenecen al borrador independiente.
 
-Para repetir la prueba desde la raíz en una copia de trabajo, con Python 3, las dependencias del blog y pdfinfo de Poppler, ejecuta los siguientes comandos.
+Para repetir la prueba desde la raíz en una copia de trabajo, con Python 3, las dependencias del blog, pdfinfo y pdftotext de Poppler, ejecuta los siguientes comandos.
 
 ```sh
 python3 blog/generar.py
@@ -38,7 +51,7 @@ python3 blog/generar.py
 sha256sum -c /tmp/granja-registros.sha256
 ```
 
-El script comprueba los enlaces, la entrada de Descargas, los tamaños y páginas de los PDF, la estructura de los libros, las filas vacías y los resultados almacenados en los ejemplos. No recalcula las fórmulas. Para contrastarlas en una copia de los XLSX se probaron además estos casos.
+El script comprueba los enlaces, la entrada de Descargas, los PDF, los tipos de celda y resultados almacenados, las filas vacías y la configuración de impresión. El recálculo se prueba por separado. Para contrastarlas en una copia de los XLSX se probaron además estos casos.
 
 | Entrada en la copia | Resultado esperado |
 | --- | --- |
@@ -48,6 +61,16 @@ El script comprueba los enlaces, la entrada de Descargas, los tamaños y página
 | Otro pedido con exceso de 4 | Los 18 pendientes siguen visibles junto con los 4 de exceso. |
 | Referencia duplicada, código inexistente o importes de entrada y salida positivos a la vez | Aviso en Cobros y totales retenidos hasta resolverlo. |
 
-Se reabrieron las hojas para las pruebas de cálculo y se contrastaron los ejemplos en LibreOfficeDev. Se verificaron también diez escenarios de pedidos en LibreOfficeDev. Los tres A4 se inspeccionaron renderizados. Se revisó la maquetación local con Qt WebEngine a 320, 390, 768 y 1366 píxeles, con scripts locales y sin ellos. Los cuatro botones cabían en cada ancho sin desbordamiento horizontal. A anchuras estrechas el menú sin JavaScript se desplaza con la página.
+Tras reabrir los dos XLSX pasaron 88 comprobaciones de inventario y 100 de pedidos. En LibreOfficeDev 26.8.0.0.alpha0 se contrastaron los dos libros finales y veinte copias de prueba con las mismas fórmulas (nueve de inventario y once de pedidos). Se verificaron los ejemplos, los arrastres, las fechas, los avisos y el cálculo de las cantidades pendientes y cobradas en exceso. Se inspeccionaron las seis páginas de vista previa y la cabecera en la continuación de Cobros. En Qt WebEngine local, con scripts locales y sin ellos, los cuatro botones cabían a 320, 390, 768 y 1366 píxeles sin desbordamiento horizontal.
 
-Quedan sin comprobar Excel de escritorio, dispositivos físicos, impresión en papel, compilación completa de Jekyll y descarga en producción. La auditoría y la decisión de publicación corresponden a jefe maestro.
+En las pruebas de fecha de entrega inválida y reembolso superior a lo recibido, la primera comprobación esperaba por error «Completos» en Cobros. Se cotejó Cobros!C9 con el original y se corrigió la prueba. El estado esperado es «Revisar Pedidos» y los totales deben quedar en blanco. La segunda comprobación pasó en los 22 archivos. Los libros no se modificaron para ajustar este resultado.
+
+## Comprobaciones pendientes para la auditoría
+
+No se ha comprobado el funcionamiento en Microsoft Excel ni en Google Sheets. La revisión local de los XML y el recálculo en LibreOfficeDev no acreditan el comportamiento de esos dos programas. No se ha subido ningún archivo a Google.
+
+1. Abrir una copia en cada programa autorizado y comprobar que la importación termina sin avisos de reparación. Verificar las fechas de diciembre de 2026 y que las hojas de trabajo vacías no muestran ceros ficticios.
+2. En la pestaña Ejemplo de inventario, cambiar I10 de 128 a 131. J10 debe pasar de −2 a +1 y D11 de 128 a 131. En la de pedidos, cambiar E16 de 10 a 12. I11 debe pasar a 32 y K11 a 14. Los ejemplos no deben modificar las hojas de trabajo.
+3. Probar la lista de especies en Pedidos, los avisos y los casos de la tabla. Guardar y volver a abrir la copia. Revisar la cabecera de la segunda página de Cobros en la vista previa de impresión.
+
+Tampoco se probaron dispositivos físicos, impresión en papel, compilación completa de Jekyll o descarga en producción. La decisión de publicación corresponde a jefe maestro.
