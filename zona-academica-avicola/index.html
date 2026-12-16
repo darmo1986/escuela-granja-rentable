@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zona académica de avicultura | Granja Rentable</title>
+<meta name="description" content="Metodología para profesionales avícolas: controla denominadores, interpreta la evidencia por especie y documenta decisiones con una ficha imprimible.">
+<meta name="author" content="Equipo editorial Granja Rentable">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://granjarentable.com/zona-academica-avicola/">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/css/estilo.css?v=20261214-menu">
+<style>
+.ac-main,.ac-wrap{width:min(100% - 2rem,68rem);margin-inline:auto}
+.ac-hero{background:var(--gd,#173d2b);color:white;border-bottom:4px solid #d5ad50;padding:2rem 0}
+.ac-hero a,.ac-hero h1{color:white}
+.ac-hero a{display:inline-flex;align-items:center;gap:.8rem;min-height:44px;font-weight:700}
+.ac-hero img{width:3.75rem;height:3.75rem;background:white;border-radius:.65rem}
+.ac-hero h1{font-size:clamp(2rem,5vw,3rem);margin:.75rem 0 .4rem;line-height:1.13}
+.ac-hero p{max-width:65ch;margin:0;color:#f1e7c9}
+.ac-main{overflow-wrap:anywhere}
+.ac-main section{margin:2rem 0;scroll-margin:1rem}
+.ac-main p,.ac-main li{max-width:78ch}
+.ac-main nav{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.25rem 0}
+.ac-main nav a{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .65rem;background:var(--gl,#e5f2e7);color:var(--gd,#173d2b);border-radius:.5rem}
+.ac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem}
+.ac-card,.ac-note,.ac-sheet{padding:.85rem 1rem;border:1px solid #aebfb2;border-radius:.65rem;background:white;color:#1b3325}
+.ac-card h3{margin:.25rem 0 .5rem}
+.ac-note{background:#edf5ee;border-left:4px solid #287343}
+.ac-sheet{max-width:45rem}
+.ac-sheet label{display:block;font-weight:650;margin:.4rem 0}
+.ac-sheet input,.ac-sheet textarea{width:100%;margin-top:.2rem;font-size:1rem}
+.ac-sheet small{display:block}
+.ac-main :focus-visible,.ac-hero :focus-visible{outline:3px solid #946b10;outline-offset:3px}
+footer.ac-wrap{padding:1.25rem 0;border-top:1px solid #aebfb2}
+@page{size:A4;margin:13mm}
+@media print{
+ body{margin:0;background:white;color:black}
+ .ac-hero,body>a,.ac-main>nav,.ac-main>section:not(#ficha),footer.ac-wrap{display:none!important}
+ .ac-main{width:100%}#ficha{margin:0} .ac-sheet{border:0;padding:0;max-width:none}
+ .ac-print{display:grid;grid-template-columns:1fr 1fr;gap:6pt 12pt}
+ .ac-sheet small{display:none}
+ .ac-sheet input,.ac-sheet textarea{border:1px solid #555;box-shadow:none;outline:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="ac-hero"><div class="ac-wrap">
+<a href="/"><img src="/img/logo-claro.svg" alt="" width="60" height="60">Granja Rentable</a>
+<h1>Zona académica de avicultura</h1>
+<p>Biblioteca de consulta para profesionales de avicultura. Lee datos de lote, contrasta evidencia y documenta decisiones.</p>
+</div></header>
+<main id="contenido" class="ac-main">
+<nav aria-label="En esta página">
+<a href="#criterio">Método</a><a href="#especies">Por especie</a><a href="#ejemplo">Caso resuelto</a><a href="#bioseguridad">Bioseguridad</a><a href="#glosario">Glosario</a><a href="#ficha">Ficha A4</a><a href="#fuentes">Fuentes</a>
+</nav>
+<section id="criterio">
+<h2>De la pregunta al resultado interpretable</h2>
+<p class="ac-note">Para veterinarios avícolas, responsables técnicos y lectores avanzados. Autor: Equipo editorial Granja Rentable. Revisión documental: <time datetime="2026-12-16">16 de diciembre de 2026</time>. Pendiente de revisión profesional externa; no es una consulta ni una guía clínica.</p>
+<ol>
+<li><strong>Define la unidad antes de contar.</strong> Especie, orientación, edad, período y unidad de observación (ave, corral, nave o lote). Si el dato viene de un contador común de nave, no lo conviertas en observaciones individuales independientes.</li>
+<li><strong>Conserva las piezas de la razón.</strong> Anota numerador, denominador, unidades, procedencia de los datos y cobertura. Describe qué excluiste y por qué. «No observado» no equivale a cero.</li>
+<li><strong>Compara lo comparable.</strong> Misma definición, intervalo, población y medición. Si hay composiciones distintas por edad, sistema o procedencia, presenta primero los estratos y después el resumen, con sus pesos.</li>
+<li><strong>Separa observación, interpretación y verificación.</strong> Explica el patrón, apunta alternativas plausibles y deja por escrito lo que falta. Una diferencia observada no identifica por sí sola el motivo.</li>
+</ol>
+<p><a href="https://equator-network.org/reporting-guidelines/strobe-vet-statement/">STROBE-Vet</a> orienta cómo comunicar estudios observacionales; <a href="https://pubmed.ncbi.nlm.nih.gov/20002546/">REFLECT</a>, ensayos aleatorizados en producción animal y seguridad alimentaria. No son escalas de calidad ni validan por sí solas las conclusiones de un estudio.</p>
+</section>
+<section id="especies">
+<h2>Indicadores: qué comparar por especie</h2>
+<div class="ac-grid">
+<article class="ac-card"><h3>Pollo de engorde</h3><p>Al comparar conversión (kg de pienso por kg de ganancia), anota pesaje, edad, fechas, retiros y criterio respecto a las bajas. No mezcles ganancia del lote con peso comercial entregado.</p><p><a href="/blog/conversion-alimenticia-pollos-engorde.html">Ver la guía de conversión alimenticia</a>. <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7788">EFSA 7788: bienestar de pollos de engorde</a>.</p></article>
+<article class="ac-card"><h3>Gallina ponedora o reproductora</h3><p>Para puesta usa días-hembra y distingue total de huevos, vendibles e incubables. En lotes reproductores separa nacidos sobre colocados de nacidos sobre los clasificados como fértiles e indica el método de clasificación.</p><p><a href="/blog/negocio-venta-huevos-fertiles.html">Ver los dos denominadores en la guía de huevos fértiles</a>. <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7789">EFSA 7789: bienestar de ponedoras</a>.</p></article>
+<article class="ac-card"><h3>Codorniz japonesa</h3><p>Para carne conserva línea, edad, sexo y origen de los pesajes. Para puesta e incubación conserva denominadores y orientación productiva. No importes referencias de gallina ni de otras codornices.</p><p><a href="https://www.efsa.europa.eu/en/efsajournal/pub/7992">EFSA 7992: bienestar, apartado de codornices</a>. <a href="https://www.jstage.jst.go.jp/article/jpsa/58/2/58_0200020/_html/-char/en">Haqani y colaboradores: crecimiento de líneas de codorniz japonesa</a>.</p></article>
+</div>
+<p>No se ofrecen umbrales universales. Patos y pavos no están cubiertos. <strong>Datos del lote</strong>, herramienta de cálculo independiente, sigue en borrador y no está disponible en la web pública.</p>
+</section>
+<section id="ejemplo">
+<h2>Caso resuelto: no conviertas una ausencia de datos en una mejora</h2>
+<p>Ejemplo simulado de una observación binaria de bienestar en dos semanas: 12 de 80 aves evaluadas la primera y 9 de 45 la segunda. La proporción observada pasa de 15 % a 20 %, aunque el recuento baja. Si las dos semanas tenían 100 aves elegibles, la cobertura cae de 80 % a 45 %.</p>
+<p>Conclusión defendible: <strong>la proporción aumentó entre las aves evaluadas</strong>. No sabemos si aumentó en el conjunto. Antes de decidir, verifica si cambiaron el corral observado, el criterio, el observador o el sistema de selección. Para describir el grupo no evaluado, registra «desconocido», no «sin hallazgo».</p>
+</section>
+<section id="bioseguridad">
+<h2>Bioseguridad: qué dejar documentado</h2>
+<p>Organiza responsables, registro de visitas y movimientos, mantenimiento de instalaciones, formación del personal y forma de contactar con el equipo veterinario y la autoridad competente. Registra el alcance de cada revisión, la fecha y quién debe confirmar el cierre. La ausencia de una incidencia registrada no prueba que no ocurriera.</p>
+<p>El <a href="https://www.woah.org/es/que-hacemos/normas/codigos-y-manuales/">Código Terrestre de la OMSA</a> es una referencia internacional, no sustituye las indicaciones veterinarias ni las obligaciones locales. Esta página no propone protocolos clínicos ni procedimientos de laboratorio.</p>
+</section>
+<section id="glosario">
+<h2>Glosario para revisar un informe</h2>
+<dl>
+<dt><strong>Unidad de observación</strong></dt><dd>Aquello de lo que se obtuvo el dato. Puede ser diferente de la unidad a la que se asignó una intervención.</dd>
+<dt><strong>Días-ave o días-hembra</strong></dt><dd>Suma de las aves, o de las hembras, presentes en cada día del período observado.</dd>
+<dt><strong>Cobertura</strong></dt><dd>Parte de los elegibles realmente evaluada. Se documenta aparte de la proporción con el resultado.</dd>
+<dt><strong>Confusión</strong></dt><dd>Distorsión de una asociación por diferencias entre grupos relacionadas tanto con la exposición como con el resultado.</dd>
+<dt><strong>Medida basada en el animal</strong></dt><dd>Observación sobre el ave, no un sustituto por el tamaño de la nave o la ficha de un equipo.</dd>
+</dl>
+</section>
+<section id="ficha">
+<h2>Ficha imprimible: revisión de un dato del lote</h2>
+<div class="ac-sheet">
+<p>Usa un código no identificable. Imprime desde el menú del navegador: solo se imprime esta ficha.</p>
+<div class="ac-print">
+<label>Especie, orientación y código<input maxlength="24" autocomplete="off"></label>
+<label>Período y fase<input maxlength="24" autocomplete="off"></label>
+<label>Unidad y origen del dato<input maxlength="24" autocomplete="off"></label>
+<label>Numerador y denominador<input maxlength="24" autocomplete="off"></label>
+<label>Elegibles, evaluados y faltantes<input maxlength="24" autocomplete="off"></label>
+<label>Estrato o grupo comparado<input maxlength="24" autocomplete="off"></label>
+<label>Definición y método<input maxlength="24" autocomplete="off"></label>
+<label>Fecha de segunda revisión<input maxlength="24" autocomplete="off"></label>
+</div>
+<label>Observación, límite principal y verificación pendiente<textarea rows="4" maxlength="160" autocomplete="off"></textarea></label>
+<small>La página no envía ni guarda lo que escribas. Comprueba en la vista previa que no se recorten los campos.</small>
+</div>
+</section>
+<section id="fuentes">
+<h2>Cómo se usaron las fuentes</h2>
+<ul>
+<li>Publicaciones originales de consenso: STROBE-Vet y REFLECT justifican distinguir diseño, unidades, sesgos y transparencia, no umbrales.</li>
+<li>Dictámenes EFSA 7788, 7789 y 7992: consultados por especie como antecedentes científicos, no como requisitos legales.</li>
+<li>Haqani y colaboradores: estudio original de líneas y cruces; es una referencia contextual y no un patrón de peso universal.</li>
+<li>OMSA: se usa como referencia institucional general. No se infiere que una explotación concreta cumpla el Código.</li>
+</ul>
+</section>
+</main>
+<footer class="ac-wrap">Equipo editorial Granja Rentable · Material educativo pendiente de revisión profesional.</footer>
+</body>
+</html>
