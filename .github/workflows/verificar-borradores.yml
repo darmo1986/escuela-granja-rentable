@@ -1,0 +1,100 @@
+name: Verificar borradores sin desplegar
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [ci-verificacion-normativa-20261216]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: verificacion-sin-despliegue-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  comprobar:
+    name: Pruebas, sitemap y salida Jekyll
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Obtener la candidata
+        uses: actions/checkout@v4
+        with:
+          path: candidate
+          persist-credentials: false
+
+      - name: Obtener la base de comparación
+        uses: actions/checkout@v4
+        with:
+          ref: eca6b964b0d5e12e2b808a765a7c22d2b5291319
+          path: baseline
+          persist-credentials: false
+
+      - name: Pruebas del catálogo, venta y generación
+        working-directory: candidate
+        run: |
+          node blog/pruebas/test_escaparate.cjs
+          python3 blog/pruebas/test_ebooks_venta.py
+          node blog/pruebas/test_ebooks_checkout.cjs
+          python3 _fuentes/tienda/limpiar_destinos.py
+          python3 _fuentes/tienda/test_diferir_listado.py
+          python3 .github/ci/test_sitemap.py
+          if test -f blog/pruebas/test_sitemap_guias_autonomas.py; then
+            python3 blog/pruebas/test_sitemap_guias_autonomas.py
+          fi
+          if test -f blog/pruebas/comprobar_maquinaria.cjs; then
+            node blog/pruebas/comprobar_maquinaria.cjs
+          fi
+
+      - name: Generar la base una vez y la candidata dos veces
+        run: |
+          mkdir -p "$RUNNER_TEMP/verificacion-ci"
+          (cd baseline && python3 blog/generar.py)
+          (cd candidate && python3 blog/generar.py)
+          cp candidate/sitemap.xml "$RUNNER_TEMP/verificacion-ci/sitemap-primera.xml"
+          (cd candidate && python3 blog/generar.py)
+          cp candidate/sitemap.xml "$RUNNER_TEMP/verificacion-ci/sitemap-segunda.xml"
+
+      - name: Compilar Pages con Jekyll, sin desplegar
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./candidate
+          destination: ./candidate/_site
+
+      - name: Ejecutar los mismos avisos de salida de la web real
+        working-directory: candidate
+        run: |
+          sudo chown -- "$(id -u):$(id -g)" _site/tienda _site/tienda/index.html
+          python3 _fuentes/tienda/diferir_listado.py _site
+          python3 blog/verificar_publicacion.py _site
+
+      - name: Verificar sitemap y Normativa en el HTML construido
+        run: |
+          python3 candidate/.github/ci/sitemap.py baseline candidate "$RUNNER_TEMP/verificacion-ci/sitemap-primera.xml" \
+            | tee "$RUNNER_TEMP/verificacion-ci/informe.md"
+
+      - name: Resumen de ejecución
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/verificacion-ci/informe.md"; then
+            cat "$RUNNER_TEMP/verificacion-ci/informe.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          printf '\n### Revisiones\n\n- Base: %s\n- Candidata: %s\n- Resultado del trabajo: %s\n- No se solicita ni se realiza ningún despliegue.\n' \
+            "$(git -C baseline rev-parse --short HEAD || echo no-disponible)" \
+            "$(git -C candidate rev-parse --short HEAD || echo no-disponible)" \
+            "${{ job.status }}" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Adjuntar diagnóstico interno, no el sitio
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: diagnostico-sitemap
+          path: ${{ runner.temp }}/verificacion-ci/
+          if-no-files-found: ignore
+          retention-days: 7
