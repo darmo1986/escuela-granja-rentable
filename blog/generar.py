@@ -2609,6 +2609,10 @@ def planificar(raiz, incluir_borradores=False):
             shell, rel, titulo, post["descripcion"], canonical, robots, "article",
             SITIO + "/" + post["imagen_og"], post["imagen_alt"], extra,
             html_post(post, publicados, catalogo, raiz, activo and not post["borrador"]), menu_html, pie_html)
+        if post["borrador"]:
+            # El regreso al inicio debe quedar visible bajo la cabecera fija.
+            archivos[rel] = archivos[rel].replace(
+                '<main id="contenido">', '<main id="contenido" tabindex="-1" style="scroll-margin-top:8rem">', 1)
     entradas = []
     if publicados:
         fuente_fecha = visibles or publicados

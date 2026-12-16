@@ -52,6 +52,9 @@ class Originales(unittest.TestCase):
                     url = g.url_post(slug)
                     h = archivos[url.lstrip("/")]
                     self.assertIn('name="robots" content="noindex,follow"', h)
+                    self.assertIn('<main id="contenido" tabindex="-1" style="scroll-margin-top:8rem">', h)
+                    for bloque in ('data-anuncio-tercio', 'data-anuncios-arriba', 'data-banner-ebook', 'rel="sponsored', 'adsbygoogle'):
+                        self.assertNotIn(bloque, h)
                     self.assertNotIn(url, archivos["sitemap.xml"])
                     self.assertNotIn(url, archivos["blog/index.html"])
                     self.assertNotRegex(h, r"banner-amazon|amazon\.com|amzn\.to|data-anuncio-tercio|data-ad-slot|adsbygoogle|sponsored")
