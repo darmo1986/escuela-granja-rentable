@@ -160,17 +160,28 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
       assert.equal(await page.locator('#site-nav').count(),1);
       assert.equal(await page.locator('.brand-mark img:visible').count(),1);
       assert.equal(await page.locator('footer.foot').count(),1);
-      await page.keyboard.press('Tab');
-      assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('href')),'#contenido');
-      await page.keyboard.press('Enter');
-      assert.equal(await page.evaluate(()=>document.activeElement.id),'contenido');
-      for (const id of targets) {
-        const link=page.locator('a[href="#'+id+'"]');
-        assert((await link.boundingBox()).height>=44);
-        await link.focus();
-        await page.keyboard.press('Enter');
+      // El evento de teclado puede terminar antes de que Chrome confirme la
+      // navegación interna. Exigir tanto el fragmento como el foco reales.
+      async function comprobarSalto(id) {
+        const destino = origin+route+'#'+id;
+        await Promise.all([
+          page.waitForURL(destino,{waitUntil:'commit',timeout:4500}),
+          page.keyboard.press('Enter')
+        ]);
+        await page.locator('#'+id+':focus').waitFor({state:'attached'});
         assert.equal(new URL(page.url()).hash,'#'+id);
         assert.equal(await page.evaluate(()=>document.activeElement.id),id);
+      }
+      await page.keyboard.press('Tab');
+      assert.equal(await page.evaluate(()=>document.activeElement.getAttribute('href')),'#contenido');
+      await comprobarSalto('contenido');
+      for (let vuelta=0; vuelta<3; vuelta++) {
+        for (const id of targets) {
+          const link=page.locator('a[href="#'+id+'"]');
+          assert((await link.boundingBox()).height>=44);
+          await link.focus();
+          await comprobarSalto(id);
+        }
       }
       assert.equal(await page.getByRole('heading',{level:4}).count(),modelCount);
       await page.evaluate(()=>document.querySelectorAll('img[loading=lazy]').forEach(x=>{x.loading='eager'}));
@@ -200,7 +211,7 @@ const {chromium} = require(process.env.PLAYWRIGHT_MODULE);
         if (process.env.MACHINERY_PDF_PATH) fs.writeFileSync(process.env.MACHINERY_PDF_PATH,pdf);
       }
       await page.close();
-      console.log(width+' px: sin JavaScript ni desbordamiento, marca/estilo 200, seis anclas de teclado.');
+      console.log(width+' px: sin JavaScript ni desbordamiento, marca/estilo 200, seis anclas de teclado en tres rondas.');
     }
     console.log('Impresión 1×A4: ambas ofertas y último campo; se excluye el cuerpo de la guía.');
   } finally { if(browser) await browser.close(); local.close(); }

@@ -13,7 +13,7 @@
     "656": "a4c72ef62dc0fe75a03901afd13d012531b1c459",
     "657": "d00345f55cfa39a75db36df783ddad48753aad0a",
     "659": "ac351b69817271e0e8e6a57a9eb214fa91e2dbd3",
-    "660": "144d069fe277c0cfe36c52d82a85fd21e8fc9307",
+    "660": "d1d4b18a2be38e3912d6d3ae85cb551dbb0ad900",
     "661": "3703fcd8cd2e394204dcc41c2e8a6034ae5af89b",
     "662": "bf661e974005f1cb85c083db9f78832758a9fa3b"
   },
@@ -448,7 +448,7 @@
     ],
     [
       "blog/pruebas/comprobar_maquinaria.cjs",
-      "8e4471d1693c8772c85880c3f1e903a76dbd97f9",
+      "fc6a6afcd8bb99ff3d5fde93de5583d08946e1fc",
       "100644",
       "660"
     ],
