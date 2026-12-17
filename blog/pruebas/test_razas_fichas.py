@@ -58,6 +58,18 @@ class RazasFichas(unittest.TestCase):
         datos = json.loads((ROOT / "js/test-razas-datos.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))
         self.assertEqual(len(datos), 61)
 
+    def test_desplazamiento_solo_en_el_contenedor_de_la_tabla(self):
+        css = (ROOT / "css/estilo.css").read_text(encoding="utf-8")
+        regla = re.search(r"\.razas-scroll\s*\{([^}]*)\}", css)
+        self.assertIsNotNone(regla)
+        for propiedad in (r"display\s*:\s*block", r"overflow-x\s*:\s*auto", r"contain\s*:\s*inline-size"):
+            self.assertRegex(regla.group(1), propiedad)
+        html = (ROOT / "razas.html").read_text(encoding="utf-8")
+        self.assertRegex(
+            html, r'<div class="razas-scroll"[^>]+aria-describedby="comparar-catalogo-aviso"[^>]+tabindex="0"[^>]*>\s*<table',
+        )
+        self.assertRegex(html, r'class="razas-comparador-resultados razas-scroll"[^>]+tabindex="0"')
+
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
             if ruta.name == "huevos-por-color.html" or ruta.name.startswith("mejores-razas-"):
@@ -219,8 +231,6 @@ class RazasFichas(unittest.TestCase):
         self.assertNotIn('id="pais-0"', criaderos)
         self.assertNotIn('href="#pais-0"', criaderos)
         css = (ROOT / "css/estilo.css").read_text(encoding="utf-8")
-        self.assertIn(".razas-tabla-wrap{display:block;overflow-x:auto", css)
-        self.assertIn("contain:inline-size", css)
         self.assertNotIn("inteligencia artificial", guia.lower())
         for src in re.findall(r'src="(?:\.\./)?(img/[^"]+)"', guia):
             self.assertTrue((ROOT / src).is_file(), src)
