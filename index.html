@@ -36,6 +36,20 @@
 <style>
 @media(max-width:599px){.gr-hero-dots{flex-wrap:wrap;gap:0}.gr-hero-dots button{max-width:16.66%;min-width:0}}
 .gr-hero-note a{color:#fff;font-weight:700;text-underline-offset:5px}
+.gr-hero,.gr-hero #inicio-titulo{scroll-margin-top:8rem}
+.gr-hero #inicio-titulo{margin:0;padding:20px;text-align:center}
+html:not(.js) .top{position:static}
+@media(max-width:599px){.gr-hero #inicio-titulo{text-align:left;padding-bottom:0}}
+/* Durante el arranque y al rotar, solo se pinta el panel activo. Sin JS se conserva la lista. */
+.js .gr-hero:not(.js-hero) .gr-slide:not(.is-active){display:none}
+.gr-hero.js-hero .gr-slide:not(.is-active){transition:none}
+@media(min-width:900px){.gr-slide .gr-hero-copy{align-self:center}}
+@media(min-width:600px) and (max-width:899px){
+ .gr-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+ .gr-hero.js-hero .gr-hero-ctrl{display:grid;grid-template-columns:44px minmax(0,1fr) auto 44px}
+ .gr-hero-dots{grid-column:1/-1;grid-row:1}
+ .gr-hero-dots button{flex-basis:44px}
+}
 </style>
 </head>
 <body data-root="">
@@ -147,18 +161,17 @@
 <p id="ref-note" class="ref-note" hidden></p>
 <main id="contenido" class="home-renovada">
 <section class="gr-hero" id="empieza-aqui" data-hero aria-label="Destacados de Granja Rentable">
+<h1 id="inicio-titulo">Empieza tu granja <span>con las cuentas claras.</span></h1>
 <div class="gr-hero-viewport">
 <div class="gr-slide is-active" data-slide data-short-title="Curso">
 <div class="gr-hero-copy">
 <p class="gr-kicker">EMPIEZA AQUÍ · CURSO GRATIS</p>
-<h1 id="inicio-titulo">Empieza tu granja<br><span>con las cuentas claras.</span></h1>
 <p class="gr-lead">Curso gratis de 5 lecciones en vídeo. Y al terminar, calcula cuánto te cuesta cada docena antes de invertir un euro.</p>
 <div class="gr-actions"><a class="btn gold" href="#hojas">Descargar las 5 hojas gratis <span aria-hidden="true">→</span></a> <a class="btn sec" href="curso.html" data-inicio-curso>Empezar el curso gratis</a></div>
-<p class="gr-hero-note">Sin crear cuenta · El progreso se guarda en este navegador</p>
+<p class="gr-hero-note">Tu progreso se guarda en este navegador. Con una cuenta también puedes guardarlo en tu perfil.</p>
 <p class="gr-hero-note">¿Ya tienes aves? <a href="calculadoras.html#coste-docena">Coste del pienso por docena</a> · <a href="criaderos.html">Busca un criadero</a>.</p>
 <p class="gr-hero-note">¿Quieres vender huevos? <a href="calculadora.html">Calcula si te salen las cuentas</a>.</p>
 <p class="gr-social-real">El canal de YouTube <a href="https://www.youtube.com/@GranjaRentable">@GranjaRentable</a> muestra 47,4 mil suscriptores y 353 vídeos en su página pública (consulta del 29 de noviembre de 2026). No es una opinión de compradores.</p>
-<p class="gr-start-account">Tu progreso se guarda en este navegador. La cuenta es opcional para guardarlo también en tu perfil.</p>
 </div>
 <div class="gr-hero-photo"><img src="img/hero-envato/hero-curso.webp" alt="Pollos descansando sobre heno dentro de un granero rústico" width="500" height="332" fetchpriority="high" decoding="async"></div>
 </div>
