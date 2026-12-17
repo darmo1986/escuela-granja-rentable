@@ -1,9 +1,10 @@
 ---
 titulo: "¿Cuántas gallinas necesito para 30 huevos al día?"
 titulo_seo: "¿Cuántas gallinas necesito para 30 huevos al día?"
-descripcion: "La cuenta exacta: cuántos huevos pone una gallina al día, cuántas necesitas para 30 huevos diarios y cuánto pienso comen."
+descripcion: "Estima cuántas gallinas necesitas para promediar 30 huevos diarios. Usa tu registro, descuenta roturas y revisa los días de menor puesta."
 categoria: ponedoras
 fecha: 2026-10-03
+actualizado: 2026-12-17
 borrador: false
 leccion: l01
 producto: comedero-tolva
@@ -13,61 +14,47 @@ imagen_og: img/blog/cuantas-gallinas-30-huevos-og.webp
 video: pdV73hB_mU8
 red: ""
 guia: empezar
-fuentes:
-  - "Fichas técnicas de puesta de las principales estirpes ponedoras comerciales"
-  - "Lección L01 del curso gratis de Granja Rentable"
 relacionados:
   - muda-gallinas-otono
   - cuanto-cuesta-producir-docena-huevos
   - precio-huevo-5-negocios
 ---
 
-## La respuesta corta
+Con una puesta observada de 0,80 huevos por gallina y día, el cálculo da **38 gallinas para promediar 30 huevos diarios**. Si la tasa baja a 0,60, el resultado sube a 50. Ambas tasas son ejemplos de cálculo. Ninguna cantidad de aves garantiza que recojas 30 huevos todos los días.
 
-Para recoger **30 huevos al día** de forma segura necesitas **45 gallinas ponedoras**. En el mejor de los casos, con gallinas jóvenes en plena postura y días largos, te bastan 38. Y si quieres un colchón para el invierno y la muda, compra 50.
+## Calcula la puesta a partir de tu registro
 
-La cuenta sale de un dato que mucha gente no conoce: **ninguna gallina pone un huevo cada día**.
+Elige un periodo del que tengas datos completos. Anota cada día las ponedoras presentes y los huevos recogidos. Si se te pasó una anotación, distingue ese día de uno en que recogiste cero huevos. Puedes usar la [hoja de puesta diaria para imprimir](../descargas/hoja-puesta-diaria.pdf).
 
-## Cuántos huevos pone una gallina al día
+1. Suma el número de ponedoras presentes cada día. Ese total se llama **aves-día**. Cuenta también las que no pusieron.
+2. Divide los huevos recogidos entre las aves-día. Obtienes los huevos por gallina y día.
+3. Divide tu meta diaria entre esa tasa y redondea hacia arriba al siguiente número entero si hay una fracción.
 
-Una ponedora buena, en plena postura, pone entre **0,75 y 0,85 huevos al día**, es decir, 5 o 6 huevos por semana. El resto de días descansa, y ese descanso es normal y sano.
+Si no tienes un recuento fiable de aves o la puesta es cero, no puedes estimar el tamaño del lote con esta división. Revisa primero el registro. Si aún no tienes aves, usa varios escenarios y comprueba la capacidad de alojamiento antes de decidir una compra.
 
-Por eso la cuenta ingenua de «30 huevos = 30 gallinas» siempre se queda corta. Esta es la tabla que usamos nosotros:
+## Una semana de ejemplo
 
-| Huevos al día | Gallinas (cuenta justa) | Gallinas (cuenta segura) |
-| --- | --- | --- |
-| 10 | 13 | 15 |
-| 20 | 25 | 30 |
-| 30 | 38 | 45 |
-| 50 | 63 | 75 |
+Imagina 40 gallinas presentes los siete días. Son 40 × 7 = **280 aves-día**. Los recuentos diarios son 27, 35, 29, 34, 33, 32 y 34 huevos. La suma es 224.
 
-La cuenta justa divide entre 0,8 huevos por gallina y día. La cuenta segura usa un ritmo más flojo, el que tendrás en los meses malos, y es la que recomendamos para comprar.
+- Puesta media por ave y día = 224 ÷ 280 = **0,80**.
+- Meta de 30 huevos diarios en promedio = 30 ÷ 0,80 = 37,5. Al redondear hacia arriba, resultan **38 gallinas**.
+- El lote de 40 dio 224 ÷ 7 = 32 huevos al día en promedio. Aun así, dos días quedó por debajo de 30.
 
-## Por qué la puesta baja (y tu cuenta se rompe)
+Si cambia el tamaño del lote, suma los recuentos diarios. Con 40 aves durante tres días y 38 durante cuatro, el denominador sería 120 + 152 = **272 aves-día**.
 
-- **La edad:** el pico de puesta está entre los 6 y los 18 meses. A partir del segundo año, cada gallina pone menos.
-- **La luz:** con menos de 14 horas de luz al día la puesta cae. En invierno, sin luz artificial, puedes perder un tercio de los huevos.
-- **La muda:** cuando cambian la pluma, en otoño, casi dejan de poner durante unas semanas.
-- **La comida:** si baja la proteína o falta el calcio, la puesta lo nota en pocos días. Lo tienes explicado en [qué comen las gallinas ponedoras](alimentacion-gallinas-ponedoras.html).
-- **El estrés:** cambios de corral, sustos y calor fuerte también restan huevos.
+## Qué cambia si necesitas 30 huevos enteros
 
-## Cuánto comen 45 gallinas
+Usa solo los huevos aprovechables en el numerador. En la misma semana simulada, si apartaste 14 rotos, quedan 210 enteros. Al dividir 210 entre 280 obtienes 0,75 huevos útiles por ave y día. Para promediar 30 enteros el cálculo cambia a **40 gallinas**.
 
-Cada ponedora come entre **110 y 130 gramos de pienso al día**. Para 45 gallinas son unos **5 kilos diarios**, unos 150 kilos al mes. De agua, calcula medio litro por gallina: unos 22 litros al día, el doble en los días de calor.
+Antes de comprometer una cantidad diaria, revisa cuántos días alcanzaste la meta y cuál fue tu menor recogida útil. Repite el cálculo con varias semanas comparables. Un promedio alto puede ocultar varios días de faltantes.
 
-Antes de comprar, haz tus números con la calculadora de la web: el pienso es el gasto grande de una granja de ponedoras, y es el que decide si los huevos salen rentables.
+## Cómo estimar el pienso para ese lote
 
-## El error más común al empezar
+Usa los kilos de alimento que salieron del inventario del lote en el mismo periodo. Divide esos kilos entre las aves-día y multiplica por el número de gallinas que estás evaluando. Así estimas kilos por día bajo condiciones parecidas. Si hubo derrame, el inventario también incluye esa pérdida. El [ejemplo de duración de un saco](cuanto-dura-un-saco-de-pienso.html) explica cómo pesar las existencias.
 
-Comprar el número justo de gallinas contando con que pondrán todas todos los días. El primer invierno llega la sorpresa: hay días de 18 o 20 huevos en vez de 30, y si vendes huevos, fallas a tus clientes.
+## De dónde sale la comparación
 
-Compra siempre con la cuenta segura y mezcla edades: renueva una parte de la bandada cada año y la producción se mantiene estable todo el año.
-
-## Fuentes
-
-- Hy-Line International: "Brown Commercial Layers – Performance Standards" (fichas técnicas de puesta: pico con 14–15 h de luz, programa de incrementos de 30 min hasta 16 h). https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20ENG.pdf
-- Hy-Line International: "Technical Update – Lighting for Brown Egg Layers". https://www.hyline.com/Upload/Resources/TU%20HLB10%20ENG.pdf
-- FAO: "Small-scale poultry production", cap. 4 (planificación en granjas familiares). https://www.fao.org/4/y5169e/y5169e05.htm
+La [FAO, capítulo 1, tabla 2 y figuras 3 y 4](https://www.fao.org/4/y4628e/y4628e03.htm) muestra cómo cambia la producción durante el ciclo de puesta. Las cantidades de esta guía son ejercicios aritméticos para trabajar con tu registro. No representan el rendimiento prometido de una raza.
 
 ## Material que te hace falta para organizar un lote de ponedoras
 
