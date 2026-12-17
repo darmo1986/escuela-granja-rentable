@@ -113,8 +113,8 @@ class VentasNivel(unittest.TestCase):
     def test_l03_no_cobra_la_maquina(self):
         html = (ROOT / "lecciones/l03.html").read_text(encoding="utf-8")
         self.assertIn("Esta web no cobra la máquina", html)
-        self.assertIn("B0793HHZ1L", html)
-        self.assertIn("amazon.com", html)
+        self.assertNotIn("B0793HHZ1L", html)
+        self.assertNotRegex(html, r'href="[^"]*amazon\.com')
         self.assertNotIn("amazon.com.mx", html)
         self.assertNotIn("amazon.es", html)
 

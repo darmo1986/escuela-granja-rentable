@@ -31,8 +31,8 @@ class SitemapGuias(unittest.TestCase):
                 salida = g.actualizar_sitemap(texto, entradas + entradas)
                 xml = ET.fromstring(salida)
                 locs = [n.text for n in xml.findall("url/loc")]
-                self.assertCountEqual(locs, [tienda, otra] + [url] * cantidad)
-                self.assertEqual(xml.findtext(f"url[loc='{tienda}']/lastmod"), "2026-01-01")
+                self.assertCountEqual(locs, [otra] + [url] * cantidad)
+                self.assertNotIn(tienda, locs)
                 return salida
 
             preparar()
