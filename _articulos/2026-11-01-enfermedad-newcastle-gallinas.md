@@ -1,9 +1,10 @@
 ---
 titulo: "Enfermedad de Newcastle en gallinas: signos y aviso"
 titulo_seo: "Newcastle en gallinas: signos, contagio y prevención"
-descripcion: "Enfermedad de Newcastle en gallinas: signos respiratorios y nerviosos, cómo se contagia, cómo prevenirla y por qué es de declaración obligatoria."
+descripcion: "Qué cambios observar en tus gallinas, cómo comunicar una sospecha de Newcastle y dónde dar aviso en España y cinco países de América Latina."
 categoria: salud
 fecha: 2026-11-01
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/cuarentena-gallinas-nuevas.webp"
 imagen_og: "img/blog/cuarentena-gallinas-nuevas-og.webp"
@@ -14,114 +15,61 @@ relacionados:
   - gumboro-pollitos
 ---
 
-La enfermedad de Newcastle es, junto con la [gripe aviar](https://granjarentable.com/blog/gripe-aviar-gallinas.html), la enfermedad vírica de las aves que más daño hace en el mundo. Puede matar a casi todo un lote en pocos días, no tiene tratamiento y en España hay que avisar a la autoridad ante la mínima sospecha.
+**Si sospechas la enfermedad de Newcastle en tus gallinas, avisa de inmediato al servicio oficial de sanidad animal y a tu veterinario.** Puedes comunicar lo que ves aunque todavía desconozcas la causa. El [Senasa de Argentina explica cómo avisar ante una sospecha](https://www.argentina.gob.ar/node/433019). Más abajo encontrarás contactos por país.
 
-## Qué es y a qué aves afecta
+Mientras recibes instrucciones, restringe el acceso al gallinero y suspende los traslados de aves, huevos, estiércol y aves muertas. La [guía de bioseguridad de Canadá, apartado 2.2.4](https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard), incluye estas precauciones ante una posible enfermedad contagiosa.
 
-La [OMSA](https://woah.org/es/enfermedad/enfermedad-de-newcastle/) la describe como una infección muy contagiosa y con frecuencia grave, presente en todo el mundo, causada por un virus de la familia de los paramixovirus. El [MAPA](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/newcastle/enf_newcastle) precisa que el agente es el paramixovirus aviar de tipo 1 (APMV-1). También se la conoce como pseudopeste aviar.
+## Qué cambios conviene comunicar
 
-Afecta a gallinas, pavos, codornices, faisanes, palomas, aves ornamentales y muchas aves silvestres. La OMSA explica que hay tres formas según la virulencia del virus:
+La enfermedad de Newcastle es una infección viral muy contagiosa que afecta a las aves. Su presentación varía según la cepa, la edad y el estado de las aves, entre otros factores. La [Organización Mundial de Sanidad Animal, en el apartado de signos clínicos](https://www.woah.org/es/enfermedad/enfermedad-de-newcastle/), describe cambios que puedes observar sin sujetar ni mover a las gallinas.
 
-| Forma | Gravedad |
-|---|---|
-| Lentogénica | Leve; cepas muy difundidas que causan pocos brotes |
-| Mesogénica | Moderada |
-| Velogénica | Muy virulenta, con alta mortalidad |
+- **Respiración.** Las aves jadean, tosen, estornudan o hacen ruido al respirar.
+- **Movimiento.** Algunas tiemblan, caminan en círculos, mantienen el cuello torcido o tienen dificultades para mover las alas o las patas.
+- **Digestión.** Puede aparecer diarrea.
+- **Puesta.** Baja la cantidad de huevos o cambia la forma, el color o la superficie de la cáscara.
 
-Las aves jóvenes son las más sensibles, y el estrés y otras infecciones agravan el cuadro.
+En los cuadros graves pueden producirse muertes con pocas señales previas. La [OMSA advierte que los signos pueden parecerse mucho a los de la influenza aviar](https://www.woah.org/es/enfermedad/enfermedad-de-newcastle/). Hace falta confirmación de laboratorio para distinguirlas. Ante una muerte repentina o sospecha de [gripe aviar](gripe-aviar-gallinas.html), evita el contacto con las aves y da aviso sin demora, como recomienda el [Senasa para quienes tienen gallinas en casa](https://www.argentina.gob.ar/node/503333).
 
-## Signos en gallinas
+## Dónde dar aviso
 
-Los signos dependen de la cepa, la especie, la edad y el estado de las aves. Según la OMSA y el [Manual Merck de Veterinaria](https://merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry), los más frecuentes son:
+Los canales dependen del país. Usa la vía oficial que tengas disponible y sigue las indicaciones del servicio que reciba el aviso. Si estás en otro país, comunícate con la autoridad de sanidad animal de tu localidad.
 
-- **Respiratorios:** jadeo, tos, estornudos y ruidos al respirar.
-- **Nerviosos:** temblores, alas o patas paralizadas, cuello torcido, aves que caminan en círculos y espasmos.
-- **Digestivos:** diarrea, a menudo verdosa.
-- **Generales:** decaimiento, hinchazón alrededor de los ojos y la cabeza, y muertes.
-- **En la puesta:** caída parcial o total; huevos con cáscara de color, forma o superficie anormal y clara aguada.
+- **Argentina.** El Senasa pide [comunicar de inmediato la sospecha de Newcastle](https://www.argentina.gob.ar/node/433019). En [Avisá al Senasa](https://www.argentina.gob.ar/senasa/avisa-al-senasa-sanidad-animal) tienes las opciones de teléfono, correo y formulario.
+- **Colombia.** Contacta a la oficina local del [ICA, que pide reportar los signos compatibles con Newcastle](https://www.ica.gov.co/noticias/avicultores-deben-vacunar-newcastle-casanare). Consulta también los [canales del ICA para avisar de muertes o cambios de salud en aves](https://www.ica.gov.co/noticias/ica-confirma-primer-brote-influenza-aviar-2026).
+- **Ecuador.** El [programa de Agrocalidad, apartado 7.1.3](https://www.agrocalidad.gob.ec/wp-content/uploads/2025/08/Resolucion-0122.-Programa-Nacional-de-Prevencion-Manejo-y-Control-de-la-Enfermedad-de-Newcastle.pdf#page=20), indica avisar de inmediato ante una sospecha. Puedes comunicarla a los [técnicos de la dirección distrital](https://www.agrocalidad.gob.ec/wp-content/uploads/2025/05/Flujograma-Vigilancia-Pasiva.pdf#page=1).
+- **México.** En el [apartado de aves del directorio del Senasica](https://www.gob.mx/cms/uploads/attachment/file/758413/Notificaciones.PDF#page=8) encontrarás el teléfono de emergencia y los correos de notificación. Describe lo observado sin intentar identificar la cepa.
+- **Perú.** El [Senasa publica una línea gratuita de reporte de enfermedades en animales](https://www.senasa.gob.pe/senasa/reportes-de-enfermedades/). Ten a mano la ubicación del gallinero y un número donde puedan localizarte.
 
-Con las cepas muy virulentas pueden morir muchas aves con pocos signos previos. La OMSA advierte que el cuadro puede ser casi igual que el de la gripe aviar, así que solo el laboratorio confirma el diagnóstico.
+### ¿Y en España?
 
-El MAPA indica un periodo de incubación de 5 a 20 días. La OMSA añade que, cuando el virus entra en un lote sensible, infecta a casi todas las aves en dos a seis días.
+Si sospechas Newcastle en tus gallinas, comunícalo de inmediato a los servicios veterinarios oficiales de tu comunidad autónoma. El [Ministerio de Agricultura, Pesca y Alimentación incluye Newcastle entre las enfermedades de declaración obligatoria](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/newcastle/enf_newcastle). El [artículo 5 de la Ley de sanidad animal](https://www.boe.es/buscar/act.php?id=BOE-A-2003-8510#a5) recoge la obligación de comunicar la sospecha y el [Ministerio explica a qué autoridad avisar](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo).
 
-## Cómo se transmite
+¿Por qué aparecen excepciones en la ficha española? El [Ministerio distingue ciertos casos en columbiformes y animales silvestres](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/newcastle/enf_newcastle) al explicar las notificaciones a la Unión Europea. Esas excepciones no se aplican a tus gallinas. El [artículo 3 del Real Decreto 779/2023](https://www.boe.es/buscar/act.php?id=BOE-A-2023-21844#a3) regula cómo se comunican las declaraciones oficiales entre administraciones. Los plazos de esos informes no son un tiempo de espera para quien cuida las aves.
 
-La OMSA resume así las vías de contagio:
+## Qué decir cuando te atiendan
 
-- contacto directo con aves enfermas o portadoras;
-- heces y secreciones respiratorias;
-- pienso, agua, equipos y ropa contaminados.
+Imagina que, al ir a recoger los huevos, encuentras una gallina muerta y ves a otra caminar en círculos. Esperabas que llegara una camioneta a retirar bandejas. Puedes avisar así, sin entrar de nuevo para contar todas las aves.
 
-El virus aguanta varias semanas en el ambiente, sobre todo con frío, y está presente en todo el cadáver de un ave infectada. Las palomas pueden eliminarlo de forma intermitente durante un año o más, y otras aves silvestres también han causado brotes. El Manual Merck señala que, entre granjas, la vía principal son las personas, el equipo y la cama que pasan de un sitio a otro.
+«Tengo gallinas en el sector del puente viejo, en la finca que queda frente a la escuela. Esta mañana encontré una muerta y vi a otra caminar en círculos. Ayer por la tarde no había notado esos cambios. Suspendí la entrega de huevos de hoy. ¿Qué hago mientras llega el personal y cómo les envío la ubicación exacta?».
 
-En personas, la OMSA la considera una zoonosis muy leve: puede causar una conjuntivitis pasajera.
+Es un ejemplo hipotético. Da tu nombre, municipio, ubicación y teléfono. Si conoces el tamaño del lote, indica cuántas gallinas tienes y cuántas viste afectadas. No retrases el aviso para conseguir un recuento exacto.
 
-## Prevención: bioseguridad y manejo
+### Dos fechas que ayudan a explicar el caso
 
-El Manual Merck es claro: no hay tratamiento. Todo se juega en la prevención, y ningún remedio casero sirve para evitarla ni curarla.
+Una cosa es el momento en que notaste el primer cambio y otra la fecha en que pudo haber ocurrido un contacto. El [Ministerio español describe el período de incubación](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/newcastle/enf_newcastle), que va desde la infección hasta que aparecen signos en un ave. La [OMSA también explica la propagación entre aves de un grupo susceptible](https://www.woah.org/es/enfermedad/enfermedad-de-newcastle/). Son preguntas distintas. Ninguna permite deducir, a partir de la fecha de la primera muerte, qué visita o entrega originó el problema.
 
-- **Compra aves solo de origen sanitario conocido** y ponlas en [cuarentena](https://granjarentable.com/blog/cuarentena-gallinas-nuevas.html) antes de juntarlas con las tuyas.
-- **Evita el contacto con palomas y aves silvestres:** malla en el corral y comida y agua bajo techo.
-- **Ropa y calzado exclusivos** para el gallinero, y manos limpias al entrar y salir.
-- **No prestes ni pidas prestados** jaulas, cajas, comederos ni bandejas de huevos sin lavarlos y desinfectarlos.
-- **No lleves aves a ferias o mercados** y vuelvas con ellas al lote sin separarlas antes.
-- **Cama seca y limpieza** entre lotes, con vacío sanitario cuando sea posible.
+Si tienes registros, repasa después de llamar qué aves llegaron o salieron, quién visitó los corrales y si hubo equipos compartidos. La [referencia canadiense sobre movimientos y vigilancia, apartados 2.1 y 2.2](https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard), explica la utilidad de esos datos. Si una fecha es aproximada, acláralo.
 
-La OMSA indica que en la mayoría de los países con avicultura comercial se vacuna de forma preventiva. Si conviene vacunar a tus aves, con qué tipo de vacuna y cuándo lo decide tu veterinario según la zona y el tipo de granja. Más ideas prácticas en nuestra guía de [bioseguridad en 10 puntos](https://granjarentable.com/blog/bioseguridad-10-puntos-granja.html).
+## Cómo reducir riesgos en el manejo habitual
 
-## Cuándo llamar al veterinario
+El virus puede pasar de un ave a otra por contacto directo o a través de heces, secreciones respiratorias, agua, alimento, ropa y equipos contaminados. La [OMSA describe estas vías de transmisión](https://www.woah.org/es/enfermedad/enfermedad-de-newcastle/). Para revisar tu granja, sigue el recorrido de una caja de transporte desde que llega hasta que vuelve a salir. ¿Quién la recibe? ¿Entra al corral? ¿Se vuelve a usar en otro grupo?
 
-Llama **el mismo día** si observas:
+El [Senasa distingue medidas para granjas comerciales y gallineros familiares](https://www.argentina.gob.ar/node/433019). Protege el agua y el alimento del acceso de aves silvestres. Controla quién entra, reserva ropa para el gallinero y acuerda cómo limpiar y desinfectar los equipos. Revisa los [puntos de bioseguridad de la granja](bioseguridad-10-puntos-granja.html) y prepara la [cuarentena de las nuevas gallinas](cuarentena-gallinas-nuevas.html) antes de recibirlas.
 
-- aves con el cuello torcido, que giran en círculos o con alas o patas paralizadas;
-- problemas respiratorios que se extienden rápido por el lote;
-- caída fuerte de la puesta con huevos deformes o de clara aguada;
-- varias muertes en pocos días.
-
-No muevas aves ni huevos, no tires los cadáveres a la basura y separa a las enfermas si puedes hacerlo sin contagiar a las demás.
-
-## ¿Es de declaración obligatoria en España?
-
-**Sí.** Según el MAPA, la enfermedad de Newcastle es de notificación inmediata (salvo en palomas que no se crían como aves de corral y en aves silvestres, que siguen otras reglas). Figura en la [lista de enfermedades de declaración obligatoria del MAPA](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo), que se apoya en el [Real Decreto 779/2023](https://boe.es/eli/es/rd/2023/10/10/779). El MAPA define estas enfermedades como aquellas cuya sospecha o presencia debe comunicarse de forma inmediata.
-
-La [Ley 8/2003 de sanidad animal](https://boe.es/buscar/act.php?id=BOE-A-2003-8510) (artículo 5) obliga a cualquier persona a comunicar **de forma inmediata** a la autoridad competente los focos de enfermedades graves o de difusión rápida. También obliga a comunicar cualquier proceso que haga **sospechar** una enfermedad de declaración obligatoria. No hace falta tener un diagnóstico confirmado: basta la sospecha.
-
-En la práctica: llama a tu veterinario y a los servicios veterinarios oficiales de tu comunidad autónoma (la oficina comarcal agraria o la sección de sanidad animal) y sigue sus instrucciones. No muevas, vendas ni regales aves ni huevos mientras tanto.
-
-**En Latinoamérica**, consulta a tu autoridad sanitaria oficial: SENASA (Argentina y Perú), SENASICA (México), ICA (Colombia), AGROCALIDAD (Ecuador) o el servicio veterinario oficial de tu país. Cada país tiene su propia lista de enfermedades de aviso obligatorio y su propio canal para avisar.
-
-## Otras enfermedades que conviene conocer
-
-- [Gripe aviar](https://granjarentable.com/blog/gripe-aviar-gallinas.html), con la que se confunde a menudo.
-- [Bronquitis infecciosa](https://granjarentable.com/blog/bronquitis-infecciosa-gallinas.html), que también deforma los huevos.
-- [Laringotraqueitis infecciosa](https://granjarentable.com/blog/laringotraqueitis-gallinas.html) y [micoplasmosis aviar](https://granjarentable.com/blog/micoplasmosis-aviar.html), otras causas de tos y estornudos.
-- [Enfermedad de Marek](https://granjarentable.com/blog/enfermedad-marek-gallinas.html), que también provoca parálisis.
+La [OMSA señala el uso preventivo de la vacunación en avicultura comercial](https://www.woah.org/es/enfermedad/enfermedad-de-newcastle/). Para tu grupo, consulta las disposiciones locales y revisa con el veterinario los [antecedentes de vacunación del lote](calendario-vacunacion-gallinas.html). Guarda junto al registro los contactos de emergencia para que también pueda encontrarlos la persona que te sustituya.
 
 ## Sigue aprendiendo
 
 Si quieres montar el gallinero con la prevención bien pensada desde el principio, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te lleva paso a paso: instalaciones, alimentación, manejo y sanidad. 
 
 Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagnóstico y el tratamiento siempre los decide el veterinario.**
-
-*Fecha de revisión: 1 de noviembre de 2026.*
-
-## Fuentes
-
-- [OMSA: enfermedad de Newcastle](https://woah.org/es/enfermedad/enfermedad-de-newcastle/)
-- [MAPA: enfermedad de Newcastle](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/newcastle/enf_newcastle)
-- [Manual Merck de Veterinaria: Newcastle Disease in Poultry](https://merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry)
-- [FAO: sanidad animal en aves de corral](https://www.fao.org/poultry-production-products/production/animal-health/es)
-- [Universidad Estatal de Iowa (CFSPH): enfermedad de Newcastle](https://cfsph.iastate.edu/diseaseinfo/disease/?disease=newcastle-disease&lang=es)
-- [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
-- [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)
-- [MAPA: lista de enfermedades de declaración obligatoria](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo)
-
-## Material que te hace falta para la bioseguridad preventiva frente a Newcastle
-
-Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
-
-- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para la desinfección de superficies compatibles según la etiqueta y el protocolo sanitario.
-- [Jaula plegable Midwest iCrate de 48", una puerta](../tienda/p/jaula-plegable-midwest-icrate-de-48-una-puerta/) — para preparar un espacio separado de tamaño adecuado; ante sospecha de enfermedad, no traslades aves sin indicación veterinaria.
-- [Respirador desechable 3M 8210 N95, paquete de 20](../tienda/p/respirador-desechable-3m-8210-n95-paquete-de-20/) — para reducir la inhalación de partículas durante tareas de limpieza autorizadas, con ajuste correcto.
-
-[Ver todo el material para el gallinero →](../tienda/)
