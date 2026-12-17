@@ -89,6 +89,29 @@ def post(tmp, nombre, **cambios):
 
 
 class Generador(unittest.TestCase):
+    def test_autor_editorial_y_anuncio_amazon_por_articulo(self):
+        with tempfile.TemporaryDirectory() as carpeta:
+            tmp = Path(carpeta)
+            base(tmp)
+            (tmp / "js").mkdir(exist_ok=True)
+            (tmp / "js/config.js").write_text("window.ads = {amazonTag: \"prueba-20\"};", encoding="utf-8")
+            for slug, opts in (
+                ("agua-prueba-interna", {"autor": "Equipo editorial de Granja Rentable",
+                                         "autor_tipo": "Organization", "amazon_directo": False}),
+                ("agua-prueba-normal", {}),
+            ):
+                post(tmp, f"2026-11-02-{slug}.md", categoria="ponedoras", **opts)
+            errores, paginas, _ = generar.planificar(tmp)
+            self.assertEqual(errores, [])
+            interna = paginas["blog/agua-prueba-interna.html"]
+            normal = paginas["blog/agua-prueba-normal.html"]
+            self.assertNotIn("data-banner-amazon", interna)
+            self.assertIn("B089XZVZMP", normal)
+            for html, tipo in ((interna, "Organization"), (normal, "Person")):
+                scripts = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+                articulo = next(x for x in map(json.loads, scripts) if x["@type"] == "Article")
+                self.assertEqual(articulo["author"]["@type"], tipo)
+
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
         base(self.tmp)
