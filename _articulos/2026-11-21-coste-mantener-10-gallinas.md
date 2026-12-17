@@ -1,14 +1,14 @@
 ---
 titulo: "Cuánto cuesta mantener 10 gallinas ponedoras al mes"
 titulo_seo: "Cuánto cuesta mantener 10 gallinas ponedoras al mes"
-descripcion: "La cuenta real del pienso, la cama y los gastos fijos para 10 ponedoras, con un ejemplo para rellenar con tus precios."
+descripcion: "Calcula el costo mensual de diez ponedoras con tus pesajes. Separa el pienso usado del que compras y calcula cuánto cuesta cada docena útil."
 categoria: negocios
 fecha: 2026-11-21
 borrador: false
 imagen: "img/blog/precio-huevo-negocios.webp"
 imagen_og: "img/blog/precio-huevo-negocios-og.webp"
 imagen_alt: "Manos de granjero sosteniendo una cesta de huevos frescos en un puesto de granja, con monedas sobre la mesa"
-actualizado: 2026-11-21
+actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"
 relacionados:
   - cuantas-gallinas-para-30-huevos
@@ -16,19 +16,38 @@ relacionados:
   - empezar-con-10-gallinas-ponedoras
 ---
 
-Diez ponedoras comen unos 120 gramos al día cada una: unos 36 kilos de pienso al mes. Multiplica esos kilos por el precio del saco en tu zona y tendrás el gasto grande, que suele ser más de la mitad del total.
+Si compras dos sacos de pienso este mes y te queda parte del segundo, ¿cuánto anotas como gasto del lote? Para saber cuánto dinero salió de tu bolsillo, usa el recibo. Para calcular lo que costó producir los huevos, cuenta solo el alimento usado en el periodo.
 
-## Los tres gastos que mandan
+## Pasa del saco al kilo
 
-El pienso manda. Después viene la cama del gallinero, que se cambia por partes cada semana, y los gastos fijos repartidos: agua, luz y reposición de aves cuando una deja de poner. Anota cada uno por separado en la [hoja de finanzas mensuales](../descargas/finanzas-mensuales.pdf) para ver dónde se te va el dinero.
+Busca el peso neto en la etiqueta y el importe pagado en el recibo. Usa la misma moneda para todos los gastos.
 
-## Un ejemplo para copiar
+- **Costo por kg** = importe del saco ÷ kilos netos del saco.
+- **Kilos usados** = kilos al inicio + kilos recibidos − kilos al cierre.
+- **Costo del pienso usado** = kilos usados × costo por kg.
 
-Con un saco de 25 kilos a precio medio, 10 gallinas gastan algo más de un saco al mes. Si cada una pone unos 24 huevos mensuales, salen unas 20 docenas. Divide el gasto total entre las docenas y sabrás tu coste por docena antes de poner precio. La [calculadora de costes](../calculadora.html) hace esta cuenta con tus cifras.
+Pesa también lo que queda en los comederos al abrir y cerrar el mes. Resta el peso del recipiente. Si usas un almacén para varios lotes, registra cuánto retiras para estas diez aves. Si transfieres pienso a otro lote, descuéntalo antes de calcular el uso. Una diferencia negativa indica que falta revisar algún pesaje o entrada.
 
-## Antes de vender, comprueba
+## Ejemplo con diez ponedoras y dos sacos
 
-El coste cambia mucho por país y por estación: el pienso no vale lo mismo en todas partes y en invierno comen más. Repite la cuenta cada pocos meses y no vendas por debajo de tu coste. La [guía para empezar con diez ponedoras](empezar-con-10-gallinas-ponedoras.html) te ayuda a montar el gallinero sin gastar de más.
+Estas cantidades son simuladas para practicar la cuenta. Sustitúyelas por tus datos. El ejemplo supone que los dos sacos cuestan lo mismo y que no hubo traslados.
+
+- Empiezas sin existencias y compras dos sacos de 25 kg. Entran 50 kg.
+- Al cierre quedan 14 kg entre el depósito y los comederos. Usaste 50 − 14 = **36 kg**.
+- Divide 36 entre 25. El alimento usado equivale a **1,44 sacos**. Multiplica el importe de un saco por 1,44.
+- Los otros 14 kg equivalen a 0,56 sacos. Son el saldo inicial del próximo mes. Así evitas cobrarlos dos veces al lote.
+
+El alimento derramado también costó dinero. Si lo pesas, identifícalo dentro de los 36 kg usados para saber cuánto se perdió. Sumárselo otra vez duplicaría ese costo. Si los sacos tuvieron importes distintos, consulta el [ejemplo de costo por kilogramo y existencias](cuanto-cuesta-producir-docena-huevos.html#apartado-paso-1-calcula-el-precio-por-kilogramo).
+
+## Cuánto cuesta una docena útil
+
+Suma el costo del pienso usado, la cama, el agua, la electricidad y los demás gastos del lote durante el mismo mes. Si repartes el costo del equipo entre varios meses, incluye solo la parte del mes. Indica si contaste tu trabajo. Puedes anotar cada concepto en la [hoja de finanzas mensuales](../descargas/finanzas-mensuales.pdf).
+
+Supón que recogiste 240 huevos y apartaste 12 rotos. Quedan 228 útiles, equivalentes a **19 docenas**. Divide el costo mensual entre 19. Si usas las 20 docenas recogidas, el costo de cada docena aprovechable parecerá menor. Si no hubo huevos útiles, registra el gasto y deja el costo por docena sin calcular.
+
+## Referencias para revisar el método
+
+La [FAO, capítulo 1 y cuadro de costos](https://www.fao.org/4/y4628e/y4628e03.htm) calcula el alimento multiplicando kilos por costo por kilo. La [Extensión de la Universidad de Maryland](https://extension.umd.edu/resource/backyard-layer-flock-economics-how-much-does-it-cost-you-produce-dozen-eggs-fs-2025-0783) explica cómo repartir los costos del lote y calcular el costo por docena. Aquí se usan las docenas útiles para distinguirlas de las recogidas.
 
 ## Material que te hace falta para equipar y presupuestar el gallinero
 
