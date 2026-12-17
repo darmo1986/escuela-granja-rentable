@@ -8,6 +8,11 @@ borrador: false
 imagen: "img/blog/mejores-razas-gallinas-ponedoras.webp"
 imagen_og: "img/blog/mejores-razas-gallinas-ponedoras-og.webp"
 imagen_alt: "Diferentes razas de gallinas ponedoras: Rhode Island, Leghorn y Sussex"
+actualizado: 2026-12-17
+autor: "Equipo editorial de Granja Rentable"
+fuentes:
+  - "Fichas de raza de Granja Rentable (enlazadas en cada apartado): puesta de referencia, color de huevo y peso por raza."
+  - "Wikipedia, «Australorp»: concursos oficiales australianos de puesta de 1922-1923 y el récord de 364 huevos en 365 días."
 relacionados:
   - renovar-lotes-ponedoras-pollos-engorde
   - fotoperiodo-gallinas-ponedoras
@@ -17,7 +22,7 @@ relacionados:
 
 ## 5 razas de ponedoras para comparar
 
-No todas las gallinas ponen igual. Estas cinco razas son las reinas de la puesta: elige según tu clima y tu objetivo.
+No todas las gallinas ponen igual. Estas cinco razas son las reinas de la puesta: elige según tu clima y tu objetivo. Las cifras de cada una son los rangos de referencia de su ficha de raza: sirven para comparar entre razas, no como promesa para un corral concreto, porque la puesta real depende también de la línea, la alimentación, la luz y la edad.
 
 ### 1. [Leghorn](../razas/leghorn.html) blanca: la campeona
 
@@ -58,6 +63,8 @@ Doble propósito (huevos y carne) y muy buena madre si quieres incubación natur
 - **Carácter:** dócil y tranquila.
 - **Ideal para:** quien quiere producción alta con una gallina manejable y bonita (plumaje negro con brillo verde).
 
+Ese récord no salió de un corral cualquiera: lo marcó una gallina en los concursos oficiales australianos de puesta de 1922-1923, con control de nido trampa, y en la misma época un equipo de seis Australorp promedió 309,5 huevos por gallina en un año, según recoge la [ficha de la raza en Wikipedia](https://en.wikipedia.org/wiki/Australorp). Es el techo histórico de la raza, no lo que pondrá una gallina en casa: para planificar, quédate con el rango de 250-300.
+
 ### Tabla comparativa
 
 | Raza | Huevos/año | Color huevo | Clima |
@@ -82,14 +89,3 @@ Si aún dudas, haz el [test de 1 minuto para saber tu raza ideal](../test-razas.
 ### Consejos para comprar tus primeras gallinas
 
 Compra pollitas de 16-18 semanas en criaderos de confianza: empiezan a poner en 2-4 semanas y te saltas la fase delicada de cría. Pide siempre el registro de vacunación (Marek al menos) y observa a las aves antes de comprar: ojos vivos, plumaje completo y activas. Evita aves con estornudos, ojos llorosos o plumas erizadas. Y recuerda la cuarentena: 2-3 semanas separadas antes de juntarlas con tus otras gallinas.
-
-## Material que te hace falta para equipar un gallinero de ponedoras
-
-Antes de elegir la raza, revisa el alojamiento, el agua, el alimento y los nidales.
-
-- [Gallinero metálico walk-in 10x6,6x6,56 ft para 5-10 gallinas](../tienda/p/gallinero-metalico-walk-in-10x6-6x6-56-ft-para-5-10-gallinas/) — recinto para alojar aves, cuya capacidad debes ajustar al lote.
-- [Comedero colgante galvanizado Harris Farms de 15 libras](../tienda/p/comedero-colgante-galvanizado-harris-farms-de-15-libras/) — recipiente colgante para distribuir el pienso.
-- [Bebedero colgante Harris Farms de 3,5 galones para gallinas](../tienda/p/bebedero-colgante-harris-farms-de-3-5-galones-para-gallinas/) — depósito colgante para suministrar agua.
-- [Almohadillas de nidal Eaton, 13 x 13 pulgadas, 10 unidades](../tienda/p/almohadillas-de-nidal-eaton-13-x-13-pulgadas-10-unidades/) — base para acondicionar los nidales.
-
-[Ver todo el material para el gallinero →](../tienda/)
