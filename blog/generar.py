@@ -115,7 +115,7 @@ VERSION_ESTILO = "20261215-desplegables"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
-VERSION_CSS_PORTADA = "20261214-foco"
+VERSION_CSS_PORTADA = "20261217-lectura"
 # Las páginas de Premium (#17) hablan por Messenger. El generador no les vuelve a poner WhatsApp.
 # premium.html conserva WhatsApp (menú, pie y botón flotante): decisión de Pablo, 9 nov 2026.
 SIN_WHATSAPP = {"condiciones-premium.html"}
