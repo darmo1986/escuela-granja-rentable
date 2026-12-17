@@ -92,3 +92,12 @@
  .apps-index .apps-logo{width:40px;height:40px}
  .apps-bar .apps-index{font-size:.95rem}
 }
+/* Mantener juntos el nombre y la flecha en tabletas estrechas. */
+@media(min-width:760px) and (max-width:899px){
+ .apps-bar{gap:10px;padding:10px 12px}
+ .apps-index .apps-logo{width:48px;height:48px}
+ .apps-bar .apps-index{font-size:1.04rem}
+ .apps-index>span:not(.apps-thumb){margin:0 9px}
+ .apps-thumb{flex-basis:100px}
+ .apps-bar a:not(.apps-index){padding:10px 14px;font-size:.95rem}
+}
