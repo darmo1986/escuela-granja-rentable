@@ -12,7 +12,6 @@ var DIR = path.join(ROOT, "enfermedades");
 var data = JSON.parse(fs.readFileSync(path.join(SRC, "articulos.json"), "utf8"));
 var calc = fs.readFileSync(path.join(ROOT, "calculadora.html"), "utf8");
 var SITIO = "https://granjarentable.com";
-var CREDITO = data.creditoImagen;
 
 function slice(html, start, end) {
   var i = html.indexOf(start);
@@ -100,13 +99,6 @@ function lista(items) {
   return "<ul>\n" + items.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("\n") + "\n</ul>\n";
 }
 
-function figuras(art, root) {
-  return (art.imagenes || []).map(function (img) {
-    var credito = img.credito || CREDITO;
-    return '<figure class="enf-fig">\n<div class="enf-ph" role="img" aria-label="' + esc(img.alt) + '"><p class="enf-ph-kicker">Ilustración</p><p>' + esc(img.alt) + "</p></div>\n<figcaption>Texto alternativo: " + esc(img.alt) + "<br>Crédito: " + esc(credito) + "</figcaption>\n</figure>\n";
-  }).join("");
-}
-
 function textoOficial() {
   return "Avisa hoy a los servicios oficiales. En España, el MAPA o la oficina de sanidad animal de tu comunidad. En México, SENASICA. En Colombia, el ICA. En Perú, SENASA. No des remedios caseros, no muevas las aves a otra granja y no esperes a confirmarlo en casa. Ante un ave enferma, llama al veterinario.";
 }
@@ -148,7 +140,6 @@ function validar() {
       ["reconocer", "contagio", "prevenir", "veterinario"].forEach(function (k) {
         if (!art[k] || art[k].length < 2) throw new Error(art.id + " incompleto en " + k);
       });
-      if (!art.imagenes || !art.imagenes.length) throw new Error("faltan imágenes " + art.id);
     }
     (art.imagenes || []).forEach(function (img) {
       if (!img.alt) throw new Error("falta alt " + art.id);
@@ -241,7 +232,7 @@ function subnav(activo, prefijo) {
   var enlaces = data.categorias.map(function (cat) {
     var n = deCategoria(cat.id).filter(function (a) { return a.estado === "completo"; }).length;
     var inner = "<span>" + esc(menuDe(cat)) + '</span><span class="enf-sub-n">' + n + "</span>";
-    if (!n) return '<li><span class="enf-sub-off">' + inner + "</span></li>";
+    if (!n) return "";
     var actual = cat.id === activo ? ' aria-current="page"' : "";
     return '<li><a href="' + esc(prefijo + cat.id) + '.html"' + actual + ">" + inner + "</a></li>";
   }).join("\n");
@@ -310,7 +301,7 @@ function ficha(art) {
   if (tags) cuerpo += '<ul class="badges">' + tags + "</ul>\n";
   cuerpo += anuncio("banner");
   cuerpo += '<article class="enf-lectura">\n';
-  cuerpo += "<h2>Cómo reconocerla</h2>\n" + lista(art.reconocer) + figuras(art);
+  cuerpo += "<h2>Cómo reconocerla</h2>\n" + lista(art.reconocer);
   cuerpo += "<h2>Cómo se contagia</h2>\n" + lista(art.contagio);
   cuerpo += "<h2>Cómo prevenirla</h2>\n" + lista(art.prevenir);
   if (art.declaracion) {
@@ -365,10 +356,14 @@ function tarjeta(art, href, nivel) {
 }
 
 function indice() {
-  var sintomas = data.sintomas.map(function (s) {
+  var sintomas = data.sintomas.filter(function (s) {
+    return s.oficial || s.articulos.some(function (id) { return porId(id).estado === "completo"; });
+  }).map(function (s) {
     return '<button type="button" class="btn sec" data-sintoma="' + esc(s.id) + '"' + (s.oficial ? ' data-oficial="1"' : "") + ">" + esc(s.texto) + "</button>";
   }).join("\n");
-  var etiquetas = data.etiquetas.map(function (e) {
+  var etiquetas = data.etiquetas.filter(function (e) {
+    return publicados().some(function (a) { return (a.etiquetas || []).indexOf(e.id) !== -1; });
+  }).map(function (e) {
     return '<button type="button" class="btn sec" data-etiqueta="' + esc(e.id) + '">' + esc(e.nombre) + "</button>";
   }).join("\n");
   var resultados = publicados().map(function (art) {
@@ -377,7 +372,7 @@ function indice() {
   var cats = data.categorias.map(function (cat) {
     var n = deCategoria(cat.id).filter(function (a) { return a.estado === "completo"; }).length;
     var inner = '<span class="enf-cat-ico">' + ICONOS[cat.id] + '</span><span><strong>' + esc(menuDe(cat)) + '</strong><span class="fine">' + esc(textoCuenta(cat.id)) + "</span></span>";
-    if (!n) return '<div class="enf-cat" data-cat="' + esc(cat.id) + '">' + inner + "</div>";
+    if (!n) return "";
     return '<a class="enf-cat" data-cat="' + esc(cat.id) + '" href="enfermedades/categoria/' + esc(cat.id) + '.html">' + inner + "</a>";
   }).join("\n");
   var schema = JSON.stringify({
@@ -390,10 +385,10 @@ function indice() {
     isPartOf: { "@type": "WebSite", name: "Granja Rentable", url: SITIO + "/" }
   }, null, 2);
   var cuerpo = "";
-  cuerpo += '<section class="panel enf-buscador" aria-labelledby="enf-que">\n<h2 id="enf-que">¿Qué le pasa a mi gallina?</h2>\n<p>Elige un signo o escribe una palabra. Salen las fichas que más se acercan. No es un diagnóstico.</p>\n<div class="enf-filtros" id="enf-sintomas">\n' + sintomas + '\n</div>\n<p id="enf-oficial" class="enf-oficial" hidden>Si ves muertes repentinas o muchas aves enfermas a la vez, avisa hoy a sanidad animal. No es un caso para remedios de casa. Las fichas de gripe aviar y Newcastle lo explican.</p>\n<label class="enf-label" for="enf-buscar">Buscar</label>\n<input id="enf-buscar" class="enf-buscar" type="search" placeholder="Cara hinchada, ácaro, pollito…" autocomplete="off">\n<div class="enf-filtros" id="enf-etiquetas">\n' + etiquetas + '\n</div>\n<p><button type="button" class="btn sec" id="enf-limpiar">Limpiar búsqueda</button> <span id="enf-cuenta" class="fine"></span></p>\n</section>\n';
+  cuerpo += '<section class="panel enf-buscador" aria-labelledby="enf-que">\n<h2 id="enf-que">¿Qué le pasa a mi gallina?</h2>\n<p>Elige un signo o escribe una palabra. Salen las fichas que más se acercan. No es un diagnóstico.</p>\n<div class="enf-filtros" id="enf-sintomas">\n' + sintomas + '\n</div>\n<p id="enf-oficial" class="enf-oficial" hidden>Si ves muertes repentinas o muchas aves enfermas a la vez, avisa hoy a sanidad animal. No es un caso para remedios de casa.</p>\n<label class="enf-label" for="enf-buscar">Buscar</label>\n<input id="enf-buscar" class="enf-buscar" type="search" placeholder="Cara hinchada, ácaro, pollito…" autocomplete="off">\n<div class="enf-filtros" id="enf-etiquetas">\n' + etiquetas + '\n</div>\n<p><button type="button" class="btn sec" id="enf-limpiar">Limpiar búsqueda</button> <span id="enf-cuenta" class="fine"></span></p>\n</section>\n';
   cuerpo += '<div id="enf-resultados" class="enf-grid" hidden>\n' + resultados + "</div>\n";
   cuerpo += "<section class=\"panel\" aria-labelledby=\"enf-parte\">\n<h2 id=\"enf-parte\">Antes de llamar: anota los hechos</h2>\n<p>Una ficha no clínica por lote y periodo para ordenar censo, horas, observaciones y lecturas sin atribuir causas ni fijar umbrales.</p>\n<p><a href=\"enfermedades/parte-observacion-lote.html\">Abrir el parte de observación del lote</a></p>\n</section>\n";
-  cuerpo += "<h2>Las ocho categorías</h2>\n<p class=\"fine\">Tres fichas están publicadas: coriza infecciosa, coccidiosis y ácaro rojo. Las categorías sin ficha no enlazan a una página vacía.</p>\n";
+  cuerpo += "<h2>Categorías con fichas</h2>\n<p class=\"fine\">Elige una categoría para ver sus fichas. El apartado sobre piojos está en la ficha de ácaro rojo.</p>\n";
   cuerpo += '<div class="enf-cats">\n' + cats + "\n</div>\n";
   var main = migas([
     { href: "index.html", texto: "Inicio" },
@@ -405,7 +400,7 @@ function indice() {
     root: "",
     path: "/enfermedades.html",
     title: "Enfermedades de gallinas y pollos | Granja Rentable",
-    description: "Zona orientativa de enfermedades de gallinas y pollitos. Busca por síntoma o entra en una de las ocho categorías. Sin dosis.",
+    description: "Zona orientativa de enfermedades de gallinas y pollitos. Busca por síntoma o consulta las fichas por categoría. Sin dosis.",
     schema: schema,
     main: main,
     extra: '<script src="js/enfermedades.js"></script>\n'
@@ -417,10 +412,10 @@ function paginaCategoria(cat) {
   var listas = lista.filter(function (a) { return a.estado === "completo"; });
   var cuerpo = "";
   cuerpo += "<h1>" + esc(cat.nombre) + "</h1>\n";
-  cuerpo += "<p>" + esc(cat.nota) + "</p>\n";
+  if (listas.length) cuerpo += "<p>" + esc(cat.nota) + "</p>\n";
   cuerpo += '<p class="enf-aviso">' + esc(data.aviso) + "</p>\n";
   if (cat.id === "viricas") cuerpo += avisoGripe() + avisoNewcastle();
-  if (!listas.length) cuerpo += "<p>Todavía no hay fichas publicadas en esta categoría.</p>\n";
+  if (!listas.length) cuerpo += "<p>Esta categoría no tiene fichas publicadas. <a href=\"../../enfermedades.html\">Ver las categorías disponibles</a>.</p>\n";
   else cuerpo += '<div class="enf-grid">\n' + listas.map(function (art) {
     return tarjeta(art, "../" + art.id + ".html", "h2");
   }).join("") + "</div>\n";
@@ -438,7 +433,7 @@ function paginaCategoria(cat) {
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       name: cat.nombre,
-      description: cat.nota,
+      description: listas.length ? cat.nota : "Consulta las fichas disponibles en la guía de enfermedades.",
       inLanguage: "es",
       url: SITIO + "/enfermedades/categoria/" + cat.id + ".html",
       isPartOf: { "@type": "WebSite", name: "Granja Rentable", url: SITIO + "/" }
