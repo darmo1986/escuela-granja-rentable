@@ -6,7 +6,9 @@ Las fichas se escriben en `_fuentes/enfermedades/articulos.json`. Luego:
 node _fuentes/enfermedades/construir.js
 ```
 
-Eso regenera la portada `enfermedades.html`, la página de cada categoría en `enfermedades/categoria/`, cada ficha `enfermedades/<id>.html`, el atajo `enfermedades/index.html` y las URLs del sitemap. No publica el sitio.
+Eso regenera la portada `enfermedades.html`, la página de cada categoría en `enfermedades/categoria/`, las fichas que salen de `articulos.json` y el atajo `enfermedades/index.html`. No publica el sitio y no toca `sitemap.xml`: la indexación se decide aparte.
+
+Ojo con `FICHAS_MANUALES` en `construir.js`: esas fichas llevan texto manual que no está en `articulos.json`, así que el generador las deja tal cual y avisa por consola. Para volver a generar una hay que pasar antes su texto revisado a `articulos.json` y quitarla de la lista. Los borradores de `REDIRECCIONES` salen como redirección, no como ficha vacía.
 
 Esta carpeta no se publica. Pages compila con Jekyll (no hay `.nojekyll`) y `_config.yml` excluye `_fuentes`, `supabase`, los README y los LEEME. Las notas `todo` se quedan aquí. El HTML generado sí se publica, y las categorías sin fichas salen con `noindex` y fuera del sitemap.
 
