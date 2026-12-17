@@ -702,6 +702,20 @@ class Generador(unittest.TestCase):
             {"slug": "criar-codornices-desde-cero", "categoria": "ponedoras"})
         self.assertEqual(clave, "pack")
 
+    def test_respuesta_opcional_antes_de_la_promocion(self):
+        cuerpo = "## Inicio\n\nTexto.\n\n## Ejemplo\n\nEjemplo."
+        post(self.tmp, "2026-11-02-agua.md", respuesta="Mide A & B.", _cuerpo=cuerpo)
+        post(self.tmp, "2026-11-02-otro.md", _cuerpo=cuerpo)
+        self.assertEqual(generar.generar(self.tmp), [])
+        agua = (self.tmp / "blog/agua.html").read_text(encoding="utf-8")
+        otro = (self.tmp / "blog/otro.html").read_text(encoding="utf-8")
+        self.assertIn('<p class="post-respuesta">Mide A &amp; B.</p>', agua)
+        self.assertLess(agua.index('class="post-respuesta"'), agua.index("data-banner-ebook"))
+        self.assertIn('<details class="post-indice">', agua)
+        self.assertIn('href="#apartado-ejemplo"', agua)
+        self.assertNotIn('class="post-respuesta"', otro)
+        self.assertIn('<details class="post-indice" open>', otro)
+
     def test_credito_bajo_la_foto(self):
         post(self.tmp, "2026-11-02-con-credito.md", borrador="false",
              imagen_credito=("Foto: Alex Ford, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), "
