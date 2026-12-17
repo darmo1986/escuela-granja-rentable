@@ -1,7 +1,7 @@
 ---
 titulo: "La muda de la gallina: por qué deja de poner en otoño"
 titulo_seo: "La muda de la gallina: por qué deja de poner en otoño"
-descripcion: "En otoño muchas gallinas pierden plumas y dejan de poner. Es la muda: qué es, cuánto dura según la extensión universitaria y cómo ayudarlas a pasarla bien."
+descripcion: "Por qué algunas gallinas pierden plumas y dejan de poner en otoño, cuánto puede durar la muda y qué observar en el lote."
 categoria: ponedoras
 fecha: 2026-10-30
 borrador: false
