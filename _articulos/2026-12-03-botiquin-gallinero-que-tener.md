@@ -1,9 +1,10 @@
 ---
-titulo: "Botiquín del gallinero: qué tener a mano"
-titulo_seo: "Botiquín del gallinero: qué tener a mano"
-descripcion: "Material de curas, desinfección y enfermería para aislar aves: el botiquín básico para actuar rápido ante heridas y síntomas."
+titulo: "Botiquín del gallinero para la consulta veterinaria"
+titulo_seo: "Botiquín del gallinero para la consulta veterinaria"
+descripcion: "Prepara teléfonos, antecedentes del lote y una ficha para explicar al veterinario qué cambió en tus gallinas, incluso si otra persona las cuida."
 categoria: salud
 fecha: 2026-12-03
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/cuarentena-gallinas-nuevas.webp"
 imagen_og: "img/blog/cuarentena-gallinas-nuevas-og.webp"
@@ -14,32 +15,40 @@ relacionados:
   - calendario-vacunacion-gallinas
 ---
 
-Cuando una gallina aparece coja, con una herida o decaída un domingo por la tarde, lo que marca la diferencia no es tener medicamentos caros, sino tener a mano lo básico para curar, separar y observar. Un botiquín sencillo te permite actuar en los primeros minutos, que es cuando una herida pequeña aún no se ha complicado. No sustituye al veterinario, pero evita improvisar con lo primero que encuentres por casa.
+Si hoy otra persona se encargara de tus gallinas, ¿sabría a quién llamar y cómo explicar lo que pasó? **Guarda en el botiquín una tarjeta de contactos y una ficha del lote.** La tarjeta sirve incluso si tu teléfono se descarga o la persona que conoce la historia de las aves está fuera.
 
-## Material de curas y desinfección
+## Cuando la llamada va primero
 
-Lo esencial cabe en una caja pequeña: gasas, vendas de tejido, esparadrapo, tijeras de punta redonda, guantes desechables y un desinfectante suave de uso general para limpiar heridas superficiales. Añade suero fisiológico para lavar suciedad de heridas y ojos, y una toalla limpia reservada solo para las aves. Guarda todo junto, rotulado y fuera del alcance de niños y animales, y revisa cada pocos meses que nada esté caducado o deteriorado por la humedad.
+Si observas sangrado abundante, debilidad marcada, convulsiones o gran dificultad para respirar, llama de inmediato a urgencias veterinarias. El [Manual de veterinaria de MSD enumera estas señales de emergencia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio). No esperes a completar la ficha ni manipules al ave para conseguir una foto.
 
-Nada de esto requiere saber de fármacos: es el mismo material que usarías para una rozadura. Los productos con antibiótico, los antiparasitarios y las vacunas son otro nivel y deben indicarlos un veterinario; tenerlos sin pauta profesional hace más daño que bien. Si no sabes qué es o cómo se usa, no lo compres por adelantado: el botiquín es para primeros auxilios, no para medicar por tu cuenta.
+Ante muertes repentinas o sospecha de una enfermedad de notificación obligatoria, evita el contacto con las aves y avisa de inmediato a la autoridad de sanidad animal de tu zona. El [SENASA de Argentina detalla las señales de alerta en aves de traspatio](https://www.argentina.gob.ar/node/503333). Guarda los canales oficiales que correspondan a tu localidad.
 
-## Separador, luz y registros
+## Qué guardar junto a la libreta
 
-La segunda mitad del botiquín no es material de cura: es una jaula o cercado pequeño que sirva de enfermería para aislar al ave enferma o herida. Separarla a tiempo protege al resto del grupo y le da descanso para recuperarse, algo clave tanto en heridas como en los primeros [síntomas de enfermedad](enfermedades-comunes-gallinas.html). Ten también una linterna o frontal para revisar bien patas, cloaca, ojos y plumaje, y una libreta donde anotar fecha, síntoma y qué hiciste.
+- **Una tarjeta visible.** Nombre y teléfono del veterinario que atiende aves, contacto fuera de horario y canal de aviso sanitario. Confirma cuál funciona si ocurre algo en un día festivo.
+- **Indicaciones para llegar.** Dirección o ubicación de la granja, un punto de referencia, el nombre del corral y el teléfono de quien puede atender la llamada de vuelta.
+- **Una carpeta por grupo.** Procedencia, edad conocida o estimada, cantidad de aves, tipo de alimento y comprobantes del criadero. Para ordenar las constancias puedes usar el [calendario de vacunación por lote](calendario-vacunacion-gallinas.html).
+- **Hojas en blanco y lápiz.** Deja una copia de la ficha donde se anotan las tareas del día. Guarda los papeles protegidos de la humedad.
 
-Ese registro vale oro: cuando el problema se repite o tienes que consultar al veterinario, llevar fechas y síntomas ordenados ahorra tiempo y errores. Funciona igual que la cuarentena de las aves recién llegadas, que puedes repasar en la [guía de cuarentena](cuarentena-gallinas-nuevas.html): observar separado antes de mezclar. Y para prevenir en vez de curar, mantén al día el [calendario de vacunación](calendario-vacunacion-gallinas.html) que te indique tu veterinario.
+## Ficha para leer por teléfono
 
-## Rutina de revisión rápida
+La [Universidad Estatal de Misisipi, en el apartado sobre antecedentes del lote](https://extension.msstate.edu/publications/poultry-disease-diagnosis), distingue los datos del grupo de la información sobre el problema actual. Puedes preparar los primeros con anticipación y completar los demás durante la llamada.
 
-Con el botiquín listo, dedica unos minutos cada semana a mirar al grupo: cómo caminan, si comen con ganas, el estado de crestas, ojos y patas, y si hay plumas arrancadas o heridas. Detectar una cojera o un decaimiento el primer día casi siempre tiene mejor solución que una semana después. Si el ave no mejora en uno o dos días, si deja de comer o beber, o si aparecen síntomas en varias a la vez, toca llamar al veterinario con tus anotaciones en mano.
+| Dato | Qué anotar |
+| --- | --- |
+| Grupo | Corral, tipo de aves y cuántas viven allí. |
+| Primer aviso | Fecha, hora y quién vio el cambio. |
+| Alcance | Cuántas muestran el cambio y si hubo muertes. |
+| Observación | Qué hacen ahora y qué hacían habitualmente. |
+| Antecedentes | Últimos cambios de alimento, alojamiento o composición del grupo. |
+| Seguimiento | A quién avisaste, qué te indicó y cómo volver a contactarlo. |
 
-Un botiquín básico, una enfermería improvisada y el hábito de mirar cuestan poco y evitan la mayoría de los sustos. Actuar rápido, separar y anotar: con eso, lo urgente deja de ser un problema.
+Distingue «no lo comprobé» de «no ocurrió». Por ejemplo, si llegaste por la tarde y nadie vio a las aves por la mañana, anota la hora en que notaste el cambio. El momento en que empezó sigue sin conocerse.
 
-## Material que te hace falta para preparar un botiquín de manejo
+## Un ejemplo cuando se turnan los cuidadores
 
-Son útiles para la higiene y la separación de aves; no sustituyen el diagnóstico ni el material indicado por un veterinario.
+Imagina que recibes dos mensajes. El primero dice «la gallina blanca de la entrada camina raro». El siguiente dice «hay una coja cerca del bebedero». Antes de sumar dos casos, pregunta si ambos cuidadores reconocen a la misma ave. Si no pueden confirmarlo, comunica las dos observaciones y aclara que el recuento está pendiente.
 
-- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de higiene, cambiándolos entre aves o zonas.
-- [Caja de transporte para aves Premier 1](../tienda/p/caja-de-transporte-para-aves-premier-1/) — para preparar un traslado seguro cuando lo indique el veterinario.
-- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para anotar síntomas, fechas y observaciones.
+Para describir esa dificultad al caminar tienes la [guía de observación de la marcha](cojera-gallinas-causas-revision.html). Si el profesional necesita datos adicionales, pregúntale cuáles puedes reunir sin acercarte a las aves. Deja las decisiones sobre medicación, curas o traslado en sus manos.
 
-[Ver todo el material para el gallinero →](../tienda/)
+Al cambiar de turno, anota quién recibió la indicación y quién hará la siguiente llamada. Así la persona que llega puede continuar la conversación con el veterinario sin depender de un mensaje perdido en otro teléfono.
