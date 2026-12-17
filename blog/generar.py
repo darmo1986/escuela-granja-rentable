@@ -39,7 +39,7 @@ ALTO_OG = 630
 MARCA_PAGINA = "<!-- pagina-generada: blog -->"
 
 CLAVES = {
-    "titulo", "titulo_seo", "descripcion", "categoria", "fecha", "leccion",
+    "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
     "noindex", "especies", "temas", "nivel",
@@ -677,6 +677,10 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
     if not titulo:
         raise Fallo(f"{origen}: falta el titulo.")
     titulo_seo = campo(datos, "titulo_seo") or titulo
+    respuesta = campo(datos, "respuesta")
+    if not isinstance(respuesta, str):
+        raise Fallo(f"{origen}: la respuesta debe ser una frase en texto plano.")
+    exigir_limpio(respuesta, origen, "la respuesta")
     descripcion = campo(datos, "descripcion")
     if not descripcion:
         raise Fallo(f"{origen}: falta la descripcion.")
@@ -783,6 +787,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "titulo": titulo,
         "titulo_seo": titulo_seo,
         "descripcion": descripcion,
+        "respuesta": respuesta,
         "categoria": cat,
         "fecha": fecha,
         "actualizado": actualizado,
@@ -1793,7 +1798,7 @@ def minutos_lectura(html):
     return max(1, (len(texto_visible(html).split()) + 199) // 200)
 
 
-def indice_articulo(html):
+def indice_articulo(html, *, abierto=True):
     """Anclas estables y únicas; el índice funciona también sin JavaScript."""
     entradas = []
     usados = set(re.findall(r'\bid="([^"]+)"', html))
@@ -1815,7 +1820,8 @@ def indice_articulo(html):
         return cuerpo, ""
     enlaces = "".join(f'<li class="post-indice-nivel-{nivel}"><a href="#{ancla}">{esc(texto)}</a></li>'
                       for nivel, texto, ancla in entradas)
-    indice = ('<details class="post-indice" open><summary>En este artículo</summary>'
+    estado = " open" if abierto else ""
+    indice = (f'<details class="post-indice"{estado}><summary>En este artículo</summary>'
               '<nav aria-label="Apartados del artículo"><ol>' + enlaces + '</ol></nav></details>')
     return cuerpo, indice
 
@@ -1935,9 +1941,11 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
         meta += f' · Basado en la lección <a href="{raiz}lecciones/{esc(post["leccion"])}.html">{esc(post["leccion"].upper())}</a>'
     nota = (f'<p class="post-meta">El <a href="{raiz}quienes-somos.html#equipo-editorial">Equipo editorial de Granja Rentable</a> '
             'revisa el texto con las fuentes citadas. No es un diagnóstico veterinario.</p>')
+    respuesta = post.get("respuesta", "")
+    entrada = f'<p class="post-respuesta">{esc(respuesta)}</p>\n' if respuesta else ""
     cabeza = (f'<header class="page-hero post-head">\n{migas}\n'
               f'<p class="kicker">{esc(CATS[post["categoria"]]["nombre"])}</p>\n'
-              f'<h1>{esc(post["titulo"])}</h1>\n<p class="post-meta">{meta}</p>\n{nota}\n</header>')
+              f'<h1>{esc(post["titulo"])}</h1>\n{entrada}<p class="post-meta">{meta}</p>\n{nota}\n</header>')
     credito = ""
     if post.get("imagen_credito_html"):
         credito = f'<figcaption>{post["imagen_credito_html"]}</figcaption>'
@@ -1976,7 +1984,7 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
     if recursos:
         recursos += '<script defer src="../js/recursos-articulo.js"></script>'
     cierre = html_cierre(post["slug"], raiz)
-    cuerpo, indice = indice_articulo(post["html"])
+    cuerpo, indice = indice_articulo(post["html"], abierto=not respuesta)
     controles = ('<div class="post-acciones" data-post-acciones hidden>'
                  '<button class="btn sec" type="button" data-post-copiar>Copiar enlace</button>'
                  '<button class="btn sec" type="button" data-post-imprimir>Imprimir artículo</button>'
