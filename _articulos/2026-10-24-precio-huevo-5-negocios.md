@@ -13,9 +13,9 @@ imagen_og: img/blog/precio-huevo-negocios-og.webp
 video: ""
 red: ""
 guia: empezar
+actualizado: 2026-12-17
 fuentes:
-  - "Lección L01 del curso gratis de Granja Rentable"
-  - "Guías de manejo de ponedoras comerciales (Lohmann, Hy-Line, ISA)"
+  - "Guías de manejo de ponedoras comerciales (Lohmann, Hy-Line, ISA): consumo diario de pienso y porcentaje de puesta en plena producción."
 relacionados:
   - reposicion-descarte-tras-muda
   - por-que-mis-gallinas-no-ponen-huevos
@@ -36,13 +36,17 @@ La fórmula es sencilla: **coste por huevo = gasto diario de la
 bandada / huevos al día**.
 
 **1. El gasto diario.** El pienso es el gasto grande: cada ponedora
-come entre 110 y 130 gramos al día. Multiplica los kilos de pienso
+come entre 110 y 130 gramos al día, el rango que manejan las guías
+de manejo de las estirpes comerciales (Lohmann, Hy-Line, ISA) para
+aves en puesta. Multiplica los kilos de pienso
 por su precio y añade cama, luz, agua y un poco para reponer
 gallinas. Si quieres afinar, haz antes tus números con
 [cuánto cuesta montar una granja avícola](costo-granja-avicola.html).
 
 **2. Los huevos al día.** Una ponedora sana, en plena postura, pone
-entre 0,75 y 0,85 huevos al día, es decir, 5 o 6 por semana. No
+entre 0,75 y 0,85 huevos al día, es decir, 5 o 6 por semana, en
+línea con los porcentajes de puesta que esas mismas guías dan para
+el periodo central de producción. No
 cuentes un huevo por gallina al día: esa cuenta siempre se queda
 corta. Si tienes dudas, mira
 [¿cuántas gallinas necesito para 30 huevos al día?](cuantas-gallinas-para-30-huevos.html).
@@ -116,14 +120,3 @@ Y recuerda la base de todo: gallinas sanas, bien comidas y con
 buen manejo. Sin eso no hay huevos, ni pollitas, ni nada. La base
 está en [qué comen las gallinas ponedoras](alimentacion-gallinas-ponedoras.html)
 y en el curso gratis de la web.
-
-## Material que te hace falta para organizar la venta de huevos
-
-Incluye los envases y el material de organización en tus cuentas antes de fijar precios.
-
-- [Hueveras de cartón Pecking Order para docena (50 uds.)](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — envases para preparar docenas.
-- [Etiquetas personalizadas para hueveras, hechas en EE. UU. (40 a 5.000)](../tienda/p/etiquetas-personalizadas-para-hueveras-hechas-en-ee-uu-40-a-5-000/) — etiquetas para identificar envases, conforme a las normas aplicables.
-- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — cuaderno para registrar producción y gastos.
-- [Cinco carteles con estacas para anunciar huevos frescos](../tienda/p/cinco-carteles-con-estacas-para-anunciar-huevos-frescos/) — carteles para anunciar la disponibilidad de huevos donde esté permitido.
-
-[Ver todo el material para el gallinero →](../tienda/)

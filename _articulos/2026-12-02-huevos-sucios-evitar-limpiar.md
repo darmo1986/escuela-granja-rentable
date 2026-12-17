@@ -4,11 +4,14 @@ titulo_seo: "Huevos sucios: cómo evitarlos y cuándo descartarlos"
 descripcion: "Evita los huevos sucios con nidos secos y recogida frecuente. Aprende a separar los huevos aptos y descartar los sucios, agrietados o rotos."
 categoria: "ponedoras"
 fecha: "2026-12-02"
-actualizado: "2026-12-10"
+actualizado: "2026-12-17"
 borrador: false
 imagen: "img/blog/nidos-gallinas-ponedoras-envato.webp"
 imagen_og: "img/blog/nidos-gallinas-ponedoras-envato-og.webp"
 imagen_alt: "Mano recogiendo huevos limpios de un nido con cama de paja dentro del gallinero"
+fuentes:
+  - "AESAN (Agencia Española de Seguridad Alimentaria y Nutrición): pautas de higiene para huevos y ovoproductos."
+  - "CDC: guía de salud y seguridad para aves de traspatio."
 relacionados:
   - nidos-gallinas-ponedoras
   - cascara-huevos-blandos-rotos
@@ -31,18 +34,10 @@ Los huevos puestos fuera del nido, en el suelo o en rincones, casi siempre salen
 
 **Descarta los huevos sucios, agrietados o rotos.** No los reserves para cocinar ni los laves para venderlos. Consulta las [pautas de higiene para huevos de AESAN](https://aesan.gob.es/seguridad-alimentaria/higiene-alimentos/huevos-ovoproductos) y la [guía de los CDC para aves de traspatio](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html). Mantén los descartes separados de los aptos y lávate las manos tras manipularlos.
 
+¿Y lavar un huevo apenas manchado para comerlo en casa? La cáscara es porosa y lleva una cutícula que la protege: lavar un huevo sucio puede empujar la suciedad y los gérmenes hacia dentro en vez de protegerlo, por eso las pautas de higiene de AESAN desaconsejan lavar los huevos y recomiendan conservarlos sin lavar, en un lugar fresco y limpio. La solución de fondo no es lavar mejor, sino recoger huevos limpios: nido seco, cama renovada y recogida frecuente. Si un huevo llega muy sucio, la decisión segura es descartarlo.
+
 Esta recomendación se refiere a huevos para consumo. Si estás seleccionando huevos para incubar, consulta la [guía de huevos fértiles](/blog/huevos-fertiles-guardar-antes-incubar.html). Si vas a vender huevos, no uses prácticas domésticas en lugar de las condiciones de higiene y trazabilidad que exija tu autoridad local.
 
 ## Rutina de recogida
 
-Retira la cama sucia de los nidos, recoge con frecuencia y anota cuántos huevos limpios e intactos aprovechas y cuántos descartas. Conserva los aptos según las recomendaciones locales, protegidos de golpes, sol y calor. Usa hueveras o material de recogida limpios. En la [tienda](/tienda/) hay accesorios de recogida y materiales para mantener secos los nidos.
-
-## Material que te hace falta para reducir la suciedad de los huevos
-
-El equipo ayuda a mantener nidales limpios y recoger a tiempo; sigue las recomendaciones higiénicas y las normas de tu localidad.
-
-- [Almohadillas de nidal Eaton, 13 x 13 pulgadas, 10 unidades](../tienda/p/almohadillas-de-nidal-eaton-13-x-13-pulgadas-10-unidades/) — para acondicionar la base del nidal y cambiarla cuando se ensucie.
-- [Bolsa grande de recogida para huevos de gallina y pato](../tienda/p/bolsa-grande-de-recogida-para-huevos-de-gallina-y-pato/) — para recoger los huevos con cuidado, manteniendo el material limpio.
-- [Hueveras de cartón Pecking Order para docena (50 uds.)](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — para organizar huevos aptos y limpios.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Retira la cama sucia de los nidos, recoge con frecuencia y anota cuántos huevos limpios e intactos aprovechas y cuántos descartas. Conserva los aptos según las recomendaciones locales, protegidos de golpes, sol y calor. Usa hueveras o material de recogida limpios y revísalos como parte de la rutina: una huevera manchada vuelve a ensuciar el huevo limpio que acabas de recoger.
