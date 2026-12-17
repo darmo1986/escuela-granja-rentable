@@ -12,7 +12,7 @@ Ojo con `FICHAS_MANUALES` en `construir.js`: esas fichas llevan texto manual que
 
 Esta carpeta no se publica. Pages compila con Jekyll (no hay `.nojekyll`) y `_config.yml` excluye `_fuentes`, `supabase`, los README y los LEEME. Las notas `todo` se quedan aquí. El HTML generado sí se publica, y las categorías sin fichas salen con `noindex` y fuera del sitemap.
 
-La portada es la entrada de la zona: buscador por síntoma y las ocho categorías. Dentro, el menú lateral repite esas categorías. En el móvil ese menú se pliega.
+La portada es la entrada de la zona: buscador por síntoma y las categorías con fichas completas. Al cambiar las categorías, revisa también los menús de las fichas manuales y del parte. En el móvil ese menú se pliega.
 
 ## Forma de una ficha
 
@@ -21,7 +21,7 @@ La portada es la entrada de la zona: buscador por síntoma y las ocho categoría
 - `titulo`, `resumen`, `metaTitulo`, `metaDescripcion` (menos de 170 letras).
 - `reconocer`, `contagio`, `prevenir`, `natural`, `veterinario`: listas de frases.
 - `etiquetas`: `sintomas`, `prevencion`, `natural`.
-- `imagenes`: solo `alt`. El crédito vacío usa el texto común. No pongas `src` ni una URL: no se enlazan fotos ajenas.
+- `imagenes`: campo opcional con notas internas de ilustración. El generador no las publica. No incluyas `src` ni una URL.
 - `relacionados`: otros `id`.
 - `declaracion`: `true` solo en gripe aviar y Newcastle. Esas fichas no pueden llevar `natural` ni la etiqueta `natural`.
 - `minutos`: opcional. Si no está, se calcula a unas 200 palabras por minuto.
