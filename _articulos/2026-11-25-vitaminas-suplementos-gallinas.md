@@ -76,8 +76,6 @@ Solo un veterinario puede distinguir una carencia real de una enfermedad o un pr
 
 Antes de comprar nada, comprueba: pienso completo y fresco, adecuado a su edad; agua limpia y fresca siempre; grit y calcio disponibles; gallinero ventilado y seco; y verde o pastoreo cuando sea posible. Si todo eso está en orden y las gallinas ponen bien, no necesitas suplementar: el suplemento, cuando toca, es el último paso, no el primero.
 
-Vídeo de Granja Rentable: [La Vitamina que Duplica la Postura de tus Gallinas (casi nadie la usa) 👊🥚](https://www.youtube.com/watch?v=feVYktLwYuo)
-
 ## Material que te hace falta para valorar suplementos cuando estén indicados
 
 Compara las etiquetas de estos complementos únicamente si existe una necesidad justificada.
