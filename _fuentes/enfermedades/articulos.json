@@ -1,10 +1,9 @@
 {
   "aviso": "Información orientativa para aprender. No es un diagnóstico ni un tratamiento. Si un ave está enferma, llama al veterinario.",
-  "creditoImagen": "La imagen se publicará con licencia propia o generada. No se enlaza ni se copia una foto de otro sitio.",
   "categorias": [
     { "id": "respiratorias", "menu": "Respiratorias", "nombre": "Respiratorias", "nota": "Coriza, micoplasma y bronquitis se parecen. Hace falta el veterinario para distinguirlas." },
     { "id": "viricas", "menu": "Víricas graves", "nombre": "Víricas graves de declaración obligatoria", "nota": "Gripe aviar y Newcastle se comunican a sanidad animal. No hay remedio casero. La gripe aviar es una zoonosis. Marek va en este grupo porque es vírica y grave; su ficha se publicará cuando esté revisada." },
-    { "id": "parasitarias", "menu": "Parásitos", "nombre": "Parásitos", "nota": "Coccidiosis, piojos, ácaros (incluido el ácaro rojo) y lombrices." },
+    { "id": "parasitarias", "menu": "Parásitos", "nombre": "Parásitos", "nota": "Consulta la ficha de coccidiosis o la de ácaro rojo, que incluye un apartado sobre piojos." },
     { "id": "digestivas", "menu": "Digestivas", "nombre": "Digestivas", "nota": "Diarrea, buche o ave que no come. Muchas causas distintas." },
     { "id": "carencias", "menu": "Carencias", "nombre": "Carencias nutricionales", "nota": "La ración importa. Aquí no hay dosis de vitaminas ni de minerales." },
     { "id": "puesta", "menu": "Problemas de puesta", "nombre": "Problemas de puesta", "nota": "Huevo retenido y prolapso pueden ser urgentes." },
@@ -22,7 +21,7 @@
     { "id": "paralisis", "texto": "Ala caída o una pata estirada", "articulos": ["marek"] },
     { "id": "sangre-heces", "texto": "Heces con sangre o pollitos muy apagados", "articulos": ["coccidiosis"] },
     { "id": "noche", "texto": "Inquietas de noche, palidez o puntos en los huevos", "articulos": ["acaro-rojo"] },
-    { "id": "plumas", "texto": "Insectos en las plumas, de día", "articulos": ["piojos"] },
+    { "id": "plumas", "texto": "Insectos en las plumas, de día", "articulos": ["acaro-rojo", "piojos"] },
     { "id": "delgadez", "texto": "Comen y aun así adelgazan", "articulos": ["lombrices"] },
     { "id": "diarrea", "texto": "Diarrea, buche raro o no comen", "articulos": ["digestivas"] },
     { "id": "cascara", "texto": "Huevos frágiles, pico blando o patas torcidas", "articulos": ["carencias"] },
@@ -271,9 +270,9 @@
       "id": "acaro-rojo",
       "estado": "completo",
       "categoria": "parasitarias",
-      "titulo": "Ácaro rojo",
+      "titulo": "Ácaro rojo y piojos",
       "resumen": "Se esconde de día en las grietas y sube a la gallina de noche. No vive en la pluma como el piojo. Limpiar el gallinero ayuda; no es una cura mágica.",
-      "metaTitulo": "Ácaro rojo de las gallinas | Granja Rentable",
+      "metaTitulo": "Ácaro rojo y piojos de las gallinas | Granja Rentable",
       "metaDescripcion": "Cómo reconocer el ácaro rojo, de noche y en las grietas, y cómo prevenirlo. Sin dosis ni insecticidas caseros. Texto orientativo.",
       "fecha": "2026-10-18",
       "actualizado": "2026-10-18",
@@ -285,7 +284,7 @@
         "La cresta puede ponerse pálida si pican mucho y el ave pierde sangre.",
         "Baja la puesta. En los huevos a veces quedan puntitos rojos.",
         "Busca en los extremos de la percha, en las grietas y bajo el nidal: un polvo gris o unos puntos que se mueven. Una hoja de papel blanco por la noche ayuda a verlos.",
-        "El piojo y otros ácaros sí se ven de día sobre la piel. Si los encuentras de día en la pluma, mira la ficha de piojos: no es el mismo bicho."
+        "El piojo y otros ácaros sí se ven de día sobre la piel. Si los encuentras de día en la pluma, consulta el apartado sobre piojos: no es el mismo bicho."
       ],
       "contagio": [
         "Entra con gallinas nuevas, con madera usada, con cajas de huevos o con aves silvestres que se cuelan.",
@@ -312,7 +311,7 @@
       ],
       "imagenes": [
         { "alt": "Grieta entre dos tablas de un gallinero, de día, un escondite típico del ácaro rojo." },
-        { "alt": "Gallina en la percha de noche, momento en que el ácaro rojo suele subir al ave. La foto se publicará más adelante." }
+        { "alt": "Gallina en la percha de noche, momento en que el ácaro rojo suele subir al ave." }
       ],
       "relacionados": ["piojos", "sarna-patas", "coriza"]
     },

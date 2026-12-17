@@ -21,7 +21,7 @@ La portada es la entrada de la zona: buscador por síntoma y las ocho categoría
 - `titulo`, `resumen`, `metaTitulo`, `metaDescripcion` (menos de 170 letras).
 - `reconocer`, `contagio`, `prevenir`, `natural`, `veterinario`: listas de frases.
 - `etiquetas`: `sintomas`, `prevencion`, `natural`.
-- `imagenes`: solo `alt`. El crédito vacío usa el texto común. No pongas `src` ni una URL: no se enlazan fotos ajenas.
+- `imagenes`: campo opcional con notas internas de ilustración. El generador no las publica. No incluyas `src` ni una URL.
 - `relacionados`: otros `id`.
 - `declaracion`: `true` solo en gripe aviar y Newcastle. Esas fichas no pueden llevar `natural` ni la etiqueta `natural`.
 - `minutos`: opcional. Si no está, se calcula a unas 200 palabras por minuto.
