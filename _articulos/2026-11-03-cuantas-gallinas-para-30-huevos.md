@@ -5,6 +5,7 @@ descripcion: "Estima cuántas gallinas necesitas para promediar 30 huevos diario
 categoria: ponedoras
 fecha: 2026-10-03
 actualizado: 2026-12-17
+autor: "Equipo editorial de Granja Rentable"
 borrador: false
 leccion: l01
 producto: comedero-tolva
