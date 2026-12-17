@@ -1,6 +1,7 @@
 /* Genera enfermedades.html y enfermedades/<id>.html desde articulos.json.
    node _fuentes/enfermedades/construir.js
-   No publica nada: solo escribe HTML estático.
+   No publica nada: solo escribe HTML estático. No toca sitemap.xml ni
+   las fichas de FICHAS_MANUALES (ver abajo).
    La fuente vive en _fuentes para que GitHub Pages no sirva las notas internas. */
 var fs = require("fs");
 var path = require("path");
@@ -22,11 +23,22 @@ function slice(html, start, end) {
 
 var CABECERA = slice(calc, '<a class="skip"', "</header>") + '\n<p id="ref-note" class="ref-note" hidden></p>\n';
 CABECERA = CABECERA.replace(/<a href="tienda\.html#salud">[\s\S]*?<\/a>\s*/g, "");
+/* La cabecera sale de calculadora.html, pero la página actual es esta zona. */
+CABECERA = CABECERA.replace(/ aria-current="page"/g, "");
+CABECERA = CABECERA.replace('data-nav="guias"', 'data-nav="guias" aria-current="page"');
+CABECERA = CABECERA.replace('data-nav="enfermedades"', 'data-nav="enfermedades" aria-current="page"');
+
+/* Versiones ?v= tal como las sirve hoy calculadora.html; si allí cambian,
+   esta zona las sigue en la siguiente regeneración en vez de regresar. */
+function activo(ruta) {
+  var m = calc.match(new RegExp(ruta.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + '(?:\\?v=[^"]*)?'));
+  return m ? m[0] : ruta;
+}
 var PIE = slice(calc, "<footer", "</footer>") + "\n" + slice(calc, '<a class="wa-float"', "</a>");
 
 function relativize(html, root) {
   if (!root) return html;
-  return html.replace(/(\s(?:href|src)=")(?!https?:|mailto:|#|\/\/)([^"]*)/g, function (_, pre, url) {
+  return html.replace(/(\s(?:href|src)=")(?!https?:|mailto:|#|\/)([^"]*)/g, function (_, pre, url) {
     return pre + root + url;
   });
 }
@@ -156,11 +168,11 @@ function validar() {
 function head(opts) {
   var root = opts.root;
   var canon = SITIO + opts.path;
-  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>' + esc(opts.title) + '</title>\n<meta name="description" content="' + esc(opts.description) + '">\n<link rel="canonical" href="' + esc(canon) + '">\n<meta name="robots" content="' + (opts.robots || "index,follow") + '">\n<meta property="og:url" content="' + esc(canon) + '">\n<meta property="og:type" content="' + (opts.article ? "article" : "website") + '">\n<meta property="og:title" content="' + esc(opts.title) + '">\n<meta property="og:description" content="' + esc(opts.description) + '">\n<meta property="og:image" content="' + SITIO + '/img/og-default.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:locale" content="es_419">\n<meta property="og:image:alt" content="Gallinas en un gallinero de Granja Rentable">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="' + esc(opts.title) + '">\n<meta name="twitter:description" content="' + esc(opts.description) + '">\n<meta name="twitter:image" content="' + SITIO + '/img/og-default.jpg">\n<meta name="theme-color" content="#1F5E2E">\n<link rel="icon" href="' + root + 'img/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="' + root + 'img/favicon.png" sizes="64x64" type="image/png">\n<link rel="stylesheet" href="' + root + 'css/estilo.css">\n<script src="' + root + 'js/boot.js"></script>\n' + (opts.schema ? '<script type="application/ld+json">\n' + opts.schema + "\n</script>\n" : "") + "</head>\n";
+  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>' + esc(opts.title) + '</title>\n<meta name="description" content="' + esc(opts.description) + '">\n<link rel="canonical" href="' + esc(canon) + '">\n<meta name="robots" content="' + (opts.robots || "index,follow") + '">\n<meta property="og:url" content="' + esc(canon) + '">\n<meta property="og:type" content="' + (opts.article ? "article" : "website") + '">\n<meta property="og:title" content="' + esc(opts.title) + '">\n<meta property="og:description" content="' + esc(opts.description) + '">\n<meta property="og:image" content="' + SITIO + '/img/og-default.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:locale" content="es_419">\n<meta property="og:image:alt" content="Gallinas en un gallinero de Granja Rentable">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:title" content="' + esc(opts.title) + '">\n<meta name="twitter:description" content="' + esc(opts.description) + '">\n<meta name="twitter:image" content="' + SITIO + '/img/og-default.jpg">\n<meta name="theme-color" content="#1F5E2E">\n<link rel="icon" href="' + root + 'favicon.ico">\n<link rel="icon" href="' + root + 'img/favicon.svg" type="image/svg+xml">\n<link rel="icon" href="' + root + 'img/favicon.png" sizes="64x64" type="image/png">\n<link rel="stylesheet" href="' + root + activo("css/estilo.css") + '">\n<script src="' + root + activo("js/boot.js") + '"></script>\n' + (opts.schema ? '<script type="application/ld+json">\n' + opts.schema + "\n</script>\n" : "") + "</head>\n";
 }
 
 function scripts(root, extra) {
-  return '<script src="' + root + 'js/config.js"></script>\n<script src="' + root + 'js/app.js"></script>\n<script src="' + root + 'js/catalogo.js"></script>\n<script src="' + root + 'js/site.js"></script>\n' + (extra || "");
+  return '<script src="' + root + activo("js/config.js") + '"></script>\n<script src="' + root + activo("js/app.js") + '"></script>\n<script src="' + root + activo("js/catalogo.js") + '"></script>\n<script src="' + root + activo("js/site.js") + '"></script>\n' + (extra || "");
 }
 
 function anuncio(tipo) {
@@ -169,7 +181,7 @@ function anuncio(tipo) {
 
 function pagina(opts) {
   var root = opts.root;
-  return head(opts) + '<body data-root="' + root + '">\n' + relativize(CABECERA, root) + '<main id="contenido">\n' + opts.main + anuncio("rect") + "</main>\n" + relativize(PIE, root) + "\n" + scripts(root, opts.extra) + "</body>\n</html>\n";
+  return head(opts) + '<body data-root="' + root + '">\n' + relativize(CABECERA, root) + '<main id="contenido">\n' + opts.main + (opts.sinAnuncio ? "" : anuncio("rect")) + "</main>\n" + relativize(PIE, root) + "\n" + scripts(root, opts.extra) + "</body>\n</html>\n";
 }
 
 function schemaArticulo(art) {
@@ -219,6 +231,7 @@ function textoCuenta(id) {
 function migas(items) {
   return '<nav class="enf-migas" aria-label="Ruta"><ol>\n' + items.map(function (item, i) {
     var ultimo = i === items.length - 1;
+    if (item.off) return '<li><span class="enf-sub-off">' + esc(item.texto) + "</span></li>";
     if (ultimo || !item.href) return '<li aria-current="page">' + esc(item.texto) + "</li>";
     return '<li><a href="' + esc(item.href) + '">' + esc(item.texto) + "</a></li>";
   }).join("\n") + "\n</ol></nav>\n";
@@ -272,7 +285,9 @@ function ficha(art) {
     var mainCorto = migas([
       { href: root + "index.html", texto: "Inicio" },
       { href: root + "enfermedades.html", texto: "Enfermedades" },
-      { href: "categoria/" + cat.id + ".html", texto: menuDe(cat) },
+      deCategoria(cat.id).some(function (a) { return a.estado === "completo"; })
+        ? { href: "categoria/" + cat.id + ".html", texto: menuDe(cat) }
+        : { off: true, texto: menuDe(cat) },
       { texto: art.titulo }
     ]) + zona(cat.id, "categoria/", corto);
     return pagina({
@@ -281,6 +296,7 @@ function ficha(art) {
       title: art.titulo + " | Enfermedades | Granja Rentable",
       description: "Ficha en preparación. Todavía no está publicada.",
       robots: "noindex,follow",
+      sinAnuncio: true,
       main: mainCorto,
       extra: '<script src="' + root + 'js/enfermedades.js"></script>\n'
     });
@@ -312,7 +328,9 @@ function ficha(art) {
   var main = migas([
     { href: root + "index.html", texto: "Inicio" },
     { href: root + "enfermedades.html", texto: "Enfermedades" },
-    { href: "categoria/" + cat.id + ".html", texto: menuDe(cat) },
+    deCategoria(cat.id).some(function (a) { return a.estado === "completo"; })
+        ? { href: "categoria/" + cat.id + ".html", texto: menuDe(cat) }
+        : { off: true, texto: menuDe(cat) },
     { texto: art.titulo }
   ]) + zona(cat.id, "categoria/", cuerpo);
   return pagina({
@@ -327,7 +345,7 @@ function ficha(art) {
   });
 }
 
-function tarjeta(art, href) {
+function tarjeta(art, href, nivel) {
   var cat = catDe(art.categoria);
   var sints = sintomasDe(art.id);
   var busca = [
@@ -340,7 +358,7 @@ function tarjeta(art, href) {
   var obliga = art.declaracion ? " · Declaración obligatoria" : "";
   return '<article class="enf-card panel" data-enf="' + esc(art.id) + '" data-categoria="' + esc(art.categoria) + '" data-etiquetas="' + esc((art.etiquetas || []).join(" ")) + '" data-sintomas="' + esc(sints.map(function (s) { return s.id; }).join(" ")) + '" data-busca="' + esc(busca) + '">\n' +
     '<p class="enf-meta">' + esc(menuDe(cat)) + " · " + minutosDe(art) + " min" + estado + obliga + "</p>\n" +
-    "<h3>" + (art.estado === "completo" ? "<a href=\"" + esc(href) + "\">" + esc(art.titulo) + "</a>" : esc(art.titulo)) + "</h3>\n" +
+    "<" + (nivel || "h3") + ">" + (art.estado === "completo" ? "<a href=\"" + esc(href) + "\">" + esc(art.titulo) + "</a>" : esc(art.titulo)) + "</" + (nivel || "h3") + ">\n" +
     "<p>" + (art.estado === "completo" ? esc(art.resumen) : "Se publicará cuando esté revisada.") + "</p>\n" +
     (tags ? '<ul class="badges">' + tags + "</ul>\n" : "") +
     "</article>\n";
@@ -374,6 +392,7 @@ function indice() {
   var cuerpo = "";
   cuerpo += '<section class="panel enf-buscador" aria-labelledby="enf-que">\n<h2 id="enf-que">¿Qué le pasa a mi gallina?</h2>\n<p>Elige un signo o escribe una palabra. Salen las fichas que más se acercan. No es un diagnóstico.</p>\n<div class="enf-filtros" id="enf-sintomas">\n' + sintomas + '\n</div>\n<p id="enf-oficial" class="enf-oficial" hidden>Si ves muertes repentinas o muchas aves enfermas a la vez, avisa hoy a sanidad animal. No es un caso para remedios de casa. Las fichas de gripe aviar y Newcastle lo explican.</p>\n<label class="enf-label" for="enf-buscar">Buscar</label>\n<input id="enf-buscar" class="enf-buscar" type="search" placeholder="Cara hinchada, ácaro, pollito…" autocomplete="off">\n<div class="enf-filtros" id="enf-etiquetas">\n' + etiquetas + '\n</div>\n<p><button type="button" class="btn sec" id="enf-limpiar">Limpiar búsqueda</button> <span id="enf-cuenta" class="fine"></span></p>\n</section>\n';
   cuerpo += '<div id="enf-resultados" class="enf-grid" hidden>\n' + resultados + "</div>\n";
+  cuerpo += "<section class=\"panel\" aria-labelledby=\"enf-parte\">\n<h2 id=\"enf-parte\">Antes de llamar: anota los hechos</h2>\n<p>Una ficha no clínica por lote y periodo para ordenar censo, horas, observaciones y lecturas sin atribuir causas ni fijar umbrales.</p>\n<p><a href=\"enfermedades/parte-observacion-lote.html\">Abrir el parte de observación del lote</a></p>\n</section>\n";
   cuerpo += "<h2>Las ocho categorías</h2>\n<p class=\"fine\">Tres fichas están publicadas: coriza infecciosa, coccidiosis y ácaro rojo. Las categorías sin ficha no enlazan a una página vacía.</p>\n";
   cuerpo += '<div class="enf-cats">\n' + cats + "\n</div>\n";
   var main = migas([
@@ -403,7 +422,7 @@ function paginaCategoria(cat) {
   if (cat.id === "viricas") cuerpo += avisoGripe() + avisoNewcastle();
   if (!listas.length) cuerpo += "<p>Todavía no hay fichas publicadas en esta categoría.</p>\n";
   else cuerpo += '<div class="enf-grid">\n' + listas.map(function (art) {
-    return tarjeta(art, "../" + art.id + ".html");
+    return tarjeta(art, "../" + art.id + ".html", "h2");
   }).join("") + "</div>\n";
   var main = migas([
     { href: "../../index.html", texto: "Inicio" },
@@ -414,7 +433,7 @@ function paginaCategoria(cat) {
     root: "../../",
     path: "/enfermedades/categoria/" + cat.id + ".html",
     title: menuDe(cat) + " | Enfermedades | Granja Rentable",
-    description: menuDe(cat) + ": " + (listas.length ? listas.length + (listas.length === 1 ? " ficha redactada" : " fichas redactadas") : "fichas próximamente") + ". Información orientativa, sin dosis.",
+    description: menuDe(cat) + ": " + (listas.length ? listas.length + (listas.length === 1 ? " ficha redactada" : " fichas redactadas") : "sin fichas publicadas") + ". Información orientativa, sin dosis.",
     schema: JSON.stringify({
       "@context": "https://schema.org",
       "@type": "CollectionPage",
@@ -425,35 +444,71 @@ function paginaCategoria(cat) {
       isPartOf: { "@type": "WebSite", name: "Granja Rentable", url: SITIO + "/" }
     }, null, 2),
     robots: "noindex,follow",
+    sinAnuncio: true,
     main: main,
     extra: '<script src="../../js/enfermedades.js"></script>\n'
   });
 }
 
-function sitemap() {
-  var file = path.join(ROOT, "sitemap.xml");
-  var xml = fs.readFileSync(file, "utf8");
-  xml = xml.replace(/\s*<url>\s*<loc>https:\/\/granjarentable\.com\/enfermedades(?:\/[^<]*)?\.html<\/loc>[\s\S]*?<\/url>/g, "");
-  xml = xml.replace(/\s*<url>\s*<loc>https:\/\/granjarentable\.com\/(?:preguntas|cuenta)\.html<\/loc>[\s\S]*?<\/url>/g, "");
-  var urls = ['<url><loc>https://granjarentable.com/enfermedades.html</loc></url>']
-    .concat(publicados().map(function (a) {
-      return "<url><loc>https://granjarentable.com/enfermedades/" + a.id + ".html</loc></url>";
-    })).join("\n");
-  xml = xml.replace("</urlset>", urls + "\n</urlset>");
-  fs.writeFileSync(file, xml);
+/* Sin sitemap a propósito: la versión anterior borraba las URLs de esta
+   zona (y preguntas/cuenta) y las reañadía al final sin lastmod. El
+   sitemap y la indexación se deciden aparte, no al regenerar HTML. */
+
+/* Fichas cuyo HTML actual lleva trabajo manual que NO está en
+   articulos.json (comprobado el 2026-12-17 contra main): las 3 completas
+   llevan una línea post-meta de autoría/revisión y acaro-rojo además el
+   título "Ácaro rojo y piojos", una sección de piojos y su enlace; las 6
+   en borrador de la lista llevan texto redactado a mano y su propia meta
+   description, no el "todavía no está publicada" del generador.
+   Regenerarlas borraría ese trabajo, así que se dejan tal cual y se avisa
+   por consola. Para volver a generar una, primero hay que pasar su texto
+   revisado a articulos.json y quitarla de esta lista. Ojo: mientras esté
+   aquí, tampoco recoge cambios de menú o de versiones de la cabecera. */
+var FICHAS_MANUALES = [
+  "coriza", "coccidiosis", "acaro-rojo",
+  "bronquitis", "micoplasma", "gripe-aviar", "newcastle", "marek", "lombrices"
+];
+
+/* Borradores que hoy son una redirección, no una ficha vacía. */
+var REDIRECCIONES = {
+  "piojos": { a: "/enfermedades/acaro-rojo.html", texto: "Ácaro rojo y piojos" },
+  "digestivas": null, "carencias": null, "huevo-retenido": null,
+  "prolapso": null, "pododermatitis": null, "sarna-patas": null, "pollitos": null
+};
+
+function redireccion(titulo, destino, texto) {
+  var url = SITIO + destino;
+  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<link rel="icon" href="../favicon.ico">\n<title>' + esc(titulo) + '</title>\n<link rel="canonical" href="' + esc(url) + '">\n<meta name="robots" content="noindex,follow">\n<meta http-equiv="refresh" content="0; url=' + esc(url) + '">\n<script>location.replace("' + esc(url) + '");</script>\n</head>\n<body>\n<p><a href="' + esc(url) + '">' + esc(texto) + '</a></p>\n</body>\n</html>\n';
 }
 
 validar();
+/* Si falta una ficha manual, parar antes de escribir nada: este generador
+   no sabe recrearla y seguir dejaría el sitio sin ella en silencio. */
+FICHAS_MANUALES.forEach(function (id) {
+  if (!fs.existsSync(path.join(DIR, id + ".html"))) {
+    throw new Error("falta la ficha manual enfermedades/" + id + ".html; recupérala antes de regenerar");
+  }
+});
 fs.mkdirSync(path.join(DIR, "categoria"), { recursive: true });
 fs.writeFileSync(path.join(ROOT, "enfermedades.html"), indice());
 data.categorias.forEach(function (cat) {
   fs.writeFileSync(path.join(DIR, "categoria", cat.id + ".html"), paginaCategoria(cat));
 });
 data.articulos.forEach(function (art) {
+  if (FICHAS_MANUALES.indexOf(art.id) !== -1) {
+    console.log("MANUAL, no se toca " + art.id);
+    return;
+  }
+  if (art.estado !== "completo" && art.id in REDIRECCIONES) {
+    var r = REDIRECCIONES[art.id] || { a: "/enfermedades.html", texto: "Enfermedades de gallinas y pollos" };
+    fs.writeFileSync(path.join(DIR, art.id + ".html"),
+      redireccion(art.titulo + " | Enfermedades | Granja Rentable", r.a, r.texto));
+    return;
+  }
   fs.writeFileSync(path.join(DIR, art.id + ".html"), ficha(art));
 });
-fs.writeFileSync(path.join(DIR, "index.html"), '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<title>Enfermedades de gallinas y pollos | Granja Rentable</title>\n<link rel="canonical" href="https://granjarentable.com/enfermedades.html">\n<meta name="robots" content="noindex">\n<meta http-equiv="refresh" content="0; url=../enfermedades.html">\n<script>location.replace("../enfermedades.html"+location.search+location.hash);</script>\n</head>\n<body>\n<p><a href="../enfermedades.html">Enfermedades de gallinas y pollos</a></p>\n</body>\n</html>\n');
-sitemap();
+fs.writeFileSync(path.join(DIR, "index.html"),
+  redireccion("Enfermedades de gallinas y pollos | Granja Rentable", "/enfermedades.html", "Enfermedades de gallinas y pollos"));
 console.log("fichas", data.articulos.length);
 data.articulos.forEach(function (a) {
   console.log((a.estado === "completo" ? "OK " : "TODO ") + a.id + " " + minutosDe(a) + " min");
