@@ -1,7 +1,7 @@
 ---
 titulo: "Sobras de cocina para gallinas: qué dar y qué no"
 titulo_seo: "Sobras de cocina para gallinas: qué dar y qué no"
-descripcion: "Qué sobras de cocina pueden comer las gallinas, cuáles evitar, en qué cantidad y qué dice la normativa europea sobre dar residuos de cocina a animales de granja."
+descripcion: "Qué revisar antes de ofrecer sobras a las gallinas y qué restricciones se aplican a los residuos de cocina en la Unión Europea."
 categoria: alimentacion
 fecha: 2026-12-01
 borrador: false
