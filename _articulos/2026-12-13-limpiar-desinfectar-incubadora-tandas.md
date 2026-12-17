@@ -1,45 +1,43 @@
 ---
 titulo: "Limpiar la incubadora entre tandas: guía práctica"
 titulo_seo: "Limpiar la incubadora entre tandas: guía práctica"
-descripcion: "Cómo limpiar y desinfectar la incubadora entre tandas: pasos, secado y errores que bajan la eclosión."
+descripcion: "Cómo limpiar la incubadora entre tandas, qué partes deben mantenerse secas y qué comprobar antes de cargar los huevos."
 categoria: incubacion
 fecha: 2026-12-13
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/como-elegir-incubadora.webp"
 imagen_og: "img/blog/como-elegir-incubadora-og.webp"
-imagen_alt: "Incubadora de huevos abierta y limpia lista para empezar una nueva tanda de incubación"
+imagen_alt: "Incubadora blanca cerrada con dos ventanas en la tapa y un piloto encendido"
+imagen_credito: "Foto: Alex Ford, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Small_Chicken_Egg_Incubator.jpg) Imagen adaptada de tamaño y encuadre."
+guia: incubadora
 relacionados:
   - volteo-huevos-incubadora
   - temperatura-humedad-incubar
   - ultimos-dias-incubacion-eclosion
 ---
 
-Entre una tanda y otra, la incubadora queda con restos de plumón, cáscaras, polvo y humedad en los rincones. Si los huevos nuevos entran sobre esa suciedad, los ventiladores la reparten por toda la cámara durante 21 días. Limpiar y ventilar bien entre tandas es una de las formas más sencillas de mantener estables los nacimientos, y solo pide un rato de trabajo ordenado.
+El plumón se cuela entre las ranuras de la incubadora y los restos de cáscara se quedan bajo la bandeja. Al terminar la tanda, localiza en el manual qué piezas puedes lavar y cuáles deben permanecer secas. La tapa y la base pueden llevar conexiones o mecanismos en su interior.
 
 ## Qué hacer nada más terminar la tanda
 
-Saca primero los cascarones, los huevos que no eclosionaron y la bandeja de nacimiento. Desenchufa la incubadora y retira las partes desmontables: bandejas, rejillas y depósitos de agua. Sacude el plumón en seco con un paño suave o un cepillo pequeño antes de mojar nada, porque el plumón mojado se pega y cuesta el doble quitarlo.
+Una vez terminada la eclosión y trasladados los pollitos, **desenchufa la incubadora y su base**. Retira los cascarones, los huevos que no eclosionaron y el resto de residuos. Separa únicamente las piezas que el manual identifica como desmontables para la limpieza.
 
-Los huevos que no eclosionaron se desechan; no los abras dentro de casa ni los guardes. Ventila la habitación mientras trabajas.
+## Qué puedes lavar y qué debes mantener seco
 
-## Limpieza paso a paso
+- **Bandejas y separadores lavables.** Retira la suciedad de los bordes y las esquinas. Usa un producto compatible con el material. Sigue las instrucciones del fabricante y de la etiqueta, incluidos el tiempo de contacto y el aclarado cuando proceda.
+- **Base y carcasa.** Comprueba si admiten un paño húmedo. Una carcasa hueca puede retener agua aunque parezca seca por fuera.
+- **Ventilador, resistencia y conexiones.** Mantén secas las piezas eléctricas. Si el manual indica que puedes retirar el plumón con un cepillo suave, respeta las protecciones del equipo. Si necesitas acceder a una zona que el manual reserva al servicio técnico, deja esa tarea en sus manos.
 
-1. **Agua y jabón neutro primero.** Lava bandejas, rejillas y depósitos con agua tibia y unas gotas de jabón neutro. Aclara bien para no dejar restos de espuma.
-2. **Interior con paño húmedo, sin encharcar.** Pasa un paño húmedo con jabón por paredes, suelo y esquinas. No viertas agua directamente dentro ni mojes el motor, la resistencia o el ventilador: esas zonas se limpian en seco o con un paño apenas húmedo.
-3. **Desinfección con producto apto para incubadoras.** Aplica el desinfectante siguiendo el tiempo de contacto que indique su etiqueta y después aclara o retira el exceso según indique el fabricante. Evita la lejía concentrada sin aclarado y los perfumes fuertes: los residuos químicos también afectan al embrión.
-4. **Secado completo antes de montar.** Deja todas las piezas al aire hasta que estén totalmente secas y deja la incubadora abierta unas horas en un sitio limpio. Guardar humedad dentro es invitar al moho.
-
-Si tu equipo tiene ventilador y conductos, revisa que no quede plumón atascado en las rejillas de ventilación: un flujo de aire tapado se nota después en lecturas de [temperatura y humedad inestables](temperatura-humedad-incubar.html).
-
-## Errores que bajan la eclosión
-
-- **Meter los huevos con la máquina aún húmeda.** La prisa entre tandas pasa factura: espera al secado total.
-- **Olvidar el depósito de agua.** La cal y el biofilm se acumulan ahí; si el agua huele mal o se ve turbia, el depósito pedía limpieza hace días.
-- **Mezclar tandas sin limpiar a medias.** Si incubas en continuo, limpia al menos bandejas y depósitos entre cargas y programa una limpieza completa en cuanto la máquina quede vacía.
-- **No comprobar nada antes de cargar.** Tras montar, pon la incubadora en marcha vacía unas horas y confirma que mantiene la temperatura antes de meter los [huevos fértiles guardados](huevos-fertiles-guardar-antes-incubar.html) para la tanda.
+En el manual de Brinsea citado al final, por ejemplo, las bandejas se lavan, la base no se sumerge y el ventilador se limpia en seco. Comprueba las instrucciones de tu modelo antes de aplicar ese ejemplo.
 
 ## Antes de la siguiente carga
 
-Con la máquina limpia, seca y estabilizada, revisa el volteo: gira las bandejas a mano o activa el motor y confirma que todas las posiciones se mueven. Si algo roza o se atasca, es mejor descubrirlo ahora que con los huevos dentro. Quienes estén pensando en renovar su equipo pueden repasar la guía de [cómo elegir incubadora](como-elegir-incubadora.html) antes de comprar.
+Deja secar las piezas por completo. Monta de nuevo las bandejas y comprueba que las protecciones están colocadas. Si vas a guardar la incubadora, revisa también que esté seca por dentro.
 
-Una incubadora limpia no hace milagros con huevos de mala calidad, pero sí evita que la suciedad de la tanda anterior arruine una tanda buena. Ese rato de limpieza es de lo más rentable del ciclo.
+Antes de cargar otra tanda, prueba la máquina vacía como indica su manual. Comprueba el funcionamiento del volteo, la ventilación y la estabilidad de la [temperatura y la humedad](temperatura-humedad-incubar.html). Si la bandeja se atasca o la temperatura oscila, resuelve el problema antes de colocar los [huevos fértiles](huevos-fertiles-guardar-antes-incubar.html).
+
+## Fuentes
+
+- Brinsea, [manual de Octagon 20 y 40 Advance, apartado 13, página 12](https://www.brinsea.com/Manuals/Oct2040AdvanceUS.pdf#page=12). Piezas lavables, seguridad eléctrica y secado.
+- Mississippi State University Extension, [Hatching Quality Chicks](https://extension.msstate.edu/publications/hatching-quality-chicks). Preparación previa, comprobación de bandejas y retirada de residuos al terminar la tanda.
