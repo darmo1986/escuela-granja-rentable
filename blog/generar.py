@@ -2732,6 +2732,9 @@ def planificar(raiz, incluir_borradores=False):
         archivos[rel] = html
 
 
+    return errores, archivos, borrar
+
+
 def escribir(raiz, archivos, borrar):
     raiz = Path(raiz)
     for rel, texto in archivos.items():
