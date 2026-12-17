@@ -21,7 +21,7 @@
     const consumo = Math.abs(saldo) <= margen ? 0 : saldo;
     const precio = numero(d.precio, 'precio', false, true);
     const coste = descarte * precio;
-    return {especie:d.especie, moneda:d.moneda, dias, disponible, resto, descarte, avesDia,
+    return {especie:d.especie, moneda:d.moneda, aves, inicio, cargas, precio, dias, disponible, resto, descarte, avesDia,
       consumo, gramos: consumo * 1000 / avesDia, porcentaje: 100 * (descarte / disponible),
       coste, mes: coste / dias * 30, anual: coste / dias * 365};
   }
@@ -29,6 +29,8 @@
   conectar(medir, (r, texto, lista) => {
     const costo = n => fmt(n, 4, 2) + ' ' + r.moneda;
     texto('p', r.especie + ' · ' + fmt(r.dias) + (r.dias === 1 ? ' día' : ' días'));
+    texto('p', fmt(r.aves)+' aves al inicio · Saldo inicial de '+fmt(r.inicio)+' kg · Recargas de '+
+      fmt(r.cargas)+' kg · Precio de '+costo(r.precio)+' por kg', 'solo-papel');
     texto('p', fmt(r.descarte) + ' kg de desperdicio', 'big');
     texto('p', fmt(r.porcentaje, 2) + ' % del alimento disponible');
     lista([['Costo perdido en el periodo', costo(r.coste)],

@@ -80,15 +80,31 @@ footer{padding-top:2rem;padding-bottom:2.5rem;color:var(--muted);font-size:.94re
 footer a{display:inline-block;margin:.5rem 1rem 0 0;padding:.6rem 0}
 @media(max-width:50rem){.layout{grid-template-columns:minmax(0,1fr)}.intro{padding-top:1.15rem}main,header div,footer{padding-left:.85rem;padding-right:.85rem}}
 @media(max-width:29rem){.grid{grid-template-columns:minmax(0,1fr)}header img{width:30px;height:30px;margin-right:.38rem}header a:first-child{font-size:1rem}header a{font-size:.92rem}.shortcuts a{padding:.55rem .46rem}.buttons button{width:100%;flex:auto}}
+.solo-papel{display:none}
+@page{size:A4 portrait;margin:9mm}
 @media print{
- body,main,footer{background:white;color:black;font-size:10pt;padding:0}
- header,.shortcuts,button,.buttons,.downloads,.guide,footer,.skip,.error,.hint,small,.intro .eyebrow{display:none!important}
- .layout{display:block}form,.result,.box{border:0;padding:0}
+ body,main,header{background:white;color:black;font-size:10pt;padding:0;line-height:1.35}
+ body{padding:5mm}
+ body:not(.con-resultado) #metodo{display:none}
+ #metodo h2{font-size:13pt;margin-top:8pt}
+ header div{padding:0 0 5pt;border-bottom:1.5pt solid var(--dark)}
+ header a:first-child{color:var(--dark);font-size:14pt}
+ header img{width:44pt;height:44pt}
+ header a:not(:first-child),.shortcuts,button,.buttons,.downloads,.guide,footer,.skip,.error,.hint,small,.intro .eyebrow,#espera,.con-resultado form{display:none!important}
+ .intro{padding:8pt 0}
+ .intro p{max-width:none}
+ h1{font-size:18pt;margin:0 0 4pt}
+ .solo-papel{display:block;color:var(--dark);font-size:9.5pt}
+ .layout{display:block}form,.result,.box{border:0;padding:0;outline:0}
  .grid{grid-template-columns:1fr 1fr;gap:4pt;margin:0}
  fieldset{padding:3pt 0;break-inside:avoid}
- legend,.result h2,.result h3,h1{font-size:13pt}
+ legend,.result h2,.result h3{font-size:13pt}
  input,select{min-height:0;font-size:10pt;padding:2pt}
- .result,.result h2,.result h3,.result .big,.result .eyebrow,dt{background:white;color:black}
- dl div{border-top:1px solid #aaa;padding:1pt}
- .result{break-inside:avoid}
+ .result,.result h2,.result h3,.result .big,dt{background:white;color:black}
+ .result h2,.result h3{margin-top:7pt;color:var(--dark)}
+ .result .big{font-size:17pt}
+ .result p{margin:4pt 0}
+ .result .notice{font-size:10pt;border-color:var(--green)}
+ dl{margin:5pt 0}
+ dl div{border-top:1px solid #aaa;padding:2pt 0;break-inside:avoid}
 }

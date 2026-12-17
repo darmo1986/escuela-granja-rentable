@@ -35,6 +35,7 @@ const Mediciones = (() => {
     const salida = document.getElementById('datos');
     const ocultar = () => {
       panel.hidden = true;
+      document.body.classList.remove('con-resultado');
       espera.hidden = false;
       aviso.hidden = true;
       aviso.textContent = '';
@@ -79,6 +80,7 @@ const Mediciones = (() => {
       dibujar(resultado, agregar, filas => salida.appendChild(lista(filas)));
       espera.hidden = true;
       panel.hidden = false;
+      document.body.classList.add('con-resultado');
       panel.focus();
       panel.scrollIntoView({block: 'start'});
     });

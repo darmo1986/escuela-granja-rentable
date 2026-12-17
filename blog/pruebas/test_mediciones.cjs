@@ -46,18 +46,27 @@ test('Entradas, salidas y sección equivalente se calculan por separado',()=>{
   near(r.entrada.necesaria[0],510/3600);near(r.salida.necesaria[1],680/3600);
   near(air({...nave,salidaV:2}).salida.necesaria[1],680/7200);
 });
-test('Codornices adultas: dos referencias, mínimo y capacidad máxima',()=>{
-  const d={...nave,especie:'Codornices',peso:200,escenario:'frio'};
-  assert.equal(air(d).kg,20);assert.deepEqual(air(d).objetivo,[8,10]);
-  assert.deepEqual(air({...d,escenario:'calor'}).objetivo,[100,120]);
-  assert.throws(()=>air({...d,escenario:'hl32'}), /escenario/);
+test('Codornices: solo tasa técnica del usuario o caudal total del lote',()=>{
+  // Dato de prueba sin significado zootécnico.
+  const d={...nave,especie:'Codornices',peso:200,escenario:'porPeso',tasa:'3,25'};
+  assert.equal(air(d).kg,20);assert.deepEqual(air(d).objetivo,[65]);
+  assert.deepEqual(air({...d,escenario:'propio',objetivo:840,peso:'',tasa:''}).objetivo,[840]);
+  for (const escenario of ['hl32','frio','calor']) assert.throws(()=>air({...d,escenario}),/escenario/);
+  for (const tasa of ['',undefined,-2,0,'3,2.5']) assert.throws(()=>air({...d,tasa}),/tasa/);
   assert.throws(()=>air({...d,peso:''}),/peso/);
+  assert.throws(()=>air({...d,especie:'Gallinas'}),/escenario/);
+});
+test('Confirmación de aberturas altas obligatoria incluso al declarar cero',()=>{
+  for (const altas of [false,null,undefined,'true',1]) {
+    assert.throws(()=>air({...nave,altas}),/altas/);
+    assert.throws(()=>air({...nave,altas,entrada:0,salida:0}),/altas/);
+  }
 });
 test('Sin medición, velocidad cero, sin aberturas y caudal técnico propio',()=>{
   const r=air({...nave,entradaV:'',salidaV:'0'});
   assert.equal(r.entrada.flujo,null);assert.equal(r.entrada.necesaria,null);
   near(r.entrada.velocidad[0],510/720);assert.equal(r.salida.flujo,0);assert.equal(r.salida.necesaria,null);
-  const x=air({...nave,escenario:'propio',objetivo:840,entrada:0,salida:0,altas:false});
+  const x=air({...nave,escenario:'propio',objetivo:840,entrada:0,salida:0});
   assert.deepEqual(x.objetivo,[840]);near(x.renovaciones[0],8.4);assert.equal(x.entrada.area,0);
 });
 test('No dar por válidas entradas bajas, medidas negativas o un escenario inaplicable',()=>{
@@ -70,6 +79,8 @@ test('Las dos fichas, sus cuatro descargas y enlaces internos existen sin indexa
   const html=arg=>fs.readFileSync(file(arg),'utf8');
   for(const slug of ['desperdicio-pienso','ventilacion-avicola']){
     const rel='medir/'+slug+'.html', body=html(rel);
+    assert.match(body, /<header>.*logo-claro\.svg" alt="Granja Rentable"/);
+    assert.doesNotMatch(body, /Shanaway|Pesaje del derrame en bandejas/);
     assert.ok(html('app.html').includes('href="'+rel+'"'));
     assert.ok(html('descargas/index.html').includes('href="../'+rel+'"'));
     assert.equal((body.match(/<h1>/g)||[]).length,1);
