@@ -22,6 +22,11 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlparse
 
+try:
+    from sin_tienda import limpiar as limpiar_tienda, retirada
+except ModuleNotFoundError:  # importación como blog.generar en pruebas
+    from blog.sin_tienda import limpiar as limpiar_tienda, retirada
+
 SITIO = "https://granjarentable.com"
 AUTOR = "Juan Pablo González García"
 EDITOR = "Granja Rentable"
@@ -124,7 +129,6 @@ GRUPOS_NAV = {
     "herramientas": CLAVES_HERRAMIENTAS,
     "guias": {"guias", "articulos", "curso", "recursos-video", "enfermedades"},
     "razas": {"razas", "pollos", "criaderos", "test-razas"},
-    "tienda": {"tienda", "comparativas", "merchandising"},
     "contacto": {"contacto"},
 }
 
@@ -1377,7 +1381,7 @@ def html_banner(raiz_url, ebook_clave, amazon_tema, tag, precio=""):
 
 
 PAGINAS_BANNER = {
-    "index.html", "tienda/index.html", "tienda.html", "razas.html",
+    "index.html", "razas.html",
     "curso.html", "calculadoras.html", "calculadora.html", "faq.html",
     "app.html", "guias.html",
     "lecciones/l01.html", "lecciones/l02.html", "lecciones/l03.html",
@@ -1394,7 +1398,7 @@ def pagina_con_banner(rel):
 
 
 def es_listado(rel):
-    if rel in ("blog/index.html", "tienda/index.html", "tienda.html", "razas.html", "guias.html"):
+    if rel in ("blog/index.html", "razas.html", "guias.html"):
         return True
     if rel.startswith("blog/pagina-"):
         return True
@@ -1604,7 +1608,7 @@ def colocar_banners(rel, html, raiz, post=None):
         return html
     html = quitar_banners(html)
     clave, amazon_tema = ebook_y_amazon(rel, post, html)
-    tag = etiqueta_amazon(raiz)
+    tag = ""  # Escaparate en pausa; se conservan solo las guías propias.
     raiz_url = raiz_de(rel)
     recursos = bool(post and RECURSOS_ARTICULO.get(post.get("slug") or ""))
 
@@ -2192,7 +2196,9 @@ def paginas_html(raiz):
             continue
         if "/_" in rel:
             continue
-        if rel.startswith("blog/") and ruta.name.endswith(".html"):
+        if retirada("/" + rel):
+            continue
+        if rel.startswith("blog/") and rel not in GUIAS_HTML_SITEMAP:
             continue
         yield rel, ruta
 
@@ -2247,8 +2253,9 @@ def actualizar_sitemap(texto, entradas):
             loc = re.escape(SITIO + "/" + rel)
             texto = re.sub(r"\s*<url>\s*<loc>" + loc + r"</loc>.*?</url>", "", texto, flags=re.S)
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
-    # La tienda de afiliados (/tienda/ y sus fichas) se conserva.
-    # Solo se retiran las fichas viejas de producto físico en /producto/.
+    # La tienda se conserva en el repositorio, no en el sitemap ni en Pages.
+    texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable\.com/(?:tienda(?:/[^<]*)?|comparativas/[^<]*|recomendados\.html)</loc>.*?</url>", "", texto, flags=re.S)
+    # También se retiran las fichas viejas de producto físico en /producto/.
     texto = re.sub(
         r"\s*<url>\s*<loc>https://granjarentable.com/producto/[^<]*</loc>.*?</url>",
         "", texto, flags=re.S)
@@ -2503,6 +2510,7 @@ def planificar(raiz, incluir_borradores=False):
     try:
         for rel, ruta in paginas_html(raiz):
             nuevo, _ = aplicar_menu(ruta.read_text(encoding="utf-8"), rel, menu_html, pie_html, hay_posts)
+            nuevo = limpiar_tienda(rel, nuevo)
             if rel == "index.html":
                 nuevo = actualizar_portada(nuevo, visibles)
             elif rel == "guias.html":
@@ -2543,7 +2551,6 @@ def planificar(raiz, incluir_borradores=False):
             categorias_nav("", visibles),
             busqueda,
             '<div data-blog-listado>\n' + listado(visibles, numero, cortes) + (ruta_profesional(recursos) if numero == 1 else "") + "\n</div>",
-            html_banner_tienda("../", "amazon-shop-blog-listado", "blog-listado"),
             bloque_guias("../"),
             '<div data-publicidad-discreta></div>' if numero == 1 else '',
             bloque_curso("../"),
@@ -2585,7 +2592,6 @@ def planificar(raiz, incluir_borradores=False):
         contenido = "\n".join(parte for parte in [
             hero, anuncio("banner", con_anuncios), categorias_nav(clave, visibles),
             busqueda, '<div data-blog-listado>\n' + rejilla + "\n</div>",
-            html_banner_tienda("../", "amazon-shop-blog-listado", "blog-listado"),
             bloque_guias("../"), bloque_curso("../"), anuncio("rect", con_anuncios),
         ] if parte)
         archivos[rel] = envolver(
@@ -2621,7 +2627,7 @@ def planificar(raiz, incluir_borradores=False):
         if post.get("noindex"):
             continue
         entradas.append((SITIO + "/blog/" + post["slug"] + ".html", post["actualizado"].isoformat()))
-    entradas.extend(entradas_guias_html(raiz, archivos))
+    entradas.extend(entradas_guias_html(raiz, {f"blog/{p['slug']}.html" for p in publicados}))
     sitemap = raiz / "sitemap.xml"
     if sitemap.is_file():
         texto, profesionales = sitemap_profesional(sitemap.read_text(encoding="utf-8"), recursos)
@@ -2648,7 +2654,7 @@ def planificar(raiz, incluir_borradores=False):
             continue
         html = ajustar_cta_raza(rel, html)
         html = colocar_banners(rel, html, raiz, por_rel.get(rel))
-        archivos[rel] = html
+        archivos[rel] = limpiar_tienda(rel, html)
     return errores, archivos, borrar
 
 
