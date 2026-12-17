@@ -701,8 +701,8 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
     else:
         borrador = True
     guia = campo(datos, "guia") or CATS[cat]["guia"]
-    if guia not in GUIAS:
-        raise Fallo(f"{origen}: guia tiene que ser empezar, espacio o incubadora.")
+    if guia != "ninguna" and guia not in GUIAS:
+        raise Fallo(f"{origen}: guia tiene que ser empezar, espacio, incubadora o ninguna.")
     leccion = campo(datos, "leccion").lower()
     if leccion and not titulo_leccion(raiz, leccion):
         raise Fallo(f"{origen}: no existe la lección {leccion}.")
@@ -1943,8 +1943,10 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
         credito = f'<figcaption>{post["imagen_credito_html"]}</figcaption>'
     foto = (f'<figure class="post-foto"><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt"])}"'
             f'{attrs_srcset(raiz, post)} width="1200" height="675">{credito}</figure>')
-    guia_href, guia_titulo, _ = GUIAS[post["guia"]]
-    guia = (f'<p>La guía fija de este tema es <a href="{raiz}{esc(guia_href)}">{esc(guia_titulo)}</a>.</p>')
+    guia = ""
+    if post["guia"] != "ninguna":
+        guia_href, guia_titulo, _ = GUIAS[post["guia"]]
+        guia = (f'<p>La guía fija de este tema es <a href="{raiz}{esc(guia_href)}">{esc(guia_titulo)}</a>.</p>')
     fuentes = ""
     if post["fuentes"]:
         fuentes = '<p class="fuentes"><strong>Fuentes:</strong> ' + " ".join(esc(f) for f in post["fuentes"]) + "</p>"

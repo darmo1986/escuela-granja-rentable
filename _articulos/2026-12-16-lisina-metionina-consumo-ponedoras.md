@@ -10,22 +10,18 @@ temas:
   - manejo
 nivel: todos
 fecha: 2026-12-16
-borrador: true
+actualizado: 2026-12-17
+borrador: false
+guia: ninguna
 noindex: true
 imagen: "img/blog/empezar-con-10-gallinas-ponedoras.webp"
 imagen_og: "img/blog/empezar-con-10-gallinas-ponedoras-og.webp"
-imagen_alt: "Lote de gallinas ponedoras pardas en el corral de una granja pequeña"
+imagen_alt: "Gallinas de plumaje marrón y blanco en un corral de tierra al aire libre"
 imagen_credito: "Foto: Sinikka Halme, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Free-range_chickens_on_Ross%C3%B6_Orust_Sweden_01.jpg). Recorte, cambio de tamaño y conversión a WebP bajo la misma licencia."
-autor: "Granja Rentable"
 relacionados:
   - leer-etiqueta-pienso-aves
   - reducir-desperdicio-pienso
   - alimentacion-gallinas-ponedoras
-fuentes:
-  - "S. A. Adedokun y cols. (2009). British Poultry Science 50, 350–358. Resumen en PubMed, PMID 19637035. DOI 10.1080/00071660902951321."
-  - "M. S. Kang y cols. (2026). Poultry Science 105, 106154. Resumen en PubMed, PMID 41349482. DOI 10.1016/j.psj.2025.106154."
-  - "Hy-Line International. Guía de rendimiento de ponedoras comerciales Hy-Line Brown, diciembre de 2025, páginas 14 y 15."
-  - "Ejercicio y cálculos de Granja Rentable. Revisión documental del 16 de diciembre de 2026."
 ---
 
 El segundo saco declara más lisina que el primero. Sin embargo, al terminar la semana, el aporte medio estimado de lisina de las gallinas ha bajado. ¿Se equivocó alguien al hacer la cuenta?
@@ -44,9 +40,9 @@ La edad también importa. [Kang y colaboradores](https://pubmed.ncbi.nlm.nih.gov
 
 En la edición española de diciembre de 2025 de Hy-Line Brown, las [páginas 14](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20SPN.pdf#page=14) y [15](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20SPN.pdf#page=15) forman el bloque orientado al **número de huevos**, no el bloque para su peso. La p. 14 da el aporte por ave y día: cada par presenta primero el dato digestible ileal estandarizado y luego el total. La p. 15 da el porcentaje en el pienso para cada fase y consumo; usa bloques separados para los digestibles y los totales.
 
-Para comprobar que estás leyendo la misma columna, toma **pico de puesta y 100 g de pienso por ave al día**, marcado con asterisco como consumo típico para esa fase en el manual. Es el ejemplo del fabricante, no una recomendación para un lote cualquiera:
+Para comprobar que estás leyendo la misma columna, toma **pico de puesta y 100 g de pienso por ave al día**, marcado con asterisco como consumo típico para esa fase en el manual. Cada celda muestra el valor **digestible / total**. Son los datos de ese ejemplo del fabricante.
 
-| Aminoácido | P. 14: digestible / total, mg por ave y día | P. 15: digestible / total, % del pienso a 100 g |
+| Aminoácido | Pág. 14 (mg/día) | Pág. 15 (%) |
 | --- | --- | --- |
 | Lisina | 830 / 909 | 0,83 / 0,91 |
 | Metionina | 415 / 446 | 0,42 / 0,45 |
@@ -70,19 +66,19 @@ Si la ficha indica 7,8 g/kg, basta con multiplicar 110 por 7,8. Si indica 7.800 
 
 ## Reconstrucción de una semana con dos piensos
 
-En este caso ficticio de Granja Rentable, 50 ponedoras de huevo de mesa estuvieron presentes los siete días de cada semana. En cada período se acumularon 350 gallinas-día. Las gallinas fueron las únicas consumidoras. Los dos proveedores facilitaron estimaciones con la misma base digestible y sobre el alimento tal como se ofrece. Las cifras sirven para practicar la cuenta y carecen de valor como fórmula de alimentación.
+En este caso ficticio de Granja Rentable, 50 ponedoras de huevo de mesa estuvieron presentes los siete días de cada semana. En cada período se acumularon 350 gallinas-día. Las gallinas fueron las únicas consumidoras. Los dos proveedores facilitaron estimaciones con la misma base digestible y sobre el alimento tal como se ofrece. Las cifras sirven para practicar la cuenta. EMAn significa energía metabolizable aparente corregida por balance de nitrógeno.
 
 | Dato de las fichas ficticias | Pienso A | Pienso B |
 | --- | --- | --- |
 | Lisina digestible ileal estandarizada | 0,78 % | 0,82 % |
 | Metionina digestible ileal estandarizada | 0,40 % | 0,38 % |
-| Energía metabolizable aparente corregida por balance de nitrógeno (EMAn) | 2.740 kcal/kg | 2.820 kcal/kg |
+| EMAn | 2.740 kcal/kg | 2.820 kcal/kg |
 
 **Semana 1.** El lote consumió 38,5 kg de A. La media fue de 38.500 ÷ 350 = 110 g por gallina y día. El aporte medio diario por gallina fue de 858 mg de lisina digestible, 440 mg de metionina digestible y 301,4 kcal de EMAn.
 
 **Semana 2.** Se terminó A y se empezó B. Para cada pienso se sumaron existencias iniciales y entradas, y se restaron existencias finales y derrames medidos. Así se estiman 21 kg consumidos de A y 14 kg de B. En toda la semana son 35 kg, o 100 g por gallina y día. Al repartir cada cantidad entre las mismas 350 gallinas-día, A aporta 60 g diarios de media y B, 40 g. Esta media semanal no indica que las aves comieran ambos piensos cada día.
 
-| Aporte medio diario calculado por Granja Rentable | De A | De B | Semana 2 |
+| Por ave y día | De A | De B | Total |
 | --- | --- | --- | --- |
 | Lisina digestible | 468 mg | 328 mg | 796 mg |
 | Metionina digestible | 240 mg | 152 mg | 392 mg |
@@ -99,3 +95,11 @@ Ahora sustituye ese cálculo intermedio por los aportes de la segunda semana. Co
 Esta comparación aritmética no explica por qué las gallinas comieron menos. Tampoco determina si falta un nutriente. Antes de plantear ajustes, revisa las fechas de entrada del pienso, el censo diario, los sobrantes, los [derrames del comedero](/blog/reducir-desperdicio-pienso.html) y cualquier cambio en la producción o el peso de los huevos.
 
 Si desconoces cuántos kilos se perdieron, registra «aporte estimado a partir del pienso desaparecido, sin corregir pérdidas»; no lo anotes como ingesta medida. Si solo tienes un dato total y otro digestible, conserva las dos cuentas separadas. Un profesional de nutrición avícola podrá valorar el registro junto con la edad, la línea genética y la producción del lote. Un descenso brusco del consumo o signos de enfermedad requieren consulta veterinaria.
+
+## Fuentes y alcance
+
+- [Hy-Line Brown, guía de rendimiento de diciembre de 2025, págs. 14 y 15](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20SPN.pdf#page=14). Tablas para el número de huevos y nota 5 sobre la dieta de referencia.
+- [Adedokun y colaboradores, British Poultry Science, 2009](https://pubmed.ncbi.nlm.nih.gov/19637035/). Comparación de seis ingredientes entre grupos de aves.
+- [Kang y colaboradores, Poultry Science, 2026](https://pubmed.ncbi.nlm.nih.gov/41349482/). Estudio con ponedoras de tres edades.
+
+Juan Pablo González García es creador de contenido educativo sobre avicultura. No ejerce como avicultor ni veterinario. Las dos semanas de consumo son un ejercicio ficticio de Granja Rentable. La formulación de dietas corresponde a un profesional de nutrición avícola.

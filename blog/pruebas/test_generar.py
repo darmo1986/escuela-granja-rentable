@@ -96,6 +96,20 @@ class Generador(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp)
 
+    def test_guia_opcional_sin_cambiar_el_valor_por_defecto(self):
+        post(self.tmp, "2026-11-02-sin-guia.md", guia="ninguna", noindex=True)
+        post(self.tmp, "2026-11-02-por-defecto.md")
+        self.assertEqual(generar.generar(self.tmp), [])
+        sin_guia = (self.tmp / "blog/sin-guia.html").read_text(encoding="utf-8")
+        normal = (self.tmp / "blog/por-defecto.html").read_text(encoding="utf-8")
+        self.assertNotIn("La guía fija de este tema", sin_guia)
+        self.assertIn("La guía fija de este tema", normal)
+        self.assertIn('content="noindex,follow"', sin_guia)
+        for ruta in ("sitemap.xml", "blog/index.html", "blog/por-defecto.html"):
+            self.assertNotIn("sin-guia.html", (self.tmp / ruta).read_text(encoding="utf-8"))
+        post(self.tmp, "2026-11-02-mal.md", guia="errata")
+        self.assertTrue(any("guia tiene que ser" in e for e in generar.generar(self.tmp)))
+
     def test_borrador_no_sale_y_el_menu_si(self):
         post(self.tmp, "2026-11-02-ovoscopia.md", borrador="true")
         errores = generar.generar(self.tmp)
