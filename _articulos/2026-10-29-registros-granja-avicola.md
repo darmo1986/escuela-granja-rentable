@@ -44,29 +44,29 @@ Deja el cuaderno donde lo vas a usar, no en la casa. Un lápiz atado con un cord
 
 Los números de esta tabla no son un lote real. Están puestos para ver cómo se suma una semana de 10 gallinas. No los uses como objetivo.
 
-| Día | Aves | Huevos | Rotos | Bajas | Pienso (kg) | Nota |
+| Día | Gallinas | Huevos enteros | Rotos | Bajas | Pienso (kg) | Nota |
 | --- | --- | --- | --- | --- | --- | --- |
 | Lun | 10 | 6 | 0 | 0 | 1,2 | Agua clara |
 | Mar | 10 | 7 | 1 | 0 | 1,2 | Un huevo picado |
 | Mié | 10 | 8 | 0 | 0 | 1,1 | |
-| Jue | 9 | 5 | 0 | 1 | 1,0 | Baja al anochecer, sin heridas |
+| Jue | 9 | 5 | 0 | 1 | 1,0 | Baja registrada en el recuento de la mañana |
 | Vie | 9 | 7 | 0 | 0 | 1,1 | |
 | Sáb | 9 | 6 | 0 | 0 | 1,1 | Mucho calor a mediodía |
 | Dom | 9 | 7 | 0 | 0 | 1,2 | |
 
-En siete días hay 46 huevos enteros (6+7+8+5+7+6+7) y 1 roto, que no entra en la postura útil. El jueves el lote pasa de 10 a 9. Si divides los huevos del jueves entre 10, castigas un día en el que ya faltaba un ave. Por eso la postura del día usa las aves vivas de esa mañana: 5 huevos / 9 aves.
+En siete días se cuentan 47 huevos: 46 enteros y 1 roto. El martes se contabilizaron 8 huevos de 10 gallinas: 80 % de puesta observada, pero 70 % de huevos enteros por gallina. El jueves ya quedan 9 gallinas en el recuento de la mañana, así que para ese día se divide entre 9, no entre 10.
 
 ## Cómo sacar tus números
 
 Con la semana de ejemplo, las cuentas quedan así. Cambia los datos por los tuyos. El precio del saco lo pones tú: esta página no trae una tarifa.
 
-- **Postura del día** = huevos enteros / aves vivas de esa mañana × 100. El miércoles: 8 / 10 = 80 %. El jueves: 5 / 9 = 56 %. Es una foto de ese día, no una nota de la raza.
-- **Postura de la semana** = huevos enteros de la semana / suma de aves-día × 100. Aves-día es 10+10+10+9+9+9+9 = 66. Entonces 46 / 66 = 70 %. Así un día con menos aves no se compara mal con un día lleno.
+- **Puesta total observada** = (huevos enteros + rotos contabilizados) / gallinas-día × 100. Suma el número de gallinas presentes cada día: 10 + 10 + 10 + 9 + 9 + 9 + 9 = 66 gallinas-día. Con 47 huevos, la puesta es **71,2 %**. Si un huevo no se encontró ni pudo contarse, no aparece en este cálculo.
+- **Tasa de huevos enteros** = huevos enteros / gallinas-día × 100. Con 46 de 66, da **69,7 %**. La diferencia respecto a la puesta total corresponde a los rotos observados. Para seguir el coste de los huevos que puedes aprovechar, usa los enteros, no la puesta total.
 - **Pienso por ave y día** = kilos de la semana / aves-día. En el ejemplo, 7,9 kg / 66 = 0,12 kg, unos 120 g. Si no pesas el pienso, esta cuenta no sale: anota el peso del saco y los días que dura, y divide.
-- **Coste por huevo** = dinero del pienso del periodo / huevos enteros. Si esos 7,9 kg te costaron 4 dólares, 4 / 46 = 0,09 dólares por huevo, solo de pienso. Falta la amortización del gallinero, las bajas y tu tiempo. No lo llames beneficio.
+- **Coste de pienso por huevo entero** = dinero del pienso del periodo / huevos enteros. Si esos 7,9 kg te costaron 4 dólares, 4 / 46 = 0,09 dólares por huevo, solo de pienso. Falta la amortización del gallinero, las bajas y tu tiempo. No lo llames beneficio.
 - **Mortalidad del periodo** = bajas / aves con las que empezaste × 100. Aquí 1 / 10 = 10 % en una semana de ejemplo. En un lote real, mira el mes, no un solo día, antes de asustarte.
 
-Ninguna de estas cuentas dice qué raza es mejor ni cuántos huevos «tocan». Si un texto de esta web cita una cifra de producción, tiene que decir de qué guía o de qué organismo sale. Aquí las cifras del cuadro son solo aritmética.
+Ninguna de estas cuentas dice qué raza es mejor ni cuántos huevos «tocan». Si un texto de esta web cita una cifra de producción, tiene que decir de qué guía o de qué organismo sale. Aquí las cifras del cuadro son solo aritmética. La [fórmula de producción por gallina-día](https://pmc.ncbi.nlm.nih.gov/articles/PMC9952548/) usa como denominador la suma de las gallinas presentes en el periodo.
 
 ## Revisión de la semana, en este orden
 
@@ -85,7 +85,7 @@ La misma tabla, en blanco y lista para imprimir o abrir en una hoja de cálculo,
 
 En la primera página escribe: fecha de entrada del lote, número de aves, de dónde vinieron y el peso del saco de pienso con su precio. Eso no se repite cada día.
 
-Cada día, una fila. Al cierre del mes, una fila de totales: aves al día 1, aves al día 30, huevos enteros, bajas, kilos y dinero del pienso. Con dos meses seguidos ya puedes ver si la muda, el calor o un saco distinto coinciden con la caída. Sin esos dos meses, cualquier consejo de fuera es una suposición.
+Cada día, una fila. Al cierre del mes, una fila de totales: aves al día 1, aves al cierre del mes, gallinas-día acumuladas, huevos enteros, rotos, bajas, kilos y dinero del pienso. Con dos meses seguidos ya puedes ver si la muda, el calor o un saco distinto coinciden con la caída. Sin esos dos meses, cualquier consejo de fuera es una suposición.
 
 Guarda el cuaderno aunque cambies de lote. La página del lote viejo te dice cuánto pienso se fue en aves que ya no están, y eso es el coste que más se olvida.
 
