@@ -718,7 +718,7 @@ def comparador_html(fichas, medios):
 </div><div class="razas-comparador-acciones"><button class="btn sec" type="submit">Comparar</button>
 <button class="btn sec" type="button" data-comparar-copiar hidden>Copiar enlace</button></div></form>
 <p data-comparar-estado role="status" aria-live="polite"></p>
-<div class="razas-comparador-resultados" data-comparar-resultados></div>
+<div class="razas-comparador-resultados" data-comparar-resultados role="region" aria-label="Comparación de las razas elegidas" tabindex="0"></div>
 <p class="fine"><a href="#comparar-catalogo">Ver la tabla de todo el catálogo</a>.</p>
 <script type="application/json" data-comparar-datos>{datos_json}</script>
 </details>
@@ -793,11 +793,13 @@ def tabla_catalogo(fichas, medios):
             f"<td>{esc(clima)}</td><td>{esc(aptitud)}</td></tr>"
         )
     return (
-        '<div class="razas-tabla-wrap" id="comparar-catalogo">\n'
-        '<h2>Comparar todo el catálogo</h2>\n'
+        '<div id="comparar-catalogo">\n'
+        '<h2 id="comparar-catalogo-titulo">Comparar todo el catálogo</h2>\n'
         '<p>Color del huevo, peso, carácter, clima y aptitud, copiados de cada ficha. Donde la ficha no lo dice, la celda queda en «—».</p>\n'
+        '<p id="comparar-catalogo-aviso">Desliza para ver las seis columnas. Con el teclado, selecciona la tabla con Tab y usa las flechas.</p>\n'
+        '<div class="razas-tabla-wrap" role="region" aria-labelledby="comparar-catalogo-titulo" aria-describedby="comparar-catalogo-aviso" tabindex="0">\n'
         '<table class="razas-tabla">\n<thead><tr><th>Raza</th><th>Color del huevo</th><th>Peso</th><th>Carácter</th><th>Clima</th><th>Aptitud</th></tr></thead>\n'
-        "<tbody>\n" + "\n".join(filas) + "\n</tbody>\n</table>\n</div>\n"
+        "<tbody>\n" + "\n".join(filas) + "\n</tbody>\n</table>\n</div>\n</div>\n"
         '<aside class="gr-oferta-texto" aria-label="Guías y Premium">\n'
         '<p><strong>Guías en PDF, 3 USD cada una.</strong> Pienso propio, ponedoras y cómo empezar.</p>\n'
         '<p><a class="btn gold" href="/ebooks/">Ver las guías</a></p>\n'
