@@ -1,7 +1,7 @@
 ---
 titulo: "Moringa para gallinas: hoja como complemento"
 titulo_seo: "Moringa para gallinas: hoja como complemento"
-descripcion: "La hoja de Moringa oleifera se ha medido en 23 % y en 26,4 % de proteína bruta. No es un intervalo ni un pienso."
+descripcion: "Hoja de moringa para gallinas: qué midieron los análisis y los ensayos en ponedoras, por qué es un complemento y no un pienso, y cómo ofrecerla."
 categoria: alimentacion
 fecha: 2026-12-06
 borrador: false
@@ -10,12 +10,15 @@ imagen: "img/blog/moringa-para-aves.webp"
 imagen_og: "img/blog/moringa-para-aves-og.webp"
 imagen_alt: "Hojas compuestas de moringa, verdes y ovaladas, en un árbol al aire libre"
 imagen_credito: "Foto: Mokkie, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Drumstick_Tree_(Moringa_oleifera)_4.jpg). Imagen adaptada de tamaño y encuadre."
+actualizado: 2026-12-17
 relacionados:
   - proteina
   - azolla-aves
   - forraje-verde-hidroponico
 fuentes:
   - "[Dorothy y colaboradores, 2018, citando a Makkar y Becker, 1997, y a Egwui y colaboradores, 2013](https://www.ijcmas.com/7-7-2018/M.S.%20Dorothy,%20et%20al.pdf): 23 % y 26,4 % de proteína bruta en hoja."
+  - "[Kakengi y colaboradores, 2007, Livestock Research for Rural Development 19(8)](https://www.lrrd.org/lrrd19/8/kake19120.htm): ensayo en ponedoras con harina de hoja de moringa sustituyendo a la de girasol; hasta el 10 % de inclusión sin perjuicio, y bajada de la puesta con niveles mayores."
+  - "[Abbas, 2013, Turkish Journal of Veterinary and Animal Sciences 37: 492-496](https://www.researchgate.net/publication/273987696_The_use_of_Moringa_oleifera_in_poultry_diets): revisión del uso de moringa en dietas avícolas y niveles de inclusión estudiados."
 ---
 
 
@@ -24,6 +27,12 @@ fuentes:
 La moringa (*Moringa oleifera*) es un árbol de hoja nutrida que se poda y se da, seco o fresco, como complemento. No es un cultivo de una semana ni un pienso de puesta. El índice está en [proteína y forraje](proteina.html).
 
 Una revisión de hojas para pienso de peces (Dorothy y colaboradores, 2018) cita **23 %** de proteína bruta en hoja según Makkar y Becker (1997) y **26,4 %** según Egwui y colaboradores (2013). Son dos análisis, no un rango de todos los árboles. No los promedies para etiquetar tu harina. La hoja tiene factores que limitan la inclusión alta; esta guía no fija un porcentaje de la ración porque las fuentes de esta guía no incluyen un ensayo de gallinas que sirva de receta única.
+
+## Qué midieron los ensayos en ponedoras
+
+Sí hay ensayos con gallinas, y conviene leerlos antes de entusiasmarse con el porcentaje de proteína. En Tanzania, [Kakengi y colaboradores (2007)](https://www.lrrd.org/lrrd19/8/kake19120.htm) sustituyeron la harina de girasol por harina de hoja de moringa en la dieta de ponedoras: las aves comieron más a medida que subía la moringa, pero el porcentaje de puesta y la masa de huevo bajaron en los niveles altos, y los autores dejan el 10 % de inclusión como nivel óptimo de ese ensayo, no como receta universal. La revisión de [Abbas (2013)](https://www.researchgate.net/publication/273987696_The_use_of_Moringa_oleifera_in_poultry_diets) sobre moringa en dietas avícolas resume el mismo patrón en varios trabajos: hasta en torno al 10 % de la dieta de ponedoras sin efectos negativos, y efectos adversos por encima, atribuidos a la menor digestibilidad de la energía y la proteína de la hoja.
+
+Traducción práctica: la moringa es un complemento con algo de evidencia en niveles bajos, no un sustituto del pienso. Quien la usa como extra pequeño y observa al lote está dentro de lo que la literatura apoya; quien la sube para «ahorrar» pienso está justo en la zona donde los ensayos midieron menos puesta.
 
 ## Instalación mínima y materiales
 
@@ -78,4 +87,3 @@ No en lugar del iniciador. Si más adelante picas una hoja para aves ya crecidas
 ## Si quieres ordenar la ración completa
 
 Estas páginas son gratuitas. Todavía no hay un ebook de proteína ni de estos cultivos. Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras). El pienso completo sigue siendo la ración.
-
