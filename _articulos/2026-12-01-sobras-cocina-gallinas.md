@@ -1,7 +1,7 @@
 ---
 titulo: "Sobras de cocina para gallinas: qué dar y qué no"
 titulo_seo: "Sobras de cocina para gallinas: qué dar y qué no"
-descripcion: "Qué sobras de cocina pueden comer las gallinas, cuáles evitar, en qué cantidad y qué dice la normativa europea sobre dar residuos de cocina a animales de granja."
+descripcion: "Qué revisar antes de ofrecer sobras a las gallinas y qué restricciones se aplican a los residuos de cocina en la Unión Europea."
 categoria: alimentacion
 fecha: 2026-12-01
 borrador: false
@@ -12,6 +12,7 @@ actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"
 fuentes:
   - "Reglamento (CE) n.º 1069/2009, artículo 11.1.b: prohibición de alimentar animales de granja con residuos de cocina (EUR-Lex)."
+  - "Reglamento (UE) n.º 142/2011, anexo I, punto 22, definición de residuos de cocina."
   - "Manual de veterinaria de MSD, «Manejo de aves de traspatio»: problemas frecuentes de alimentar con restos de comida y dietas no equilibradas."
 relacionados:
   - alimento-casero-vs-balanceado
@@ -19,28 +20,32 @@ relacionados:
   - almacenar-pienso-gallinas
 ---
 
-Las gallinas comen casi de todo, y aprovechar las sobras de la cocina parece una buena forma de ahorrar pienso. Hasta cierto punto lo es: verduras, arroz cocido o pan duro pueden complementar la dieta. Pero las sobras no son un pienso completo, y si se dan mal pueden bajar la puesta, provocar diarreas o atraer ratas al gallinero. Y en Europa hay además una norma que conviene conocer antes de darlas. La clave está en qué se da, cuánto, cómo y dónde vives.
+Aprovechar las sobras de la cocina parece una buena forma de ahorrar pienso. Antes de llevarlas al gallinero, comprueba de dónde proceden y qué permite la norma de tu zona. Las sobras no son un alimento completo para las gallinas.
 
-## Primero, la norma: en la Unión Europea, los residuos de cocina no son pienso
+## Qué prohíbe la Unión Europea
 
-El [Reglamento (CE) n.º 1069/2009, en su artículo 11.1.b](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX%3A02009R1069-20140101), prohíbe «la alimentación de animales de granja distintos de animales de peletería con residuos de cocina o materiales que contengan residuos de cocina o se deriven de ellos». La definición de residuos de cocina del propio reglamento incluye los procedentes de restaurantes, servicios de restauración y cocinas, también las domésticas. Es decir: para quien cría gallinas como animales de granja en la UE —aunque sea un corral pequeño y los huevos sean para casa—, darles los restos ya cocinados o mezclados de la cocina no es una práctica amparada por la norma, porque esos residuos pueden mover enfermedades entre explotaciones.
+El [Reglamento (CE) n.º 1069/2009, en su artículo 11.1.b](https://eur-lex.europa.eu/eli/reg/2009/1069/oj/?locale=es), prohíbe alimentar a las gallinas de granja con residuos de cocina o materiales que los contengan o se deriven de ellos. El artículo 3, punto 6.a, incluye entre los animales de granja a los criados para producir alimentos. Si crías gallinas para obtener huevos, la prohibición se aplica aunque el corral sea pequeño y los huevos sean para casa.
 
-Otra cosa distinta son los restos vegetales que nunca entraron en la cocina: hojas externas, recortes del huerto o verdura sobrante sin cocinar ni mezclar con otros alimentos. Fuera de la Unión Europea la regulación cambia por país, así que si lees esto desde América Latina, comprueba la norma de tu zona antes de darlo por permitido. Este artículo explica el manejo prudente donde sea legal; no sustituye la norma local.
+¿Qué se considera residuo de cocina? El [anexo I, punto 22, del Reglamento (UE) n.º 142/2011](https://www.mapa.gob.es/es/ganaderia/legislacion/11r1422011sandach_tcm30-105026.pdf#page=19) incluye los residuos alimenticios de restaurantes, servicios de comidas y cocinas, también las domésticas. Incluye el aceite de cocina usado. Que los restos sean vegetales, estén crudos o se hayan separado antes de servir la comida no basta para excluirlos de esa definición.
 
-## Lo segundo: las sobras son un extra, no la base
+Otra cosa distinta son los vegetales que nunca entraron en la cocina. Piensa en una zanahoria que sigue en el huerto y en las peladuras que sobraron al preparar el almuerzo. En la Unión Europea las peladuras de esa cocina quedan fuera del comedero. Para la zanahoria del huerto, todavía debes comprobar si es apta para alimentación animal y qué condiciones se aplican.
 
-El pienso formulado para ponedoras lleva el calcio, la proteína y las vitaminas en su justa medida. Las sobras diluyen esa mezcla: si la mitad de lo que comen son restos, les faltará proteína y calcio aunque el comedero siempre parezca lleno. El [Manual de veterinaria de MSD, en su guía de manejo de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio), cuenta entre los problemas más comunes de los corrales caseros precisamente la alimentación con restos de comida y las dietas no equilibradas. Como referencia práctica, las sobras no deberían pasar de un puñado por gallina al día, y siempre después de que hayan comido su pienso, no antes. Si notas cáscaras blandas o menos puesta al aumentar las sobras, reduce la cantidad y revisa la [guía de alimentación por etapas](../guias.html).
+Fuera de la Unión Europea la regulación cambia por país. Si lees esto desde América Latina, consulta al servicio de sanidad animal de tu zona antes de darlo por permitido. Indica el origen del producto, si se mezcló con otros alimentos y para qué aves quieres usarlo.
 
-## Qué sobras sí se pueden dar, donde la norma lo permite
+## Por qué importa la ración completa
 
-Verduras cocidas o crudas bien lavadas (calabaza, zanahoria, lechuga, brócoli), arroz y pasta cocidos sin salsas fuertes, pan duro remojado en pequeñas cantidades, fruta madura en trozos y cáscaras de huevo bien secas y trituradas son las opciones habituales. Los restos de legumbres bien cocidas, como lentejas o frijoles, aportan algo de proteína extra en muda o en épocas de frío.
+El [Manual de veterinaria de MSD, en su guía de manejo de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio), cuenta entre los problemas más comunes de los corrales caseros precisamente la alimentación con restos de comida y las dietas no equilibradas.
 
-Dalas troceadas y en un recipiente limpio, nunca tiradas sobre la cama húmeda. Retira lo que no coman en unas horas: la comida fermentada atrae moscas y puede causar trastornos digestivos. Y lava el recipiente con la misma rutina que los [bebederos y comederos](agua-gallinas-ponedoras-bebederos.html) del gallinero.
+El alimento completo para ponedoras está formulado para su etapa. Si los extras desplazan parte de ese alimento, puede cambiar el aporte de nutrientes. La [guía de Alabama sobre granos, premios y sobras](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/) explica ese riesgo. El volumen de un recipiente tampoco te dice qué nutrientes aporta una mezcla de restos. Revisa la [guía de alimentación por etapas](alimentacion-gallinas-por-etapas.html) y consulta a un especialista en nutrición avícola si piensas modificar la ración.
+
+## Qué revisar donde la norma permita el uso
+
+Antes de aceptar un sobrante, pregunta qué contiene, dónde se guardó y si estuvo en contacto con otros productos. Si desconoces los ingredientes o la forma de conservación, o tienes dudas sobre si está autorizado para tus aves, déjalo fuera del gallinero. Una lista de verduras o cereales no resuelve esas dudas.
+
+Mantén limpios los [bebederos y comederos](agua-gallinas-ponedoras-bebederos.html) y protege el alimento del acceso de aves silvestres. Son medidas de bioseguridad que recoge el [Senasa de Argentina para la crianza de aves de traspatio](https://www.argentina.gob.ar/noticias/prevencion-de-la-influenza-aviar-claves-sanitarias-para-la-crianza-de-aves-de-traspatio). Esa guía de higiene no autoriza el uso de sobras.
 
 ## Qué evitar siempre
 
-Hay restos que no deben llegar al gallinero en ningún caso: alimentos con moho, frituras muy grasosas, dulces y chocolate, café, aguacate, cebolla y ajo en cantidad, huesos pequeños que se astillan y cualquier comida muy salada o picante. Las papas verdes o con brotes tampoco son seguras por la solanina, y las legumbres crudas o poco cocidas pueden resultar indigestas y contener sustancias que se destruyen con la cocción.
+No ofrezcas alimentos con moho, deteriorados o de olor anormal. La [guía de la Universidad de Kentucky sobre la etiqueta del alimento](https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ASC216.pdf) incluye estas advertencias y explica la importancia de conservarlo en un lugar fresco y seco, protegido de roedores e insectos.
 
-Ojo también con los excesos aunque el alimento sea seguro: demasiado pan o arroz engorda a las gallinas y baja la puesta, y el sobrepeso luego es difícil de corregir. Si alguna gallina tiene diarrea persistente después de introducir sobras nuevas, suspende los extras unos días y observa; si no mejora, consulta la sección de [salud y enfermedades](../enfermedades.html) antes de medicar.
-
-Con criterio, moderación y la norma de tu zona clara, los restos vegetales adecuados son un complemento que entretiene a las gallinas y reduce el desperdicio de casa. El pienso completo sigue siendo la base, y el extra, el premio de la tarde.
+Si alguna gallina presenta diarrea persistente o decaimiento, consulta al veterinario sin esperar a que un cambio de ración lo resuelva. Anota qué comió, cuándo empezó el cambio y cuántas aves están afectadas. Ante la sospecha de una enfermedad de notificación obligatoria, avisa al servicio sanitario de tu localidad. En Argentina, el [Senasa explica cuándo y cómo dar aviso](https://www.argentina.gob.ar/noticias/prevencion-de-la-influenza-aviar-claves-sanitarias-para-la-crianza-de-aves-de-traspatio) ante una sospecha de influenza aviar.
