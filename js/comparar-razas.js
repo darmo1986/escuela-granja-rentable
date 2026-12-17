@@ -6,6 +6,7 @@
   const form = panel.querySelector("form");
   const fields = ["primera", "segunda", "tercera"].map(id => panel.querySelector("#comparar-" + id));
   const output = panel.querySelector("[data-comparar-resultados]");
+  const hint = panel.querySelector("[data-comparar-aviso]");
   const status = panel.querySelector("[data-comparar-estado]");
   const share = panel.querySelector("[data-comparar-copiar]");
   const params = ["raza1", "raza2", "raza3"];
@@ -39,6 +40,8 @@
   function clear() {
     shown = [];
     output.replaceChildren();
+    output.hidden = true;
+    if (hint) hint.hidden = true;
     status.textContent = "";
     share.hidden = true;
   }
@@ -73,7 +76,9 @@
     });
     table.append(body);
     output.replaceChildren(table);
-    status.textContent = "Comparando: " + shown.map(slug => data[slug][0]).join(", ") + ". Desliza la tabla si no cabe en tu pantalla.";
+    output.hidden = false;
+    if (hint) hint.hidden = false;
+    status.textContent = "Comparando: " + shown.map(slug => data[slug][0]).join(", ") + ".";
     share.hidden = false;
   }
   form.addEventListener("submit", function (event) {

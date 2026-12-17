@@ -33,8 +33,8 @@ class VentasNivel(unittest.TestCase):
         self.assertIn('class="gr-barra"', html)
         # El 2 de diciembre de 2026 (7168524c) cambió el texto del hero de la portada.
         # Hoy dice que el curso es gratis, y la descripción lo repite.
-        self.assertIn("Curso gratis de 5 lecciones en vídeo.", html)
-        self.assertIn("curso gratis de 5 lecciones", html)
+        self.assertIn("Curso gratis: cinco lecciones evaluadas y dos vídeos complementarios.", html)
+        self.assertIn("curso gratis con cinco lecciones evaluadas y dos vídeos complementarios", html)
         self.assertNotIn("cuota mensual", html)
         self.assertIn("La tarjeta sigue cobrando 3,00 USD.", (ROOT / "ebooks/index.html").read_text(encoding="utf-8"))
         self.assertLess(html.find("Hazte miembro"), html.find('class="gr-shortcuts"') + 5000)
