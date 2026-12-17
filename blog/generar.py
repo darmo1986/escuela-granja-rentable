@@ -1280,7 +1280,7 @@ def html_banner_estatico(raiz_url, ebook_clave, amazon_tema, tag, precio="", pue
     id_ebook = id_banner("ebook", ebook_clave)
     enlace = con_utm_interno(raiz_url + href, id_ebook)
     guia = (
-        f"{titulo} · 4 guías en PDF a 3 USD cada una"
+        f"{titulo} · guías en PDF a 3 USD cada una"
         if ebook_clave == "pack"
         else f"Ebook en PDF: {titulo}"
     )

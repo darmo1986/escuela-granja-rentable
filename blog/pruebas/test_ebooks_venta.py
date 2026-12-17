@@ -15,6 +15,22 @@ class EbooksVenta(unittest.TestCase):
         self.html = re.sub(r"<!--.*?-->", "", html.split("<script>", 1)[0], flags=re.S)
         self.menu = MENU.read_text(encoding="utf-8")
 
+    def test_disponibilidad_del_selector(self):
+        selector = self.html.split('<section class="ebook-selector"', 1)[1].split('</section>', 1)[0]
+        self.assertIn('Once guías en PDF. Siete están disponibles y cuatro figuran como «Próximamente».', selector)
+        enlaces = re.findall(r'<a href="#([^"]+)"', selector)
+        compra = set(re.findall(r'data-stripe-ebook="([^"]+)"', self.html))
+        muestras = set(re.findall(r'data-muestra-ebook="([^"]+)"', self.html))
+        proximas = {clave for clave, ficha in re.findall(
+            r'<section class="ebook-venta" id="([^"]+)">(.*?)</section>', self.html, re.S)
+            if 'class="ebook-proximamente" disabled' in ficha}
+        self.assertEqual(len(enlaces), 11)
+        self.assertEqual(len(compra), 7)
+        self.assertEqual(muestras, compra)
+        self.assertEqual(len(proximas), 4)
+        self.assertTrue(compra.isdisjoint(proximas))
+        self.assertCountEqual(enlaces, compra | proximas)
+
     def test_siete_ebooks_a_tres_y_premium_a_29(self):
         self.assertIn("Cada ebook disponible cuesta 3,00 USD.", self.html)
         self.assertIn('href="../premium.html"', self.html)
