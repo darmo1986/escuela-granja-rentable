@@ -19,6 +19,12 @@ exclude:
   - apps-script/Codigo.gs
   - apps-script/*.html
   - _archivo-tienda
+
+  - tienda
+
+  - recomendados.html
+
+  - comparativas
   - _articulos
   - blog/plantillas
   - blog/pruebas
