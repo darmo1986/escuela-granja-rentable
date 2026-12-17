@@ -1,42 +1,46 @@
 ---
-titulo: "Gallo viejo: cuándo toca relevar al reproductor"
-titulo_seo: "Gallo viejo: cuándo relevar al reproductor"
-descripcion: "Señales de que tu gallo reproductor envejece: menos montas, peor nacimiento, pluma y patas gastadas, y cómo planificar su relevo sin peleas."
+titulo: "Gallo viejo: cuándo valorar el relevo del reproductor"
+titulo_seo: "Gallo viejo: cuándo valorar el relevo del reproductor"
+descripcion: "Cómo comparar huevos incubados, desarrollo y nacimientos antes de atribuir una mala tanda a la edad del gallo reproductor."
 categoria: gallos
 fecha: 2026-12-15
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/elegir-gallo-reproductor.webp"
 imagen_og: "img/blog/elegir-gallo-reproductor-og.webp"
-imagen_alt: "Gallo reproductor adulto de plumaje multicolor observando el gallinero desde la hierba"
+imagen_alt: "Gallo de cuello dorado, pecho oscuro y cola verde iridiscente sobre la hierba"
+imagen_credito: "Foto: Žiga, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rooster-1.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. La imagen no acredita fertilidad ni parentesco."
+guia: ninguna
 relacionados:
   - elegir-gallo-reproductor
   - gallinas-por-gallo
   - introducir-gallo-nuevo
 ---
 
-Un buen gallo reproductor no dura para siempre. Con los años monta menos, fecunda peor y pierde presencia ante el lote: las gallinas lo respetan menos y, si hay gallos jóvenes cerca, empiezan las disputas. Relevarlo a tiempo —antes de que los nacimientos se desplomen— mantiene estable la fertilidad del gallinero sin sobresaltos.
+Si nacen menos pollitos, ¿toca cambiar de gallo? Antes de buscar un sustituto, separa dos preguntas. ¿En cuántos huevos viste desarrollo? ¿Cuántos pollitos llegaron a nacer? Las respuestas ayudan a decidir qué revisar primero.
 
-## Señales de que el gallo envejece
+## Qué papel tiene la edad del gallo
 
-Ninguna señal aislada condena a un gallo, pero varias juntas dibujan un relevo necesario:
+La Universidad Estatal de Misisipi incluye la edad del macho entre las causas que conviene investigar cuando aumentan los huevos sin desarrollo visible. También señala la época del año, la alimentación de los reproductores, las interferencias entre machos y las condiciones de almacenamiento de los huevos.
 
-- **Monta menos y con menos decisión.** Pasa más tiempo comiendo y descansando, persigue poco a las gallinas y a veces intenta la monta sin completarla.
-- **Empeoran los nacimientos.** Con el mismo manejo de incubación, nacen menos pollitos por tanda. Antes de culpar al gallo, confirma que el problema no está en la [elección y evaluación del reproductor](elegir-gallo-reproductor.html): edad, salud y manejo cuentan tanto como la genética.
-- **Pluma apagada y cola rala.** La muda se vuelve lenta e incompleta y el plumaje pierde brillo aunque coma bien.
-- **Patas y espolones gastados.** Cojeras leves, escamas levantadas o espolones torcidos le quitan movilidad para la monta; revisa los [cuidados y recorte de espolones](espolones-gallo-cuidado-recorte.html) antes de darlo por acabado.
-- **Pierde autoridad.** Las gallinas se dispersan cuando canta, los jóvenes lo desafían y aumentan las riñas. Repasa cuántas [gallinas por gallo](gallinas-por-gallo.html) corresponden a tu caso: un lote demasiado grande acelera el desgaste del viejo.
-- **Adelgaza o se apaga.** Pechuga marcada, cresta pálida o decaimiento general piden revisión sanitaria antes que relevo: la edad no explica por sí sola una caída brusca.
+Observa si el gallo se mueve con normalidad, si logra completar las montas y si otros machos lo interrumpen. Si pierde peso, cojea o se muestra decaído, consulta al veterinario. El aspecto de la cola y el tamaño de los espolones dicen poco sobre el resultado de una tanda.
 
-## Confirma con registros, no con impresiones
+## Cómo comparar las tandas
 
-Anota durante un par de meses: huevos recogidos por semana, huevos cargados en cada tanda y pollitos nacidos. Si el porcentaje de nacimiento baja tanda tras tanda con las mismas gallinas, el mismo alimento y la misma incubadora, el gallo es el principal sospechoso. Sin registros es fácil culpar al macho de un fallo de manejo —o al revés, mantener un reproductor agotado un año de más—.
+Anota por separado los huevos recogidos, los que llegaron a la incubadora, los que mostraron desarrollo al mirarlos a contraluz y los pollitos nacidos. Registra el día de la observación y deja aparte los casos dudosos.
 
-## Cómo planificar el relevo sin peleas
+- **Si aumentan los huevos claros**, revisa el intervalo entre la recogida y la carga, el almacenamiento y lo que observaste en el lote reproductor. Un huevo puede verse claro si el desarrollo se detuvo muy pronto.
+- **Si viste desarrollo y después hubo pocas eclosiones**, revisa las anotaciones de [temperatura y humedad](temperatura-humedad-incubar.html), volteo y ventilación de esa tanda.
+- **Si incubaste menos huevos**, compara la proporción. Divide los pollitos nacidos entre los huevos cargados y multiplica por cien. Ese porcentaje mide nacimientos sobre huevos incubados. Para conocer la fertilidad hace falta saber cuántos huevos estaban fecundados.
 
-1. **Cría al sustituto con antelación.** Elige un pollo vigoroso de tus mejores gallinas y dale tiempo a madurar: un gallito impuesto antes de tiempo recibe palizas y no cubre bien.
-2. **Cuarentena y observación.** Todo macho que venga de fuera —comprado o regalado— pasa por su [plan de entrada e introducción](introducir-gallo-nuevo.html): aislamiento, revisión sanitaria y presentación gradual.
-3. **No mezcles dos gallos adultos de golpe.** El viejo defiende su territorio y el joven también. Separa recintos con contacto visual unos días y junta solo con espacio suficiente y varios comederos.
-4. **Decide el destino del veterano.** Un gallo viejo aún sirve como guardián de un lote de descarte o como compañía en un corral sin reproducción. No lo sueltes al campo ni lo regales como reproductor sin decir su edad real.
-5. **Dale margen al nuevo.** Evalúa al sustituto una temporada completa de nacimiento antes de declararlo titular: la primera ilusión con un gallo joven también necesita números.
+## Cómo planificar el relevo
 
-Relevar a tiempo es cuidar el gallinero: ni aferrarse al gallo de siempre cuando ya no cubre, ni cambiarlo cada año por capricho. Con registros sencillos y un relevo planificado, la fertilidad del lote no tiene por qué resentirse.
+Si los resultados se repiten en tandas comparables y ya revisaste el manejo, valora la [elección del reproductor](elegir-gallo-reproductor.html) y el estado del lote con un profesional. Antes de traer otro gallo, prepara un alojamiento para el veterano y otro separado para el recién llegado.
+
+Si el nuevo gallo procede de otra explotación, consulta las medidas de cuarentena antes de [introducirlo en el grupo](introducir-gallo-nuevo.html). Anota la fecha del cambio. Las gallinas pueden conservar esperma de una monta anterior, de modo que la fecha del relevo por sí sola no acredita la paternidad de los primeros pollitos.
+
+## Fuentes
+
+- Mississippi State University Extension, [Hatching Quality Chicks, apartados Testing for Fertility y Hatching Failures](https://extension.msstate.edu/publications/hatching-quality-chicks). Interpretación de huevos claros y causas de fallos de eclosión.
+- University of Maine Cooperative Extension, [Hatching Your Own Chicks, boletín 2072](https://extension.umaine.edu/publications/2072e/). Persistencia de la fertilidad al cambiar de macho.
+- Virginia Cooperative Extension, [Biosecurity, apartado 3, página 2](https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/APSC/apsc-200/APSC-200.pdf#page=2). Separación de las aves de nueva incorporación.
