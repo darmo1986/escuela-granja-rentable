@@ -12,7 +12,6 @@ producto: comedero-tolva
 imagen: img/blog/cuantas-gallinas-30-huevos.webp
 imagen_alt: "Bandada de gallinas ponedoras marrones en un corral verde con una caja de huevos frescos en primer plano"
 imagen_og: img/blog/cuantas-gallinas-30-huevos-og.webp
-video: pdV73hB_mU8
 red: ""
 guia: empezar
 relacionados:
