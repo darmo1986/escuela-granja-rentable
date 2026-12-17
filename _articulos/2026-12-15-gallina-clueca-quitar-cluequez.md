@@ -4,6 +4,7 @@ titulo_seo: "Gallina clueca: quitar la cluequez sin crueldad"
 descripcion: "Cómo reconocer una gallina clueca, distinguirla de una enferma y quitar la cluequez paso a paso sin crueldad, o aprovecharla con huevos fértiles."
 categoria: ponedoras
 fecha: 2026-12-15
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/gallina-clueca-vs-incubadora.webp"
 imagen_og: "img/blog/gallina-clueca-vs-incubadora-og.webp"
@@ -67,11 +68,11 @@ Debe estar sana, en buena condición y sin parásitos externos visibles. Prepár
 
 - **Traslado al anochecer y con calma**, primero con huevos de mentira para comprobar que acepta el nuevo nido.
 - **Huevos fértiles todos a la vez** cuando esté firme. No añadas huevos nuevos días después: nacerían más tarde, cuando la madre ya esté atendiendo a los primeros pollitos. Marca la fecha de inicio.
-- **Solo los que pueda cubrir por completo.** Una gallina grande puede cubrir alrededor de 10 a 12 huevos de su tamaño. La FAO advierte que la incubabilidad suele bajar cuando se pasa de 10, según el tamaño de la gallina. Más huevos no significa más pollitos.
+- **Solo los que pueda cubrir por completo.** La FAO advierte que la incubabilidad suele bajar cuando se pasa de 10, según el tamaño de la gallina. Más huevos no significa más pollitos.
 - **Huevos limpios, de forma normal, tamaño medio y sin grietas.** No los laves por rutina, porque puedes dañar la cutícula protectora. Si hay que guardarlos antes, las guías sitúan el almacenamiento prudente en no más de 7 días, en un lugar fresco y estable.
 - **Revisión diaria tranquila:** que sigue sentada, que come y bebe en sus salidas, que el nido está seco y que no hay huevos rotos.
 
-La ovoscopia, mirar el huevo a contraluz, puede ayudar entre los días 7 y 10 si sabes interpretarla: un huevo en desarrollo suele verse oscuro, con vasos y la mancha del embrión; uno infértil se ve claro. Retira los claros con rapidez, sin enfriar al resto ni pelearte con la gallina.
+La ovoscopia, mirar el huevo a contraluz, puede ayudar entre los días 7 y 10 si sabes interpretarla: un huevo en desarrollo suele verse oscuro, con vasos y la mancha del embrión; un huevo claro puede ser infértil o haber dejado de desarrollarse al principio. Si tienes dudas, evita tomar una decisión basándote en una sola observación.
 
 La eclosión llega alrededor del día 21, con pequeñas variaciones. En los últimos días, molesta lo menos posible: no rompas cáscaras por impaciencia ni ayudes a salir a un pollito solo porque te parece que tarda. Ayudar mal puede desgarrar membranas y provocar sangrado. Intervén solo si hay un peligro claro. Para la máquina, tienes la [guía de volteo de huevos](volteo-huevos-incubadora.html) y la de [los últimos días de incubación y la eclosión](ultimos-dias-incubacion-eclosion.html).
 
@@ -89,7 +90,7 @@ No hay un plazo único. Con corral ventilado de rejilla, agua y comida, muchas m
 
 ### ¿Funciona meterla en agua fría?
 
-No lo hagas. La fuente veterinaria consultada lo califica de cruel. El método con criterio es retirar huevos, cambiar el escenario y, si persiste, rejilla ventilada con agua, comida y sombra.
+Evita los baños fríos. La Universidad de Kentucky aconseja recoger los huevos con frecuencia y limitar el acceso al nido por la noche. Mantén siempre el agua y el alimento a su alcance.
 
 ## Fuentes
 
@@ -98,8 +99,7 @@ No lo hagas. La fuente veterinaria consultada lo califica de cruel. El método c
 - University of Arizona Cooperative Extension, [Nine Common Reasons Your Hens Aren't Laying, 2026](https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying).
 - FAO, [Small-scale poultry production, capítulo 5: Incubation and Hatching](https://www.fao.org/4/Y5169E/y5169e06.htm).
 - University of Maine Cooperative Extension, [Bulletin 2072: Hatching Your Own Chicks](https://extension.umaine.edu/publications/2072e/).
-- University of Maryland Extension, [Hatching Eggs at Home, FS-1114, 2020](http://extension.umd.edu/sites/extension.umd.edu/files/publications/HatchingEggsAtHome_FS-1114_ada.pdf).
+- University of Maryland Extension, [Hatching Eggs at Home, FS-1114, 2020](https://extension.umd.edu/sites/extension.umd.edu/files/publications/HatchingEggsAtHome_FS-1114_ada.pdf).
 - PoultryDVM, [Broodiness in Chickens](https://www.poultrydvm.com/condition/broodiness).
-- The Webinar Vet, [seminario veterinario sobre problemas comunes de cría en pollos de traspatio](https://es.thewebinarvet.com/videos/common-husbandry-issues-and-the-approach-to-post-mortem-examination-of-backyard-chickens).
 
-Fuentes consultadas el 15 de diciembre de 2026. Cuando discrepan en plazos, esta guía da el rango y no promete un resultado.
+Los plazos proceden de las guías citadas y pueden variar de una gallina a otra.
