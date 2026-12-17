@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventilación del gallinero | Granja Rentable</title>
+<meta name="description" content="Compara el caudal orientativo para gallinas o codornices con tus entradas y salidas altas de aire.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://granjarentable.com/medir/ventilacion-avicola.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="medicion.css">
+<script defer src="comun.js"></script><script defer src="ventilacion.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div><a href="../index.html"><img src="../img/logo-claro.svg" alt="" width="42" height="42">Granja Rentable</a><a href="../app.html">Zona de apps</a></div></header>
+<main id="contenido">
+<div class="intro">
+<p class="eyebrow">Mediciones de granja · Gratis</p>
+<h1>Ventilación del gallinero</h1>
+<p>Compara el caudal orientativo de aire exterior con el paso libre de tus entradas y salidas altas. Es una ayuda de planificación. No sustituye un proyecto de ingeniería ni el consejo veterinario.</p>
+<nav class="shortcuts" aria-label="En esta herramienta">
+<a href="#metodo">Cómo medir las aberturas</a><a href="#hojas">PDF y Excel</a><a href="#formulas">Fórmulas y fuentes</a>
+</nav>
+</div>
+<noscript><p class="note">Activa JavaScript para calcular aquí o utiliza las hojas de abajo.</p></noscript>
+<div class="layout">
+<form id="medir" novalidate autocomplete="off" aria-label="Ventilación del gallinero">
+<fieldset><legend><b>1</b>Lote y referencia</legend><div class="grid"><label>Especie<select name="especie" required><option>Gallinas</option><option>Codornices</option></select></label><label>Número de aves<input name="aves" type="text" inputmode="numeric" maxlength="18" required></label>
+<label class="full">Escenario de cálculo<select name="escenario" required aria-describedby="alcance">
+<option value="">Elige una referencia</option>
+<option data-grupo="Gallinas" value="hl10">Hy-Line Brown · 19+ semanas · 10 °C</option>
+<option data-grupo="Gallinas" value="hl21">Hy-Line Brown · 19+ semanas · 21 °C</option>
+<option data-grupo="Gallinas" value="hl32">Hy-Line Brown · 19+ semanas · 32 °C</option>
+<option data-grupo="Codornices" value="frio">Adultas · Mínimo en frío o clima templado</option>
+<option data-grupo="Codornices" value="calor">Adultas · Máximo en calor húmedo</option>
+<option value="propio">Objetivo técnico propio</option>
+</select></label>
+<p class="hint full" id="alcance"></p><label>Peso promedio por ave (g)<input name="peso" type="text" inputmode="decimal" maxlength="18" required></label><label>Caudal total objetivo (m³/h)<input name="objetivo" type="text" inputmode="decimal" maxlength="18" required></label></div></fieldset><fieldset><legend><b>2</b>Dimensiones interiores</legend><div class="grid"><label>Largo (m)<input name="largo" type="text" inputmode="decimal" maxlength="18" required></label><label>Ancho (m)<input name="ancho" type="text" inputmode="decimal" maxlength="18" required></label><label>Altura media (m)<input name="alto" type="text" inputmode="decimal" maxlength="18" required><small>Usa el promedio interior si el techo tiene pendiente.</small></label></div></fieldset><fieldset><legend><b>3</b>Entradas altas</legend><p class="hint">Cuenta solo las aberturas por encima de las aves y de las perchas. Usa el espacio libre de paso, descontando mallas y obstáculos.</p><div class="grid"><label>Número de entradas<input name="entrada" type="text" inputmode="numeric" maxlength="18" required><small>Usa 0 si no hay ninguna.</small></label><label>Velocidad media (m/s)<input name="entradaV" type="text" inputmode="decimal" maxlength="18"><small>Opcional. Medida en la entrada, perpendicular al paso del aire.</small></label><label>Ancho libre por hueco (cm)<input name="entradaAncho" type="text" inputmode="decimal" maxlength="18" required></label><label>Alto libre por hueco (cm)<input name="entradaAlto" type="text" inputmode="decimal" maxlength="18" required></label></div></fieldset><fieldset><legend><b>4</b>Salidas altas</legend><div class="grid"><label>Número de salidas<input name="salida" type="text" inputmode="numeric" maxlength="18" required><small>Usa 0 si no hay ninguna.</small></label><label>Velocidad media (m/s)<input name="salidaV" type="text" inputmode="decimal" maxlength="18"><small>Opcional. Medida en la salida, perpendicular al paso del aire.</small></label><label>Ancho libre por hueco (cm)<input name="salidaAncho" type="text" inputmode="decimal" maxlength="18" required></label><label>Alto libre por hueco (cm)<input name="salidaAlto" type="text" inputmode="decimal" maxlength="18" required></label></div></fieldset><label class="check"><input type="checkbox" name="altas">Confirmo que todos los huecos incluidos están por encima de las aves y las perchas.</label>
+<p class="note">Incluye ambos lados por separado. Sin velocidad medida, la calculadora muestra la velocidad que exigiría el área existente. No puede confirmar el caudal real.</p>
+<p class="hint">Usa coma o punto decimal, sin separadores de miles. Tus datos se calculan aquí, sin cuenta y sin enviarlos al servidor.</p>
+<p role="alert" class="error" id="error" hidden></p>
+<div class="buttons"><button type="submit" disabled>Comparar ventilación</button><button type="reset" class="secondary">Limpiar</button></div>
+</form>
+<aside aria-label="Resultados y descargas">
+<section class="result" id="espera"><p class="eyebrow">Antes de calcular</p><h2>Elige una referencia y mide las aberturas altas.</h2><p>Una ventana abierta no indica por sí sola cuántos metros cúbicos de aire se renuevan por hora. La dirección del flujo, las mallas, la presión y el viento influyen.</p><a class="btn" href="#medir">Ingresar mis datos</a></section>
+<section class="result" id="resultado" tabindex="-1" aria-labelledby="lectura" hidden>
+<h2 id="lectura">Resultado del lote</h2><div id="datos" aria-live="polite"></div>
+<button type="button" id="editar">Editar datos</button><button type="button" id="imprimir">Imprimir resultado</button>
+</section>
+<section class="box downloads" id="hojas">
+<h2>Hojas para tu granja</h2>
+<p>Anota las dimensiones, revisa los dos lados de la nave y lleva la lista de comprobación al gallinero.</p>
+<a class="btn" href="../descargas/ventilacion-avicola.pdf" download>PDF para imprimir</a>
+<a class="btn secondary" href="../descargas/ventilacion-avicola.xlsx" download>Excel con fórmulas</a>
+</section>
+<section class="box" id="metodo"><h2>Cómo medir las aberturas</h2><ol>
+<li>Mide el interior de la nave. Ubica la percha más alta y el nivel superior ocupado por las aves. Excluye del cálculo los huecos por debajo de ese nivel.</li>
+<li>Separa las entradas de aire exterior de las salidas. En cada lado mide el ancho y la altura <strong>libres</strong> de un hueco rectangular y cuenta los iguales. Si hay una malla, usa el área libre que indique el fabricante.</li>
+<li>Si los huecos son distintos, suma sus áreas libres en cm² por lado. Usa un rectángulo equivalente de la misma área y cantidad 1. Si no conoces el paso libre de la malla, consulta su ficha antes de calcular.</li>
+<li>Con anemómetro, toma varias lecturas perpendiculares distribuidas por el paso libre. Usa la velocidad media en cada lado, ponderada por área si los huecos difieren. Deja en blanco lo que no mediste.</li>
+<li>Repite con distintas condiciones de viento y temperatura. Comprueba que el aire se distribuya sin corrientes directas sobre las aves. Mide el amoniaco por separado.</li>
+</ol></section>
+</aside>
+</div>
+<div class="guide"><section class="box" id="formulas"><h2>Fórmulas y fuentes</h2><p><b>Gallinas Hy-Line Brown de 19 semanas o más.</b> Divide el número de aves entre 1.000 y multiplica el resultado por cada extremo del intervalo. A 10 °C se usan 3.060–4.250, a 21 °C 5.100–6.800 y a 32 °C 9.340–12.000 m³/h por 1.000 aves. Son tres escenarios separados, sin interpolar.</p>
+<p>Se conserva la columna métrica de <a href="https://www.hyline.com/Upload/Resources/TU%20HEAT%20SPN.pdf#page=5">Hy-Line, figura 6</a>, igual que en la <a href="../blog/ventilacion-amoniaco-gallinero.html">guía de ventilación y amoniaco</a>. Las conversiones desde la columna en pies cúbicos por minuto difieren ligeramente por redondeo. El mínimo por peso de ISA citado en la guía es otra referencia y no se combina con estas cifras.</p>
+<p><b>Codornices adultas.</b> Multiplica las aves por el peso promedio en gramos y divide entre 1.000 para obtener kg de peso vivo. Aplica al lote 0,4–0,5 m³/h por kg para el mínimo en frío o clima templado, o 5–6 m³/h por kg para la capacidad máxima en calor húmedo. Son referencias históricas de <a href="https://avys.omu.edu.tr/storage/app/public/msarica/110431/quail%20production%20systems.pdf#page=55">Shanaway, FAO, 1994, págs. 46 y 47</a> (<a href="https://agris.fao.org/search/en/providers/122621/records/647228b569d6cbfdd4a36735">ficha bibliográfica</a>). Confirma su aplicación local con un profesional.</p>
+<p><b>Volumen (m³)</b> = largo × ancho × altura media. Las renovaciones equivalentes por hora son el caudal objetivo dividido entre el volumen. <b>Área libre (m²)</b> = cantidad × ancho libre (cm) × alto libre (cm) ÷ 10.000.</p>
+<p><b>Caudal por lado (m³/h)</b> = 3.600 × área efectiva (m²) × velocidad media (m/s). Despejando, área requerida = caudal objetivo ÷ (3.600 × velocidad). Sin velocidad conocida, velocidad teórica = caudal objetivo ÷ (3.600 × área). Las aberturas trabajan en serie. Un ventilador que solo mueve aire interior no aporta renovación.</p>
+<p><b>Límites.</b> Es una aproximación para secciones de paso con flujo en un solo sentido. No sirve para corrientes simultáneas opuestas en un mismo hueco. Una medición puntual no predice la ventilación natural del resto del día. Cambiar una abertura puede cambiar la velocidad y la presión. No cortes la pared a partir del resultado. En extracción mecánica comprueba el caudal del equipo a la presión real de trabajo.</p>
+<p>Universidad de Kentucky · <a href="https://afs.mgcafe.uky.edu/poultry/chapter-1-recommendations-based-fan-evaluations">Medición del flujo</a> · <a href="https://afs.mgcafe.uky.edu/poultry/chapter-7-ventilation-system-design">Renovación y diseño</a> · <a href="https://afs.mgcafe.uky.edu/poultry/chapter-7-mechanical-ventilation-systems">Entradas altas y distribución</a>.</p></section></div>
+</main>
+<footer><p>Granja Rentable · Herramientas educativas de avicultura</p>
+<a href="../app.html#herramientas-rapidas">Todas las herramientas</a>
+<a href="desperdicio-pienso.html">Medir el desperdicio de pienso</a><a href="../descargas/">Descargas gratis</a></footer>
+</body></html>

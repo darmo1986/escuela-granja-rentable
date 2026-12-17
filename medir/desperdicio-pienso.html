@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desperdicio de pienso | Granja Rentable</title>
+<meta name="description" content="Calcula los kilos de alimento perdido, su costo y el consumo estimado por ave con pesajes del lote.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="https://granjarentable.com/medir/desperdicio-pienso.html">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="medicion.css">
+<script defer src="comun.js"></script><script defer src="desperdicio.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header><div><a href="../index.html"><img src="../img/logo-claro.svg" alt="" width="42" height="42">Granja Rentable</a><a href="../app.html">Zona de apps</a></div></header>
+<main id="contenido">
+<div class="intro">
+<p class="eyebrow">Mediciones de granja · Gratis</p>
+<h1>Desperdicio de pienso</h1>
+<p>Mide cuánto alimento pierde tu lote, cuánto cuesta y cuántos gramos consume cada ave al día según tus pesajes.</p>
+<nav class="shortcuts" aria-label="En esta herramienta">
+<a href="#metodo">Cómo pesar el pienso</a><a href="#hojas">PDF y Excel</a><a href="#formulas">Fórmulas y fuentes</a>
+</nav>
+</div>
+<noscript><p class="note">Activa JavaScript para calcular aquí o utiliza las hojas de abajo.</p></noscript>
+<div class="layout">
+<form id="medir" novalidate autocomplete="off" aria-label="Desperdicio de pienso">
+<fieldset><legend><b>1</b>Lote y periodo</legend><div class="grid"><label>Especie<select name="especie" required><option>Gallinas</option><option>Codornices</option></select></label><label>Aves al inicio<input name="aves" type="text" inputmode="numeric" maxlength="18" required></label><label>Días completos<input name="dias" type="text" inputmode="numeric" maxlength="18" required></label><label>Aves-día (opcional)<input name="avesDia" type="text" inputmode="numeric" maxlength="18"><small>Si cambió el lote, suma los recuentos de cada día. Si fue estable, déjalo vacío.</small></label></div></fieldset><fieldset><legend><b>2</b>Pesajes netos</legend><p class="hint">Usa kilogramos. Para convertir gramos a kilos, divide entre 1.000. Escribe 0 si pesaste cero.</p><div class="grid"><label>Pienso inicial (kg)<input name="inicio" type="text" inputmode="decimal" maxlength="18" required><small>Lo que ya había en el comedero al empezar.</small></label><label>Pienso servido nuevo (kg)<input name="cargas" type="text" inputmode="decimal" maxlength="18" required><small>Suma solo las recargas del periodo.</small></label><label>Sobrante útil final (kg)<input name="resto" type="text" inputmode="decimal" maxlength="18" required><small>Lo que quedó disponible al cerrar el periodo.</small></label><label>Descarte pesado (kg)<input name="descarte" type="text" inputmode="decimal" maxlength="18" required><small>Derrame y pienso retirado como pérdida. No lo cuentes como sobrante.</small></label></div><p class="note">Si pesaste poca cantidad, 35 g se escriben como 0,035 kg. No sumes cada día el sobrante que pasó al siguiente.</p></fieldset><fieldset><legend><b>3</b>Precio del alimento</legend><div class="grid"><label>Precio por kg<input name="precio" type="text" inputmode="decimal" maxlength="18" required><small>Divide lo pagado por el saco entre sus kilos netos.</small></label><label>Moneda<select name="moneda"><option value="u. m.">Mi moneda (u. m.)</option><option>USD</option><option>MXN</option><option>EUR</option><option>COP</option><option>PEN</option><option>ARS</option><option>CLP</option><option>GTQ</option><option>HNL</option><option>DOP</option><option>CRC</option><option>BOB</option><option>UYU</option><option>PYG</option><option>BRL</option></select><small>Solo cambia la etiqueta. No convierte divisas.</small></label></div></fieldset>
+<p class="hint">Usa coma o punto decimal, sin separadores de miles. Tus datos se calculan aquí, sin cuenta y sin enviarlos al servidor.</p>
+<p role="alert" class="error" id="error" hidden></p>
+<div class="buttons"><button type="submit" disabled>Calcular desperdicio</button><button type="reset" class="secondary">Limpiar</button></div>
+</form>
+<aside aria-label="Resultados y descargas">
+<section class="result" id="espera"><p class="eyebrow">Antes de calcular</p><h2>Pesa el sobrante y el descarte por separado.</h2><p><b>Ejemplo simulado.</b> Si ofreces 20 kg y quedan 1,5 kg útiles, un descarte de 1 kg representa el 5 % del alimento disponible. El consumo estimado es de 17,5 kg.</p><a class="btn" href="#medir">Ingresar mis datos</a></section>
+<section class="result" id="resultado" tabindex="-1" aria-labelledby="lectura" hidden>
+<h2 id="lectura">Resultado del lote</h2><div id="datos" aria-live="polite"></div>
+<button type="button" id="editar">Editar datos</button><button type="button" id="imprimir">Imprimir resultado</button>
+</section>
+<section class="box downloads" id="hojas">
+<h2>Hojas para tu granja</h2>
+<p>Registra hasta siete días seguidos. El sobrante útil pasa al día siguiente una sola vez.</p>
+<a class="btn" href="../descargas/desperdicio-pienso.pdf" download>PDF para imprimir</a>
+<a class="btn secondary" href="../descargas/desperdicio-pienso.xlsx" download>Excel con fórmulas</a>
+</section>
+<section class="box" id="metodo"><h2>Cómo pesar el pienso</h2><ol>
+<li>Trabaja con un solo lote y un tipo de alimento. Usa la misma báscula y descuenta el recipiente vacío en cada pesaje.</li>
+<li>Al empezar, pesa lo que queda en el comedero. Anota por separado cada recarga nueva y el número de aves presentes cada día.</li>
+<li>Recoge el derrame con bandejas limpias bajo los comederos, sin impedir el acceso. Separa cama y excrementos. No sumes el peso de agua ni material ajeno al alimento.</li>
+<li>Pesa el descarte por separado, sin duplicar restos. Si está mojado o mezclado y no puedes aislar el pienso, repite la medición. No devuelvas el descarte al comedero.</li>
+<li>Cierra a la misma hora. Pesa el sobrante aprovechable y comprueba que las pesadas cubran el mismo periodo. Repite con condiciones comparables para evaluar cambios.</li>
+</ol></section>
+</aside>
+</div>
+<div class="guide"><section class="box" id="formulas"><h2>Fórmulas y fuentes</h2><p><b>Disponible</b> = saldo inicial + recargas nuevas. <b>Desperdicio</b> = descarte pesado. Su porcentaje es 100 × descarte ÷ disponible. Es una fracción de lo ofrecido en el periodo, no una tasa universal. Para la semana usa el saldo inicial del primer día y el sobrante del último.</p>
+<p><b>Consumo estimado</b> = disponible − sobrante útil − descarte. Multiplica los kg por 1.000 y divide entre la suma de aves presentes cada día. Con un lote estable, los días multiplicados por el tamaño del lote dan las aves-día. Es un balance de peso, no una medición directa de lo ingerido.</p>
+<p><b>Costo perdido</b> = descarte × precio por kg. Divide entre los días medidos y multiplica por 30 o 365 para las dos proyecciones. Los resultados se redondean al mostrarlos.</p>
+<p>Este método mide pérdidas en el comedero. Para diferencias entre compras y existencias usa el <a href="../descargas/#control-pienso">registro de almacén</a>.</p>
+<h3>Cómo se fundamenta el método</h3>
+<ul>
+<li><a href="https://www.tandfonline.com/doi/pdf/10.1080/23311932.2026.2712690?needAccess=true#page=5">Torghi y colaboradores, codorniz japonesa</a>. Pesaje del derrame en bandejas y cálculo por aves-día.</li>
+<li><a href="https://www.mdpi.com/2077-0472/16/5/547">Da Silva y colaboradores, ponedoras, apartado 2.3</a>. Alimento suministrado y sobrante semanal.</li>
+<li><a href="https://holocron.lib.auburn.edu/handle/10415/9613">Rueda, Universidad de Auburn</a>. Por qué la cama y las excretas distorsionan el pesaje.</li>
+</ul></section></div>
+</main>
+<footer><p>Granja Rentable · Herramientas educativas de avicultura</p>
+<a href="../app.html#herramientas-rapidas">Todas las herramientas</a>
+<a href="ventilacion-avicola.html">Revisar la ventilación</a><a href="../descargas/">Descargas gratis</a></footer>
+</body></html>
