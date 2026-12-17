@@ -17,6 +17,10 @@ const library=fs.readFileSync(path.join(root,'guias.html'),'utf8');
 const links=[...library.matchAll(/data-guide href="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(links.length,new Set(links).size);
 assert(library.includes(links.length+' guías disponibles'));
+assert(links.includes('enfermedades.html'));
+const salud=fs.readFileSync(path.join(root,'enfermedades.html'),'utf8');
+assert(salud.includes('href="enfermedades/parte-observacion-lote.html"'));
+assert(fs.existsSync(path.join(root,'enfermedades/parte-observacion-lote.html')));
 // Maquinaria es accesible desde Guías, pero queda fuera del sitemap y del índice del blog.
 const maquinaria='material-profesional/maquinaria-avicola-profesional.html';
 assert(links.includes(maquinaria));
