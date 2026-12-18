@@ -1,10 +1,10 @@
 ---
 titulo: "Cómo reducir el desperdicio de pienso en el gallinero"
 titulo_seo: "Cómo reducir el desperdicio de pienso en el gallinero"
-descripcion: "Mide derrames y ajusta comederos sin dejar aves sin acceso al alimento. Un registro de siete días para identificar pérdidas reales."
+descripcion: "Pesa lo que se derrama, calcula su costo sin duplicar sobrantes y revisa el comedero. Incluye un ejemplo para usar la calculadora y la hoja semanal."
 categoria: "alimentacion"
 fecha: "2026-11-07"
-actualizado: "2026-11-13"
+actualizado: 2026-12-18
 borrador: false
 imagen: "img/blog/reducir-desperdicio-pienso.webp"
 imagen_og: "img/blog/reducir-desperdicio-pienso-og.webp"
@@ -16,66 +16,59 @@ relacionados:
   - leer-etiqueta-pienso-aves
 ---
 
-Si el saco dura menos, no significa necesariamente que las aves estén comiendo más. Parte del alimento puede acabar en la cama, mojarse o quedar disponible para animales que no forman parte del lote. Antes de cambiar de pienso, observa dónde se pierde.
+Si el saco se acaba antes de lo habitual, mira debajo del comedero antes de cambiar de alimento. ¿Cuánto llegó al pico de las gallinas y cuánto terminó en la cama? Si solo pesas lo que falta en la tolva, las dos cantidades quedan mezcladas.
 
-## Un registro sencillo de siete días
+Separa **lo que quedó disponible para las aves** de **lo que tuviste que retirar como pérdida**. Puedes hacer la cuenta en la [calculadora de desperdicio de pienso](../medir/desperdicio-pienso.html) o imprimir la [hoja de pesajes de siete días, también disponible en Excel](../medir/desperdicio-pienso.html#hojas).
 
-Usa el mismo horario y una báscula adecuada. Anota alimento añadido, cantidad útil que queda en el equipo y pérdidas que puedas recoger y pesar de forma separada. No atribuyas automáticamente toda la desaparición a consumo de las aves.
+## Qué pesar en el gallinero
 
-| Día | Añadido | Restante útil | Derrame observado | Incidencia |
-| --- | --- | --- | --- | --- |
-| Ejemplo hipotético | 2 kg | 0,4 kg | 0,1 kg | Comedero inclinado |
+Elige un corral y un solo tipo de alimento. Incluye todos los comederos del grupo. Si solo puedes medir uno de ellos, identifica el equipo en tu registro y evita atribuir su resultado a todo el lote.
 
-Los datos de ejemplo muestran cómo escribir el registro, no el consumo esperado de un número concreto de gallinas. Si no puedes separar pienso de cama con fiabilidad, registra esa pérdida como una estimación y no como una medición exacta.
+- **Antes de rellenar**, pesa el alimento útil que ya había en los comederos. Pon a cero la báscula con el recipiente vacío antes de cada pesaje.
+- **Durante el día**, apunta cada recarga nueva. Registra cuántas aves hay en el corral.
+- **Para recoger el derrame**, coloca una bandeja limpia donde cae el pienso, siempre que las aves sigan accediendo al comedero sin obstáculos. Pesa por separado lo que debas descartar. No lo devuelvas al depósito.
+- **Al cerrar el día**, pesa el sobrante útil a la misma hora. Si la medición continúa mañana, ese será el saldo de apertura. No lo registres como una nueva recarga.
 
-Con la semana registrada, puedes [estimar cuánto durará tu siguiente saco de pienso](cuanto-dura-un-saco-de-pienso.html).
+Si el derrame se mojó o está mezclado con cama y excrementos que no puedes separar, apunta la incidencia y repite la medición. Anotar cero cuando no pudiste pesar la pérdida haría parecer que el problema desapareció.
 
-## Revisa el equipo
+## Por qué conviene descontar el derrame
 
-- Estabilidad: comprueba si se inclina o se mueve cuando comen.
-- Nivel de llenado: evita rellenar hasta el borde si eso facilita el derrame.
-- Altura y acceso: adapta el equipo al tamaño del grupo y comprueba a las aves pequeñas.
-- Protección: evita que lluvia, suciedad o escarbado estropeen el contenido.
-- Competencia: observa si las aves dominantes impiden comer a otras.
+En [un estudio con ponedoras, apartados 2.2 y 2.3](https://www.mdpi.com/2077-0472/16/5/547), los investigadores midieron cuánto alimento entregaban y cuánto quedaba cada semana. Usaban comederos que reducían los derrames y comprobaron que las pérdidas visibles eran mínimas. En tu gallinero podría pasar algo distinto.
 
-La guía de Minnesota para pollitas recomienda ajustar comederos durante el crecimiento y evitar llenarlos excesivamente. Aplica las instrucciones del modelo concreto: una altura útil para una adulta no sirve automáticamente para pollitos.
+[Mendes y colaboradores, en la página 2 de su estudio con pollitas y ponedoras](https://pure.ilvo.be/ws/portalfiles/portal/3253087/Mendes_et_al._2012_Transactions_of_the_ASABE.pdf#page=2), recogieron y pesaron el pienso derramado que quedaba en el fondo de las cámaras experimentales. Luego lo descontaron al calcular la ingesta. En un corral con cama, parte del alimento puede perderse sin que logres recuperarlo. Por eso el consumo que calculas es una estimación.
 
-## Cambia una cosa y vuelve a medir
+## Dos días de pesajes sin contar dos veces el sobrante
 
-Si el comedero está inestable, corrige primero ese problema. Registra el cambio y repite la observación. Si modificas simultáneamente pienso, equipo y horarios, después será difícil saber qué causó la diferencia.
+Imagina un lote de 20 gallinas durante dos días completos. Los datos son ficticios y sirven para practicar la cuenta. Todos los pesos están en kilogramos.
 
-Ejemplo económico hipotético: evitar una pérdida medida de 0,1 kg al día, con alimento a 0,60 €/kg, equivale a 0,06 € diarios. La cuenta permite valorar una mejora; no promete que tu gallinero pierda esa cantidad ni que un producto genere ese ahorro.
+| Pesaje | Día 1 | Día 2 |
+| --- | --- | --- |
+| Saldo inicial | 0,40 | 0,30 |
+| Recargas nuevas | 2,00 | 2,60 |
+| Sobrante útil al cierre | 0,30 | 0,55 |
+| Descarte pesado | 0,10 | 0,15 |
 
-## Preguntas frecuentes
+Fíjate en los 0,30 kg que quedan la primera tarde. A la mañana siguiente siguen ahí. Para calcular el periodo completo solo necesitas el saldo del primer día, las dos recargas, el último sobrante y ambos descartes.
 
-### ¿Puedo recoger el pienso del suelo y devolverlo al depósito?
+- **Disponible en el periodo.** Al sumar 0,40 + 2,00 + 2,60 obtienes 5 kg.
+- **Desperdicio medido.** Los descartes suman 0,25 kg. Al dividir 0,25 entre 5 y multiplicar por 100 obtienes el 5 % del alimento disponible.
+- **Consumo estimado.** Al restar a los 5 kg el sobrante útil de 0,55 kg y el descarte de 0,25 kg quedan 4,20 kg.
+- **Promedio por ave y día.** Los 4.200 gramos se reparten entre 40 aves-día, porque hubo 20 gallinas cada día. El resultado es 105 gramos por ave y día.
 
-No lo hagas si está húmedo, sucio o contaminado. La reducción de pérdidas debe empezar antes de que el alimento se deteriore.
+Estas cantidades ilustran el cálculo. No indican cuánto debe comer una gallina ni qué pérdida sería aceptable. Si cambió el número de aves, suma los recuentos diarios como explica la [fórmula de la calculadora](../medir/desperdicio-pienso.html#formulas).
 
-### ¿Reducir el acceso ahorra alimento?
+## Dónde buscar la causa
 
-Dejar aves sin comer no es corregir desperdicios. Verifica acceso suficiente y una alimentación apropiada para su fase.
+**Si el derrame aparece al rellenar**, mira hasta dónde llega el alimento. La [Universidad de Minnesota explica cómo ajustar las tolvas durante la recría](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets). Revisa el nivel de llenado y el tamaño del equipo sin limitar la cantidad disponible para las aves.
 
-## Fuente y siguiente paso
+**Si las pequeñas se quedan fuera**, observa cómo alcanzan el borde. Para gallinas de distintos tamaños que comparten equipo, la [Universidad Estatal de Oregón recomienda considerar a las más pequeñas al ajustar la altura](https://extension.oregonstate.edu/catalog/pnw-477-how-feed-your-laying-hens). Si tienes un comedero de pedal, observa también si pueden abrirlo y mantenerlo abierto mientras comen.
 
-[Universidad de Minnesota: criar pollitas](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets). Si crías para engorde, separa pérdidas e ingesta antes de interpretar la [conversión alimenticia](conversion-alimenticia-pollos-engorde.html).
+**Si un plato derrama más que los demás**, compara la altura del borde respecto al piso en cada punto. La [extensión de Alabama describe cómo los desniveles de la cama afectan el acceso a los platos en líneas de alimentación](https://www.aces.edu/blog/topics/commercial-poultry/managing-uniformity-in-rearing-feeder-space-and-feed-distribution/). Revisa el apoyo antes de cambiar toda la instalación.
 
-Cuando ya sepas los kilos que sí se comieron, pasa tu precio a la [calculadora de coste por docena](../calculadoras.html#coste-docena) o compara dos sacos en [precio por kilo](../calculadoras.html#sacos). Si el vídeo era de ahorro de pienso, el destino es [desde YouTube: alimentación](../youtube/alimentacion.html). La guía general de la ración está en [qué comen las ponedoras](alimentacion-gallinas-ponedoras.html).
+## Comprueba si el ajuste funcionó
 
+Corrige un problema y vuelve a pesar durante un periodo comparable. Mantén el mismo método de recogida. Si una bandeja nueva captura más grano, el descarte medido puede aumentar aunque las aves derramen lo mismo.
 
-## Si estás valorando un comedero de pedal
+Para calcular el dinero perdido, multiplica los kilos descartados por el precio por kilo. En un ejemplo hipotético, evitar una pérdida de 0,1 kg al día con alimento a 0,60 €/kg equivale a 0,06 € diarios. Comprueba el resultado con tus pesajes antes de atribuirle un ahorro al equipo.
 
-Antes de cambiar el equipo, registra dónde se pierde pienso y comprueba si un ajuste del comedero actual resuelve el problema. Si necesitas comparar opciones, consulta los [criterios para elegir un comedero de pedal](../tsr/tsr-comederos-antirratas.html) y la [comparación de tres modelos del catálogo](../comparativas/comparativa-comederos-pedal-antirratas.html). La capacidad por sí sola no demuestra un ahorro ni la adecuación a todas tus aves.
-
-La [hoja semanal de puesta y pienso](../hoja-registro-puesta.html) es gratuita. Anota la fecha de cualquier cambio y distingue el gasto de pienso de los demás costes de producción.
-
-## Material que te hace falta para reducir derrames de pienso
-
-Estos diseños permiten comparar formas de acceso y comprobar las pérdidas antes y después de un cambio.
-
-- [Comedero de pedal Grandpa's Feeders 20 lb antirratas](../tienda/p/comedero-de-pedal-grandpa-s-feeders-20-lb-antirratas/) — apertura por pedal para limitar el acceso al depósito; verifica que las aves lo accionen.
-- [Comedero de pedal RentACoop 25 lb antirratas](../tienda/p/comedero-de-pedal-rentacoop-25-lb-antirratas/) — otra opción de pedal para comparar capacidad y acceso.
-- [Kit de comedero automático de 6 puertos, sin desperdicio](../tienda/p/kit-de-comedero-automatico-de-6-puertos-sin-desperdicio/) — para montar un comedero con seis puntos de acceso.
-- [Kit de 4 bocas para comedero de cubo](../tienda/p/kit-de-4-bocas-para-comedero-de-cubo/) — para adaptar un cubo con cuatro puntos de alimentación.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Anota el cambio en la [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). Con un registro comparable podrás [estimar cuánto durará el siguiente saco](cuanto-dura-un-saco-de-pienso.html) y revisar el [costo por docena](../calculadoras.html#coste-docena). Si crías pollos de engorde, identifica las pérdidas antes de interpretar la [conversión alimenticia](conversion-alimenticia-pollos-engorde.html).
