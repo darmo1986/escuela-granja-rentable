@@ -15,7 +15,7 @@ relacionados:
 
 ## Malla Land Guard de 1/2 pulgada: qué verificar
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: comparación de páginas de fabricante; no se instaló ni probó ninguna malla.*
+*Autora: Equipo editorial de Granja Rentable. Revisión editorial: Juan Pablo González García, creador de contenido educativo de avicultura (Granja Rentable). Revisión documental: 5 de noviembre de 2026. Método: comparación de páginas de fabricante; no se instaló ni probó ninguna malla.*
 
 "Hardware cloth" suele referirse a una malla metálica soldada con aberturas relativamente pequeñas. Sirve como una de las piezas de un recinto, pero ni el nombre ni el tamaño de la abertura demuestran que un gallinero sea a prueba de depredadores. El resultado también depende del soporte, uniones, fijaciones, perímetro, material y ejecución del montaje.
 
@@ -31,18 +31,3 @@ El fabricante comparable Fencer Wire recomienda guantes al cortar y manipular bo
 **Criterios de compra:** abertura, calibre, galvanizado o recubrimiento, ancho y largo del rollo, peso, tipo de soldadura y contenido real del paquete. Calcula área útil incluyendo solapes y aberturas; compara costo solo con variantes verificadas. La abertura de media pulgada, incluso si se confirma, no garantiza resistencia frente a un animal concreto.
 
 **Conclusión documental:** la línea oficial de Land Guard ofrece malla galvanizada de media pulgada, pero la variante exacta del catálogo aún no está identificada. No se hace recomendación del rollo de 48 × 100 pies hasta resolverlo.
-
-### Ver en Amazon
-
-[Consultar la ficha exacta en Amazon — variante Land Guard de 16" × 25 ft, 1/2"](https://www.amazon.com/dp/B0CP83KPD2?tag=granjarentabl-20)
-
-*Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. Ojo: el enlace lleva a la variante de 16" × 25 ft, 1/2" (ASIN verificado el 4 de noviembre de 2026), no al rollo de 48" × 100 ft del catálogo, que sigue sin confirmar. Amazon bloqueó la re-verificación el 5 de noviembre; confirma las dimensiones en la ficha antes de comprar.*
-
-## Material que te hace falta para proteger las aberturas del gallinero
-
-Revisa la resistencia del material, las uniones y los anclajes; ninguna malla garantiza por sí sola la protección.
-
-- [Malla galvanizada Land Guard 1/2" para gallinero (19 gauge)](../tienda/p/malla-galvanizada-land-guard-1-2-para-gallinero-19-gauge/) — para consultar el modelo y las dimensiones de la malla.
-- [Bridas metálicas de acero inoxidable 304 (50 uds.) con tijeras](../tienda/p/bridas-metalicas-de-acero-inoxidable-304-50-uds-con-tijeras/) — para fijaciones auxiliares compatibles; comprueba que no queden puntas peligrosas y usa anclajes estructurales adecuados.
-
-[Ver todo el material para el gallinero →](../tienda/)

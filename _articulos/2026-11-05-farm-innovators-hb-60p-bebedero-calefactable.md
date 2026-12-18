@@ -14,7 +14,7 @@ relacionados:
 
 ## Farm Innovators HB-60P: guía del bebedero
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: comparación de fichas y manuales oficiales; no se realizó una prueba bajo condiciones de clima.*
+*Autora: Equipo editorial de Granja Rentable. Revisión editorial: Juan Pablo González García, creador de contenido educativo de avicultura (Granja Rentable). Revisión documental: 5 de noviembre de 2026. Método: comparación de fichas y manuales oficiales; no se realizó una prueba bajo condiciones de clima.*
 
 El HB-60P combina un depósito para aves y un calentador eléctrico. Según la ficha de Farm Innovators, tiene capacidad de 2 galones, consume 60 W, incorpora termostato y tres nipples laterales; el fabricante anuncia que puede acomodar hasta 15 aves. Esa cifra depende del lote y no debe interpretarse como garantía de que el agua alcance durante un número fijo de días.
 
@@ -30,18 +30,3 @@ Desconecta el equipo cuando no se use y durante el tiempo cálido, e inspecciona
 Criterios de compra: voltaje y toma disponible, consumo de 60 W, capacidad, número y ubicación de puntos de bebida, limpieza, ambiente de uso y límites de temperatura. La comparación con K&H describe datos publicados por cada marca; no es una prueba ni un ranking.
 
 Conclusión documental: el HB-60P puede ser candidato si necesitas calefacción eléctrica y tu instalación cumple los requisitos del manual. No repetimos la promesa promocional de que "el agua no se congela en invierno".
-
-### Ver en Amazon
-
-[Consultar la ficha exacta en Amazon](https://www.amazon.com/dp/B07CRHYKJF?tag=granjarentabl-20)
-
-*Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar la ficha antes de comprar.*
-
-## Material que te hace falta para preparar el suministro de agua en invierno
-
-Comprueba el modelo, la instalación eléctrica y el manual; vigila que siempre haya agua disponible.
-
-- [Bebedero calefactado Farm Innovators HB-60P con tetinas (2 gal)](../tienda/p/bebedero-calefactado-farm-innovators-hb-60p-con-tetinas-2-gal/) — para consultar el modelo de tetinas citado en la guía.
-- [Bebedero colgante Harris Farms de 3,5 galones para gallinas](../tienda/p/bebedero-colgante-harris-farms-de-3-5-galones-para-gallinas/) — como suministro alternativo durante una revisión, protegido de las heladas.
-
-[Ver todo el material para el gallinero →](../tienda/)

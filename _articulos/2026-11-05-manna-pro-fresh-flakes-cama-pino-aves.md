@@ -15,7 +15,7 @@ relacionados:
 
 ## Manna Pro Fresh Flakes: cama de pino para aves
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: revisión de documentación del fabricante y recurso universitario; no se probó el producto.*
+*Autora: Equipo editorial de Granja Rentable. Revisión editorial: Juan Pablo González García, creador de contenido educativo de avicultura (Granja Rentable). Revisión documental: 5 de noviembre de 2026. Método: revisión de documentación del fabricante y recurso universitario; no se probó el producto.*
 
 La cama se selecciona por el tipo de alojamiento, la facilidad de limpieza y el costo de reposición; el material por sí solo no reemplaza la ventilación ni la revisión de zonas húmedas. Manna Pro Fresh Flakes es un sustrato de virutas de pino destinado por el fabricante a gallineros y cajas nido. Manna Pro indica retirar la cama anterior, dejar que el piso se seque por completo después de limpiarlo y extender una capa de 2 pulgadas ([instrucciones del producto](https://mannapro.com/products/fresh-flakes-poultry-bedding)).
 
@@ -31,18 +31,3 @@ Una guía de extensión sobre [materiales de cama para aves de traspatio](https:
 **Criterios de compra:** verifica que el producto esté etiquetado para el uso previsto, el volumen expandido, la humedad/condición del paquete, disponibilidad local y costo a una misma profundidad. No publicamos precio por superficie para Manna Pro porque falta confirmar el volumen de la variante objetivo. Manna Pro también advierte sobre el riesgo de asfixia de la bolsa plástica; mantenla fuera del alcance de bebés y niños y no la uses como recipiente de cama o juego.
 
 **Conclusión documental:** compara Fresh Flakes con otras camas por material, instalación y costo real por volumen. No hay evidencia aquí para declarar una "mejor" cama.
-
-### Ver en Amazon
-
-[Consultar la ficha exacta en Amazon — formato de 4 ft³](https://www.amazon.com/dp/B00AQ4D3EU?tag=granjarentabl-20)
-
-*Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN del formato de 4 ft³ verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar el formato y el volumen en la ficha antes de comprar.*
-
-## Material que te hace falta para mantener la cama seca
-
-El material facilita la limpieza, pero no sustituye revisar ventilación, derrames y humedad.
-
-- [Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³)](../tienda/p/viruta-de-pino-manna-pro-fresh-flakes-para-cama-de-gallinero-4-pies/) — para consultar la cama de pino de la guía.
-- [Recogedor y rastrillo 2 en 1 The Coop Scoop para gallinero](../tienda/p/recogedor-y-rastrillo-2-en-1-the-coop-scoop-para-gallinero/) — para retirar las zonas húmedas o sucias.
-
-[Ver todo el material para el gallinero →](../tienda/)
