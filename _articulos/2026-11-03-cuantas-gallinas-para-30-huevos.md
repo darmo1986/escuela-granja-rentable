@@ -4,11 +4,10 @@ titulo_seo: "¿Cuántas gallinas necesito para 30 huevos al día?"
 descripcion: "Estima cuántas gallinas necesitas para promediar 30 huevos diarios. Usa tu registro, descuenta roturas y revisa los días de menor puesta."
 categoria: ponedoras
 fecha: 2026-10-03
-actualizado: 2026-12-17
+actualizado: 2026-12-18
 autor: "Equipo editorial de Granja Rentable"
 borrador: false
 leccion: l01
-producto: comedero-tolva
 imagen: img/blog/cuantas-gallinas-30-huevos.webp
 imagen_alt: "Bandada de gallinas ponedoras marrones en un corral verde con una caja de huevos frescos en primer plano"
 imagen_og: img/blog/cuantas-gallinas-30-huevos-og.webp
@@ -54,15 +53,15 @@ Usa los kilos de alimento que salieron del inventario del lote en el mismo perio
 
 ## De dónde sale la comparación
 
-La [FAO, capítulo 1, tabla 2 y figuras 3 y 4](https://www.fao.org/4/y4628e/y4628e03.htm) muestra cómo cambia la producción durante el ciclo de puesta. Las cantidades de esta guía son ejercicios aritméticos para trabajar con tu registro. No representan el rendimiento prometido de una raza.
+La [FAO, capítulo 1, tabla 2 y figuras 3 y 4](https://www.fao.org/4/y4628e/y4628e03.htm) muestra cómo cambia la producción durante el ciclo de puesta. Las fichas de las estirpes comerciales, como los [estándares de rendimiento de Hy-Line Brown](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20ENG.pdf), publican la puesta esperada semana a semana: compáralas con la tasa que salga de tu propio registro antes de fiarte de una cifra genérica. Las cantidades de esta guía son ejercicios aritméticos para trabajar con tu registro. No representan el rendimiento prometido de una raza.
 
-## Material que te hace falta para organizar un lote de ponedoras
+## Qué equipo necesitas para ese lote
 
-Dimensiona los equipos según el número real de aves y la recogida de huevos.
+Dimensiona los equipos según el número real de aves y la recogida de huevos:
 
-- [Comedero colgante galvanizado Harris Farms de 15 libras](../tienda/p/comedero-colgante-galvanizado-harris-farms-de-15-libras/) — para distribuir pienso; instala los puntos necesarios según el acceso del lote.
-- [Bebedero colgante Little Giant de 5 galones, pack de 2](../tienda/p/bebedero-colgante-little-giant-de-5-galones-pack-de-2/) — para disponer de varios puntos de agua y organizar su reposición.
-- [Almohadillas de nidal Eaton, 13 x 13 pulgadas, 10 unidades](../tienda/p/almohadillas-de-nidal-eaton-13-x-13-pulgadas-10-unidades/) — para acondicionar los nidales y facilitar su mantenimiento.
-- [Hueveras de cartón Pecking Order para docena (50 uds.)](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — para organizar los huevos recogidos en envases de una docena.
+- **Comederos:** los puntos necesarios para que todo el lote pueda comer a la vez sin apretarse.
+- **Bebederos:** varios puntos de agua, para que ninguna ave quede lejos de uno y puedas reponerlos sin dejar el lote sin agua.
+- **Nidales:** acondiciónalos para recoger rápido y mantener los huevos limpios.
+- **Hueveras o cestas de recogida:** para organizar los huevos enteros por docenas desde el primer día.
 
-[Ver todo el material para el gallinero →](../tienda/)
+Y el registro manda: sin la hoja de puesta diaria y el control del pienso, cualquier cálculo de tamaño de lote es una adivinanza.
