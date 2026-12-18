@@ -1,14 +1,14 @@
 ---
 titulo: "Renovar lotes de ponedoras y engorde: cuándo y cómo"
-titulo_seo: "Cuándo renovar el lote de gallinas ponedoras"
-descripcion: "Cuándo renovar el lote: registros, costes y preparación del siguiente grupo."
+titulo_seo: "Cuándo renovar ponedoras y lotes de pollos de engorde"
+descripcion: "Compara ventas, producción y gastos antes de cambiar las ponedoras. Para pollos de engorde, calcula el cierre de la tanda y prepara el alojamiento."
 categoria: ponedoras
 fecha: 2026-10-29
 borrador: false
 imagen: img/blog/renovar-lotes-ponedoras-pollos-engorde.webp
 imagen_og: img/blog/renovar-lotes-ponedoras-pollos-engorde-og.webp
 imagen_alt: "Gallinas ponedoras jóvenes en granja, lote renovado"
-actualizado: 2026-11-13
+actualizado: 2026-12-18
 autor: "Equipo editorial de Granja Rentable"
 relacionados:
   - fotoperiodo-gallinas-ponedoras
@@ -16,76 +16,62 @@ relacionados:
   - reposicion-descarte-tras-muda
 ---
 
-Renovar un lote implica decidir qué hacer con las aves actuales, preparar el alojamiento y financiar la entrada del siguiente grupo. La edad por sí sola no responde esas tres preguntas. Tampoco un porcentaje de puesta o un margen sobre el pienso permiten conocer el resultado completo de una granja.
+¿Vendes menos huevos porque las gallinas ponen menos o porque se te están quedando docenas sin vender? Antes de reservar las pollitas de reemplazo, cuenta lo que sale del nido y lo que sale por la puerta. Si el problema es encontrar compradores, un lote joven puede dejarte con más huevos sin salida.
 
-Esta guía propone una hoja de decisión para ponedoras y separa ese análisis de la planificación de pollos de engorde. Los cálculos son herramientas de gestión; el programa sanitario debe acordarse para la instalación y las aves concretas.
+Con pollos de engorde la decisión es distinta. Para fijar la entrada de la próxima tanda necesitas saber cuándo saldrá la actual, qué peso acepta el comprador y cuándo quedará listo el alojamiento.
 
-## Antes de decidir, cierra un periodo de registro
+## En ponedoras, sigue el recorrido de los huevos
 
-Utiliza el mismo lote y las mismas fechas para todos los datos. Si mezclas los huevos de un mes con el pienso comprado para varios meses, la comparación puede engañarte.
+Compara periodos de igual duración del mismo lote. Anota los cambios en el número de gallinas. Si cambió el tamaño del grupo, usa también el cálculo por gallina y día de la [guía de registros](registros-granja-avicola.html).
 
-| Dato del periodo | Qué anotar | Error que evitar |
+Imagina dos semanas consecutivas con las mismas aves. En este ejemplo ficticio no hay huevos para consumo propio, regalos ni devoluciones.
+
+| Movimiento de huevos | Semana A | Semana B |
 | --- | --- | --- |
-| Aves presentes | Número y cambios por entradas o bajas | Usar siempre el número de compra |
-| Huevos recogidos | Total y unidades no comercializables | Contar todos como ventas |
-| Pienso utilizado | Existencia inicial + entradas − existencia final | Confundir compra con uso |
-| Ventas cobradas | Unidades, precio y fecha | Dar por vendido lo que queda almacenado |
-| Otros costes | Cama, envases, agua, energía y servicios | Calcular solo el pienso |
-| Trabajo e instalaciones | Tiempo valorado y parte del coste del equipo | Llamar beneficio al saldo antes de estos costes |
+| Disponibles al inicio | 0 | 10 |
+| Recogidos, incluidos los rotos | 200 | 200 |
+| Apartados por roturas | 10 | 10 |
+| Vendidos | 180 | 150 |
+| Disponibles al cierre | 10 | 50 |
 
-La [hoja semanal de puesta y pienso](../hoja-registro-puesta.html) sirve para empezar el registro. Completa aparte los gastos que no recoge y conserva los justificantes. La [guía de coste por docena](cuanto-cuesta-producir-docena-huevos.html) explica cómo repartirlos.
+Para cerrar cada semana, suma los huevos que ya tenías y los recogidos. Resta los apartados y los vendidos. En la segunda semana quedan **10 + 200 − 10 − 150 = 50 huevos**. El lote produjo lo mismo en ambas semanas. Las ventas bajaron y aumentó el inventario. En este caso revisa los pedidos y la frecuencia de entrega antes de comprar aves.
 
-## Un ejemplo de margen que no decide por ti
+Si aumenta el número de rotos, anota en qué punto los encuentras, por ejemplo, en el nido, al recoger o después del transporte. Si baja la puesta, comprueba los cambios de rutina y de iluminación. La [Universidad Estatal de Misisipi explica cómo influye la duración del día](https://extension.msstate.edu/agriculture/livestock/poultry/why-do-hens-stop-laying-eggs). El registro permite investigar qué cambió sin atribuir de entrada la caída a la edad.
 
-Ejemplo ficticio de un periodo: se venden 180 huevos a 2,40 euros la docena. Los ingresos son 180 ÷ 12 × 2,40 = **36 euros**. Si el pienso utilizado cuesta 25 euros y los demás gastos registrados son 8 euros, quedan **3 euros antes del trabajo, amortización y otros costes que falten**.
+Si observas aves enfermas, consulta al veterinario. Ante muertes inesperadas o signos respiratorios o nerviosos en el lote, avisa de inmediato a la autoridad de sanidad animal de tu zona. El [Senasa de Argentina detalla las señales y vías de aviso en ese país](https://www.argentina.gob.ar/senasa/influenza-aviar). Si hay sospecha de enfermedad, sigue las indicaciones oficiales antes de mover aves.
 
-Ese saldo no significa que debas renovar el lote. Compáralo con una estimación del siguiente grupo que incluya compra, transporte, adaptación, periodo sin ventas y acondicionamiento. Usa precios solicitados a proveedores; no conviertas una previsión de puesta en un ingreso garantizado.
+## Cuánto queda antes de pagar el reemplazo
 
-## Investiga una bajada antes de atribuirla a la edad
+Usa la [hoja semanal de puesta y pienso](../hoja-registro-puesta.html) y completa los gastos con tus comprobantes. Si llevas una bodega exclusiva para ese lote, suma al saldo inicial de alimento los kilos recibidos y resta el saldo final. Así obtienes lo que salió de la bodega. Separa derrames, descartes y traslados antes de estimar lo que comieron las aves.
 
-Revisa los registros de agua y alimento, cambios de manejo y acontecimientos del periodo. Si hay enfermedad, bajas inesperadas o deterioro de las aves, pide valoración veterinaria. Comprar otro lote no corrige un problema que permanece en el alojamiento.
+Volvamos a la semana A con importes ficticios. Si vendes 180 huevos a 2,40 euros la docena, ingresas 180 ÷ 12 × 2,40 = 36 euros. Si el pienso utilizado cuesta 25 euros y los demás gastos registrados son 8 euros, quedan **3 euros antes de valorar el trabajo, la amortización y cualquier otro gasto pendiente**.
 
-Para comparar semanas, anota qué cambió. Una semana con menos ventas puede deberse a huevos almacenados, a menor precio o a producción distinta: cada causa exige una decisión diferente. No hay en esta guía una edad de salida ni un porcentaje de margen universal.
+El [presupuesto de ponedoras de la Universidad de Misuri, tablas 2 y 3](https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agecon/g00741.pdf#page=3) distingue el tiempo de trabajo, los gastos de operación y los costos de las instalaciones y equipos. Usa esas categorías con tus propios datos. Las cifras del estudio corresponden a gallineros móviles en Estados Unidos. La [guía de costo por docena](cuanto-cuesta-producir-docena-huevos.html) te ayuda a repartir los gastos.
 
-## Renovación total y grupos separados
+## Compara dos calendarios antes de reservar pollitas
 
-| Opción | Qué debes resolver antes |
+Elige una fecha de cierre común y traza dos columnas. En cada una anota cuándo pagarías cada gasto y cuándo cobrarías las ventas. Una factura pendiente de cobro todavía no aporta dinero para recibir las aves.
+
+| Si mantienes el lote | Si lo renuevas |
 | --- | --- |
-| Salida del grupo y entrada posterior de otro | Destino de las aves, limpieza completa, secado, suministro de agua y financiación del intervalo |
-| Mantener varios grupos | Alojamientos y registros diferenciados, recorridos de trabajo y medidas de bioseguridad acordadas para evitar contactos innecesarios |
+| Proyecta las ventas según tus pedidos y la puesta observada. | Anota la salida del grupo y el tiempo sin ingresos de ese corral. |
+| Incluye alimento, envases, servicios y trabajo. | Suma compra, traslado, preparación del espacio y alimento antes de la primera venta. |
+| Anota reparaciones que no puedan esperar. | Pregunta al criador por la edad y el historial de la línea que recibirás. |
 
-No llames renovación escalonada a introducir aves nuevas directamente entre las residentes sin preparación. Consulta la [guía de cuarentena de aves nuevas](cuarentena-gallinas-nuevas.html) y el plan sanitario de tu instalación.
+Repite la segunda columna suponiendo que las primeras ventas se retrasan. ¿En qué fecha te quedarías sin dinero para el alimento o los servicios? Esa fecha te dice qué gasto necesitas cubrir antes de comprometerte. Anota también si al cierre de la comparación un grupo todavía tiene más tiempo de producción previsto que el otro. El saldo de caja por sí solo deja fuera esa diferencia.
 
-## Preparar el alojamiento entre grupos
+## Cómo cerrar una tanda de pollos de engorde
 
-USDA APHIS describe una secuencia de retirada de aves, eliminación de suciedad, lavado, aclarado, desinfección conforme a la etiqueta y secado. La materia orgánica reduce la eficacia de la desinfección. Su guía técnica también señala que no hay un único procedimiento adecuado para todas las situaciones.
+Separa sus cuentas de las ponedoras. La [Universidad de Misuri presenta un presupuesto de engorde por tanda en la tabla 3](https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agecon/g00742.pdf#page=3). Allí se vende el pollo procesado. Si tu comprador paga por peso vivo, usa los kilos vivos aceptados y los gastos de ese canal.
 
-Por eso no se fija aquí un vacío de catorce días como garantía sanitaria ni una receta química. El producto autorizado, el tiempo de contacto, las precauciones y el periodo entre grupos dependen del caso y de la normativa local. Ante un brote o sospecha de enfermedad, sigue las instrucciones veterinarias y de la autoridad competente.
+Imagina una entrega ficticia. Salen 80 pollos con 184 kg de peso vivo total. El promedio es 184 ÷ 80 = 2,3 kg por ave. Si el comprador pide un intervalo de peso individual, ese promedio no indica cuántos cumplen. Revisa la [distribución de los pesos](peso-pollos-engorde-seguimiento.html) y acuerda qué ocurrirá con las aves que queden fuera. Si alguna permanece en la nave, la fecha de entrega y la de desocupación serán distintas.
 
-## Si crías pollos de engorde
+Al cerrar la tanda, registra los kilos efectivamente aceptados, los gastos de entrega y el alimento utilizado. Compara la [conversión alimenticia](conversion-alimenticia-pollos-engorde.html) entre tandas calculadas con el mismo criterio. Comprueba aparte si los ingresos cubrieron todos los gastos.
 
-El cierre de una tanda se planifica con su programa de crecimiento, destino y condiciones de comercialización. Separa sus cuentas de las ponedoras: un ciclo de producción no tiene la misma estructura que un lote mantenido para recoger huevos. Usa la [conversión alimenticia](conversion-alimenticia-pollos-engorde.html) junto con costes completos y resultados reales, sin imponer una duración a todas las estirpes.
+## Cuándo estará libre el alojamiento
 
-## Lista para cerrar la decisión
+La [Organización Mundial de Sanidad Animal, capítulo 6.5, página 3](https://www.woah.org/fileadmin/Home/esp/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf#page=3), recomienda trabajar con aves de una misma edad cuando sea posible. Si conviven varios lotes en la granja, cada uno debe manejarse como una unidad independiente. Revisa con el veterinario la separación de alojamientos, equipos y recorridos y la [cuarentena de las aves nuevas](cuarentena-gallinas-nuevas.html).
 
-- Tengo datos comparables de producción, ventas y costes.
-- He investigado los cambios del periodo y los problemas de salud.
-- Conozco el destino de las aves y la procedencia del siguiente grupo.
-- Puedo mantenerlo separado cuando el plan sanitario lo requiera.
-- El alojamiento y los equipos estarán preparados antes de recibirlo.
-- He presupuestado el intervalo y los costes de la reposición.
+Si vas a reutilizar el mismo corral, deja espacio en el calendario para prepararlo. La [guía técnica de USDA APHIS sobre limpieza y desinfección](https://www.aphis.usda.gov/nvap/reference-guide/cleaning-disinfection) explica por qué los restos de suciedad pueden reducir la eficacia de la desinfección. Acuerda con el responsable sanitario cómo verificar el estado del alojamiento y cuándo puede recibir aves.
 
-## Fuentes y alcance
-
-[USDA APHIS: rutina de limpieza](https://direct.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/biosecurity-basics/build-clean-routine) y [guía técnica de limpieza y desinfección](https://www.aphis.usda.gov/nvap/reference-guide/cleaning-disinfection). Las fuentes respaldan el proceso sanitario general; las tablas de decisión y el ejemplo económico son una elaboración editorial, no resultados de una explotación ni prescripciones para un brote.
-
-## Material que te hace falta para renovar tus lotes
-
-Prepara la identificación, el traslado y el equipo del siguiente grupo.
-
-- [Anillas de identificación para gallinas Shappy (120 uds., 6 colores)](../tienda/p/anillas-de-identificacion-para-gallinas-shappy-120-uds-6-colores/) — para distinguir grupos, con talla adecuada.
-- [Caja de transporte apilable RentACoop para gallinas](../tienda/p/caja-de-transporte-apilable-rentacoop-para-gallinas/) — para traslados puntuales, respetando capacidad y ventilación.
-- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para conservar el historial de cada lote.
-- [Comedero RentACoop Chick2Chicken de 10 lb y cuatro bocas medianas](../tienda/p/comedero-rentacoop-chick2chicken-de-10-lb-y-cuatro-bocas-medianas/) — para organizar puntos de alimentación adecuados al tamaño de las aves.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Antes de confirmar la entrega, deja por escrito quién verifica la salida del grupo anterior, quién comprueba el agua y los equipos y quién avisa al proveedor si se retrasa la preparación. Así evitas recibir el siguiente lote con el corral todavía ocupado.
