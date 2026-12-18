@@ -1,9 +1,10 @@
 ---
-titulo: "Supergusano: criar Zophobas para las aves"
-titulo_seo: "Supergusano: criar Zophobas para las aves"
-descripcion: "Zophobas morio no está en la lista UE de 2017. A 25 °C pupa solo si se aísla. Nitrógeno 6,2–8,6 % en seco."
+titulo: "Supergusano para aves, ¿cuánta proteína aporta?"
+titulo_seo: "Supergusano para aves, ¿cuánta proteína aporta?"
+descripcion: "Aprende a comparar larvas y harina de Zophobas, a leer un análisis en base seca y a distinguir qué se comprobó en pollos de engorde."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-18
 borrador: false
 guia: empezar
 imagen: "img/blog/supergusano-zophobas.webp"
@@ -15,68 +16,63 @@ relacionados:
   - gusano-de-la-harina
   - cucaracha-dubia
 fuentes:
-  - "[Rumbos y Athanassiou, Journal of Insect Science, 2021](https://academic.oup.com/jinsectscience/article/21/2/13/6218202): 25–28 °C, 60–70 % de humedad, pupación solo en aislamiento y nitrógeno 6,2–8,6 % en seco."
-  - "[Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893): Zophobas no está en la lista."
+  - "[Dragojlović y colaboradores. Composición de larvas de Zophobas y Tenebrio, secciones 2.3 y 3.2](https://www.mdpi.com/2076-2615/12/10/1277)"
+  - "[Nebraska Extension. Conversión de nutrientes a materia seca y a producto tal como se ofrece, G2093](https://extensionpubs.unl.edu/publication/g2093/2023/html/view)"
+  - "[Benzertiha y colaboradores. Harinas de insectos en pollos de engorde, tabla 4](https://www.mdpi.com/2076-2615/9/12/1128)"
+  - "[EFSA. Factores de riesgo en el uso de insectos en alimentos y piensos](https://www.efsa.europa.eu/en/efsajournal/pub/4257)"
 ---
 
+Una bolsa de supergusanos lleva un porcentaje de proteína muy visible. Al darle la vuelta, encuentras las palabras «en materia seca». ¿Cuánta proteína estás comprando en realidad? **Te falta saber cuánta agua hay en esa bolsa.** Y si la cifra procede de un estudio, también necesitas saber si analizaron el mismo producto que tienes delante.
 
-## Qué es y por qué interesa
+## Supergusano o gusano de la harina
 
-El supergusano es la larva de *Zophobas morio*, más grande que el gusano de la harina y con la cabeza oscura. No está en la lista europea de especies para harina de insecto: puedes darlo vivo a tus propias aves y no puedes vender su harina como pienso en la UE. El índice está en [proteína y forraje](proteina.html).
+El supergusano es la larva de *Zophobas morio*. El [gusano de la harina](gusano-de-la-harina.html) corresponde a *Tenebrio molitor*. Dragojlović y su equipo [compararon harinas de larvas enteras de ambas especies](https://www.mdpi.com/2076-2615/12/10/1277). Cambiaron la alimentación de las larvas y el momento de la cosecha, y analizaron las muestras por separado.
 
-Rumbos y Athanassiou (2021) reúnen análisis con **6,2–8,6 % de nitrógeno** en materia seca. No los convierto en proteína: la revisión dice que no hay un factor específico para esta especie y que el 6,25 habitual sobrestima. La grasa de esas larvas, en la misma tabla, va de **35,0 a 43,6 %** en seco. No des un porcentaje de proteína que el trabajo se negó a publicar.
+En el [apartado 3.2 del estudio](https://www.mdpi.com/2076-2615/12/10/1277), los resultados se expresan por cada cien gramos de materia seca. Estas son las diferencias que encontraron.
 
-## Instalación mínima y materiales
+| Larva | Proteína | Grasa bruta |
+| --- | --- | --- |
+| Supergusano | 33,94 a 42,82 g | 32,35 a 44,48 g |
+| Gusano de la harina | 37,27 a 42,34 g | 24,83 a 33,54 g |
 
-Una caja con salvado o pienso seco, vegetal como agua y tapa. Para sacar adultos hace falta otra caja, o vasitos, donde la larva esté sola. En grupo no pupa. Eso está medido desde Tschinkel y Willson (1971), citados por la revisión de 2021: no es un mito de criador.
+Fíjate en cómo se cruzan los intervalos. Algunas muestras del supergusano tenían menos proteína que cualquiera de las del gusano de la harina. Otras llegaron a superar el valor más alto de la otra especie. Elegir solo por el nombre o por el tamaño de la larva deja sin resolver qué contiene tu lote.
 
-## Temperatura y humedad
+Tampoco puedes tomar la proteína máxima y la grasa máxima y sumarlas para describir una bolsa. La tabla resume varias muestras y esos extremos podrían corresponder a lotes distintos.
 
-La misma revisión dice que en producción se usan **25–28 °C** y una humedad relativa media de **60–70 %**. No es un óptimo demostrado en un solo ensayo de aves; es el intervalo habitual de las crías que revisan. A 25 °C, los huevos citados eclosionan a los **8 días** (Kim y colaboradores, 2015, vía la revisión).
+## Por qué importa el método de análisis
 
-## Alimentación del cultivo
+Cuando el laboratorio estima la proteína a partir del nitrógeno, influye el factor que usa para hacer la conversión. Parte del nitrógeno de los insectos está en la quitina. Los investigadores explican en el [apartado 2.3 sobre análisis de composición](https://www.mdpi.com/2076-2615/12/10/1277) por qué en este trabajo utilizaron el factor 4,76 para las larvas enteras.
 
-Salvado o pienso seco y un vegetal comprado para la caja, cambiado antes de que fermente. No uses estiércol ni restos de cocina, incluidos los domésticos. La larva muerde: no es un detalle decorativo si la manipulas o si se la das a un ave muy pequeña.
+Si dos informes discrepan, pide al laboratorio que te confirme cómo estimó la proteína en cada uno. Aplicar ese factor por tu cuenta a cualquier etiqueta podría hacerte convertir una cifra que ya venía calculada.
 
-## Ciclo y cosecha
+## Cómo pasar del informe a la bolsa
 
-Si las larvas están juntas, mudan y no pupan. Aisladas, la revisión recoge pupación tras 11–18 estadios, a menudo a los 16 o 17. Unos **6 días** después del aislamiento a 25 °C la larva se queda en forma de C, y unos **7 días** después pasa a pupa. La pupa dura **13–15 días** a 25 °C. Para dar de comer, cosecha larvas y no esperes adultos. Si quieres cerrar el ciclo, aparta solo las que vayan a reproducirse.
+La [guía de conversión de la Universidad de Nebraska](https://extensionpubs.unl.edu/publication/g2093/2023/html/view) explica cómo descontar el agua para calcular los nutrientes presentes en el producto que pesas.
 
-## Cómo dárselo a las aves
+**Ejemplo ficticio de lectura de un informe.** Imagina una muestra de 250 g con 60 % de humedad y 40 % de proteína sobre materia seca.
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Por el tamaño y las mandíbulas, no es un bocado para un pollito de pocos días. Las aves adultas que ya picotean pueden recibir unas pocas, en recipiente, no sueltas por el suelo.
+- Si el agua representa el 60 %, queda un 40 % de materia seca.
+- Al multiplicar 250 g por 0,40 obtienes 100 g de materia seca.
+- El 40 % de esos 100 g son 40 g de proteína estimada en la muestra completa.
 
-## Errores comunes
+Multiplicar directamente los 250 g por el porcentaje de proteína habría dado 100 g. En esta cuenta habrías atribuido al agua parte de la proteína. Si la etiqueta ya declara el aporte por cada cien gramos del producto tal como lo recibes, evita descontar el agua otra vez.
 
-Esperar escarabajos dentro de la caja llena. Multiplicar 6,2–8,6 por 6,25 y llamar a eso «proteína de mi granja». Confundirla con el gusano de la harina, que sí está en la lista europea.
+## Qué se comprobó en pollos de engorde
 
-## Olores, plagas y fugas
+En el [ensayo de Benzertiha y colaboradores](https://www.mdpi.com/2076-2615/9/12/1128), las aves recibieron alimento completo al que se añadieron harinas de insectos con su grasa. En la tabla 4, los autores no encontraron diferencias estadísticamente significativas entre los grupos en la digestibilidad aparente de la proteína bruta al final del intestino delgado.
 
-El sustrato húmedo huele y cría ácaros. Las larvas escapan si la pared es rugosa. Ten la colonia lejos de la despensa. No las sueltes.
+Ese resultado no indica cuántas larvas vivas puede comer una gallina ni cuánto alimento podrías retirar. Para una ponedora tampoco responde qué pasaría con la producción de huevos.
 
-## Seguridad e higiene
+## Si crías tus propios supergusanos
 
-La foto las enseña en una mano con plástico: el contacto directo no es obligatorio y ensucia. Lávate. Tira la tanda si el salvado está mohoso. No está autorizada como las siete especies de 2017: no la vendas como si lo estuviera.
+Una tanda puede parecer productiva si pesas el contenido de la caja completa. Separa en tu registro el peso de las larvas del recipiente y del material que queda en el fondo. Si reservas una parte para mantener la cría, réstala de la cantidad disponible para analizar. En una segunda columna anota qué compraste para esa tanda y cuánto tiempo te llevó atenderla.
 
-## Nota legal
+Por ejemplo, si en una cosecha ficticia pesas 600 g de larvas y reservas 150 g, quedan 450 g para evaluar. No cuentes los 600 g como si pudieras aprovecharlos todos. Y evita comparar esos 450 g frescos con el peso de una harina seca sin conocer la humedad de ambos productos.
 
-Esta especie no está entre las siete de 2017/893, así que su harina no se vende como pienso en la UE. Puedes criarla para darla viva a tus propias aves. El [Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893) listó siete especies para proteína animal transformada de insecto, entonces hacia la acuicultura: mosca soldado negra, mosca doméstica, gusano de la harina, gusano menor de la harina, grillo doméstico, grillo de bandas y grillo de campo. El considerando 6 prohíbe alimentar esos insectos con proteínas de rumiante, residuos de cocina, harinas de carne y hueso o estiércol. El [Reglamento (UE) 2021/1372](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1372) modificó la prohibición de proteína derivada de animales para animales de granja no rumiantes. Esa modificación trata la proteína animal transformada, no un veto a los insectos vivos. El [Comité PAFF de nutrición animal, el 15 y 16 de febrero de 2024](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf), aclaró que los insectos vivos pueden usarse como pienso en la UE, salvo en rumiantes. Los restos de cocina, incluidos los domésticos, no valen como sustrato. Tampoco el estiércol. El anexo III del [Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767) prohíbe las heces como alimento animal. La lista puede cambiar: mira el anexo vigente del Reglamento (UE) 142/2011 y la norma de tu país. No la liberes. No es un insecto de soltar en el gallinero para que se establezca. Esta página no es un permiso de venta ni un dictamen veterinario.
+## Antes de cambiar la alimentación
 
-## Preguntas frecuentes
+Pregunta por el origen de las larvas, el material con que se alimentaron y el procesamiento. La [evaluación de riesgos de la EFSA](https://www.efsa.europa.eu/en/efsajournal/pub/4257) explica cómo influyen estos factores en la posible presencia de contaminantes.
 
-### ¿Por qué no pupan?
+Si el proveedor solo presenta la tabla de un estudio, pide un informe que identifique el lote. Consulta también con la autoridad local si admite esa especie y presentación para aves de producción. Mientras falte esa información, conserva el alimento completo de tu lote. Puedes consultar otras comparaciones en [proteína y forraje](proteina.html).
 
-Porque en grupo la larva sigue mudando y no pupa. La revisión lo atribuye al roce entre larvas, no a una feromona. Para adultos, aísla.
-
-### ¿Qué proteína pongo en la etiqueta?
-
-Ninguna cifra de esta guía. El trabajo da nitrógeno, no un porcentaje de proteína fiable. El pienso completo ya trae su etiqueta.
-
-### ¿Sirve el mismo manejo que el gusano de la harina?
-
-Se parecen en la caja y el salvado, y se separan en la pupa y en la ley. El gusano de la harina está en la lista de 2017. Este, no.
-
-## Si quieres ordenar la ración completa
-
-Estas páginas son gratuitas. Todavía no hay un ebook de proteína ni de estos cultivos. Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras). El pienso completo sigue siendo la ración.
-
+Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras).
