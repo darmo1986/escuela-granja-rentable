@@ -1,0 +1,189 @@
+{
+  "leccion": 11,
+  "codigo": "L06C",
+  "titulo": "Gallos y genética (3): sistemas de cría, consanguinidad, razas autóctonas y venta",
+  "aprobado_minimo": 10,
+  "nota_version": "Son 15 preguntas. Para la rotación, dibuja los cuatro corrales en una hoja.",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "Compras un gallo en otro pueblo y descubres que nació de huevos que enviaste tú. ¿Qué revisas antes de usarlo con tus pollitas?",
+      "opciones": [
+        "Cuánto tiempo pasó el gallo en el otro pueblo",
+        "Si sus plumas tienen un tono distinto al de las pollitas",
+        "De qué grupo y reproductores proceden el gallo y las pollitas",
+        "Si el vendedor lo alojó en un corral diferente al tuyo"
+      ],
+      "correcta": 2,
+      "explicacion": "La distancia entre criaderos no cambia el parentesco. Compara los registros de origen y señala los datos que faltan."
+    },
+    {
+      "id": 2,
+      "pregunta": "Quieres conservar una raza local y probar un cruce con otra raza. ¿Qué organización permite distinguir las dos descendencias?",
+      "opciones": [
+        "Separar los grupos reproductores y registrar el origen de cada tanda",
+        "Compartir el patio durante el día y separar las aves para dormir",
+        "Juntar ambos grupos y clasificar los pollitos por el color al nacer",
+        "Usar el mismo nido y asignar cada huevo según su tamaño"
+      ],
+      "correcta": 0,
+      "explicacion": "Para conservar el grupo local y ensayar el cruce hay que controlar qué aves pueden aparearse y mantener identificados sus descendientes."
+    },
+    {
+      "id": 3,
+      "pregunta": "En el ejemplo Sonali descrito por la FAO, ¿qué registro corresponde a la primera generación del cruce?",
+      "opciones": [
+        "Un gallo Sonali con gallinas Sonali",
+        "Un gallo Fayoumi con gallinas Rhode Island Red",
+        "Un gallo Sonali con gallinas Fayoumi",
+        "Un gallo Rhode Island Red con gallinas Fayoumi"
+      ],
+      "correcta": 3,
+      "explicacion": "La FAO identifica la raza del macho y la de las hembras en ese orden. Dos Sonali de primera generación producirían la generación siguiente."
+    },
+    {
+      "id": 4,
+      "pregunta": "Un grupo estable tiene un solo gallo y varias gallinas que comparten nidos. Nadie identifica qué gallina pone cada huevo. ¿Qué dato queda pendiente?",
+      "opciones": [
+        "El corral donde se recogió el huevo",
+        "La identidad individual de la madre",
+        "La identificación del único gallo del grupo",
+        "La fecha anotada al recoger el huevo"
+      ],
+      "correcta": 1,
+      "explicacion": "Aunque controles la presencia del gallo, el nido compartido no identifica por sí mismo a la gallina que puso el huevo."
+    },
+    {
+      "id": 5,
+      "pregunta": "Ayer cambiaste de gallo. ¿Cómo registras los huevos de hoy si necesitas identificar al padre?",
+      "opciones": [
+        "Asignas todos al gallo anterior hasta que cambie el color de la cáscara",
+        "Los marcas con paternidad incierta y anotas las fechas de ambos machos",
+        "Asignas al nuevo gallo los recogidos después de verlo aparearse",
+        "Los divides a partes iguales entre ambos gallos"
+      ],
+      "correcta": 1,
+      "explicacion": "La gallina puede conservar espermatozoides del macho anterior durante semanas. La fecha del cambio no basta para atribuir esos huevos."
+    },
+    {
+      "id": 6,
+      "pregunta": "Dos aves nacieron en meses distintos, tienen madres diferentes y comparten padre. ¿Qué parentesco tienen?",
+      "opciones": [
+        "Son hermanas completas porque comparten el gallo",
+        "Son primas porque nacieron en tandas distintas",
+        "Son de familias sin parentesco por tener madres diferentes",
+        "Son medias hermanas por parte de padre"
+      ],
+      "correcta": 3,
+      "explicacion": "Compartir un solo progenitor las convierte en medias hermanas, independientemente de la fecha de nacimiento."
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Por qué puede aparecer en las crías un efecto recesivo desfavorable que no se veía en sus padres emparentados?",
+      "opciones": [
+        "La cría puede recibir por ambos lados la misma variante de un antepasado común",
+        "El parentesco convierte una variante recesiva en dominante",
+        "Al compartir antepasados se anula la contribución genética de la madre",
+        "Los hermanos transmiten únicamente las variantes visibles en su plumaje"
+      ],
+      "correcta": 0,
+      "explicacion": "El apareamiento entre parientes aumenta la probabilidad de reunir dos copias de una variante heredada de un antepasado común. El efecto es posible, no inevitable."
+    },
+    {
+      "id": 8,
+      "pregunta": "Nacieron pollitos de varios gallos, pero casi todos los futuros reproductores elegidos son hijos del mismo macho. ¿Qué conviene revisar?",
+      "opciones": [
+        "Cuántas incubadoras se usaron para repartir los nacimientos",
+        "Cuántos plumajes diferentes hay entre los hijos de ese gallo",
+        "Cuántas familias paternas y maternas aportan realmente reemplazos",
+        "Cuántos corrales llevarán nombres distintos en la siguiente temporada"
+      ],
+      "correcta": 2,
+      "explicacion": "Un solo padre puede quedar sobrerrepresentado aunque hayan nacido pollitos de varios machos. Revisa las familias que llegarán a reproducirse."
+    },
+    {
+      "id": 9,
+      "pregunta": "En la rotación Norte, Este, Sur y Oeste, un gallo del Este y una gallina del Sur tienen una hija. Si queda como reproductora, ¿en qué grupo permanece?",
+      "opciones": [
+        "En el Este",
+        "En el Oeste",
+        "En el Norte",
+        "En el Sur"
+      ],
+      "correcta": 3,
+      "explicacion": "En esta variante de cría en espiral las hijas se conservan en el grupo de la madre. La madre pertenece al Sur."
+    },
+    {
+      "id": 10,
+      "pregunta": "Sigues la rotación Norte, Este, Sur y Oeste. Un gallo del Este y una gallina del Sur tienen un hijo. ¿A dónde irá ese macho si lo eliges para el siguiente relevo?",
+      "opciones": [
+        "Al Oeste",
+        "Al Norte",
+        "Al Sur",
+        "Al Este"
+      ],
+      "correcta": 0,
+      "explicacion": "El hijo pertenece por nacimiento al grupo del Sur. Desde allí avanza al Oeste. Para ubicarlo se parte del grupo materno."
+    },
+    {
+      "id": 11,
+      "pregunta": "¿Por qué conviene seguir revisando antepasados al usar una rotación durante varias generaciones en una población cerrada?",
+      "opciones": [
+        "Porque las hijas deben cambiar de grupo cada vez que se mueve un gallo",
+        "Porque la rotación solo sirve cuando todas las aves tienen el mismo padre",
+        "Porque con el tiempo los grupos pueden compartir antepasados",
+        "Porque los cambios de corral borran el parentesco anterior"
+      ],
+      "correcta": 2,
+      "explicacion": "La rotación ayuda a distribuir los aportes familiares. Por sí sola no mantiene a los grupos libres de parentesco indefinidamente."
+    },
+    {
+      "id": 12,
+      "pregunta": "Alguien ofrece una gallina Canela Preta y envía una foto donde se ven patas negras. ¿Qué falta para respaldar la procedencia?",
+      "opciones": [
+        "Una segunda foto de las patas con otra iluminación",
+        "El origen del criadero y registros de los grupos reproductores",
+        "Una foto de la gallina en un corral de tierra",
+        "El precio de otra gallina de plumaje similar"
+      ],
+      "correcta": 1,
+      "explicacion": "La descripción de la raza brasileña incluye patas predominantemente negras. Una característica visible no demuestra de qué población procede un ave."
+    },
+    {
+      "id": 13,
+      "pregunta": "Un comprador pide una docena de huevos para incubar. ¿Qué información le permite interpretar mejor los resultados anteriores?",
+      "opciones": [
+        "Grupo, fechas, conservación, huevos incubados y nacimientos de la tanda previa",
+        "Total de huevos puestos en la granja y número de nidos disponibles",
+        "Cantidad de nacimientos sin indicar cuántos huevos se incubaron",
+        "Producción anual de la raza tomada de un catálogo de otro criadero"
+      ],
+      "correcta": 0,
+      "explicacion": "El resultado previo necesita un grupo, un período y una cantidad de huevos de referencia. El almacenamiento también influye y los nacimientos futuros pueden variar."
+    },
+    {
+      "id": 14,
+      "pregunta": "Las únicas ventas del corral son huevos para incubar. ¿Cómo calculas cuánto debe cubrir cada docena vendida para recuperar los costos del período?",
+      "opciones": [
+        "Divides los gastos de alimento entre los huevos puestos",
+        "Divides el costo total entre todas las docenas, incluidas las reservadas para casa",
+        "Divides el costo total entre las docenas que efectivamente vendiste en ese período",
+        "Divides las ventas del período entre las gallinas que pusieron huevos"
+      ],
+      "correcta": 2,
+      "explicacion": "Si hubo ventas, reparte los costos entre las docenas vendidas. Para convertir los huevos vendidos en docenas, divide su cantidad entre doce."
+    },
+    {
+      "id": 15,
+      "pregunta": "Del mismo corral ahora vendes huevos para incubar y también pollitos. ¿Qué ajuste necesitas para conocer el costo de cada producto?",
+      "opciones": [
+        "Asignar todos los gastos a las docenas y contar como ganancia el ingreso por pollitos",
+        "Separar los costos específicos y repartir los compartidos sin contarlos dos veces",
+        "Sumar docenas y pollitos como si fueran una misma unidad de venta",
+        "Cargar el costo completo del corral a cada producto por separado"
+      ],
+      "correcta": 1,
+      "explicacion": "Hay que saber qué costos corresponden a los huevos vendidos y cuáles a los pollitos. Un gasto compartido debe distribuirse sin duplicarlo."
+    }
+  ]
+}
