@@ -1,10 +1,10 @@
 ---
 titulo: "Nidos para ponedoras: medidas, cama y ubicación"
 titulo_seo: "Nidos para ponedoras: medidas, cama y ubicación"
-descripcion: "Medidas del nido ideal, cuántos poner por gallina, qué cama usar y dónde colocarlos para tener huevos limpios."
+descripcion: "Mide el interior de los nidos, calcula cuántos hay disponibles y revisa la cama, la entrada y el lugar donde aparecen huevos en el suelo."
 categoria: ponedoras
 fecha: 2026-11-25
-actualizado: 2026-12-03
+actualizado: 2026-12-18
 borrador: false
 imagen: "img/blog/nidos-gallinas-ponedoras-envato.webp"
 imagen_og: "img/blog/nidos-gallinas-ponedoras-envato-og.webp"
@@ -16,53 +16,53 @@ relacionados:
   - fotoperiodo-gallinas-ponedoras
 ---
 
-Si las gallinas ponen en el suelo, en el corral o cada día en un rincón distinto, empieza por revisar los nidos: si son incómodos, están mal ubicados o no bastan para el grupo, pueden poner fuera. Un buen nido es oscuro, tranquilo y con cama mullida; con eso, la mayoría prefiere poner dentro y los huevos salen más limpios y con menos roturas.
+Si encuentras huevos en el piso y ves varios nidos vacíos, mira primero qué pasa cuando una gallina intenta entrar. ¿Puede subir, girar y acomodarse? ¿O se queda esperando frente al único hueco que usa todo el grupo? Contar las cajas sin mirar quién consigue usarlas puede llevarte a instalar otra igual de incómoda.
 
-## Medidas y cuántos nidos poner
+## Toma las medidas por dentro
 
-La medida orientativa para una ponedora corriente es de unos 30 cm de ancho por 30 cm de fondo y 30 cm de alto. Más pequeño las incomoda y entran a medias; mucho más grande invita a que se metan dos a la vez y rompan huevos.
+Para un nido individual de traspatio, la [Universidad Estatal de Utah, en la sección sobre nidales](https://extension.usu.edu/poultry/research/housing-backyard-chickens), orienta a **30 a 38 cm de ancho y de alto, con al menos 30 cm de fondo**. La [guía de diseño de gallineros de la Universidad Estatal de Oregón, página 3](https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1644.pdf#page=3), usa como ejemplo una caja de unas 12 pulgadas por lado, aproximadamente 30 cm.
 
-Para calcular cuántos compartimentos necesitas, usa la [tabla de nidales por tamaño del lote](cuantos-nidales-para-gallinas.html). Antes de añadir otro, observa el nidal favorito: **si hay cola en uno y los demás están vacíos, revisa qué tienen de distinto**. Si todos los compartimentos accesibles se llenan y queda cola, sí tiene sentido añadir otro.
+Mide el espacio que queda dentro de la caja una vez puesta la cama. Si el techo tiene pendiente, comprueba la parte más baja. Observa si la ponedora puede estar de pie y darse la vuelta con facilidad. La [Universidad de Georgia describe esa comprobación de espacio en la página 1](https://poultry.caes.uga.edu/content/dam/caes-subsite/poultry/documents/archived-poultry-tips/egg-laying-behvior-sept-07.pdf#page=1). Hazla también con las gallinas más grandes del lote.
 
-## La cama del nido: gruesa y seca
+## Cuántos compartimentos están disponibles
 
-El fondo del nido necesita una capa gruesa de material blando: paja picada, viruta o heno seco funcionan bien. La cama amortigua el huevo al caer y lo mantiene limpio; con el fondo duro o casi sin cama, los huevos se ensucian y se rompen más.
+La [referencia de Utah para lotes pequeños](https://extension.usu.edu/poultry/research/housing-backyard-chickens) es **un nido individual por cada cuatro o cinco gallinas**. Para aplicar ese criterio, cuenta los compartimentos que se pueden usar por separado. Un cajón colectivo necesita una evaluación distinta. Consulta su capacidad de diseño antes de hacer la cuenta.
 
-Revísala cada semana: saca la cama húmeda o con restos de huevo roto y repone material seco. Un nido húmedo mancha la cáscara y atrae suciedad justo donde menos la quieres.
+En un ejemplo ficticio con 17 ponedoras, dividir 17 entre 5 da 3,4. Al redondear hacia arriba, resultan cuatro nidos. Con un nido por cada cuatro gallinas, 17 entre 4 da 4,25 y se redondea a cinco. Puedes repetir el cálculo con la [tabla de nidales por tamaño del lote](cuantos-nidales-para-gallinas.html).
 
-## Dónde colocarlos: bajos, oscuros y tranquilos
+Si en ese ejemplo hay cuatro compartimentos instalados y uno está cerrado por reparación, durante la puesta quedan tres. Anota también si una gallina permanece en el mismo sitio e impide entrar a las demás. La guía de Utah señala que una gallina clueca puede ocupar el nido durante períodos prolongados.
 
-Coloca los nidos en la zona más tranquila y sombreada del gallinero, a unos 40 o 50 cm del suelo, y nunca bajo las perchas donde duermen (caerían excrementos encima). Una entrada algo estrecha o una cortinilla deja el interior en penumbra, que es lo que las gallinas buscan para poner tranquilas.
+## Dónde ubicarlos y cómo revisar la entrada
 
-Evita los nidos a pleno sol o junto a la puerta de paso: el calor y el trasiego hacen que los rechacen. Los criterios generales de ubicación dentro del refugio están en la guía de [construir gallinero](construir-gallinero-casero.html).
+Busca una zona resguardada, separada del paso al comedero y con menos luz dentro del nido. Las [recomendaciones de bienestar de Defra para Inglaterra, apartados 131 a 133](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations), explican cómo influyen el aislamiento visual, la luz y el acceso. Son criterios útiles para revisar el diseño del gallinero. Las obligaciones aplicables dependen del lugar donde críes las aves.
 
-## Si ponen fuera del nido
+Para elegir la altura, observa el recorrido desde el suelo. La [Universidad de Georgia, página 2](https://poultry.caes.uga.edu/content/dam/caes-subsite/poultry/documents/archived-poultry-tips/egg-laying-behvior-sept-07.pdf#page=2), destaca que a las gallinas pesadas puede costarles más subir y que importa el espacio libre frente a la entrada. La [guía de Oregón, página 3](https://extension.oregonstate.edu/sites/extd8/files/catalog/auto/EC1644.pdf#page=3), propone una barra de apoyo frente a los nidos elevados y, si hace falta, una rampa.
 
-Si encuentras huevos fuera del nidal, anota **dónde aparecen**, no solo cuántos. Mira qué pasa cerca de la hora de puesta y empieza por lo que estás viendo:
+Comprueba también la salida. Si una gallina tiene que aterrizar contra un bebedero o saltar hacia una pared, deja libre la trayectoria. Si estás reorganizando el espacio, revisa la [guía para construir un gallinero](construir-gallinero-casero.html).
 
-| Lo que observas | Qué probar primero |
+## Cómo mantener la cama
+
+En cajas convencionales con cama puedes utilizar viruta de madera o paja seca. La [Universidad de Georgia, página 1](https://poultry.caes.uga.edu/content/dam/caes-subsite/poultry/documents/archived-poultry-tips/egg-laying-behvior-sept-07.pdf#page=1), explica que estos materiales permiten a la gallina acomodar el nido antes de poner y recomienda renovar la cama para mantenerla limpia.
+
+Al recoger los huevos, revisa el fondo y los bordes. Retira el material húmedo o sucio y repón cama limpia y seca. Si siempre se moja el mismo lado, busca de dónde viene el agua antes de volver a llenarlo.
+
+## Qué hacer si siguen poniendo en el suelo
+
+La [guía de Georgia, página 2](https://poultry.caes.uga.edu/content/dam/caes-subsite/poultry/documents/archived-poultry-tips/egg-laying-behvior-sept-07.pdf#page=2), explica que la competencia por el acceso puede llevar a algunas aves a buscar otro lugar. También recomienda que las pollitas conozcan los nidos antes de empezar a poner. Para investigar tu caso, anota dónde apareció cada huevo y elige una comprobación según lo que veas.
+
+| Lo que observas | Qué revisar primero |
 | --- | --- |
-| Huevos siempre en el mismo rincón oscuro | Revisa si ese rincón ofrece más calma y penumbra que el nidal. Haz más acogedor el nido sin dejar a las aves a oscuras en el resto del gallinero. |
-| Gallinas que se acercan al nidal alto pero no suben | Baja la entrada si puedes o coloca una rampa firme y antideslizante. Comprueba que puedan entrar y salir sin un salto difícil. |
-| Cola en un nidal y otros vacíos | Compara ubicación, luz, altura, cama y acceso. Intenta que otro nidal reúna las condiciones que prefieren. |
-| Cama húmeda, hundida o con restos de huevo | Retira lo sucio, repón cama seca y revisa de dónde viene la humedad. |
+| Huevos detrás de un panel | Compara el resguardo de ese rincón con el de las cajas. |
+| Una gallina intenta subir y se retira | Mira si le falta apoyo o si otra ave bloquea el paso. |
+| Hay fila en un solo nido | Compara su luz, cama y acceso con los de los nidos vacíos. |
+| Todos los nidos están ocupados y quedan gallinas esperando | Revisa cuántos espacios están disponibles durante la puesta y valora ampliar la capacidad. |
 
-### Prueba de una semana
+## Cómo saber si el cambio ayudó
 
-Durante tres días, anota por separado huevos en nidal y huevos fuera. Después cambia una sola cosa y repite el registro cuatro días, con horarios de recogida parecidos. Compara la **proporción fuera del nidal**: huevos fuera ÷ total recogido. Si recoges 6 fuera de 30, es un 20 %. Si después encuentras 3 fuera de 40, es un 7,5 %. Son cifras de ejemplo, no una promesa de mejora. Si no recoges huevos, ese día no se puede calcular la proporción.
+Prueba este registro de Granja Rentable. Durante tres días cuenta por separado los huevos de los nidos y los de fuera. Haz un solo ajuste y repite la cuenta los cuatro días siguientes, con horarios de recolección parecidos. Si hay un peligro para las aves, corrígelo de inmediato.
 
-El [Short sobre huevos en el suelo](https://www.youtube.com/shorts/f42A6loX5hk) resume estas comprobaciones. Usa la [hoja semanal gratuita](../hoja-registro-puesta.html) y anota en «Nota» cuántos encontraste fuera. Si el problema es que ha caído la producción total, revisa aparte [por qué tus gallinas no ponen](por-que-mis-gallinas-no-ponen-huevos.html).
+**Porcentaje fuera del nido = huevos recogidos fuera ÷ total de huevos recogidos × 100.** Suma los huevos de cada período antes de dividir. Si no recogiste ninguno, no puedes calcular el porcentaje de ese período.
 
-## Fuente de manejo
+En un ejemplo ficticio, 6 huevos fuera de 30 recogidos dan un 20 %. Después del ajuste, 3 fuera de 40 dan un 7,5 %. El cambio coincide con una proporción menor de huevos en el suelo. Para saber si se mantiene, sigue registrando el resultado.
 
-La [guía de bienestar de ponedoras de Defra](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations) explica la preferencia por zonas resguardadas para la puesta. El registro semanal de arriba es una propuesta práctica de Granja Rentable.
-
-## Material que te hace falta para equipar y mantener los nidales
-
-Elige según el tamaño de las aves, el número de nidales y la facilidad de limpieza; observa cómo los utiliza el lote.
-
-- [Nidal reversible de rodillo Hen's Choice, 2 huecos, 21"](../tienda/p/nidal-reversible-de-rodillo-hen-s-choice-2-huecos-21/) — para comparar un nidal de dos compartimentos con recogida por rodillo.
-- [Almohadillas de nidal Eaton, 13 x 13 pulgadas, 10 unidades](../tienda/p/almohadillas-de-nidal-eaton-13-x-13-pulgadas-10-unidades/) — para acondicionar nidales compatibles.
-- [Diez huevos marrones de madera para usar como señuelos en nidales](../tienda/p/diez-huevos-marrones-de-madera-para-usar-como-senuelos-en-nidales/) — como señuelos para orientar la puesta en nidales.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Puedes usar la [hoja semanal de puesta](../hoja-registro-puesta.html) y anotar cuántos encontraste fuera. Si también ha bajado el total recogido, revisa [por qué tus gallinas no ponen](por-que-mis-gallinas-no-ponen-huevos.html).
