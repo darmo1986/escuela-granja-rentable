@@ -20,14 +20,29 @@
   const today = new Date();
   const localISO = date => [date.getFullYear(), String(date.getMonth()+1).padStart(2,'0'), String(date.getDate()).padStart(2,'0')].join('-');
   const dateField = get('fecha-semana'), dayField = get('dia-registro'), lot = get('nombre-lote');
-  let monday, record;
+  let monday, record, sinGuardar = false;
+  function avisarSalida(event){
+    event.preventDefault();
+    event.returnValue = '';
+  }
+  function marcarPendiente(value){
+    sinGuardar = value;
+    if (value) window.addEventListener('beforeunload', avisarSalida);
+    else window.removeEventListener('beforeunload', avisarSalida);
+  }
   rows.forEach((row,i) => dayField.add(new Option(row.cells[0].textContent, i)));
   function load() {
     const selected = dateField.valueAsDate;
     if (!selected) {dateField.value=monday || localISO(new Date());return;}
     const day = (selected.getUTCDay()+6)%7;
     selected.setUTCDate(selected.getUTCDate()-day);
-    monday = selected.toISOString().slice(0,10);
+    const siguiente = selected.toISOString().slice(0,10);
+    if (sinGuardar && !confirm('Esta semana no se ha guardado. Si cambias de semana perderás los datos que solo están en pantalla. Descarga el CSV antes de salir si quieres conservarlos. ¿Continuar?')) {
+      dateField.value = monday;
+      return false;
+    }
+    marcarPendiente(false);
+    monday = siguiente;
     dayField.value = String(day);
     const empty = () => ({lot:'',days:rows.map(() => fields.map(() => ''))});
     record = empty();
@@ -36,7 +51,7 @@
       const saved = JSON.parse(localStorage.getItem('gr-puesta-'+monday));
       if (saved && typeof saved.lot === 'string' && Array.isArray(saved.days) && saved.days.length===7 && saved.days.every(row=>Array.isArray(row)&&row.length===7&&row.every(v=>typeof v==='string'))) record=saved;
     } catch {status='Almacenamiento no disponible. Descarga el CSV para conservar la semana.';}
-    lot.value=record.lot;get('estado-registro').textContent=status;showDay();render();
+    lot.value=record.lot;get('estado-registro').textContent=status;showDay();render();return true;
   }
   function showDay(){fields.forEach((field,i)=>{field.value=record.days[Number(dayField.value)][i];});}
   function render(){
@@ -48,9 +63,19 @@
     get('resumen-semana').textContent='Registrado hasta ahora: '+fmt(total(1))+' huevos aprovechables · '+fmt(total(2))+' rotos o no aptos · '+fmt(total(3))+' kg de pienso añadido · '+fmt(total(1)/12)+' docenas aprovechables. Días con anotaciones: '+record.days.filter(row=>row.some(v=>v!=='')).length+' de 7. Agua revisada: '+record.days.filter(row=>row[5]==='Sí').length+' de 7 días.';
   }
   function persist(){
-    try {localStorage.setItem('gr-puesta-'+monday,JSON.stringify(record));get('estado-registro').textContent='Semana guardada en este navegador.';}
-    catch {get('estado-registro').textContent='No se ha podido guardar. Descarga el CSV antes de salir.';}
+    const key = 'gr-puesta-'+monday;
+    const data = JSON.stringify(record);
+    let guardado = false;
+    try {
+      localStorage.setItem(key, data);
+      guardado = localStorage.getItem(key) === data;
+    } catch {}
+    marcarPendiente(!guardado);
+    get('estado-registro').textContent = guardado
+      ? 'Semana guardada en este navegador.'
+      : 'No se ha podido confirmar el guardado. Descarga el CSV antes de salir.';
     render();
+    return guardado;
   }
   function moveWeek(offset){
     const date=dateField.valueAsDate;
@@ -109,11 +134,13 @@
         };
         const nuevo={lot:String(datos[0][1]||'').slice(0,100),days:datos.map(r=>r.slice(3).map(limpia))};
         if(nuevo.days.some(r=>r.length!==7))throw new Error('dias');
-        dateField.value=inicio;load();
+        dateField.value=inicio;if(load()!==true)return;
         const hayDatos=record.lot!==''||record.days.some(r=>r.some(v=>v!==''));
         if(hayDatos&&!confirm('La semana del '+inicio+' ya tiene datos en este navegador y se reemplazarán con los del archivo. Si quieres conservarlos, cancela y descarga primero su copia CSV. ¿Continuar?'))return;
-        record=nuevo;lot.value=record.lot;persist();showDay();
-        get('estado-registro').textContent='Semana recuperada desde la copia CSV y guardada en este navegador.';
+        record=nuevo;lot.value=record.lot;const guardado=persist();showDay();
+        get('estado-registro').textContent=guardado
+          ? 'Semana recuperada desde la copia CSV y guardada en este navegador.'
+          : 'Semana cargada en pantalla, pero el guardado no se ha podido confirmar. Descarga el CSV antes de salir.';
       }catch(_){
         get('estado-registro').textContent='El archivo no es una copia CSV válida de esta hoja. No se ha cambiado nada.';
       }

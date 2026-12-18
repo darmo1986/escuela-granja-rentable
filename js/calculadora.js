@@ -1087,14 +1087,27 @@
       aplicarRaza(porId("isa-brown"));
       refrescar();
     });
+    function copiaValida(data) {
+      return !!data && typeof data === "object" && !Array.isArray(data) && data.v === 1 &&
+        Object.keys(data).every(function (k) { return k === "v" || typeof data[k] === "string"; });
+    }
+    function copiaTieneDatos(data) {
+      return Array.prototype.some.call(document.querySelectorAll("[data-save]"), function (el) {
+        var key = el.type === "radio" ? el.name : el.id;
+        return typeof data[key] === "string" && data[key].trim() !== "";
+      });
+    }
     var btnExpCalc = $("btn-exportar-calc");
     if (btnExpCalc) btnExpCalc.addEventListener("click", function () {
       var nota = $("calc-copia-nota");
       try {
-        var raw = null;
-        try { raw = localStorage.getItem(STORE); } catch (e) {}
-        var data = { v: 1 };
-        if (raw) { var parsed = JSON.parse(raw); if (parsed && parsed.v === 1) data = parsed; }
+        var raw = localStorage.getItem(STORE);
+        var data = raw === null ? { v: 1 } : JSON.parse(raw);
+        if (!copiaValida(data)) throw new Error("copia");
+        if (!copiaTieneDatos(data)) {
+          if (nota) nota.textContent = "No hay datos guardados para copiar. No se descargó ningún archivo.";
+          return;
+        }
         var blob = new Blob([JSON.stringify(data, null, 1)], { type: "application/json" });
         var url = URL.createObjectURL(blob);
         var a = document.createElement("a");
@@ -1103,7 +1116,7 @@
         a.click();
         setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
         if (nota) nota.textContent = "Copia descargada. Guárdala fuera de este navegador.";
-      } catch (e) { if (nota) nota.textContent = "No se pudo crear la copia."; }
+      } catch (e) { if (nota) nota.textContent = "No se pudo leer o descargar la copia guardada. No borres los datos del navegador."; }
     });
     var impCalc = $("importar-calc");
     if (impCalc) impCalc.addEventListener("change", function () {
@@ -1114,12 +1127,25 @@
         var nota = $("calc-copia-nota");
         try {
           var data = JSON.parse(text);
-          if (!data || typeof data !== "object" || Array.isArray(data) || data.v !== 1) throw new Error("copia");
-          Object.keys(data).forEach(function (k) { if (k !== "v" && typeof data[k] !== "string") throw new Error("copia"); });
-          if (!confirm("Recuperar la copia reemplazará los datos guardados de la calculadora en este navegador. ¿Continuar?")) return;
-          try { localStorage.setItem(STORE, JSON.stringify(data)); } catch (e) { throw new Error("guardar"); }
-          location.reload();
-        } catch (e) { if (nota) nota.textContent = "El archivo no es una copia válida de esta calculadora. Tus datos siguen igual."; }
+          if (!copiaValida(data) || !copiaTieneDatos(data)) throw new Error("copia");
+        } catch (e) {
+          if (nota) nota.textContent = "El archivo no contiene datos válidos de esta calculadora. No se ha aplicado.";
+          return;
+        }
+        if (!confirm("Recuperar la copia reemplazará los datos guardados de la calculadora en este navegador. ¿Continuar?")) return;
+        clearTimeout(saveTimer);
+        try {
+          var serialized = JSON.stringify(data);
+          localStorage.setItem(STORE, serialized);
+          if (localStorage.getItem(STORE) !== serialized) throw new Error("guardar");
+        } catch (e) {
+          if (nota) nota.textContent = "No se pudo confirmar el guardado. La página no se recargó; conserva el archivo original.";
+          return;
+        }
+        location.reload();
+      }).catch(function () {
+        var nota = $("calc-copia-nota");
+        if (nota) nota.textContent = "No se pudo leer el archivo. No se ha aplicado.";
       });
     });
     $("btn-print").addEventListener("click", function () { window.print(); });
