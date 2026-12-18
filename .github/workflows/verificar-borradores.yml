@@ -36,14 +36,13 @@ jobs:
           path: baseline
           persist-credentials: false
 
-      - name: Pruebas del catálogo, venta y generación
+      - name: Pruebas de ebooks, retirada de tienda y generación
         working-directory: candidate
         run: |
-          node blog/pruebas/test_escaparate.cjs
           python3 blog/pruebas/test_ebooks_venta.py
           node blog/pruebas/test_ebooks_checkout.cjs
-          python3 _fuentes/tienda/limpiar_destinos.py
-          python3 _fuentes/tienda/test_diferir_listado.py
+          python3 blog/pruebas/test_sin_tienda.py
+          node blog/pruebas/test_alias_tienda.cjs
           python3 .github/ci/test_sitemap.py
           python3 .github/ci/test_enlaces.py
           if test -f blog/pruebas/test_sitemap_guias_autonomas.py; then
@@ -71,8 +70,6 @@ jobs:
       - name: Ejecutar los mismos avisos de salida de la web real
         working-directory: candidate
         run: |
-          sudo chown -- "$(id -u):$(id -g)" _site/tienda _site/tienda/index.html
-          python3 _fuentes/tienda/diferir_listado.py _site
           python3 blog/verificar_publicacion.py _site
 
       - name: Verificar sitemap y Normativa en el HTML construido

@@ -14,14 +14,17 @@ COR = "blog/coriza-infecciosa-moquillo-ojos.html"
 PORTADA = "enfermedades.html"
 MARCADORES = ("indexacionClinica", "indexacionVerificada")
 RECUENTOS = (29, 10, 8)
-# Única excepción a la ausencia de marcador: el inventario legado comprobado.
-LEGADO = "664d2ca7e41e9a9a55a02ee3b803e35553685a72"
+# Instantáneas exactas del inventario histórico, anterior a las fichas clínicas.
+LEGADOS = {
+    "664d2ca7e41e9a9a55a02ee3b803e35553685a72",  # Base original de la CI.
+    "d6942a3908efa6abf3489a4163c60e850f2f57b2",  # #706: limpieza editorial y navegación.
+}
 
 
 def comprobar_marcador(datos, blob):
     if all(datos.get(campo) is False for campo in MARCADORES):
         return True
-    if blob == LEGADO and all(campo not in datos for campo in MARCADORES):
+    if blob in LEGADOS and all(campo not in datos for campo in MARCADORES):
         return False
     raise ValueError("Se requieren indexacionClinica=false e indexacionVerificada=false.")
 
@@ -56,7 +59,8 @@ def pagina_retenida(ruta, texto, sitemap):
 
 class Regresiones(unittest.TestCase):
     def test_solo_inventario_legado_exacto_puede_omitir_marcador(self):
-        self.assertFalse(comprobar_marcador({}, LEGADO))
+        for legado in LEGADOS:
+            self.assertFalse(comprobar_marcador({}, legado))
         datos = dict.fromkeys(MARCADORES, False)
         self.assertTrue(comprobar_marcador(datos, 'otro'))
         with self.assertRaises(ValueError):
@@ -68,7 +72,7 @@ class Regresiones(unittest.TestCase):
             parcial = datos.copy()
             del parcial[campo]
             with self.assertRaises(ValueError):
-                comprobar_marcador(parcial, LEGADO)
+                comprobar_marcador(parcial, next(iter(LEGADOS)))
 
     def test_inventario_completo_con_coriza_y_portada(self):
         datos = dict.fromkeys(MARCADORES, False)

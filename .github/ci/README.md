@@ -1,6 +1,6 @@
 # Verificar borradores sin desplegar
 
-`verificar-borradores.yml` usa el árbol de fusión propuesto del PR y el SHA de su base. También admite el push solo de la rama inicial de ensayo. No envía el sitio a Pages: el contenedor oficial de Jekyll construye una copia y GitHub conserva como artefacto únicamente los XML de prueba y el informe. El flujo de producción y la configuración de Pages quedan intactos.
+`verificar-borradores.yml` usa el árbol de fusión propuesto del PR y el SHA de su base. También admite el push solo de la rama inicial de ensayo. No envía el sitio a Pages: el contenedor oficial de Jekyll construye una copia y GitHub conserva como artefacto únicamente los XML de prueba y el informe. El flujo de producción y la configuración de Pages quedan intactos. Se prueban el catálogo y el inicio de pago de ebooks en pruebas locales, la retirada del escaparate y el alias heredado `tienda.html`; no se exige que exista `_site/tienda/` y no se inicia un pago real.
 
 La comprobación repite el generador de artículos dos veces y exige el mismo XML, ejecuta el verificador de publicación contra el HTML de Jekyll y muestra altas, bajas y Normativa en el resumen de Actions. La base anterior al arreglo admite 0 entradas de Normativa; la prueba de guías autónomas de #659 o una base donde ya existe la URL activan la exigencia de exactamente 1. Si la URL está presente, su HTML debe existir, ser indexable y declarar canonical exacta. La compilación no significa que Google haya indexado la página.
 
@@ -15,7 +15,7 @@ Usa `sitemap-retiros.tsv` solo para una retirada clínica revisada. Anota en la 
 
 ## Control sanitario en la salida real
 
-El inventario actual del #638 exige los dos marcadores en falso, `indexacionClinica` e `indexacionVerificada`. El control identifica 29 fichas, 10 categorías y 8 anexos de bienestar. Añade la portada sanitaria y coriza del blog. Las 49 rutas deben estar presentes con `noindex` en la salida de Jekyll y ausentes del XML. La única excepción a los marcadores corresponde a la huella exacta del inventario histórico.
+El inventario actual del #638 exige los dos marcadores en falso, `indexacionClinica` e `indexacionVerificada`. El control identifica 29 fichas, 10 categorías y 8 anexos de bienestar. Añade la portada sanitaria y coriza del blog. Las 49 rutas deben estar presentes con `noindex` en la salida de Jekyll y ausentes del XML. La excepción a los marcadores se limita a las huellas exactas de los dos inventarios históricos comprobados (la base original y la limpieza editorial de #706). Un inventario nuevo sin ambos marcadores sigue bloqueado.
 
 La lista genérica de retiros del XML permanece vacía. La candidata de integración lleva cinco bajas con motivo individual. Para ensayar el cambio sobre una base que incluya esas direcciones, usar las mismas filas solo si corresponden a bajas reales del XML de esa base. El verificador rechaza una excepción que no se aplica. Antes de incorporar los cambios, jefe maestro debe revisar ese contraste y los HTML retenidos.
 
