@@ -4,14 +4,18 @@ titulo_seo: "Cáscara: huevos blandos, finos y rotos"
 descripcion: "Por qué salen huevos blandos o que se rompen: el calcio, la vitamina D3, la edad y el estrés, y un plan de 14 días para recuperar cáscaras firmes."
 categoria: ponedoras
 fecha: 2026-10-07
+actualizado: 2026-12-18
 borrador: false
 imagen: "img/blog/cascara-huevos-blandos-rotos.webp"
-imagen_og: "img/blog/cascara-huevos-blandos-rotos-og.webp"
+imagen_og: "img/blog/cascara-huevos-blandos-rotos.webp"
 imagen_alt: "Gallina marrón junto a huevos con cáscara firme en un nidal limpio, fondo verde desenfocado"
 relacionados:
   - por-que-mis-gallinas-no-ponen-huevos
   - precio-huevo-5-negocios
   - fotoperiodo-gallinas-ponedoras
+fuentes:
+  - "Manual de veterinaria de MSD — Necesidades nutricionales en aves de producción (calcio y vitamina D) — https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n"
+  - "Oregon State University Extension, PNW-477 — Feeding the Laying Hen (conchilla a libre disposición y tamaño de partícula) — https://extension.oregonstate.edu/catalog/pub/pnw477"
 ---
 
 ## Un huevo blando es un mensaje
@@ -22,37 +26,39 @@ Cuando el calcio, la vitamina D3 o las condiciones del gallinero no acompañan, 
 
 ## Cómo se forma la cáscara
 
-El proceso empieza cuando la yema sale del ovario y recorre el oviducto. En el último tramo, la glándula de la cáscara deposita carbonato de calcio capa a capa sobre las membranas del huevo. Para eso, la gallina necesita tres cosas a la vez: calcio disponible en la sangre, vitamina D3 para absorberlo desde el intestino y un ritmo tranquilo, sin sobresaltos, durante esas 20 horas.
+El proceso empieza cuando la yema sale del ovario y recorre el oviducto. En el último tramo, la glándula de la cáscara deposita carbonato de calcio capa a capa sobre las membranas del huevo. Para eso, la gallina necesita tres cosas a la vez: calcio disponible en la sangre, vitamina D3 para absorberlo desde el intestino y un ritmo tranquilo, sin sobresaltos, durante esas 20 horas. El [Manual de veterinaria de MSD, en su apartado de necesidades nutricionales de las aves](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n), explica ese papel del calcio y de la vitamina D en la formación del huevo.
 
-El detalle importante es el horario: como gran parte de la cáscara se forma de noche, la gallina necesita tener calcio disponible durante la noche. Si el calcio de la dieta es polvo fino, se digiere rápido y por la noche ya no queda nada; si es en partículas gruesas, se disuelve despacio y sigue aportando calcio mientras duerme. Por eso el tamaño de la partícula importa tanto como la cantidad.
+El detalle importante es el horario: como gran parte de la cáscara se forma de noche, la gallina necesita tener calcio disponible durante la noche. Si el calcio de la dieta es polvo fino, se digiere rápido y por la noche ya no queda nada; si es en partículas gruesas, se disuelve despacio y sigue aportando calcio mientras duerme. Por eso el tamaño de la partícula importa tanto como la cantidad, como recoge la [guía de alimentación de la ponedora de Oregon State, PNW-477](https://extension.oregonstate.edu/catalog/pub/pnw477).
 
-## Diagnóstico por síntoma
+## Qué revisar según lo que ves
 
-| Síntoma en el huevo | Causa más probable | Qué revisar |
-| --- | --- | --- |
-| Sin cáscara, solo membrana | Falta de calcio, estrés fuerte o inicio de puesta | Calcio aparte, sustos, pollitas jóvenes |
-| Cáscara fina, se rompe fácil | Calcio bajo o vitamina D3 baja | Dieta, conchilla, luz solar y suplemento |
-| Cáscara rugosa o con bultos | Glándula de la cáscara alterada o enfermedad | Edad, bronquitis, estrés repetido |
-| Manchas de calcio, como granos | Exceso de calcio o alteración puntual | No sobre-suplementar, revisar la dieta |
-| Huevo deforme o arrugado | Estrés, enfermedad o gallina muy vieja | Salud del lote, edad, manejo |
-| Cáscara fina solo en verano | Calor: comen menos y pierden calcio | Agua fresca, comida en horas frescas, sombra |
-| Huevos rotos solo en un nidal | Nidal sin cama, demasiadas gallinas por nidal | Cama en nidales, un nidal por cada 4 o 5 gallinas |
-| Roturas de repente en todo el lote | Cambio de alimento, susto o enfermedad | Qué cambió esta semana, síntomas respiratorios |
+Esta tabla no diagnostica: ordena qué mirar primero según el síntoma. Una misma cáscara fina puede tener causas distintas, y si el cambio es brusco y afecta a todo el lote, la revisión pasa por el veterinario, no por esta tabla.
+
+| Síntoma en el huevo | Qué revisar primero |
+| --- | --- |
+| Sin cáscara, solo membrana | Calcio aparte, sustos, pollitas que empiezan a poner |
+| Cáscara fina, se rompe fácil | Que el alimento sea de puesta y lleve el calcio declarado; conchilla disponible |
+| Cáscara rugosa o con bultos | Edad del lote, estrés repetido; si hay síntomas respiratorios, veterinario |
+| Manchas de calcio, como granos | No sobre-suplementar; revisar la dieta completa |
+| Huevo deforme o arrugado | Salud del lote, edad, manejo; puede acompañar a enfermedades que afectan a la glándula de la cáscara |
+| Cáscara fina solo en verano | Calor: comen menos y pierden calcio; agua fresca, comida en horas frescas, sombra |
+| Huevos rotos solo en un nidal | Cama del nidal, demasiadas gallinas por nidal |
+| Roturas de repente en todo el lote | Qué cambió esta semana; si hay síntomas respiratorios, veterinario |
 
 ## El calcio: cantidad, forma y horario
 
-La dieta de una ponedora debe tener entre el 3,5 y el 4 por ciento de calcio. Pero tan importante como el porcentaje es cómo se ofrece:
+La ración de una ponedora se formula con un calcio en torno al 3,5-4 %, según las [necesidades nutricionales que recoge MSD](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n) y las guías de las estirpes: comprueba qué declara la etiqueta de tu alimento antes de añadir nada. Tan importante como el porcentaje es cómo se ofrece:
 
-- **Conchilla de ostra molida aparte:** es la mejor fuente. Déjala en un recipiente separado para que cada gallina tome lo que necesite. Las gallinas regulan muy bien su consumo de calcio si lo tienen disponible.
-- **Partícula gruesa, no polvo:** la conchilla en trocitos de 2 a 4 milímetros se disuelve despacio y cubre la noche, cuando se forma la cáscara. El polvo fino se agota antes.
-- **Nunca mezclar el calcio con el pienso:** si lo mezclas, las gallinas que necesitan menos comen de más y las que necesitan más no pueden elegir. Aparte, cada una ajusta su dosis.
-- **Cáscara de huevo triturada y tostada:** es un buen complemento gratuito, pero siempre triturada para que no asocien el huevo entero con comida, y tostada para secarla bien.
+- **Conchilla de ostra molida aparte:** déjala en un recipiente separado para que cada gallina tome lo que necesite. Las gallinas regulan muy bien su consumo de calcio si lo tienen disponible, como describe la [guía PNW-477 de Oregon State](https://extension.oregonstate.edu/catalog/pub/pnw477).
+- **Partícula gruesa, no polvo:** la conchilla en trocitos de unos pocos milímetros se disuelve despacio y cubre la noche, cuando se forma la cáscara. El polvo fino se agota antes.
+- **No la mezcles con el pienso:** si la mezclas, las gallinas que necesitan menos comen de más y las que necesitan más no pueden elegir. Aparte, cada una ajusta su consumo.
+- **Cáscara de huevo reciclada:** si la usas como complemento, que sea siempre bien triturada y seca, para que no asocien el huevo entero con comida.
 
-Un error frecuente es dar más y más calcio pensando que así se arregla. Más del 5 por ciento de calcio en la dieta total puede dañar los riñones y empeorar la absorción de otros minerales. El objetivo no es inundar de calcio, es asegurar el aporte correcto, en la forma correcta y en el momento correcto.
+Un error frecuente es dar más y más calcio pensando que así se arregla. Un exceso importante de calcio en la dieta total puede dañar los riñones y empeorar la absorción de otros minerales, como advierte el apartado de MSD. El objetivo no es inundar de calcio, es asegurar el aporte correcto, en la forma correcta y en el momento correcto.
 
 ## Vitamina D3, fósforo y otros aliados
 
-El calcio sin vitamina D3 no se absorbe. La vitamina D3 viene en el alimento balanceado de ponedoras y también se produce con la luz solar: las gallinas que pastorean y toman sol aprovechan mejor el calcio que las que viven siempre a cubierto. Si tus gallinas no salen nunca y comen una dieta casera sin suplementar, la falta de vitamina D3 puede ser la causa aunque el calcio parezca suficiente.
+El calcio sin vitamina D3 no se absorbe. La vitamina D3 viene en el alimento balanceado de ponedoras y también se produce con la luz solar: las gallinas que pastorean y toman sol aprovechan mejor el calcio que las que viven siempre a cubierto. El [apartado de MSD sobre deficiencias de vitaminas](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/deficiencias-de-vitaminas-en-aves-de-producci%C3%B3n) explica que una deficiencia de D3 puede afectar la calidad de la cáscara incluso cuando el alimento contiene calcio suficiente. Si tus gallinas no salen nunca y comen una dieta casera sin suplementar, la falta de vitamina D3 puede ser la causa aunque el calcio parezca suficiente; en ese caso, revisa la dieta completa con un profesional antes de añadir productos por tu cuenta.
 
 El fósforo también juega: un exceso de fósforo bloquea la absorción del calcio. Por eso no conviene añadir suplementos de fósforo por cuenta propia ni mezclar alimentos formulados con otros sin criterio. Con un balanceado de ponedoras como base y conchilla aparte, la relación calcio-fósforo ya viene equilibrada.
 
@@ -60,9 +66,11 @@ El fósforo también juega: un exceso de fósforo bloquea la absorción del calc
 
 No todo es dieta. Una gallina joven que empieza a poner puede dar algún huevo blando las primeras semanas: su sistema aún se ajusta y suele corregirse solo. Una gallina vieja, en cambio, pone huevos con cáscara más fina de forma natural, porque su glándula de la cáscara ya no trabaja igual; ahí la solución es reposición, no más calcio.
 
-El estrés también afina la cáscara: un susto fuerte, un cambio brusco de gallinero, un depredador rondando de noche o una pelea por falta de espacio alteran la formación del huevo que está en camino. Y algunas enfermedades respiratorias, como la bronquitis infecciosa, dañan la glándula de la cáscara y dejan huevos deformes y rugosos durante semanas. Si la cáscara empeora de golpe en todo el lote junto con síntomas respiratorios, hay que pensar en enfermedad y consultar al veterinario.
+El estrés también afina la cáscara: un susto fuerte, un cambio brusco de gallinero, un depredador rondando de noche o una pelea por falta de espacio alteran la formación del huevo que está en camino. Y algunas enfermedades respiratorias, como la [bronquitis infecciosa](https://www.msdvetmanual.com/es/aves-de-corral/bronquitis-infecciosa/bronquitis-infecciosa-en-pollos), dañan la glándula de la cáscara y dejan huevos deformes y rugosos durante semanas. Si la cáscara empeora de golpe en todo el lote junto con síntomas respiratorios, hay que pensar en enfermedad y consultar al veterinario.
 
 ## Plan de 14 días para recuperar la cáscara
+
+Es un plan de manejo y registro, no un tratamiento: si en cualquier momento hay aves decaídas o síntomas respiratorios, se consulta al veterinario sin esperar a terminarlo.
 
 - **Día 1:** revisa la dieta. ¿Comen balanceado de ponedoras como base? ¿Tienen conchilla aparte, en partícula gruesa, siempre disponible?
 - **Día 1:** revisa los nidales. Cama limpia y abundante, un nidal por cada 4 o 5 gallinas, recogida diaria para que los huevos no pasen horas golpeándose.
@@ -90,22 +98,12 @@ La cáscara es casi todo calcio. Cuando el calcio, la vitamina D3 o las condicio
 
 ### ¿Cómo se ofrece la conchilla de ostra?
 
-Aparte, en un recipiente separado, para que cada gallina tome lo que necesite, y en partícula gruesa, en trocitos de 2 a 4 milímetros, que se disuelven despacio y cubren la noche. Nunca mezclada con el pienso.
+Aparte, en un recipiente separado, para que cada gallina tome lo que necesite, y en partícula gruesa, que se disuelve despacio y cubre la noche. Nunca mezclada con el pienso.
 
 ### ¿Dar más calcio arregla la cáscara?
 
-No. Más del 5 por ciento de calcio en la dieta total puede dañar los riñones y empeorar la absorción de otros minerales. El objetivo es asegurar el aporte correcto, en la forma correcta y en el momento correcto.
+No. Un exceso importante de calcio en la dieta total puede dañar los riñones y empeorar la absorción de otros minerales. El objetivo es asegurar el aporte correcto, en la forma correcta y en el momento correcto.
 
 ### ¿Cuánto tarda en mejorar la cáscara?
 
 La cáscara tarda días en responder, porque los huevos que se forman hoy se empezaron ayer. El plan de esta guía dura 14 días: al final se compara el registro de huevos blandos o rotos.
-
-## Material que te hace falta para revisar la alimentación de las ponedoras
-
-Estas referencias permiten valorar aportes nutricionales distintos sin confundirlos con una solución a los defectos de cáscara.
-
-- [Concha de ostra Manna Pro, pack de 6 bolsas de 5 lb](../tienda/p/concha-de-ostra-manna-pro-pack-de-6-bolsas-de-5-lb/) — fuente de calcio que puedes valorar tras revisar la dieta de puesta.
-- [Grit de cuarcita Mile Four para crecimiento y puesta, 4 lb](../tienda/p/grit-de-cuarcita-mile-four-para-crecimiento-y-puesta-4-lb/) — grit insoluble para la trituración del alimento, no sustituye al calcio.
-- [Vitaminas y electrolitos Durvet para aves, pack de 6 sobres](../tienda/p/vitaminas-y-electrolitos-durvet-para-aves-pack-de-6-sobres/) — complemento nutricional que solo conviene valorar si está indicado; no corrige por sí solo los problemas de cáscara.
-
-[Ver todo el material para el gallinero →](../tienda/)
