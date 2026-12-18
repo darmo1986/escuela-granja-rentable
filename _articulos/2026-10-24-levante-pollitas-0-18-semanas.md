@@ -4,7 +4,7 @@ titulo_seo: "Levante 0-18 semanas: peso, luz y alimento"
 descripcion: "Levante de pollitas semana a semana: peso objetivo, uniformidad, luz y alimento de 0 a 18 semanas, y los errores de las 2 primeras semanas."
 categoria: ponedoras
 fecha: 2026-10-24
-actualizado: 2026-11-08
+actualizado: 2026-12-17
 borrador: false
 producto: ""
 imagen: img/blog/levante-pollitas.webp
@@ -14,7 +14,7 @@ video: ""
 red: ""
 guia: empezar
 fuentes:
-  - "Guías de manejo de ponedoras comerciales (Lohmann, Hy-Line, ISA)"
+  - "Guías de manejo de ponedoras comerciales (Lohmann, Hy-Line, ISA): pesos objetivo por semana, uniformidad del lote y programas de luz durante la recría."
   - "Lección L01 del curso gratis de Granja Rentable"
 relacionados:
   - reposicion-descarte-tras-muda
@@ -52,7 +52,10 @@ la tendencia, no el gramo exacto.
 | 16 | 1.300–1.370 g |
 | 18 | 1.450–1.550 g |
 
-Si el lote va por debajo, revisa comederos, agua y parásitos antes
+La tabla resume los objetivos que publican las guías de manejo de
+las estirpes marrones comerciales (Lohmann, Hy-Line, ISA): cada
+casa da la suya, con pequeñas diferencias, así que usa la de tu
+estirpe si la tienes y esta como referencia general. Si el lote va por debajo, revisa comederos, agua y parásitos antes
 de echar la culpa al pienso. Si va muy por encima, ojo: pollitas
 demasiado gordas ponen huevos con más problemas.
 
@@ -61,7 +64,8 @@ demasiado gordas ponen huevos con más problemas.
 Tan importante como el peso medio es que todas pesen parecido.
 Calcula la uniformidad: porcentaje de aves dentro de un 10 % por
 encima o por debajo del peso medio. El objetivo a las 18 semanas
-es **85–90 %**.
+es **85–90 %**, el mismo rango que esas guías de manejo fijan como
+meta de lote listo para poner.
 
 Si la uniformidad es mala, el lote pone desigual: unas empiezan
 antes, otras tarde, y los huevos salen de tamaños distintos. Las
@@ -82,7 +86,9 @@ No vale un solo pienso para todo el levante. Las fases habituales:
   puesta, con mucho calcio, no se da antes de tiempo porque daña
   los riñones de una pollita que aún no pone.
 
-Cambia de pienso mezclando el nuevo con el viejo durante una
+Los porcentajes son los rangos habituales de las guías de manejo y
+de las etiquetas de cada fase; la etiqueta de tu pienso manda sobre
+cualquier tabla. Cambia de pienso mezclando el nuevo con el viejo durante una
 semana, nunca de golpe. La base de la alimentación está en
 [qué comen las gallinas ponedoras](alimentacion-gallinas-ponedoras.html).
 
@@ -128,13 +134,3 @@ en tabla y lote parejo. A las 16–18, cresta empezando a enrojecer
 y aves curiosas y movidas. Si llegas así a las 18 semanas, cambia
 a pienso de puesta, sube la luz poco a poco y ten los nidos
 listos: la puesta está a punto de empezar, y esta vez, bien hecha.
-
-## Material que te hace falta para organizar el levante de pollitas
-
-Revisa el acceso al agua y alimento y elige el pienso según la fase de recría.
-
-- [Comedero y bebedero para pollitos Hen's Choice](../tienda/p/comedero-y-bebedero-para-pollitos-hen-s-choice/) — recipientes para ofrecer agua y alimento a las aves jóvenes.
-- [Kit inicial Double-Tuf para pollitos con comederos y bebedero](../tienda/p/kit-inicial-double-tuf-para-pollitos-con-comederos-y-bebedero/) — conjunto de recipientes para organizar los puntos de acceso.
-- [Pienso Mile Four de crecimiento en grano entero, 2 lb](../tienda/p/pienso-mile-four-de-crecimiento-en-grano-entero-2-lb/) — opción de crecimiento cuya etiqueta debe encajar con el programa de recría.
-
-[Ver todo el material para el gallinero →](../tienda/)

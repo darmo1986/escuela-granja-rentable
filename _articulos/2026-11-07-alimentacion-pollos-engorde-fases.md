@@ -13,9 +13,12 @@ relacionados:
   - conversion-alimenticia-pollos-engorde
   - almacenar-pienso-gallinas
   - leer-etiqueta-pienso-aves
+actualizado: 2026-12-17
+fuentes:
+  - "Colorado State University Extension: métodos de alimentación de pequeñas bandadas; seguir programas e indicaciones coherentes del fabricante."
 ---
 
-Organizar el alimento de los pollos de engorde consiste en mantener un programa coherente desde la llegada hasta la salida del lote. Los nombres inicio, crecimiento y acabado ayudan a orientarse, pero no sustituyen las instrucciones concretas del fabricante.
+Organizar el alimento de los pollos de engorde consiste en mantener un programa coherente desde la llegada hasta la salida del lote. Los nombres inicio, crecimiento y acabado ayudan a orientarse, pero no sustituyen las instrucciones concretas del fabricante. La [guía de alimentación de pequeñas bandadas de Colorado State University Extension](https://extension.colostate.edu/resource/practical-feeding-methods-for-small-poultry-flocks/) insiste en lo mismo: seguir un programa completo y coherente, no piezas sueltas de varios programas.
 
 ## Qué debes tener por escrito
 
@@ -32,6 +35,8 @@ No tomes el inicio de una marca, la duración del crecimiento de otra y el acaba
 ## Planifica compras sin convertirlas en una receta universal
 
 Imagina un pequeño lote que cambia de proveedor a mitad de la crianza. Antes de comprar, entrega al nuevo proveedor una foto legible de la etiqueta anterior, la edad del lote y sus registros de peso. La pregunta útil es «¿cómo continúo este programa?», no «¿cuál tiene más proteína?».
+
+El cambio de fase también se hace con transición: mezcla el pienso nuevo con el anterior durante unos días en vez de cambiar el comedero de golpe, y observa consumo y heces durante el cambio. Un cambio brusco puede bajar el consumo justo en la fase en que el lote más está creciendo.
 
 Anota también lo que queda de cada saco. El inventario permite detectar si compras demasiado tarde o acumulas alimento que después no corresponde a la fase. Para comparar resultados, registra consumo y ganancia de peso con el [cálculo de conversión alimenticia](conversion-alimenticia-pollos-engorde.html).
 
@@ -61,11 +66,3 @@ No improvises restricciones como método de ahorro. Pueden afectar al crecimient
 
 [Colorado State University: métodos de alimentación de pequeñas bandadas](https://extension.colostate.edu/resource/practical-feeding-methods-for-small-poultry-flocks/) insiste en seguir programas e indicaciones coherentes del fabricante. Los ejemplos de organización de esta página son propuestas prácticas, no resultados de una prueba de campo.
 
-## Material que te hace falta para organizar el suministro de pienso por fases
-
-Comprueba el destino del alimento y adapta los comederos al tamaño de las aves.
-
-- [Comedero galvanizado Double-Tuf para gallinas, 17 lb, colgante](../tienda/p/comedero-galvanizado-double-tuf-para-gallinas-17-lb-colgante/) — recipiente colgante para distribuir alimento a aves de tamaño adecuado.
-- [Kit de comedero automático de 6 puertos, sin desperdicio](../tienda/p/kit-de-comedero-automatico-de-6-puertos-sin-desperdicio/) — kit para montar varios puntos de acceso al pienso.
-
-[Ver todo el material para el gallinero →](../tienda/)

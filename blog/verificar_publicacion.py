@@ -5,6 +5,12 @@ import sys
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit
+from xml.etree import ElementTree
+
+try:
+    from sin_tienda import PROGRAMA_PROPIO, documento, retirada
+except ModuleNotFoundError:
+    from blog.sin_tienda import PROGRAMA_PROPIO, documento, retirada
 
 
 class Destacados(HTMLParser):
@@ -26,28 +32,12 @@ class Destacados(HTMLParser):
             self.primero = datos
 
 
-class EnlacesAmazon(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.heredados = []
-
-    def handle_starttag(self, tag, attrs):
-        if tag != 'a':
-            return
-        href = dict(attrs).get('href', '')
-        url = urlsplit(href)
-        if url.hostname in {'www.amazon.com', 'amazon.com'} and url.path.startswith('/product-reviews/'):
-            self.heredados.append(href)
-
-
 def verificar_salida(destino, version, posts, categorias):
     destino = Path(destino)
     errores = []
     index = destino / 'index.html'
     if not index.is_file():
         return ['Falta index.html en el sitio construido.']
-    from ocultar_afiliados import verificar_ocultos
-    errores.extend(verificar_ocultos(destino))
     html = index.read_text(encoding='utf-8')
     lector = Destacados()
     lector.feed(html)
@@ -76,12 +66,28 @@ def verificar_salida(destino, version, posts, categorias):
         for asset in ['config', 'app', 'site']:
             if not re.search(r'js/' + asset + r'\.js\?v=' + re.escape(version) + r'["\']', texto):
                 errores.append(str(pagina.relative_to(destino)) + ': versión común ausente en ' + asset + '.js')
-    for pagina in (destino / 'tienda').rglob('*.html'):
-        enlaces = EnlacesAmazon()
-        enlaces.feed(pagina.read_text(encoding='utf-8'))
-        if enlaces.heredados:
-            errores.append(str(pagina.relative_to(destino)) + ': quedan destinos product-reviews heredados')
-    for privado in ['_articulos', '_fuentes', 'blog/plantillas', 'blog/pruebas', 'blog/generar.py', 'blog/verificar_publicacion.py']:
+    for ruta in ('tienda.html', 'comparativas.html', 'ebooks/index.html', 'guias.html', '404.html'):
+        if not (destino / ruta).is_file():
+            errores.append('Falta una ruta que debe conservarse: ' + ruta)
+    for ruta in ('tienda', 'comparativas', 'recomendados.html'):
+        if (destino / ruta).exists():
+            errores.append('Escaparate aún incluido: ' + ruta)
+    for ruta in (*sorted(PROGRAMA_PROPIO), '_archivo-afiliados'):
+        if (destino / ruta).exists():
+            errores.append('Programa propio aún incluido: ' + ruta)
+    for pagina in destino.rglob('*.html'):
+        rel = pagina.relative_to(destino).as_posix()
+        for tipo, url in documento(rel, pagina.read_text(encoding='utf-8')).enlaces:
+            errores.append(f'{rel}: destino retirado ({tipo}): {url}')
+    sitemap = destino / 'sitemap.xml'
+    if sitemap.is_file():
+        urls = [u.text or '' for u in ElementTree.parse(sitemap).findall('.//{*}loc')]
+        if len(urls) != len(set(urls)):
+            errores.append('El sitemap contiene URL duplicadas.')
+        errores.extend('Destino retirado en sitemap: ' + u for u in urls if retirada(urlsplit(u).path))
+    else:
+        errores.append('Falta el sitemap en el sitio construido.')
+    for privado in ['_articulos', '_fuentes', 'blog/plantillas', 'blog/pruebas', 'blog/generar.py', 'blog/sin_tienda.py', 'blog/verificar_publicacion.py']:
         if (destino / privado).exists():
             errores.append('El sitio construido contiene una fuente interna: ' + privado)
     return errores

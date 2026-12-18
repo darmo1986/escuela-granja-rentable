@@ -1,9 +1,10 @@
 ---
-titulo: "Picaje en ponedoras: causas y solución"
-titulo_seo: "Picaje en ponedoras: causas y solución"
-descripcion: "Por qué unas gallinas pican las plumas de otras, cómo distinguir un picaje leve de un problema grave y el plan en 7 días para detenerlo a tiempo."
+titulo: "Picaje en ponedoras: señales y manejo del gallinero"
+titulo_seo: "Picaje en ponedoras: señales y manejo del gallinero"
+descripcion: "Qué hacer si una gallina arranca plumas a otras. Distingue las conductas, protege a las aves afectadas y revisa comederos, luz, cama y alimentación."
 categoria: salud
 fecha: 2026-10-14
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/picaje-ponedoras.webp"
 imagen_og: "img/blog/picaje-ponedoras-og.webp"
@@ -14,70 +15,79 @@ relacionados:
   - cuarentena-gallinas-nuevas
 ---
 
-## Cuando picar deja de ser normal
+Si ves a una gallina arrancarle plumas a otra, fíjate en qué pasa justo después. ¿La segunda se aleja del comedero? ¿La siguen hasta la percha? ¿Otras aves se acercan a picar la misma zona? La respuesta te ayuda a decidir dónde hace falta protegerla y qué parte del gallinero conviene revisar.
 
-Las gallinas pican el suelo, el pienso y las plumas sueltas: eso es normal. El problema empieza cuando unas gallinas pican las plumas de otras de forma repetida, dejan zonas desplumadas y, en los casos graves, provocan heridas y sangrado. Eso es el picaje, y no se arregla solo ni se arregla castigando a las gallinas: se arregla quitando la causa.
+**Si hay una herida o las aves siguen atacando a una compañera, impide que continúen picándola y pide ayuda veterinaria de inmediato.** Procura que la afectada tenga un espacio protegido con acceso al agua y al alimento. La [guía de Hy-Line sobre picoteo de plumas](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=31) contempla el resguardo de las aves heridas o perseguidas. Ante una hemorragia aguda o debilidad marcada, busca [atención veterinaria de urgencia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
 
-El picaje avisa de que algo del manejo no funciona: poco espacio, luz excesiva, alimento corto de proteína, aburrimiento o estrés por calor. Buscar al culpable entre las gallinas es perder el tiempo; la causa casi siempre está en el gallinero.
+## Observa el movimiento del pico y la reacción de la otra gallina
 
-## Cómo distinguir lo leve de lo grave
+El [código británico de bienestar de ponedoras, apartados 54 y 55](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations), distingue varias conductas que en el corral solemos llamar simplemente picaje. Conviene describirlas por separado.
 
-| Señal | Qué significa | Urgencia |
-| --- | --- | --- |
-| Plumas sueltas en el suelo, sin zonas peladas | Picoteo normal y muda ligera | Ninguna, solo observar |
-| Zonas desplumadas en lomo o cloaca, sin heridas | Picaje activo | Actuar esta semana |
-| Heridas, sangre o cloaca picada | Picaje grave y riesgo de canibalismo | Actuar hoy: separar a las heridas |
-| Una o dos gallinas persiguen y pican siempre a las mismas | Picaje establecido en el lote | Actuar hoy: separar agresoras y heridas |
+- **Toques en las puntas de las plumas.** La otra gallina apenas reacciona. Observa si los toques se repiten y si aparecen tirones o cambios en el plumaje.
+- **Tirones fuertes.** Una gallina agarra plumas y tira de ellas. La otra puede vocalizar o alejarse. Anota si pierde plumas en el lomo, la cola o alrededor de la cloaca.
+- **Persecuciones y picotazos dirigidos a la cabeza o al cuello.** Pueden aparecer durante disputas por un recurso. Mira quién pierde el acceso al comedero, al bebedero o a la zona de descanso.
+- **Picotazos en la cloaca.** Pueden causar lesiones graves incluso en una gallina que conserva bien el resto del plumaje. Protege a la afectada y solicita atención veterinaria de inmediato.
 
-La sangre cambia todo: una herida que sangra atrae más picaje, y un picaje de cloaca puede matar a la gallina en horas. Por eso, ante sangre, lo primero es separar a la herida en un espacio tranquilo, limpio y con agua y pienso, hasta que la herida cierre. No la devuelvas al lote con la herida abierta.
+Indica qué viste directamente y qué encontraste al llegar. Una foto del lomo sin plumas documenta el estado del ave. Para saber quién tiró de una pluma hace falta haber visto el tirón.
 
-## Las causas, una a una
+## Cuando hay dos comederos y una sola entrada
 
-**Poco espacio.** Es la causa número uno. Un lote apretado, sin sitio para apartarse, genera picaje aunque todo lo demás esté bien. Más espacio por gallina, perchas suficientes y un corral donde moverse bajan el picaje más que cualquier otro cambio.
+Imagina un gallinero con dos comederos juntos detrás de una puerta angosta. Cada vez que una ponedora se acerca, otra la persigue desde la puerta. Al terminar el reparto, ambos recipientes tienen alimento y la misma gallina sigue fuera.
 
-**Luz excesiva.** Demasiadas horas de luz o una luz blanca e intensa sobre las aves aumenta la actividad y el picaje. La luz del gallinero debe ser tenue y sin focos directos sobre las gallinas, y el fotoperiodo, el total de horas de luz, debe subir poco a poco y no de golpe.
+En este ejemplo, contar comederos oculta un detalle. Para alcanzar cualquiera de los dos, la gallina tiene que pasar junto a la que la desplaza. Dibuja la puerta y los recorridos. ¿Puedes ofrecer un punto de alimentación accesible por otra ruta, sin encerrar a un ave contra la pared?
 
-**Proteína corta.** Una ponedora necesita del 16 al 18 % de proteína en su alimento. Con menos, las gallinas buscan proteína donde pueden, y las plumas son proteína. Si el picaje aparece tras cambiar de pienso o al mezclar demasiado grano con el balanceado, revisa primero la proteína antes de buscar otras causas.
+Después del cambio, vuelve a observar a la misma ponedora cuando el grupo se reúne para comer. Comprueba si llega, come y puede retirarse. Si ahora la persiguen junto al agua, el conflicto sigue presente aunque el paso a los comederos haya mejorado.
 
-**Aburrimiento.** Gallinas encerradas sin nada que picar, sin pastoreo y sin forraje pican lo que tienen cerca: a otras gallinas. Forraje, paja limpia para escarbar, una col colgada o bloques de picoteo les dan algo que hacer con el pico durante horas.
+## Otras preguntas que ayudan a encontrar el problema
 
-**Calor y estrés.** El calor fuerte, los cambios bruscos de lote, mezclar edades o introducir gallinas nuevas sin adaptación suben el estrés y con él el picaje. Cada cambio en el lote debe hacerse poco a poco.
+La [guía de Hy-Line para ponedoras, en el apartado sobre factores del picoteo](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=31), incluye iluminación, calor, densidad, cambios de alimento y parásitos externos. Varios pueden coincidir. Empieza por los lugares y momentos donde observaste el daño.
 
-**Parásitos.** Ácaros y piojos irritan la piel y hacen que las gallinas se piquen a sí mismas y entre ellas. Si el picaje viene con rascado constante y plumaje apagado, revisa la piel y las perchas de noche: el ácaro rojo se esconde de día y sale de noche.
+### ¿Qué cambió en el ambiente?
 
-## El plan en 7 días
+Registra si se movió una lámpara, se retiró una cubierta o empezó a entrar sol directo a cierta hora. Mira si las aves se concentran en una zona más fresca o si dejaron de usar parte del espacio disponible. Cuando ocurre en tardes calurosas, revisa también [la sombra, el agua y la distribución del aire](calor-tropical-amoniaco-gallinero.html).
 
-1. **Día 1:** separa a las heridas y a las agresoras más insistentes. Revisa espacio, luz y proteína.
-2. **Día 2:** añade enriquecimiento: forraje, paja para escarbar y algo colgado para picar.
-3. **Día 3:** atenúa la luz y revisa que el fotoperiodo no haya subido de golpe.
-4. **Día 4:** revisa parásitos de noche en perchas y piel.
-5. **Día 5:** si el pienso es dudoso, vuelve al balanceado de ponedoras como base, con 16-18 % de proteína.
-6. **Día 6:** observa: el picaje debe bajar, no desaparecer de golpe. Si sigue igual, falta una causa por encontrar.
-7. **Día 7:** devuelve a las heridas solo cuando estén cerradas, de noche y con espacio extra, y sigue observando una semana más.
+Si cambió la iluminación, lleva al técnico el horario anterior y el actual. Evita improvisar un apagón o modificar el programa de luz sin revisar el conjunto de la instalación.
 
-## Lo que no hay que hacer
+### ¿Dónde pueden escarbar y buscar alimento?
 
-No se arregla quitando el pico a las gallinas en casa: el despique es una práctica de granjas comerciales, dolorosa y que no resuelve la causa. Tampoco se arregla oscureciendo el gallinero del todo: sin luz suficiente, la puesta cae y el estrés sube. Y no se arregla cambiando todo a la vez: si cambias pienso, luz y lote el mismo día, nunca sabrás qué funcionó ni qué empeoró las cosas.
+Compara la cama de las zonas más transitadas con la de los rincones. ¿Está suelta o se ha compactado? ¿Todas pueden llegar a un área donde escarbar? El [apartado 58 de las recomendaciones británicas](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations) propone mantener material suelto en buenas condiciones y ofrecer oportunidades para buscar alimento y darse baños de polvo.
 
-## El picaje según la zona del cuerpo
+Valora con el responsable del lote qué material limpio y apropiado puede usarse en tu instalación. Observa cómo se reparte el grupo cuando tiene acceso a él. Si solo llegan las mismas aves de siempre, revisa también dónde lo colocaste.
 
-Dónde pican dice mucho de por qué pican. El picaje del lomo y la cola suele venir de densidad y aburrimiento: son las zonas que una gallina alcanza fácil cuando está encima o detrás de otra. El picaje de la cloaca es el más peligroso: aparece con puesta intensa, con huevos grandes o con cloacas irritadas, y es el que más rápido termina en sangre. El picaje de la cabeza y la cresta, en cambio, suele ser jerarquía: gallinas dominantes que pican a las sumisas para apartarlas del pienso o de la percha.
+### ¿Qué están comiendo realmente?
 
-Esa distinción orienta la solución. Si el daño está en el lomo, sobra densidad o falta distracción. Si está en la cloaca, revisa puesta, proteína y luz, y separa a la afectada de inmediato. Si está en la cabeza, el problema es de jerarquía y espacio: más comederos y bebederos para que las sumisas coman sin pelear, y perchas suficientes para que todas duerman sin apretarse.
+Guarda la [etiqueta del alimento](leer-etiqueta-pienso-aves.html), la fecha de apertura del saco y el registro de lo servido, lo que quedó y lo que se perdió por derrames. Anota si alguien incorporó granos u otros alimentos y si cambió la textura del producto.
 
-Y un matiz importante: no todo desplume es picaje. La muda deja zonas peladas de forma simétrica y sin heridas, y los ácaros dejan piel irritada y plumas rotas. Si el desplume es simétrico y sin agresoras visibles, piensa en muda o parásitos antes que en picaje.
+La [guía de alimentación de Hy-Line para la etapa de postura](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=22) relaciona la composición de la dieta con lo que consumen las aves y la masa de huevo que producen. Un porcentaje de proteína en el saco no te dice cuánta ración alcanzó a comer la gallina que quedó fuera del comedero. Lleva estos datos al nutricionista avícola antes de modificar la dieta.
 
-El picaje es un mensaje del lote. Escucharlo a tiempo, con espacio, luz suave, proteína completa y algo que picar, detiene casi todos los casos antes de que lleguen a la sangre.
+## Qué registrar para saber si el cambio ayudó
 
-Si quieres aprender manejo y salud de ponedoras paso a paso, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te acompaña desde la primera pollita.
+El [apartado 57 del código de bienestar de ponedoras](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations) propone registrar el estado del plumaje y los episodios, y revisar el plan con el veterinario. Puedes organizar la información en una hoja por lote.
 
-## Material que te hace falta para organizar el espacio y el enriquecimiento
+| Observación | Ejemplo hipotético |
+| --- | --- |
+| Lugar y momento | Puerta del corral durante el reparto. |
+| Conducta | Una ponedora persigue a otra y le impide entrar. |
+| Cambio realizado | Se habilitó un punto de alimento por otra ruta. |
+| Resultado observado | La afectada comió allí, pero la desplazaron al ir a beber. |
+| Pendiente | Comprobar el acceso al agua y comunicar la nueva observación. |
 
-Estos accesorios complementan las medidas de manejo, sin sustituir la revisión de las causas del picaje.
+Si hay peligro, protege a las aves sin esperar a comparar registros. Cuando hagas varios cambios, anota cada uno. Si se recupera el acceso al alimento pero siguen los tirones, informa de ambas cosas al veterinario. Para repasar otros aspectos del manejo de ponedoras puedes consultar el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html).
 
-- [Seis protectores dorsales ajustables para gallinas](../tienda/p/seis-protectores-dorsales-ajustables-para-gallinas/) — protección física del dorso, no sustituye la atención de lesiones.
-- [Baño de arena de zeolita para gallinas, 6 lb](../tienda/p/bano-de-arena-de-zeolita-para-gallinas-6-lb/) — sustrato para el baño de polvo.
-- [Percha de varios niveles para 8 a 12 gallinas](../tienda/p/percha-de-varios-niveles-para-8-a-12-gallinas/) — ofrece distintos niveles donde posarse.
-- [Gusanos de harina secos 5 lb, premio proteico para gallinas](../tienda/p/gusanos-de-harina-secos-5-lb-premio-proteico-para-gallinas/) — premio ocasional para actividades de búsqueda de alimento.
+## Preguntas frecuentes
 
-[Ver todo el material para el gallinero →](../tienda/)
+### ¿Todo desplume se debe al picaje?
+
+La [Extensión Cooperativa de Carolina del Norte describe otras causas de pérdida de plumas](https://richmond.ces.ncsu.edu/news/backyard-chicken-feather-loss/), como la muda y el apareamiento. La zona afectada por sí sola no identifica el origen. Consulta si hay daño, se extiende el desplume o desconoces la causa.
+
+### ¿Hay una causa que deba revisar primero?
+
+Empieza por la seguridad de las aves y el acceso al agua y al alimento. Después revisa dónde ocurren los episodios y qué cambió en el lote. Las [recomendaciones de Hy-Line sobre el picoteo](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=31) contemplan varios factores sin establecer una causa única para todos los gallineros.
+
+### ¿Conviene subir la proteína si aparecen tirones?
+
+No cambies la ración solo por ese dato. Revisa el consumo, la etapa productiva y la composición del alimento con un profesional. La [guía de alimentación durante la postura](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=22) explica qué información se necesita para evaluar la dieta.
+
+### ¿Cuándo puede volver al grupo una gallina protegida?
+
+Acuerda con el veterinario cómo valorar el estado del ave y el riesgo de nuevos ataques. Pídele que indique cuándo podría volver y qué hacer si reaparece la persecución. El [plan de bienestar se revisa para cada lote](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations), sin fijar una fecha común para todas las aves.

@@ -1067,6 +1067,7 @@ def bloque_hub(fichas, medios, dims):
             '<p>Origen, aptitud, peso, puesta, color del huevo, carácter y clima de cada raza, con sus fuentes. '
             'Las características son tendencias de raza, no garantías para cada ave. Una misma raza puede aparecer en varios filtros si tiene más de un uso.</p>\n'
             '<p><a href="razas/huevos-por-color.html">Guía de huevos por color</a>: azul o verde, marrón oscuro, marrón, crema y blanco, según lo que dice cada ficha.</p>\n'
+            '<p class="gr-comparativas-razas">Comparativas de razas por objetivo: <a href="razas/mejores-razas-clima-calido.html">Mejores razas de gallinas para clima cálido</a> · <a href="razas/mejores-razas-doble-proposito.html">Mejores razas de gallinas de doble propósito</a> · <a href="razas/mejores-razas-patio-pequeno.html">Mejores razas de gallinas para patio pequeño</a>.</p>\n'
             + bloque_latam(fichas, medios)
             + '<p class="gr-banner-foto"><a href="razas.html"><img src="img/banners/razas/banner-raza-1200x300.webp" alt="' + esc(ALT_RAZA) + '" width="1200" height="300" loading="lazy" decoding="async"></a></p>\n'
             + buscador_y_indice([(f"razas/{slug}.html", medios[slug]["nombre"]) for slug, _, _ in sorted(fichas, key=lambda f: medios[f[0]]["nombre"].lower())], "doble propósito", "Ir directamente a una raza", recuentos)
@@ -1172,9 +1173,10 @@ def main(argv=None):
         rf"<loc>{re.escape(SITIO)}/razas/([^<]+)\.html</loc><lastmod>([^<]+)</lastmod>", s))
     s = re.sub(r"\s*<url><loc>https://granjarentable.com/razas/[^<]*</loc>.*?</url>", "", s)
     nuevas = "\n".join(
-        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{max(fechas_existentes.get(slug, ""), (datos.get("actualizado") or datos.get("fecha") or FECHA_DEFECTO)) if not medios[slug].get("comparar") else FECHA_HUB}</lastmod></url>"
+        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{max(fechas_existentes.get(slug, ''), (datos.get('actualizado') or datos.get('fecha') or FECHA_DEFECTO)) if not medios[slug].get('comparar') else FECHA_HUB}</lastmod></url>"
         for slug, datos, _ in fichas)
     nuevas = f"<url><loc>{SITIO}/razas/huevos-por-color.html</loc><lastmod>{FECHA_HUB}</lastmod></url>\n" + nuevas
+    nuevas = "".join(f"<url><loc>{SITIO}/razas/mejores-razas-{x}.html</loc><lastmod>2026-12-15</lastmod></url>\n" for x in ("clima-calido", "doble-proposito", "patio-pequeno")) + nuevas
     s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc><lastmod>)[^<]*(</lastmod></url>)",
                rf"\g<1>{FECHA_HUB}\g<2>", s, count=1)
     s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc>.*?</url>)", lambda m: m.group(1) + "\n" + nuevas, s, count=1)

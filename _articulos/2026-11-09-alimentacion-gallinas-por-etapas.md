@@ -4,6 +4,7 @@ titulo_seo: "Alimentación de gallinas por etapas: pollitos y ponedoras"
 descripcion: "Un pollito y una ponedora no comen el mismo pienso. Diferencia las etapas, lee la etiqueta y comprueba si la ración encaja con tu lote."
 categoria: alimentacion
 fecha: 2026-11-09
+actualizado: 2026-12-17
 borrador: false
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/alimentacion-gallinas-ponedoras.webp"
@@ -15,13 +16,9 @@ relacionados:
   - alimentacion-gallinas-ponedoras
 ---
 
-¿Todas las gallinas pueden comer el mismo pienso? Aunque parezca una pregunta sencilla, elegir el alimento solo por el precio o por el porcentaje de proteína puede llevar a errores de manejo.
+Para elegir el alimento, identifica la etapa del lote y comprueba a qué aves va dirigido el saco. Un alimento de puesta puede aportar demasiado calcio a los pollitos. Si tus aves tienen distintas edades, consulta a un profesional de nutrición avícola antes de compartir la ración.
 
-Un pollito en crecimiento no tiene las mismas necesidades nutricionales que una gallina adulta en plena puesta. Tampoco es correcto suponer que cualquier mezcla de maíz, semillas o restos de comida equivale a una ración completa.
-
-La alimentación cambia con la edad, el desarrollo, la genética y la finalidad productiva de las aves.
-
-En esta guía aprenderás a diferenciar las principales etapas de alimentación, interpretar la etiqueta de un saco de pienso, evitar desperdicios y comprobar si la ración que utilizas es apropiada para tu lote.
+Esta guía explica qué buscar en la etiqueta y cómo calcular el costo por docena con los pesajes del comedero.
 
 ## 1. Por qué la alimentación cambia con la edad
 
@@ -33,7 +30,7 @@ Más adelante, las pollitas siguen creciendo y se preparan para la madurez.
 
 Cuando comienza la puesta, la producción de huevos añade necesidades específicas, sobre todo de calcio para formar la cáscara.
 
-Por eso los fabricantes de alimentos completos ofrecen fórmulas diferenciadas según la etapa y el tipo de ave. El *Merck Veterinary Manual* señala entre los problemas habituales de los gallineros domésticos dar dietas que no corresponden a la etapa de vida de las aves y diluir las raciones completas con grano o con otros alimentos.
+El [Manual de veterinaria de MSD, sección de nutrición](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio) señala dos errores comunes en gallineros domésticos. Uno es ofrecer una fórmula destinada a otra etapa y otro es diluir una ración completa con grano adicional.
 
 **La etapa nutricional debe decidirse con las recomendaciones de la línea genética, el desarrollo real de las aves y el asesoramiento técnico, no solo por una fecha genérica.**
 
@@ -58,7 +55,7 @@ Dos piensos con el mismo porcentaje pueden diferir en energía, aminoácidos dis
 
 ### Presentación del pienso
 
-El tamaño y la textura de las partículas deben permitir que los pollitos consuman el alimento sin dificultad. Las guías de manejo de líneas comerciales, como las de Hy-Line, recomiendan para el pienso de iniciación una presentación en migas con poco polvo fino.
+El tamaño y la textura de las partículas deben permitir que los pollitos coman con facilidad. Por ejemplo, la [guía Hy-Line W-80, apartado Inicio](https://www.hyline.com/spanish/variedades/guide?languageid=e97acade-b3e0-47fb-b1c1-cb86ed8c7f40&productid=5357c1d1-7b59-47fe-83bb-e8dded5f052f&typeid=d09daefc-d0b4-439e-b0bf-bf79e218a19b) prefiere las migas con poco material fino.
 
 Ajusta la presentación a la edad y al tamaño de las aves, siguiendo las indicaciones del fabricante.
 
@@ -70,7 +67,7 @@ Los pollitos deben tener acceso seguro al agua.
 
 Utiliza bebederos apropiados para su tamaño, que reduzcan el riesgo de ahogamiento, derrames y contaminación.
 
-Comprueba que realmente beben y comen. Que haya agua y pienso no demuestra por sí solo que los estén consumiendo; las guías de Hy-Line, por ejemplo, proponen revisar el llenado del buche de los pollitos durante las primeras horas.
+Observa si los pollitos llegan a los comederos y bebederos y si realmente comen y beben.
 
 ## 3. Alimentación de pollitas en crecimiento
 
@@ -82,7 +79,7 @@ El objetivo no es que crezcan lo más rápido posible a cualquier precio, sino f
 
 Un alimento formulado para pollos de engorde puede tener objetivos nutricionales diferentes de los de una futura ponedora.
 
-Del mismo modo, un pienso de puesta no está pensado para pollitas que todavía no han empezado a poner. El *Merck Veterinary Manual* advierte que las dietas de crecimiento en la fase previa a la puesta (aproximadamente antes de las 16–18 semanas) suelen llevar un 0,8–1,2 % de calcio, mientras que las de puesta llevan un 3,5–6 %. Dar pienso de puesta a aves en crecimiento que aún no ponen puede causar **daños renales irreversibles**.
+En el apartado de nutrición, el [Manual de veterinaria de MSD sobre aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio) describe un **0,8–1,2 % de calcio en dietas de crecimiento antes de la puesta** y un **3,5–6 % durante la puesta**. Son referencias para entender la diferencia entre fórmulas. No las uses para añadir calcio al alimento. Dar pienso de puesta a pollitas en crecimiento puede dañar sus riñones.
 
 Las diferencias entre fórmulas incluyen energía, aminoácidos, calcio y otros minerales.
 
@@ -92,7 +89,7 @@ Consulta el programa de alimentación del proveedor y observa el desarrollo real
 
 ### Control del crecimiento
 
-Cuando sea posible, pesa una muestra representativa de aves y compara el resultado con las referencias de su línea genética. Las guías de Hy-Line recomiendan pesar siempre el mismo día de la semana y a la misma hora.
+Cuando sea posible, pesa una muestra representativa y compara el resultado con las referencias de tu línea genética. La [guía Hy-Line W-80](https://www.hyline.com/spanish/variedades/guide?languageid=e97acade-b3e0-47fb-b1c1-cb86ed8c7f40&productid=5357c1d1-7b59-47fe-83bb-e8dded5f052f&typeid=d09daefc-d0b4-439e-b0bf-bf79e218a19b) recomienda repetir los pesajes el mismo día de la semana y a la misma hora.
 
 La uniformidad del lote también aporta información útil.
 
@@ -106,7 +103,7 @@ La transición hacia la producción de huevos es una etapa delicada.
 
 Las pollitas se acercan a la madurez sexual y sus necesidades cambian.
 
-Algunos programas de alimentación incluyen una fase de prepuesta. En las guías de Hy-Line, el pienso de prepuesta aumenta el calcio y el fósforo respecto al de desarrollo para que las pollitas formen reservas óseas antes del primer huevo, y se retira cuando empieza la puesta. No todos los lotes ni todas las líneas siguen exactamente el mismo programa.
+Algunos programas incluyen una fase de prepuesta. Por ejemplo, la [guía Hy-Line W-80, apartado Pre-Postura](https://www.hyline.com/spanish/variedades/guide?languageid=e97acade-b3e0-47fb-b1c1-cb86ed8c7f40&productid=5357c1d1-7b59-47fe-83bb-e8dded5f052f&typeid=d09daefc-d0b4-439e-b0bf-bf79e218a19b) describe una fórmula con más calcio y fósforo que la de desarrollo, para formar reservas óseas antes del primer huevo. En esa línea, la fase termina al comenzar la producción de huevos.
 
 ### Cuándo cambiar de alimento
 
@@ -126,7 +123,7 @@ Haz la transición siguiendo las recomendaciones técnicas de la línea y del fa
 
 Una gallina en puesta necesita una dieta formulada para mantener su salud y sostener la producción de huevos.
 
-La ración debe aportar energía, aminoácidos, calcio, fósforo, vitaminas y otros nutrientes en proporciones adecuadas. Según el *Merck Veterinary Manual*, las gallinas que no reciben calcio suficiente en la dieta lo toman de sus huesos, lo que puede debilitarlos y dar lugar a huevos de cáscara fina.
+La ración debe aportar energía, aminoácidos, calcio, fósforo, vitaminas y otros nutrientes en proporciones adecuadas. El [Manual de MSD](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio) explica que, si falta calcio en la dieta, las ponedoras pueden recurrir al de sus huesos.
 
 ### Pienso completo de puesta
 
@@ -144,21 +141,17 @@ No supongas que todos los piensos para ponedoras son idénticos.
 
 ### ¿Cuánto debe comer una ponedora?
 
-El consumo depende del peso, la genética, la temperatura, la energía de la ración y la producción.
+La temperatura, la producción y la energía de la dieta influyen en el consumo, como explica el [Manual de MSD en el apartado sobre energía e ingesta](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n). Una cifra general para planificar la compra de alimento no sirve como límite diario para todas las aves.
 
-Por eso no es correcto asignar una cantidad fija de alimento a todas las gallinas. Como orientación general, el *Merck Veterinary Manual* indica que una ponedora adulta no debería comer más de unos 0,1 kg (100 g) de pienso al día; tómalo como referencia aproximada, no como ración obligatoria.
+Compara el registro de tu lote con la guía de su línea genética y distingue dos mediciones.
 
-Utiliza las referencias técnicas de la línea genética y mide el consumo real:
+**Salida del almacén (kg) = Existencias iniciales + Compras − Existencias finales**
 
-**Pienso utilizado (kg) = Existencias iniciales + Compras − Existencias finales**
+Si no hubo otros movimientos de inventario, esta cifra indica cuántos kilos salieron del almacén. Parte de ellos puede seguir en los comederos.
 
-La fórmula mide la salida de alimento del almacén y puede incluir desperdicios.
+**Consumo estimado del lote (kg) = Saldo inicial en comederos + Recargas − Sobrante útil final − Descarte pesado**
 
-Para estudiar el consumo por ave:
-
-**Pienso utilizado por gallina y día = Kilogramos utilizados ÷ (Número medio de gallinas × Días del periodo)**
-
-Si el tamaño del lote cambia durante el periodo, utiliza el número real de aves presentes cada día (gallinas-día) para ganar precisión.
+Divide los kilos estimados entre la suma de las gallinas presentes cada día para obtener kg por gallina y día. Si quedaron pérdidas sin pesar, el resultado puede sobreestimar la ingesta. Comprueba tus datos en la [calculadora de desperdicio](../medir/desperdicio-pienso.html).
 
 ## 6. Cómo interpretar la etiqueta de un saco de pienso
 
@@ -208,7 +201,7 @@ Las gallinas pueden comer distintos alimentos, pero eso no significa que ninguno
 
 Son ingredientes habituales en las fórmulas avícolas.
 
-Sin embargo, ofrecer cereales por separado no garantiza una dieta equilibrada. El *Merck Veterinary Manual* advierte que dar demasiado grano desequilibra la dieta y que la mayor parte de la alimentación debe proceder de una ración completa y equilibrada.
+El [apartado de nutrición del Manual de veterinaria de MSD](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio) advierte que añadir demasiado grano puede desequilibrar la dieta.
 
 Una mezcla casera tiene que formularse técnicamente si pretende sustituir a una ración completa.
 
@@ -218,13 +211,11 @@ Algunos vegetales frescos pueden darse como complemento si son seguros y apropia
 
 ### Restos de cocina
 
-En la Unión Europea, el Reglamento (CE) n.º 1069/2009 sobre subproductos animales prohíbe alimentar a los animales de granja (salvo los de peletería) con residuos de cocina o con materiales que los contengan o se deriven de ellos (artículo 11, apartado 1, letra b). Para ese reglamento, «animal de granja» es todo animal mantenido o criado por las personas y utilizado para producir alimentos, como huevos (artículo 3, punto 6).
+En la Unión Europea, el [Reglamento (CE) n.º 1069/2009](https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82155) sobre subproductos animales prohíbe alimentar a los animales de granja (salvo los de peletería) con residuos de cocina o con materiales que los contengan o se deriven de ellos (artículo 11, apartado 1, letra b). Para ese reglamento, «animal de granja» es todo animal mantenido o criado por las personas y utilizado para producir alimentos, como huevos (artículo 3, punto 6).
 
-La norma que desarrolla ese reglamento, el Reglamento (UE) n.º 142/2011, define los residuos de cocina como los restos de alimentos, incluido el aceite de cocina usado, procedentes de restaurantes, servicios de catering y cocinas, **incluidas las cocinas domésticas**. En España, el Real Decreto 1528/2012 completa la aplicación de estas normas.
+La norma que desarrolla ese reglamento, el [Reglamento (UE) n.º 142/2011](https://boe.es/doue/2011/054/L00001-00254.pdf#page=19), define los residuos de cocina como los restos de alimentos, incluido el aceite de cocina usado, procedentes de restaurantes, servicios de catering y cocinas, **incluidas las cocinas domésticas**. En España, el [Real Decreto 1528/2012](https://www.boe.es/buscar/act.php?id=BOE-A-2012-14165) completa la aplicación de estas normas.
 
 **En la práctica, no des a tus gallinas sobras de casa ni de restaurantes.** Si tienes dudas sobre un caso concreto, o vives fuera de la UE, consulta a los servicios veterinarios oficiales de tu comunidad autónoma o de tu país. Este apartado es informativo y no sustituye el asesoramiento jurídico.
-
-Además de la normativa, las sobras suponen riesgos de contaminación, deterioro y desequilibrio nutricional; el *Merck Veterinary Manual* desaconseja en particular los restos grasos.
 
 ## 8. Cómo evitar el desperdicio de pienso
 
@@ -252,13 +243,13 @@ No utilices alimento con moho, olor anormal o signos evidentes de deterioro.
 
 Registra el pienso ofrecido, el sobrante recuperable y las pérdidas observables.
 
-**Pienso ofrecido − Sobrante recuperable = Pienso desaparecido del comedero**
+**Pienso desaparecido del comedero = Saldo inicial + Recargas − Sobrante útil final**
 
 Este resultado puede incluir tanto alimento ingerido como desperdiciado, así que no lo presentes automáticamente como consumo real.
 
 ## 9. Alimentación y agua van juntas
 
-Las aves no comen con normalidad si no tienen agua suficiente. Como referencia general, el *Merck Veterinary Manual* («Nutritional Requirements of Poultry») indica que, en condiciones termoneutras, las aves beben aproximadamente el doble de agua que de pienso, es decir, **unos 2 litros por kilogramo de pienso consumido**. La temperatura, la humedad, la sal y la proteína de la dieta y el nivel de producción hacen variar esa relación, y con calor beben más. Es una relación orientativa, nunca un límite de suministro.
+En condiciones de confort térmico, las aves beben aproximadamente el doble de agua que la cantidad de alimento consumido, según el [Manual de MSD, apartado Agua](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n). La relación cambia con la temperatura, la humedad, la dieta y la producción. Evita usarla como límite de suministro. Mantén agua limpia disponible en todo momento.
 
 Si registras a la vez el pienso y el agua, podrás detectar cambios bruscos en cualquiera de los dos. Cómo medir el agua, elegir bebederos y mantenerlos limpios lo explicamos en nuestra guía [**«Agua para gallinas ponedoras: cuánto beben, qué bebedero elegir y cómo mantenerlo limpio»**](https://granjarentable.com/blog/agua-gallinas-ponedoras-bebederos.html).
 
@@ -292,26 +283,25 @@ Para conocer el coste real necesitas registrar las compras y el uso del alimento
 
 ### Coste del pienso utilizado
 
-**Coste del pienso = Kilogramos utilizados × Precio de compra por kg**
+**Coste del pienso = (Saldo inicial en comederos + Recargas − Sobrante útil final) × Precio por kg**
 
-Si utilizas distintos lotes o piensos, calcula cada uno por separado y suma sus costes.
+Pesa el alimento en kg. Para calcular el gasto, incluye el descarte porque también lo pagaste. Si utilizas distintos lotes o piensos, calcula cada uno por separado y suma sus costos.
 
 ### Coste de pienso por docena producida
 
-**Coste de pienso por docena = Coste del pienso del periodo ÷ (Huevos producidos ÷ 12)**
+**Coste de pienso por docena producida = Coste del pienso del periodo ÷ (Huevos producidos ÷ 12)**
 
-Este indicador es parcial: no incluye agua, instalaciones, trabajo, sanidad ni comercialización.
+Para calcular el costo por docena aprovechable, excluye antes los huevos rotos. Si el recuento elegido es cero, registra el gasto sin dividir. Esta cuenta excluye agua, instalaciones, trabajo, sanidad y comercialización.
 
 Para completar el análisis, consulta nuestra guía [**«Cuánto cuesta producir una docena de huevos: calcula tu coste y tu margen con tus datos»**](https://granjarentable.com/blog/cuanto-cuesta-producir-docena-huevos.html).
 
-## 12. Tabla de seguimiento de alimentación
+## 12. Registro diario de alimentación
 
-| Fecha | Etapa del lote | Pienso utilizado (kg) | Coste del pienso | Agua utilizada (L) | Huevos recogidos | Observaciones |
-| --- | --- | --- | --- | --- | --- | --- |
-| Día 1 | Por registrar | Por registrar | Por calcular | Por registrar | Por registrar | |
-| Día 2 | Por registrar | Por registrar | Por calcular | Por registrar | Por registrar | |
-| Día 3 | Por registrar | Por registrar | Por calcular | Por registrar | Por registrar | |
-| Continuar | | | | | | |
+- **Lote y fecha.** Anota la etapa, el número de aves presentes y el tipo de alimento.
+- **Pienso.** Registra el saldo inicial, las recargas, el sobrante útil y el descarte por separado, en kilos. Calcula el costo del alimento utilizado.
+- **Agua y producción.** Apunta los litros medidos y los huevos recogidos y rotos. Si hubo una fuga, déjala anotada para evitar que se confunda con un aumento del consumo.
+
+Puedes usar las [hojas de registro gratuitas](../descargas/) y la [calculadora de desperdicio](../medir/desperdicio-pienso.html) para revisar tus pesajes.
 
 Si el número de aves cambia, anota altas, bajas y movimientos.
 
@@ -341,7 +331,7 @@ No compares dos periodos sin tener en cuenta las diferencias de edad, clima, gen
 
 ### ¿Puedo dar pienso de ponedoras a pollitos?
 
-No. El pienso de puesta lleva mucho más calcio del que necesitan las aves en crecimiento y puede causarles daños renales irreversibles. Utiliza un alimento adecuado para la etapa del pollito.
+Elige un alimento de iniciación adecuado para el pollito. El pienso de puesta contiene más calcio del que necesita durante el crecimiento.
 
 ### ¿Qué porcentaje de proteína necesita una gallina?
 
@@ -363,7 +353,7 @@ Las ponedoras tienen necesidades altas de calcio, pero un pienso completo de pue
 
 Mide cuánto pienso sale del almacén, cuánto llega a los comederos y qué pérdidas observas. Revisa el diseño y el manejo de los comederos.
 
-## 15. Conclusión: alimentar bien no es solo llenar el comedero
+## 15. Cómo revisar la ración del lote
 
 La alimentación de las gallinas cambia desde el nacimiento hasta la puesta.
 
@@ -373,31 +363,15 @@ No necesitas adivinar cuánto comen tus aves ni copiar cifras de otra explotaci�
 
 Empieza por identificar bien la etapa del lote, consultar las recomendaciones de su línea genética y registrar lo que realmente utilizas.
 
-**La alimentación rentable empieza con una dieta adecuada y continúa con un control cuidadoso del consumo y los costes.**
-
 Si quieres profundizar, en los [**ebooks de Granja Rentable**](https://granjarentable.com/ebooks/) encontrarás *Alimenta bien a tus ponedoras*, *Cómo elegir el pienso*, con el método para leer la etiqueta de un saco y comparar piensos por etapa, y *Cómo hacer tu propio pienso*, para quienes quieren preparar su propio alimento con fórmulas y tablas.
 
 ## Fuentes técnicas y referencias
 
-1. **Merck Veterinary Manual — Management of Backyard Poultry.** Sato, Y., 2024. Alimentación de gallineros domésticos: calcio en dietas de crecimiento y de puesta, riesgo renal del pienso de puesta en aves jóvenes, consumo orientativo de pienso, relación agua/pienso, almacenamiento, grano y restos.  
-   [https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/management-of-backyard-poultry](https://www.merckvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/management-of-backyard-poultry)
+- [Manual de veterinaria de MSD, manejo de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio). El apartado de nutrición compara el calcio de las dietas de crecimiento y de puesta.
+- [Manual de veterinaria de MSD, necesidades nutricionales](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n). El apartado sobre agua delimita las condiciones de la comparación con el alimento.
+- [Guía de manejo de la ponedora Hy-Line W-80](https://www.hyline.com/spanish/variedades/guide?languageid=e97acade-b3e0-47fb-b1c1-cb86ed8c7f40&productid=5357c1d1-7b59-47fe-83bb-e8dded5f052f&typeid=d09daefc-d0b4-439e-b0bf-bf79e218a19b). Las indicaciones de prepuesta corresponden a esa línea genética.
 
-2. **Merck Veterinary Manual — Nutritional Requirements of Poultry.** Korver, D., 2023 (actualizado en 2024). Necesidades nutricionales de las aves, energía y consumo, aminoácidos esenciales, vitaminas y minerales.  
-   [https://www.merckvetmanual.com/poultry/nutrition-and-management-poultry/nutritional-requirements-of-poultry](https://www.merckvetmanual.com/poultry/nutrition-and-management-poultry/nutritional-requirements-of-poultry)
-
-3. **FAO — Small-scale poultry production.** Sonaiya, E. B. y Swan, S. E., 2004. Manual de producción avícola a pequeña escala; el capítulo 3 trata los recursos alimentarios y el uso de pienso equilibrado. Describe sistemas de países en desarrollo: algunas prácticas que menciona, como el aprovechamiento de restos domésticos, no están permitidas en la UE.  
-   [https://www.fao.org/4/y5169e/y5169e00.htm](https://www.fao.org/4/y5169e/y5169e00.htm)
-
-4. **Hy-Line International — Management Information (Redbook).** Guías generales de manejo de las líneas Hy-Line: fases de alimentación en recría (iniciación, crecimiento, desarrollo y prepuesta), control de peso y uniformidad. Las recomendaciones nutricionales de cada línea están en su guía de rendimiento específica.  
-   [https://www.hyline.com/resources/mgmt](https://www.hyline.com/resources/mgmt)
-
-5. **Reglamento (CE) n.º 1069/2009** sobre subproductos animales no destinados al consumo humano (artículos 3.6 y 11.1.b).  
-   [https://eur-lex.europa.eu/eli/reg/2009/1069/oj](https://eur-lex.europa.eu/eli/reg/2009/1069/oj) · Texto en el BOE: [DOUE-L-2009-82155](https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82155)
-
-6. **Reglamento (UE) n.º 142/2011**, anexo I, punto 22 (definición de residuos de cocina), y **Real Decreto 1528/2012** (aplicación en España).  
-   [https://www.boe.es/buscar/act.php?id=BOE-A-2012-14165](https://www.boe.es/buscar/act.php?id=BOE-A-2012-14165)
-
-**Metodología editorial:** Las cifras de calcio, consumo de pienso y relación agua/pienso proceden de las fuentes citadas y son referencias generales, no valores medidos en una granja concreta. Las fórmulas sirven para calcular con los datos propios del lector.
+**Metodología editorial:** Las referencias de calcio y de la relación entre agua y alimento sirven para comparar. El balance de pienso estima la ingesta a partir de pesajes del lote. Las fórmulas sirven para calcular con los datos propios del lector.
 
 **Nota editorial:** Esta guía es divulgativa. No sustituye una formulación nutricional profesional, la valoración de un veterinario ni el asesoramiento jurídico sobre la normativa aplicable en cada país o comunidad autónoma.
 

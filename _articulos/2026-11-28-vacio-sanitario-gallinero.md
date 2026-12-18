@@ -1,9 +1,10 @@
 ---
-titulo: "Vacío sanitario del gallinero: cómo hacerlo"
-titulo_seo: "Vacío sanitario del gallinero: cómo hacerlo"
-descripcion: "Qué es el vacío sanitario, cuántos días dejar vacío el gallinero y pasos de limpieza y desinfección entre lotes."
+titulo: "Vacío sanitario del gallinero entre lotes"
+titulo_seo: "Vacío sanitario del gallinero entre lotes"
+descripcion: "Qué revisar cuando sale un lote, cómo organizar la limpieza del gallinero y qué confirmar antes de recibir nuevas aves."
 categoria: salud
 fecha: 2026-11-28
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/bioseguridad-10-puntos-granja.webp"
 imagen_og: "img/blog/bioseguridad-10-puntos-granja-og.webp"
@@ -14,32 +15,41 @@ relacionados:
   - ratas-gallinero-control-seguro
 ---
 
-El vacío sanitario es dejar el gallinero sin aves unos días entre un lote y el siguiente para cortar el ciclo de microbios y parásitos. Cuando un grupo sale y otro entra el mismo día, lo que quedó en la cama, el polvo y los rincones pasa directo a los nuevos; con una pausa y una buena limpieza, los recién llegados empiezan en un local mucho más sano.
+**Antes de fijar la próxima entrega, comprueba cuándo saldrá la última ave y qué otras áreas seguirán en uso.** Un galpón puede quedar vacío y seguir conectado al de al lado por el cuarto donde se guardan las bandejas de huevos.
 
-## Cuántos días de vacío dejar
+El vacío sanitario es el período sin aves entre la salida de un lote y la entrada del siguiente en un alojamiento. La [Agencia Canadiense de Inspección de Alimentos, apartado 2.1.2](https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard), explica cómo se aprovecha ese intervalo para reducir el riesgo de que el nuevo grupo quede expuesto a lo que dejó el anterior. Incluye la limpieza y la desinfección, además de proteger el lugar para que no vuelva a contaminarse.
 
-Para un gallinero casero, una pausa de 7 a 14 días suele ser suficiente si va acompañada de limpieza a fondo. Lo importante no es solo esperar, sino que el local quede limpio, seco y ventilado durante esos días, porque la humedad y la materia orgánica protegen a los gérmenes de la desinfección.
+## ¿Cuántos días hay que dejarlo vacío?
 
-Si el lote anterior tuvo mortalidad alta o enfermedad respiratoria o digestiva que afectó a muchas aves, alarga la pausa hacia los 15 o 21 días y consulta al veterinario antes de meter animales nuevos. La guía de [enfermedades comunes](enfermedades.html) te ayuda a repasar los signos que viste y a contarle al profesional lo ocurrido con orden.
+Consulta con el veterinario qué plazo y verificaciones corresponden al historial del lote y a las instalaciones. Confirma con el servicio sanitario local si existe una restricción o se requiere autorización para repoblar. Anota desde qué momento se cuenta el plazo aplicable. La fecha de salida, la de fin de limpieza y la de una eventual inspección pueden ser distintas.
 
-## Pasos en orden, sin saltarse ninguno
+Si hay aves enfermas o muertes inesperadas, detén los traslados y consulta de inmediato antes de iniciar la limpieza. El [plan de respuesta canadiense, apartado 2.2.4](https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard), prevé restringir movimientos ante sospecha de enfermedad contagiosa. Ante una muerte súbita o sospecha de influenza aviar, evita el contacto con las aves y avisa de inmediato al veterinario y a la autoridad de sanidad animal. En Argentina, el [Senasa detalla los canales de aviso para traspatio](https://www.argentina.gob.ar/node/503333).
 
-Primero saca toda la cama, el pienso restante y los restos de plumas, y raspa comederos y nidos hasta quitar la suciedad pegada. Después lava con agua y jabón todas las superficies, desde las paredes bajas hasta los posaderos, y deja secar: el desinfectante no funciona bien sobre materia orgánica, así que este paso manda más que la marca del producto.
+En producción intensiva, la [Organización Mundial de Sanidad Animal, artículo 6.5.6](https://www.woah.org/fileadmin/Home/esp/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf#page=5), contempla controles para comprobar la eficacia de la limpieza antes de repoblar cuando hubo sospecha o confirmación de infección. Deja esas verificaciones en manos del equipo responsable.
 
-Aplica luego el desinfectante siguiendo la dosis y el tiempo de contacto de su etiqueta, ventila bien y termina con cama nueva, bebederos lavados y equipo limpio. Revisa de paso la ventilación y el espacio disponible según la [guía de espacio](guia-espacio.html): un local saneado pero sobrecargado vuelve a enfermar igual.
+## El cambio de lote habitual
 
-## Errores que arruinan el vacío
+Si no hay una alerta sanitaria y puedes comenzar el trabajo, revisa el plan de la granja con quien va a ejecutarlo. La [lista en español del Departamento de Agricultura de Estados Unidos, página 2](https://www.aphis.usda.gov/sites/default/files/2023-11/fsc-birds-checklist-cleaning-disinfect-sp.pdf#page=2), describe el orden de las tareas para un recinto vacío.
 
-El más común es meter a las nuevas aves antes de tiempo porque "el local se ve limpio": si las superficies siguen húmedas del lavado o la desinfección, el trabajo queda a medias. Otro fallo es guardar la cama vieja al lado del gallinero para "aprovecharla" y devolver así los parásitos al local recién limpio; retírala lejos o compóstala aparte.
+- **Antes de lavar.** Confirma que el alojamiento esté sin aves y que cuentas con la protección necesaria. Identifica dónde se gestionarán la cama usada, el estiércol y los residuos según las indicaciones locales. La [OMSA recomienda una retirada segura y mantener a las aves alejadas de los desechos](https://www.woah.org/fileadmin/Home/esp/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf#page=4).
+- **Al revisar la limpieza.** Comprueba que se retiró la suciedad visible y que se lavaron y enjuagaron las superficies antes de desinfectar. Incluye comederos, bebederos y equipos de trabajo. La [guía canadiense para pequeños lotes, apartado 4](https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/backyard-flocks-pet-birds), explica por qué importan los restos de alimento y la cama vieja.
+- **Antes de volver a usar el espacio.** Sigue la etiqueta del producto autorizado en tu zona para ese uso, incluidas las precauciones y las condiciones de reingreso. La [lista estadounidense de limpieza y desinfección](https://www.aphis.usda.gov/sites/default/files/2023-11/fsc-birds-checklist-cleaning-disinfect-sp.pdf#page=2) indica mantener vacío el recinto hasta que esté completamente seco. El secado es una de las comprobaciones necesarias.
 
-Tampoco mezcles en el local limpio aves nuevas con alguna rezagada del lote anterior "porque se ve sana": esa ave puede portar lo que el lote viejo tuvo y contagiar al grupo nuevo el primer día. Si quieres conservarla, déjala separada en cuarentena y consulta la [guía para empezar](guia-empezar.html) para planificar la entrada del lote nuevo sin prisas.
+## El cuarto de las bandejas también cuenta
 
-## Material que te hace falta para limpiar el gallinero entre lotes
+Imagina dos galpones que comparten un cuarto de recolección. El primero ya quedó limpio. En el segundo siguen las ponedoras y la persona que recoge los huevos cruza el primer galpón para guardar las bandejas.
 
-El material facilita la higiene, pero no sustituye el plan de bioseguridad ni las indicaciones veterinarias; respeta las etiquetas y deja secar antes de alojar aves.
+Dibuja ese recorrido. ¿Existe una entrada directa al cuarto desde el exterior? ¿Puedes reservar equipos para cada galpón y evitar que el personal cruce el local limpio? El [apartado 2.1.2 de la referencia canadiense](https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard) menciona expresamente las áreas compartidas y propone incluirlas en la limpieza. Si siguen en uso, acuerda con el responsable sanitario cómo separar el trabajo de ambos galpones.
 
-- [Recogedor y rastrillo 2 en 1 The Coop Scoop para gallinero](../tienda/p/recogedor-y-rastrillo-2-en-1-the-coop-scoop-para-gallinero/) — para retirar la cama y los residuos.
-- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para valorar la desinfección de superficies compatibles sin aves, siguiendo etiqueta y normativa local.
-- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de limpieza si son adecuados al producto empleado.
+## Qué dejar anotado antes de confirmar la entrega
 
-[Ver todo el material para el gallinero →](../tienda/)
+| Registro | Pregunta que debe resolver |
+| --- | --- |
+| Salida del grupo | ¿Qué alojamiento quedó realmente vacío y en qué fecha? |
+| Trabajo realizado | ¿Quién revisó el local, los equipos y el sistema de agua? |
+| Incidencias | ¿Entró alguien con una herramienta de otro galpón después de limpiar? |
+| Decisión de ingreso | ¿Qué controles faltan y quién confirma si se puede recibir el lote? |
+
+La [OMSA, artículo 6.5.5](https://www.woah.org/fileadmin/Home/esp/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf#page=3), recomienda registrar la limpieza de instalaciones y equipos y atender el sistema de agua entre lotes. Conserva junto a esas notas cualquier indicación oficial. Si se fijó una fecha de entrega y todavía hay controles pendientes, solicita reprogramarla.
+
+Si parte de las gallinas va a seguir viviendo en el mismo recinto, explica esa situación al veterinario. La [referencia canadiense, apartado 2.1.3](https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard), prevé medidas adicionales cuando no se puede vaciar la instalación. Si vas a incorporar aves a un grupo que permanece en la granja, prepara también la [cuarentena de las recién llegadas](cuarentena-gallinas-nuevas.html).

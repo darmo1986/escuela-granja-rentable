@@ -1,10 +1,10 @@
 ---
-titulo: "Calendario de vacunación para gallinas ponedoras"
-titulo_seo: "Calendario de vacunación para gallinas ponedoras"
-descripcion: "Cómo se organiza la vacunación de las gallinas ponedoras con tu veterinario: qué preguntarle, cómo registrarla y los errores que la hacen fallar."
+titulo: "Calendario de vacunación de ponedoras por lote"
+titulo_seo: "Calendario de vacunación de ponedoras por lote"
+descripcion: "Cómo reunir los antecedentes del criadero, distinguir fechas previstas de vacunaciones confirmadas y preparar preguntas para el veterinario."
 categoria: salud
 fecha: 2026-10-28
-actualizado: 2026-11-01
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/calendario-vacunacion-gallinas.webp"
 imagen_og: "img/blog/calendario-vacunacion-gallinas-og.webp"
@@ -16,60 +16,27 @@ relacionados:
   - enfermedades-comunes-gallinas
 ---
 
-## Calendario de vacunación para gallinas ponedoras
+**Antes de copiar fechas en tu calendario, pide al criadero el registro que corresponde a tus pollitas.** Si solo te dijeron que «vienen vacunadas», todavía falta saber qué consta por escrito y a qué lote se refiere.
 
-Vacunar es una de las formas más baratas de evitar enfermedades. Pero no hay un calendario que valga para todas las granjas: depende del país, de la zona, de las enfermedades que circulan, de lo que ya traen vacunado las aves desde la incubadora y de lo que es obligatorio donde vives. Por eso aquí no damos edades ni productos: **el veterinario te dirá qué vacunas y cuándo, según tu zona.**
+## Qué información cambia el plan
 
-### Tabla de vacunación
+En un gallinero pequeño importan los antecedentes, el contacto con otras aves y la llegada de nuevos grupos. El [Manual de veterinaria de MSD sobre vacunación de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/vacunaci%C3%B3n-de-aves-de-traspatio) explica cómo influyen esas circunstancias. El veterinario que conoce tu zona puede valorar el riesgo y preparar el calendario del lote.
 
-Esta tabla no es un calendario: es lo que conviene preguntar al veterinario en cada etapa.
+Algunas vacunaciones pueden haberse realizado en la incubadora. La [Universidad de Minnesota, en su guía de cría de pollitas](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets), menciona el caso de Marek. Pregunta si figura en la constancia de origen.
 
-| Etapa | Qué hablar con el veterinario |
-|------|----------------|
-| Antes de comprar | Qué vacunas traen hechas las pollitas desde la incubadora o la granja de origen, y que te den el papel |
-| Cría y levante | Qué vacunas necesitan en tu zona y cuándo, y quién las aplica |
-| Antes de la puesta | Si hay que completar el plan antes de que empiecen a poner |
-| Durante la puesta | Si hacen falta recuerdos y cuándo |
-| Aves nuevas | Qué hacer con las aves que llegan con otro plan de vacunas |
+## Cómo separar lo previsto de lo realizado
 
-### Las vacunas imprescindibles
+| Qué sabes | Qué anotar |
+| --- | --- |
+| El criadero te dio un comprobante. | Fecha, lote y referencia del documento. |
+| Te lo dijeron de palabra. | Quién te lo dijo y qué falta por confirmar. |
+| El veterinario propuso una fecha. | Déjala como prevista hasta confirmar que se realizó. |
 
-Las que hacen falta en tu granja las decide el veterinario. Lo normal es que te hable de enfermedades como estas:
+## Cuando llegan aves de distintas granjas
 
-**Marek:** produce tumores y parálisis. Casi siempre se vacuna en la incubadora: pregúntalo al comprar los pollitos y pide el papel.
+Imagina que las pollitas de una granja traen un comprobante y las de otra llegan con una factura que solo indica su cantidad. Abre un registro para cada origen. Conserva el comprobante con el primer grupo y pide la documentación del segundo. La ausencia del papel deja el dato sin confirmar.
 
-**Newcastle:** es de declaración obligatoria. Si sospechas que la hay, no muevas aves y avisa al veterinario y a los servicios veterinarios oficiales.
-
-**Gumboro:** afecta a la bolsa de Fabricio, el órgano que defiende al pollito en sus primeras semanas.
-
-**Viruela aviar:** deja costras en la cresta y las barbillas, y la transmiten los mosquitos.
-
-**Bronquitis infecciosa:** afecta a la puesta (huevos deformes y bajada de producción).
-
-El veterinario te dirá qué vacunas y cuándo, según tu zona.
-
-### Cómo vacunar en agua de bebida
-
-Hay vacunas que se dan en el agua y otras que no. Cómo se prepara y cómo se aplica cada una lo indica el veterinario, junto con el prospecto del producto. Lo que sí está en tu mano:
-
-1. Tener los bebederos limpios y en buen estado antes del día de vacunar.
-2. Preguntar al veterinario cómo tiene que estar el agua y qué hacer los días anteriores y posteriores.
-3. Vacunar solo aves sanas y tranquilas.
-4. Apuntar lo que se hizo y vigilar a las aves los días siguientes.
-5. Avisar al veterinario si ves algo raro después de vacunar.
-
-### Registro de vacunación
-
-Lleva un cuaderno (o una hoja en el móvil) con: fecha, vacuna, lote, vía de aplicación, número de aves y quién la aplicó. Si compras pollitas, pide al criadero su registro: así el veterinario sabe qué falta.
-
-### Errores comunes
-
-- Vacunar aves enfermas o estresadas: la vacuna no prende bien.
-- No respetar la cadena de frío: las vacunas vivas se estropean con el calor.
-- Mezclar vacunas o productos en el agua sin que lo diga el veterinario.
-- Copiar el calendario de otra granja o de internet en vez de pedir el tuyo.
-
-Un gallinero vacunado con un plan hecho para tu zona es un gallinero tranquilo: habla con tu veterinario antes de que lleguen las aves.
+Para la consulta, lleva las referencias de cada grupo y pregunta qué antecedentes faltan, quién actualizará el registro y a quién avisar si hay cambios en las aves. Guarda por separado las fechas previstas y las actuaciones documentadas. El calendario y cualquier cambio corresponden al veterinario.
 
 ## Material que te hace falta para organizar el registro y la bioseguridad
 

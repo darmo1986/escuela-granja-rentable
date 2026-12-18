@@ -56,6 +56,8 @@ Revisa el movimiento, el acceso a recursos y la convivencia con las hembras. Un 
 
 Antes de cambiar de reproductor, escribe qué problema has confirmado y qué evidencia falta. Puedes necesitar una revisión sanitaria, del alimento o del proceso de incubación en lugar de comprar otro macho. Todo nuevo ejemplar deberá seguir su propio [plan de entrada](introducir-gallo-nuevo.html).
 
+Vídeo de Granja Rentable: [Líneas de sangre en gallos: cómo mantenerlas sin perder calidad](https://www.youtube.com/watch?v=QH8iwUVtl6s)
+
 ## Material que te hace falta para identificar y evaluar tu lote reproductor
 
 Estos equipos ayudan a documentar reproductores y observar las tandas de incubación.

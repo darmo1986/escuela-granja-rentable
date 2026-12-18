@@ -1,9 +1,10 @@
 ---
-titulo: "Lenteja de agua (Lemna) como forraje"
-titulo_seo: "Lenteja de agua (Lemna) como forraje"
-descripcion: "En España no uses Lemna minuta ni valdiviana: son invasoras. Elige minor, gibba o trisulca de quien identifique la especie."
+titulo: "Lenteja de agua para aves: especie, origen y análisis"
+titulo_seo: "Lenteja de agua para aves: especie, origen y análisis"
+descripcion: "Cómo distinguir las especies de Lemna, comprobar qué muestra se analizó y separar el contenido de proteína de su aprovechamiento en aves."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-17
 borrador: false
 guia: empezar
 imagen: "img/blog/lenteja-de-agua-lemna.webp"
@@ -15,66 +16,70 @@ relacionados:
   - azolla-aves
   - moringa-para-aves
 fuentes:
-  - "[Hasan y Chakrabarti, FAO, 2009](https://www.fao.org/4/i1141e/i1141e.pdf): 91–95 % de agua; proteína 9–20 % en seco si el medio es pobre y 24–41 % si es rico; óptimo térmico de muchos grupos 17,5–30 °C."
-  - "[MITECO, fichas de aguas continentales](https://www.miteco.gob.es/es/agua/temas/estado-y-calidad-de-las-aguas/especies-invasoras-en-medios-acuaticos-continentales/especies-exoticas-invasoras.html): Lemna minuta y Lemna valdiviana como especies exóticas invasoras en España."
+  - "MITECO, fichas de aguas continentales de Lemna minuta y Lemna valdiviana. BOE, anexo del Real Decreto 630/2013."
+  - "Hasan y Chakrabarti, FAO, 2009, documento técnico 531, tabla 3.12."
+  - "Kaewtapee y colaboradores, Animals, 2026, apartado 2.2 y tablas 1 y 5. Codex Alimentarius, CXC 54-2004, secciones 4.1 a 4.3."
 ---
 
+**Una foto de un estanque y un análisis con el nombre «lenteja de agua» pueden corresponder a plantas distintas.** Si estás evaluando un ingrediente para tus aves, empieza por comparar el nombre científico, el origen y la presentación en la etiqueta y en el informe. Un dato de proteína solo te sirve si sabes de qué muestra procede.
 
-## Qué es y por qué interesa
+## Cuando dos plantas se parecen
 
-La lenteja de agua son varias especies diminutas que flotan. En España, *Lemna minuta* y *Lemna valdiviana* son invasoras: no las compres ni las cultives. Usa solo *Lemna minor*, *Lemna gibba* o *Lemna trisulca*, y solo de un proveedor que identifique la especie en la etiqueta o en la factura. Fresca, es casi toda agua. El índice está en [proteína y forraje](proteina.html).
+En España, el Ministerio para la Transición Ecológica, MITECO, incluye a *Lemna minuta* y *Lemna valdiviana* en sus [fichas de especies exóticas invasoras de aguas continentales](https://www.miteco.gob.es/es/agua/temas/estado-y-calidad-de-las-aguas/especies-invasoras-en-medios-acuaticos-continentales/especies-exoticas-invasoras.html). Ambas fichas ayudan a entender por qué importa la identificación.
 
-La FAO (Hasan y Chakrabarti, 2009) resume **91–95 %** de agua. En agua pobre en nutrientes la proteína bruta en seco va de **9 a 20 %**; en agua rica, de **24 a 41 %**. Puede acercarse a un **40 %** cuando el nitrógeno del agua sube de trazas hasta **7–12 mg/L**, según Leng, Stambolie y Bell (1995), citados ahí. Si el agua es pobre, la proteína baja. No es un saco de 40 % por el hecho de ser Lemna.
+- La [ficha de *Lemna minuta*](https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/estado-y-calidad-de-las-aguas/Especies-invasoras-en-medios-acuaticos-continentales/fichas-especies-ex%C3%B3ticas-invasoras/Lemna%20minuta.pdf) advierte que se confunde a menudo con *Lemna minor*. Una foto general de la superficie del agua difícilmente resuelve esa duda.
+- La [ficha de *Lemna valdiviana*](https://www.miteco.gob.es/content/dam/miteco/es/agua/temas/estado-y-calidad-de-las-aguas/Especies-invasoras-en-medios-acuaticos-continentales/fichas-especies-ex%C3%B3ticas-invasoras/Lemna%20valdiviana.pdf) describe cómo puede formar una cubierta que reduce el paso de luz y recomienda evitar su traslado a otras masas de agua.
 
-## Instalación mínima y materiales
+Si únicamente tienes una imagen o un nombre común, deja pendiente la identificación. Evita recoger plantas en una zanja para trasladarlas a tu granja. Si sospechas que se trata de una especie invasora, comparte la ubicación y las fotos con la autoridad ambiental de tu zona.
 
-Un recipiente ancho y poco profundo, al sol, que no desborde a una zanja. Una malla fina para cosechar. Agua limpia, no el desagüe del gallinero. En España pide *Lemna minor*, *Lemna gibba* o *Lemna trisulca* y rechaza un lote que diga solo «lenteja de agua», *Lemna minuta* o *Lemna valdiviana*. No la viertas a un cauce.
+## Nota legal sobre las listas de especies
 
-## Temperatura y humedad
+Las fichas ambientales y el [anexo del Catálogo español de especies exóticas invasoras](https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565#an) cumplen funciones distintas. En el anexo consultado no aparecen entradas bajo el nombre *Lemna*. Esa observación por sí sola no determina qué se puede introducir, cultivar o usar para alimentar aves.
 
-El óptimo de crecimiento de la mayoría de los grupos, en la revisión FAO, está entre **17,5 y 30 °C**. Por debajo de **17 °C** algunos crecen menos. La mayoría muere si el agua pasa de **35 °C**. El pH que mejor les va, en el resumen, es **6,5–7,5**. No es un cultivo de tierra.
+Tampoco puedes tomar *Lemna minor*, *Lemna gibba* o *Lemna trisulca* como una lista de especies autorizadas por descarte. Antes de adquirir material, consulta la regulación aplicable en tu país y región con las autoridades de medio ambiente y alimentación animal. Indica si se trata de plantas vivas o de un ingrediente procesado y qué aves recibirían el producto. El [Reglamento europeo 2017/893 sobre proteína animal transformada](https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-81011) no establece permisos para estas plantas.
 
-## Alimentación del cultivo
+## Un ejemplo de cómo leer un análisis
 
-Crecen con la luz y con nitrógeno y fósforo disueltos. Puedes usar un agua de acuario ya equilibrada o un abono medido, no purín. La proteína sube con el nitrógeno del agua y también sube el riesgo si ese nitrógeno viene de una fosa. No alimentes el barreño con estiércol.
+La [tabla 3.12 de la revisión de la FAO sobre acuicultura, página 42](https://www.fao.org/4/i1141e/i1141e.pdf#page=52) recoge varias especies y ambientes. En la fila de *Lemna minor* que Zaher y colaboradores analizaron en un estanque de Bangladés figuran **92 % de humedad** y **14 % de proteína bruta sobre materia seca**. Son datos de esa muestra.
 
-## Ciclo y cosecha
+¿Cómo pueden sumar más del cien por ciento? La humedad toma como referencia toda la muestra. La proteína se calculó sobre lo que queda después de descontar el agua. La [Universidad de Nebraska explica la conversión entre peso fresco y materia seca](https://extensionpubs.unl.edu/publication/g2093/2023/html/view).
 
-En condiciones óptimas de laboratorio se ha medido un tiempo de duplicación de **16 horas**; en conjunto, la FAO dice que suelen duplicar la masa en **16 horas a 2 días**. Con frío o poca luz, no. Cosecha una parte del tapiz con malla y deja plantas. Escurre bien: si no, pesas agua.
+Aplicada a esa [fila de la FAO](https://www.fao.org/4/i1141e/i1141e.pdf#page=52), la cuenta para **100 g** de muestra fresca sería la siguiente.
 
-## Cómo dárselo a las aves
+1. Al descontar **92 g** de agua quedan **8 g** de materia seca.
+2. El **14 %** de esos **8 g** equivale a **1,12 g** de proteína bruta en la muestra fresca.
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Fresca, no sustituye ni un puñado de pienso en materia seca. Seca solo una tanda limpia, extendida, sin olor a pantano. No des el fondo del barreño.
+El resultado sirve para entender la tabla. No es una cantidad de alimento para dar a un ave. En la [misma tabla, las filas de *Lemna gibba* de Culley y colaboradores](https://www.fao.org/4/i1141e/i1141e.pdf#page=52) muestran valores distintos de proteína en ambientes con diferente disponibilidad de nutrientes. Esas filas no informan la humedad. Si usas la de la muestra de Bangladés para completar el cálculo, terminas mezclando especies y estudios.
 
-## Errores comunes
+## Qué diferencia hay entre contenido y digestibilidad
 
-Vaciar el recipiente en un río o en una balsa. Contar el peso escurrido a medias como alimento seco. Abonar con gallinaza. No saber qué especie flota.
+El contenido indica cuánto hay de un componente en la muestra. Para estudiar en qué medida un ave lo digiere hace falta otra medición. En un [ensayo de Kaewtapee y colaboradores con pollos de engorde, apartado 2.2 y tablas 1 y 5](https://www.mdpi.com/2076-2615/16/3/461), los investigadores estudiaron por separado *Lemna aequinoctialis* y *Spirodela polyrhiza* secas. Informaron la composición de los ingredientes y la digestibilidad de la proteína y de los aminoácidos en tablas diferentes.
 
-## Olores, plagas y fugas
+Si una oferta de *Lemna minor* fresca cita ese ensayo, fíjate en dos diferencias antes de sacar conclusiones. Cambian la especie y la presentación. Tampoco puedes usar un ensayo de digestibilidad en pollos de engorde para predecir cuántos huevos pondrán tus gallinas.
 
-Huele si se pudre un tapiz demasiado grueso. Mosquitos usan el agua quieta. La fuga cabe en una gota: limpia botas y útiles. No la tires al campo.
+## Qué pedir antes de considerar un ingrediente
 
-## Seguridad e higiene
+Imagina que te ofrecen una harina identificada con su nombre científico, pero el informe que recibes solo lleva el nombre del proveedor. Pide una copia que permita relacionar el análisis con el lote ofrecido. Después revisa estos puntos.
 
-El agua rica en nutrientes puede arrastrar metales o microbios. No uses aguas residuales. Enjuaga la cosecha con agua potable. Lávate las manos.
+- **Procedencia.** Pregunta dónde se obtuvo la planta, qué se sabe del agua de origen y qué controles de contaminantes se realizaron.
+- **Destino.** Comprueba a qué especie animal se dirige el producto y para qué uso.
+- **Registro.** Guarda la etiqueta, el lote, las fechas y los datos de contacto de quien lo suministra.
 
-## Nota legal
-
-No es un insecto y el Reglamento (UE) 2017/893 no habla de ella. En España, las fichas del MITECO de aguas continentales tratan como invasoras a *Lemna minuta* y a *Lemna valdiviana*. Esta guía recomienda solo *Lemna minor*, *Lemna gibba* o *Lemna trisulca*, de un proveedor que nombre la especie. No está, por ese solo hecho, toda Lemna en el catálogo con la misma prohibición que Azolla: mira la norma vigente antes de introducir una cepa. Nunca la viertas a un cauce.
+Estos criterios se apoyan en el [Código de prácticas sobre buena alimentación animal del Codex, secciones 4.1 a 4.3](https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXC%2B54-2004%252FCXC_054s.pdf#page=3). Si no puedes comprobar el origen o la seguridad del ingrediente, descarta su uso. Si tienes la documentación, consulta con un especialista en nutrición avícola antes de cambiar la ración.
 
 ## Preguntas frecuentes
 
-### ¿Puedo sustituir el pienso porque tiene 40 % de proteína?
+### ¿El nombre científico basta para decidir?
 
-No. Ese techo es de materia seca en agua rica en nitrógeno. Fresca, la planta es 91–95 % agua. El pienso sigue.
+Sirve para identificar qué planta se declara. Aún necesitas comprobar su origen, el lote, los controles y las condiciones de uso en tu zona.
 
-### ¿Cada cuánto duplica?
+### ¿Puedo comparar una planta fresca y una harina?
 
-En óptimo, de 16 horas a 2 días, según la revisión FAO. Fuera de ese óptimo, más lento o nada.
+Si tienes el análisis de cada producto, puedes expresar sus nutrientes sobre la misma base. En [proteína y forraje](proteina.html) encontrarás un ejemplo de comparación. Que los porcentajes coincidan no demuestra que puedas intercambiar esos ingredientes.
 
-### ¿Sirve cualquier charco de la finca?
+### ¿Un estanque de mi propiedad garantiza un origen seguro?
 
-No. El agua del gallinero puede llevar purín. Usa un recipiente aparte y no lo conectes a una acequia.
+Ser dueño del terreno no te dice qué contiene la planta. No uses material del estanque como alimento sin haber resuelto la identificación, la seguridad y las restricciones que le correspondan.
 
 ## Si quieres ordenar la ración completa
 

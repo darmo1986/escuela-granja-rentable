@@ -1,10 +1,9 @@
 {
   "aviso": "Información orientativa para aprender. No es un diagnóstico ni un tratamiento. Si un ave está enferma, llama al veterinario.",
-  "creditoImagen": "La imagen se publicará con licencia propia o generada. No se enlaza ni se copia una foto de otro sitio.",
   "categorias": [
     { "id": "respiratorias", "menu": "Respiratorias", "nombre": "Respiratorias", "nota": "Coriza, micoplasma y bronquitis se parecen. Hace falta el veterinario para distinguirlas." },
     { "id": "viricas", "menu": "Víricas graves", "nombre": "Víricas graves de declaración obligatoria", "nota": "Gripe aviar y Newcastle se comunican a sanidad animal. No hay remedio casero. La gripe aviar es una zoonosis. Marek va en este grupo porque es vírica y grave; su ficha se publicará cuando esté revisada." },
-    { "id": "parasitarias", "menu": "Parásitos", "nombre": "Parásitos", "nota": "Coccidiosis, piojos, ácaros (incluido el ácaro rojo) y lombrices." },
+    { "id": "parasitarias", "menu": "Parásitos", "nombre": "Parásitos", "nota": "Consulta la ficha de coccidiosis o la de ácaro rojo, que incluye un apartado sobre piojos." },
     { "id": "digestivas", "menu": "Digestivas", "nombre": "Digestivas", "nota": "Diarrea, buche o ave que no come. Muchas causas distintas." },
     { "id": "carencias", "menu": "Carencias", "nombre": "Carencias nutricionales", "nota": "La ración importa. Aquí no hay dosis de vitaminas ni de minerales." },
     { "id": "puesta", "menu": "Problemas de puesta", "nombre": "Problemas de puesta", "nota": "Huevo retenido y prolapso pueden ser urgentes." },
@@ -22,7 +21,7 @@
     { "id": "paralisis", "texto": "Ala caída o una pata estirada", "articulos": ["marek"] },
     { "id": "sangre-heces", "texto": "Heces con sangre o pollitos muy apagados", "articulos": ["coccidiosis"] },
     { "id": "noche", "texto": "Inquietas de noche, palidez o puntos en los huevos", "articulos": ["acaro-rojo"] },
-    { "id": "plumas", "texto": "Insectos en las plumas, de día", "articulos": ["piojos"] },
+    { "id": "plumas", "texto": "Insectos en las plumas, de día", "articulos": ["acaro-rojo", "piojos"] },
     { "id": "delgadez", "texto": "Comen y aun así adelgazan", "articulos": ["lombrices"] },
     { "id": "diarrea", "texto": "Diarrea, buche raro o no comen", "articulos": ["digestivas"] },
     { "id": "cascara", "texto": "Huevos frágiles, pico blando o patas torcidas", "articulos": ["carencias"] },
@@ -30,7 +29,7 @@
     { "id": "cloaca", "texto": "Asoma tejido por la cloaca", "articulos": ["prolapso"] },
     { "id": "cojera", "texto": "Cojera o costra en la planta del pie", "articulos": ["pododermatitis"] },
     { "id": "escamas", "texto": "Escamas levantadas en las patas", "articulos": ["sarna-patas"] },
-    { "id": "pollito", "texto": "Pollito frío, pegado u ombligo sucio", "articulos": ["pollitos", "coccidiosis"] }
+    { "id": "pollito", "texto": "Pollito frío, pegado u ombligo sucio", "articulos": ["pollitos"] }
   ],
   "articulos": [
     {
@@ -38,12 +37,12 @@
       "estado": "completo",
       "categoria": "respiratorias",
       "titulo": "Coriza infecciosa",
-      "resumen": "Enfermedad respiratoria de las gallinas. Suele hinchar la cara, cerrar un ojo y soltar mocos. Se parece a otras y no se cura con hierbas.",
+      "resumen": "Los estornudos, la secreción nasal y la hinchazón de la cara pueden tener varias causas. Consulta al veterinario.",
       "metaTitulo": "Coriza infecciosa en gallinas | Granja Rentable",
       "metaDescripcion": "Cómo reconocer la coriza, cómo se contagia y cómo prevenirla. Texto orientativo, sin dosis: el diagnóstico lo da el veterinario.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion", "natural"],
+      "actualizado": "2026-12-17",
+      "etiquetas": ["sintomas", "prevencion"],
       "declaracion": false,
       "reconocer": [
         "La cara se hincha, a menudo de un lado. El ojo puede quedar semicerrado por la hinchazón.",
@@ -59,18 +58,13 @@
         "Fuera del ave dura poco, pero el contagio entre compañeras es fácil si beben juntas."
       ],
       "prevenir": [
-        "Lote cerrado: no metas gallinas de otro sitio sin separarlas unas semanas, en otro espacio, sin compartir bebedero.",
+        "Consulta al veterinario antes de introducir nuevas aves en el grupo.",
         "No mezcles edades si puedes evitarlo.",
         "Limpia los bebederos cada día. No dejes que el agua se ponga turbia.",
         "Ventila sin una corriente directa sobre las aves. La cama húmeda suelta amoníaco y empeora cualquier problema de las vías respiratorias.",
         "Quien visite el gallinero, que no venga de otro con aves enfermas. Cambia el calzado o límpialo antes de entrar."
       ],
-      "natural": [
-        "Aparta a la enferma para que no comparta el bebedero. Eso baja el contagio; no la cura.",
-        "Ofrécele agua limpia y comida fácil de alcanzar, en un sitio seco y sin corriente.",
-        "Saca la cama mojada y ventila. Menos amoníaco, menos irritación.",
-        "El ajo, los vahos, las hierbas y el vinagre no curan la coriza. Un antibiótico guardado de otra vez tampoco se usa por tu cuenta: no hay dosis en esta ficha y puede no servir."
-      ],
+      "natural": [],
       "veterinario": [
         "Llama si hay cara hinchada, varias aves con mocos, dificultad para respirar o una caída clara de la puesta.",
         "El veterinario la distingue de otras enfermedades respiratorias. A simple vista no se puede asegurar.",
@@ -221,17 +215,17 @@
       "estado": "completo",
       "categoria": "parasitarias",
       "titulo": "Coccidiosis",
-      "resumen": "Parásito intestinal muy frecuente en pollitos. A veces hay sangre en las heces. El vinagre y el ajo no la curan.",
+      "resumen": "Enfermedad intestinal que puede afectar a los pollitos. La apariencia de las heces por sí sola no confirma la causa.",
       "metaTitulo": "Coccidiosis en pollitos y gallinas | Granja Rentable",
       "metaDescripcion": "Cómo reconocer la coccidiosis, cómo se contagia por la cama húmeda y cómo prevenirla. Sin dosis: el tratamiento lo decide el veterinario.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion", "natural"],
+      "actualizado": "2026-12-17",
+      "etiquetas": ["sintomas", "prevencion"],
       "declaracion": false,
       "reconocer": [
         "Los pollitos se amontonan, erizan las plumas, comen menos y se quedan atrás.",
         "Las heces pueden ser blandas, chocolate o con sangre. No todos los casos muestran sangre, y no toda mancha roja es coccidiosis.",
-        "Puede haber muertes en el grupo joven, sobre todo entre las 3 y las 6 semanas, si la cama está húmeda y hay muchas aves juntas. Es una orientación, no un calendario fijo.",
+        "La edad por sí sola no confirma ni descarta la coccidiosis. Anota cuándo comenzó el cambio y cuántas aves lo presentan.",
         "Las adultas suelen resistir mejor, pero pueden soltar el parásito y contagiar a los pollitos.",
         "Una diarrea sin sangre tiene otras causas. Si dudas, no esperes a hacer pruebas por tu cuenta: llama al veterinario."
       ],
@@ -249,13 +243,7 @@
         "Lava la criadora entre lotes y déjala secar.",
         "Algunos piensos de arranque llevan un producto contra este parásito. Lo decide quien formula el alimento o el veterinario. Esta ficha no dice cuál ni en qué cantidad."
       ],
-      "natural": [
-        "Pasa a los enfermos a un sitio seco, templado y con poca densidad. Es apoyo, no un tratamiento.",
-        "Acerca el agua y la comida para que el pollito débil alcance. Cambia el agua si se ensucia.",
-        "Retira la cama húmeda. Sin humedad, el ciclo se corta mejor.",
-        "El vinagre, el ajo, el orégano, el yogur y las hierbas no curan la coccidiosis. No los uses como tratamiento ni prepares una mezcla.",
-        "Un antibiótico de otra vez no sirve para este parásito. Si hace falta un medicamento, lo receta el veterinario. Aquí no hay dosis."
-      ],
+      "natural": [],
       "veterinario": [
         "Llama el mismo día si hay sangre en las heces, varios pollitos apagados o alguna muerte.",
         "Puede hacer falta mirar las heces al microscopio. No lo sustituye una foto.",
@@ -271,13 +259,13 @@
       "id": "acaro-rojo",
       "estado": "completo",
       "categoria": "parasitarias",
-      "titulo": "Ácaro rojo",
-      "resumen": "Se esconde de día en las grietas y sube a la gallina de noche. No vive en la pluma como el piojo. Limpiar el gallinero ayuda; no es una cura mágica.",
-      "metaTitulo": "Ácaro rojo de las gallinas | Granja Rentable",
+      "titulo": "Ácaro rojo y piojos",
+      "resumen": "El ácaro rojo suele esconderse de día en las grietas. Los piojos y sus huevos pueden verse entre las plumas.",
+      "metaTitulo": "Ácaro rojo y piojos de las gallinas | Granja Rentable",
       "metaDescripcion": "Cómo reconocer el ácaro rojo, de noche y en las grietas, y cómo prevenirlo. Sin dosis ni insecticidas caseros. Texto orientativo.",
       "fecha": "2026-10-18",
-      "actualizado": "2026-10-18",
-      "etiquetas": ["sintomas", "prevencion", "natural"],
+      "actualizado": "2026-12-17",
+      "etiquetas": ["sintomas", "prevencion"],
       "declaracion": false,
       "reconocer": [
         "De día casi no se ve sobre la gallina. De noche sube a picar, sobre todo al posarse.",
@@ -285,34 +273,28 @@
         "La cresta puede ponerse pálida si pican mucho y el ave pierde sangre.",
         "Baja la puesta. En los huevos a veces quedan puntitos rojos.",
         "Busca en los extremos de la percha, en las grietas y bajo el nidal: un polvo gris o unos puntos que se mueven. Una hoja de papel blanco por la noche ayuda a verlos.",
-        "El piojo y otros ácaros sí se ven de día sobre la piel. Si los encuentras de día en la pluma, mira la ficha de piojos: no es el mismo bicho."
+        "El piojo y otros ácaros sí se ven de día sobre la piel. Si los encuentras de día en la pluma, consulta el apartado sobre piojos: no es el mismo bicho."
       ],
       "contagio": [
         "Entra con gallinas nuevas, con madera usada, con cajas de huevos o con aves silvestres que se cuelan.",
-        "Puede aguantar meses en una grieta vacía, sin gallinas.",
+        "Las grietas pueden servir de refugio aunque no veas ácaros sobre las gallinas.",
         "Un gallinero de tablas con rendijas le da más escondite que una pared lisa."
       ],
       "prevenir": [
-        "Revisa de noche una vez al mes, no solo cuando ya están pálidas.",
+        "Anota si observas actividad nocturna y dónde has visto los puntos móviles.",
         "Tapa grietas o alisa los nidos y las perchas para que tenga menos donde meterse.",
         "No metas palés ni tablas de otro corral sin limpiarlos y secarlos al sol.",
-        "Separa a las aves nuevas unas semanas.",
+        "Consulta al veterinario antes de introducir nuevas aves en el grupo.",
         "Evita que las silvestres aniden dentro o coman en el mismo comedero."
       ],
-      "natural": [
-        "Limpia a fondo: saca la cama, cepilla grietas, lava perchas y nidales con agua caliente y déjalo secar al sol. Eso baja la carga. No promete dejar el gallinero a cero.",
-        "Mete la cama muy cargada en una bolsa cerrada y tírala fuera del corral.",
-        "Repite la limpieza, porque los huevos del ácaro no mueren todos a la primera pasada.",
-        "No uses insecticida de perros, de gatos ni del hogar sobre la gallina ni en el nidal.",
-        "Si un polvo o un aceite se vende como ayuda, no es una cura. Si el envase no dice que vale para aves, no lo uses. No lo eches en la cara ni levantes una nube que se respire. Ante la duda, consulta al veterinario. Esta ficha no trae dosis."
-      ],
+      "natural": [],
       "veterinario": [
         "Consulta si hay muchas aves pálidas, muertes, una caída fuerte de la puesta o si la limpieza no cambia nada.",
         "El producto, cuando hace falta, tiene que ser apto para aves y lo elige el veterinario. No improvises con un frasco de otra especie."
       ],
       "imagenes": [
         { "alt": "Grieta entre dos tablas de un gallinero, de día, un escondite típico del ácaro rojo." },
-        { "alt": "Gallina en la percha de noche, momento en que el ácaro rojo suele subir al ave. La foto se publicará más adelante." }
+        { "alt": "Gallina en la percha de noche, momento en que el ácaro rojo suele subir al ave." }
       ],
       "relacionados": ["piojos", "sarna-patas", "coriza"]
     },

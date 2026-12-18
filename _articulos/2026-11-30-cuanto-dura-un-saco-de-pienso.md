@@ -8,6 +8,10 @@ borrador: false
 imagen: "img/blog/duracion-saco-pienso.webp"
 imagen_og: "img/blog/duracion-saco-pienso-og.webp"
 imagen_alt: "Un saco de 25 kg cubre 20 días si el lote usa 1,25 kg al día. Cuando queden 5 kg, habrá pienso para cuatro días."
+actualizado: 2026-12-17
+autor: "Equipo editorial de Granja Rentable"
+fuentes:
+  - "Manual de veterinaria de MSD, «Manejo de aves de traspatio»: consumo diario de pienso de la ponedora adulta y manejo de la alimentación en corrales caseros."
 relacionados:
   - reducir-desperdicio-pienso
   - almacenar-pienso-gallinas
@@ -29,6 +33,18 @@ El lunes, antes de rellenar los comederos, pesa el pienso útil que tienes entre
 | Gasto medio del lote | 8,75 ÷ 7 = 1,25 kg al día |
 
 Al contar también el pienso del comedero evitas registrar un gasto cada vez que trasvasas grano del saco a la tolva. Si guardas varios tipos de alimento, lleva una cuenta para cada uno. Un saco de iniciación destinado a los pollitos no repone las existencias de tus ponedoras.
+
+## La misma cuenta por gallina
+
+El ejemplo de arriba corresponde a diez ponedoras: 1,25 kg al día entre diez son unos 125 g por gallina y día, en la parte alta del consumo habitual de una ponedora adulta, que el [Manual de veterinaria de MSD, en su guía de manejo de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio), sitúa en torno a 100-120 g según el tamaño del ave, la temperatura y si sale a picotear fuera. Con ese consumo por ave puedes estimar la duración antes de pesar nada:
+
+| Nº de ponedoras | Gasto estimado al día | Saco de 20 kg | Saco de 25 kg |
+| --- | --- | --- | --- |
+| 6 | 0,6-0,75 kg | 27-33 días | 33-42 días |
+| 10 | 1-1,25 kg | 16-20 días | 20-25 días |
+| 20 | 2-2,5 kg | 8-10 días | 10-12 días |
+
+Es una estimación para planificar la compra, no un sustituto de pesar: el frío, la muda y el desperdicio en el comedero mueven la cifra real, y por eso el método de las dos pesadas manda.
 
 ## ¿Cuántos días cubre cada saco?
 
@@ -52,11 +68,16 @@ Si el reparto solo pasa los jueves, cuenta hasta el jueves en que realmente pued
 
 Anota la fecha de apertura, los kilos restantes y la fecha de entrega en tu [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). Si estás comparando dos marcas, puedes [ver dos páginas de muestra de Cómo elegir el pienso](../ebooks/#pienso-elegir). La muestra enseña qué buscar en la etiqueta antes de decidir si comprar la guía completa de 86 páginas por 3,00 USD.
 
-## Material que te hace falta para almacenar el pienso y controlar su consumo
+## Preguntas frecuentes
 
-Estos equipos ayudan a organizar el saco y el consumo, pero no sustituyen pesar las cantidades ni revisar la ración.
+### ¿Cómo sé cuánto pienso gasta mi lote?
 
-- [Contenedor hermético Vittles Vault para 40 lb de pienso](../tienda/p/contenedor-hermetico-vittles-vault-para-40-lb-de-pienso/) — para conservar el pienso seco; comprueba la capacidad frente al tamaño del saco.
-- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para anotar compras, kilos consumidos y fecha de apertura.
+Pesa las existencias dos veces, con una semana de diferencia y a la misma hora, y suma cualquier compra que haya entrado entre ambas fechas. El pienso gastado en siete días es el del inicio más el recibido menos el del final; divídelo entre 7 para obtener el gasto medio diario.
 
-[Ver todo el material para el gallinero →](../tienda/)
+### ¿Cuántos días dura un saco de pienso?
+
+Divide los kilos del saco entre los kilos diarios de todo el lote. Por ejemplo, si el lote gasta 1,25 kg al día, un saco de 20 kg dura 16 días y uno de 25 kg dura 20 días. Si el saco está empezado, pesa lo que queda.
+
+### ¿Cuándo hago el pedido de pienso?
+
+Suma el plazo real de tu proveedor y el margen que quieres reservar. Si el reparto tarda tres días y quieres un día más de margen, necesitas cubrir cuatro días; con un gasto de 1,25 kg diarios, haces el pedido cuando queden 5 kg.

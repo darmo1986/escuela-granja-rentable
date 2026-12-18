@@ -1,15 +1,14 @@
 ---
-titulo: "Piojos o ácaro rojo: cómo distinguirlos en el gallinero"
-titulo_seo: "Piojos o ácaro rojo: cómo distinguirlos en el gallinero"
-descripcion: "Dónde buscar cada parásito, en qué se diferencian y por qué el tratamiento no es el mismo."
+titulo: "Piojos o ácaro rojo en gallinas, ¿dónde mirar?"
+titulo_seo: "Piojos o ácaro rojo en gallinas, ¿dónde mirar?"
+descripcion: "Compara las señales en el plumaje y las perchas. Aprende qué anotar y por qué una mancha roja no basta para identificar el parásito."
 categoria: salud
 fecha: 2026-11-23
 borrador: false
-video: FBHK03_O23I
 imagen: "img/blog/acaros-piojos-cama-humeda.webp"
 imagen_og: "img/blog/acaros-piojos-cama-humeda-og.webp"
 imagen_alt: "Gallina marrón rascándose el plumaje en un gallinero seco y limpio, fondo verde desenfocado"
-actualizado: 2026-11-23
+actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"
 relacionados:
   - acaros-piojos-cama-humeda
@@ -17,19 +16,24 @@ relacionados:
   - bioseguridad-10-puntos-granja
 ---
 
-Los piojos viven sobre el ave y el ácaro rojo se esconde en el gallinero. Tratar uno como si fuera el otro es el error más caro: gastas dinero y el problema sigue. El resumen en vídeo está en la [página de vídeos](../videos.html).
+**El lugar y la hora del hallazgo dan mejores pistas que el color de una mancha.** Los piojos de las gallinas viven sobre el ave. El ácaro rojo suele refugiarse en el gallinero de día y alimentarse de noche, según la [guía de parásitos externos del Gobierno de Queensland](https://www.business.qld.gov.au/industries/farms-fishing-forestry/agriculture/biosecurity/animals/diseases/guide/external-parasites-poultry).
 
-## Dónde buscar cada uno
+## Qué comparar en el gallinero
 
-Revisa al ave de noche con linterna: los piojos y sus liendres están en la base de las plumas, bajo las alas y cerca de la cloaca. El ácaro rojo pica de noche y de día se refugia en grietas, perchas y uniones de madera. Pasa un trapo blanco por las perchas: si salen puntitos rojos, hay ácaro.
+| Piojos | Ácaro rojo |
+| --- | --- |
+| Pueden verse entre las plumas del ave. | De día suele ocultarse en grietas o uniones de las perchas. |
+| Anota si viste grupos de huevos adheridos a las plumas. | Anota si viste movimiento en el gallinero al anochecer. |
 
-## Por qué el tratamiento cambia
+## Por qué una sola pista puede confundir
 
-Lo que mata al ácaro del gallinero no sirve contra el piojo del ave, y al revés. Algunos productos necesitan receta veterinaria, así que antes de comprar pregunta en tu zona qué está autorizado. Repite la revisión a los 7-10 días: los huevos del parásito sobreviven a casi todo.
+También hay ácaros que permanecen sobre las aves. La [tabla de la Universidad de Arizona, página 9 del PDF](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1878-2021.pdf#page=9) compara los lugares de puesta y los horarios de actividad de varios parásitos. Encontrar algo en una pluma no basta para identificarlo como piojo. Tampoco una mancha rojiza en una percha confirma la presencia del ácaro rojo.
 
-## Limpia antes de tratar
+## Qué mostrar al veterinario
 
-Con el gallinero sucio ningún tratamiento rinde. Primero retira la cama, limpia y desinfecta según la [guía de bioseguridad en 10 puntos](bioseguridad-10-puntos-granja.html), y después aplica el producto donde toca: al ave o al local, según lo que hayas encontrado.
+Si ya tienes una foto, acompáñala con la fecha, la hora, el lugar exacto y el número de aves en las que notaste cambios. Una anotación como «vi puntos que se movían bajo la percha al levantar la tapa del nido» conserva detalles que se pierden al escribir solo «hay ácaros».
+
+Si las aves están decaídas o tienen la cresta muy pálida, consulta de inmediato. Pide una identificación veterinaria antes de elegir cualquier producto.
 
 ## Material que te hace falta para la revisión de productos y la higiene del gallinero
 

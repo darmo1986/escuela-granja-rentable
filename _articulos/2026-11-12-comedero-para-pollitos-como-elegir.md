@@ -1,9 +1,10 @@
 ---
 titulo: "Comedero para pollitos: cómo elegirlo y evitar derrames"
 titulo_seo: "Comedero para pollitos: cómo elegirlo y evitar derrames"
-descripcion: "Compara acceso, estabilidad, limpieza y regulación antes de comprar un comedero para pollitos. Incluye una ficha y un registro de derrames."
+descripcion: "Compara acceso, estabilidad, limpieza y regulación antes de elegir un comedero para pollitos. Incluye un registro de derrames de siete días."
 categoria: alimentacion
 fecha: 2026-11-12
+actualizado: 2026-12-18
 borrador: false
 imagen: img/blog/comedero-para-pollitos-como-elegir.webp
 imagen_og: img/blog/comedero-para-pollitos-como-elegir-og.webp
@@ -13,25 +14,23 @@ relacionados:
   - pienso-iniciador-pollitos
 ---
 
-Un comedero para pollitos debe permitirles alcanzar el alimento y facilitarte la limpieza. Antes de comparar depósitos o accesorios, comprueba cómo quedará instalado en tu criadora. Un recipiente con mucha capacidad puede resultar incómodo si ocupa el paso, se vuelca o cuesta desmontarlo.
+Un comedero para pollitos debe permitirles alcanzar el alimento desde el primer día y facilitarte la limpieza. Antes de comparar depósitos o accesorios, comprueba cómo quedará instalado en tu criadora. Un recipiente con mucha capacidad puede resultar incómodo si ocupa el paso, se vuelca o cuesta desmontarlo.
 
-En esta guía tienes criterios para comparar modelos, una ficha de nuestro catálogo y un registro para comprobar los derrames en tu instalación.
+**Sobre la fotografía:** muestra pollitos junto a un comedero en una criadora. Es una foto de contexto. Foto: Vailery / Envato.
 
-**Aviso de afiliación:** algunos enlaces de nuestra tienda pueden generar una comisión para Granja Rentable sin coste adicional para ti.
+## Los primeros días no usan el mismo comedero que la tercera semana
 
-**Sobre la fotografía:** muestra pollitos junto a un comedero en una criadora. Es una foto de contexto; no corresponde al modelo de la tienda que se menciona más abajo. Foto: Vailery / Envato.
+Durante el primer día o dos, los pollitos todavía están aprendiendo dónde está la comida. La [guía de crianza de pollitos de eXtension, de la Universidad de Kentucky](https://poultry.extension.org/articles/poultry-management/brooding/), recomienda ofrecer esos días el alimento en una bandeja poco profunda o en un cartón de huevos sin tapa, para que lo encuentren sin esfuerzo. A medida que crecen, se pasa a comederos más grandes y adecuados a su tamaño.
 
-## Comprueba el acceso antes de elegir la capacidad
+La misma guía advierte con los bebederos algo que vale también para el comedero: el tamaño del recipiente debe corresponder al tamaño del ave. Un modelo pensado para aves adultas puede dejar a un pollito pequeño sin alcanzar bien el alimento, y uno demasiado pequeño se queda corto en pocos días.
 
-Mira las dimensiones del modelo y el espacio que ocupa su base, no solo el tamaño del depósito. Revisa las indicaciones del fabricante sobre la edad o el tamaño de las aves. Al instalarlo, observa si los pollitos alcanzan el alimento y si pueden acercarse sin quedar bloqueados por el recipiente o sus soportes.
-
-No calcules cuántos pollitos puede atender únicamente a partir de los litros del depósito. La capacidad de almacenamiento y el espacio disponible para comer son cosas distintas.
+Por eso la capacidad del depósito no dice cuántos pollitos puede atender un comedero. La capacidad de almacenamiento y el espacio disponible para comer a la vez son cosas distintas: lo que manda es que todos puedan acercarse y comer sin quedar bloqueados por el recipiente o por sus soportes.
 
 ## Revisa la estabilidad y la limpieza
 
-Antes de comprar, busca fotos del recipiente desmontado o consulta su manual. Comprueba cómo se retiran la tapa, la bandeja y los soportes; si hay rincones difíciles de alcanzar; y si las piezas pueden secarse antes de volver a montarlas. Valora también dónde podrás apoyarlo de forma estable dentro de tu instalación.
+Antes de elegir, busca fotos del recipiente desmontado o consulta su manual. Comprueba cómo se retiran la tapa, la bandeja y los soportes; si hay rincones difíciles de alcanzar; y si las piezas pueden secarse antes de volver a montarlas. Valora también dónde podrás apoyarlo de forma estable dentro de tu instalación.
 
-Un modelo regulable puede ser útil si su mecanismo permite adaptar la posición durante el crecimiento. Esa función por sí sola no demuestra que desperdicie menos: hay que comprobar el resultado en tu criadora.
+Un modelo regulable puede ser útil si su mecanismo permite adaptar la posición durante el crecimiento. Esa función por sí sola no demuestra que desperdicie menos: hay que comprobar el resultado en tu criadora, con el registro de abajo.
 
 | Qué revisar | Cómo comprobarlo |
 | --- | --- |
@@ -40,16 +39,6 @@ Un modelo regulable puede ser útil si su mecanismo permite adaptar la posición
 | Limpieza | Revisa el desmontaje, los rincones y el secado de las piezas |
 | Espacio disponible | Compara las medidas de la base con tu criadora |
 | Regulación | Confirma qué posiciones permite y para qué aves se indica |
-
-## Un modelo del catálogo para comparar
-
-Nuestra tienda incluye el **Comedero de pollitos 0,8 gal con bebedero y 3 alturas**, ASIN B0CNTBGTYR. Puede interesarte si buscas comparar un conjunto de alimentación y bebida con posiciones regulables.
-
-Esta selección se basa en la información del catálogo, no en una prueba física propia. Antes de elegirlo, confirma en el anuncio actual sus medidas, piezas incluidas, montaje y adecuación a tus aves.
-
-[Ver la ficha del comedero para pollitos en nuestra tienda](../tienda/p/comedero-de-pollitos-0-8-gal-con-bebedero-y-3-alturas/).
-
-La ficha permite continuar al vendedor para consultar las condiciones actuales. Si el modelo no encaja en tu criadora, una mayor capacidad no resolverá el problema.
 
 ## Registra los derrames durante siete días
 
@@ -75,13 +64,4 @@ Puedes ampliar el seguimiento con la guía para [reducir el desperdicio de piens
 
 Una vez elegido el recipiente, revisa la etiqueta del alimento que vas a utilizar. Continúa con nuestra [guía de pienso iniciador para pollitos](pienso-iniciador-pollitos.html) para comprobar el destino productivo, la fase y la presentación.
 
-Antes de comprar, resume tu decisión en cuatro comprobaciones: acceso, estabilidad, desmontaje y espacio disponible.
-
-## Material que te hace falta para comparar comederos para pollitos
-
-Además del modelo anterior, compara estos dos formatos por acceso, estabilidad y limpieza.
-
-- [Comedero de suelo Double-Tuf para pollitos, 20 cm](../tienda/p/comedero-de-suelo-double-tuf-para-pollitos-20-cm/) — comedero de suelo para ofrecer pienso a pollitos.
-- [Set de comedero y bebedero para pollitos 2 en 1](../tienda/p/set-de-comedero-y-bebedero-para-pollitos-2-en-1/) — conjunto de alimentación y bebida para la criadora; confirma sus dimensiones y seguridad.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Antes de decidir, resume tu elección en cuatro comprobaciones: acceso, estabilidad, desmontaje y espacio disponible.
