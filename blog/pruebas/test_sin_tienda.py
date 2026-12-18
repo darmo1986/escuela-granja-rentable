@@ -50,5 +50,22 @@ class TestRetiradaTienda(unittest.TestCase):
         self.assertNotIn('Tienda', s)
         self.assertEqual(limpiar('comparativas.html', s), s)
 
+    def test_comparativa_editorial_retira_afiliados_en_cabecera_y_pie(self):
+        origen = (
+            '<header><a class="btn head-link" href="afiliados.html">Afiliados</a></header>'
+            '<main><section id="comparativas-razas"><a href="/razas.html">Razas</a>'
+            '</section></main>'
+            '<footer><ul><li><a href="/afiliados.html">Afiliados</a></li>'
+            '<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>'
+            '<li><a href="/ebooks/">Ebooks</a></li></ul></footer>'
+        )
+        salida = limpiar('comparativas.html', origen)
+        self.assertIn('id="comparativas-razas"', salida)
+        self.assertIn('href="/razas.html"', salida)
+        self.assertIn('href="/ebooks/"', salida)
+        self.assertFalse(documento('comparativas.html', salida).enlaces)
+        self.assertNotIn('Condiciones de afiliados', salida)
+        self.assertEqual(limpiar('comparativas.html', salida), salida)
+
 if __name__ == '__main__':
     unittest.main()
