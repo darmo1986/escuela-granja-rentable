@@ -1,7 +1,7 @@
 ---
 titulo: "Energía metabolizable del pienso en pollos de engorde"
 titulo_seo: "Cómo comparar la EMAn de dos piensos para pollos de engorde"
-descripcion: "Pasa de materia seca a pienso tal cual y calcula la energía por ave y día con el consumo registrado. Aprende cuándo dos fichas admiten comparación."
+descripcion: "Compara la EMAn de dos piensos, distingue la humedad máxima de la medida y calcula la energía por ave y día con los registros de tu lote."
 categoria: alimentacion
 especies:
   - pollos
@@ -10,6 +10,7 @@ temas:
   - manejo
 nivel: todos
 fecha: 2026-12-16
+actualizado: 2026-12-18
 borrador: true
 noindex: true
 imagen: "img/blog/alimentacion-pollos-engorde-fases.webp"
@@ -21,19 +22,19 @@ relacionados:
   - leer-etiqueta-pienso-aves
   - alimentacion-pollos-engorde-fases
   - conversion-alimenticia-pollos-engorde
-fuentes:
-  - "M. R. Abdollahi, M. Wiltafsky-Martin y V. Ravindran (2021). Animals 11, 2174. DOI 10.3390/ani110802174."
-  - "M. Song y colaboradores (2023). Journal of Animal Science 101, skad051. Resumen de los autores. DOI 10.1093/jas/skad051."
-  - "Fichas simuladas, tabla y cálculos de Granja Rentable. Revisión documental del 16 de diciembre de 2026."
 ---
 
-Un técnico recibe dos fichas de pienso para pollos de engorde. Una declara 3.000 kilocalorías por kilo de producto. La otra, 3.500 por kilo de materia seca. En el almacén, la báscula pesa el pienso con el agua que contiene. ¿Qué valor debe multiplicar por los kilos que han consumido los pollos?
+Una ficha de alimento para pollos de engorde declara 3.000 kilocalorías por kilo de producto. Otra anuncia 3.500 por kilo de materia seca. ¿Le aporta el segundo pienso 500 kilocalorías más por kilo a tu lote? En este **ejemplo ficticio**, cuando ponemos las dos cifras en la misma base, la diferencia baja a 80. Y al calcular el aporte por ave y día, el orden puede cambiar.
 
-Para resolverlo necesitas la ficha completa, la humedad del producto cuando corresponda y el registro de consumo de la misma fase. Conviene conservar el código de lote de fabricación. Dos entregas pueden llevar el mismo nombre comercial y tener distinta especificación.
+## Identifica la entrega antes de hacer la cuenta
+
+Guarda la ficha junto con la [etiqueta del alimento](leer-etiqueta-pienso-aves.html). Como modelo de registro, la [hoja del Departamento de Agricultura de Irlanda del Norte, página 9](https://www.daera-ni.gov.uk/sites/default/files/2026-01/PPH%20Record%20Keeping%20Pack%20-%20Version%2014%20-%20December%202025_0.PDF#page=9) incluye fecha de compra, fabricante, proveedor, número de lote o factura, kilos adquiridos y grupo de animales. Aquí tomamos esos campos como referencia práctica para identificar la entrega.
+
+Añade a tu hoja la fase de alimentación y la nave donde se usó el producto. Si llegan dos partidas con el mismo nombre comercial, podrás revisar cuál corresponde a cada pesaje.
 
 ## Qué significan EM, EMA y EMAn
 
-La energía metabolizable, abreviada **EM**, expresa la energía que queda disponible tras descontar pérdidas en las excretas. La forma de medirla y las correcciones aplicadas importan cuando comparas fichas.
+La energía metabolizable se abrevia **EM**. Antes de comparar dos valores, revisa qué se midió. [Abdollahi, Wiltafsky-Martin y Ravindran explican los sistemas y sus ecuaciones](https://www.mdpi.com/2076-2615/11/8/2174) en la introducción y los métodos de su estudio sobre alimentación avícola.
 
 - **EMA** es la energía metabolizable aparente. En un ensayo con aves se resta la energía bruta de las excretas a la energía bruta ingerida y se divide la diferencia por la cantidad de alimento consumido.
 - **EMAn** es la EMA corregida a una retención de nitrógeno igual a cero. La corrección lleva los resultados a una referencia común. En documentación en inglés suele aparecer como AMEn.
@@ -44,21 +45,33 @@ Si una ficha solo pone «EM», pide al proveedor que indique el sistema, la unid
 
 ## El kilo de la ficha y el kilo de la báscula
 
-En nuestro ejemplo, ambos proveedores confirman que sus valores corresponden a EMAn para la misma fase de pollos de engorde. El pienso A ya está expresado **tal cual**, con su humedad incluida. La ficha de B indica 3.500 kcal por kilo de materia seca y disponemos de un dato de humedad del 12 % correspondiente a esa entrega.
+En nuestro ejemplo, ambos proveedores confirman que sus valores corresponden a EMAn para la misma fase de pollos de engorde. El pienso A ya está expresado **tal cual**, con su humedad incluida. La ficha de B indica 3.500 kcal por kilo de materia seca. En el ejercicio, el análisis de una muestra representativa de esa entrega indica un 12 % de humedad.
 
-En un kilo de B hay 120 gramos de agua y 880 gramos de materia seca. Así se pasa a la base que usa la báscula.
+En un kilo de B hay 120 gramos de agua y 880 gramos de materia seca. Aplicamos la [conversión entre materia seca y producto tal cual de la Universidad Estatal de Montana](https://animalrange.montana.edu/documents/Asfeddm.pdf) a la energía por kilo.
 
 **EMAn por kg tal cual = EMAn por kg de materia seca × fracción de materia seca.**
 
 Para B, la fracción es 1 − 0,12 = 0,88. El resultado es 3.500 × 0,88 = **3.080 kcal/kg tal cual**. La diferencia con A se reduce a 80 kcal/kg. Aplicar otra vez el descuento de humedad al pienso A falsearía la comparación.
 
-Si únicamente consta una humedad máxima garantizada, conserva esa distinción. Un límite del fabricante y el resultado de analizar una muestra de la entrega pueden dar cifras diferentes.
+## Qué pasa si solo conoces la humedad máxima
+
+Imagina ahora que ese 12 % aparece en la ficha como **humedad máxima** y que aún no recibiste el análisis. Si apuntas 3.080 kcal/kg como resultado medido, estarás dando por hecho que la partida llegó justo al límite.
+
+Puedes comprobar cuánto importa ese detalle. Mantén las 3.500 kcal/kg de materia seca de la ficha y cambia solo la humedad supuesta.
+
+| Humedad supuesta | Fracción seca | EMAn tal cual |
+| --- | --- | --- |
+| 12 % | 0,88 | 3.080 kcal/kg |
+| 11 % | 0,89 | 3.115 kcal/kg |
+| 10 % | 0,90 | 3.150 kcal/kg |
+
+En esta ficha ficticia, cada punto porcentual de humedad cambia el resultado en 35 kcal/kg, porque 3.500 × 0,01 = 35. El cambio sería distinto con otro valor de energía en base seca. Si te falta la humedad real, anota «estimado con la humedad máxima» y conserva la fórmula para actualizarla.
 
 ## Cuánta energía corresponde al consumo registrado
 
-Durante cuatro días se sigue a dos grupos de 500 pollos de la misma edad y fase. El censo se mantiene estable. En cada grupo hay 500 × 4 = 2.000 aves-día. Un ave presente un día aporta una unidad a esa suma.
+Volvamos al ejemplo con la humedad de B confirmada en el 12 %. Durante cuatro días se sigue a dos grupos de 500 pollos de la misma edad y fase. El censo se mantiene estable. En cada grupo hay 500 × 4 = 2.000 aves-día. Un ave presente un día aporta una unidad a esa suma. Si cambia el número de aves, suma los recuentos diarios en vez de multiplicar el último recuento por todos los días.
 
-En cada nave se registran las existencias de pienso al inicio y al cierre. En la tabla se han tratado ambos saldos como si procedieran de pesajes. Al saldo inicial se le suman las entradas y se le restan el saldo final y las pérdidas recogidas y pesadas. El resultado estima lo consumido. Cualquier derrame sin medir sigue dentro de la cuenta.
+En cada nave, al saldo inicial de alimento se le suman las entradas y se le restan las existencias finales y las pérdidas recogidas y pesadas. Cuenta el alimento que quedó en los comederos además del que quedó en el silo. Si ya descontaste un sobrante al anotar las existencias finales, evita restarlo otra vez como descarte. Cualquier [derrame sin medir](reducir-desperdicio-pienso.html) sigue dentro del consumo estimado.
 
 | Dato de los cuatro días | Grupo A | Grupo B |
 | --- | --- | --- |
@@ -76,7 +89,7 @@ La última fila sale de multiplicar los kilos consumidos por las kcal/kg tal cua
 
 ## ¿Puede cambiar el resultado al revisar el silo?
 
-Al revisar los partes descubres que el saldo final de B se estimó a ojo. Al pesarlo aparecen 32 kg donde se habían apuntado 37. Los cinco kilos de diferencia elevan el consumo estimado a 195 kg. La cuenta pasa a **300,3 kcal por ave y día**, prácticamente el valor de A. La precisión de la báscula importa más aquí que añadir un decimal a la tabla.
+Al revisar tus registros descubres que el saldo final de B se estimó a ojo. Al pesarlo aparecen 32 kg donde se habían apuntado 37. Los cinco kilos de diferencia elevan el consumo estimado a 195 kg. La cuenta pasa a **300,3 kcal por ave y día**, prácticamente el valor de A. La precisión de la báscula importa más aquí que añadir un decimal a la tabla.
 
 Tampoco se puede atribuir a la fórmula del pienso la diferencia observada entre dos naves. Para interpretar el rendimiento tendrías que revisar, entre otras cosas, el peso inicial, las condiciones ambientales y la calidad de los registros.
 
