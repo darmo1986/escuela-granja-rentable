@@ -1,9 +1,10 @@
 ---
-titulo: "Azolla para aves: cultivo, riesgos y ley"
-titulo_seo: "Azolla para aves: cultivo, riesgos y ley"
-descripcion: "En España no se cultiva Azolla: prohibidas posesión, transporte y comercio. Solo donde sea legal. Proteína en seco 19–30 %."
+titulo: "Azolla para aves: peso fresco, proteína y restricciones"
+titulo_seo: "Azolla para aves: peso fresco, proteína y restricciones"
+descripcion: "Cómo interpretar las cifras sobre la azolla, qué se estudió en pollos de engorde y por qué en España importa su inclusión en el catálogo de invasoras."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-17
 borrador: false
 guia: empezar
 imagen: "img/blog/azolla-aves.webp"
@@ -15,70 +16,72 @@ relacionados:
   - lenteja-de-agua-lemna
   - moringa-para-aves
 fuentes:
-  - "[Hasan y Chakrabarti, FAO, 2009](https://www.fao.org/4/i1141e/i1141e.pdf): 19–30 % de proteína bruta en seco en condiciones óptimas y duplicación en 3–10 días."
-  - "[MITECO, memoria de Azolla spp.](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/mtjazollasppactualizada_tcm30-69812.pdf): en el Catálogo español; óptimo 18–28 °C; masa que puede duplicarse en 4–5 días."
+  - "Hasan y Chakrabarti, FAO, 2009, documento técnico 531, apartados 2.2.1 y 2.4."
+  - "Balaji y colaboradores, Indian Journal of Poultry Science, 2009, resumen del ensayo con Azolla pinnata."
+  - "MITECO, memoria técnica de Azolla spp. BOE, Real Decreto 630/2013 y Ley 42/2007."
 ---
 
+**¿Cuántos kilos de alimento podrías dejar de comprar si tuvieras un kilo de azolla fresca?** El peso de la planta, por sí solo, no permite hacer esa cuenta. Y antes de evaluar una oferta conviene saber si en tu zona puedes siquiera tener la planta.
 
-## Qué es y por qué interesa
+## Nota legal para quien piensa adquirir azolla
 
-En España no se cultiva Azolla. El género está en el Catálogo español de especies exóticas invasoras. La ficha del MITECO prohíbe la posesión, el transporte, el tráfico y el comercio de ejemplares vivos, muertos o de sus restos. Esta guía no es una invitación a tener un barreño en España. Sirve solo en países donde tenerla y cultivarla sea legal. Antes de comprar una cepa, consulta la norma de tu país. El índice está en [proteína y forraje](proteina.html).
+En España no se cultiva azolla para alimentar a las aves de casa. El [anexo del Real Decreto 630/2013](https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565#an) incluye *Azolla spp.* en el Catálogo español de especies exóticas invasoras. La entrada abarca todo el género y no indica una excepción territorial. Según las notas al pie del anexo, se aplica a toda España.
 
-Donde la ley lo permita, es un helecho flotante con una cianobacteria que fija nitrógeno. En Asia se usó como abono y como suplemento de aves y cerdos. No es un pienso completo.
+El [artículo 7 del real decreto](https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565#a7) y el [artículo 64.5 de la Ley 42/2007](https://www.boe.es/buscar/act.php?id=BOE-A-2007-21490#a64) establecen una prohibición general de posesión, transporte, tráfico y comercio. Abarca las plantas vivas y los restos o partes capaces de sobrevivir o reproducirse. Existen excepciones específicas que dependen de las autoridades competentes. Tener un recipiente cerrado en el patio no da permiso para iniciar un cultivo.
 
-La revisión de la FAO para acuicultura (Hasan y Chakrabarti, 2009) sitúa la proteína bruta en **19–30 %** de la materia seca cuando el crecimiento es óptimo, y cerca de **20–22 %** en condiciones naturales. La materia seca de la planta es baja: citan **5–7 %** como estimación razonable. Casi todo el peso fresco es agua. Duplica biomasa en **3–10 días**, según cepa y condiciones.
+Si estás en otro país, consulta a la autoridad ambiental por la especie y a la de alimentación animal por el producto y su destino. Son consultas distintas. El [Reglamento europeo 2017/893](https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-81011) que aparece en algunas guías sobre insectos trata de proteína animal transformada. No resuelve ninguna de esas preguntas sobre la azolla.
 
-## Instalación mínima y materiales
+## Por qué importa hasta un fragmento
 
-Solo si en tu país es legal. Un barreño que no rebose a un río, una acequia o una charca, y una malla para sacar la planta. En España no montes esa instalación: la prohibición alcanza a los ejemplares vivos, a los muertos y a los restos.
+La azolla es un helecho acuático que puede propagarse por fragmentación. La [memoria técnica del Ministerio para la Transición Ecológica de España, MITECO](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/mtjazollasppactualizada_tcm30-69812.pdf#page=1) describe cómo los mantos densos reducen la entrada de luz y cómo la descomposición de la materia vegetal contribuye a la pérdida de oxígeno en el agua.
 
-## Temperatura y humedad
+Si crees que la encontraste en una acequia, registra la ubicación y toma una foto desde la orilla. Consulta a la autoridad ambiental antes de intervenir. Evita recoger una muestra para llevarla a tu granja o trasladarla a otra masa de agua.
 
-La memoria del MITECO resume un óptimo de **18–28 °C**. El crecimiento se limita mucho a **5–10 °C** o menos, y las medias altas se vuelven letales **a partir de 35 °C**. El fósforo del agua es el factor que la dispara. No es un cultivo de suelo seco: sin lámina de agua no hay Azolla.
+## La diferencia con el título del video
 
-## Alimentación del cultivo
+El título del [video de Granja Rentable sobre la azolla](https://www.youtube.com/watch?v=KDstkvMuWR8) habla de duplicar la planta cada 48 horas y de ahorrar alimento. **No uses ese plazo para planear cosechas ni ese supuesto ahorro para reducir el pedido de pienso.** Las referencias que revisamos describen otros tiempos y condiciones.
 
-No se «alimenta» como un insecto. Crece con luz y con lo que haya disuelto en el agua, sobre todo fósforo. No uses agua de desagüe, purines ni un canal contaminado: la planta acumula lo que el agua trae, y esa carga pasaría al pico. La memoria del MITECO liga su invasión a aguas eutrofizadas.
+- En su [revisión para la FAO sobre acuicultura, apartado 2.2.1, páginas 17 y 18](https://www.fao.org/4/i1141e/i1141e.pdf#page=27), Hasan y Chakrabarti mencionan de **3 a 10 días** para duplicar la biomasa, según las condiciones.
+- La [memoria del MITECO, páginas 4 y 5](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/mtjazollasppactualizada_tcm30-69812.pdf#page=4) describe una posible duplicación de la masa en **4 a 5 días** en condiciones ideales y también recoge un ejemplo de **6 días**.
 
-## Ciclo y cosecha
+Esos plazos se refieren al crecimiento de la planta. No miden cuánta proteína aprovecha una gallina ni cuánto dinero ahorra quien la alimenta.
 
-Se parte sola. El MITECO dice que puede duplicar la masa en **4–5 días** en condiciones ideales; la FAO da **3–10 días**. Cosecha con malla una parte y deja el resto si el barreño es legal en tu país. Escurre. No des a las aves el fango del fondo.
+## Cómo leer una oferta de azolla fresca
 
-## Cómo dárselo a las aves
+En el [apartado 2.4, página 21, de la revisión de la FAO](https://www.fao.org/4/i1141e/i1141e.pdf#page=31) hay dos porcentajes que suelen confundirse. Los autores estiman que la materia seca representa aproximadamente entre el **5 y el 7 % del peso fresco** y advierten que hay diferencias entre los estudios. Para condiciones óptimas de crecimiento sitúan la **proteína bruta entre el 19 y el 30 % de esa materia seca**.
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Fresca, la mayor parte es agua: no cuentas esos kilos como si fueran pienso. Seca solo si se secó limpia, sin pudrición. No hay en esta guía un porcentaje de inclusión para copiar: los trabajos de aves varían y no los convierto en una ración casera.
+La materia seca es la parte del peso que queda al excluir el agua. En esta revisión, la proteína se calcula sobre esa parte. Para evaluar una muestra concreta necesitas ambos datos del mismo análisis. Combinar el valor más alto de una publicación con la humedad de otra puede dar una cifra que nadie midió en esa planta.
 
-## Errores comunes
+Imagina que te ofrecen una bolsa de planta fresca y te envían el análisis de una harina. Antes de comparar, busca lo siguiente en el documento.
 
-Verter el barreño a la acequia. Contar el peso mojado como proteína. Cultivarla en España porque «en Asia se da a los patos». Usar agua sucia de la granja.
+| Dato del informe | Qué comprobar |
+| --- | --- |
+| Nombre científico | ¿Corresponde a la planta ofrecida? |
+| Identificación del lote | ¿Puedes relacionar la bolsa con la muestra analizada? |
+| Presentación y humedad | ¿Se analizó el producto fresco o una harina ya procesada? |
+| Proteína bruta | ¿Se expresa sobre el peso total o sobre la materia seca? |
 
-## Olores, plagas y fugas
+Si el documento solo describe una harina de otro lote, deja pendiente la comparación. El [índice de proteína y forraje](proteina.html) incluye un ejemplo de cómo pasar de una base a otra cuando sí tienes los datos.
 
-Un tapiz cerrado huele al descomponerse y deja el agua sin oxígeno: lo describe la memoria del MITECO para las invasiones. Mosquitos crían si el agua está quieta. La fuga es una planta que viaja en una bota o en el pico de un ave. No la tires al río «porque es verde».
+## Qué se estudió en aves
 
-## Seguridad e higiene
+En el [ensayo de Balaji y colaboradores con pollos de engorde](https://indianjournals.com/article/ijps-44-2-010) se compararon dietas que incluían *Azolla pinnata* seca y molida con una dieta de referencia. El producto ensayado y el tipo de ave importan. Ese trabajo no permite calcular una porción de planta fresca para ponedoras o codornices.
 
-No la coseches de un cauce invadido para alimentar: puedes llevarte metales, pesticidas o el problema a otro sitio. Lávate. En España no la poseas, no la transportes y no la comercies, ni viva ni muerta ni en restos. Fuera de España, consulta la lista nacional antes de comprar una cepa.
-
-## Nota legal
-
-Azolla no es un insecto: el Reglamento (UE) 2017/893 no habla de ella. En España la prohíbe el Catálogo español de especies exóticas invasoras. La ficha del MITECO (2025) incluye la posesión, el transporte, el tráfico y el comercio de ejemplares vivos, muertos o restos. No está en la lista de la Unión del Reglamento (UE) 1143/2014, así que otros países no tienen por ese solo hecho la misma prohibición: mira la norma local. Esta página es solo para donde cultivarla sea legal. En ningún sitio la sueltes a un cauce.
+Si tienes un producto autorizado para ese uso y documentación del lote, lleva el informe y la [etiqueta de tu alimento habitual](leer-etiqueta-pienso-aves.html) a un especialista en nutrición avícola. Para evaluar cualquier cambio importa cómo quedarían la energía, los aminoácidos y los minerales de la ración completa, como explica el [Manual de veterinaria de MSD sobre necesidades nutricionales de las aves](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n).
 
 ## Preguntas frecuentes
 
-### ¿Puedo tener un barreño en España?
+### ¿Y si me regalan la planta en España?
 
-No. En España no se cultiva. La prohibición cubre la posesión, el transporte, el tráfico y el comercio, también de ejemplares muertos y de restos. Esta guía es para países donde sea legal.
+No la aceptes para iniciar un cultivo. La [restricción general del artículo 7](https://www.boe.es/buscar/act.php?id=BOE-A-2013-8565#a7) incluye la posesión y el transporte aunque no haya una venta.
 
-### ¿30 % de proteína significa que sustituye al pienso?
+### ¿La etiqueta «seca» resuelve la duda?
 
-No. Es proteína bruta en seco, y la planta fresca está cerca del 5–7 % de materia seca. El pienso sigue siendo la ración.
+No basta para decidir sobre la viabilidad del material ni sobre su uso alimentario. Consulta por el producto específico y su procedencia antes de adquirirlo.
 
-### ¿Cada cuánto cosecho?
+### ¿Puedo descontar del pedido de alimento lo que pese la bolsa?
 
-Cuando haya tapiz de sobra, dentro del intervalo de duplicación de 3–10 días si las condiciones acompañan. Si el agua está fría, no esperes ese ritmo.
-
-Vídeo de Granja Rentable: [Azolla, the plant that doubles every 48 hours and cuts down on feed costs](https://www.youtube.com/watch?v=KDstkvMuWR8)
+Mantén separados ambos registros. El peso de la bolsa no establece una equivalencia nutricional con el alimento completo ni demuestra un ahorro.
 
 ## Si quieres ordenar la ración completa
 
