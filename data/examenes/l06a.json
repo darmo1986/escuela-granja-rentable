@@ -1,0 +1,189 @@
+{
+  "leccion": 9,
+  "codigo": "L06A",
+  "titulo": "Gallos y genética (1): el gallo, el sexado, el manejo y la fertilidad",
+  "aprobado_minimo": 10,
+  "nota_version": "Son 15 preguntas. En los cálculos, redondea el resultado final a dos decimales.",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "Tu objetivo es vender huevos de mesa por docena. ¿Qué debes saber antes de comprar un gallo?",
+      "opciones": [
+        "La gallina necesita un macho para poder liberar la yema",
+        "La presencia del gallo inicia la formación de la cáscara",
+        "La gallina puede poner sin gallo. La monta sirve para obtener huevos fecundados",
+        "Si separas al gallo, la gallina deja de poner al agotarse el semen almacenado"
+      ],
+      "correcta": 2,
+      "explicacion": "La ovulación ocurre aunque no haya fecundación. El objetivo cambia si se quieren obtener pollitos por monta natural."
+    },
+    {
+      "id": 2,
+      "pregunta": "Recogiste huevos de gallinas que nunca estuvieron con un macho. Por la tarde incorporas un gallo. ¿Qué sucede con esos huevos?",
+      "opciones": [
+        "Conservan su condición de huevos sin fecundar",
+        "Podrán fecundarse si se incuban junto con huevos fértiles",
+        "La fecundación dependerá del tiempo que pasen en el nido",
+        "Podrán fecundarse si la gallina vuelve a cubrirlos"
+      ],
+      "correcta": 0,
+      "explicacion": "La fecundación ocurre en el oviducto antes de añadirse la clara y la cáscara. El contacto posterior con el gallo no cambia el huevo ya puesto."
+    },
+    {
+      "id": 3,
+      "pregunta": "Te ofrecen pollitas recién nacidas y el vendedor te muestra las plumas del ala. ¿Qué averiguas antes de aceptar ese sexado?",
+      "opciones": [
+        "Si todas nacieron en la misma incubadora",
+        "Si las hembras adultas tienen la cresta grande",
+        "Si el lote procede de huevos de tamaño uniforme",
+        "Si el cruce de los padres permite distinguir los sexos por la velocidad de emplume"
+      ],
+      "correcta": 3,
+      "explicacion": "La longitud relativa de las plumas tiene valor para este método cuando el cruce produce diferencias de emplume ligadas al sexo."
+    },
+    {
+      "id": 4,
+      "pregunta": "En el cruce de padre de emplume rápido y madre de emplume lento descrito en la lección, ¿qué se observa en las pollitas al nacer?",
+      "opciones": [
+        "Las cobertoras sobrepasan a las primarias",
+        "Las primarias sobresalen de las cobertoras",
+        "Las dos hileras terminan a la misma altura",
+        "La longitud útil se mide comparando un ala con la otra"
+      ],
+      "correcta": 1,
+      "explicacion": "En las hijas de ese cruce las primarias son más largas que las cobertoras. Se comparan ambas hileras en la misma ala."
+    },
+    {
+      "id": 5,
+      "pregunta": "Un criador cambia el cruce de gallo sin barrado y gallinas barradas por el cruce inverso. ¿Puede usar la misma marca clara en la cabeza para identificar machos?",
+      "opciones": [
+        "Sí, porque las razas de ambos grupos siguen siendo las mismas",
+        "Sí, siempre que los pollitos se observen al nacer",
+        "No. El método descrito depende de cuál de los progenitores aporta el barrado",
+        "Sí, si todos los huevos tienen una forma parecida"
+      ],
+      "correcta": 2,
+      "explicacion": "En el ejemplo, la madre aporta el barrado y el padre carece de él. Invertirlos cambia la herencia que permitía distinguir los sexos."
+    },
+    {
+      "id": 6,
+      "pregunta": "Nacieron pollitos de cruce desconocido y no puedes confirmar su sexo. ¿Cómo los registrarías?",
+      "opciones": [
+        "Como pollitas si el huevo era redondo y la cresta pequeña",
+        "Como machos si el ala tiene dos hileras de distinta longitud",
+        "Según la señal de la cabeza, sin tener en cuenta el origen",
+        "Sin sexar, con fecha de nacimiento y observaciones posteriores de cresta, barbillas y plumaje"
+      ],
+      "correcta": 3,
+      "explicacion": "Se pueden comparar aves semejantes mientras crecen. La forma del huevo no resuelve el sexo y algunas razas complican la lectura del plumaje."
+    },
+    {
+      "id": 7,
+      "pregunta": "Hay gallinas a ambos lados de una división cerrada. El gallo solo convive con las de un lado. ¿A cuáles cuentas para valorar ese grupo de monta?",
+      "opciones": [
+        "A las que tienen acceso al gallo en ese corral",
+        "A todas las que reciben alimento del mismo depósito",
+        "A todas las que ya empezaron a poner en la finca",
+        "A las que ponen huevos del mismo color en ambos corrales"
+      ],
+      "correcta": 0,
+      "explicacion": "El inventario total sirve para otras tareas. Para interpretar las oportunidades de monta interesa la convivencia efectiva durante ese período."
+    },
+    {
+      "id": 8,
+      "pregunta": "Las referencias de Kentucky y Alberta dan proporciones diferentes de gallinas por gallo. ¿Cómo las utilizas?",
+      "opciones": [
+        "Calculas el promedio y lo aplicas a todas las razas",
+        "Las tomas como orientación y revisas movilidad, convivencia y fertilidad en cada grupo",
+        "Usas la proporción con más machos para asegurar todas las montas",
+        "Eliges la que requiere menos corrales y das por comprobada la fertilidad"
+      ],
+      "correcta": 1,
+      "explicacion": "La raza y el manejo importan. La competencia entre machos y las montas excesivas pueden perjudicar al grupo."
+    },
+    {
+      "id": 9,
+      "pregunta": "Una gallina muestra desgaste en el lomo y observas montas insistentes que le impiden descansar. ¿Qué haces primero?",
+      "opciones": [
+        "Esperas al resultado de la incubación para decidir si intervienes",
+        "Añades otro macho para repartir las montas entre ambos",
+        "Das por segura una muda normal por la ubicación de las plumas perdidas",
+        "Interrumpes el contacto perjudicial y aseguras agua y alimento. Si hay lesión, consultas al veterinario"
+      ],
+      "correcta": 3,
+      "explicacion": "El bienestar requiere atención aunque la fertilidad sea buena. La pérdida de plumas por sí sola puede tener varias causas."
+    },
+    {
+      "id": 10,
+      "pregunta": "Un reproductor recién adquirido parece sano. ¿Qué conviene haber preparado antes de recibirlo?",
+      "opciones": [
+        "Un alojamiento separado y un plan de ingreso con el veterinario local",
+        "Un lugar en el corral de reproducción para observarlo desde el primer día",
+        "Un comedero propio dentro del grupo como única separación",
+        "Una identificación para atribuirle los huevos recogidos a partir de su llegada"
+      ],
+      "correcta": 0,
+      "explicacion": "La apariencia no descarta que un ave transporte gérmenes. Los CDC de Estados Unidos recomiendan separar las aves nuevas al menos 30 días."
+    },
+    {
+      "id": 11,
+      "pregunta": "Cambiaste de gallo y recogiste huevos en el período de transición. ¿Qué consignas si necesitas conocer la paternidad?",
+      "opciones": [
+        "El macho nuevo, según la fecha de recogida",
+        "El macho anterior, siempre que el pollito nazca primero",
+        "Las fechas del cambio y la paternidad incierta cuando no pueda demostrarse",
+        "El macho que más veces observaste junto al nido"
+      ],
+      "correcta": 2,
+      "explicacion": "Las gallinas pueden almacenar espermatozoides durante semanas. La fecha del relevo por sí sola no identifica al padre."
+    },
+    {
+      "id": 12,
+      "pregunta": "Durante la ovoscopia un huevo se ve claro. ¿Qué permite concluir esa observación por sí sola?",
+      "opciones": [
+        "Que el gallo no logró fecundarlo",
+        "Que no se aprecia desarrollo y puede haber infertilidad o una pérdida muy temprana",
+        "Que falló la incubadora después de formarse vasos sanguíneos",
+        "Que el huevo estaba fecundado al momento de recogerlo"
+      ],
+      "correcta": 1,
+      "explicacion": "La Universidad de Georgia incluye entre los claros tanto huevos infértiles como pérdidas embrionarias tempranas. Conviene registrar la observación sin atribuir una causa."
+    },
+    {
+      "id": 13,
+      "pregunta": "¿Qué denominador usas para conocer el porcentaje de nacimientos sobre el total de la tanda?",
+      "opciones": [
+        "Todos los huevos que entraron en la incubadora, incluidos los retirados después",
+        "Solo los huevos que llegaron al último día",
+        "Solo los huevos en los que se observaron vasos",
+        "Todos los huevos recogidos, incluidos los que no cargaste"
+      ],
+      "correcta": 0,
+      "explicacion": "Divide los nacidos vivos entre el total inicial de huevos cargados y multiplica por cien. Descontar los retirados cambia la pregunta."
+    },
+    {
+      "id": 14,
+      "pregunta": "En el segundo caso de Cobb hubo 82 % de nacimientos sobre el total y 91 % de fertilidad. ¿Qué porcentaje de los fértiles llegó a nacer?",
+      "opciones": [
+        "74,62 %, al multiplicar ambas proporciones",
+        "82 %, porque ese es el porcentaje sobre el total",
+        "91 %, porque ese es el porcentaje de fecundación",
+        "90,11 %, al dividir 82 entre 91 y multiplicar por 100"
+      ],
+      "correcta": 3,
+      "explicacion": "Ambos porcentajes parten del mismo total. Al dividirlos se obtiene la proporción nacida de los huevos fértiles, redondeada aquí a dos decimales."
+    },
+    {
+      "id": 15,
+      "pregunta": "Entre dos tandas comparables se mantiene la fertilidad confirmada y baja la proporción de nacidos sobre fértiles. ¿Qué registro revisas primero?",
+      "opciones": [
+        "El número de gallinas de otros corrales",
+        "Las fechas de recolección, la conservación de los huevos y el funcionamiento de la incubadora",
+        "El método de sexado de los pollitos que sí nacieron",
+        "La proporción de gallos calculada sobre toda la finca"
+      ],
+      "correcta": 1,
+      "explicacion": "La diferencia aparece entre los huevos fecundados. Conviene revisar su manejo e incubación antes de atribuir la pérdida al reproductor."
+    }
+  ]
+}
