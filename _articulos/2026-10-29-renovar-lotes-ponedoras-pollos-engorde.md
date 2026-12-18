@@ -46,7 +46,7 @@ Usa la [hoja semanal de puesta y pienso](../hoja-registro-puesta.html) y complet
 
 Volvamos a la semana A con importes ficticios. Si vendes 180 huevos a 2,40 euros la docena, ingresas 180 ÷ 12 × 2,40 = 36 euros. Si el pienso utilizado cuesta 25 euros y los demás gastos registrados son 8 euros, quedan **3 euros antes de valorar el trabajo, la amortización y cualquier otro gasto pendiente**.
 
-El [presupuesto de ponedoras de la Universidad de Misuri, tablas 2 y 3](https://extension.missouri.edu/publications/g741), distingue el tiempo de trabajo, los gastos de operación y los costos de las instalaciones y equipos. Usa esas categorías con tus propios datos. Las cifras del estudio corresponden a gallineros móviles en Estados Unidos. La [guía de costo por docena](cuanto-cuesta-producir-docena-huevos.html) te ayuda a repartir los gastos.
+El [presupuesto de ponedoras de la Universidad de Misuri, tablas 2 y 3](https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agecon/g00741.pdf#page=3) distingue el tiempo de trabajo, los gastos de operación y los costos de las instalaciones y equipos. Usa esas categorías con tus propios datos. Las cifras del estudio corresponden a gallineros móviles en Estados Unidos. La [guía de costo por docena](cuanto-cuesta-producir-docena-huevos.html) te ayuda a repartir los gastos.
 
 ## Compara dos calendarios antes de reservar pollitas
 
@@ -62,7 +62,7 @@ Repite la segunda columna suponiendo que las primeras ventas se retrasan. ¿En q
 
 ## Cómo cerrar una tanda de pollos de engorde
 
-Separa sus cuentas de las ponedoras. La [Universidad de Misuri presenta un presupuesto de engorde por tanda en la tabla 3](https://extension.missouri.edu/publications/g742). Allí se vende el pollo procesado. Si tu comprador paga por peso vivo, usa los kilos vivos aceptados y los gastos de ese canal.
+Separa sus cuentas de las ponedoras. La [Universidad de Misuri presenta un presupuesto de engorde por tanda en la tabla 3](https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agecon/g00742.pdf#page=3). Allí se vende el pollo procesado. Si tu comprador paga por peso vivo, usa los kilos vivos aceptados y los gastos de ese canal.
 
 Imagina una entrega ficticia. Salen 80 pollos con 184 kg de peso vivo total. El promedio es 184 ÷ 80 = 2,3 kg por ave. Si el comprador pide un intervalo de peso individual, ese promedio no indica cuántos cumplen. Revisa la [distribución de los pesos](peso-pollos-engorde-seguimiento.html) y acuerda qué ocurrirá con las aves que queden fuera. Si alguna permanece en la nave, la fecha de entrega y la de desocupación serán distintas.
 
