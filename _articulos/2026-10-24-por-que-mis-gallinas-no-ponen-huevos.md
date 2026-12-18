@@ -1,10 +1,10 @@
 ---
 titulo: "¿Por qué mis gallinas no ponen huevos?"
-titulo_seo: "Por qué no ponen huevos: diagnóstico en 10 pasos"
-descripcion: "Por qué tus gallinas no ponen huevos: luz, muda, edad, estrés, alimento, calcio y enfermedad, con un diagnóstico paso a paso."
+titulo_seo: "Por qué no ponen huevos: 10 causas a revisar en orden"
+descripcion: "Por qué tus gallinas no ponen huevos: luz, muda, edad, estrés, alimento, calcio y enfermedad, con una revisión paso a paso."
 categoria: ponedoras
 fecha: 2026-10-24
-actualizado: 2026-11-08
+actualizado: 2026-12-18
 borrador: false
 leccion: ""
 producto: ""
@@ -19,18 +19,16 @@ relacionados:
   - muda-gallinas-otono
   - alimentacion-gallinas-ponedoras
 fuentes:
-  - "Lección L01 de Granja Rentable: fichas de puesta (ISA, Lohmann, Hy-Line), 20–30 huevos/año en patio tradicional (FAO) y 1 ponedero cada 4 o 5 gallinas (Virginia Tech)"
+  - "University of Arizona Cooperative Extension — Nine Common Reasons Your Hens Aren't Laying — https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying"
+  - "Manual de veterinaria de MSD — Laying and Reproduction in Backyard Poultry — https://www.msdvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/laying-and-reproduction-in-backyard-poultry"
   - "Hy-Line, Brown Commercial Layers, programa de luz hasta 16 h y pico con 14–15 h, resumido en el artículo de fotoperiodo de esta web: https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20ENG.pdf"
-  - "Lección L05A del curso: sigue en preparación y no se ofrece aquí como clase terminada"
 ---
 
 ## La respuesta corta
 
 Si dejan de poner, no cambies el pienso, la luz y el corral el mismo día. Empieza por tres cosas que se ven sin diagnosticar una enfermedad: el largo del día, la muda y la edad del lote. Anota siete días antes de comprar otro saco. La [hoja de puesta y pienso](../hoja-registro-puesta.html) se descarga sin correo.
 
-La lección en vídeo L05A sigue en preparación. Esta guía no la da por terminada. La lección publicada para decidir el tipo de lote es [L01](../lecciones/l01.html).
-
-L01 no promete una puesta de patio. Cita objetivos de ficha comercial (ISA Brown, unos 476 huevos HH de la semana 18 a la 100; Lohmann, unos 324 a las 72 semanas; Hy-Line, unos 315–333 entre las semanas 18 y 75) y, aparte, 20–30 huevos al año en patio tradicional según la FAO. Un cero durante semanas no se explica con esas fichas: hay que mirar el lote.
+La [Universidad de Arizona, en su repaso de las razones habituales por las que las gallinas dejan de poner](https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying), ordena las mismas causas que revisamos aquí: luz, muda, edad, alimentación, agua, estrés, cluequez y enfermedad. Ninguna cifra de una ficha comercial promete la puesta de tu patio: un cero durante semanas no se explica con esas fichas, hay que mirar el lote.
 
 ## Por dónde mirar
 
@@ -38,7 +36,7 @@ L01 no promete una puesta de patio. Cita objetivos de ficha comercial (ISA Brown
 | --- | --- | --- |
 | Baja cuando el día se acorta | Horas de luz | [Fotoperiodo](fotoperiodo-gallinas-ponedoras.html) |
 | Plumas en el suelo y puesta casi a cero | Muda | [La muda](muda-gallinas-otono.html) |
-| Pollitas jóvenes | Puede que aún no les toque | Ficha de L01, desde la semana 18 en la ISA |
+| Pollitas jóvenes | Puede que aún no les toque | [Primer huevo de tus pollitas](primer-huevo-pollitas-que-esperar.html) |
 | Cáscara fina o blanda | Pienso que no es de puesta, o un problema a consultar | [Alimentación](alimentacion-gallinas-ponedoras.html) |
 | Un día sin agua y luego menos huevos | Bebedero | [Agua](agua-gallinas-ponedoras-bebederos.html) |
 | Todas paran y además hay síntomas | Posible enfermedad, no un cambio de saco | Veterinario |
@@ -53,7 +51,7 @@ Si es época de pluma nueva y casi no hay huevos, la energía se está yendo a l
 
 ## 3. La edad
 
-La ficha de L01 cuenta los huevos de la ISA Brown desde la semana 18. Si tus pollitas son más jóvenes, puede que todavía no les toque: no es la fecha de todas las razas. Si el lote es viejo y la bajada es lenta, de meses, no lo trates como un brote.
+Las guías de las estirpes cuentan la puesta desde alrededor de la semana 18, pero no es la fecha de todas las razas ni de todas las pollitas. Si tus pollitas son más jóvenes, puede que todavía no les toque. Si el lote es viejo y la bajada es lenta, de meses, no lo trates como un brote. El [Manual de veterinaria de MSD sobre puesta y reproducción en aves de traspatio](https://www.msdvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/laying-and-reproduction-in-backyard-poultry) explica cómo cambian la puesta con la edad y con la estación.
 
 ## 4. El estrés
 
@@ -61,7 +59,7 @@ Un traslado, un susto nocturno o un calor fuerte pueden cortar la puesta unos d�
 
 ## 5. El alimento
 
-No hay en L01 un porcentaje de proteína que valga para cualquier saco. Lee la etiqueta y usa pienso de puesta, no el de pollitos ni maíz como única ración. La [guía de alimentación](alimentacion-gallinas-ponedoras.html) explica cómo pasar el precio de tu saco a coste por docena. Las guías escritas de pienso están en [Ebooks](../ebooks/); esta página no cambia ese precio.
+No hay un porcentaje de proteína que valga para cualquier saco. Lee la etiqueta y usa pienso de puesta, no el de pollitos ni maíz como única ración. La [guía de alimentación](alimentacion-gallinas-ponedoras.html) explica cómo pasar el precio de tu saco a coste por docena.
 
 ## 6. La cáscara
 
@@ -81,20 +79,26 @@ Si todo el lote para a la vez y además hay diarrea, estornudos, secreción o av
 
 ## 10. Clueca y nidos
 
-Una gallina clueca se queda en el nido, erizada, y no pone mientras empolla. Y a veces sí ponen, pero no donde miras. L01 cita a Virginia Tech: un ponedero cada 4 o 5 gallinas. Cuéntalos antes de dar el lote por parado.
+Una gallina clueca se queda en el nido, erizada, y no pone mientras empolla. Y a veces sí ponen, pero no donde miras: un ponedero por cada 4 o 5 gallinas es la referencia habitual de las guías de manejo. Cuéntalos antes de dar el lote por parado, y busca huevos escondidos en rincones del corral.
 
 ## Un ejemplo para anotar, no una meta
 
 No uses una cifra de huevos por semana como objetivo de tu corral. Durante siete días apunta aves vivas, huevos enteros, rotos y si el agua faltó. Si un día se hunden los huevos y la nota dice «bebedero vacío», la causa de ese día no es la raza. La cuenta del pienso, con tu precio, se hace en la [calculadora de coste por docena](../calculadoras.html#coste-docena). El beneficio del lote, si quieres estimarlo con más partidas, está en la [calculadora de rentabilidad](../calculadora.html): el resultado es una estimación, no el dinero que te queda.
 
-Si vienes de un vídeo del canal, la página de destino de este tema es [desde YouTube: puesta](../youtube/puesta.html).
+## Preguntas frecuentes
 
-## Material que te hace falta para revisar los nidales y la dieta de puesta
+### ¿Por dónde empiezo si mis gallinas dejan de poner?
 
-Estos materiales pueden servir para el manejo, pero no sustituyen la investigación de una caída de puesta.
+No cambies el pienso, la luz y el corral el mismo día. Empieza por tres cosas que se ven sin diagnosticar una enfermedad: el largo del día, la muda y la edad del lote. Anota siete días antes de comprar otro saco.
 
-- [Almohadillas de nidal Eaton, 13 x 13 pulgadas, 10 unidades](../tienda/p/almohadillas-de-nidal-eaton-13-x-13-pulgadas-10-unidades/) — para acondicionar la superficie de los nidales.
-- [Concha de ostra American Classic 5 lb para gallinas ponedoras](../tienda/p/concha-de-ostra-american-classic-5-lb-para-gallinas-ponedoras/) — fuente de calcio para ponedoras cuando la revisión de la dieta lo justifique.
-- [Vitaminas y electrolitos Durvet para aves, pack de 6 sobres](../tienda/p/vitaminas-y-electrolitos-durvet-para-aves-pack-de-6-sobres/) — complemento nutricional que debe valorarse según necesidad y orientación profesional, no como solución automática a la falta de puesta.
+### ¿La muda hace que las gallinas dejen de poner?
 
-[Ver todo el material para el gallinero →](../tienda/)
+Si es época de pluma nueva y casi no hay huevos, la energía se está yendo a la pluma. No fuerces la puesta.
+
+### ¿Qué hago si todas las gallinas paran a la vez y además hay síntomas?
+
+Si todo el lote para a la vez y además hay diarrea, estornudos, secreción o aves abatidas, no lo atribuyas a la luz. Separa las que están peor, no des un tratamiento universal y llama al veterinario.
+
+### ¿Una gallina clueca deja de poner?
+
+Una gallina clueca se queda en el nido, erizada, y no pone mientras empolla. Y a veces sí ponen, pero no donde miras.

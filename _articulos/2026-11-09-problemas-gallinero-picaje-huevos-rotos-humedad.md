@@ -1,6 +1,6 @@
 ---
 titulo: "Problemas del gallinero: picaje y humedad"
-titulo_seo: "Problemas frecuentes del gallinero: picaje, huevos rotos, humedad y enfermedades"
+titulo_seo: "Problemas del gallinero: picaje y humedad"
 descripcion: "Picaje, huevos rotos y un gallinero húmedo pueden compartir causas de manejo. Revisa qué mirar y cuándo llamar al veterinario."
 categoria: salud
 fecha: 2026-11-09
@@ -388,6 +388,8 @@ Si quieres profundizar en alimentación, agua e instalaciones, en los [**ebooks 
    [https://www.fao.org/4/y5169e/y5169e00.htm](https://www.fao.org/4/y5169e/y5169e00.htm) · Capítulo 4: [https://www.fao.org/4/y5169e/y5169e05.htm](https://www.fao.org/4/y5169e/y5169e05.htm)
 
 **Metodología editorial:** Las referencias de temperatura, signos de estrés térmico, factores de picaje y prevención del consumo de huevos proceden de las fuentes citadas y son orientaciones generales, no datos medidos en una granja concreta. El artículo no incluye tratamientos, dosis ni porcentajes de incidencia.
+
+Vídeo de Granja Rentable: [Gallinas que se comen los huevos: por qué pasa y cómo frenarlo en el nidal](https://www.youtube.com/watch?v=VXUQFXMA338)
 
 **Nota editorial:** Esta guía es divulgativa. No sustituye la valoración de un veterinario, el diagnóstico de laboratorio ni las obligaciones de notificación sanitaria aplicables en tu comunidad autónoma o país.
 

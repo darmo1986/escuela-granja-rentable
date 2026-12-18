@@ -26,21 +26,18 @@ jobs:
       - name: Bajar el repositorio
         uses: actions/checkout@v4
 
-      - name: Comprobar banners, imágenes y tienda antes de publicar
-        run: node blog/pruebas/test_escaparate.cjs
-
       - name: Comprobar el catálogo y el inicio de pago de cada ebook
         run: |
           python3 blog/pruebas/test_ebooks_venta.py
           node blog/pruebas/test_ebooks_checkout.cjs
 
-      - name: Limpiar botones heredados de Amazon y comprobar la tienda diferida
-        run: |
-          python3 _fuentes/tienda/limpiar_destinos.py
-          python3 _fuentes/tienda/test_diferir_listado.py
-
       - name: Generar Artículos y el menú
         run: python3 blog/generar.py
+
+      - name: Comprobar retirada del escaparate y compatibilidad de ebooks
+        run: |
+          python3 blog/pruebas/test_sin_tienda.py
+          node blog/pruebas/test_alias_tienda.cjs
 
       - name: Preparar Pages
         uses: actions/configure-pages@v5
@@ -50,12 +47,6 @@ jobs:
         with:
           source: ./
           destination: ./_site
-
-      - name: Diferir el listado de la tienda en el sitio construido
-        run: |
-          # El contenedor de Jekyll escribe como root. Solo se modifican estas rutas de salida.
-          sudo chown -- "$(id -u):$(id -g)" _site/tienda _site/tienda/index.html
-          python3 _fuentes/tienda/diferir_listado.py _site
 
       - name: Verificar la salida construida
         run: python3 blog/verificar_publicacion.py _site

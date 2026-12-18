@@ -3,23 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="favicon.ico">
-<title>Tienda · Granja Rentable</title>
+<link rel="icon" href="/favicon.ico">
+<title>Guías en PDF · Granja Rentable</title>
 <meta name="robots" content="noindex,follow">
-<link rel="canonical" href="https://granjarentable.com/tienda/">
+<link rel="canonical" href="https://granjarentable.com/ebooks/">
 <script>
 (function () {
   var q = location.search;
   var h = location.hash;
-  var ids = {"#ebooks":"","#pienso-hacer":"#pienso-hacer","#pienso-elegir":"#pienso-elegir","#guia-empezar":"#guia-empezar","#alimenta-ponedoras":"#alimenta-ponedoras","#gallinas":"#gallinas"};
-  var pago = /(?:^|[?&])stripe_(?:session|cancelado)=/.test(q);
-  if (pago || Object.prototype.hasOwnProperty.call(ids, h)) location.replace("/ebooks/" + q + (ids[h] || ""));
-  else location.replace("/tienda/" + q + h);
+  var fichas = ["#pienso-hacer", "#pienso-elegir", "#guia-empezar", "#alimenta-ponedoras"];
+  var destino = fichas.indexOf(h) === -1 ? "" : h;
+  var retorno = /(?:^|[?&])stripe_(?:session|cancelado)=/.test(q);
+  if (retorno || destino || h === "#ebooks" || h === "#gallinas") {
+    location.replace("/ebooks/" + (retorno ? q : "") + destino);
+  }
 })();
 </script>
-<meta http-equiv="refresh" content="0;url=/tienda/">
 </head>
 <body>
-<p>La tienda está en <a href="/tienda/">/tienda/</a>. Los ebooks, en <a href="/ebooks/">/ebooks/</a>.</p>
+<main>
+<h1>Guías de Granja Rentable</h1>
+<p>El catálogo de material no está disponible. Puedes seguir usando <a href="/guias.html">las guías prácticas</a> y consultar <a href="/ebooks/">el catálogo de ebooks</a>.</p>
+<noscript><p>Si llegaste desde un pago, activa JavaScript para que se conserve el retorno del pago.</p>
+</noscript>
+</main>
 </body>
 </html>

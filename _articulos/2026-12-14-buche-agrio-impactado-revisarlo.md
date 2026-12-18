@@ -1,56 +1,54 @@
 ---
-titulo: "Buche agrio e impactado: cómo revisarlo"
-titulo_seo: "Buche agrio e impactado: cómo revisarlo en gallinas"
-descripcion: "Cómo revisar el buche de tus gallinas por la mañana, diferencias entre buche agrio e impactado y qué hacer en cada caso."
+titulo: "Buche abultado en gallinas: qué observar sin tocarlo"
+titulo_seo: "Buche agrio o impactado en gallinas: qué observar"
+descripcion: "Qué cambia después de comer, qué significan los términos agrio e impactado y cómo describir al veterinario un abultamiento en la base del cuello."
 categoria: salud
 fecha: 2026-12-14
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
-imagen_alt: "Manos de avicultor revisando de cerca el buche y el estado general de un gallo sano"
+imagen_alt: "Gallo de plumaje rojizo y negro que se acicala junto a una valla blanca"
+imagen_credito: "Foto: Julian Lupyan, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rooster_Preening_in_Key_West,_Florida.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. No representa un caso clínico diagnosticado."
 relacionados:
   - lombrices-gallinas
   - coccidiosis-pollitos
   - sobras-cocina-gallinas
 ---
 
-El buche es una bolsa a un lado del cuello donde la gallina guarda lo que come antes de digerirlo. Cuando funciona bien, por la noche se nota lleno y blando, y por la mañana amanece vacío. Cuando algo falla —el buche sigue lleno al amanecer, está duro como una pelota o huele mal—, la gallina deja de comer con normalidad y se va apagando poco a poco. Revisarlo a tiempo evita que un problema sencillo se vuelva grave.
+Ves a una gallina con un bulto en la base del cuello. Antes de sacar conclusiones, piensa en la última vez que la viste comer. El [buche almacena alimento de forma temporal y puede sobresalir después de una comida](https://extension.umd.edu/resource/common-crop-issues-backyard-chickens-ebr-60). Por eso conviene precisar si ya había alimento a su alcance cuando llegaste.
 
-## Cómo palpar el buche correctamente
+**Si el abultamiento persiste, te preocupa su aspecto o la gallina dejó de comer como acostumbra, consulta al veterinario sin esperar a la siguiente comida.** Si está débil o le cuesta mucho respirar, busca atención de urgencia. El [Manual de veterinaria de MSD explica qué señales requieren atención inmediata](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
 
-La revisión se hace a primera hora de la mañana, antes de que las aves coman. Sujeta la gallina con calma y palpa con los dedos la zona delantera del pecho, justo donde el cuello se une al cuerpo:
+## ¿Qué viste antes de llegar al comedero?
 
-- **Vacío o casi vacío:** normal. La gallina digirió bien durante la noche.
-- **Lleno, blando y con líquido que se mueve:** sospecha de buche agrio.
-- **Lleno, duro y compacto, como masa dura:** sospecha de buche impactado.
-- **Olor agrio o fermentado que sale del pico:** acompaña típicamente al buche agrio.
+El buche está en la base del cuello, delante del pecho. Según la [guía de la Universidad de Maryland sobre el buche de las gallinas](https://extension.umd.edu/resource/common-crop-issues-backyard-chickens-ebr-60), al inicio de la mañana, antes de que el ave haya comido, suele estar vacío y cuesta distinguirlo. Después de comer puede hacerse visible.
 
-Si revisas por la noche, encontrar el buche lleno es normal: lo que cuenta es cómo amanece. Ante la duda, marca la gallina y repite la revisión a la mañana siguiente.
+Hay una diferencia entre «todavía no repartí el alimento» y «sé que esta gallina no ha comido». Si quedó alimento en el comedero o alguien ya abrió el patio, quizá desconozcas qué comió. No le quites la comida ni el agua para comprobarlo. Cuenta al veterinario qué sabes de la rutina habitual y qué parte no pudiste observar.
 
-## Buche agrio vs. buche impactado
+## Qué significan «impactado» y «agrio»
 
-**El buche impactado** es un atasco: fibra larga, pasto seco enredado o cama ingerida forman un tapón que no baja. El buche se nota duro y la gallina suele seguir intentando comer sin conseguirlo. Es frecuente cuando las aves picotean restos fibrosos o pasan hambre y luego se atracan.
+**Buche impactado.** El contenido queda retenido. La [Universidad de Maryland describe posibles causas de impactación](https://extension.umd.edu/resource/common-crop-issues-backyard-chickens-ebr-60), entre ellas la ingestión de materiales difíciles de digerir, como fibras de pasto, hilos o fragmentos de plástico. Encontrar una cuerda rota junto al gallinero es un antecedente útil, aunque nadie haya visto si el ave llegó a tragarla.
 
-**El buche agrio** es una fermentación: el contenido se queda parado y fermenta dentro, con olor agrio característico, buche blando e hinchado y a veces líquido que sube al pico. Suele aparecer tras digestiones lentas, exceso de alimentos húmedos o un impactado previo que se complicó.
+**Buche agrio.** Es un nombre común para un problema asociado a levaduras. El [Manual de veterinaria de MSD sobre candidiasis en aves](https://www.msdvetmanual.com/es/aves-de-corral/candidiasis-en-aves-de-producci%C3%B3n/candidiasis-en-aves-de-producci%C3%B3n) explica que el buche suele verse afectado y que la apatía y la falta de apetito pueden ser los únicos cambios evidentes. Según la [guía de Maryland](https://extension.umd.edu/resource/common-crop-issues-backyard-chickens-ebr-60), el buche agrio puede aparecer después de una impactación. Ambos problemas pueden estar relacionados.
 
-Los parásitos internos también debilitan la digestión y empeoran estos cuadros, así que si el problema se repite en varias aves conviene repasar las [señales de lombrices en gallinas](lombrices-gallinas.html) y consultar al veterinario sobre un plan de control.
+Deja que el veterinario determine la causa. Evita presionar, masajear o intentar vaciar el buche. La [advertencia de Maryland sobre el riesgo de aspiración](https://extension.umd.edu/resource/common-crop-issues-backyard-chickens-ebr-60) se refiere al peligro de que el líquido entre en las vías respiratorias al manipularlo con fuerza.
 
-## Qué hacer en cada caso
+## Una observación útil sin sujetar a la gallina
 
-**Ante un buche impactado leve y reciente:**
+Fíjate en lo que hace por iniciativa propia mientras permanece con el grupo. La [Universidad de Minnesota recomienda conocer los hábitos de cada gallina](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs) para detectar cambios en su actividad y en lo que come.
 
-1. Retira el alimento sólido y deja solo agua limpia durante unas horas.
-2. Masajea el buche con suavidad, de arriba hacia abajo, varias veces al día para ayudar a que el tapón se deshace y avance.
-3. Ofrece después alimento blando y fácil de digerir (pienso humedecido) en pequeñas cantidades antes de volver a la dieta normal.
+| Lo que observaste | Cómo explicarlo en la consulta |
+| --- | --- |
+| Se acercó al comedero. | Indica si la viste comer o solo la viste junto al alimento. |
+| Se quedó apartada. | Describe qué suele hacer mientras las demás recorren el patio. |
+| Notaste un bulto al abrir el corral. | Anota la hora y si antes tenía acceso a comida. |
+| Encontraste restos de material al alcance de las aves. | Indica dónde estaban y si llegaste a ver que alguna los comiera. |
 
-**Ante un buche agrio (olor fermentado, buche blando con líquido):** no fuerces el vómito poniendo la gallina boca abajo: el líquido puede ir a los pulmones y matarla. Aísla al ave en un sitio tranquilo con agua limpia, retira el alimento sólido y avisa al veterinario, porque estos casos suelen necesitar tratamiento específico y no se resuelven solo con manejo.
+## Un ejemplo con dos personas a cargo del mismo corral
 
-En ambos casos, si la gallina está decaída, con cresta pálida, adelgazada o el buche no mejora en 24-48 horas, no esperes más: llévala al veterinario. Y si acabas de incorporar aves nuevas al lote, repasa también la [cuarentena de gallinas nuevas](cuarentena-gallinas-nuevas.html) para no mezclar un problema digestivo con una enfermedad traída de fuera.
+Imagina que llegas por la mañana y ves un abultamiento en la gallina de plumas grises. Crees que todavía nadie ha repartido el alimento. Al llamar a la persona del turno anterior, te cuenta que rellenó el comedero antes de irse.
 
-## Prevención: que el buche no se atasque
+En tu registro puedes escribir «Al abrir el corral vi un bulto en la base del cuello. Había alimento disponible. Desconozco cuándo comió por última vez. Hoy se quedó junto al nido mientras las demás salían al patio».
 
-- **Agua siempre disponible y limpia.** Sin agua suficiente, el contenido del buche se seca y se compacta.
-- **Fibra bajo control.** Evita el pasto largo y seco enredado y las camas que las aves picotean por hambre.
-- **Sobras con medida.** Los restos de cocina dados sin orden desequilibran la dieta y ralentizan la digestión; repasa qué [sobras de cocina pueden comer las gallinas](sobras-cocina-gallinas.html) y en qué cantidad.
-- **Grit o piedrecillas disponible.** Las aves sin acceso a suelo necesitan grit para moler el grano en la molleja; sin él, todo el tubo digestivo trabaja peor.
-- **Rutina de revisión.** Palpa buches alguna mañana al mes, sobre todo tras cambios de dieta o de manejo: detectar un buche que no vacía a tiempo es medio problema resuelto.
+Ese mensaje permite comunicar el cambio de conducta y aclarar por qué no puedes asegurar que el buche seguía lleno desde la noche anterior. Puedes anotarlo en el [parte de observación del lote](../enfermedades/parte-observacion-lote.html) y añadir si viste cambios en otras aves. Si necesitas ayuda urgente, llama primero. La ficha puede esperar.

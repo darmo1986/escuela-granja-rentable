@@ -30,6 +30,8 @@ Suma por separado los huevos recogidos, los que apartaste y los que destinaste a
 
 En este ejemplo, la semana más baja dejó 78 huevos, equivalentes a seis docenas completas y seis huevos. Si reservas 12 huevos como margen, el cupo baja a **cinco docenas fijas**. Los 12 son una decisión del ejemplo. Ajusta el margen según la variación de tu lote y lo que te costaría incumplir un pedido. Si la producción reciente cae por debajo de lo previsto, recalcula antes de confirmar la semana siguiente.
 
+[Descarga la plantilla de cupo semanal (Excel)](../descargas/cupo-semanal-huevos.xlsx). Incluye el ejemplo de arriba y una hoja en blanco. Introduce tus recuentos y el margen que quieras reservar; la hoja calcula cuántas docenas completas puedes planificar. Antes de confirmar, vuelve a contar lo que tienes disponible.
+
 ## Reserva primero y ofrece sobrantes al cerrar
 
 1. **Al inicio de la semana.** Anota los pedidos habituales, la cantidad y la franja de recogida. Registra por separado a quienes aceptan comprar si sobra.
@@ -52,6 +54,8 @@ Imagina que los pedidos habituales suman cinco docenas y al cierre solo tienes c
 | Ejemplo | Cliente A | 2 docenas | 1 docena | 1 docena | 0 |
 
 Al cierre de cada semana, suma las docenas pedidas, confirmadas y entregadas. Si completas 18 de las 20 docenas pedidas a lo largo de cuatro semanas, cubriste el 90 % del volumen solicitado. Mira también cuántos pedidos quedaron a medias. Dos docenas faltantes en un solo pedido tienen un efecto distinto que una docena faltante para dos clientes.
+
+Después de confirmar los pedidos, usa la [hoja de pedidos y cobros de huevos (Excel)](../descargas/pedidos-huevos.xlsx) para anotar entregas, devoluciones y cobros.
 
 Para unir la lista de clientes a los datos del gallinero, usa la guía de [registros de una granja avícola](registros-granja-avicola.html). Si todavía estás eligiendo cómo entregar, revisa [venta de huevos de consumo](negocio-venta-huevos-consumo.html).
 

@@ -15,6 +15,7 @@ test("solo cuenta la ficha real en pantalla, una vez por ficha/documento", () =>
   m.verFicha("pienso-hacer", 0);
   m.verFicha("pienso-hacer", 0.8);
   m.verFicha("grillos", 0.9);
+  m.verFicha("pienso-elegir", 0.9);
   assert.equal(contador.resumen().ebook_ficha_vista, 2);
 });
 
@@ -26,6 +27,7 @@ test("abrir la muestra cuenta una vez; cerrar y reabrir no infla el conteo", () 
   assert.equal(c.resumen().ebook_muestra_abierta, 0);
   for (const abierto of [true, true, false, true]) m.abrirMuestra("pienso-elegir", abierto);
   m.abrirMuestra("pienso-hacer", true);
+  m.abrirMuestra("grillos", true);
   assert.equal(c.resumen().ebook_muestra_abierta, 2);
 });
 
@@ -43,26 +45,12 @@ test("sin intento aceptado o ebook disponible no hay evento; reintento real sí"
   assert.equal(c.resumen().ebook_pago_iniciado, 2);
 });
 
-test("solo el enlace de comercio externo, una vez por activación", () => {
-  const c = crearContador();
-  const m = crearMedidor(c.sumar);
-  const click = {};
-  m.salirATienda(click, false);
-  m.salirATienda(click, "sí");
-  assert.equal(c.resumen().tienda_clic_saliente, 0);
-  m.salirATienda(click, true);
-  m.salirATienda(click, true);
-  m.salirATienda({}, true);
-  assert.equal(c.resumen().tienda_clic_saliente, 2);
-});
-
-test("el sumador solo recibe cuatro nombres fijos; no claves ni datos de acción", () => {
+test("el sumador solo recibe tres nombres fijos; no claves ni datos de acción", () => {
   const recibidos = [];
   const m = crearMedidor((...args) => recibidos.push(args));
   m.verFicha("pienso-elegir", 1);
   m.abrirMuestra("pienso-elegir", true);
   m.inicioPago("pienso-elegir", { propiedadNoRegistrable: "prueba-local" });
-  m.salirATienda({ destinoNoRegistrable: "prueba-local" }, true);
   assert.deepEqual(recibidos, EVENTOS.map(nombre => [nombre]));
   const c = crearContador();
   c.sumar("venta");
@@ -70,7 +58,7 @@ test("el sumador solo recibe cuatro nombres fijos; no claves ni datos de acción
   assert.equal(Object.values(c.resumen()).reduce((x, y) => x + y, 0), 0);
 });
 
-test("fallos síncronos, rechazos y esperas no frenan una navegación", async () => {
+test("el inicio de pago no espera ni reintenta el contador", async () => {
   const fallos = [
     () => { throw new Error("contador no disponible"); },
     () => Promise.reject(new Error("contador no disponible")),
@@ -80,20 +68,28 @@ test("fallos síncronos, rechazos y esperas no frenan una navegación", async ()
     let reportes = 0;
     const m = crearMedidor(() => { reportes += 1; return fallo(); });
     const intento = {};
-    let continuaciones = 0;
     assert.equal(m.inicioPago("pienso-hacer", intento), undefined);
     m.inicioPago("pienso-hacer", intento); // Sin reintento de registro tras el fallo.
-    const salida = {
-      defaultPrevented: false,
-      preventDefault() { this.defaultPrevented = true; },
-    };
-    assert.equal(m.salirATienda(salida, true), undefined);
-    m.salirATienda(salida, true);
-    if (!salida.defaultPrevented) continuaciones += 1;
-    assert.equal(continuaciones, 1);
-    assert.equal(reportes, 2);
+    assert.equal(reportes, 1);
   }
   await new Promise(resolve => setImmediate(resolve));
+});
+
+test("solo las siete fichas comprables en el catálogo actual generan eventos", () => {
+  const fs = require("node:fs");
+  const path = require("node:path");
+  const html = fs.readFileSync(path.join(__dirname, "../../ebooks/index.html"), "utf8")
+    .replace(/<!--[\s\S]*?-->/g, "");
+  const ids = [...html.matchAll(/<button[^>]*data-stripe-ebook="([^"]+)"/g)].map(m => m[1]);
+  assert.equal(new Set(ids).size, 7);
+  const c = crearContador();
+  const m = crearMedidor(c.sumar);
+  for (const id of [...ids, "grillos", "mosca-soldado", "gusanos", "plantas-proteicas"]) {
+    m.verFicha(id, 1);
+    m.abrirMuestra(id, true);
+    m.inicioPago(id, {});
+  }
+  assert.deepEqual(Object.values(c.resumen()), [7, 7, 7]);
 });
 
 test("el checkout real en una VM sigue su flujo con un contador rechazado", async () => {

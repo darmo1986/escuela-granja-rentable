@@ -12,9 +12,12 @@ relacionados:
   - leer-etiqueta-pienso-aves
   - reducir-desperdicio-pienso
   - alimentacion-pollos-engorde-fases
+actualizado: 2026-12-17
+fuentes:
+  - "University of Kentucky, Poultry Extension: introducción a la eficiencia alimentaria; definición de la relación entre ingesta y ganancia de peso."
 ---
 
-La conversión alimenticia relaciona el alimento consumido con la ganancia de peso. Resulta útil para seguir un lote de pollos de engorde, siempre que definas qué estás midiendo y compares periodos equivalentes.
+La conversión alimenticia relaciona el alimento consumido con la ganancia de peso; es la definición estándar que usa la [extensión avícola de la University of Kentucky](https://afs.mgcafe.uky.edu/poultry/chapter-6-introduction) al introducir la eficiencia alimentaria. Resulta útil para seguir un lote de pollos de engorde, siempre que definas qué estás midiendo y compares periodos equivalentes.
 
 ## La fórmula y sus unidades
 
@@ -62,11 +65,3 @@ No. También cuentan el precio del alimento, otros costes, la mortalidad y el va
 
 [Universidad de Kentucky: introducción a eficiencia alimentaria](https://afs.mgcafe.uky.edu/poultry/chapter-6-introduction) define la relación entre ingesta y ganancia. Para actuar sobre las pérdidas, consulta [cómo reducir desperdicios](reducir-desperdicio-pienso.html).
 
-## Material que te hace falta para controlar las pérdidas de pienso
-
-Compara equipos y etiquetas antes de modificar el programa de alimentación del lote.
-
-- [Kit de comedero automático de 6 puertos, sin desperdicio](../tienda/p/kit-de-comedero-automatico-de-6-puertos-sin-desperdicio/) — para montar un comedero con accesos individuales y observar derrames.
-- [Comedero de pedal Grandpa's Feeders 20 lb antirratas](../tienda/p/comedero-de-pedal-grandpa-s-feeders-20-lb-antirratas/) — comedero con apertura por pedal; comprueba que las aves puedan accionarlo.
-
-[Ver todo el material para el gallinero →](../tienda/)

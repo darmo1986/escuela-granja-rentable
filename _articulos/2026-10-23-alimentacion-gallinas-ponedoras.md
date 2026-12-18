@@ -4,7 +4,7 @@ titulo_seo: "Qué comen las gallinas ponedoras: guía completa"
 descripcion: "Qué comen las ponedoras: pienso de puesta, agua y calcio, y cómo pasar el precio de tu saco a coste por docena."
 categoria: alimentacion
 fecha: 2026-10-23
-actualizado: 2026-12-03
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/alimentacion-gallinas-ponedoras.webp"
 imagen_og: "img/blog/alimentacion-gallinas-ponedoras-og.webp"
@@ -13,58 +13,73 @@ relacionados:
   - reducir-desperdicio-pienso
   - por-que-mis-gallinas-no-ponen-huevos
   - agua-gallinas-ponedoras-bebederos
-fuentes:
-  - "Lección L01 de Granja Rentable: el alimento suele ser el 60–80 % del coste de insumos (FAO)"
-  - "Calculadora de rentabilidad del sitio: rangos orientativos de puesta para un ave de tamaño medio, 110–125 g al día y 16–17 % de proteína. El propio programa los llama rangos, no fichas de catálogo"
 ---
 
 ## La respuesta corta
 
-La base es un pienso de puesta, agua limpia siempre disponible y no usar restos de cocina como ración. No hay un gramo único que sirva en España y en América: el precio y el consumo los pones tú.
+Para gallinas en postura, elige un alimento completo de puesta y mantén agua limpia disponible. Comprueba en [la etiqueta del pienso](leer-etiqueta-pienso-aves.html) la etapa y la composición. El [Manual de veterinaria de MSD, sección de nutrición](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio) explica por qué añadir grano a una ración completa puede desequilibrarla.
 
-La calculadora de rentabilidad de esta web usa, para un ave de tamaño medio en puesta, un rango orientativo de 110–125 g al día y 16–17 % de proteína. El programa los marca como rangos, no como ficha de una guía de manejo. No los copies a tu lote como si los hubieras pesado. Pesa lo que sale del saco y léelo en la etiqueta. Cómo leerla está en [la etiqueta del pienso](leer-etiqueta-pienso-aves.html).
+**¿Cuántos gramos come cada gallina?** El consumo cambia con la temperatura, la producción y la energía del alimento, según el [Manual de MSD sobre energía y consumo](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n). Para estimarlo en tu lote, pesa por separado lo que sirves, lo que queda y lo que se pierde.
 
-Si quieres ofrecer verde, la [guía de forraje hidropónico para gallinas](forraje-hidroponico-gallinas.html) compara diez semillas y explica cómo probar una bandeja sin cambiar el pienso base. Insectos, lombrices y otras plantas, siempre como complemento, están en [proteína y forraje](proteina.html).
+Si quieres comparar alternativas, consulta la [guía de forraje hidropónico para gallinas](forraje-hidroponico-gallinas.html) y las fichas de [proteína y forraje](proteina.html).
 
-## Qué hace cada parte
+## Qué revisar en el gallinero
 
-| Parte | Qué hacer | Qué no da esta página |
-| --- | --- | --- |
-| Pienso | Que sea de puesta, no de pollitos ni de engorde | Un porcentaje único para todos los sacos |
-| Calcio | El de la fórmula del pienso de puesta. La conchilla, si la ofreces, va aparte y a libre disposición | Una dosis en gramos |
-| Agua | Limpia y sin que el bebedero se quede vacío | Un litro fijo por gallina |
-| Restos y pasto | Complemento, no la comida del día | Que sustituyan al pienso |
-| Precio | El de tu saco, en tu moneda | Un precio igual para todos los países |
+- **Pienso.** Busca la indicación «alimento completo para ponedoras». La fórmula cambia según la etapa.
+- **Calcio.** Lee el contenido declarado en el saco antes de considerar un suplemento. El alimento de puesta ya aporta calcio.
+- **Agua.** Comprueba cada bebedero. Puede haber una salida bloqueada aunque el depósito esté lleno.
+- **Pasto.** Anota cuándo salen las aves. El pesaje del comedero solo mide el alimento que pasa por él.
+- **Precio.** Divide el importe del saco entre los kilos netos para comparar presentaciones.
 
-L01 cita a la FAO: el alimento suele ser el 60–80 % del coste de insumos. El resto (aves, cama, luz, tu tiempo) no está dentro de ese porcentaje. Por eso el coste del pienso por docena no es el beneficio.
+Evita las sobras de cocina. En la Unión Europea, el [artículo 11.1.b del Reglamento 1069/2009](https://www.boe.es/buscar/doc.php?id=DOUE-L-2009-82155) prohíbe usarlas para alimentar a las gallinas de granja. La [definición de residuos de cocina del anexo I, punto 22](https://boe.es/doue/2011/054/L00001-00254.pdf#page=19) incluye los de cocinas domésticas.
 
-## La cuenta, con letras
+## Cuánto cuesta el pienso por docena
 
-Anota en un periodo los kilos que echaste (K), el precio por kilo de ese saco (P) y los huevos enteros que sí puedes vender o comer (H). Los rotos no entran en H.
+Para un mismo periodo y un solo tipo de pienso, calcula los kilos utilizados (K) sumando el saldo inicial del comedero y las recargas, y restando el sobrante útil al cierre. El desperdicio también te costó dinero y se incluye en K. Anota el precio por kilo (P) y los huevos enteros aprovechables (H). Excluye los rotos.
 
-- Coste del pienso = P × K
+- Costo del pienso = P × K
 - Docenas = H / 12
-- Coste de pienso por docena = (P × K) / (H / 12)
+- Costo de pienso por docena = (P × K) / (H / 12)
 
-Es solo el pienso. Si H es cero, no dividas: ese periodo no tiene docenas vendibles. La misma cuenta está hecha en la [calculadora de coste por docena](../calculadoras.html#coste-docena). Para ver qué saco sale más barato por kilo, sin suponer un precio, usa [la comparación de sacos](../calculadoras.html#sacos).
+Si H es cero, registra el gasto sin dividir. La misma cuenta está hecha en la [calculadora de coste por docena](../calculadoras.html#coste-docena). Para ver qué saco sale más barato por kilo, sin suponer un precio, usa [la comparación de sacos](../calculadoras.html#sacos).
 
-## Un ejemplo de prueba, no un consumo
+## Ejemplo simulado de la calculadora
 
-La calculadora puede cargar 1 de precio, 12 kg y 24 huevos. Salen 12 de pienso y 6 por docena, porque 24 huevos son 2 docenas y 12 / 2 = 6. Esos tres números solo enseñan la división. Bórralos y pon el precio de tu ticket y los huevos de tu [hoja de registro](../hoja-registro-puesta.html).
+Imagina que quedan 2 kg al inicio, agregas 11 kg y al final queda 1 kg útil. En total utilizaste 2 + 11 − 1 = **12 kg**. Si pagaste 1 unidad monetaria por kilo, gastaste 12 unidades en alimento. Con 24 huevos aprovechables, el costo por docena es 12 ÷ 2 = **6 unidades**. Repite el cálculo con tu comprobante y tu [hoja de registro](../hoja-registro-puesta.html).
 
 ## Dónde se pierde el saco
 
-Antes de cambiar de marca, mira si parte del pienso acaba en la cama. El registro de siete días está en [cómo reducir el desperdicio](reducir-desperdicio-pienso.html). Guardar el saco seco es otra página: [almacenar el pienso](almacenar-pienso-gallinas.html).
+Si en el ejemplo pesaste 1 kg de descarte, el consumo estimado es de 12 − 1 = **11 kg**. El gasto sigue siendo el de los 12 kg. Si hay pérdidas que no recuperaste, la estimación puede quedar alta. La [calculadora de desperdicio de pienso](../medir/desperdicio-pienso.html) separa la pérdida económica del consumo estimado por ave y día.
+
+Si el pienso termina en el suelo, consulta [cómo reducir el desperdicio](reducir-desperdicio-pienso.html). Si la pérdida ocurre antes de servirlo, revisa [cómo almacenar el pienso](almacenar-pienso-gallinas.html).
 
 ## Agua y salud
 
-Sin agua la puesta se resiente, pero esta guía no fija mililitros. Revisa el bebedero cada día y sigue en [agua para las ponedoras](agua-gallinas-ponedoras-bebederos.html). Si la cáscara falla o el lote enferma, no añadas un producto por tu cuenta: anota lo que ves y llama al veterinario. El orden para una puesta que cae está en [por qué no ponen](por-que-mis-gallinas-no-ponen-huevos.html).
+Revisa el bebedero cada día. En [agua para las ponedoras](agua-gallinas-ponedoras-bebederos.html) encontrarás cómo registrar el consumo. Si observas defectos de cáscara o signos de enfermedad, anota lo que ves y consulta a un veterinario. También puedes revisar [por qué cae la puesta](por-que-mis-gallinas-no-ponen-huevos.html).
 
 ## Guías escritas
 
 «Cómo elegir el pienso» y «Alimenta bien a tus ponedoras» están en [Ebooks](../ebooks/). El precio de esa página no se convierte aquí ni entra en la calculadora.
 
 Si el vídeo del que vienes hablaba de pienso o de ahorrar saco, el destino es [desde YouTube: alimentación](../youtube/alimentacion.html).
+
+## Preguntas frecuentes
+
+### ¿Qué pienso deben comer las gallinas ponedoras?
+
+Elige un pienso completo formulado para su etapa de puesta. Revisa las indicaciones del fabricante y mantén agua limpia disponible.
+
+### ¿Cuánto come al día una gallina ponedora?
+
+Para estimarlo, divide los gramos de pienso utilizado, una vez descontado el descarte pesado, entre la suma de las gallinas presentes cada día. El resultado representa un promedio del lote.
+
+### ¿Hace falta añadir conchilla?
+
+Revisa el calcio que ya aporta el alimento completo. Antes de añadir otra fuente de calcio, consulta al fabricante o a un especialista en nutrición avícola.
+
+### ¿Cómo se calcula el coste de pienso por docena?
+
+Multiplica los kilos utilizados, incluidas las pérdidas, por el precio por kilo. Divide el resultado entre las docenas aprovechables del mismo periodo. Si no hubo huevos aprovechables, registra el gasto sin calcular un costo por docena.
 
 ## Material que te hace falta para organizar la alimentación y el agua de las ponedoras
 

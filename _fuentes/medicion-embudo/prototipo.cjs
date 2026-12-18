@@ -5,14 +5,11 @@ const EVENTOS = Object.freeze([
   "ebook_ficha_vista",
   "ebook_muestra_abierta",
   "ebook_pago_iniciado",
-  "tienda_clic_saliente",
 ]);
 const EBOOKS = new Set([
   "pienso-hacer", "pienso-elegir", "guia-empezar", "alimenta-ponedoras",
   "gallinaza-compostaje", "libro-seguimiento-granja", "enfermedades-gallinas",
-  "grillos", "mosca-soldado", "gusanos", "plantas-proteicas",
 ]);
-const ACTIVOS = new Set([...EBOOKS].slice(0, 7));
 
 function crearContador() {
   const conteos = Object.fromEntries(EVENTOS.map(evento => [evento, 0]));
@@ -30,7 +27,6 @@ function crearMedidor(sumar) {
   const vistas = new Set();
   const muestras = new Set();
   const intentos = new WeakSet();
-  const salidas = new WeakSet();
 
   function contarUnaVez(vistos, marca, evento) {
     if (vistos.has(marca)) return;
@@ -56,13 +52,8 @@ function crearMedidor(sumar) {
     },
     inicioPago(clave, intentoAceptado) {
       // Solo al pasar consentimiento/bloqueo de concurrencia y crear un intento.
-      if (ACTIVOS.has(clave) && intentoAceptado && typeof intentoAceptado === "object") {
+      if (EBOOKS.has(clave) && intentoAceptado && typeof intentoAceptado === "object") {
         contarUnaVez(intentos, intentoAceptado, "ebook_pago_iniciado");
-      }
-    },
-    salirATienda(activacion, esCompraExternaDelCatalogo) {
-      if (activacion && typeof activacion === "object" && esCompraExternaDelCatalogo === true) {
-        contarUnaVez(salidas, activacion, "tienda_clic_saliente");
       }
     },
   };

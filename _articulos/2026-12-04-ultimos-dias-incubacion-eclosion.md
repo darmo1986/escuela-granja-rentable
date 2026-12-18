@@ -20,11 +20,11 @@ Los últimos tres días de incubación se juegan la eclosión: el pollito se col
 
 En gallina, en torno al día 18 se detiene el volteo y empieza el periodo de nacimiento. Aprovecha ese momento para una última ovoscopia rápida: retira los huevos claros o con muerte temprana evidente para que no ocupen sitio ni contaminen, y deja quietos los que están oscuros por dentro con cámara de aire marcada. Hazlo con las manos limpias, huevo por huevo y devolviendo cada uno rápido a la máquina para no perder temperatura.
 
-Coloca los huevos que siguen en posición de eclosión: tumbados de lado sobre la bandeja o la rejilla de nacimiento, con espacio entre ellos, nunca apretados. A partir de aquí no se voltea más: el embrión ya está colocado y moverlo puede desorientarlo. Si tu incubadora tiene rejilla o compartimento de nacimiento, es el momento de usarlo, como se explica en la [guía de volteo de huevos](blog/volteo-huevos-incubadora.html).
+Coloca los huevos que siguen en posición de eclosión: tumbados de lado sobre la bandeja o la rejilla de nacimiento, con espacio entre ellos, nunca apretados. A partir de aquí no se voltea más: el embrión ya está colocado y moverlo puede desorientarlo. Si tu incubadora tiene rejilla o compartimento de nacimiento, es el momento de usarlo, como se explica en la [guía de volteo de huevos](volteo-huevos-incubadora.html).
 
 ## Subir la humedad y estabilizar
 
-Con el volteo detenido, sube la humedad al rango de eclosión que indique tu incubadora (normalmente claramente por encima del de los primeros 18 días) llenando los canales de agua o ajustando el sistema que uses. La temperatura se mantiene igual de estable que siempre: ni la subas "para ayudar" ni la bajes. Repasa los valores en la [guía de temperatura y humedad](blog/temperatura-humedad-incubar.html) antes de tocar nada.
+Con el volteo detenido, sube la humedad al rango de eclosión que indique tu incubadora (normalmente claramente por encima del de los primeros 18 días) llenando los canales de agua o ajustando el sistema que uses. La temperatura se mantiene igual de estable que siempre: ni la subas "para ayudar" ni la bajes. Repasa los valores en la [guía de temperatura y humedad](temperatura-humedad-incubar.html) antes de tocar nada.
 
 A partir de este punto, la regla de oro es no abrir la incubadora salvo que sea imprescindible. Cada apertura desploma la humedad justo cuando el pollito la necesita para girar y romper la membrana sin pegarse. Si tienes que añadir agua, hazlo rápido por el conducto externo o con un gesto mínimo, y vuelve a cerrar. Programa estos tres días para molestar lo menos posible.
 
@@ -32,7 +32,7 @@ A partir de este punto, la regla de oro es no abrir la incubadora salvo que sea 
 
 El primer signo es el picado: un pequeño agujero estrellado en la cáscara, a veces solo un sonido de piar desde dentro. Después puede pasar mucho tiempo sin cambios visibles: el pollito descansa entre esfuerzos y eso es normal. Un nacimiento puede tardar de 12 a 24 horas desde el primer picado hasta salir del todo. No lo cronometres con impaciencia: abrir para "echar un vistazo" retrasa a todos los demás.
 
-Verás cáscaras a medio romper, pausas largas y pollitos mojados y agotados al salir. Todo eso entra dentro de lo esperado. Lo que no debes hacer es ayudar a pelar la cáscara por sistema: un pollito que no logra salir solo suele tener un problema de fondo, y pelarlo a mano con frecuencia provoca sangrados porque los vasos de la membrana aún están activos. Los errores más caros de esta fase están recogidos en la [guía de por qué no nacen](blog/por-que-no-nacen-errores-incubacion.html).
+Verás cáscaras a medio romper, pausas largas y pollitos mojados y agotados al salir. Todo eso entra dentro de lo esperado. Lo que no debes hacer es ayudar a pelar la cáscara por sistema: un pollito que no logra salir solo suele tener un problema de fondo, y pelarlo a mano con frecuencia provoca sangrados porque los vasos de la membrana aún están activos. Los errores más caros de esta fase están recogidos en la [guía de por qué no nacen](por-que-no-nacen-errores-incubacion.html).
 
 ## Cuándo sacarlos y qué sigue
 
