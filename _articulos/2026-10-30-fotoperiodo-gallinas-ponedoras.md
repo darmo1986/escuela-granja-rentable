@@ -1,10 +1,10 @@
 ---
 titulo: "Fotoperiodo en ponedoras: luz y puesta"
 titulo_seo: "Fotoperiodo en ponedoras: luz y puesta"
-descripcion: "Revisa las horas de luz de tus ponedoras, registra los cambios de puesta y planifica la iluminación según la edad y el manejo del lote."
+descripcion: "Calcula las horas de luz natural y artificial sin duplicarlas, comprueba el temporizador y distingue las necesidades de pollitas y ponedoras."
 categoria: ponedoras
 fecha: 2026-10-30
-actualizado: 2026-11-13
+actualizado: 2026-12-18
 borrador: false
 imagen: "img/blog/fotoperiodo-gallinas-ponedoras.webp"
 imagen_og: "img/blog/fotoperiodo-gallinas-ponedoras-og.webp"
@@ -21,51 +21,51 @@ relacionados:
   - por-que-mis-gallinas-no-ponen-huevos
 ---
 
-Cuando se acortan los días, las horas de luz pueden influir en la puesta. Para interpretar una bajada, revisa también la edad, la muda, el acceso al agua, el alimento y los cambios de manejo. Anotar lo que ocurre en tu lote ayuda a decidir qué comprobar primero.
+Una lámpara encendida tres horas puede alargar el día de tus gallinas solo dos. Todo depende de cuánto coincida con la luz natural. Antes de cambiar el temporizador, dibuja el horario que realmente hay en el gallinero y comprueba si corresponde a la etapa de tu lote.
 
-## Cuántas horas de luz reciben realmente
+El **fotoperiodo** es la duración del período de luz dentro del día. Al acortarse los días puede bajar la puesta, como explica la [Universidad Estatal de Oklahoma en su apartado de iluminación](https://extension.okstate.edu/fact-sheets/backyard-flock-production). Para saber si cambió el fotoperiodo, averigua a qué hora entra luz en el alojamiento, a qué hora deja de entrar y cuándo se encienden y apagan las lámparas.
 
-Cuenta la luz natural y la artificial sin sumar dos veces los periodos que coinciden. Oklahoma State University sitúa alrededor de **16 horas diarias** la máxima eficiencia de puesta y señala que 12 a 14 pueden ser suficientes para un lote de traspatio, con menor eficiencia. Son referencias de manejo que debes adaptar al lote y a su programa de recría. Consulta la guía técnica de la estirpe y los datos del proveedor antes de modificar el horario.
+## Cómo contar las horas sin sumar dos veces el amanecer
 
-**Ejemplo ficticio de cálculo**. El gallinero tiene luz natural de 07:00 a 18:00, once horas. Una lámpara encendida de 05:00 a 08:00 añade dos horas antes del amanecer. El total es trece horas, porque el tramo de 07:00 a 08:00 coincide con la luz natural. Este ejemplo explica la cuenta y no prescribe un horario para tus aves.
+Imagina un gallinero con ventanas y una lámpara programada para la madrugada. Este ejemplo ficticio sirve para aprender la cuenta. Las horas elegidas no son una propuesta de manejo.
 
-## Recría y puesta necesitan programas coordinados
+| Horario del ejemplo | Qué ilumina el gallinero | Tiempo que cuenta |
+| --- | --- | --- |
+| 05:00 a 07:00 | Solo la lámpara | 2 horas |
+| 07:00 a 08:00 | Luz natural y lámpara a la vez | 1 hora |
+| 08:00 a 18:00 | Solo luz natural | 10 horas |
 
-Hendrix Genetics explica que el momento de estimular con luz influye en la madurez sexual y en el tamaño del huevo. Durante la recría, el aumento de la duración del día debe corresponder al momento previsto para la estimulación. Durante la puesta, su pauta general es evitar disminuciones de esa duración.
+El día iluminado va de las 05:00 a las 18:00 y suma **13 horas**. Si sumaras las 11 horas de luz natural y las 3 horas de lámpara, contarías dos veces la que va de las 07:00 a las 08:00.
 
-Si compras pollitas recriadas, pide la edad, el programa de luz recibido y las indicaciones para el traslado. Coordina el horario del nuevo gallinero con el proveedor. La fecha del calendario por sí sola no permite elegir cuándo estimular un lote.
+Ahora imagina que el temporizador quedó atrasado y la lámpara funciona de 06:00 a 09:00. Sigue encendida el mismo tiempo, pero ese día la luz comienza una hora después. Con el mismo anochecer, el total baja a 12 horas. Por eso conviene comprobar el encendido real después de un corte de electricidad.
 
-## Instalación y rutina en el gallinero
+Si entre el apagado de la lámpara y la entrada del sol queda un rato a oscuras, anótalo por separado. La resta entre la última y la primera hora del día solo funciona cuando todo el tramo está iluminado.
 
-La extensión de la Universidad de Minnesota propone aproximadamente 14 horas diarias para favorecer la producción en invierno. Recomienda añadir iluminación por la mañana para que las aves conserven el anochecer natural y puedan acomodarse en las perchas. Un temporizador facilita mantener el horario previsto.
+## Por qué las guías dan cifras diferentes
 
-Comprueba la iluminación en los lugares donde están las aves. La potencia en vatios de una bombilla no describe por sí sola la luz que llega al suelo, los comederos o las perchas. Influyen la distribución, la altura y las sombras. Utiliza equipos adecuados para el ambiente del gallinero y revisa su seguridad eléctrica con un profesional cuando sea necesario.
+La [Universidad de Minnesota, en su guía para el invierno](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/caring-for-chickens-in-cold-weather), propone unas **14 horas de luz total al día** para favorecer la puesta. Sugiere añadir la luz por la mañana, antes de amanecer, para que las gallinas puedan subir a sus perchas con el anochecer natural.
 
-## Qué registrar antes de cambiar el horario
+La [Universidad Estatal de Oklahoma, en la sección sobre producción de huevos](https://extension.okstate.edu/fact-sheets/backyard-flock-production), sitúa la máxima eficiencia de puesta alrededor de **16 horas de luz diaria**. Ambas referencias incluyen la luz natural. Ninguna permite calcular cuántos huevos más recogerás al prolongar el día en tu gallinero.
 
-| Dato | Cómo anotarlo |
-|---|---|
-| Lote | Edad aproximada, procedencia y número de hembras |
-| Luz | Amanecer, anochecer y horario real del temporizador |
-| Puesta | Huevos recogidos cada día y aves presentes |
-| Cambios | Traslado, muda, alimento o incidencias de agua |
-| Observaciones | Actividad, consumo y signos que requieran atención |
+Si tu lote ya sigue un programa, compara el horario observado con ese programa antes de adoptar la cifra de otra guía. En un gallinero abierto importan la estación y la latitud. Un calendario hecho para el invierno de Minnesota no indica en qué mes ajustar el temporizador en tu localidad.
 
-Mantén el registro después de cualquier ajuste acordado. Una variación de huevos tras cambiar la luz puede coincidir con otros cambios del lote. Evita atribuir el resultado a una sola causa sin revisarlos.
+## Si recibes pollitas que todavía no ponen
 
-Si la bajada es brusca, aparecen bajas o las aves muestran signos de enfermedad, solicita valoración veterinaria. Puedes ampliar el registro de manejo con la [guía de agua y bebederos](agua-gallinas-ponedoras-bebederos.html) y revisar la [muda de las gallinas](muda-gallinas-otono.html).
+Pide al criador el horario que traen, el peso medio, cuánto varían los pesos entre aves y el tipo de alojamiento de origen. Pregunta también cuándo está previsto alargar el día para estimular el inicio de la puesta.
 
-## Material que te hace falta para el fotoperiodo y la puesta
+[Hendrix Genetics explica cómo influyen el peso y la uniformidad del lote en esa decisión](https://layinghens.hendrix-genetics.com/en/articles/lighting-program-tool-manage-sexual-maturity-and-adjust-egg-size-market-requirements/). Para sus ponedoras recomienda evitar que el día se alargue antes del momento previsto para la estimulación y que se acorte una vez iniciada la puesta. Destaca el traslado desde un galpón con luz controlada a otro abierto, donde la duración del día puede cambiar de golpe. Compara los horarios de ambos lugares con el proveedor antes del traslado.
 
-*En la tienda no hay lámpara de fotoperiodo para interior, ni temporizador de enchufe, ni medidor de luz. El abridor FarmLite no da luz: solo automatiza el horario de acceso.*
+## Qué revisar cuando el reloj marca lo correcto
 
-- [Abridor de puerta FarmLite, con temporizador y sensor de luz](../tienda/p/abridor-de-puerta-farmlite-con-temporizador-y-sensor-de-luz/) — mantiene el horario de acceso por la mañana, como recomienda la guía, sin depender de que alguien abra a diario.
-- [Nidal reversible de rodillo Hen's Choice, 2 huecos, 21"](../tienda/p/nidal-reversible-de-rodillo-hen-s-choice-2-huecos-21/) — huevos limpios y sin picotear, para contar cada día la puesta que pide el registro de la guía.
+**Duración e intensidad son datos distintos.** Si tienes un medidor de luz, registra los valores en lux en varios puntos. Para galpones con aves en piso, el [boletín técnico de Hy-Line, página 3](https://www.hyline.com/Upload/Resources/TU%20LIGHT%20SPN.pdf#page=3), propone revisar junto a la pared, debajo de las líneas de comederos y bebederos y entre lámparas. Una sola lectura debajo del foco no describe el resto del espacio.
 
-[Ver todo el material para el gallinero →](../tienda/)
+En tu [registro de la granja](registros-granja-avicola.html) deja juntos estos datos de cada jornada.
 
-## Fuentes
+- Identificación del lote, edad y gallinas presentes.
+- Horas de luz natural dentro del galpón, encendido y apagado reales, y cualquier interrupción.
+- Huevos recogidos en los nidos y fuera de ellos.
+- Cambios de alimento, fallas en el suministro de agua, traslados y señales de muda.
 
-- [University of Minnesota Extension — Caring for chickens in cold weather](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/caring-for-chickens-in-cold-weather).
-- [Oklahoma State University Extension — Backyard Flock Production](https://extension.okstate.edu/fact-sheets/backyard-flock-production).
-- [Hendrix Genetics — Lighting program as a tool to manage sexual maturity and adjust egg size to market requirements](https://layinghens.hendrix-genetics.com/en/articles/lighting-program-tool-manage-sexual-maturity-and-adjust-egg-size-market-requirements/).
+Si recoges menos huevos, comprueba también si aparecen en un rincón distinto. La [Universidad de Arizona distingue la puesta en lugares ocultos de la reducción durante la muda](https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying). Puedes revisar la [guía de agua y bebederos](agua-gallinas-ponedoras-bebederos.html) y la de [muda de las gallinas](muda-gallinas-otono.html) para completar tus anotaciones.
+
+Ante una caída brusca de la puesta, sobre todo si notas decaimiento, tos o muertes, **consulta al veterinario sin esperar a probar otro horario**. La [guía de Virginia Tech sobre descensos de producción](https://ext.vt.edu/content/pubs_ext_vt_edu/en/2902/2902-1097/2902-1097.html) explica que una enfermedad puede manifestarse primero con una bajada de la puesta.
