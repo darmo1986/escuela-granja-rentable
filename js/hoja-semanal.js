@@ -73,5 +73,51 @@
     const url=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
     const a=document.createElement('a');a.href=url;a.download='registro-puesta-'+monday+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),10000);
   };
+  function parseCSV(text){
+    const rows=[];let row=[],cell='',quoted=false;
+    const s=String(text).replace(/^\uFEFF/,'');
+    for(let i=0;i<s.length;i++){
+      const c=s[i];
+      if(quoted){
+        if(c==='"'){ if(s[i+1]==='"'){cell+='"';i++;} else quoted=false; }
+        else cell+=c;
+      } else if(c==='"') quoted=true;
+      else if(c===','){row.push(cell);cell='';}
+      else if(c==='\n'){row.push(cell);rows.push(row);row=[];cell='';}
+      else if(c!=='\r') cell+=c;
+    }
+    if(cell!==''||row.length){row.push(cell);rows.push(row);}
+    return rows.filter(r=>r.some(v=>v!==''));
+  }
+  get('importar-semana').addEventListener('change',()=>{
+    const file=get('importar-semana').files[0];
+    get('importar-semana').value='';
+    if(!file)return;
+    file.text().then(text=>{
+      try{
+        const rows=parseCSV(text);
+        if(rows.length!==8)throw new Error('filas');
+        if(rows[0][0]!=='Inicio de semana'||rows[0][1]!=='Lote')throw new Error('cabecera');
+        const inicio=rows[1][0];
+        if(!/^\d{4}-\d{2}-\d{2}$/.test(inicio))throw new Error('fecha');
+        const datos=rows.slice(1);
+        if(datos.some(r=>r.length!==10||r[0]!==inicio))throw new Error('columnas');
+        const limpia=v=>{
+          let x=String(v);
+          if(/^'[=+@\-]/.test(x))x=x.slice(1);
+          return x.slice(0,300);
+        };
+        const nuevo={lot:String(datos[0][1]||'').slice(0,100),days:datos.map(r=>r.slice(3).map(limpia))};
+        if(nuevo.days.some(r=>r.length!==7))throw new Error('dias');
+        dateField.value=inicio;load();
+        const hayDatos=record.lot!==''||record.days.some(r=>r.some(v=>v!==''));
+        if(hayDatos&&!confirm('La semana del '+inicio+' ya tiene datos en este navegador y se reemplazarán con los del archivo. Si quieres conservarlos, cancela y descarga primero su copia CSV. ¿Continuar?'))return;
+        record=nuevo;lot.value=record.lot;persist();showDay();
+        get('estado-registro').textContent='Semana recuperada desde la copia CSV y guardada en este navegador.';
+      }catch(_){
+        get('estado-registro').textContent='El archivo no es una copia CSV válida de esta hoja. No se ha cambiado nada.';
+      }
+    }).catch(()=>{get('estado-registro').textContent='No se ha podido leer el archivo. No se ha cambiado nada.';});
+  });
   dateField.value=localISO(today);load();get('editor-semana').hidden=false;get('lote-blanco').hidden=true;
 })();
