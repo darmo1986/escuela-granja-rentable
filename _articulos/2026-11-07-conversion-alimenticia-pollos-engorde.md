@@ -57,6 +57,8 @@ Si hay mortalidad, registra fecha y peso disponible y declara cómo la tratas en
 
 Puedes describir sus resultados, pero no atribuir la diferencia solo al pienso. Necesitas considerar genética, edad, ambiente y sistema de manejo.
 
+Por ejemplo, antes de comparar un lote identificado como [Hubbard Efficiency Plus](/pollos/hubbard-efficiency-plus.html) con uno [Kuroiler](/pollos/kuroiler.html), revisa las fichas para entender qué tipo de ave estás midiendo y usa el mismo periodo y método de cálculo.
+
 ### ¿Una conversión mejor garantiza más ganancias?
 
 No. También cuentan el precio del alimento, otros costes, la mortalidad y el valor de venta. Usa el indicador junto con el registro económico.

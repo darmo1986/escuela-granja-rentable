@@ -86,6 +86,8 @@ Mezclar dos razas en el mismo gallinero también funciona: diversificas la puest
 
 Si aún dudas, haz el [test de 1 minuto para saber tu raza ideal](../test-razas.html): te pregunta clima, espacio y objetivo y te recomienda la ficha.
 
+Si también quieres comparar razas españolas, las fichas de la [Española cara blanca](/razas/espanola-cara-blanca.html) y de la [Sureña](/razas/gallina-surena.html) describen su aptitud y sus rasgos. Usa esa información para comparar opciones, sin extrapolarles las cifras de esta tabla.
+
 ### Consejos para comprar tus primeras gallinas
 
 Compra pollitas de 16-18 semanas en criaderos de confianza: empiezan a poner en 2-4 semanas y te saltas la fase delicada de cría. Pide siempre el registro de vacunación (Marek al menos) y observa a las aves antes de comprar: ojos vivos, plumaje completo y activas. Evita aves con estornudos, ojos llorosos o plumas erizadas. Y recuerda la cuarentena: 2-3 semanas separadas antes de juntarlas con tus otras gallinas.
