@@ -84,7 +84,21 @@ def verificar_salida(destino, version, posts, categorias):
         errores.extend('Destino retirado en sitemap: ' + u for u in urls if retirada(urlsplit(u).path))
     else:
         errores.append('Falta el sitemap en el sitio construido.')
-    for privado in ['_articulos', '_fuentes', 'blog/plantillas', 'blog/pruebas', 'blog/generar.py', 'blog/sin_tienda.py', 'blog/verificar_publicacion.py']:
+    for ruta in ('manifest.webmanifest', 'sw.js', 'js/pwa.js',
+                 'img/icon-192.png', 'img/icon-512.png',
+                 'img/icon-maskable-512.png', 'img/apple-touch-icon.png',
+                 'app-gallinas/manifest.webmanifest',
+                 'app-codornices/huevos/manifest.webmanifest',
+                 'app-codornices/carne/manifest.webmanifest'):
+        if not (destino / ruta).is_file():
+            errores.append('Falta un archivo de la app instalable: ' + ruta)
+    for ruta in ('index.html', 'app.html', 'app-gallinas/index.html',
+                 'app-codornices/huevos/index.html', 'app-codornices/carne/index.html',
+                 'calculadora.html', 'hoja-registro-puesta.html'):
+        pagina = destino / ruta
+        if pagina.is_file() and 'rel="manifest"' not in pagina.read_text(encoding='utf-8'):
+            errores.append('Página sin enlace al manifiesto de instalación: ' + ruta)
+    for privado in ['_articulos', '_fuentes', 'blog/plantillas', 'blog/pruebas', 'blog/generar.py', 'blog/sin_tienda.py', 'blog/verificar_publicacion.py', 'blog/iconos_pwa.py', 'blog/aplicar_pwa.py']:
         if (destino / privado).exists():
             errores.append('El sitio construido contiene una fuente interna: ' + privado)
     return errores
