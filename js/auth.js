@@ -34,7 +34,7 @@
   }
 
   function mensajeGoogle() {
-    mensaje("Google todavía no está activado. Entra con correo y contraseña.", true);
+    mensaje("No se pudo acceder con Google. Puedes usar tu correo y contraseña.", true);
   }
 
   /* Misma regla que debe usar el concurso: NFKC, lista blanca, sin invisibles
@@ -269,7 +269,7 @@
         headers: { apikey: cfg.key, Authorization: "Bearer " + cfg.key }
       }).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (ajustes) {
         var ext = ajustes && ajustes.external;
-        googleApagado = !(ext && ext.google);
+        googleApagado = !(ext && ext.google === true);
         notaDemo();
         return cliente.auth.getSession();
       }).then(function (res) {
@@ -366,6 +366,7 @@
     var submit = document.getElementById("auth-submit");
     var etiquetas = { entrar: "Entrar", registro: "Crear cuenta", reset: "Enviar enlace", magico: "Enviar enlace", apodo: "Guardar apodo" };
     if (submit) submit.textContent = etiquetas[modo] || "Entrar";
+    notaDemo();
     mensaje("");
   }
 
@@ -425,7 +426,7 @@
     if (!usuarioActual || !usuarioActual.pideApodo || apodoOfrecido) return;
     apodoOfrecido = true;
     abrir("apodo");
-    mensaje("Elige un apodo para el ranking. No uses el nombre de Google, un correo ni un insulto.", false);
+    mensaje("Elige un apodo para tu cuenta. Evita usar tu nombre real o tu correo.", false);
   }
 
   function enviar(ev) {
@@ -518,7 +519,7 @@
     if (/invalid login credentials/i.test(m)) return "Ese correo o esa contraseña no coinciden.";
     if (/email not confirmed/i.test(m)) return "Revisa el correo: falta confirmar la cuenta.";
     if (/already registered|already been registered/i.test(m)) return "Ese correo ya tiene cuenta. Entra o pide otra contraseña.";
-    if (/provider.*not enabled|unsupported provider|validation_failed/i.test(m)) return "Google todavía no está activado. Entra con correo y contraseña.";
+    if (/provider.*not enabled|unsupported provider/i.test(m)) return "No se pudo acceder con Google. Puedes usar tu correo y contraseña.";
     if (/perfiles_nombre|apodo_ok/i.test(m)) return textoApodo();
     return m || "No se pudo entrar.";
   }
@@ -539,11 +540,15 @@
       });
     }).then(function (res) {
       if (res && res.error) {
-        if (/provider|not enabled|unsupported/i.test(res.error.message || "")) googleApagado = true;
-        mensaje(textoError(res.error), true);
+        if (/provider|not enabled|unsupported|validation_failed/i.test(res.error.message || "")) {
+          googleApagado = true;
+          notaDemo();
+        }
+        mensajeGoogle();
       }
     }).catch(function (e) {
-      mensaje(falloDeRed(e) ? "No se pudo conectar. Inténtalo más tarde." : textoError(e), true);
+      if (falloDeRed(e)) mensaje("No se pudo conectar. Inténtalo más tarde.", true);
+      else mensajeGoogle();
     });
   }
 
@@ -770,7 +775,7 @@
       (usuarioActual.avatar ? '<img class="auth-avatar" src="' + esc(usuarioActual.avatar) + '" alt="">' : '<span class="auth-avatar">' + esc(iniciales(usuarioActual.nombre)) + "</span>") +
       "<span><strong>" + esc(usuarioActual.nombre) + "</strong><br><span class=\"fine\">" + esc(usuarioActual.correo) + "</span></span></p>" +
       (ultimoError ? '<p class="auth-error">' + esc(ultimoError) + "</p>" : "") +
-      '<form id="cuenta-apodo"><label>Apodo del ranking<input name="apodo" maxlength="40" value="' + esc(usuarioActual.nombre) + '" autocomplete="nickname"></label><button class="btn sec" type="submit">Guardar apodo</button></form>' +
+      '<form id="cuenta-apodo"><label>Apodo de la cuenta<input name="apodo" maxlength="40" value="' + esc(usuarioActual.nombre) + '" autocomplete="nickname"></label><button class="btn sec" type="submit">Guardar apodo</button></form>' +
       '<p><button type="button" class="btn sec" id="cuenta-salir">Salir</button></p>' +
       "<h2>Curso</h2><p>El curso es gratis. Si entras, tu avance se guarda en tu cuenta. Llevas " + leccionesAprobadas(bloque.curso) + " lecciones aprobadas.</p>" +
       "<h2>Cálculos</h2>" + (calcs ? "<ul>" + calcs + "</ul>" : "<p>Todavía no guardaste ninguno. En la calculadora, el botón «Guardar en mi cuenta».</p>") +
@@ -812,9 +817,9 @@
       '<h2 id="auth-titulo">Entrar</h2>' +
       '<p id="auth-msg" class="auth-msg" role="status"></p>' +
       '<p class="fine" id="auth-demo-nota"></p>' +
-      '<button type="button" class="btn sec auth-google" id="auth-google">Continuar con Google</button>' +
+      '<button type="button" class="btn sec auth-google" id="auth-google" hidden>Continuar con Google</button>' +
       '<form id="auth-form">' +
-      '<label class="auth-campo auth-solo-registro">Apodo del ranking<input name="nombre" maxlength="40" autocomplete="nickname"></label>' +
+      '<label class="auth-campo auth-solo-registro">Apodo de la cuenta<input name="nombre" maxlength="40" autocomplete="nickname"></label>' +
       '<label class="auth-campo">Correo<input name="correo" type="email" maxlength="80" autocomplete="email" required></label>' +
       '<label class="auth-campo auth-con-clave">Contraseña<input name="clave" type="password" minlength="8" autocomplete="current-password"></label>' +
       '<button class="btn gold" type="submit" id="auth-submit">Entrar</button>' +
@@ -841,10 +846,13 @@
 
   function notaDemo() {
     var n = document.getElementById("auth-demo-nota");
+    var boton = document.getElementById("auth-google");
+    var disponible = !!nube();
+    if (boton) boton.hidden = !disponible || googleApagado;
     if (!n) return;
-    if (!nube()) n.textContent = "El acceso no está disponible. Inténtalo más tarde.";
-    else if (googleApagado) n.textContent = "Entra con correo y contraseña. Google se activará cuando esté configurado. El apodo es el nombre del ranking, nunca el correo.";
-    else n.textContent = "Puedes entrar con Google o con correo. El apodo es el nombre del ranking, nunca el correo.";
+    n.hidden = disponible && document.getElementById("auth-caja").getAttribute("data-modo") !== "registro";
+    if (!disponible) n.textContent = "El acceso no está disponible. Inténtalo más tarde.";
+    else n.textContent = "Usa un apodo distinto de tu correo y de tu nombre real.";
   }
 
   function haceFaltaNube() {
