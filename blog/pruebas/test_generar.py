@@ -89,6 +89,18 @@ def post(tmp, nombre, **cambios):
 
 
 class Generador(unittest.TestCase):
+    def test_firma_en_pies_estaticos(self):
+        cuerpo = "<main><p>Juan Pablo González</p><p>Equipo editorial</p></main>"
+        for detalle in ("", ", creador educativo de avicultura"):
+            with self.subTest(detalle=detalle):
+                pie = '<footer class="foot"><p>Juan Pablo González' + detalle + '</p></footer>'
+                esperado = pie.replace("Juan Pablo González", "Juan Pablo González García")
+                def aplicar(texto):
+                    return generar.aplicar_menu(texto, "descargas/index.html", "", "", True)[0]
+                salida = aplicar(cuerpo + pie)
+                self.assertEqual(salida, cuerpo + esperado)
+                self.assertEqual(aplicar(salida), salida)
+
     def setUp(self):
         self.tmp = Path(tempfile.mkdtemp())
         base(self.tmp)
