@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Regístrate | Granja Rentable</title>
-<meta name="description" content="Déjanos tu nombre y tu correo para novedades del curso, los ebooks y la app Registro de pollos.">
+<meta name="description" content="Crea tu cuenta en Granja Rentable o entra con tu correo y contraseña. Puedes consultar los artículos y las guías sin registrarte.">
 <link rel="canonical" href="https://granjarentable.com/registro.html">
 <meta name="robots" content="noindex,follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Regístrate | Granja Rentable">
-<meta property="og:description" content="Déjanos tu nombre y tu correo para novedades del curso, los ebooks y la app Registro de pollos.">
+<meta property="og:description" content="Crea tu cuenta en Granja Rentable o entra con tu correo y contraseña. Puedes consultar los artículos y las guías sin registrarte.">
 <meta property="og:image" content="https://granjarentable.com/img/og-default.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Gallinas en un gallinero de Granja Rentable">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Regístrate | Granja Rentable">
-<meta name="twitter:description" content="Déjanos tu nombre y tu correo para novedades del curso, los ebooks y la app Registro de pollos.">
+<meta name="twitter:description" content="Crea tu cuenta en Granja Rentable o entra con tu correo y contraseña. Puedes consultar los artículos y las guías sin registrarte.">
 <meta name="twitter:image" content="https://granjarentable.com/img/og-default.jpg">
 <meta name="theme-color" content="#1F5E2E">
 <link rel="icon" href="favicon.ico">
@@ -137,62 +137,84 @@
 <p id="ref-note" class="ref-note" hidden></p>
 <main id="contenido">
 <section class="page-hero">
-<p class="kicker">Regístrate</p>
-<h1>Te avisamos del curso, los ebooks y la app</h1>
-<p id="interes-envio" hidden>Anotamos que quieres novedades. El curso es gratis y los ebooks están en su página.</p>
+<p class="kicker">Mi cuenta</p>
+<h1>Crea tu cuenta o inicia sesión</h1>
+<p>Puedes leer los <a href="blog/">artículos</a> y las <a href="guias.html">guías</a> sin registrarte.</p>
 </section>
 <div class="form-card">
+<div id="registro-google" hidden>
 <button id="btn-google" class="btn gold" type="button" style="width:100%;margin-bottom:1rem">
 <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" style="vertical-align:-3px;margin-right:.5rem"><path fill="#fff" d="M21.35 11.1H12v2.9h5.35c-.5 2.4-2.55 3.6-5.35 3.6a5.9 5.9 0 1 1 0-11.8c1.5 0 2.85.55 3.9 1.45l2.1-2.1A8.9 8.9 0 1 0 12 20.9c4.45 0 8.35-3.05 8.35-8.9 0-.3-.05-.6-.1-.9z"/></svg>
 Entrar con Google</button>
 <p class="fine" style="text-align:center;margin-bottom:1rem">o con tu correo</p>
-<form id="form-auth" data-gr-form="registro" method="post" action="#">
+</div>
+<form id="form-auth" method="post" action="#">
 <label>Nombre<input id="auth-nombre" name="nombre" required autocomplete="name" maxlength="80"></label>
 <label>Correo<input id="auth-email" name="email" type="email" required autocomplete="email" maxlength="120"></label>
-<label>Contraseña<input id="auth-pass" name="password" type="password" required autocomplete="new-password" minlength="6" maxlength="72"></label>
+<label>Contraseña<input id="auth-pass" type="password" required autocomplete="new-password" minlength="6" maxlength="72"></label>
 <label class="check"><input type="checkbox" name="consentimiento" value="si" required><span>Leí la <a href="privacidad.html">política de privacidad</a> y acepto que traten mis datos para gestionar mi cuenta. Puedo pedir que los borren cuando quiera.</span></label>
-<button class="btn gold" type="submit" id="btn-submit">Crear mi cuenta</button>
-<p class="form-msg" role="status" id="auth-msg"></p>
+<button class="btn gold" type="submit" id="btn-submit" disabled>Crear mi cuenta</button>
+<p class="form-msg" role="status" id="registro-msg"></p>
 </form>
-<p class="fine" style="text-align:center;margin-top:.75rem">¿Ya tienes cuenta? <a href="#" id="link-login">Entrar</a></p>
+<p class="fine" style="text-align:center;margin-top:.75rem"><span id="registro-pregunta">¿Ya tienes cuenta?</span> <a href="#" id="link-login">Entrar</a></p>
+<noscript><p>Activa JavaScript para entrar en tu cuenta.</p></noscript>
 <script>
-/* === Supabase Auth — RELLENA TUS DATOS ABAJO === */
+/* Acceso a la cuenta. Este formulario usa exclusivamente el cliente de autenticación. */
 var SUPABASE_URL = "https://apdcgizpgguhmbgzsymx.supabase.co";
 var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFwZGNnaXpwZ2d1aG1iZ3pzeW14Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIzMTUyMDEsImV4cCI6MjEwNzg5MTIwMX0.GGYSN6hlUojhmF4qB59aWH1wdh7lHNezPHlfD1KkQCE";
 (function(){
   var modo = "signup"; /* signup | login */
-  var msg = document.getElementById("auth-msg");
+  var msg = document.getElementById("registro-msg");
   var form = document.getElementById("form-auth");
   var btnSubmit = document.getElementById("btn-submit");
   var linkLogin = document.getElementById("link-login");
   function decir(t){ msg.textContent = t; }
-  if (SUPABASE_URL.indexOf("PEGAR_AQUI") === 0) {
-    decir("Falta configurar Supabase: edita este archivo y pega tu SUPABASE_URL y SUPABASE_ANON_KEY (ver SETUP.md).");
-  }
   var sb = null;
-  try { sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY); } catch(e){}
-  /* Si ya hay sesión, ir a Mi cuenta */
-  if (sb) { sb.auth.getSession().then(function(r){ if (r.data.session) location.href = "cuenta.html"; }); }
-  /* Botón Google */
+  if (SUPABASE_URL.indexOf("PEGAR_AQUI") !== 0) {
+    try { sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY); } catch(e){}
+  }
+  var opcionGoogle = document.getElementById("registro-google");
+  if (sb) {
+    sb.auth.getSession().then(function(r){ if (r.data.session) location.href = "cuenta.html"; });
+    /* El correo funciona independientemente de la consulta del proveedor. */
+    if (window.fetch) {
+      fetch(SUPABASE_URL + "/auth/v1/settings", {
+        headers: { apikey: SUPABASE_ANON_KEY, Authorization: "Bearer " + SUPABASE_ANON_KEY }
+      }).then(function(r){ return r.ok ? r.json() : null; }).then(function(datos){
+        if (datos && datos.external && datos.external.google === true) opcionGoogle.hidden = false;
+      }).catch(function(){ opcionGoogle.hidden = true; });
+    }
+  } else {
+    decir("No se pudo cargar el acceso. Inténtalo más tarde.");
+    linkLogin.closest("p").hidden = true;
+  }
+  function falloGoogle(){
+    opcionGoogle.hidden = true;
+    decir("No se pudo acceder con Google. Puedes usar tu correo y contraseña.");
+  }
   document.getElementById("btn-google").addEventListener("click", function(){
-    if (!sb) { decir("Configura primero Supabase (ver SETUP.md)."); return; }
+    if (!sb || opcionGoogle.hidden) return;
     decir("Abriendo Google…");
     sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + "/cuenta.html" } })
-      .then(function(r){ if (r.error) decir("Error: " + r.error.message); });
+      .then(function(r){ if (r.error) falloGoogle(); }).catch(falloGoogle);
   });
   /* Cambiar entre crear cuenta / entrar */
   linkLogin.addEventListener("click", function(e){
     e.preventDefault();
     modo = (modo === "signup") ? "login" : "signup";
     btnSubmit.textContent = (modo === "signup") ? "Crear mi cuenta" : "Entrar";
-    document.getElementById("auth-nombre").closest("label").style.display = (modo === "signup") ? "" : "none";
+    var nombre = document.getElementById("auth-nombre");
+    nombre.required = modo === "signup";
+    nombre.closest("label").hidden = !nombre.required;
+    document.getElementById("auth-pass").autocomplete = modo === "signup" ? "new-password" : "current-password";
+    document.getElementById("registro-pregunta").textContent = modo === "signup" ? "¿Ya tienes cuenta?" : "¿Necesitas una cuenta?";
     linkLogin.textContent = (modo === "signup") ? "Entrar" : "Crear cuenta";
     decir("");
   });
   /* Envío del formulario */
   form.addEventListener("submit", function(e){
     e.preventDefault();
-    if (!sb) { decir("Configura primero Supabase (ver SETUP.md)."); return; }
+    if (!sb || btnSubmit.disabled || !form.reportValidity()) return;
     var email = document.getElementById("auth-email").value.trim();
     var pass = document.getElementById("auth-pass").value;
     var nombre = document.getElementById("auth-nombre").value.trim();
@@ -206,21 +228,22 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     }
     promesa.then(function(r){
       btnSubmit.disabled = false;
-      if (r.error) { decir("Error: " + r.error.message); return; }
+      if (r.error) { decir("Revisa tus datos e inténtalo de nuevo."); return; }
       if (modo === "signup" && r.data.user && !r.data.session) {
         decir("¡Listo! Revisa tu correo para confirmar la cuenta y luego entra.");
         return;
       }
       location.href = "cuenta.html";
+    }).catch(function(){
+      btnSubmit.disabled = false;
+      decir("No se pudo conectar. Inténtalo más tarde.");
     });
   });
+  btnSubmit.disabled = !sb;
 })();
 </script>
 <p class="fine">Al crear tu cuenta aceptas la <a href="privacidad.html">política de privacidad</a>. Si ya quieres escribirnos, <a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp</a>.</p>
 </div>
-<script>
-(function(){ if (new URLSearchParams(location.search).get("interes")==="envio") { var i=document.querySelector("[name=interes]"); if(i) i.value="envio"; } })();
-</script>
 </main>
 <footer class="foot">
 <div class="wrap foot-grid">
