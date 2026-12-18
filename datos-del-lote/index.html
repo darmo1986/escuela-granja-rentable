@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datos del lote avícola | Granja Rentable</title>
+<meta name="description" content="Estima el aporte diario por ave, interpreta ejemplos de puesta e incubación e imprime una ficha para pollos, gallinas y codornices japonesas.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://granjarentable.com/datos-del-lote/">
+<meta name="theme-color" content="#1F5E2E">
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/estilo.css?v=20261214-menu">
+<script src="../js/boot.js?v=20261214-nav"></script>
+<style>
+@media (max-width:1039px){html:not(.js) .top{position:static}}
+main,.cabecera{overflow-wrap:anywhere}
+.wrap{margin:0 auto}
+a{text-underline-offset:.2em}
+.cabecera{background:linear-gradient(112deg,var(--gd),#103e27 68%,var(--g));color:white;border-bottom:3px solid var(--gold)}
+.cabecera .wrap{padding:1.6rem 0}
+
+.ruta,.acciones{display:flex;flex-wrap:wrap;align-items:center}
+.ruta a,.acciones button{margin:0 .45rem .45rem 0}
+.cabecera p{color:#f4d988;font-size:.83rem;font-weight:750;letter-spacing:.065em;text-transform:uppercase;margin:0 0 .45rem}
+.cabecera h1{color:white;font:700 clamp(1.95rem,3.8vw,3rem)/1.12 var(--font-serif);margin:0;letter-spacing:-.02em}
+.ruta a{background:var(--paper);color:var(--gd);font-weight:650;font-size:.93rem;text-decoration:none;padding:.55rem .8rem;border:1px solid var(--line);border-radius:.7rem}
+.ruta a:hover{background:var(--gl);text-decoration:underline}
+.intro,section>p,section>dl,section>ol{max-width:76ch}
+.intro{margin:1rem 0}.intro p:last-child{color:var(--muted);font-size:.94rem}
+section{margin:2.4rem 0}main [id]{scroll-margin-top:7rem}
+h2{font:700 clamp(1.5rem,3vw,2.1rem)/1.15 var(--font-serif)}
+h3{margin:.25rem 0 .5rem}h3[id]{margin-top:1.8rem}
+.grid{display:grid;gap:1rem;grid-template-columns:minmax(0,1fr)}
+@media(min-width:730px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+article,.note,.sheet,.step,.aportes,details{padding:clamp(1rem,2.5vw,1.4rem);background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm)}
+article h3:not(:first-child){margin-top:1.5rem}
+article p:last-child,.aportes p:last-child,details p:last-child{margin-bottom:0}
+.note{background:#fff5da;border-color:#deb578}.step{margin:.65rem 0}.step dt{font-weight:750;color:var(--gd)}.step dd{margin:.25rem 0 0}
+main li{margin-bottom:.65rem}
+main label{display:block;font-weight:650;font-size:.95rem}
+main select,main input,main textarea{display:block;margin-top:.25rem;max-width:100%;font-size:1rem;font-weight:400;background:#fff;border-color:#628574}
+input:disabled{background:#f2f5ee}
+main small{display:block;margin:.75rem 0}
+main button{background:var(--g);color:white;min-height:44px;cursor:pointer;padding:.55rem .85rem;border:none;border-radius:.65rem;font:inherit;font-weight:700}
+main button:hover{background:var(--gd)}
+caption{text-align:left;font-weight:bold;margin:0 0 .4rem}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums;background:var(--paper)}
+th,td{text-align:left;padding:.65rem;border-bottom:1px solid #c9d6c7;vertical-align:top}th:first-child{width:36%}thead{background:#dcecdc;color:var(--gd)}tbody th{font-weight:650}
+table+p{margin:1rem 0;font-size:.94rem;color:var(--muted)}
+details{margin:.8rem 0;padding:.6rem 1rem}
+summary{cursor:pointer;font-weight:650;padding:.4rem 0;min-height:44px}
+.aportes{background:var(--gl);margin:1.4rem 0}
+.aportes>label{margin-bottom:1rem}
+.aportes input[aria-invalid="true"]{border:2px solid #9d2922;background:#fff2ec}
+.acciones{margin:1rem 0}
+#informe-tanda{white-space:pre-line}
+.aportes [hidden],form.aportes[hidden]{display:none!important}
+.resultado{background:#fff;border-left:.3rem solid var(--g);padding:.85rem;font-variant-numeric:tabular-nums}
+@media(max-width:600px){
+
+.cabecera p{font-size:.72rem}
+th,td{font-size:.875rem;padding:.45rem .25rem}main select{font-size:1rem;padding-left:.35rem;padding-right:.35rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:719px){.top .pais-bar select{padding:6px 2px 6px 6px}}
+#ficha .marca-impresa{display:none}
+@page{size:A4;margin:13mm}
+@media print{
+ #ficha .marca-impresa{display:block;color:#1F5E2E;font:700 9pt/1.35 sans-serif;letter-spacing:.03em;margin:0 0 8pt;border-bottom:1pt solid #1F5E2E;padding:0 0 5pt}
+body{background:white;color:black;font:10pt/1.28 sans-serif}
+body>*:not(main),main>*:not(#ficha),#ficha button,#ficha small{display:none!important}
+main,#ficha,.sheet{margin:0;width:100%;padding:0;border:none;box-shadow:none;background:white}
+.grid{grid-template-columns:1fr 1fr;gap:7pt}
+h2{font-size:17pt}label{font-size:9pt}input,textarea{font:10pt/1.25 monospace;min-height:23pt;padding:3pt;border:1px solid #666}
+textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-height:20pt;line-height:1.2}#ficha p{font-size:9pt}
+}
+</style>
+</head>
+<body data-root="../">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header class="top">
+<div class="bar wrap">
+<a class="brand" href="../index.html"><span class="brand-mark"><img class="logo-for-dark" src="../img/logo-claro.svg" alt="" width="44" height="44"><img class="logo-for-light" src="../img/logo-oscuro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
+<div class="top-actions">
+<a class="btn head-link" href="../afiliados.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 14.2a3.4 3.4 0 1 0 0-6.8 3.4 3.4 0 0 0 0 6.8zm10.2.4a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zM4.8 25.2c.4-3.6 3.2-5.6 6.2-5.6s5.8 2 6.2 5.6H4.8zm10.2-.2c-.2-2.2.4-4.2 1.8-5.4 1.2-.4 2.6-.6 4-.2 2.4.6 3.8 2.4 4.2 5.6h-10z"/></svg></span><span>Afiliados</span></a>
+<a class="btn head-link" href="../registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span>Regístrate</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+</div>
+<label class="pais-bar"><span class="sr">País</span>
+<select class="js-pais" aria-label="Tu país">
+<optgroup label="Donde más nos ven">
+<option value="MX">México</option>
+<option value="US">Estados Unidos</option>
+<option value="CO">Colombia</option>
+<option value="PE">Perú</option>
+<option value="ES" selected>España</option>
+<option value="AR">Argentina</option>
+<option value="VE">Venezuela</option>
+<option value="EC">Ecuador</option>
+<option value="DO">República Dominicana</option>
+<option value="CL">Chile</option>
+</optgroup>
+<optgroup label="También">
+<option value="PY">Paraguay</option>
+<option value="UY">Uruguay</option>
+<option value="BO">Bolivia</option>
+<option value="GT">Guatemala</option>
+<option value="HN">Honduras</option>
+<option value="SV">El Salvador</option>
+<option value="NI">Nicaragua</option>
+<option value="CR">Costa Rica</option>
+<option value="PA">Panamá</option>
+</optgroup>
+</select></label>
+<nav id="site-nav" class="nav" aria-label="Principal">
+<!-- menu:inicio -->
+<a data-nav="inicio" href="/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 14.5 16 6l10 8.5V26h-6.2v-7.2h-7.6V26H6V14.5z"/></svg></span><span class="nav-label">Inicio</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="razas" href="/razas.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.2 21.6c.2-3.4 2.6-6 6.2-6.4 1.5-2.3 1.6-4.6.4-6.8-1.3.3-2.5.2-3.6-.5-1-.7-1.7-1.8-1.8-3.4 2 .9 3.5 1.8 4.4 3 1.3 1.8 1.4 3.9.5 6.2 1.3.5 2.2 1.4 2.6 2.7.5 1.6.2 3.2-.7 4.4-.9 1.2-2.3 1.9-4.2 2.1h-4.2c-2.2-.2-3.8-1.6-3.6-4.3zM22.4 12.2c1.2.4 2 .8 2.4 1.6.6 1.1.5 2.4-.1 3.8.7.5 1.1 1.2 1.2 2.1.2 1.4-.3 2.5-1.2 3.2-1 .8-2.2 1.1-3.6 1.1h-.4c.8-.8 1.3-1.8 1.4-3 .1-1-.2-1.9-.8-2.6.6-1.1.8-2.2.5-3.4-.2-.8-.6-1.5-1.2-2l1.8-.8z"/></svg></span><span class="nav-label">Razas</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-razas" aria-haspopup="true" aria-label="Abrir Razas"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-razas">
+<a href="/razas.html#razas-gallinas">Todas las razas de gallinas</a>
+<a data-nav="pollos" href="/pollos-engorde.html">Pollos de engorde</a>
+<a href="/razas.html#gallos">Gallos</a>
+<a href="/razas.html#comparar-razas">Comparar razas</a>
+<a data-nav="test-razas" href="/test-razas.html">¿Qué raza me conviene?</a>
+<a data-nav="criaderos" href="/criaderos.html">Criaderos por país</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="guias" href="/guias.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Guías</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-guias" aria-haspopup="true" aria-label="Abrir Guías"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-guias">
+<a href="/guias.html">Guías prácticas</a>
+<a data-nav="articulos" href="/blog/">Artículos</a>
+<a href="/blog/proteina.html">Proteína y forraje</a>
+<a data-nav="enfermedades" href="/enfermedades.html">Enfermedades</a>
+<a data-nav="curso" href="/curso.html">Curso gratis</a>
+<a data-nav="recursos-video" href="/youtube/">Recursos de los vídeos</a>
+</div>
+</div>
+<a class="nav-ebooks" data-nav="ebooks" href="/ebooks/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Ebooks</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="herramientas" aria-expanded="false" aria-controls="nav-herramientas" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 8h8v8H6zm12 0h8v8h-8zM6 20h8v6H6zm12 0h8v6h-8z"/></svg></span><span class="nav-label">Herramientas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-herramientas">
+<a data-nav="calculadora" href="/calculadora.html">Calculadora de rentabilidad</a>
+<a data-nav="calculadoras" href="/calculadoras.html">Calculadoras y calendario</a>
+<a data-nav="hoja-puesta" href="/hoja-registro-puesta.html">Hoja semanal de puesta</a>
+<a data-nav="app" href="/app.html">Aplicaciones</a>
+<a data-nav="descargas" href="/descargas/">Descargas gratis</a>
+<a data-nav="juegos" href="/juegos.html">Juegos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="tienda" href="/tienda/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4.5 13.2 16 4.2l11.5 9v14.2h-23V13.2zm2.6 1.4V25h17.8V14.6L16 7.4 7.1 14.6zM12.2 25v-6.4h7.6V25h-7.6z"/></svg></span><span class="nav-label">Tienda</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-tienda" aria-haspopup="true" aria-label="Abrir Tienda"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-tienda">
+<a href="/tienda/">Material avícola en Amazon</a>
+<a data-nav="comparativas" href="/comparativas.html">Comparativas con vídeo</a>
+<a data-nav="merchandising" href="/tienda/merchandising/">Ropa y regalos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="contacto" href="/contacto.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="3.3" fill="currentColor"/><circle cx="23" cy="7.5" r="3.3" fill="currentColor"/><circle cx="23" cy="24.5" r="3.3" fill="currentColor"/><path d="M11.1 14.6 20 8.8M11.1 17.4 20 23.2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="nav-label">Contacto</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-contacto" aria-haspopup="true" aria-label="Abrir Contacto"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-contacto">
+<a href="/faq.html">Preguntas frecuentes</a>
+<a href="/contacto.html#whatsapp">Redes y WhatsApp</a>
+</div>
+</div>
+<!-- menu:fin -->
+</nav>
+</div>
+</header>
+<p id="ref-note" class="ref-note" hidden></p>
+<div class="cabecera">
+<div class="wrap">
+<div><p>Granja Rentable · Cuaderno de campo</p><h1>Datos del lote avícola</h1></div>
+</div>
+</div>
+<main id="contenido">
+<nav class="ruta" aria-label="En esta guía">
+<a href="/guias.html">Todas las guías</a>
+<a href="#indicadores">Especie y producto</a>
+<a href="#puesta">Puesta de gallinas</a>
+<a href="#nutricion">Nutrición</a>
+<a href="#calcular">Calculadora de aportes</a>
+<a href="#incubacion">Incubación</a>
+<a href="#tanda">Comprobar una tanda</a>
+<a href="#caso">Dos lotes simulados</a>
+<a href="#ficha">Ficha imprimible</a>
+</nav>
+<div class="intro">
+<p>Un lote de gallinas produjo 16 huevos más y aun así su tasa de puesta fue menor. El <a href="#caso">ejemplo de los lotes A y B</a> muestra cómo influye el número de aves presentes cada día.</p>
+<p><strong>Qué puedes hacer aquí.</strong> Calcula el consumo medio y los aportes de un pienso, comprueba los recuentos de incubación y sigue los ejemplos de puesta y conversión. La ficha imprimible se rellena por separado.</p>
+<p>Material educativo de Granja Rentable. Juan es creador educativo de avicultura. No es veterinario ni avicultor en activo. Cotejo documental de ChatGPT del <time datetime="2026-12-16">16 de diciembre de 2026</time>. Sigue pendiente la revisión veterinaria. Esta guía se limita a registros y cálculos. Consulta a un profesional para un diagnóstico, una formulación o una valoración nutricional.</p>
+</div>
+<section id="indicadores"><h2>1. Qué medir en cada lote</h2>
+<p>Abre un registro por especie, línea, fase y destino. En engorde interesa la ganancia de peso vivo. En puesta puedes medir el pienso por docena y en reproducción conviene distinguir los huevos que entraron en la incubadora de los clasificados como fértiles.</p>
+<div class="grid">
+<article><h3>Pollo de engorde · Carne</h3>
+<p>Para calcular la conversión, divide los kg de pienso consumido por los kg de peso vivo ganados en el mismo período. Anota el criterio para las bajas. En 360 machos de la línea parental Ross 308, entre los días 14 y 35, los investigadores utilizaron el peso de las aves muertas o retiradas para ajustar los resultados.</p>
+<p>Si un informe no indica ese ajuste, comprueba el método antes de comparar. El peso vivo ganado y el peso de la canal son magnitudes diferentes.</p>
+<p><a href="https://www.sciencedirect.com/science/article/pii/S2405654522000191">Macelline y cols. (2022), métodos y tabla 5</a> · DOI 10.1016/j.aninu.2022.01.003.</p>
+<a href="/blog/conversion-alimenticia-pollos-engorde.html">Revisar la conversión en pollos</a></article>
+<article><h3>Gallina · Huevo de mesa</h3>
+<p>Registra la puesta total, los descartes y los huevos aptos. Una caída de ventas puede venir de más descartes aunque la puesta sea estable. Usa los <a href="#puesta">censos de ponedoras</a> y consulta el <a href="#ensayo">ensayo en Lohmann Brown Classic</a> para ver cómo se midió el consumo.</p>
+<h3>Gallina reproductora · Huevo fértil</h3>
+<p>Asocia cada tanda al lote de origen. Separa los huevos puestos de los que realmente se colocaron. Sigue el <a href="#caso">ejercicio con gallinas reproductoras</a> y revisa el <a href="#incubacion">estudio en reproductoras de engorde</a>.</p></article>
+<article><h3>Codorniz japonesa · Huevo de mesa</h3>
+<p>Para calcular kg de pienso por docena producida, multiplica los kg consumidos por las ponedoras por 12 y divide por los huevos que pusieron en ese período. Si usas solo los vendibles, identifica el resultado como kg de pienso por docena vendible. Sin huevos en el denominador, deja el indicador sin calcular.</p>
+<p>En el <a href="#estudio-codorniz">estudio de cuatro líneas</a>, los autores midieron la eficiencia por docena de la semana 6 a la 16. Para tu lote, conserva las fechas reales.</p>
+<a href="/app-codornices/huevos/">Anotar la puesta de codornices</a></article>
+<article><h3>Codorniz japonesa · Carne</h3>
+<p>Compara los pesajes a igual edad, registrando línea y sexo. En un estudio de crecimiento, las medias de peso vivo a la quinta semana fueron 235,31 g en la línea L3 y 203,62 g en L4. L3 se seleccionó por peso a las seis semanas y L4 por número de huevos. Estas dos medias ilustran el efecto de elegir la referencia y no fijan pesos de venta.</p>
+<p id="estudio-codorniz"><a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1128944/full">Arunrao y cols. (2023), métodos y tabla 1</a> · DOI 10.3389/fgene.2023.1128944. En Tamil Nadu, India, se siguieron 180 aves por línea durante el crecimiento y después 90 hembras por línea para la puesta.</p>
+<a href="/app-codornices/carne/">Anotar pesajes de codornices</a></article>
+</div>
+<p>Para <strong>codornices japonesas reproductoras</strong>, consulta la <a href="#incubacion-codorniz">comparación de nacimientos con dos denominadores</a>. Las cifras de esta guía no se aplican a otras especies de codorniz, patos ni pavos.</p>
+<h3 id="puesta">¿Qué gallinas cuentan para calcular la puesta?</h3>
+<p>Suma las gallinas vivas de cada día del período, siempre con el mismo criterio de recuento. El resultado se expresa en <strong>gallinas-día</strong>. En un ejemplo ficticio, 30, 30, 29 y 29 gallinas suman 118 gallinas-día. Multiplicar el primer censo por cuatro daría 120 y rebajaría la tasa de puesta que calculas.</p>
+<dl>
+<div class="step"><dt>Puesta por 100 gallinas-día</dt><dd>Huevos producidos en el período ÷ gallinas-día del mismo período × 100. Incluye los huevos descartados en el total producido. Registra por separado los aptos para vender o incubar.</dd></div>
+<div class="step"><dt>Huevos por gallina alojada</dt><dd>Huevos acumulados desde el inicio de la puesta ÷ gallinas alojadas al inicio. Conserva el censo inicial y documenta entradas y salidas. Se expresa en huevos por gallina. Si incorporas otro grupo, distingue su producción antes de comparar.</dd></div>
+<div class="step"><dt>Consumo medio diario por ave</dt><dd>Gramos de pienso consumidos ÷ suma de los censos diarios de las aves que lo consumieron. Para estimar el consumo, suma existencias iniciales y entradas. Resta existencias finales, devoluciones y pérdidas sin contar dos veces ninguna partida. Si desconoces los derrames, registra la desaparición aparente de pienso y deja la ingesta sin confirmar.</dd></div>
+</dl>
+<p><strong>En lotes de gallinas reproductoras</strong>, los gallos quedan fuera del cálculo de puesta. Si machos y hembras comparten pienso y solo conoces el consumo conjunto, calcula el promedio por ave con ambos sexos. Deja sin calcular el consumo específico de las gallinas.</p>
+<p>La <a href="https://agritech.tnau.ac.in/expert_system/poultry/Layer%20Production%20Indices.html">Universidad Agrícola de Tamil Nadu</a> explica cómo distinguir la puesta por gallina-día de la producción por gallina alojada. Para organizar el recuento, consulta la <a href="/blog/registros-granja-avicola.html">guía de registros de granja</a>.</p>
+</section>
+<section id="nutricion"><h2>2. Del análisis del pienso al consumo diario</h2>
+<p>Para estimar el aporte medio del grupo, necesitas el consumo de pienso y la composición de ese mismo alimento. Al <a href="/blog/leer-etiqueta-pienso-aves.html">leer la etiqueta del pienso</a>, comprueba si el análisis corresponde al alimento tal como se ofrece o a su materia seca. Si el análisis está en materia seca, para calcular a mano multiplica los kilos consumidos por la fracción medida de materia seca antes de aplicar la concentración. En la calculadora introduce únicamente concentraciones sobre pienso tal como se ofrece.</p>
+<div class="grid">
+<article><h3>Lisina y metionina</h3><p>Multiplica los kg consumidos por ave y día por los mg del aminoácido por kg de pienso. Obtendrás <strong>mg/ave-día</strong>. Cada punto porcentual supone 10.000 mg/kg. En el ejemplo ficticio del lote A, un 0,79 % equivale a 7.900 mg/kg.</p><p>Distingue aminoácidos totales y digestibles. Compara valores digestibles con el mismo método. Si la etiqueta solo informa de metionina + cistina, no puedes deducir cuánta metionina aporta por separado.</p></article>
+<article><h3>Energía metabolizable</h3><p>Multiplica los kg consumidos por ave y día por las kcal/kg para obtener <strong>kcal/ave-día</strong>. Conserva el sistema de energía declarado. La sigla EMAn identifica la energía metabolizable aparente corregida por balance de nitrógeno, definida en el <a href="https://www.sciencedirect.com/science/article/pii/S2405654522000191">estudio de Macelline y colaboradores</a> como AMEn en inglés.</p><p>Si el análisis indica únicamente energía bruta, deja la EMAn sin calcular. Para dos piensos del mismo grupo y período, calcula el aporte de cada uno según su consumo y suma los aportes si las bases coinciden. Usa los cálculos manuales para este caso.</p></article>
+</div>
+<details><summary>Codorniz japonesa de puesta · Cómo leer la energía de un ensayo</summary>
+<p>En un ensayo con 540 hembras de codorniz japonesa de la línea Fujikura, <a href="https://link.springer.com/article/10.1007/s11250-026-05412-z">Ton y colaboradores (2026)</a> separaron dos fases de puesta en la tabla 2, de 60 a 172 y de 173 a 285 días de edad. En la segunda fase, la relación entre energía de la dieta y consumo de pienso varió según el nivel de lisina digestible. Una media general oculta esa interacción.</p>
+<p>La tabla identifica la energía como EM. Antes de usar una cifra en la casilla de EMAn, verifica que esté corregida por balance de nitrógeno. Si falta esa confirmación, deja la energía en blanco. DOI 10.1007/s11250-026-05412-z.</p></details>
+<h3 id="calcular">Calculadora de aportes por ave y día</h3>
+<p>Usa un solo pienso completo y el mismo grupo para el consumo y el censo. Descuenta el sobrante y las pérdidas. Los análisis deben corresponder al pienso tal como se ofrece. Si te falta un análisis, deja el campo vacío. La herramienta admite un cero explícito para un aminoácido y lo distingue de un dato ausente.</p>
+<noscript><p>Para calcular sin JavaScript, divide los kg de pienso por las aves-día. Multiplica esa cantidad por el porcentaje de cada aminoácido y por 10.000 para obtener mg, o por la EMAn en kcal/kg para obtener kcal.</p></noscript>
+<div class="aportes" id="aportes" hidden>
+<label>Especie y destino del lote
+<select id="grupo" autocomplete="off" aria-describedby="ayuda-grupo">
+<option value="">Elige el lote</option>
+<option value="pollo">Pollo · Carne</option>
+<option value="gallina">Gallina · Huevo de mesa</option>
+<option value="reproductora">Gallina · Reproducción</option>
+<option value="japonesa-puesta">Codorniz japonesa · Puesta</option>
+<option value="japonesa-carne">Codorniz japonesa · Carne</option>
+<option value="japonesa-repro">Codorniz japonesa · Reproducción</option>
+</select></label>
+<p id="ayuda-grupo">Al cambiar de grupo se borran las cifras. Las operaciones son las mismas para todos los grupos. Solo cambia el control de unidades del consumo y el acceso al ejemplo A, exclusivo de gallinas reproductoras.</p>
+<p id="formato">Usa coma decimal o punto sin agrupar, como 0,79 o 0.79. En energía y censo, 2.700 se lee como 2700. Para la energía también sirve 2.700,50. En kg y porcentajes, si hay tres decimales escribe la coma para evitar confusiones con los miles.</p>
+<div class="grid">
+<label>Pienso consumido en el período (kg)<input id="pienso" inputmode="decimal" autocomplete="off" aria-describedby="formato resultado"></label>
+<label>Suma de censos diarios (aves-día)<input id="censo" inputmode="numeric" autocomplete="off" aria-describedby="formato resultado"></label>
+<label>Lisina digestible (%)<input id="lisina" inputmode="decimal" autocomplete="off" aria-describedby="formato resultado"></label>
+<label>Metionina digestible (%)<input id="metionina" inputmode="decimal" autocomplete="off" aria-describedby="formato resultado"></label>
+<label>EMAn (kcal/kg)<input id="energia" inputmode="decimal" autocomplete="off" aria-describedby="formato resultado"></label>
+</div>
+<p class="acciones"><button type="button" id="ejemplo" hidden>Probar lote A de gallinas reproductoras</button> <button type="button" id="limpiar">Limpiar</button></p>
+<p class="resultado" role="status" aria-live="polite" aria-atomic="true" id="resultado">Introduce el pienso consumido y la suma de censos para comenzar.</p>
+<details><summary>Qué entradas acepta esta calculadora</summary>
+<p>Para detectar posibles errores de unidad, esta versión solo procesa consumos medios de 1 a 500 g por ave y día en pollos y gallinas, o de 1 a 100 g en codorniz japonesa. El censo es un entero positivo. La suma de los dos porcentajes admite de 0 a 5 y la EMAn de 1.000 a 5.000 kcal/kg.</p>
+<p>Son límites técnicos de la herramienta, elegidos para evitar errores de escala. No representan rangos fisiológicos ni valores aconsejados. Si tus datos quedan fuera, verifica las unidades y utiliza las fórmulas del texto sin modificar tus registros para que encajen.</p></details>
+<small>La página calcula en tu dispositivo sin enviar ni guardar los datos. El resultado estima una media de grupo. No indica si la ración es adecuada.</small>
+</div>
+<script>
+(function () {
+  'use strict';
+  const zona = document.getElementById('aportes');
+  const salida = document.getElementById('resultado');
+  const grupo = document.getElementById('grupo');
+  const ejemplo = document.getElementById('ejemplo');
+  const campos = Array.from(zona.querySelectorAll('input'));
+  const inicio = salida.textContent;
+  const formato = new Intl.NumberFormat('es-ES', { maximumFractionDigits: 3 });
+  const nombres = ['pienso', 'censo', 'lisina', 'metionina', 'energía'];
+  // Decimales con coma o punto. Los miles requieren grupos completos de tres.
+  // El punto aislado ante tres dígitos en kg y % tiene dos lecturas posibles.
+  function leer(texto, tipo) {
+    const t = texto.trim();
+    if (!t) return null;
+    if (t.length > 18) return NaN;
+    const entero = /^(?:0|[1-9]\d*)$/;
+    const miles = /^[1-9]\d{0,2}(?:\.\d{3})+$/;
+    const partes = t.split(',');
+    const base = partes[0];
+    const agrupado = miles.test(base);
+    if (partes.length > 2 || (tipo === 'censo' && partes.length > 1)) return NaN;
+    if (partes.length === 2) {
+      if (!(entero.test(base) || agrupado) || !/^\d{1,6}$/.test(partes[1])) return NaN;
+      return Number(base.replace(/\./g, '') + '.' + partes[1]);
+    }
+    if (agrupado) {
+      if (tipo !== 'energia' && tipo !== 'censo') return NaN;
+      return Number(t.replace(/\./g, ''));
+    }
+    if (entero.test(t)) return Number(t);
+    if (tipo !== 'censo' && /^(?:0|[1-9]\d*)\.\d{1,6}$/.test(t)) return Number(t);
+    return NaN;
+  }
+  function error(indices, mensaje) {
+    indices.forEach(i => campos[i].setAttribute('aria-invalid', 'true'));
+    salida.textContent = 'Revisa ' + mensaje;
+  }
+  function calcular() {
+    campos.forEach(campo => campo.setAttribute('aria-invalid', 'false'));
+    if (!grupo.value) {
+      salida.textContent = 'Elige la especie y el destino del lote para empezar.';
+      return;
+    }
+    const valores = campos.map(campo => leer(campo.value, campo.id));
+    const invalidos = valores.reduce((lista, x, i) => {
+      if (x !== null && !Number.isFinite(x)) lista.push(i);
+      return lista;
+    }, []);
+    if (invalidos.length) {
+      error(invalidos, 'el formato de ' + invalidos.map(i => nombres[i]).join(', ') +
+        '. Escribe los miles sin separador y los decimales con coma. El censo debe ser entero.');
+      return;
+    }
+    const [kg, dias, lisina, metionina, energia] = valores;
+    if (kg !== null && (kg <= 0 || kg > Number.MAX_SAFE_INTEGER)) {
+      error([0], 'el pienso. Introduce una cantidad positiva en kilos.');
+      return;
+    }
+    if (dias !== null && (!Number.isSafeInteger(dias) || dias < 1)) {
+      error([1], 'el censo. Suma el número de aves de cada día e introduce un entero positivo.');
+      return;
+    }
+    if ((lisina ?? 0) + (metionina ?? 0) > 5) {
+      const afectados = [2,3].filter(i => valores[i] !== null && valores[i] > 0);
+      error(afectados, 'los aminoácidos. Los porcentajes introducidos superan en conjunto el límite de entrada del 5 %. Comprueba si copiaste mg/kg.');
+      return;
+    }
+    if (energia !== null && (energia < 1000 || energia > 5000)) {
+      error([4], 'la EMAn. La herramienta admite de 1.000 a 5.000 kcal/kg. Escribe 2700 o 2.700 para dos mil setecientas.');
+      return;
+    }
+    if (kg === null || dias === null) { salida.textContent = inicio; return; }
+    const consumo = kg / dias;
+    const maxGramos = grupo.value.startsWith('japonesa-') ? 100 : 500;
+    if (kg < dias / 1000 || kg > dias * maxGramos / 1000) {
+      error([0,1], 'los kg y las aves-día. El consumo calculado queda fuera del intervalo de entrada de 1 a ' +
+        maxGramos + ' g por ave y día. Comprueba las unidades y el período.');
+      return;
+    }
+    function dato(x, factor, unidad) {
+      if (x === null) return 'sin dato';
+      const valor = x * factor;
+      return (valor > 0 && valor < 0.001 ? 'menos de 0,001' : formato.format(valor)) + ' ' + unidad;
+    }
+    salida.textContent = grupo.selectedOptions[0].textContent + ' · Media por ave y día · Pienso ' + dato(consumo, 1000, 'g') +
+      ' · Lisina digestible ' + dato(lisina, consumo * 10000, 'mg') +
+      ' · Metionina digestible ' + dato(metionina, consumo * 10000, 'mg') +
+      ' · EMAn ' + dato(energia, consumo, 'kcal');
+  }
+  function cargar(datos) {
+    campos.forEach((campo, i) => { campo.value = datos[i] || ''; });
+    calcular();
+    if (grupo.value) campos[0].focus();
+    else grupo.focus();
+  }
+  function cambiarGrupo() {
+    ejemplo.hidden = grupo.value !== 'reproductora';
+    campos.forEach(campo => {
+      campo.value = '';
+      campo.disabled = !grupo.value;
+    });
+    calcular();
+  }
+  ejemplo.addEventListener('click', () => {
+    if (grupo.value === 'reproductora') cargar(['12', '120', '0,79', '0,39', '2.700']);
+  });
+  document.getElementById('limpiar').addEventListener('click', () => cargar([]));
+  grupo.addEventListener('change', cambiarGrupo);
+  zona.addEventListener('input', evento => {
+    if (evento.target !== grupo) calcular();
+  });
+  cambiarGrupo();
+  zona.hidden = false;
+}());
+</script>
+<h3 id="ensayo">Gallinas ponedoras de 18 a 21 semanas</h3>
+<p>En un ensayo factorial con 1.000 gallinas Lohmann Brown Classic se combinaron dos concentraciones energéticas con cinco relaciones entre lisina digestible ileal estandarizada y EMAn. Cada columna de resultados reúne las dietas de un nivel energético. Las cifras son medias del ensayo y no establecen objetivos para otros lotes.</p>
+<table aria-describedby="fuente-ensayo"><caption>Consumo diario por gallina Lohmann Brown Classic según la EMAn del pienso</caption>
+<thead><tr><th scope="col">Media diaria</th><th scope="col">2.750 kcal/kg</th><th scope="col">2.800 kcal/kg</th></tr></thead>
+<tbody>
+<tr><th scope="row">Pienso</th><td>87,1 g</td><td>84,4 g</td></tr>
+<tr><th scope="row">Energía</th><td>239 kcal</td><td>236 kcal</td></tr>
+<tr><th scope="row">Lisina digestible</th><td>627 mg</td><td>617 mg</td></tr>
+</tbody></table>
+<p id="fuente-ensayo"><strong>Fuente de las medias y los valores de <em>p</em>.</strong> Scappaticcio y colaboradores (2022), <a href="https://www.sciencedirect.com/science/article/pii/S0032579122004862">tabla 2, columna de EMAn</a>, <em>Poultry Science</em> 101(12), 102197. DOI 10.1016/j.psj.2022.102197.</p>
+<p>Con el pienso más concentrado, las aves consumieron 2,7 g menos de alimento al día (<em>p</em> = 0,003). Para la energía ingerida (<em>p</em> = 0,210) y la lisina digestible ingerida (<em>p</em> = 0,093), el ensayo no detectó una diferencia al nivel del 5 % en esta fase. Esto tampoco demuestra equivalencia entre dietas.</p>
+<details><summary>Cómo contrastar una etiqueta con las referencias</summary>
+<p>En las páginas 14 y 15 de la <a href="https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20SPN.pdf#page=14">guía comercial Hy-Line Brown de diciembre de 2025 (PDF)</a>, localiza un aminoácido por día y después su concentración para distintos consumos. Comprueba la fase, la línea genética y si estás leyendo la fila de aminoácidos digestibles o totales.</p>
+<p>La revisión de <a href="https://www.sciencedirect.com/science/article/pii/S0032579121000705">Macelline y colaboradores (2021), <em>Poultry Science</em>, DOI 10.1016/j.psj.2021.101036</a>, documenta cómo varían las estimaciones según la edad, la genética, la dieta y el método. Un promedio del lote tampoco permite conocer el consumo de cada gallina.</p>
+</details>
+</section>
+<section id="incubacion"><h2>3. ¿Qué proporción de la tanda llegó a nacer?</h2>
+<p>Separa los huevos de gallina y los de codorniz japonesa. Para cada tanda registra especie, lote de origen, fecha de colocación y cierre. Si mezclas orígenes dentro de una especie, conserva el detalle por lote o identifica la mezcla. Define qué consideras nacido, por ejemplo, todo pollito nacido vivo hasta el cierre. Cuenta aparte cuántos resultaron aptos para traslado.</p>
+<dl>
+<div class="step"><dt>Nacidos por huevos colocados</dt><dd>Nacidos de la tanda ÷ todos los huevos colocados en esa tanda × 100. Los descartes posteriores permanecen en el denominador.</dd></div>
+<div class="step"><dt>Nacidos por huevos clasificados como fértiles</dt><dd>Nacidos de los huevos clasificados como fértiles ÷ huevos clasificados como fértiles × 100. Si solo examinaste una muestra, necesitas conocer los nacimientos de ese mismo subconjunto.</dd></div>
+<div class="step"><dt>Fertilidad aparente y cobertura</dt><dd>Clasificados como fértiles ÷ evaluables × 100. Acompaña el resultado con la cobertura, calculada como evaluables ÷ colocados × 100. Anota método, momento, dudosos y huevos sin evaluar. La ausencia de nacimiento por sí sola no demuestra infertilidad.</dd></div>
+</dl>
+<details><summary>Qué hacer si faltan datos de parte de la tanda</summary><p>En un ejemplo ficticio con gallinas reproductoras nacen 84 pollitos de 100 huevos colocados. Solo hay 60 huevos evaluables y 54 se clasifican como fértiles. Puedes comunicar el 84 % de nacidos por colocados y el 90 % de fertilidad aparente con una cobertura del 60 %. Si desconoces cuántos de esos 54 dieron un pollito, la tasa por fértiles es <strong>no calculable</strong>. Dividir 84 entre 54 mezclaría dos grupos y daría un imposible 155,6 %.</p></details>
+<p>Si un denominador es cero, se desconoce o no se puede asociar al numerador, deja el resultado como <strong>no calculable</strong>. En el estudio de <a href="https://www.pure.ed.ac.uk/ws/portalfiles/portal/202550193/1_s2.0_S0032579121000961_main.pdf">Makanjuola y colaboradores (2021), <em>Poultry Science</em> 100(5), 101062, DOI 10.1016/j.psj.2021.101062</a>, se analizó la incubabilidad sobre fértiles de una línea pura de reproductoras de engorde. Tras depurar los datos se analizaron <strong>188.099 registros semanales de 11.729 gallinas</strong>. El resumen cita además <strong>38.260 registros de pedigrí</strong>. Son datos genealógicos que deben distinguirse del número de gallinas analizadas.</p>
+<h3 id="tanda">Comprobar el cierre de una tanda</h3>
+<p>Usa una tanda cerrada, una especie y un único criterio de nacimiento. Registra cuántos huevos colocaste y cuántos dieron una cría viva al cierre. En este ejercicio se cuenta un nacimiento como máximo por huevo. Aparta cualquier caso que requiera otro criterio.</p>
+<p>Los tres recuentos de clasificación son opcionales. Si falta el vínculo entre el huevo y el nacimiento, deja el último campo vacío. Un cero significa que lo comprobaste. La herramienta conserva las tasas que sí se pueden calcular y explica cuáles faltan.</p>
+<form class="aportes" id="cierre-tanda" hidden autocomplete="off">
+<label>Especie de la tanda
+<select id="especie-tanda">
+<option value="">Elige la especie</option>
+<option value="gallina">Gallina reproductora</option>
+<option value="japonesa">Codorniz japonesa reproductora</option>
+</select></label>
+<p id="ayuda-tanda">Anota huevos enteros, sin puntos ni comas. Cambiar de especie borra los recuentos. El cálculo se realiza en este dispositivo.</p>
+<div class="grid">
+<label>Huevos colocados<input id="colocados" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+<label>Nacimientos de toda la tanda<input id="nacidos" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+<label>Huevos evaluables<input id="evaluables" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+<label>Clasificados como fértiles entre los evaluables<input id="clasificados" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+<label>Nacimientos identificados dentro de esos fértiles aparentes<input id="vinculados" inputmode="numeric" aria-describedby="ayuda-tanda"></label>
+</div>
+<p class="acciones"><button type="submit">Revisar la tanda</button><button type="button" id="ejemplo-tanda" hidden>Probar la muestra parcial de gallinas</button><button type="reset">Limpiar recuentos</button></p>
+<p class="resultado" role="status" aria-live="polite" aria-atomic="true" id="informe-tanda">Elige una especie para empezar.</p>
+</form>
+<noscript><p>Usa las tres fórmulas anteriores. Comprueba que los nacimientos del subconjunto y los demás sumen el total, y que en cada grupo haya al menos tantos huevos como nacimientos.</p></noscript>
+<details><summary>Cómo detectar una cuenta imposible aunque todos los porcentajes parezcan válidos</summary>
+<p>Ejemplo simulado de una tanda de gallina. De 100 huevos colocados nacen 84 pollitos. Se clasificaron 54 huevos como fértiles. Si asignas solo 30 nacimientos a esos 54, quedarían 54 nacimientos para los otros 46 huevos. Hay una discrepancia en la identificación o en el recuento. Revisa la relación entre tanda, bandeja y registro de salida antes de informar.</p>
+<p>Para aplicar esta comprobación a codorniz japonesa abre una tanda independiente de esa especie. Mantén separados el registro de línea, la fecha de colocación y el cierre. Los ejemplos de gallina y las medias de investigación no se cargan en sus campos.</p>
+</details>
+<script>
+(function () {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const form = byId('cierre-tanda');
+  const group = byId('especie-tanda');
+  const fields = ['colocados','nacidos','evaluables','clasificados','vinculados'].map(byId);
+  const example = byId('ejemplo-tanda');
+  const out = byId('informe-tanda');
+  const percent = new Intl.NumberFormat('es',{style:'percent',maximumFractionDigits:2});
+  const clear = () => fields.forEach(el => el.setAttribute('aria-invalid','false'));
+  function error(message, ...ids) {
+    ids.forEach(i => fields[i].setAttribute('aria-invalid','true'));
+    if (ids.length) fields[ids[0]].focus();
+    else group.focus();
+    out.textContent = 'Revisa la tanda. ' + message;
+  }
+  function rate(n,d) {
+    if (n === null || !d) return 'sin dato';
+    const ratio = n / d;
+    const label = n > 0 && ratio < 0.0001 ? 'menos del 0,01 %' :
+      n < d && ratio > 0.9999 ? 'más del 99,99 %' : percent.format(ratio);
+    return label + ' (' + n + ' de ' + d + ')';
+  }
+  function calculate() {
+    clear();
+    if (!group.value) return error('Selecciona una especie.');
+    const values = fields.map(el => {
+      const t = el.value.trim();
+      if (!t) return null;
+      return /^\d+$/.test(t) && Number.isSafeInteger(Number(t)) ? Number(t) : NaN;
+    });
+    const invalid = values.findIndex(Number.isNaN);
+    if (invalid !== -1) return error('Usa un entero no negativo sin separadores.',invalid);
+    const [set,born,checked,fertile,linked] = values;
+    if (!set) return error('Falta un total de huevos colocados mayor que cero.',0);
+    if (born === null || born > set) return error('Anota los nacimientos sin superar el total colocado.',1);
+    if (checked > set) return error('Los evaluables superan a los colocados.',2);
+    if (fertile !== null && (checked === null || fertile > checked))
+      return error('Indica los evaluables y cuenta solo los clasificados como fértiles dentro de ellos.',2,3);
+    if (linked !== null && (fertile === null || linked > fertile || linked > born))
+      return error('Los nacimientos vinculados necesitan un grupo clasificado y no pueden superar ese grupo ni el total de nacimientos.',4,3);
+    if (linked !== null && born - linked > set - fertile)
+      return error('Los nacimientos restantes superan a los huevos fuera del grupo de fértiles aparentes.',4,1,3);
+    const lines = [
+      group.selectedOptions[0].textContent,
+      'Nacidos por colocados · ' + rate(born,set),
+      'Cobertura · ' + rate(checked,set),
+      'Fertilidad aparente · ' + rate(fertile,checked),
+      'Nacidos por fértiles aparentes · ' + rate(linked,fertile)
+    ];
+    if (checked !== null) lines.push('Huevos sin resultado evaluable · ' + (set - checked));
+    if (fertile > 0 && linked === null) lines.push('Falta el recuento de nacimientos vinculados a los fértiles aparentes.');
+    if (linked !== null && born > linked) lines.push('Nacimientos fuera del subconjunto · ' + (born - linked) + '. Comprueba su origen y conserva la clasificación original.');
+    out.textContent = lines.join('\n');
+  }
+  function reset() {
+    clear();
+    example.hidden = group.value !== 'gallina';
+    fields.forEach(el => {el.value=''; el.disabled=!group.value;});
+    out.textContent = group.value ? 'Completa el recuento de la tanda.' : 'Elige una especie para empezar.';
+  }
+  group.addEventListener('change',reset);
+  form.addEventListener('reset',e => {e.preventDefault();reset();});
+  form.addEventListener('input',e => {if (e.target !== group) {clear();out.textContent='Datos modificados. Vuelve a revisar la tanda.';}});
+  form.addEventListener('submit',e => {e.preventDefault();calculate();});
+  example.addEventListener('click',() => {
+    if (group.value !== 'gallina') return;
+    fields.forEach((el,i) => {el.value=['100','84','60','54',''][i];});
+    calculate();
+  });
+  reset();
+  form.hidden = false;
+}());
+</script>
+<p>Para la venta, consulta la <a href="/blog/negocio-venta-huevos-fertiles.html">guía de huevos para incubar</a>.</p>
+</section>
+<section id="incubacion-codorniz"><h3>Codorniz japonesa · Huevos para incubar</h3>
+<p>En el grupo de huevos frescos de un estudio preliminar, los autores publicaron un 81,48 % de nacimientos sobre huevos colocados y un 95,14 % sobre fértiles. La tabla usa dos denominadores en la misma columna de almacenamiento. Registra ambos recuentos en tu ficha y conserva las repeticiones por separado. Los porcentajes publicados y redondeados no permiten reconstruir todos los recuentos originales. Estos porcentajes no constituyen una meta de incubación.</p>
+<p><a href="https://link.springer.com/article/10.1186/s12917-025-04575-5">Próchniak y cols. (2025), tabla 1, columna de cero días de almacenamiento</a> · DOI 10.1186/s12917-025-04575-5. El diseño incluyó 756 huevos de codorniz japonesa en 14 grupos de 54 con seis repeticiones por grupo.</p>
+</section>
+<section id="caso"><h2>Caso práctico con dos lotes de gallinas reproductoras</h2>
+<p class="note"><strong>Ejercicio de Granja Rentable con datos simulados.</strong> Durante cuatro días se registran la puesta y el consumo de 30 gallinas en A y 40 en B, con censos constantes. Se ha descontado el pienso sobrante y perdido, y el de los gallos se registra aparte. Para cada lote se sigue además una tanda de huevos recogidos en otro período. Ambas tandas comparten fechas de colocación y cierre.</p>
+<table aria-describedby="fuente-caso"><caption>Gallinas reproductoras · Registros ficticios por lote</caption><thead><tr><th scope="col">Registro</th><th scope="col">Lote A</th><th scope="col">Lote B</th></tr></thead><tbody>
+<tr><th scope="row">Gallinas-día</th><td>30 × 4 = 120</td><td>40 × 4 = 160</td></tr>
+<tr><th scope="row">Huevos y tasa de puesta</th><td>96 ÷ 120 × 100 = <strong>80 %</strong></td><td>112 ÷ 160 × 100 = <strong>70 %</strong></td></tr>
+<tr><th scope="row">Pienso consumido</th><td>12.000 g ÷ 120 = 100 g/ave-día</td><td>14.400 g ÷ 160 = 90 g/ave-día</td></tr>
+<tr><th scope="row">Lisina digestible estimada</th><td>7.900 mg/kg × 0,100 kg = <strong>790 mg/ave-día</strong></td><td>8.400 mg/kg × 0,090 kg = <strong>756 mg/ave-día</strong></td></tr>
+<tr><th scope="row">Metionina digestible estimada</th><td>3.900 mg/kg × 0,100 kg = 390 mg/ave-día</td><td>4.100 mg/kg × 0,090 kg = 369 mg/ave-día</td></tr>
+<tr><th scope="row">EMAn estimada</th><td>2.700 kcal/kg × 0,100 kg = 270 kcal/ave-día</td><td>2.800 kcal/kg × 0,090 kg = 252 kcal/ave-día</td></tr>
+<tr><th scope="row">Tanda y fertilidad aparente</th><td>Tanda A-1. 95 fértiles aparentes de 100 evaluables (95 %), 0 desconocidos</td><td>Tanda B-1. 90 fértiles aparentes de 100 evaluables (90 %), 0 desconocidos</td></tr>
+<tr><th scope="row">Nacidos por colocados</th><td>88 de 100 = <strong>88 %</strong></td><td>84 de 100 = <strong>84 %</strong></td></tr>
+<tr><th scope="row">Nacidos por fértiles aparentes</th><td>88 de 95 ≈ 92,63 %</td><td>84 de 90 ≈ 93,33 %</td></tr>
+</tbody></table>
+<p id="fuente-caso"><strong>Fuente de la tabla.</strong> Elaboración y cálculos de Granja Rentable. Las concentraciones son ficticias, sobre pienso tal como se ofrece y con digestibilidad ileal estandarizada para los dos aminoácidos. Para reproducir las cuentas introduce 12 kg, 120 aves-día, 0,79 % y 0,39 % en A, o 14,4 kg, 160 aves-día, 0,84 % y 0,41 % en B. Añade la EMAn de la fila correspondiente. Se aplica el mismo criterio de fertilidad aparente a los 100 huevos de cada tanda, sin confirmación independiente. Todos los nacimientos proceden de huevos clasificados como fértiles.</p>
+<ol>
+<li><strong>Puesta.</strong> B produjo 16 huevos más, pero acumuló 40 gallinas-día adicionales. Su tasa fue 10 puntos porcentuales menor.</li>
+<li><strong>Consumo.</strong> En B, la concentración de lisina digestible era mayor. El consumo medio de pienso en B fue 10 g menor por ave y día y el aporte medio de lisina digestible fue 34 mg menor. Comprueba primero los censos y el balance de alimento.</li>
+<li><strong>Incubación.</strong> De cada 100 colocados nacieron cuatro pollitos menos en B. Al limitar la comparación a los fértiles aparentes, B superó a A por unos 0,70 puntos porcentuales. La diferencia describe estas dos tandas. Con una sola por lote no se puede atribuir el resultado al pienso.</li>
+</ol>
+</section>
+<section><h2>Lectura crítica y bienestar</h2>
+<div class="grid">
+<article><h3>STROBE-Vet · Estudios observacionales</h3><p>Comprueba cómo se eligieron las naves y los animales, qué datos faltan y cómo se trató el agrupamiento. Una asociación puede reflejar diferencias de edad, estación o selección entre grupos.</p>
+<p><a href="https://strobevetstatement.wordpress.com/wp-content/uploads/2016/09/strobe-vet-checklist.pdf">Lista STROBE-Vet (PDF)</a> y <a href="https://onlinelibrary.wiley.com/doi/10.1111/jvim.14592">explicación de O’Connor y colaboradores (2016)</a>, <em>Journal of Veterinary Internal Medicine</em> 30, 1896–1928. DOI 10.1111/jvim.14592.</p></article>
+<article><h3>REFLECT · Ensayos aleatorizados</h3><p>Identifica qué unidad recibió la asignación, cuál se midió y cuál se analizó. Si se asignó una dieta por nave, las aves de esa nave comparten la misma asignación. Comprueba el número de naves por grupo, las pérdidas y los intervalos de confianza.</p>
+<p><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/j.1863-2378.2009.01312.x">Explicación de Sargeant y colaboradores (2010)</a>, <em>Zoonoses and Public Health</em> 57, 105–136. DOI 10.1111/j.1863-2378.2009.01312.x.</p></article>
+</div>
+<p>Ambas listas permiten evaluar si los autores describen el estudio con detalle suficiente. No descartan sesgos. Con una sola nave por dieta, el efecto de la nave y el de la dieta quedan confundidos aunque midas miles de gallinas.</p>
+<details><summary>Cómo comparar observaciones de bienestar con muestras desiguales</summary><p>En otra auditoría simulada, se observó pérdida marcada de plumaje en 12 de 80 ponedoras de una nave y 8 de 25 de otra. Las proporciones son del 15 % y del 32 %. La primera tiene más casos observados, pero la segunda tiene mayor proporción en su muestra. Verifica selección, zona corporal, escala y concordancia entre observadores antes de extrapolar los resultados.</p></details>
+<p>Los dictámenes de la EFSA (2023) describen indicadores como el estado del plumaje en <a href="https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7789">ponedoras (DOI 10.2903/j.efsa.2023.7789)</a> (<a href="https://www.efsa.europa.eu/sites/default/files/2023-02/7789-pls-laying-hens.pdf">resumen oficial en PDF</a>) y la locomoción en <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7788">pollos de engorde (DOI 10.2903/j.efsa.2023.7788)</a> (<a href="https://www.efsa.europa.eu/es/plain-language-summary/welfare-broilers-farm">resumen oficial en español</a>). Comprueba si la población y el alojamiento son comparables. Un indicador aislado no identifica la causa ni establece por sí solo un requisito legal.</p>
+</section>
+<section id="ficha">
+<p class="marca-impresa">Granja Rentable · granjarentable.com/datos-del-lote/ · 16/12/2026</p>
+<h2>Ficha de datos del lote</h2>
+<p>Registra una especie, un destino y un lote por ficha. Añade otra por cada tanda. En engorde, anota los pesajes y la unidad. En puesta, distingue el total de huevos de los vendibles. Marca «no aplica» donde corresponda. Usa códigos anónimos. Completa esta ficha por separado. No copia los datos de la calculadora ni guarda un historial.</p>
+<div class="sheet"><div class="grid">
+<label>Especie y destino del producto<input maxlength="24" autocomplete="off"></label>
+<label>Estirpe, fase y sistema<input maxlength="24" autocomplete="off"></label>
+<label>Período, nave y código de lote<input maxlength="24" autocomplete="off"></label>
+<label>Censo diario por sexo y aves-día<input maxlength="24" autocomplete="off"></label>
+<label>Puesta y descartes o pesajes inicial y final<input maxlength="24" autocomplete="off"></label>
+<label>Pienso por grupo, saldo y pérdidas<input maxlength="24" autocomplete="off"></label>
+<label>Lote de pienso, etiqueta y base<input maxlength="24" autocomplete="off"></label>
+<label>Lisina y metionina, unidades y base<input maxlength="24" autocomplete="off"></label>
+<label>Energía, sistema y unidad<input maxlength="24" autocomplete="off"></label>
+<label>Tanda y lote reproductor de origen<input maxlength="24" autocomplete="off"></label>
+<label>Colocados, evaluables, fértiles, dudosos<input maxlength="24" autocomplete="off"></label>
+<label>Nacidos por grupo, criterio y cierre<input maxlength="24" autocomplete="off"></label>
+<label>Unidad analizada, muestreo y agrupación<input maxlength="24" autocomplete="off"></label>
+<label>Bienestar, indicador, n/N y método<input maxlength="24" autocomplete="off"></label>
+</div>
+<label>Datos faltantes, límites de interpretación y acción de verificación<textarea rows="3" maxlength="115" autocomplete="off"></textarea></label>
+<small>La ficha no envía ni guarda datos. Imprime la ficha o guárdala como PDF antes de salir. Comprueba la vista previa. En campos cortos anota solo la referencia de tu registro.</small>
+<button type="button" onclick="window.print()">Imprimir ficha o guardar en PDF</button></div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div>
+<p class="foot-brand">Granja Rentable</p>
+<p>Juan Pablo González García<br>NIF 78701119H<br>Calle Juan Rumeu García 6 bajo<br>38008 Santa Cruz de Tenerife, España</p>
+<p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
+</div>
+<div>
+<!-- pie-sitio:inicio -->
+<div class="foot-grupos">
+<div>
+<p class="foot-brand">Razas</p>
+<ul>
+<li><a href="/razas.html">Razas de gallinas</a></li>
+<li><a href="/pollos-engorde.html">Pollos de engorde</a></li>
+<li><a href="/razas.html#gallos">Gallos</a></li>
+<li><a href="/razas.html#comparar-razas">Comparar razas</a></li>
+<li><a href="/test-razas.html">¿Qué raza me conviene?</a></li>
+<li><a href="/criaderos.html">Criaderos por país</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Guías</p>
+<ul>
+<li><a href="/guias.html">Guías prácticas</a></li>
+<li><a href="/blog/">Artículos</a></li>
+<li><a href="/blog/proteina.html">Proteína y forraje</a></li>
+<li><a href="/enfermedades.html">Enfermedades</a></li>
+<li><a href="/curso.html">Curso gratis</a></li>
+<li><a href="/youtube/">Recursos de los vídeos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Ebooks y tienda</p>
+<ul>
+<li><a href="/ebooks/">Ebooks</a></li>
+<li><a href="/tienda/">Material avícola en Amazon</a></li>
+<li><a href="/comparativas.html">Comparativas con vídeo</a></li>
+<li><a href="/tienda/merchandising/">Ropa y regalos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Herramientas</p>
+<ul>
+<li><a href="/calculadora.html">Calculadora de rentabilidad</a></li>
+<li><a href="/calculadoras.html">Calculadoras y calendario</a></li>
+<li><a href="/hoja-registro-puesta.html">Hoja semanal de puesta</a></li>
+<li><a href="/lista.html">Lista y calendario</a></li>
+<li><a href="/app.html">Aplicaciones</a></li>
+<li><a href="/descargas/">Descargas gratis</a></li>
+<li><a href="/juegos.html">Juegos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Sobre y legal</p>
+<ul>
+<li><a href="/quienes-somos.html">Quiénes somos</a></li>
+<li><a href="/contacto.html">Contacto</a></li>
+<li><a href="/faq.html">Preguntas frecuentes</a></li>
+<li><a href="/cuenta.html">Mi cuenta</a></li>
+<li><a href="/afiliados.html">Afiliados</a></li>
+<li><a href="/registro.html">Regístrate</a></li>
+<li><a href="/aviso-legal.html">Aviso legal</a></li>
+<li><a href="/privacidad.html">Privacidad</a></li>
+<li><a href="/cookies.html">Cookies</a></li>
+<li><a href="/condiciones-venta.html">Condiciones de venta</a></li>
+<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>
+<li><a href="#" data-cookie-config>Configurar cookies</a></li>
+<li><a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp +34 656 267 726</a></li>
+<li><a data-social="youtube" href="https://www.youtube.com/@GranjaRentable">YouTube</a></li>
+<li><a data-social="facebook" href="https://www.facebook.com/GranjaRentable">Facebook</a></li>
+<li><a data-social="instagram" href="https://www.instagram.com/granjarentable">Instagram</a></li>
+<li><a data-social="x" href="https://x.com/juanpab10242455">X</a></li>
+<li><a data-social="tiktok" href="https://www.tiktok.com/@granjarentable">TikTok</a></li>
+</ul>
+</div>
+</div>
+<!-- pie-sitio:fin -->
+</div>
+</div>
+<p class="copy wrap">© 2026 Granja Rentable.</p>
+</footer>
+<script src="../js/config.js?v=20261214-nav"></script>
+<script src="../js/app.js?v=20261214-nav"></script>
+<script src="../js/site.js?v=20261214-nav"></script>
+</body></html>

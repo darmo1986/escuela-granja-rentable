@@ -19,10 +19,17 @@ exclude:
   - apps-script/Codigo.gs
   - apps-script/*.html
   - _archivo-tienda
+
+  - tienda
+
+  - recomendados.html
+
+  - comparativas
   - _articulos
   - blog/plantillas
   - blog/pruebas
   - blog/generar.py
+  - blog/sin_tienda.py
   - blog/verificar_publicacion.py
   - blog/README.md
   - vendor/bundle
@@ -36,3 +43,6 @@ exclude:
 # (mime-db, el listado que usa Pages para los tipos de archivo).
 include:
   - descargas
+  # Jekyll trata exclude como prefijo. No retirar estas dos rutas de compatibilidad.
+  - tienda.html
+  - comparativas.html

@@ -8,7 +8,7 @@ borrador: false
 imagen: "img/blog/enriquecimiento-gallinero-aburrimiento.webp"
 imagen_og: "img/blog/enriquecimiento-gallinero-aburrimiento-og.webp"
 imagen_alt: "Gallinas picoteando paja y bañándose en polvo dentro de un corral amplio con perchas de madera"
-actualizado: 2026-11-25
+actualizado: 2026-12-18
 fuentes:
   - "Virginia Tech Extension — How Environmental Enrichments in Chicken Houses Can Benefit Producers — https://www.pubs.ext.vt.edu/APSC/apsc-245.html"
   - "Van Staaveren et al. — A meta-analysis on the effect of environmental enrichment on feather pecking and feather damage in laying hens — https://agris.fao.org/search/en/providers/122436/records/67599a75c7a957febdfe05a9"
@@ -23,13 +23,13 @@ relacionados:
 
 Sí, en el sentido que importa: una gallina es un animal que en libertad pasaría gran parte del día buscando comida, escarbando, bañándose en polvo y explorando. Cuando el gallinero no le ofrece nada que hacer, esa energía no desaparece: se redirige. Y el destino más frecuente de esa conducta redirigida son las plumas de sus compañeras. Por eso el picaje no siempre es agresividad; muchas veces es aburrimiento con pico.
 
-El enriquecimiento ambiental es, simplemente, darle al gallinero cosas que permitan a las gallinas hacer lo que harían por naturaleza. No hace falta gastar mucho ni complicarse: paja, arena, perchas, una col colgando y algo que escarbar ya cambian el día de una gallina. Y hay datos que lo respaldan: un metaanálisis de 23 estudios concluyó que el enriquecimiento reduce el picaje y el daño en el plumaje de las ponedoras, y Virginia Tech Extension recoge que el material de forrajeo es el tipo de enriquecimiento más eficaz contra el picaje.
+El enriquecimiento ambiental es, simplemente, darle al gallinero cosas que permitan a las gallinas hacer lo que harían por naturaleza. No hace falta gastar mucho ni complicarse: paja, arena, perchas, una col colgando y algo que escarbar ya cambian el día de una gallina. Y hay datos que lo respaldan: un [metaanálisis de 23 estudios](https://agris.fao.org/search/en/providers/122436/records/67599a75c7a957febdfe05a9) concluyó que el enriquecimiento reduce el picaje y el daño en el plumaje de las ponedoras, y [Virginia Tech Extension](https://www.pubs.ext.vt.edu/APSC/apsc-245.html) recoge que el material de forrajeo es el tipo de enriquecimiento más eficaz contra el picaje.
 
 ## Forrajeo: la actividad que más calma el picaje
 
-Si solo puedes hacer una cosa, que sea esta: dales algo que buscar. En el estudio de Dixon, Duncan y Mason, las gallinas con material de forrajeo picaban menos las plumas de sus compañeras que con cualquier otro tipo de enriquecimiento, incluidos los baños de polvo y los objetos nuevos. La lógica es sencilla: si el pico está ocupado buscando grano entre la paja, no está ocupado en las plumas de otra gallina.
+Si solo puedes hacer una cosa, que sea esta: dales algo que buscar. En el [estudio de Dixon, Duncan y Mason](https://atrium.lib.uoguelph.ca/items/49f459d4-353a-468a-8974-2ca1f089ea47), las gallinas con material de forrajeo picaban menos las plumas de sus compañeras que con cualquier otro tipo de enriquecimiento, incluidos los baños de polvo y los objetos nuevos. La lógica es sencilla: si el pico está ocupado buscando grano entre la paja, no está ocupado en las plumas de otra gallina.
 
-En la práctica, esto significa esparcir cada mañana un puñado de grano por encima de una cama profunda de paja o viruta, en lugar de echarlo todo en un montón en el comedero. También funciona enterrar trozos de verdura en la paja, colgar una col o una lechuga a la altura del pico, o dejar un fardo de paja o de alfalfa para que lo deshagan poco a poco. Reparte el material por una superficie amplia: si todo está en un solo punto, las dominantes lo acaparan y las demás se quedan mirando.
+En la práctica, esto significa esparcir cada mañana un puñado de grano por encima de una cama profunda de paja o viruta, en lugar de echarlo todo en un montón en el comedero. El [código británico de bienestar de ponedoras, apartado 58](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations), propone mantener material suelto en buenas condiciones y ofrecer oportunidades para buscar alimento y darse baños de polvo. También funciona enterrar trozos de verdura en la paja, colgar una col o una lechuga a la altura del pico, o dejar un fardo de paja o de alfalfa para que lo deshagan poco a poco. Reparte el material por una superficie amplia: si todo está en un solo punto, las dominantes lo acaparan y las demás se quedan mirando.
 
 ## El baño de polvo
 
@@ -53,15 +53,4 @@ La regla es sencilla: cambia algo cada semana, aunque sea pequeño. Mover un tro
 
 No hace falta medir nada con instrumentos: los cambios se ven. En pocas semanas, un gallinero enriquecido suele mostrar menos picaje y menos plumas en el suelo, gallinas que escarban y se bañan en polvo a diario, aves más repartidas por el corral en lugar de apelotonadas junto a la puerta, y menos gallinas perseguidas o arrinconadas.
 
-Si el picaje no baja, el enriquecimiento por sí solo puede no bastar: revisa también la densidad (¿tienen espacio suficiente?), la alimentación (¿es un pienso completo para ponedoras?), la luz (¿demasiado intensa o demasiadas horas?) y la salud del lote. El enriquecimiento es una de las herramientas más baratas y eficaces que tienes, pero funciona mejor como parte de un buen manejo general. Y si aparece sangre o heridas, separa a la gallina herida, revisa el gallinero y, si el problema persiste, consulta al veterinario: el picaje grave no se arregla solo con una col colgando.
-
-## Material que te hace falta para enriquecer el gallinero
-
-Estos accesorios ofrecen oportunidades de descanso, exploración y forrajeo.
-
-- [Percha de varios niveles para 8 a 12 gallinas](../tienda/p/percha-de-varios-niveles-para-8-a-12-gallinas/) — distintos niveles para posarse.
-- [Baño de arena de zeolita para gallinas, 6 lb](../tienda/p/bano-de-arena-de-zeolita-para-gallinas-6-lb/) — sustrato para una zona de baño de polvo.
-- [Gusanos de harina secos 5 lb, premio proteico para gallinas](../tienda/p/gusanos-de-harina-secos-5-lb-premio-proteico-para-gallinas/) — premio ocasional para repartir durante el forrajeo.
-- [Columpio y puente de madera Jorewood para gallinas y patos](../tienda/p/columpio-y-puente-de-madera-jorewood-para-gallinas-y-patos/) — accesorios de madera para explorar y posarse.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Si el picaje no baja, el enriquecimiento por sí solo puede no bastar: revisa también la densidad (¿tienen espacio suficiente?), la alimentación (¿es un pienso completo para ponedoras?), la luz (¿demasiado intensa o demasiadas horas?) y la salud del lote. El enriquecimiento es una de las herramientas más baratas y eficaces que tienes, pero funciona mejor como parte de un buen manejo general. Y si aparece sangre o heridas, protege a la gallina herida, revisa el gallinero y, si el problema persiste, consulta al veterinario: el picaje grave no se arregla solo con una col colgando. La guía de [picaje en ponedoras](picaje-ponedoras.html) explica cómo observar y registrar esos episodios.

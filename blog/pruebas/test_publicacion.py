@@ -19,6 +19,10 @@ class Publicacion(unittest.TestCase):
         (self.raiz / 'blog/tema.html').write_text(self.activos)
         (self.raiz / 'blog/gallos.html').write_text('Categoría')
         self.posts = [{'slug':'tema','publicar':True}]
+        (self.raiz / 'ebooks').mkdir()
+        for rel in ('tienda.html', 'comparativas.html', 'ebooks/index.html', 'guias.html', '404.html'):
+            (self.raiz / rel).write_text('Conservar')
+        (self.raiz / 'sitemap.xml').write_text('<urlset><url><loc>https://granjarentable.com/</loc></url></urlset>')
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -28,6 +32,14 @@ class Publicacion(unittest.TestCase):
 
     def test_salida_valida(self):
         self.assertEqual(self.errores(), [])
+
+    def test_detecta_exclusion_por_prefijo_de_alias_y_razas(self):
+        for ruta in ('tienda.html', 'comparativas.html'):
+            (self.raiz / ruta).unlink()
+        self.assertEqual(self.errores(), [
+            'Falta una ruta que debe conservarse: tienda.html',
+            'Falta una ruta que debe conservarse: comparativas.html',
+        ])
 
     def test_rechaza_portada_sin_generar(self):
         (self.raiz / 'index.html').write_text('<a href="razas.html" data-slide class="is-active">Razas</a><script src="js/site.js"></script>')
@@ -44,13 +56,16 @@ class Publicacion(unittest.TestCase):
         (self.raiz / '_fuentes').mkdir()
         self.assertTrue(any('fuente interna' in e for e in self.errores()))
 
-    def test_rechaza_resenas_heredadas_en_la_tienda_construida(self):
-        tienda = self.raiz / 'tienda/p/modelo'
-        tienda.mkdir(parents=True)
-        pagina = tienda / 'index.html'
-        pagina.write_text('<a href="https://www.amazon.com/product-reviews/B00P9EJLSO?tag=granjarentabl-20">Amazon</a>')
-        self.assertTrue(any('product-reviews' in e for e in self.errores()))
-        pagina.write_text('<a href="https://www.amazon.com/dp/B00P9EJLSO?tag=granjarentabl-20">Amazon</a>')
+    def test_rechaza_tienda_y_enlaces_heredados_incluida_404(self):
+        tienda = self.raiz / 'tienda'
+        tienda.mkdir()
+        pagina = self.raiz / '404.html'
+        pagina.write_text('<a href="/tienda/">Tienda</a><a href="https://www.amazon.com/dp/EJEMPLO">Ficha</a>')
+        self.assertTrue(any('Escaparate aún incluido' in e for e in self.errores()))
+        self.assertTrue(any('404.html: destino retirado (tienda interna)' in e for e in self.errores()))
+        self.assertTrue(any('404.html: destino retirado (Amazon)' in e for e in self.errores()))
+        tienda.rmdir()
+        pagina.write_text('<a href="/ebooks/">Guías en PDF</a>')
         self.assertEqual(self.errores(), [])
 
     def test_rechaza_accion_principal_ajena_al_curso(self):

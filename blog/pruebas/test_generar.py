@@ -185,6 +185,7 @@ class Generador(unittest.TestCase):
         rutas = generar.GUIAS_HTML_SITEMAP
         base = "https://granjarentable.com/"
         for rel in rutas:
+            (self.tmp / rel).parent.mkdir(parents=True, exist_ok=True)
             (self.tmp / rel).write_text(
                 f'<html><head><link href="{base}{rel}" rel="canonical">'
                 '<meta name="robots" content="index,follow"></head></html>',
@@ -209,10 +210,10 @@ class Generador(unittest.TestCase):
             f'<link rel="canonical" href="{base}blog/otro.html">', encoding="utf-8")
         self.assertEqual(generar.generar(self.tmp), [])
         contenido = sm.read_text(encoding="utf-8")
-        for rel in rutas:
+        for rel in rutas[:2]:
             self.assertNotIn(rel, contenido)
 
-    def test_sitemap_conserva_la_tienda_y_quita_producto_fisico(self):
+    def test_sitemap_retira_tienda_y_producto_fisico(self):
         self.tmp.joinpath("sitemap.xml").write_text(
             "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n"
             "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n"
@@ -225,8 +226,8 @@ class Generador(unittest.TestCase):
         post(self.tmp, "2026-11-02-ok.md", borrador="false")
         self.assertEqual(generar.generar(self.tmp), [])
         sitemap = (self.tmp / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn("https://granjarentable.com/tienda/</loc>", sitemap)
-        self.assertIn("https://granjarentable.com/tienda/p/comedero-de-pedal/</loc>", sitemap)
+        self.assertNotIn("https://granjarentable.com/tienda/</loc>", sitemap)
+        self.assertNotIn("https://granjarentable.com/tienda/p/comedero-de-pedal/</loc>", sitemap)
         self.assertNotIn("https://granjarentable.com/producto/viejo.html", sitemap)
 
     def test_tres_posts_indexan_la_categoria(self):
@@ -540,13 +541,9 @@ class Generador(unittest.TestCase):
         self.assertNotRegex(segundo, r'<main>\s*<(?:section class="promo-carousel"|aside class="banner)')
         datos = json.loads(unescape(re.search(r'data-ofertas="([^"]+)"', segundo).group(1)))
         self.assertEqual(len({x['id'] for x in datos}), len(datos))
-        self.assertTrue(any(x['tipo'] == 'amazon' for x in datos))
+        self.assertTrue(all(x['tipo'] == 'ebook' for x in datos))
         self.assertTrue(any(x['href'].endswith('#pienso-hacer') for x in datos))
         for oferta in datos:
-            if oferta['tipo'] == 'amazon':
-                self.assertIn('amazon.com/dp/', oferta['href'])
-                self.assertIn('tag=granjarentabl-20', oferta['href'])
-                self.assertNotIn('utm_', oferta['href'])
             self.assertTrue((RAIZ / oferta['imagen']).is_file())
         self.assertLess(segundo.index('js/ofertas.js'), segundo.index('js/registro-banners.js'))
         for archivo in ["ofertas.js", "registro-banners.js"]:
@@ -555,6 +552,38 @@ class Generador(unittest.TestCase):
         actualizado = generar.colocar_banners("index.html", antiguo, RAIZ)
         self.assertIn(f"js/registro-banners.js?v={generar.VERSION_BANNERS}", actualizado)
         self.assertNotIn("v=antiguo", actualizado)
+
+    def test_banners_dos_pasadas_identicas_byte_a_byte(self):
+        # insertar_en antepone un salto a cada bloque; quitar_banners tiene
+        # que consumir exactamente ese salto, o cada pasada gana una línea
+        # en blanco en la unión. Los blancos editoriales se conservan.
+        largo = "Texto útil de la primera sección para pasar del mínimo. " * 8
+        cuerpo = (
+            '<head></head><body><main>\n<h1>Guía</h1>\n<p>Intro breve.</p>\n'
+            f'<h2>Primera</h2>\n<p>{largo}</p>\n'
+            '<h2>Segunda</h2>\n<p>Más texto.</p>\n\n\n'
+            '<div class="nota-editorial"><p>Nota</p></div>\n'
+            '<h2>Tercera</h2>\n<p>Fin.</p>\n</main></body>')
+        casos = [
+            # Compacto de ebook y hueco del tercio; sin escaparate.
+            ("guia-incubadora.html", cuerpo),
+            # Ficha heredada, sin Amazon.
+            ("razas/leghorn.html", cuerpo),
+            # Portada con marcador: carrusel en su sitio.
+            ("index.html", cuerpo.replace(
+                '<h2>Tercera</h2>', '<!-- inicio-ofertas -->\n<h2>Tercera</h2>')),
+            # Portada sin marcador: grupo y carrusel comparten punto.
+            ("index.html", cuerpo),
+            ("guias.html", cuerpo),
+        ]
+        for rel, original in casos:
+            primero = generar.colocar_banners(rel, original, RAIZ)
+            segundo = generar.colocar_banners(rel, primero, RAIZ)
+            tercero = generar.colocar_banners(rel, segundo, RAIZ)
+            self.assertIn("data-banner-ebook", primero, rel)
+            self.assertEqual(segundo.encode("utf-8"), primero.encode("utf-8"), rel)
+            self.assertEqual(tercero.encode("utf-8"), primero.encode("utf-8"), rel)
+            self.assertIn('\n\n\n<div class="nota-editorial">', segundo, rel)
 
     def test_noindex_no_entra_en_relacionados(self):
         post(self.tmp, "2026-11-02-visible.md", borrador="false", leccion="", producto="",
@@ -625,17 +654,13 @@ class Generador(unittest.TestCase):
         self.assertEqual(generar.generar(self.tmp), [])
         html = (self.tmp / "blog" / "banner.html").read_text(encoding="utf-8")
         self.assertNotIn("adsbygoogle.js", html)
-        self.assertEqual(html.count("data-banner-amazon"), 1)
-        self.assertIn('data-banner="amazon-incubacion"', html)
-        amazon = html.split("banner-amazon", 1)[1]
-        self.assertNotIn("utm_", amazon)
-        self.assertIn("Enlace de afiliado", html)
-        self.assertIn("tag=test-20", html)
-        self.assertIn('rel="sponsored nofollow noopener"', html)
+        self.assertNotIn('data-banner-amazon', html)
+        self.assertNotIn('tag=test-20', html)
         self.assertEqual(html.count("js/registro-banners.js"), 1)
         portada = (self.tmp / "index.html").read_text(encoding="utf-8")
         self.assertIn("Ebooks de Granja Rentable", portada)
-        self.assertIn("4 guías en PDF a 3 USD cada una", portada)
+        self.assertIn("Ebooks de Granja Rentable · guías en PDF a 3 USD cada una", portada)
+        self.assertNotRegex(portada, r"banner-ebook-guia[^<]*\d+ guías en PDF")
         self.assertIn("3 USD cada una", portada)
         self.assertNotIn("Pack de ebooks", portada)
         self.assertNotIn("desde 3 USD", portada)
@@ -668,6 +693,20 @@ class Generador(unittest.TestCase):
             "blog/criar-codornices-desde-cero.html",
             {"slug": "criar-codornices-desde-cero", "categoria": "ponedoras"})
         self.assertEqual(clave, "pack")
+
+    def test_respuesta_opcional_antes_de_la_promocion(self):
+        cuerpo = "## Inicio\n\nTexto.\n\n## Ejemplo\n\nEjemplo."
+        post(self.tmp, "2026-11-02-agua.md", respuesta="Mide A & B.", _cuerpo=cuerpo)
+        post(self.tmp, "2026-11-02-otro.md", _cuerpo=cuerpo)
+        self.assertEqual(generar.generar(self.tmp), [])
+        agua = (self.tmp / "blog/agua.html").read_text(encoding="utf-8")
+        otro = (self.tmp / "blog/otro.html").read_text(encoding="utf-8")
+        self.assertIn('<p class="post-respuesta">Mide A &amp; B.</p>', agua)
+        self.assertLess(agua.index('class="post-respuesta"'), agua.index("data-banner-ebook"))
+        self.assertIn('<details class="post-indice">', agua)
+        self.assertIn('href="#apartado-ejemplo"', agua)
+        self.assertNotIn('class="post-respuesta"', otro)
+        self.assertIn('<details class="post-indice" open>', otro)
 
     def test_credito_bajo_la_foto(self):
         post(self.tmp, "2026-11-02-con-credito.md", borrador="false",
@@ -715,19 +754,16 @@ class Generador(unittest.TestCase):
         self.assertIn('data-anuncio-tercio', html)
         self.assertIn('fetchpriority="high"', html)
         self.assertEqual(html.count('data-banner-ebook'), 1)
-        self.assertEqual(len(re.findall(r'data-banner="', html)), 2)
+        self.assertEqual(len(re.findall(r'data-banner="', html)), 1)
         self.assertNotIn('data-banner-puesto="completo"', html)
         self.assertNotIn('data-banner-puesto="infeed"', html)
         self.assertNotIn('data-banner-puesto="franja"', html)
         self.assertNotIn('con-lateral', html)
         self.assertNotIn('<button', html[html.index('data-anuncios-arriba'):html.index('</div>', html.index('data-anuncios-arriba'))])
-        self.assertIn('data-banner="amazon-incubacion"', html)
-        self.assertLess(html.index("data-banner-ebook"), html.index("data-banner-amazon"))
+        self.assertNotIn("data-banner-amazon", html)
         self.assertLess(html.index('data-anuncios-arriba'), html.index('panel prose post-body'))
         self.assertLess(html.index('Segundo párrafo'), html.index('data-anuncio-tercio'))
         self.assertLess(html.index('data-anuncio-tercio'), html.index('Tercer párrafo'))
-        self.assertIn('rel="sponsored nofollow noopener"', html)
-        self.assertIn('target="_blank"', html.split("banner-amazon", 1)[1])
         self.assertIn("srcset=", html)
         self.assertIn("360w", html)
         self.assertIn("720w", html)
@@ -737,7 +773,7 @@ class Generador(unittest.TestCase):
         self.assertEqual(generar.generar(self.tmp), [])
         otra = (self.tmp / "blog" / "largo.html").read_text(encoding="utf-8")
         self.assertEqual(otra.count("data-banner="), html.count("data-banner="))
-        self.assertEqual(otra.count("data-banner="), 2)
+        self.assertEqual(otra.count("data-banner="), 1)
 
 
 class ConfiguracionReal(unittest.TestCase):
@@ -750,17 +786,12 @@ class ConfiguracionReal(unittest.TestCase):
         self.assertNotIn("adsbygoogle", config)
         self.assertRegex(config, r"adsterrapilot\s*:\s*false")
 
-    def test_hueco_amazon_va_detras_del_ebook(self):
-        html = (RAIZ / "blog" / "incubacion-dia-a-dia.html").read_text(encoding="utf-8")
+    def test_guia_publica_con_ebook_y_sin_publicidad_de_tienda(self):
+        origen = (RAIZ / "blog" / "incubacion-dia-a-dia.html").read_text(encoding="utf-8")
+        html = generar.colocar_banners("blog/incubacion-dia-a-dia.html", origen, RAIZ)
         self.assertGreaterEqual(html.count("data-banner-ebook"), 1)
-        self.assertEqual(html.count("data-banner-amazon"), 1)
         self.assertLess(html.index("</h1>"), html.index("data-banner"))
-        self.assertLessEqual(len(re.findall(r'data-banner="', html)), 3)
-        self.assertGreaterEqual(html.count("data-banner-ebook"), 1)
-        self.assertEqual(html.count("data-banner-amazon"), 1)
-        self.assertLess(html.index("data-banner-ebook"), html.index("data-banner-amazon"))
-        self.assertIn("tag=granjarentabl-20", html)
-        self.assertIn('rel="sponsored nofollow noopener"', html)
+        self.assertNotIn("data-banner-amazon", html)
         self.assertNotIn("adsbygoogle", html)
         self.assertNotIn("adsterra", html.lower())
 

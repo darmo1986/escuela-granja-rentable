@@ -41,6 +41,12 @@ titulo: "Ovoscopia: cómo revisar los huevos en la incubadora"
 titulo_seo: "Ovoscopia: cómo revisar los huevos en la incubadora"
 descripcion: "Cuándo mirar los huevos al trasluz, qué ver el día 7 y qué huevos sacar, con los datos de la lección L03."
 categoria: incubacion
+especies:
+  - gallinas
+temas:
+  - incubacion
+  - manejo
+nivel: inicio
 fecha: 2026-11-02
 borrador: true
 leccion: l03
@@ -62,7 +68,30 @@ El texto va aquí, en párrafos.
 - Una idea por línea.
 ```
 
-`categoria` es una de estas: `ponedoras`, `engorde`, `incubacion`, `salud`, `alimentacion`, `negocios`, `codornices`. En la web se leen **Gallinas ponedoras**, **Pollos de engorde**, **Incubación**, **Salud**, **Alimentación**, **Negocios con gallinas** y **Cuidados de codornices**.
+### Categorías y filtros
+
+Elige una categoría principal. La URL sigue saliendo del nombre del fichero y no depende de la categoría, el nivel ni las etiquetas.
+
+| Valor de `categoria` | Sección |
+| --- | --- |
+| `engorde` | Pollos de engorde |
+| `ponedoras` | Gallinas ponedoras |
+| `codornices` | Cuidados de codornices |
+| `incubacion` | Incubación |
+| `salud` | Salud |
+| `alimentacion` | Alimentación |
+| `negocios` | Negocios con gallinas |
+| `gallos` | Gallos, cuidados y manejo |
+
+Para publicar un artículo nuevo, completa también los tres campos del ejemplo. Un borrador puede dejarlos fuera mientras se prepara. Si los incluyes, el generador los valida también en borradores.
+
+- `especies` es una lista de uno o más valores distintos entre `pollos`, `gallinas`, `codornices`, `patos`, `pavos` y `general`. Indica solo las aves a las que se aplica el contenido. Usa `general` cuando la fuente no distinga una especie.
+- `temas` admite entre uno y tres valores distintos entre `empezar`, `alimentacion`, `incubacion`, `salud`, `instalaciones`, `manejo`, `negocio-profesional`, `normativa`, `material`, `calculadoras` y `razas-huevos`.
+- `nivel` admite un único valor entre `inicio`, `pequena`, `mediana`, `grande-profesional` y `todos`. Es una orientación de lectura. Los umbrales legales dependen del territorio y de la actividad.
+
+Escribe las listas con dos espacios y un guion por valor, como en el ejemplo. Los artículos anteriores conservan sus direcciones y heredan los campos de `blog/plantillas/clasificacion.json`, un inventario editorial excluido de la publicación. Los campos del Markdown tienen prioridad sobre la clasificación anterior. Un archivo antiguo sin ningún campo ni ficha aún se puede generar. Aparecerá en «Otras lecturas» sin atribuirle una especie ni un nivel. Si añades un campo, debes completar el resto antes de publicar. La prueba de cobertura exige una clasificación completa de todos los artículos públicos del repositorio.
+
+El índice principal mantiene el orden de fecha. Cada categoría agrupa las publicaciones por nivel y ofrece enlaces sin JavaScript. El buscador local de los listados también encuentra recursos y guías con canónica propia. Las categorías vacías redirigen al blog y quedan fuera del menú y del sitemap. Los filtros tampoco generan páginas nuevas. Las guías antiguas de nidales y compra de huevos fértiles conservan sus dos HTML y se enlazan desde sus respectivas categorías. Antes de crear una sección nueva comprueba que al menos seis piezas sustanciales cubran una intención distinta.
 
 Di siempre **pollos de engorde**. No uses «pollo de carne» ni «broiler».
 

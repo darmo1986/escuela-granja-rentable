@@ -1,9 +1,10 @@
 ---
-titulo: "Alimento casero vs balanceado para gallinas"
-titulo_seo: "Alimento casero vs balanceado para gallinas"
-descripcion: "Números en mano: qué proteína, calcio y energía aporta lo casero frente al balanceado, por qué cae la puesta y el modelo mixto que funciona."
+titulo: "Alimento casero o balanceado para gallinas ponedoras"
+titulo_seo: "Alimento casero o balanceado para gallinas ponedoras"
+descripcion: "Cómo comparar un alimento completo con una mezcla de granja, revisar qué aportan el pastoreo y las sobras y calcular el costo sin prometer huevos."
 categoria: alimentacion
 fecha: 2026-10-06
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/alimento-casero-vs-balanceado-foto.webp"
 imagen_og: "img/blog/alimento-casero-vs-balanceado-foto-og.webp"
@@ -15,125 +16,73 @@ relacionados:
   - alimentacion-gallinas-ponedoras
 ---
 
-## La pregunta que todos se hacen
+**Puedes preparar alimento en la granja, pero necesitas saber qué aporta la mezcla completa.** Una fórmula preparada en casa con asesoría y un balde con maíz, pan y hojas del huerto son dos cosas muy distintas. Si hoy solo cuentas con el balde, elige un alimento completo para la etapa de tus aves antes de intentar sustituirlo.
 
-¿Puedo alimentar a mis gallinas solo con lo que tengo en casa? Maíz, restos de cocina, verduras del huerto, pan duro... Es una pregunta lógica, porque el alimento es el mayor gasto de una granja pequeña. Pero la respuesta hay que darla con números, no con intuición: una gallina ponedora es una máquina de producir huevos y cada huevo le exige unas cantidades concretas de proteína, calcio y energía. Si la dieta no las cubre, la puesta cae, la cáscara se afina y la gallina adelgaza.
+Hay una pregunta que sirve tanto para quien compra como para quien mezcla. ¿Qué dato te permite afirmar que con eso cubres lo que necesita una gallina en puesta?
 
-Esto no significa que lo casero sea malo. Significa que lo casero, solo, casi nunca alcanza, y que el modelo que mejor funciona es mixto: balanceado como base y casero como complemento.
+## Qué comprobar antes de elegir
 
-## Lo que necesita una gallina ponedora cada día
+La [Universidad de Kentucky, en su guía de nutrición avícola](https://afs.mgcafe.uky.edu/extension/poultry/nutrition), explica que al preparar alimento en la granja hay que considerar las mismas necesidades que al comprarlo completo. Entre ellas están la energía, la proteína y sus aminoácidos, las grasas, las vitaminas y los minerales. Dos ingredientes pueden aportar cantidades parecidas de proteína y diferir en los aminoácidos que contienen.
 
-| Necesidad diaria | Cantidad orientativa |
+| Opción | Qué necesitas comprobar |
 | --- | --- |
-| Consumo total de alimento | 115 a 125 gramos por gallina y día |
-| Proteína en la dieta | 16 a 18 por ciento |
-| Calcio en la dieta | 3,5 a 4 por ciento |
-| Energía | Alrededor de 2.800 kilocalorías por kilo de alimento |
-| Agua | Alrededor de medio litro por gallina y día |
-| Huevos esperados con dieta correcta | 5 a 6 por semana en plena puesta |
+| Alimento comprado | La etiqueta identifica el producto como completo y adecuado para tus aves en esa etapa. |
+| Fórmula preparada en la granja | Tienes la fórmula revisada, los ingredientes que especifica y los medios para pesarlos y mezclarlos. |
+| Granos y sobras variables | Conoces lo que echaste hoy al balde. Queda por saber cuánto aporta y qué parte come cada ave. |
 
-Cada huevo lleva unos 6 gramos de proteína y unos 2 gramos de calcio en la cáscara. Si la gallina no los come, los saca de su cuerpo: primero baja la puesta, luego adelgaza y luego se queda sin reservas en los huesos. Por eso una dieta pobre no se nota el primer día, se nota a las tres semanas, cuando la puesta ya cayó y cuesta remontarla.
+**Si compras el alimento**, busca a qué aves va dirigido y cómo se usa. La [guía de la Universidad Estatal de Oregón sobre alimentación de ponedoras](https://extension.oregonstate.edu/catalog/pub/pnw477?reference=catalog) distingue las fórmulas de crecimiento de las de puesta, que tienen un aporte de calcio diferente. Si crías pollitas y gallinas adultas juntas, cuéntaselo al proveedor antes de elegir el saco. Confirma cómo vas a evitar que un grupo consuma la ración del otro.
 
-## Qué aporta realmente el alimento casero
+**Si preparas la mezcla**, pide a un especialista en nutrición avícola que revise la fórmula con los ingredientes disponibles en tu zona. La [guía de Alabama sobre preparación de alimento en la granja](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/) señala que debes conocer los nutrientes de los ingredientes y las necesidades de las aves según su edad. También advierte que puede hacer falta equipo adicional.
 
-| Alimento casero | Proteína aproximada | Papel en la dieta |
-| --- | --- | --- |
-| Maíz en grano | 8 a 9 por ciento | Energía, pero poca proteína |
-| Trigo | 11 a 13 por ciento | Energía y algo más de proteína |
-| Restos de verduras y hortalizas | 1 a 3 por ciento | Vitaminas y entretenimiento, casi sin proteína |
-| Pan duro | 8 a 10 por ciento | Energía, sin calcio útil |
-| Restos de cocina variados | Muy variable | Impredecible, a veces con sal o grasa |
-| Pastoreo e insectos | Variable, buen complemento | Proteína extra y yema más intensa |
-| Cáscara de huevo triturada | Calcio, casi sin proteína | Aporte de calcio, no de proteína |
+## Qué harías si te falta un ingrediente
 
-El problema se ve claro: una mezcla casera típica a base de maíz y restos ronda el 9 al 11 por ciento de proteína, muy lejos del 16 al 18 por ciento que necesita una ponedora. El maíz da energía, pero no construye huevos. Y los restos de cocina, por buenos que sean, no aportan el calcio que exige la cáscara: una gallina que come solo restos puede poner huevos blandos aunque coma mucho.
+Imagina que un productor tiene una fórmula para sus ponedoras. El proveedor se queda sin la harina de soya que utiliza y le ofrece otra harina vegetal. Los sacos pesan lo mismo y la cifra de proteína se parece. ¿Puede hacer el cambio kilo por kilo?
 
-## La comparativa, con números
+Antes de aceptar, conviene reunir la ficha de cada producto y la versión de la fórmula en uso. Además de los aminoácidos, revisa qué representa la cifra impresa. La [Universidad de Kentucky, en el apartado sobre análisis garantizado](https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ASC216.pdf), aclara que un valor mínimo de la etiqueta marca un límite. El contenido exacto del lote puede ser distinto.
 
-| Aspecto | Solo casero | Solo balanceado | Mixto recomendado |
-| --- | --- | --- | --- |
-| Proteína de la dieta | 9 a 11 por ciento | 16 a 18 por ciento | 16 a 18 por ciento |
-| Calcio de la dieta | Menos del 1 por ciento | 3,5 a 4 por ciento | 3,5 a 4 por ciento |
-| Puesta esperada | 2 a 3 huevos por semana | 5 a 6 huevos por semana | 5 a 6 huevos por semana |
-| Calidad de cáscara | Fina, blanda, roturas | Firme y uniforme | Firme y uniforme |
-| Regularidad | Muy variable según el día | Estable | Estable |
-| Riesgo de carencias | Alto | Bajo | Bajo |
-| Aprovechamiento de restos | Total | Ninguno | Bueno, como complemento |
-| Trabajo diario | Alto, hay que mezclar y vigilar | Bajo | Medio |
+Con esos datos, pregunta a quien formuló la ración si el cambio es viable y qué otros ingredientes tendría que revisar. Mientras no tengas una respuesta, evita improvisar la sustitución. Si el proveedor original tarda en reponer el producto, deja prevista una alternativa completa adecuada para ese grupo.
 
-La diferencia de puesta lo dice todo: con una dieta pobre, una gallina puede poner la mitad que con una dieta correcta. Y no es solo cantidad: los huevos salen más pequeños, con cáscara fina y con yema pálida si falta variedad. El ahorro en alimento se pierde en huevos que no se ponen.
+Para poder repetir una mezcla revisada, conserva una hoja por partida.
 
-## Por qué el balanceado funciona
+- **Aves de destino.** Identifica el grupo y su etapa, además de la fecha y la versión de la fórmula.
+- **Ingredientes.** Anota el nombre de cada producto, su procedencia y el lote del envase. Conserva las etiquetas.
+- **Pesaje.** Compara el peso previsto de cada ingrediente con el que agregaste. Descuenta el recipiente cada vez.
+- **Resultado.** Registra el peso final y quién preparó la mezcla. Si faltó un ingrediente o hubo un error, identifica esa partida y consulta antes de ofrecerla.
 
-El alimento balanceado para ponedoras no es un invento comercial: es una fórmula que reúne en cada bocado la proteína, el calcio, la energía, las vitaminas y los aminoácidos que la gallina necesita. Por eso la gallina puede comer 120 gramos y tenerlo todo cubierto, sin que el cuidador tenga que calcular nada. Además, el calcio viene en el tamaño de partícula adecuado y la vitamina D3 viene incluida, que es la que permite absorber ese calcio.
+Que coincidan los kilos finales solo confirma el peso. Si pusiste de más de un ingrediente y de menos de otro, la balanza del último paso puede dar exactamente lo esperado.
 
-Eso no significa que el balanceado sea perfecto para todo. Una gallina encerrada que solo come balanceado y no pastorea pone huevos correctos pero con menos color en la yema y menos variedad en la dieta. Ahí es donde lo casero brilla como complemento.
+## Qué hacer con el pastoreo y las sobras
 
-## El modelo mixto: lo mejor de los dos
+En un patio puede haber semillas e insectos en abundancia en una época y muy pocos en otra. La [Universidad Estatal de Oregón explica cómo varía el aporte del pastoreo](https://smallfarms.oregonstate.edu/smallfarms/feeding-pastured-poultry) y recomienda mantener alimento preparado disponible también para las aves que salen al campo. Para identificar otras fuentes de alimento, consulta las guías de [proteína y forraje](proteina.html).
 
-El modelo que recomendamos es sencillo y funciona en granjas pequeñas de cualquier tamaño:
+Con las sobras hay una decisión previa. Comprueba con la autoridad agropecuaria local si está permitido usarlas y bajo qué condiciones. Si desconoces los ingredientes o su conservación, déjalas fuera. La [extensión de Alabama, en su apartado sobre granos, premios y sobras](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/), explica que estos extras pueden desplazar alimento completo. No necesitas aprovechar cada resto de cocina en el gallinero.
 
-- **El 80 al 90 por ciento de la dieta es balanceado de ponedoras**, disponible todo el día en comederos limpios y a la sombra.
-- **El 10 al 20 por ciento restante es casero:** verduras, hortalizas, restos de fruta, hierba y pastoreo. Se ofrece a media mañana o por la tarde, después de que las gallinas ya comieron su ración base.
-- **El calcio, siempre aparte:** conchilla de ostra molida o cáscara de huevo triturada y tostada en un recipiente separado, para que cada gallina tome lo que necesite. Nunca mezclado con el pienso.
-- **Agua limpia siempre:** medio litro por gallina y día, el doble con calor. Sin agua, no hay puesta en 24 horas.
+Si guardas grano o balanceado, reserva un espacio seco, protegido del sol, los roedores y los insectos, como indica esa misma guía en su apartado de almacenamiento. Identifica los envases para saber qué producto estás usando cuando abras el siguiente saco.
 
-Con este modelo, las gallinas mantienen la puesta del balanceado y ganan la variedad, el color de yema y el bienestar del pastoreo y los restos. Y el gasto en alimento baja un poco, sin poner en riesgo la producción.
+## Cómo saber si el ahorro es real
 
-## Errores frecuentes con lo casero
+Supón que al cierre del mes compraste menos balanceado, pero usaste maíz de tu propia cosecha. ¿Cuánto te ahorraste? La factura del comercio solo muestra lo que dejaste de comprar allí.
 
-- **El pan como base:** el pan llena pero no alimenta. Como complemento ocasional vale; como base, desploma la proteína de la dieta.
-- **Restos salados o con grasa:** la sal en exceso y las frituras dañan a las gallinas. Los restos deben ser frescos, sin sal añadida y sin comida en mal estado.
-- **Judías crudas, aguacate y chocolate:** no son alimento para gallinas. Las judías deben ir cocidas, y el aguacate y el chocolate son tóxicos.
-- **Grano guardado húmedo:** el maíz o el trigo con humedad crían hongos y micotoxinas que enferman al lote. Guarda el grano seco, ventilado y a cubierto.
-- **Dar lo casero por la mañana antes del balanceado:** las gallinas se llenan con lo sabroso y dejan el alimento completo. Primero el balanceado, luego el complemento.
-- **Cáscaras de huevo enteras o sin triturar:** si la gallina asocia el huevo entero con comida, puede empezar a picar sus propios huevos. Siempre trituradas y tostadas.
+Para comparar opciones que ya revisaste con el especialista, usa el mismo periodo y el mismo grupo de aves. Separa lo que pagaste en efectivo del valor que asignas a tus propios recursos.
 
-## Una ración de ejemplo para 10 gallinas
+- Calcula cuánto alimento utilizaste. Suma las existencias iniciales y las entradas del periodo, y resta lo que aún tienes al cierre. Anota por separado pérdidas y descartes.
+- Para la opción casera, incluye el grano propio, los demás ingredientes, el transporte, la molienda, la mezcla y tu tiempo. Si ya contaste el valor del grano dentro de la mezcla, evita sumarlo otra vez.
+- Registra los huevos que pudiste aprovechar y separa los rotos. Divide el costo de alimentación del periodo entre los huevos aprovechables, siempre que los haya. El resultado solo cubre la alimentación.
 
-| Momento | Qué ofrecer | Cantidad orientativa |
-| --- | --- | --- |
-| Mañana | Balanceado de ponedoras | 1,2 kilos en total, disponible todo el día |
-| Media mañana | Verduras, hortalizas y restos frescos | Unos 300 a 400 gramos en total |
-| Tarde | Pastoreo o hierba fresca | Libre, si hay patio |
-| Siempre | Conchilla o cáscara triturada, aparte | A voluntad, en recipiente separado |
-| Siempre | Agua limpia y fresca | Unos 5 litros al día para las 10 |
-
-Esta ración es orientativa: ajusta según el tamaño de tus gallinas, el clima y la puesta real. Si la puesta baja, revisa primero la proteína y el calcio antes de buscar otras causas.
-
-## La conclusión en una frase
-
-Lo casero alimenta, entretiene y abarata, pero no sustituye a una dieta completa; el balanceado asegura la puesta y lo casero la enriquece. Juntos, en la proporción correcta, dan gallinas sanas, huevos firmes y un gasto bajo control.
-
-Un insecto, una lombriz o un forraje no convierten una mezcla casera en pienso completo. Las guías de cultivo están en [proteína y forraje](proteina.html).
-
-Si quieres aprender a formular raciones y a leer una etiqueta de alimento, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) dedica lecciones completas a la alimentación de ponedoras.
+Una diferencia entre meses merece revisión. La [guía de Oregón sobre cambios de puesta](https://extension.oregonstate.edu/pub/pnw-565x) recoge otros factores, como la luz, la muda y la salud. Si comparas momentos distintos del ciclo de las gallinas, el costo por huevo puede cambiar aunque la receta siga igual.
 
 ## Preguntas frecuentes
 
-### ¿Puedo alimentar a mis gallinas solo con comida casera?
+### ¿Cuánto alimento completo puedo sustituir por comida casera?
 
-Lo casero, solo, casi nunca alcanza. El modelo que mejor funciona es mixto: balanceado como base y casero como complemento.
+Sin conocer la composición de ambas opciones no puedes deducirlo. Si el saco indica que se ofrece como ración completa, respeta ese uso. Si tienes grano propio, revisa [qué cambia al agregar maíz al pienso](mezclar-pienso-maiz-proporciones.html).
 
-### ¿Qué proporción de balanceado y casero se recomienda?
+### ¿Basta con agregar calcio a una mezcla de granos?
 
-El 80 al 90 por ciento de la dieta es balanceado de ponedoras, y el 10 al 20 por ciento restante es casero: verduras, hortalizas, restos de fruta, hierba y pastoreo.
+Seguirían pendientes los demás nutrientes de la fórmula. Pide una revisión del conjunto antes de incorporar complementos. Si ya usas un alimento completo, lleva su etiqueta a la consulta.
 
-### ¿Cuándo conviene dar el alimento casero?
+### ¿Cuántos huevos voy a conseguir con cada opción?
 
-A media mañana o por la tarde, después de que las gallinas ya comieron su ración base. Si se da por la mañana antes del balanceado, las gallinas se llenan con lo sabroso y dejan el alimento completo.
+Una lista de ingredientes no permite predecir la puesta semanal. Lleva un registro del grupo y anota cualquier cambio en el alimento o el manejo. Si la producción cae de golpe o hay aves decaídas, consulta al veterinario sin esperar al cierre de tus cuentas.
 
-### ¿Dónde se pone el calcio?
-
-Siempre aparte: conchilla de ostra molida o cáscara de huevo triturada y tostada en un recipiente separado, para que cada gallina tome lo que necesite. Nunca mezclado con el pienso.
-
-## Material que te hace falta para organizar una alimentación equilibrada
-
-Compara alimentos de puesta y mantén separados los complementos que correspondan.
-
-- [Pienso de puesta Scratch and Peck en migas (25 lb)](../tienda/p/pienso-de-puesta-scratch-and-peck-en-migas-25-lb/) — opción de pienso de puesta en migas.
-- [Pienso ecológico de puesta Kalmbach 17 % en pellets](../tienda/p/pienso-ecologico-de-puesta-kalmbach-17-en-pellets/) — alternativa de puesta en pellets para comparar etiquetas.
-- [Grit de cuarcita Mile Four para crecimiento y puesta, 4 lb](../tienda/p/grit-de-cuarcita-mile-four-para-crecimiento-y-puesta-4-lb/) — grit insoluble para la trituración de alimentos cuando sea necesario.
-- [Comedero doble para grit y concha de ostra para gallinas](../tienda/p/comedero-doble-para-grit-y-concha-de-ostra-para-gallinas/) — recipiente para ofrecer grit y concha de ostra por separado.
-
-[Ver todo el material para el gallinero →](../tienda/)
+En el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) puedes repasar el paso de la pollita a la puesta y el manejo de las ponedoras.

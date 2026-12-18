@@ -13,9 +13,12 @@ relacionados:
   - alimentacion-gallos-adultos
   - reducir-desperdicio-pienso
   - pienso-iniciador-pollitos
+actualizado: 2026-12-17
+fuentes:
+  - "University of Georgia, UGA Extension: nutrición de la bandada de traspatio; por qué la edad y la finalidad determinan el alimento."
 ---
 
-Cuando conviven pollitos, pollitas y gallinas en puesta, un único comedero resulta cómodo para quien cuida el gallinero. Sin embargo, no garantiza que cada grupo reciba la formulación que necesita. La solución empieza por identificar grupos y controlar quién llega a cada alimento.
+Cuando conviven pollitos, pollitas y gallinas en puesta, un único comedero resulta cómodo para quien cuida el gallinero. Sin embargo, no garantiza que cada grupo reciba la formulación que necesita. La [guía de nutrición de bandadas de traspatio de la University of Georgia](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/) lo explica por la base: la edad y la finalidad del ave determinan el alimento, y el ejemplo clásico del choque es el calcio, porque el pienso de puesta lo lleva alto para la cáscara y ese exceso daña a pollitos y pollitas que aún no ponen. La solución empieza por identificar grupos y controlar quién llega a cada alimento.
 
 ## Haz un mapa del gallinero
 
@@ -58,13 +61,3 @@ No. El crecimiento y el mantenimiento adulto son situaciones distintas. Tienes u
 
 La [guía de Georgia sobre nutrición de pequeñas bandadas](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/) explica por qué edad y finalidad importan. Para las fases iniciales, consulta [cómo elegir pienso de inicio](pienso-iniciador-pollitos.html). El mapa y las comprobaciones anteriores son una propuesta de organización, no una formulación nutricional.
 
-## Material que te hace falta para separar la alimentación por edades
-
-Organiza puntos de alimentación y comprueba qué aves acceden a cada producto.
-
-- [Comedero RentACoop Chick2Chicken de 10 lb y cuatro bocas medianas](../tienda/p/comedero-rentacoop-chick2chicken-de-10-lb-y-cuatro-bocas-medianas/) — recipiente con varios puntos de acceso cuya altura y tamaño deben adaptarse al grupo.
-- [Pienso Mile Four de crecimiento en grano entero, 2 lb](../tienda/p/pienso-mile-four-de-crecimiento-en-grano-entero-2-lb/) — opción de crecimiento para el grupo cuya fase coincida con la etiqueta.
-- [Pienso Mile Four de grano entero para ponedoras, 2 lb](../tienda/p/pienso-mile-four-de-grano-entero-para-ponedoras-2-lb/) — opción destinada a las ponedoras, no a los pollitos.
-- [Comedero doble para grit y concha de ostra para gallinas](../tienda/p/comedero-doble-para-grit-y-concha-de-ostra-para-gallinas/) — permite separar el grit del aporte de calcio.
-
-[Ver todo el material para el gallinero →](../tienda/)

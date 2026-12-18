@@ -16,6 +16,22 @@ class EbooksVenta(unittest.TestCase):
         self.html = re.sub(r"<!--.*?-->", "", html.split("<script>", 1)[0], flags=re.S)
         self.menu = MENU.read_text(encoding="utf-8")
 
+    def test_disponibilidad_del_selector(self):
+        selector = self.html.split('<section class="ebook-selector"', 1)[1].split('</section>', 1)[0]
+        self.assertIn('Siete guías en PDF, todas disponibles.', selector)
+        enlaces = re.findall(r'<a href="#([^"]+)"', selector)
+        compra = set(re.findall(r'data-stripe-ebook="([^"]+)"', self.html))
+        muestras = set(re.findall(r'data-muestra-ebook="([^"]+)"', self.html))
+        proximas = {clave for clave, ficha in re.findall(
+            r'<section class="ebook-venta" id="([^"]+)">(.*?)</section>', self.html, re.S)
+            if 'class="ebook-proximamente" disabled' in ficha}
+        self.assertEqual(len(enlaces), 7)
+        self.assertEqual(len(compra), 7)
+        self.assertEqual(muestras, compra)
+        self.assertEqual(len(proximas), 0)
+        self.assertTrue(compra.isdisjoint(proximas))
+        self.assertCountEqual(enlaces, compra | proximas)
+
     def test_siete_ebooks_a_tres_y_premium_a_29(self):
         self.assertIn("Cada ebook disponible cuesta 3,00 USD.", self.html)
         self.assertIn('href="../premium.html"', self.html)
@@ -31,8 +47,8 @@ class EbooksVenta(unittest.TestCase):
         self.assertNotIn("Honey Trading", self.html)
         self.assertNotIn("Los cuatro", self.html)
         self.assertNotIn("los cuatro", self.html)
-        self.assertEqual(len(re.findall(r'<p class="precio">3,00 USD</p>', self.html)), 11)
-        self.assertEqual(len(re.findall(r"<strong>3,00 USD</strong>", self.html)), 11)
+        self.assertEqual(len(re.findall(r'<p class="precio">3,00 USD</p>', self.html)), 7)
+        self.assertEqual(len(re.findall(r"<strong>3,00 USD</strong>", self.html)), 7)
         self.assertEqual(len(re.findall(r'<p class="precio">29 €</p>', self.html)), 1)
         self.assertNotIn("2,00 USD", self.html)
         self.assertNotIn("5,00 USD", self.html)
@@ -69,7 +85,7 @@ class EbooksVenta(unittest.TestCase):
             "guia-empezar": "Guía para empezar tu granja",
             "alimenta-ponedoras": "Alimenta bien a tus ponedoras",
         }
-        self.assertEqual(self.html.count("Foto: Envato Elements"), 9)
+        self.assertEqual(self.html.count("Foto: Envato Elements"), 5)
         fotos = {
             "pienso-hacer": "Granjero echando avena en el comedero",
             "pienso-elegir": "Gallina en el comedero",
@@ -106,38 +122,40 @@ class EbooksVenta(unittest.TestCase):
         self.assertNotIn("nav-extra", enlace.group(0))
         self.assertIn('href="/ebooks/"', enlace.group(0))
 
-    def test_proteina_cuatro_fichas_a_tres_dolares(self):
+    def test_proteina_cuatro_fichas_ocultas_sin_venta(self):
+        # 18-dic-2026: los manuales de proteína existen, pero su pago no está
+        # activado; las fichas quedan comentadas en el HTML (fuera de la vista)
+        # y no se anuncian como «Próximamente» ni en PreOrder.
         import json
-        for clave, paginas in (("grillos", 41), ("mosca-soldado", 33), ("gusanos", 41), ("plantas-proteicas", 41)):
-            self.assertIn(f'id="{clave}"', self.html)
-            self.assertIn(f'src="../img/portadas-envato/{clave}.webp"', self.html)
-            self.assertIn(f"Ebook · PDF · {paginas} páginas", self.html)
-            self.assertIn(f'href="#{clave}"', self.html)
-            self.assertEqual(('data-stripe-ebook="%s"' % clave in self.html), False)
-        self.assertEqual(self.html.count("Próximamente</button>"), 4)
+        for clave in ("grillos", "mosca-soldado", "gusanos", "plantas-proteicas"):
+            self.assertNotIn(f'id="{clave}"', self.html)
+            self.assertNotIn(f'href="#{clave}"', self.html)
+        self.assertEqual(self.html.count("Próximamente</button>"), 0)
+        self.assertNotIn("Próximamente", self.html)
         bruto = PAGINA.read_text(encoding="utf-8")
-        datos = json.loads(re.search(r'<script type="application/ld[+]json">(.*?)</script>', bruto, re.S).group(1))
-        if datos.get("@type") == "CollectionPage":
-            lista = datos["mainEntity"]
-            self.assertEqual(lista["@type"], "ItemList")
-            elementos = lista["itemListElement"]
-            self.assertEqual(lista["numberOfItems"], len(elementos))
-            self.assertEqual(len(elementos), 11)
-            visibles = re.findall(r'<section class="ebook-venta" id="([^"]+)">.*?<h2[^>]*>(.*?)</h2>', self.html, re.S)
-            self.assertEqual(
-                [(n["url"].rsplit("#", 1)[1], n["name"]) for n in elementos],
-                [(slug, unescape(titulo)) for slug, titulo in visibles],
-            )
-            self.assertEqual([n["position"] for n in elementos], list(range(1, 12)))
-            return
-        productos = [n for n in datos["@graph"] if n["@type"] == "Product"]
-        self.assertEqual(len(productos), 11)
-        for n in productos:
-            self.assertEqual(n["offers"]["price"], "3.00")
-            self.assertEqual(n["offers"]["priceCurrency"], "USD")
-        nuevos = [n for n in productos if n["url"].rsplit("#", 1)[1] in ("grillos", "mosca-soldado", "gusanos", "plantas-proteicas")]
-        self.assertEqual(len(nuevos), 4)
-        self.assertTrue(all(n["offers"]["availability"] == "https://schema.org/PreOrder" for n in nuevos))
+        for clave in ("grillos", "mosca-soldado", "gusanos", "plantas-proteicas"):
+            self.assertIn(f'id="{clave}"', bruto)  # la ficha sigue en el archivo, comentada
+        bloques = re.findall(r'<script type="application/ld[+]json">(.*?)</script>', bruto, re.S)
+        self.assertEqual(len(bloques), 1)
+        datos = json.loads(bloques[0])
+        self.assertEqual(datos["@type"], "CollectionPage")
+        self.assertNotRegex(bloques[0], r'"@type"\s*:\s*"(?:Product|Offer)"')
+        lista = datos["mainEntity"]
+        self.assertEqual(lista["@type"], "ItemList")
+        elementos = lista["itemListElement"]
+        self.assertEqual(lista["numberOfItems"], 7)
+        self.assertEqual(len(elementos), 7)
+        visibles = re.findall(
+            r'<section class="ebook-venta" id="([^"]+)">.*?<h2[^>]*>(.*?)</h2>',
+            self.html, re.S,
+        )
+        self.assertEqual(
+            [(n["url"], n["name"]) for n in elementos],
+            [("https://granjarentable.com/ebooks/#" + slug, unescape(titulo))
+             for slug, titulo in visibles],
+        )
+        self.assertEqual([n["@type"] for n in elementos], ["ListItem"] * 7)
+        self.assertEqual([n["position"] for n in elementos], list(range(1, 8)))
 
 
 if __name__ == "__main__":

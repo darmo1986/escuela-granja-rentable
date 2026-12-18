@@ -8,7 +8,7 @@ borrador: false
 imagen: "img/blog/ratas-gallinero-control-seguro.webp"
 imagen_og: "img/blog/ratas-gallinero-control-seguro-og.webp"
 imagen_alt: "Gallinero de madera bien cerrado con malla metálica y el pienso guardado en un recipiente hermético"
-actualizado: 2026-11-25
+actualizado: 2026-12-17
 fuentes:
   - "Engormix — Control de roedores en explotaciones avícolas — https://www.engormix.com/avicultura/control-plagas-avicultura/control-roedores-explotaciones-planteles_a53164/"
   - "Granja Online — ¿Cómo eliminar las ratas en el gallinero? — https://www.granjaonline.es/como-eliminar-las-ratas-en-el-gallinero/"
@@ -22,7 +22,7 @@ relacionados:
 
 Las ratas y los ratones llegan al gallinero por comida, agua y un refugio cálido y seco. El pienso siempre disponible, los bebederos y la cama mullida hacen del gallinero un lugar ideal para ellos, sobre todo de noche, que es cuando más activos están. Ver una rata de día no es buena señal: si se dejan ver a plena luz suele haber ya una población grande.
 
-No hace falta entrar en pánico al ver la primera, pero sí conviene actuar pronto. Las ratas se reproducen muy rápido, roban pienso y huevos, muerden a los pollitos, estresan a las gallinas y pueden transmitir enfermedades. La prevención y las trampas mecánicas, bien usadas, resuelven la mayor parte de los casos en una granja familiar.
+No hace falta entrar en pánico al ver la primera, pero sí conviene actuar pronto. Las ratas se reproducen muy rápido, roban pienso y huevos, muerden a los pollitos, estresan a las gallinas y pueden transmitir enfermedades. La prevención y las trampas mecánicas, bien usadas, resuelven la mayor parte de los casos en una granja familiar. Las guías de control de roedores en explotaciones avícolas, como la de [Engormix](https://www.engormix.com/avicultura/control-plagas-avicultura/control-roedores-explotaciones-planteles_a53164/), ordenan el trabajo igual: primero quitarles comida y refugio, después cerrar accesos, y la captura como complemento, no al revés.
 
 ## Cómo detectarlas a tiempo
 
@@ -39,7 +39,7 @@ Anota dónde ves cada señal: ese mapa te dice por dónde entran y dónde actuar
 
 El primer daño es económico: las ratas comen pienso todos los días y contaminan mucho más de lo que comen con orina y excrementos. Un pienso contaminado no se debe aprovechar: hay que retirarlo, porque puede llevar gérmenes a las gallinas.
 
-El segundo daño es sanitario. Los roedores pueden portar y transmitir patógenos como Salmonella y Pasteurella multocida, la bacteria del cólera aviar, además de llevar ácaros y pulgas al gallinero. Si tus gallinas enferman con síntomas que no reconoces, consulta con un veterinario, que es quien puede diagnosticar y decidir el tratamiento.
+El segundo daño es sanitario. Los roedores pueden portar y transmitir patógenos como Salmonella y Pasteurella multocida, la bacteria del cólera aviar, además de llevar ácaros y pulgas al gallinero; la guía de Engormix citada arriba incluye esos mismos riesgos entre los motivos para mantener un programa continuo de control en granjas avícolas. Si tus gallinas enferman con síntomas que no reconoces, consulta con un veterinario, que es quien puede diagnosticar y decidir el tratamiento.
 
 El tercer daño es directo: las ratas roban huevos recién puestos, atacan a los pollitos y pueden morder las patas de las gallinas mientras duermen. Además, su sola presencia estresa al lote: unas gallinas estresadas comen peor, ponen menos y se defienden peor de cualquier enfermedad.
 
@@ -47,7 +47,7 @@ El tercer daño es directo: las ratas roban huevos recién puestos, atacan a los
 
 Ninguna trampa sustituye a un gallinero bien cerrado. La prevención es el trabajo más eficaz y el que dura más. Repasa el gallinero de fuera hacia dentro:
 
-- Inspecciona paredes, suelo, techo, puertas y ventanas buscando agujeros, grietas y rendijas. Un ratón se cuela por un hueco muy pequeño, y una rata roe para agrandar el suyo.
+- Inspecciona paredes, suelo, techo, puertas y ventanas buscando agujeros, grietas y rendijas. Un ratón se cuela por un hueco muy pequeño —las guías de control hablan de rendijas de menos de un centímetro—, y una rata roe para agrandar el suyo.
 - Cubre los huecos con malla metálica de calibre fino, bien fijada, y sella las rendijas con cemento o masilla. Revisa los sellados cada cierto tiempo, porque los roedores son persistentes y abren pasos nuevos.
 - Refuerza el suelo: una solera o una malla metálica enterrada bajo el gallinero impide que entren excavando por debajo.
 - Asegúrate de que las puertas cierran bien, sin hueco por debajo, y de que las ventanas llevan malla metálica.
@@ -76,12 +76,3 @@ Cuando ya hay ratas dentro, cerrar huecos y retirar la comida no basta: hay que 
 Sobre el veneno, la advertencia es clara: no lo recomendamos. Un veneno puesto en el gallinero pone en riesgo a las gallinas si lo comen directamente, y pone en riesgo a mascotas, rapaces y otros animales si comen una rata envenenada. Si la infestación es grande o las trampas no bastan, lo prudente es contratar a un profesional de control de plagas, que valorará la situación y aplicará las medidas adecuadas con las precauciones que exige la norma. No improvises con productos que no conoces.
 
 El control de ratas no es una batalla de un día, sino una rutina semanal: revisar huecos, mallas y cierres; comprobar el almacén de pienso; retirar restos de pienso y agua por la noche; revisar las trampas, anotando las capturas; y despejar los alrededores. Si una semana encuentras señales nuevas, actúa esa misma semana: una rata hoy son muchas dentro de un mes.
-
-## Material que te hace falta para proteger el gallinero de los roedores
-
-Prioriza el cierre de accesos y la protección del pienso; las estaciones de cebo no eliminan el riesgo para otros animales.
-
-- [Comedero de pedal Grandpa's Feeders 20 lb antirratas](../tienda/p/comedero-de-pedal-grandpa-s-feeders-20-lb-antirratas/) — comedero de pedal para limitar el acceso de roedores al pienso.
-- [Malla hardware cloth 1/2" galvanizada 36" x 50 ft (19 gauge)](../tienda/p/malla-hardware-cloth-1-2-galvanizada-36-x-50-ft-19-gauge/) — malla metálica para reforzar huecos y cerramientos.
-
-[Ver todo el material para el gallinero →](../tienda/)
