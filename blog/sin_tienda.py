@@ -13,7 +13,8 @@ BLOQUES = set('gr-amazon-banner banner-amazon gr-merch-slide gr-shop-slide gr-me
 def retirada(path):
     ruta = unquote(path).strip('/')
     return (ruta.split('/')[0] in {'tienda', 'comparativas'}
-            or ruta == 'recomendados.html')
+            or ruta == 'recomendados.html'
+            or ruta in {'afiliados.html', 'afiliados-condiciones.html'})
 
 
 def clase_destino(rel, url):
@@ -145,5 +146,8 @@ def limpiar(rel, html):
                              ('twitter:description', resumen), ('og:title', titulo), ('twitter:title', titulo)]:
             salida = re.sub(r'(<meta (?:name|property)="' + campo + r'" content=")[^"]*',
                             lambda m: m[1] + valor, salida)
+    # El programa de afiliados ya no se publica: fuera también el resto de
+    # elementos de lista que solo llevaban su enlace (ya desenlazados arriba).
+    salida = re.sub(r'\n?[ \t]*<li>\s*(?:Afiliados|Condiciones de afiliados)\s*</li>', '', salida)
     salida = re.sub(r'<(p|li)>\s*</\1>', '', salida)
     return salida

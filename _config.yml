@@ -24,6 +24,10 @@ exclude:
 
   - recomendados.html
 
+  - afiliados.html
+
+  - afiliados-condiciones.html
+
   - comparativas
   - _articulos
   - blog/plantillas
