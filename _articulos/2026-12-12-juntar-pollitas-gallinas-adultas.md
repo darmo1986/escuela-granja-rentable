@@ -1,9 +1,10 @@
 ---
 titulo: "Cómo juntar pollitas con gallinas adultas sin forzarlas"
 titulo_seo: "Cómo juntar pollitas con gallinas adultas paso a paso"
-descripcion: "Integra pollitas con gallinas adultas por etapas: comprueba cuándo están listas, separa con malla y aprende cuándo avanzar o volver atrás."
+descripcion: "Distingue la cuarentena de la presentación con malla. Observa si cada pollita come, bebe y entra al refugio, y cuándo conviene volver a separarlas."
 categoria: ponedoras
 fecha: 2026-12-12
+actualizado: 2026-12-18
 borrador: false
 guia: empezar
 imagen: "img/blog/levante-pollitas.webp"
@@ -16,49 +17,53 @@ relacionados:
   - picaje-ponedoras
 ---
 
-Si acabas de traer pollitas y ya tienes gallinas, el primer encuentro no debería ser dentro del gallinero, a oscuras y sin vigilancia. La alternativa es avanzar por etapas: primero separación sanitaria, luego convivencia a través de una barrera y, solo cuando estén listas, encuentros supervisados. La prueba no es que ya no se oiga alboroto: es que **cada pollita puede comer, beber y apartarse sin que otra la persiga**.
+Abres la división y las gallinas adultas apenas miran a las pollitas. Todo parece ir bien hasta que llenas el comedero. Una joven se acerca, una adulta le corta el paso y la pollita vuelve a esconderse.
 
-## Qué preparar antes de juntarlas
+Para saber si ya pueden convivir, sigue a la que se queda atrás. **Comprueba que pueda comer, beber, apartarse y entrar al refugio** cuando las demás están usando esos mismos espacios. Si no puedes comprobarlo, conserva la posibilidad de separar los grupos.
 
-- **Separación sanitaria si vienen de fuera.** Un tabique de malla dentro del mismo recinto no hace de cuarentena. Prepara un espacio separado y usa material propio para el grupo nuevo. Aquí tienes la [guía de cuarentena para gallinas nuevas](cuarentena-gallinas-nuevas.html). Si aparece un ave enferma o hay dudas sanitarias, no acerques los grupos y consulta a un veterinario.
-- **Tamaño y manejo compatibles.** Espera a que las pollitas tengan un tamaño parecido al de las adultas y no necesiten las condiciones de una criadora. No decidas solo por la edad ni por la fecha del primer huevo. Si no puedes mantener la alimentación apropiada para cada grupo, conserva la separación.
-- **Plan de retirada.** Antes de abrir nada, deja listo el recinto al que volverán las pollitas si el encuentro no va bien. Prepara comida y agua en puntos separados y no los pongas todos junto a la misma puerta.
+## Antes del primer encuentro, distingue dos separaciones
 
-## Paso 1: que se vean sin alcanzarse
+Si las pollitas vienen de otra granja, necesitan una separación sanitaria antes de presentarlas al lote. La [Universidad de Arizona distingue la cuarentena de la integración al corral](https://extension.arizona.edu/news/new-chicks-and-old-flocks). En la primera etapa indica mantener las aves nuevas suficientemente lejos para que los grupos no compartan la misma corriente de aire. Una malla dentro del gallinero deja pasar el aire y no cumple esa función.
 
-Una vez terminada la separación sanitaria, divide el corral con una barrera estable. Revisa el borde inferior, las esquinas y el cierre: las aves no deberían poder colarse por debajo, engancharse ni picarse a través de la división. Si se alcanzan con el pico, añade distancia entre las dos partes o ajusta la barrera. Cada lado conserva su propio refugio, comida y agua.
+Los [Centros para el Control y la Prevención de Enfermedades de Estados Unidos](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html) recomiendan atender primero al lote residente y cuidar la higiene de las manos, el calzado, la ropa y los equipos al pasar de un grupo al otro. Reserva utensilios para cada grupo. Si notas que un ave come o bebe menos de lo habitual, respira con dificultad o presenta secreciones, mantén la separación y consulta al veterinario.
 
-Avanza cuando las aves puedan dejar de prestarse atención y volver a comer o moverse con normalidad. Si una adulta patrulla la división y se lanza repetidamente hacia las pollitas, no abras todavía: cambia la posición del agua o del pienso, comprueba el espacio y repite la observación.
+Revisa con el profesional que conoce el origen de las aves y la situación sanitaria local cuándo es apropiado acercarlas. La [guía de cuarentena para gallinas nuevas](cuarentena-gallinas-nuevas.html) te ayuda a organizar los antecedentes para esa consulta.
 
-## Paso 2: primer encuentro de día y con salida
+La segunda separación sirve para que se conozcan sin poder lastimarse. Esta es la etapa en la que sí puede resultar útil la malla.
 
-Elige un momento tranquilo en el que puedas quedarte mirando. Es mejor un corral amplio que un gallinero con un pasillo estrecho. Coloca los puntos de comida y agua lejos unos de otros para que una gallina no pueda vigilarlos todos a la vez. Si usas un panel para cortar la vista, deja paso para salir por ambos lados: un rincón cerrado puede convertirse en una trampa para el ave que se aparta.
+## Qué resolver antes de abrir la división
 
-Un toque aislado que termina cuando la pollita se aleja no es lo mismo que una persecución repetida. Si una pollita queda acorralada, recibe ataques dirigidos a la cabeza, no consigue acceder a recursos o hay sangre, **separa de inmediato**. Si hay herida, decaimiento o dificultad para caminar, pide valoración veterinaria; no esperes a que lo resuelva la jerarquía.
+**Tamaño y abrigo.** La [guía de Arizona para integrar aves jóvenes](https://extension.arizona.edu/news/new-chicks-and-old-flocks) recomienda que tengan un tamaño parecido al de las adultas antes del contacto directo y que la temperatura sea adecuada para ellas. Si aún dependen de la criadora, mantén su alojamiento de recría. Anotar la edad ayuda a seguir el desarrollo, pero no te dice si ya pueden competir por el espacio.
 
-## Paso 3: comprueba la primera comida y el acceso al refugio
+**Comida de cada grupo.** La [Universidad de Georgia explica por qué el alimento de postura contiene más calcio](https://site.extension.uga.edu/poultrytips/2016/10/feeding-poultry-right/) y por qué resulta inadecuado para pollitas en crecimiento. Poner cada alimento en un extremo del patio no garantiza que cada ave coma el que le corresponde. Si todavía necesitan alimentos distintos y no puedes controlar el acceso, mantén los grupos separados. Revisa la [alimentación de aves de distintas edades](alimentacion-aves-edades-mezcladas.html).
 
-Repite los encuentros tranquilos y aumenta el tiempo compartido solo si el grupo lo tolera. Observa a cada pollita en la primera comida y cuando las aves entran a dormir. Una adulta puede dejarla circular por el corral y negarle el paso justo en la puerta. Si eso ocurre, vuelve temporalmente a la división y corrige el cuello de botella antes de repetir.
+**Un lugar al que volver.** Conserva preparado el recinto de las pollitas con agua, alimento y refugio. Comprueba que puedas cerrar la división sin dejar aves atrapadas en la puerta. Decide de antemano quién estará presente durante el encuentro.
 
-Por ejemplo: si una pollita se queda detrás de un panel cada vez que el grupo va a comer, no basta con ver pienso en el recipiente. Mueve un segundo punto de comida al otro extremo y mira si la pollita **llega y come**. Si siguen persiguiéndola, cierra la separación; si puede usar su punto y apartarse sin que la sigan, el diseño está ayudando. Esta observación sirve más que contar días sin incidentes.
+## Primero, que se vean sin alcanzarse
 
-## Errores que parecen ahorrar tiempo
+Con la separación sanitaria ya resuelta, utiliza una barrera firme que permita a los grupos verse. [Arizona propone este acercamiento gradual con una separación física](https://extension.arizona.edu/news/new-chicks-and-old-flocks). Revisa las esquinas, el borde inferior y el cierre. Si se alcanzan con el pico o una pollita puede colarse por debajo, corrige el montaje antes de continuar.
 
-- **Abrir de noche para saltarte las etapas.** Que parezcan tranquilas en las perchas no demuestra que al día siguiente compartirán comida o salidas.
-- **Cambiar el pienso para que todas coman lo mismo.** Usa la [guía de alimentación por edades](alimentacion-aves-edades-mezcladas.html) para separar el acceso mientras no coincidan sus necesidades.
-- **Dar la integración por hecha porque el conjunto se ve tranquilo.** Si una sola pollita come menos, permanece escondida o no sale del paso de las adultas, revisa el montaje y consulta la [guía de picaje en ponedoras](picaje-ponedoras.html).
+Observa si las aves se alejan de la división para comer, beber o descansar. Si una adulta sigue a las jóvenes a lo largo de toda la malla y se lanza contra ella repetidamente, mantén la barrera. Mira si los únicos puntos de comida o agua obligan a las pollitas a quedarse junto a esa gallina.
 
-## Material que te hace falta para preparar la separación
+## El primer encuentro necesita vigilancia
 
-Puedes empezar con lo que ya tienes si está en buen estado y puedes limpiarlo. Si necesitas completar el montaje:
+Elige un momento con luz en que puedas observar a todas las aves. La [Universidad de Arizona aconseja supervisar el encuentro y disponer de más espacio de alimentación, agua y descanso](https://extension.arizona.edu/news/new-chicks-and-old-flocks). Distribuye los puntos de acceso para que una sola gallina no pueda bloquearlos todos desde la puerta.
 
-- [Mallas y vallas para el corral](../tienda/c/malla-y-vallas/) — comprueba el tamaño de las aberturas, el anclaje y los bordes antes de montar la división.
-- [Comederos](../tienda/c/comederos/) — busca un segundo punto de comida que también puedan usar las más pequeñas.
-- [Bebederos normales](../tienda/c/bebederos-normales/) — elige un modelo estable y accesible para el grupo de menor tamaño.
+El [Servicio de Extensión de Alabama describe cómo las gallinas establecen una jerarquía](https://www.aces.edu/blog/topics/poultry/common-backyard-chicken-behaviors/). Puede ocurrir que una pollita ceda el paso y se aleje. Fíjate en lo que hace después. La [Universidad Estatal de Misisipi advierte que las aves dominantes pueden impedir el acceso a la comida y al agua](https://extension.msstate.edu/publications/feather-pecking-and-cannibalism-the-backyard-flock).
 
-[Ver todo el material para el gallinero](../tienda/).
+| Lo que observas | Qué hacer en ese momento |
+| --- | --- |
+| La pollita se aparta y luego vuelve a comer sin impedimentos | Sigue observando si también consigue beber y descansar. |
+| Una adulta la persigue o la acorrala cada vez que se acerca | Interrumpe el encuentro y recupera la separación. |
+| La pollita entra al patio pero no consigue volver al refugio | Separa los grupos y revisa la puerta y las rutas de entrada. |
+| Hay ataques persistentes, sangre o una herida | Protege de inmediato al ave afectada en un recinto separado y solicita atención veterinaria. |
 
-## Fuentes
+La [guía de Misisipi sobre picaje](https://extension.msstate.edu/publications/feather-pecking-and-cannibalism-the-backyard-flock) señala que la sangre puede atraer más picotazos. Ante una lesión, evita nuevos ataques sin esperar a que el grupo se calme. Para describir lo sucedido puedes apoyarte en la [guía de picaje en ponedoras](picaje-ponedoras.html).
 
-- [University of Arizona Cooperative Extension: integración de aves jóvenes con un lote existente](https://extension.arizona.edu/news/new-chicks-and-old-flocks). Explica la presentación progresiva con separación física y la importancia de esperar a tamaños parecidos.
-- [CDC: separación sanitaria y manejo de aves recién llegadas](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html). Distingue la cuarentena de la integración y recuerda separar el material y la ropa de trabajo.
+## Una nota útil para quien cuide el gallinero después
+
+En lugar de escribir «se llevaron bien», deja constancia de qué pollita observaste, dónde se produjo el problema y qué pasó al cambiar la distribución.
+
+En un ejemplo ficticio, la pollita de plumas claras come y bebe sin problemas en el patio. Al atardecer, una adulta ocupa la entrada y la joven queda fuera. El cuidador devuelve las pollitas a su recinto y anota que el problema aparece al entrar al refugio. Antes de repetir el encuentro revisará si las aves tienen espacio para cruzarse en la entrada.
+
+Aumenta el tiempo juntas solo cuando puedas confirmar que cada pollita usa los recursos y puede retirarse sin que la sigan. Si la única forma de que una de ellas coma es que estés delante apartando a otra, todavía necesita un espacio propio.
