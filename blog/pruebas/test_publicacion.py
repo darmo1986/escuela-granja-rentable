@@ -13,7 +13,7 @@ class Publicacion(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.raiz = Path(self.tmp.name)
         self.activos = ''.join(f'<script src="js/{x}.js?v=prueba"></script>' for x in ['config','app','site'])
-        self.home = '<a href="curso.html" data-inicio-curso>Empezar el curso gratis</a><section aria-labelledby="recientes-titulo"><article class="gr-article">Nuevo</article></section>' + self.activos
+        self.home = '<link rel="manifest" href="manifest.webmanifest"><a href="curso.html" data-inicio-curso>Empezar el curso gratis</a><section aria-labelledby="recientes-titulo"><article class="gr-article">Nuevo</article></section>' + self.activos
         (self.raiz / 'index.html').write_text(self.home)
         (self.raiz / 'blog').mkdir()
         (self.raiz / 'blog/tema.html').write_text(self.activos)
@@ -23,6 +23,21 @@ class Publicacion(unittest.TestCase):
         for rel in ('tienda.html', 'comparativas.html', 'ebooks/index.html', 'guias.html', '404.html'):
             (self.raiz / rel).write_text('Conservar')
         (self.raiz / 'sitemap.xml').write_text('<urlset><url><loc>https://granjarentable.com/</loc></url></urlset>')
+        for rel in ('manifest.webmanifest', 'sw.js', 'js/pwa.js',
+                    'img/icon-192.png', 'img/icon-512.png',
+                    'img/icon-maskable-512.png', 'img/apple-touch-icon.png',
+                    'app-gallinas/manifest.webmanifest',
+                    'app-codornices/huevos/manifest.webmanifest',
+                    'app-codornices/carne/manifest.webmanifest'):
+            ruta = self.raiz / rel
+            ruta.parent.mkdir(parents=True, exist_ok=True)
+            ruta.write_text('PWA')
+        for rel in ('app.html', 'app-gallinas/index.html',
+                    'app-codornices/huevos/index.html', 'app-codornices/carne/index.html',
+                    'calculadora.html', 'hoja-registro-puesta.html'):
+            ruta = self.raiz / rel
+            ruta.parent.mkdir(parents=True, exist_ok=True)
+            ruta.write_text('<link rel="manifest" href="manifest.webmanifest">')
 
     def tearDown(self):
         self.tmp.cleanup()

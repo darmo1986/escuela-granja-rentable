@@ -1,1 +1,6 @@
 .env
+# Iconos de la app instalable: los genera blog/iconos_pwa.py
+img/icon-192.png
+img/icon-512.png
+img/icon-maskable-512.png
+img/apple-touch-icon.png

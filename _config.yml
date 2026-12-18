@@ -29,6 +29,8 @@ exclude:
   - blog/plantillas
   - blog/pruebas
   - blog/generar.py
+  - blog/iconos_pwa.py
+  - blog/aplicar_pwa.py
   - blog/sin_tienda.py
   - blog/verificar_publicacion.py
   - blog/README.md

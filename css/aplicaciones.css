@@ -101,3 +101,7 @@
  .apps-thumb{flex-basis:100px}
  .apps-bar a:not(.apps-index){padding:10px 14px;font-size:.95rem}
 }
+
+.app-instalar{margin:1rem 0;padding:.9rem 1rem;border:1px solid #bcd2c0;border-radius:.6rem;background:#eef5ee;max-width:62ch}
+.app-instalar p{margin:.35rem 0}
+.app-instalar-ayuda{color:#314b3d;font-size:.93rem}
