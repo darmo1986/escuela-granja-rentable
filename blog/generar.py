@@ -26,6 +26,12 @@ try:
     from sin_tienda import limpiar as limpiar_tienda, retirada
 except ModuleNotFoundError:  # importación como blog.generar en pruebas
     from blog.sin_tienda import limpiar as limpiar_tienda, retirada
+try:
+    from aplicar_pwa import aplicar_pwa
+    from iconos_pwa import escribir_iconos
+except ModuleNotFoundError:  # importación como blog.generar en pruebas
+    from blog.aplicar_pwa import aplicar_pwa
+    from blog.iconos_pwa import escribir_iconos
 
 SITIO = "https://granjarentable.com"
 AUTOR = "Juan Pablo González García"
@@ -2654,7 +2660,7 @@ def planificar(raiz, incluir_borradores=False):
             continue
         html = ajustar_cta_raza(rel, html)
         html = colocar_banners(rel, html, raiz, por_rel.get(rel))
-        archivos[rel] = limpiar_tienda(rel, html)
+        archivos[rel] = aplicar_pwa(rel, limpiar_tienda(rel, html))
     return errores, archivos, borrar
 
 
@@ -2677,6 +2683,7 @@ def generar(raiz, incluir_borradores=False):
     if errores:
         return errores
     escribir(raiz, archivos, borrar)
+    escribir_iconos(raiz)
     return []
 
 
