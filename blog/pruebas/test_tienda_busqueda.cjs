@@ -16,10 +16,11 @@ function entorno(url = 'https://granjarentable.com/tienda/', conCategoria = true
   categoria.options = [...new Set(['todas', ...datos.map(d=>d.cat), ...datos.map(d=>'familia-'+d.sec)])].map(value=>({value}));
   const bloques = categoria.options.slice(1).map(o=>({hidden:false,querySelector(){return cards.find((c,i)=>!c.hidden && datos[i].cat===o.value);}}));
   const elements = {'[data-t-buscar]':caja,'[data-t-categoria]':conCategoria?categoria:null,'[data-t-limpiar]':limpiar,'[data-t-ampliar]':ampliar,'[data-t-form]':form,'[data-t-vacio]':vacio,'[data-t-cuenta]':cuenta};
-  const win = {location:{href:url},addEventListener(name,handler){this[name]=handler;},history:{replaceState(a,b,next){if(sinHistorial)throw Error('bloqueado');win.location.href=new URL(next,win.location.href).href;}}};
+  // location y window.location comparten href y hash al navegar entre familias.
+  const win = {location:new URL(url),addEventListener(name,handler){this[name]=handler;},history:{replaceState(a,b,next){if(sinHistorial)throw Error('bloqueado');win.location.href=new URL(next,win.location.href).href;}}};
   const created = [];
   const doc = {getElementById(){return null;},createElement(){const node=el(); created.push(node); return node;},querySelector:s=>elements[s]||null,querySelectorAll:s=>s==='[data-t-card]'?cards:s==='[data-t-bloque]'?bloques:[]};
-  vm.runInNewContext(source, {document:doc,window:win,URL});
+  vm.runInNewContext(source, {document:doc,window:win,location:win.location,URL});
   return {caja,categoria,limpiar,ampliar,form,vacio,cuenta,win,bloques,
     mas(){created[0].listeners.click();},
     buscar(q){caja.value=q;caja.listeners.input();},
@@ -75,6 +76,7 @@ for (const familia of new Set(datos.map(d=>d.sec))) {
 }
 e=entorno('https://granjarentable.com/tienda/#c-nidales-y-cama');
 assert.equal(e.categoria.value,'nidales-y-cama');
+assert.equal(e.win.location.hash,'#c-nidales-y-cama');
 e.win.location.href='https://granjarentable.com/tienda/#taller';e.win.hashchange();
 assert.ok(e.visibles().every(d=>d.sec==='taller'));
 console.log('Búsqueda tienda: sinónimos, plurales, filtros, vacío, recuperación, ASIN, formulario y enlaces compartibles correctos.');

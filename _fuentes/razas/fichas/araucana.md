@@ -71,6 +71,8 @@ Suele describirse como una gallina tranquila, curiosa y amistosa, que busca bien
 
 Se caracteriza por su huevo azul, con el color en toda la cáscara. Según el estándar de cada país, puede presentar ausencia de cola y penachos de plumas junto a las orejas. Conviene distinguirla de la Ameraucana y de otras gallinas comerciales de huevo azul, que no son necesariamente Araucanas puras.
 
+[Compara Araucana y Ameraucana](https://granjarentable.com/razas.html?raza1=araucana&raza2=ameraucana#comparar-razas) por puesta de referencia, peso adulto y carácter.
+
 ### Sensibilidad a enfermedades
 
 En las líneas con penachos en las orejas, el gen responsable de ese rasgo causa mortalidad embrionaria: los embriones que lo heredan por partida doble casi nunca llegan a nacer, y también aumenta la mortalidad de los que lo llevan en una sola copia. Es un problema reproductivo, no una mayor sensibilidad a enfermedades infecciosas. Ante cualquier problema de salud, consulta a un veterinario.

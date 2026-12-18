@@ -1,0 +1,566 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zona académica de avicultura | Granja Rentable</title>
+<meta name="description" content="Siete indicadores para veterinarios avícolas y técnicos. Calcula datos de pollos, gallinas y codornices, revisa las fuentes e imprime el registro.">
+<meta name="author" content="Equipo editorial Granja Rentable">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://granjarentable.com/zona-academica-avicola/">
+<meta name="theme-color" content="#1F5E2E">
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/css/estilo.css?v=20261214-menu">
+<script src="../js/boot.js?v=20261214-nav"></script>
+<style>
+@media (max-width:1039px){html:not(.js) .top{position:static}}
+.ac-main,.ac-wrap{width:min(calc(100% - 2rem),68rem);margin:0 auto}
+.wrap{margin:0 auto}
+.ac-hero{background:linear-gradient(112deg,var(--gd),#103e27 68%,var(--g));color:white;border-bottom:3px solid var(--gold);padding:1.6rem 0}
+.ac-hero h1{color:white;font:700 clamp(1.95rem,4vw,3rem)/1.12 var(--font-serif);margin:.35rem 0 .65rem}
+.ac-hero p{max-width:68ch;margin:0;color:white}
+.ac-hero .ac-kicker{font-size:.83rem;color:#f4d988;letter-spacing:.065em;font-weight:750;text-transform:uppercase}
+.ac-main{overflow-wrap:anywhere}
+.ac-main section{margin:2rem 0;scroll-margin-top:7rem}
+.ac-main p,.ac-main li{max-width:78ch}
+.ac-main nav{display:flex;flex-wrap:wrap;margin:1.25rem 0}
+.ac-main nav a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .7rem;margin:0 .45rem .45rem 0;background:var(--paper);color:var(--gd);border:1px solid var(--line);border-radius:.7rem;font-weight:650;font-size:.93rem;text-decoration:none}
+.ac-main nav a:hover{background:var(--gl);text-decoration:underline}
+.ac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.75rem}
+.ac-card,.ac-note,.ac-sheet{padding:.85rem 1rem;border:1px solid #aebfb2;border-radius:var(--radius);background:var(--paper);color:var(--ink);box-shadow:var(--shadow-sm)}
+.ac-card h3{margin:.25rem 0 .5rem}
+.ac-note{background:var(--gl);border-left:4px solid var(--g)}
+.ac-main dt,.ac-main h3[id],.ac-main article[id]{scroll-margin-top:7rem}
+.ac-main dt{font-weight:750;color:var(--gd);margin-top:.6rem}
+.ac-main dd{margin:.25rem 0 1rem}
+.ac-main select,.ac-main input,.ac-main textarea{max-width:100%;min-width:0;background:#fff;border:1px solid #648272;color:var(--ink)}
+.ac-main select{width:100%;font-size:1rem}
+.ac-main .ac-grid>*{min-width:0}
+.ac-main .ac-card p:last-child{margin-bottom:0}
+.ac-main .ac-card p:first-child{margin-top:0}
+.ac-main .ac-card [role=status]{font-variant-numeric:tabular-nums}
+.ac-main .ac-card:target,.ac-main dt:target{outline:2px solid var(--g);outline-offset:3px}
+.ac-sheet input,.ac-sheet textarea{display:block}
+.ac-main .ac-note a{color:var(--gd)}
+.ac-main .ac-sheet button{margin-top:1rem}
+.ac-calc .ac-unit{background:var(--gl);border-left:4px solid var(--g);padding:.8rem;margin:.75rem 0}
+.ac-sheet{max-width:45rem}
+.ac-sheet label{display:block;font-weight:650;margin:.4rem 0}
+.ac-sheet input,.ac-sheet textarea{width:100%;margin-top:.2rem;font-size:1rem}
+.ac-sheet small{display:block}
+.ac-calc .ac-grid{margin:.65rem 0}
+.ac-calc label{font-weight:650}
+.ac-calc input{display:block;width:100%;margin-top:.25rem;font-size:1rem}
+.ac-calc button{min-height:44px;background:var(--gd,#173d2b);color:white;border:0;border-radius:.5rem;padding:.4rem .8rem;font:inherit;font-weight:650;cursor:pointer;margin:.25rem .25rem .25rem 0}
+.ac-calc [aria-invalid=true]{border:2px solid #a32d25}
+.ac-calc output{display:block;padding:.65rem;background:#edf5ee;margin-top:.6rem;white-space:pre-line}
+.ac-main :focus-visible,.ac-hero :focus-visible{outline:3px solid #946b10;outline-offset:3px}
+@media(max-width:719px){.top .pais-bar select{padding:6px 2px 6px 6px}}
+#ficha .marca-impresa{display:none}
+@page{size:A4;margin:13mm}
+@media print{
+ #ficha .marca-impresa{display:block;color:#1F5E2E;font:700 9pt/1.35 sans-serif;letter-spacing:.03em;margin:0 0 8pt;border-bottom:1pt solid #1F5E2E;padding:0 0 5pt}
+ body{margin:0;background:white;color:black;font:10pt/1.26 sans-serif}
+ body>*:not(main),.ac-main>*:not(#ficha),.ac-sheet small,.ac-sheet button{display:none!important}
+ .ac-main,#ficha,.ac-sheet{margin:0;width:100%;padding:0;border:none;box-shadow:none;background:white}
+ #ficha h2{font-size:16pt;margin:0 0 5pt}
+ #ficha h3{font-size:11pt;margin:6pt 0 3pt}
+ #ficha p{font-size:9pt;margin:0 0 5pt;max-width:none}
+ .ac-print{display:grid;grid-template-columns:1fr 1fr;gap:5pt 10pt}
+ .ac-sheet label{margin:0;font:600 9pt/1.2 sans-serif}
+ .ac-sheet input,.ac-sheet textarea{margin:2pt 0 0;border:1px solid #555;box-shadow:none;outline:none;font:10pt/1.25 monospace;min-height:20pt;padding:2pt}
+ .ac-sheet textarea{height:63pt}
+}
+</style>
+</head>
+<body data-root="../">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+<div class="bar wrap">
+<a class="brand" href="../index.html"><span class="brand-mark"><img class="logo-for-dark" src="../img/logo-claro.svg" alt="" width="44" height="44"><img class="logo-for-light" src="../img/logo-oscuro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
+<div class="top-actions">
+<a class="btn head-link" href="../afiliados.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 14.2a3.4 3.4 0 1 0 0-6.8 3.4 3.4 0 0 0 0 6.8zm10.2.4a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zM4.8 25.2c.4-3.6 3.2-5.6 6.2-5.6s5.8 2 6.2 5.6H4.8zm10.2-.2c-.2-2.2.4-4.2 1.8-5.4 1.2-.4 2.6-.6 4-.2 2.4.6 3.8 2.4 4.2 5.6h-10z"/></svg></span><span>Afiliados</span></a>
+<a class="btn head-link" href="../registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span>Regístrate</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+</div>
+<label class="pais-bar"><span class="sr">País</span>
+<select class="js-pais" aria-label="Tu país">
+<optgroup label="Donde más nos ven">
+<option value="MX">México</option>
+<option value="US">Estados Unidos</option>
+<option value="CO">Colombia</option>
+<option value="PE">Perú</option>
+<option value="ES" selected>España</option>
+<option value="AR">Argentina</option>
+<option value="VE">Venezuela</option>
+<option value="EC">Ecuador</option>
+<option value="DO">República Dominicana</option>
+<option value="CL">Chile</option>
+</optgroup>
+<optgroup label="También">
+<option value="PY">Paraguay</option>
+<option value="UY">Uruguay</option>
+<option value="BO">Bolivia</option>
+<option value="GT">Guatemala</option>
+<option value="HN">Honduras</option>
+<option value="SV">El Salvador</option>
+<option value="NI">Nicaragua</option>
+<option value="CR">Costa Rica</option>
+<option value="PA">Panamá</option>
+</optgroup>
+</select></label>
+<nav id="site-nav" class="nav" aria-label="Principal">
+<!-- menu:inicio -->
+<a data-nav="inicio" href="/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 14.5 16 6l10 8.5V26h-6.2v-7.2h-7.6V26H6V14.5z"/></svg></span><span class="nav-label">Inicio</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="razas" href="/razas.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M9.2 21.6c.2-3.4 2.6-6 6.2-6.4 1.5-2.3 1.6-4.6.4-6.8-1.3.3-2.5.2-3.6-.5-1-.7-1.7-1.8-1.8-3.4 2 .9 3.5 1.8 4.4 3 1.3 1.8 1.4 3.9.5 6.2 1.3.5 2.2 1.4 2.6 2.7.5 1.6.2 3.2-.7 4.4-.9 1.2-2.3 1.9-4.2 2.1h-4.2c-2.2-.2-3.8-1.6-3.6-4.3zM22.4 12.2c1.2.4 2 .8 2.4 1.6.6 1.1.5 2.4-.1 3.8.7.5 1.1 1.2 1.2 2.1.2 1.4-.3 2.5-1.2 3.2-1 .8-2.2 1.1-3.6 1.1h-.4c.8-.8 1.3-1.8 1.4-3 .1-1-.2-1.9-.8-2.6.6-1.1.8-2.2.5-3.4-.2-.8-.6-1.5-1.2-2l1.8-.8z"/></svg></span><span class="nav-label">Razas</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-razas" aria-haspopup="true" aria-label="Abrir Razas"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-razas">
+<a href="/razas.html#razas-gallinas">Todas las razas de gallinas</a>
+<a data-nav="pollos" href="/pollos-engorde.html">Pollos de engorde</a>
+<a href="/razas.html#gallos">Gallos</a>
+<a href="/razas.html#comparar-razas">Comparar razas</a>
+<a data-nav="test-razas" href="/test-razas.html">¿Qué raza me conviene?</a>
+<a data-nav="criaderos" href="/criaderos.html">Criaderos por país</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="guias" href="/guias.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Guías</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-guias" aria-haspopup="true" aria-label="Abrir Guías"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-guias">
+<a href="/guias.html">Guías prácticas</a>
+<a data-nav="articulos" href="/blog/">Artículos</a>
+<a href="/blog/proteina.html">Proteína y forraje</a>
+<a data-nav="enfermedades" href="/enfermedades.html">Enfermedades</a>
+<a data-nav="curso" href="/curso.html">Curso gratis</a>
+<a data-nav="recursos-video" href="/youtube/">Recursos de los vídeos</a>
+</div>
+</div>
+<a class="nav-ebooks" data-nav="ebooks" href="/ebooks/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Ebooks</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="herramientas" aria-expanded="false" aria-controls="nav-herramientas" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 8h8v8H6zm12 0h8v8h-8zM6 20h8v6H6zm12 0h8v6h-8z"/></svg></span><span class="nav-label">Herramientas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-herramientas">
+<a data-nav="calculadora" href="/calculadora.html">Calculadora de rentabilidad</a>
+<a data-nav="calculadoras" href="/calculadoras.html">Calculadoras y calendario</a>
+<a data-nav="hoja-puesta" href="/hoja-registro-puesta.html">Hoja semanal de puesta</a>
+<a data-nav="app" href="/app.html">Aplicaciones</a>
+<a data-nav="descargas" href="/descargas/">Descargas gratis</a>
+<a data-nav="juegos" href="/juegos.html">Juegos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="tienda" href="/tienda/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4.5 13.2 16 4.2l11.5 9v14.2h-23V13.2zm2.6 1.4V25h17.8V14.6L16 7.4 7.1 14.6zM12.2 25v-6.4h7.6V25h-7.6z"/></svg></span><span class="nav-label">Tienda</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-tienda" aria-haspopup="true" aria-label="Abrir Tienda"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-tienda">
+<a href="/tienda/">Material avícola en Amazon</a>
+<a data-nav="comparativas" href="/comparativas.html">Comparativas con vídeo</a>
+<a data-nav="merchandising" href="/tienda/merchandising/">Ropa y regalos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<a data-nav="contacto" href="/contacto.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="3.3" fill="currentColor"/><circle cx="23" cy="7.5" r="3.3" fill="currentColor"/><circle cx="23" cy="24.5" r="3.3" fill="currentColor"/><path d="M11.1 14.6 20 8.8M11.1 17.4 20 23.2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="nav-label">Contacto</span></a>
+<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-contacto" aria-haspopup="true" aria-label="Abrir Contacto"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-contacto">
+<a href="/faq.html">Preguntas frecuentes</a>
+<a href="/contacto.html#whatsapp">Redes y WhatsApp</a>
+</div>
+</div>
+<!-- menu:fin -->
+</nav>
+</div>
+</header>
+<p id="ref-note" class="ref-note" hidden></p>
+<div class="ac-hero"><div class="ac-wrap">
+<p class="ac-kicker">Granja Rentable · Biblioteca profesional</p>
+<h1>Zona académica de avicultura</h1>
+<p>Recursos de consulta para veterinarios avícolas y responsables de lotes de pollos, gallinas y codornices japonesas.</p>
+</div></div>
+<main id="contenido" class="ac-main">
+<nav aria-label="En esta página">
+<a href="/guias.html">Todas las guías</a>
+<a href="#criterio">Método</a><a href="#especies">Por especie</a><a href="#ejemplo">Caso resuelto</a><a href="#cobertura">Proporción y cobertura</a><a href="#aritmetica">Indicadores de registro</a><a href="#bioseguridad">Bioseguridad</a><a href="#glosario">Glosario</a><a href="#ficha">Ficha A4</a><a href="#fuentes">Fuentes</a>
+</nav>
+<aside class="ac-card ac-calc" id="buscar-indicadores" hidden>
+<label for="tema-academico">Buscar una sección o un término</label>
+<input id="tema-academico" type="search" aria-controls="tema-resultados" aria-describedby="tema-estado" autocomplete="off" placeholder="Por ejemplo, conversión">
+<p id="tema-estado" role="status" aria-live="polite">Escribe una palabra. La lectura completa queda debajo.</p>
+<ul id="tema-resultados"></ul>
+</aside>
+<section id="criterio">
+<h2>De la pregunta al resultado interpretable</h2>
+<p class="ac-note"><strong>Equipo editorial de Granja Rentable.</strong> Juan es creador educativo de avicultura. No es veterinario ni avicultor en activo. Revisión documental con ayuda de IA del <time datetime="2026-12-16">16 de diciembre de 2026</time>. Sigue pendiente la revisión veterinaria. Esta biblioteca no ofrece consultas clínicas ni acredita formación profesional.</p>
+<ol>
+<li><strong>Define la unidad antes de contar.</strong> Especie, orientación, edad, período y unidad de observación (ave, corral, nave o lote). Si el dato viene de un contador común de nave, no lo conviertas en observaciones individuales independientes.</li>
+<li><strong>Conserva las piezas de la razón.</strong> Anota numerador, denominador, unidades, procedencia de los datos y cobertura. Describe qué excluiste y por qué. «No observado» no equivale a cero.</li>
+<li><strong>Compara lo comparable.</strong> Misma definición, intervalo, población y medición. Si hay composiciones distintas por edad, sistema o procedencia, presenta primero los estratos y después el resumen, con sus pesos.</li>
+<li><strong>Separa observación, interpretación y verificación.</strong> Explica el patrón, apunta alternativas plausibles y deja por escrito lo que falta. Una diferencia observada no identifica por sí sola el motivo.</li>
+</ol>
+<p><a href="https://equator-network.org/reporting-guidelines/strobe-vet-statement/">STROBE-Vet</a> orienta cómo comunicar estudios observacionales; <a href="https://equator-network.org/reporting-guidelines/reflect/index.html">REFLECT</a> (DOI 10.1111/j.1939-1676.2009.0441.x), ensayos aleatorizados en producción animal y seguridad alimentaria. No son escalas de calidad ni validan por sí solas las conclusiones de un estudio.</p>
+</section>
+<section id="especies">
+<h2>Indicadores: qué comparar por especie</h2>
+<div class="ac-grid">
+<article class="ac-card"><h3>Pollo de engorde</h3><p>Al comparar conversión (kg de pienso por kg de ganancia), anota pesaje, edad, fechas, retiros y criterio respecto a las bajas. No mezcles ganancia del lote con peso comercial entregado.</p>
+<p><strong>Audita el denominador.</strong> En el <a href="https://www.sciencedirect.com/science/article/pii/S2405654522000191">ensayo de Macelline y colaboradores</a> se incorporó el peso de las aves muertas al cálculo de conversión. Si una hoja aplica esa corrección y otra no lo indica, guarda las dos series por separado hasta aclararlo.</p><p><a href="/blog/conversion-alimenticia-pollos-engorde.html">Ver la guía de conversión alimenticia</a>. <a href="https://www.efsa.europa.eu/en/efsajournal/pub/7788">EFSA 7788: bienestar de pollos de engorde</a> (<a href="https://www.efsa.europa.eu/es/plain-language-summary/welfare-broilers-farm">resumen oficial en español</a>).</p></article>
+<article class="ac-card"><h3>Gallina ponedora o reproductora</h3><p>Para puesta usa días-hembra y distingue total de huevos, vendibles e incubables. En lotes reproductores separa nacidos sobre colocados de nacidos sobre los clasificados como fértiles e indica el método de clasificación.</p>
+<p><strong>Identifica la muestra.</strong> En ponedoras, <a href="https://www.mdpi.com/2076-2615/14/4/625">Sousa y colaboradores, apartado 2.3.4</a>, pesaron huevos los últimos cuatro días de cada período. Si estimas la masa con una muestra, señala qué días y grupos cubre. Pesar solo los vendibles deja fuera los descartes.</p><p><a href="/blog/negocio-venta-huevos-fertiles.html">Ver los dos denominadores en la guía de huevos fértiles</a>. <a href="https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2023.7789">EFSA 7789: bienestar de ponedoras</a> (<a href="https://www.efsa.europa.eu/sites/default/files/2023-02/7789-pls-laying-hens.pdf">resumen oficial en PDF</a>).</p></article>
+<article class="ac-card"><h3>Codorniz japonesa</h3><p>Para carne conserva línea, edad, sexo y origen de los pesajes. Para puesta e incubación conserva denominadores y orientación productiva. No importes referencias de gallina ni de otras codornices.</p>
+<p><strong>Separa los registros de cada fase.</strong> En el <a href="https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.1128944/full">trabajo de Arunrao y colaboradores</a> se siguieron 180 aves por línea durante el crecimiento y 90 hembras por línea para la puesta. La diferencia entre los dos recuentos no permite calcular bajas.</p><p><a href="https://www.efsa.europa.eu/en/efsajournal/pub/7992">EFSA 7992: bienestar, apartado de codornices</a> (<a href="https://www.efsa.europa.eu/en/plain-language-summary/welfare-quail-farm">resumen oficial de codornices</a>). <a href="https://www.jstage.jst.go.jp/article/jpsa/58/2/58_0200020/_article/-char/en">Haqani y colaboradores: crecimiento de líneas de codorniz japonesa</a>.</p></article>
+</div>
+<p>Los ejemplos no fijan umbrales de manejo. Patos y pavos quedan fuera de esta edición. Si cuentas con registros de pienso y su composición, la <a href="/datos-del-lote/#calcular">calculadora de aportes de Datos del lote</a> permite estimar lisina, metionina y energía metabolizable por ave y día.</p>
+</section>
+<section id="ejemplo">
+<h2>Caso resuelto: no conviertas una ausencia de datos en una mejora</h2>
+<p>Ejemplo simulado de una observación binaria de bienestar en dos semanas: 12 de 80 aves evaluadas la primera y 9 de 45 la segunda. La proporción observada pasa de 15 % a 20 %, aunque el recuento baja. Si las dos semanas tenían 100 aves elegibles, la cobertura cae de 80 % a 45 %.</p>
+<p><strong>¿Qué margen dejan las fichas incompletas?</strong> En la primera semana quedaron 20 aves sin evaluar. Si ninguna presentaba el hallazgo, habría 12 casos en las 100 aves. Si lo presentaban todas, habría 32. En la segunda semana faltan 55 evaluaciones y el recuento posible va de 9 a 64 sobre 100. Ambos órdenes son posibles.</p>
+<p>Conclusión defendible: <strong>la proporción aumentó entre las aves evaluadas</strong>. No sabemos si aumentó en el conjunto. Antes de decidir, verifica si cambiaron el corral observado, el criterio, el observador o el sistema de selección. Para describir el grupo no evaluado, registra «desconocido», no «sin hallazgo».</p>
+</section>
+<section id="cobertura">
+<h2>Calcula la proporción observada y la cobertura</h2>
+<p>La <a href="https://strobevetstatement.wordpress.com/wp-content/uploads/2016/09/strobe-vet-checklist.pdf">lista STROBE-Vet (PDF)</a> pide informar de cuántos datos faltan y del tratamiento que recibieron. Aquí usamos un cálculo propio para una observación de sí o no. Contamos los casos confirmados en el registro y sumamos, como máximo, una coincidencia por ave sin evaluar. Los extremos expresan posibilidades aritméticas y no estiman la frecuencia del hallazgo.</p>
+<p>Usa <strong>una sola vez cada ave</strong>, del mismo recinto o cohorte y en la misma ventana (anota inicio y cierre). Define primero el hallazgo que vas a contar. «Presentes» son las aves elegibles en esa ventana; «observadas», las realmente evaluadas; «con el hallazgo», las observadas que cumplen esa definición. No uses aquí recuentos de visitas ni sumas de varios días que repitan las mismas aves.</p>
+<p><strong>A mano:</strong> proporción observada = aves con el hallazgo ÷ observadas × 100. Cobertura = observadas ÷ presentes × 100. Si consta que no se evaluó ninguna de las aves presentes, la cobertura es 0 % y la proporción entre observadas queda sin dato. Sin datos no anotes cero. Estos resultados no identifican una causa ni son un diagnóstico.</p>
+<noscript><p>El cálculo interactivo necesita JavaScript. Puedes usar las fórmulas anteriores y comprobarlas con el caso resuelto: 12 de 80 observadas entre 100 presentes son 15 % de proporción observada y 80 % de cobertura.</p></noscript>
+<form id="cobertura-form" class="ac-card ac-calc" hidden>
+<p id="cobertura-ayuda">Usa números enteros sin puntos ni comas. El ejemplo usa datos simulados y se calcula en esta página sin enviar ni guardar nada.</p>
+<div class="ac-grid">
+<label>Aves presentes<input name="presentes" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+<label>Aves observadas<input name="observadas" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+<label>Observadas con el hallazgo<input name="hallazgo" inputmode="numeric" autocomplete="off" aria-describedby="cobertura-ayuda"></label>
+</div>
+<button type="submit">Calcular</button>
+<button type="button" id="cobertura-ejemplo">Ejemplo simulado</button>
+<button type="reset">Limpiar</button>
+<output id="cobertura-resultado" role="status" aria-live="polite" aria-atomic="true">Introduce los recuentos.</output>
+</form>
+</section>
+<script>
+(() => {
+  const form=document.querySelector('#cobertura-form');
+  const inputs=['presentes','observadas','hallazgo'].map(n=>form.elements.namedItem(n));
+  const result=document.querySelector('#cobertura-resultado');
+  const fmt=new Intl.NumberFormat('es',{style:'percent',maximumFractionDigits:2});
+  const clear=()=>inputs.forEach(input=>input.removeAttribute('aria-invalid'));
+  function report(msg,bad=[]) {
+    bad.forEach(n=>inputs[n].setAttribute('aria-invalid','true'));
+    if(bad.length) inputs[bad[0]].focus();
+    result.textContent=msg;
+  }
+  function calculate() {
+    clear();
+    const raw=inputs.map(i=>i.value.trim());
+    const n=raw.map(x=>/^\d+$/.test(x)&&Number.isSafeInteger(Number(x))?Number(x):null);
+    const invalid=n.flatMap((v,i)=>raw[i]!==''&&v===null?[i]:[]);
+    if(invalid.length) return report('Usa solo enteros no negativos sin separadores y dentro del rango de cálculo.',invalid);
+    const [presentes,observadas,hallazgo]=n;
+    if(presentes!==null&&observadas!==null&&observadas>presentes) return report('Las observadas no pueden superar a las presentes.',[1]);
+    if(observadas!==null&&hallazgo!==null&&hallazgo>observadas) return report('Las aves con el hallazgo no pueden superar a las observadas.',[2]);
+    if(presentes===0) return report('Sin dato. No hay aves elegibles en este período.');
+    if(observadas===0) return report(presentes===null?'Proporción y cobertura sin dato. Falta el total de presentes.':`Proporción observada sin dato. Cobertura de 0 % (0 de ${presentes}).`);
+    const missing=n.flatMap((v,i)=>v===null?[i]:[]);
+    if(missing.length) return report('Faltan recuentos. No se calcula ningún porcentaje. Si un valor medido es cero, escribe 0.',missing);
+    const pct=v=>v>0&&v<.0001?'menos del 0,01 %':v<1&&v>.9999?'más del 99,99 %':fmt.format(v);
+    const pendientes=presentes-observadas;
+    const extremos=pendientes===0?'Evaluación completa en esta ventana.':
+      `Sin evaluar · ${pendientes}. Recuento posible de ${hallazgo} a ${hallazgo+pendientes} sobre ${presentes}. No es un intervalo de confianza.`;
+    report(`Proporción observada: ${pct(hallazgo/observadas)} (${hallazgo} de ${observadas}).\nCobertura: ${pct(observadas/presentes)} (${observadas} de ${presentes}).\n${extremos}`);
+  }
+  form.addEventListener('submit',e=>{e.preventDefault();calculate()});
+  form.addEventListener('input',()=>{clear();result.textContent='Recuentos modificados. Pulsa Calcular para actualizar.'});
+  form.addEventListener('reset',()=>{clear();result.textContent='Introduce los recuentos.'});
+  document.querySelector('#cobertura-ejemplo').addEventListener('click',()=>{inputs.forEach((v,i)=>v.value=[100,80,12][i]);calculate()});
+  form.hidden=false;
+})();
+</script>
+<section id="aritmetica">
+<h2>Indicadores de registro: fórmula, período y unidad</h2>
+<p>Conserva el período y anota si cambió el censo, el criterio de baja, el lote de origen o el método de pesaje. Los ejemplos son ficticios, no objetivos. Si un dato no existe, anota «sin dato».</p>
+<div class="ac-grid">
+<article class="ac-card" data-indicador><h3>Mortalidad acumulada sobre alojadas</h3><p>Muertes del período ÷ aves alojadas al inicio × 100. Solo para un lote cerrado a nuevas entradas. Registra por separado traslados y otras salidas. No equivale a sumar tasas diarias. Por ejemplo, 25 ÷ 1000 × 100 = 2,5 %.</p></article>
+<article class="ac-card" data-indicador><h3>Puesta sobre hembras presentes</h3><p>Huevos recogidos ÷ suma de hembras presentes por día × 100. En un día, 80 ÷ 100 × 100 = 80 %. El resultado no se recorta si pasa de 100 %. Comprueba el corte de recogida y el censo antes de interpretar.</p></article>
+<article class="ac-card" data-indicador><h3>Conversión de pienso en ganancia</h3><p>Kg de pienso consumido (no ofrecido) ÷ kg de ganancia. Usa el mismo grupo y período, y declara cómo tratas salidas y bajas. No atribuyas a un sexo pienso compartido con el otro. Por ejemplo, 1600 ÷ 1000 = 1,6 kg/kg.</p></article>
+<article class="ac-card" data-indicador><h3>Masa de huevo por hembra y día</h3><p>(Huevos del período ÷ hembras-día) × peso medio en gramos del mismo conjunto de huevos. Ejemplo: 80 huevos, 100 hembras-día, 60 g por huevo = 48 g/hembra-día.</p></article>
+<article class="ac-card" data-indicador><h3>Pérdida de masa en incubación</h3><p>(Peso inicial − peso posterior) ÷ peso inicial × 100, con el mismo conjunto de huevos y fechas de pesaje anotadas. No se proponen objetivos ni ajustes de incubadora. Por ejemplo, (60 − 53,4) ÷ 60 × 100 = 11 %.</p></article>
+<article class="ac-card" data-indicador><h3>Coeficiente de variación muestral</h3><p>Desviación estándar muestral (divisor n−1) ÷ media de pesos × 100. Registra n, edad y unidad. Usa dos pesos positivos o más en la misma unidad. Ejemplo: 90, 100 y 110 g dan media 100 g y CV 10 %.</p></article>
+<article class="ac-card" data-indicador><h3>Consumo de pienso por ave y día</h3><p>Pienso consumido en el período (kg) × 1000 ÷ suma de aves presentes cada día. Con un censo constante, multiplica aves por días. Si machos y hembras comparten pienso, incluye ambos en el censo. Por ejemplo, 7 kg entre 100 aves durante un día dan 70 g/ave-día.</p></article>
+</div>
+<p>Si varía el censo, escribe los recuentos diarios separados por punto y coma. En dos días con 100 y 98 aves hay 198 aves-día. Con 13,86 kg consumidos, la media es 70 g/ave-día. Para pasar del consumo al aporte de lisina, metionina y energía metabolizable, consulta <a href="/datos-del-lote/">Datos del lote</a>.</p>
+<form class="ac-card ac-calc" id="aritmetica-form" hidden>
+<label for="indicador-opcion">Indicador</label>
+<select id="indicador-opcion" aria-describedby="aritmetica-ayuda">
+<option value="muerte">Mortalidad sobre alojadas</option><option value="puesta">Puesta</option><option value="conversion">Conversión</option><option value="masa">Masa de huevo</option><option value="incubacion">Pérdida de masa</option><option value="cv">Coeficiente de variación</option><option value="consumo">Consumo por ave y día</option>
+</select>
+<p id="aritmetica-ayuda">Escribe los miles sin separar (1600) y los decimales con coma (1,6). Para evitar confundir gramos y kilogramos rechazamos cifras ambiguas como 1.600 y ceros iniciales innecesarios en decimales como 01,6. Separa los pesos o censos de una lista con punto y coma. Cálculo local, sin envío ni almacenamiento.</p>
+<p class="ac-unit" id="formula-activa"></p>
+<div id="aritmetica-campos" class="ac-grid"></div>
+<button type="submit">Calcular indicador</button><button type="button" id="aritmetica-ejemplo">Ejemplo ficticio, sin valor de referencia</button><button type="reset">Limpiar</button>
+<output id="aritmetica-resultado" role="status" aria-live="polite" aria-atomic="true">Introduce los datos.</output>
+</form>
+</section>
+<section id="bioseguridad">
+<h2>Bioseguridad: qué dejar documentado</h2>
+<p>Organiza responsables, registro de visitas y movimientos, mantenimiento de instalaciones, formación del personal y forma de contactar con el equipo veterinario y la autoridad competente. Registra el alcance de cada revisión, la fecha y quién debe confirmar el cierre. La ausencia de una incidencia registrada no prueba que no ocurriera.</p>
+<div class="ac-grid">
+<article class="ac-card"><h3>Recintos y entradas</h3><p>Separa especies y grupos de edad. Asigna el material a su recinto. Comprueba la higiene de manos y calzado, quién accede y cuándo. Registra cualquier movimiento entre lotes.</p></article>
+<article class="ac-card"><h3>Agua, aire y cama</h3><p>Indica cómo se comprobó la calidad del agua de bebida, el estado seco de la cama, la ventilación y el control del polvo y de las plagas. Registra qué quedó sin comprobar y a quién se avisó.</p></article>
+</div>
+<p class="ac-note"><strong>Si mueren varias aves de golpe, avisa de inmediato al veterinario y a la autoridad de sanidad animal de tu zona.</strong> Evita mover aves y material. Sigue las instrucciones oficiales antes de completar cualquier registro. Consulta el <a href="https://www.woah.org/app/uploads/2023/09/es-hpai-poster-farmers.pdf">aviso de la OMSA para productores (PDF)</a>.</p>
+<p>El <a href="https://www.woah.org/es/que-hacemos/normas/codigos-y-manuales/">Código Terrestre de la OMSA</a> es una referencia internacional, no sustituye las indicaciones veterinarias ni las obligaciones locales. Esta página no propone protocolos clínicos ni procedimientos de laboratorio.</p>
+</section>
+<section id="glosario">
+<h2>Glosario para revisar un informe</h2>
+<dl>
+<dt><strong>Límites por datos ausentes</strong></dt><dd>Para una variable binaria, el mínimo es el número registrado con el hallazgo. El máximo es ese número más las aves elegibles sin evaluar. Se supone que cada ave evaluada se ha clasificado correctamente y una sola vez.</dd>
+<dt><strong>Unidad de observación</strong></dt><dd>Aquello de lo que se obtuvo el dato. Puede ser diferente de la unidad a la que se asignó una intervención.</dd>
+<dt><strong>Días-ave o días-hembra</strong></dt><dd>Suma de las aves, o de las hembras, presentes en cada día del período observado.</dd>
+<dt><strong>Alojadas y presentes</strong></dt><dd>Alojadas: aves al inicio del período elegido. Presentes: aves elegibles en el momento o día del registro. No son denominadores intercambiables.</dd>
+<dt><strong>Denominador</strong></dt><dd>Recuento o magnitud que sirve de base a una proporción. Anota exactamente a qué grupo y período se refiere.</dd>
+<dt><strong>Cobertura</strong></dt><dd>Parte de los elegibles realmente evaluada. Se documenta aparte de la proporción con el resultado.</dd>
+<dt><strong>Confusión</strong></dt><dd>Distorsión de una asociación por diferencias entre grupos relacionadas tanto con la exposición como con el resultado.</dd>
+<dt><strong>Medida basada en el animal</strong></dt><dd>Observación sobre el ave, no un sustituto por el tamaño de la nave o la ficha de un equipo.</dd>
+<dt><strong>Mortalidad acumulada</strong></dt><dd>Muertes registradas desde el inicio de un lote cerrado, expresadas por cada 100 aves alojadas al inicio.</dd>
+<dt><strong>Conversión de pienso</strong></dt><dd>Kilos de pienso consumidos por cada kilo de ganancia de peso del mismo grupo durante el período.</dd>
+<dt><strong>Masa de huevo</strong></dt><dd>Gramos de huevo producidos por hembra y día. Depende de cuántos huevos se recogen y cuánto pesan.</dd>
+<dt><strong>Coeficiente de variación (CV)</strong></dt><dd>Dispersión de pesos en relación con su media. Aquí se usa la desviación estándar muestral.</dd>
+<dt><strong>Ooquiste</strong></dt><dd>Una de las formas del ciclo de ciertos parásitos como los del género <i>Eimeria</i>. El término por sí solo no identifica especie ni enfermedad.</dd>
+<dt><strong>Especificidad de hospedador</strong></dt><dd>Relación de un parásito con las especies en las que puede desarrollarse. Para <i>Eimeria</i> en codorniz japonesa busca información de esa ave antes de interpretar una referencia sobre gallinas.</dd>
+<dt><strong>Dato ausente</strong></dt><dd>Observación que falta para un ave o un periodo. Anota el motivo y cuántos registros faltan. Un cero indica que se midió y el resultado fue cero.</dd>
+</dl>
+</section>
+<section id="ficha">
+<p class="marca-impresa">Granja Rentable · granjarentable.com/zona-academica-avicola/ · 16/12/2026</p>
+
+<h2>Ficha imprimible: revisión de un dato del lote</h2>
+<div class="ac-sheet">
+<p>Usa un código sin datos personales y una ficha por recinto. Cuando falte una medición, escribe «sin medir». Ante una urgencia avisa primero, aunque el parte quede incompleto.</p>
+<h3>Registro diario del lote</h3>
+<div class="ac-print">
+<label>Fecha, recinto y edad con unidad<input maxlength="24" autocomplete="off"></label>
+<label>Al inicio, presentes y bajas<input maxlength="24" autocomplete="off"></label>
+<label>Pienso (kg) y agua (L)<input maxlength="24" autocomplete="off"></label>
+<label>Huevos totales y descartes<input maxlength="24" autocomplete="off"></label>
+<label>Temperatura (°C) y estado de la cama<input maxlength="24" autocomplete="off"></label>
+<label>Cambios y movimientos<input maxlength="24" autocomplete="off"></label>
+</div>
+<h3>Revisión de un indicador</h3>
+<div class="ac-print">
+<label>Especie, orientación y código<input maxlength="24" autocomplete="off"></label>
+<label>Período y fase<input maxlength="24" autocomplete="off"></label>
+<label>Unidad y origen del dato<input maxlength="24" autocomplete="off"></label>
+<label>Numerador y denominador<input maxlength="24" autocomplete="off"></label>
+<label>Elegibles, evaluados y faltantes<input maxlength="24" autocomplete="off"></label>
+<label>Estrato o grupo comparado<input maxlength="24" autocomplete="off"></label>
+<label>Definición y método<input maxlength="24" autocomplete="off"></label>
+<label>Fecha de segunda revisión<input maxlength="24" autocomplete="off"></label>
+</div>
+<label>Observación, límite principal y verificación pendiente<textarea rows="4" maxlength="160" autocomplete="off"></textarea></label>
+<small>La ficha no envía ni guarda el registro. Imprime la ficha desde el menú del navegador y comprueba la vista previa.</small>
+<button type="button" class="btn" id="imprimir-ficha" hidden>Imprimir ficha A4</button>
+</div>
+</section>
+<section id="fuentes">
+<h2>Cómo se usaron las fuentes</h2>
+<p>Última consulta documental del <time datetime="2026-12-16">16 de diciembre de 2026</time>.</p>
+<ul>
+<li>Publicaciones originales de consenso: STROBE-Vet y REFLECT justifican distinguir diseño, unidades, sesgos y transparencia, no umbrales.</li>
+<li>Dictámenes EFSA 7788, 7789 y 7992: consultados por especie como antecedentes científicos, no como requisitos legales.</li>
+<li>Haqani y colaboradores: estudio original de líneas y cruces; es una referencia contextual y no un patrón de peso universal.</li>
+<li><a href="https://www.itl.nist.gov/div898/software/dataplot/refman2/auxillar/coefvari.htm">NIST, definición estadística de CV</a>; <a href="https://www.mdpi.com/2076-2615/14/4/625">Sousa y colaboradores, sección 2.3.4</a> para masa de huevo en gallinas; <a href="https://link.springer.com/article/10.1186/s12917-025-04575-5">Próchniak y colaboradores, tabla 3</a> para distinguir intervalos de cambio de masa en huevos de codorniz. Las cifras de ejemplo de esta página son propias y no se toman de esos estudios.</li>
+<li>La OMSA explica la gestión de visitantes, instalaciones y lotes en el <a href="https://www.woah.org/fileadmin/Home/esp/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf">capítulo sobre bioseguridad avícola (PDF)</a>. El <a href="https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/2024/en_chapitre_oie_listed_disease.htm">artículo 1.3.3 de la edición 2024</a> recoge la lista internacional de enfermedades aviares de esa edición. Consulta los requisitos vigentes de tu país con la autoridad local.</li>
+<li>Para interpretar «ooquiste» y «hospedador», véanse el <a href="https://www.msdvetmanual.com/es/veterinary/aves-de-corral/coccidiosis-en-aves-de-producci%C3%B3n/coccidiosis-en-aves-de-producci%C3%B3n">Manual de veterinaria MSD sobre coccidiosis en aves</a> y el <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10827588/">estudio en codorniz japonesa publicado en <i>Poultry Science</i></a>. Ningún autor citado actúa como revisor de esta página.</li>
+</ul>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div>
+<p class="foot-brand">Granja Rentable</p>
+<p>Juan Pablo González García<br>NIF 78701119H<br>Calle Juan Rumeu García 6 bajo<br>38008 Santa Cruz de Tenerife, España</p>
+<p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
+</div>
+<div>
+<!-- pie-sitio:inicio -->
+<div class="foot-grupos">
+<div>
+<p class="foot-brand">Razas</p>
+<ul>
+<li><a href="/razas.html">Razas de gallinas</a></li>
+<li><a href="/pollos-engorde.html">Pollos de engorde</a></li>
+<li><a href="/razas.html#gallos">Gallos</a></li>
+<li><a href="/razas.html#comparar-razas">Comparar razas</a></li>
+<li><a href="/test-razas.html">¿Qué raza me conviene?</a></li>
+<li><a href="/criaderos.html">Criaderos por país</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Guías</p>
+<ul>
+<li><a href="/guias.html">Guías prácticas</a></li>
+<li><a href="/blog/">Artículos</a></li>
+<li><a href="/blog/proteina.html">Proteína y forraje</a></li>
+<li><a href="/enfermedades.html">Enfermedades</a></li>
+<li><a href="/curso.html">Curso gratis</a></li>
+<li><a href="/youtube/">Recursos de los vídeos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Ebooks y tienda</p>
+<ul>
+<li><a href="/ebooks/">Ebooks</a></li>
+<li><a href="/tienda/">Material avícola en Amazon</a></li>
+<li><a href="/comparativas.html">Comparativas con vídeo</a></li>
+<li><a href="/tienda/merchandising/">Ropa y regalos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Herramientas</p>
+<ul>
+<li><a href="/calculadora.html">Calculadora de rentabilidad</a></li>
+<li><a href="/calculadoras.html">Calculadoras y calendario</a></li>
+<li><a href="/hoja-registro-puesta.html">Hoja semanal de puesta</a></li>
+<li><a href="/lista.html">Lista y calendario</a></li>
+<li><a href="/app.html">Aplicaciones</a></li>
+<li><a href="/descargas/">Descargas gratis</a></li>
+<li><a href="/juegos.html">Juegos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Sobre y legal</p>
+<ul>
+<li><a href="/quienes-somos.html">Quiénes somos</a></li>
+<li><a href="/contacto.html">Contacto</a></li>
+<li><a href="/faq.html">Preguntas frecuentes</a></li>
+<li><a href="/cuenta.html">Mi cuenta</a></li>
+<li><a href="/afiliados.html">Afiliados</a></li>
+<li><a href="/registro.html">Regístrate</a></li>
+<li><a href="/aviso-legal.html">Aviso legal</a></li>
+<li><a href="/privacidad.html">Privacidad</a></li>
+<li><a href="/cookies.html">Cookies</a></li>
+<li><a href="/condiciones-venta.html">Condiciones de venta</a></li>
+<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>
+<li><a href="#" data-cookie-config>Configurar cookies</a></li>
+<li><a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp +34 656 267 726</a></li>
+<li><a data-social="youtube" href="https://www.youtube.com/@GranjaRentable">YouTube</a></li>
+<li><a data-social="facebook" href="https://www.facebook.com/GranjaRentable">Facebook</a></li>
+<li><a data-social="instagram" href="https://www.instagram.com/granjarentable">Instagram</a></li>
+<li><a data-social="x" href="https://x.com/juanpab10242455">X</a></li>
+<li><a data-social="tiktok" href="https://www.tiktok.com/@granjarentable">TikTok</a></li>
+</ul>
+</div>
+</div>
+<!-- pie-sitio:fin -->
+</div>
+</div>
+<p class="copy wrap">© 2026 Granja Rentable.</p>
+</footer>
+<script src="../js/config.js?v=20261214-nav"></script>
+<script src="../js/app.js?v=20261214-nav"></script>
+<script src="../js/site.js?v=20261214-nav"></script>
+<script>
+(() => {
+  const panel=document.querySelector('#buscar-indicadores'), search=document.querySelector('#tema-academico');
+  const list=document.querySelector('#tema-resultados'), status=document.querySelector('#tema-estado');
+  const entries=[...document.querySelectorAll('.ac-main>section')].flatMap(sec=>[
+    [sec.querySelector('h2').textContent,sec.id],
+    ...[...sec.querySelectorAll('dt,article.ac-card h3')].map((e,i)=>{
+      const target=e.closest('[data-indicador]') || e;
+      if(!target.id) target.id=sec.id+'-entrada-'+i;
+      return [e.textContent,target.id];
+    })
+  ]);
+  const normal=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+  search.addEventListener('input',()=>{
+    list.textContent='';
+    const terms=normal(search.value).split(/\s+/).filter(Boolean);
+    const matches=terms.length?entries.filter(([label])=>terms.every(t=>normal(label).includes(t))):[];
+    for(const [label,id] of matches){
+      const li=document.createElement('li'), a=document.createElement('a');
+      a.textContent=label; a.href='#'+id; li.append(a); list.append(li);
+    }
+    status.textContent=terms.length?(matches.length?matches.length+' coincidencias.':'No se encontraron coincidencias.'):'Escribe una palabra. La lectura completa queda debajo.';
+  });
+  panel.hidden=false;
+  const printButton=document.querySelector('#imprimir-ficha');
+  printButton.addEventListener('click',()=>window.print());
+  printButton.hidden=false;
+
+  const form=document.querySelector('#aritmetica-form'), select=document.querySelector('#indicador-opcion');
+  const out=document.querySelector('#aritmetica-resultado'), fields=document.querySelector('#aritmetica-campos');
+  const entriesNum={
+    muerte:{labels:['Muertes en el período','Aves alojadas al inicio'], example:['25','1000'], unit:'%', fn:([n,d])=>n>d?null:100*n/d, whole:2},
+    puesta:{labels:['Huevos recogidos','Suma de hembras-día'], example:['80','100'], unit:'%', fn:([n,d])=>100*n/d, whole:2},
+    conversion:{labels:['Pienso consumido (kg)','Ganancia del lote (kg)'], example:['1600','1000'], unit:'kg/kg', fn:([n,d])=>n/d},
+    masa:{labels:['Huevos del período','Suma de hembras-día','Peso medio de huevo (g)'], example:['80','100','60'], unit:'g/hembra-día', fn:([n,d,g])=>g>0?n/d*g:null, whole:2},
+    incubacion:{labels:['Peso inicial (g)','Peso posterior (g)'], example:['60','53,4'], unit:'%', fn:([base,end])=>base>0&&end>0&&end<=base?100*(base-end)/base:null},
+    cv:{labels:['Pesos en la misma unidad, separados por ;'], example:['90;100;110'], unit:'%', fn:values=>{
+      if(values.length<2||values.some(x=>x<=0)) return null;
+      const mean=values.reduce((sum,v)=>sum+v,0)/values.length;
+      const sd=Math.sqrt(values.reduce((sum,v)=>sum+(v-mean)**2,0)/(values.length-1));
+      return 100*sd/mean;
+    }},
+    consumo:{labels:['Pienso consumido (kg)','Aves presentes cada día (censo fijo o lista)','Días del período'], example:['7','100','1'], unit:'g/ave-día', fn:([kg,dias,...censos])=>{
+      if(!dias || (censos.length!==1 && censos.length!==dias)) return null;
+      const total=censos.length===1 ? dias*censos[0] : censos.reduce((sum,n)=>sum+n,0);
+      return Number.isSafeInteger(total) && total>0 ? kg*1000/total : null;
+    }}
+  };
+  const entero=s=>/^\d+$/.test(s.trim())&&Number.isSafeInteger(Number(s)) ? Number(s) : NaN;
+  function decimal(s){
+    const t=s.trim();
+    if(!/^(?:0|[1-9]\d*)(?:[,.]\d+)?$/.test(t)||/^[1-9]\d{0,2}\.\d{3}$/.test(t)) return NaN;
+    const value=Number(t.replace(',','.'));
+    return value<=Number.MAX_SAFE_INTEGER ? value : NaN;
+  }
+  const prompts=()=>[...fields.querySelectorAll('input')];
+  const format=new Intl.NumberFormat('es',{maximumFractionDigits:4});
+  function resetResult(){out.textContent='Introduce los datos.';}
+  function setup(){
+    fields.textContent='';
+    const key=select.value, spec=entriesNum[key];
+    document.querySelector('#formula-activa').textContent='Ejemplo ficticio. '+document.querySelectorAll('[data-indicador] p')[select.selectedIndex].textContent;
+    spec.labels.forEach((text,i)=>{
+      const label=document.createElement('label'), input=document.createElement('input');
+      label.textContent=text; const list=key==='cv'||(key==='consumo'&&i===1);
+      input.inputMode=list?'text':i<spec.whole||(key==='consumo'&&i===2)?'numeric':'decimal';
+      input.autocomplete='off'; input.maxLength=list?3000:24;
+      input.setAttribute('aria-describedby','aritmetica-ayuda'); label.append(input); fields.append(label);
+    });
+    resetResult();
+  }
+  function calculate(){
+    const key=select.value, spec=entriesNum[key];
+    const raw=prompts().map(f=>f.value.trim());
+    let values;
+    if(key==='cv') values=raw[0].split(';').map(decimal);
+    else if(key==='consumo') values=[decimal(raw[0]),entero(raw[2]),...raw[1].split(';').map(entero)];
+    else values=raw.map((t,i)=>i<spec.whole?entero(t):decimal(t));
+    const valid=values.every(Number.isFinite);
+    const answer=valid?spec.fn(values):null;
+    if(!Number.isFinite(answer)){
+      out.textContent='Sin dato. Revisa campos, unidades, decimales y denominador.'+(key==='consumo'?' Si usas una lista de censos, indica un recuento por día.':'');return;
+    }
+    const value=answer>0&&answer<0.0001?'Menos de 0,0001':
+      spec.unit==='%'&&answer>99.9999&&answer<100?'Más de 99,9999':
+      spec.unit==='%'&&answer>100&&answer<100.0001?'Más de 100':format.format(answer);
+    out.textContent=value+' '+spec.unit+(key==='puesta'&&answer>100?' (revisa la hora de recogida y el censo).':'.');
+  }
+  select.addEventListener('change',setup);
+  form.addEventListener('submit',e=>{e.preventDefault();calculate()});
+  form.addEventListener('input',()=>{out.textContent='Valores modificados. Pulsa Calcular indicador.'});
+  form.addEventListener('reset',e=>{e.preventDefault();setup()});
+  document.querySelector('#aritmetica-ejemplo').addEventListener('click',()=>{prompts().forEach((input,i)=>input.value=entriesNum[select.value].example[i]);calculate();});
+  setup(); form.hidden=false;
+})();
+</script>
+</body>
+</html>

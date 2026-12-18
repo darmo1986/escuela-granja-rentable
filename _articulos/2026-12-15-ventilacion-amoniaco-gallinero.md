@@ -4,11 +4,13 @@ titulo_seo: "Amoniaco y ventilación: caudal para 10, 100 y 1.000 gallinas"
 descripcion: "Cuánto aire necesita un gallinero según la temperatura, cómo medir el amoniaco a la altura de las gallinas y cómo trazar la ruta del aire."
 categoria: ponedoras
 fecha: 2026-12-15
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras-bebederos.webp"
 imagen_og: "img/blog/agua-gallinas-ponedoras-bebederos-og.webp"
 imagen_alt: "Gallinas en un gallinero con paja, junto a bebederos de tetina con depósitos y tuberías"
 imagen_credito: "Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bebederos01.jpg) Imagen adaptada de tamaño y encuadre."
+guia: espacio
 relacionados:
   - construir-gallinero-casero
   - calor-tropical-amoniaco-gallinero
@@ -55,7 +57,7 @@ Confundirlos es como confundir el tamaño de la casa con el agua que sale por la
 
 ## Superficie utilizable: 7 a 9 gallinas por m²
 
-Para ponedoras adultas en suelo, Hy-Line recomienda **7-9 aves por m² de superficie utilizable** (cama y zonas elevadas de slats, sin contar el espacio de perchas). En la Unión Europea, la Directiva 1999/74/CE fija para sistemas alternativos un máximo de **9 gallinas por m² utilizable**; es una norma europea, no mundial, y siempre manda la normativa local vigente.
+Para ponedoras adultas en suelo, Hy-Line recomienda **7-9 aves por m² de superficie utilizable** (cama y zonas elevadas de slats, sin contar el espacio de perchas). El artículo 4 de la Directiva 1999/74/CE fija un máximo de **9 gallinas por m² utilizable** para los sistemas alternativos de su ámbito. El artículo 1 excluye los establecimientos de menos de 350 ponedoras y los de reproductoras. Los ejemplos de 10 y 100 aves son cálculos ilustrativos. Comprueba qué requisitos se aplican en tu localidad.
 
 La cuenta es simple: **m² utilizables = número de gallinas ÷ aves por m²**.
 
@@ -109,7 +111,7 @@ Con el caudal máximo de Hy-Line a 32 °C, la sensibilidad es esta. Las velocida
 
 No corras a cortar la pared con esos números. Es el área efectiva de una restricción equivalente, no el tamaño geométrico de la ventana: entrada y salida trabajan en serie, y la malla, las lamas, la cortina, el ángulo del viento, la altura entre entrada y salida y las fugas hacen que el área real necesaria sea distinta. **Las mallas reducen el área libre y añaden pérdida de carga, sobre todo si se ensucian**: una abertura «suficiente» en el papel puede quedarse corta con malla fina y polvo.
 
-En ventilación mecánica de invierno ocurre lo contrario: las entradas son rendijas regulables por donde el aire entra rápido para recorrer el techo y mezclarse antes de bajar. La University of Georgia sitúa la presión estática óptima frecuente entre 0,05 y 0,12 pulgadas de columna de agua (unos 12,5-29,9 Pa según el diseño); a 0,10 pulgadas el chorro de entrada va a unos 1.200 pies/min, unos 6,1 m/s. Esa es la velocidad en la entrada, **no la que debe recibir la gallina**. A la altura de las aves se busca aire repartido: en la evaluación de una nave sin jaula de Chen y colaboradores, 0,25-1,0 m/s a nivel de ave; y en calor, en naves abiertas, Hy-Line habla de 1,8-2,0 m/s en las zonas de las aves para ayudar a refrescarlas. Tres velocidades distintas para tres sitios distintos: no las mezcles.
+En ventilación mecánica de invierno ocurre lo contrario: las entradas son rendijas regulables por donde el aire entra rápido para recorrer el techo y mezclarse antes de bajar. La University of Georgia sitúa la presión estática óptima frecuente entre 0,05 y 0,12 pulgadas de columna de agua (unos 12,5-29,9 Pa según el diseño); a 0,10 pulgadas el chorro de entrada va a unos 1.200 pies/min, unos 6,1 m/s. Esa es la velocidad en la entrada, **no la que debe recibir la gallina**. A la altura de las aves se busca aire repartido: Chen y Fabian-Wheeler utilizaron un intervalo de referencia de 0,25-1,0 m/s a nivel de ave para evaluar su modelo de nave sin jaulas; y en calor, en naves abiertas, Hy-Line habla de 1,8-2,0 m/s en las zonas de las aves para ayudar a refrescarlas. Tres velocidades distintas para tres sitios distintos: no las mezcles.
 
 ## La ruta del aire: entradas, recorrido y salida
 
@@ -195,17 +197,15 @@ El enemigo invisible no se vence tapándose la nariz: se vence midiendo donde re
 
 ## Fuentes
 
-- Hy-Line, *Managing Fully Beaked Flocks* (amoniaco por debajo de 15 ppm; picaje): https://www.hyline.com/Upload/Resources/TU%20FULL%20ENG.pdf
-- Hy-Line, boletín de estrés térmico (tabla de caudal Hy-Line Brown 19+ semanas; ventilación natural y mecánica; velocidad en calor): https://www.hyline.com/Upload/Resources/TU%20HEAT%20ENG.pdf
-- Hy-Line Brown Max Pro, guía de sistemas alternativos (7-9 aves/m² utilizables; pesos de referencia): https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/Brown%20Max/MAX%20PRO%20ALT%20STD%20ENG.pdf
-- American Humane Certified, *Laying Hens - Cage Free*, herramienta de auditoría 2025 (idealmente menos de 10 ppm; no superar 25 ppm): https://www.americanhumane.org/wp-content/uploads/2025/02/AHS-Layers-Cage-Free-Audit-Tool-2025.pdf
-- Penn State Extension, *Detecting Ammonia in Poultry Housing Using Inexpensive Instruments* (por debajo de 25 ppm; olfato 20-30 ppm; medir a la altura de las aves): https://extension.psu.edu/detecting-ammonia-in-poultry-housing-using-inexpensive-instruments
-- Penn State Extension, *Small-Scale Poultry Housing* (sin corriente directa; aberturas y perchas): https://extension.psu.edu/small-scale-poultry-housing#new_tab
-- EU CAP Network, resumen de la guía ISA de calidad de aire en ponedoras (mínimo 0,7 m³/h por kg): https://eu-cap-network.ec.europa.eu/projects/practice-abstracts/air-quality-and-thermal-regulation-laying-hens-alternative-housing_en
-- PNW 307 / Midwest Plan Service, Iowa State University (capacidades en CFM; pérdidas por restricciones): https://idahodocs.contentdm.oclc.org/digital/api/collection/p16293coll6/id/236634/download
-- Directiva 1999/74/CE de la Unión Europea (máximo 9 gallinas/m² utilizable en sistemas alternativos): https://eur-lex.europa.eu/eli/dir/1999/74/oj
-- Purdue Extension, *Ammonia in Poultry Houses* (origen del amoniaco; cama, pH y temperatura): https://www.extension.purdue.edu/extmedia/as/as-582-w.pdf
-- Chen y colaboradores, modelado de ventilación en nave de ponedoras sin jaula (velocidad a nivel de ave; presión negativa): https://pmc.ncbi.nlm.nih.gov/articles/PMC7341517/ y https://plf.tennessee.edu/wp-content/uploads/sites/229/2024/01/Numerical-modelling-of-ventilation-options-of-cage-free-hen-housing-for-precision-environment-management.pdf
-- University of Georgia, presión estática óptima y velocidad del chorro de entrada: https://en.engormix.com/poultry-industry/poultry-ventilation/what-optimal-static-pressure_a35668/
-
-Fuentes consultadas a partir de la investigación de Granja Rentable del 15 de diciembre de 2026. Cuando las referencias dan cifras distintas, esta guía muestra el rango y la etiqueta de cada una en vez de prometer un número único.
+- Hy-Line, [Managing Fully Beaked Flocks, páginas 3 y 4](https://www.hyline.com/Upload/Resources/TU%20FULL%20ENG.pdf#page=3). Amoniaco y picaje.
+- Hy-Line, [boletín de estrés térmico, figura 6, página 5](https://www.hyline.com/Upload/Resources/TU%20HEAT%20ENG.pdf#page=5). Caudales de Hy-Line Brown desde las 19 semanas.
+- Hy-Line Brown Max Pro, [guía de sistemas alternativos, página 7](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/Brown%20Max/MAX%20PRO%20ALT%20STD%20ENG.pdf#page=7). Superficie utilizable en producción.
+- American Humane Certified, [auditoría de ponedoras sin jaula, página 21](https://www.americanhumane.org/wp-content/uploads/2025/02/AHS-Layers-Cage-Free-Audit-Tool-2025.pdf#page=21). Objetivo y máximo de amoniaco del programa.
+- Penn State Extension, [medición del amoniaco en alojamientos avícolas](https://extension.psu.edu/detecting-ammonia-in-poultry-housing-using-inexpensive-instruments). Límites del olfato y medición a la altura de las aves.
+- Penn State Extension, [Small Scale Poultry Housing](https://extension.psu.edu/small-scale-poultry-housing). Ventilación, aberturas y perchas.
+- EU CAP Network, [resumen de la guía ISA sobre calidad del aire](https://eu-cap-network.ec.europa.eu/projects/practice-abstracts/air-quality-and-thermal-regulation-laying-hens-alternative-housing_en). Renovación mínima por kilo de peso vivo.
+- Pacific Northwest Extension, [PNW 307, página 2](https://idahodocs.contentdm.oclc.org/digital/api/collection/p16293coll6/id/236634/download#page=2). Capacidades históricas en pies cúbicos por minuto.
+- Unión Europea, [Directiva 1999/74/CE, artículos 1 y 4, texto original en español](https://www.boe.es/doue/1999/203/L00053-00057.pdf). Ámbito de aplicación y densidad.
+- University of Kentucky, [capítulo 14 sobre aire y cama](https://afs.mgcafe.uky.edu/poultry/chapter-14-introduction). Relación entre ácido úrico, humedad, temperatura y pH.
+- L. Chen y E. E. Fabian-Wheeler, [modelo de ventilación en una nave sin jaulas, página 4](https://plf.tennessee.edu/wp-content/uploads/sites/229/2024/01/Numerical-modelling-of-ventilation-options-of-cage-free-hen-housing-for-precision-environment-management.pdf#page=4). Criterios de velocidad a la altura de las aves.
+- M. Czarick y B. Fairchild, Universidad de Georgia, [presión estática y velocidad de entrada del aire](https://en.engormix.com/poultry-industry/poultry-ventilation/what-optimal-static-pressure_a35668/). Artículo publicado en Engormix.

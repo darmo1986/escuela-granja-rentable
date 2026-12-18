@@ -13,6 +13,9 @@ relacionados:
   - almacenar-pienso-gallinas
   - alimento-casero-vs-balanceado
   - alimentacion-gallinas-ponedoras
+actualizado: 2026-12-17
+fuentes:
+  - "University of Minnesota Extension: criar gallinas para huevos; una combinación simple de cereales no equivale a un alimento completo para ponedoras."
 ---
 
 Dar maíz a las gallinas no es lo mismo que alimentarlas exclusivamente con maíz. Un ingrediente puede formar parte de una fórmula equilibrada y, al mismo tiempo, resultar insuficiente cuando se convierte en casi toda la ración.
@@ -21,7 +24,7 @@ Dar maíz a las gallinas no es lo mismo que alimentarlas exclusivamente con maí
 
 Para producir huevos y mantener su cuerpo, una gallina necesita un conjunto de nutrientes. Verla comer con entusiasmo no demuestra que ese conjunto esté cubierto. Tampoco el color intenso de la yema permite evaluar por sí solo la calidad nutricional de toda la dieta.
 
-La extensión de Minnesota advierte que una combinación simple de cereales no equivale a un alimento completo para ponedoras. Eso no convierte al cereal en un ingrediente prohibido: cambia su papel dentro de la alimentación.
+La [extensión de la Universidad de Minnesota](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs) advierte que una combinación simple de cereales no equivale a un alimento completo para ponedoras. Eso no convierte al cereal en un ingrediente prohibido: cambia su papel dentro de la alimentación: el maíz es un ingrediente energético dentro de una fórmula, no la fórmula.
 
 ## Qué significa diluir un pienso
 
@@ -57,13 +60,3 @@ Un solo suplemento no corrige todos los posibles desequilibrios de una dieta bas
 
 [Universidad de Minnesota: criar gallinas para huevos](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs). Para distinguir un alimento completo de otro producto, utiliza la [guía de etiquetas](leer-etiqueta-pienso-aves.html).
 
-## Material que te hace falta para elegir una alternativa al maíz como dieta única
-
-Estas referencias ayudan a distinguir el pienso de puesta de los productos complementarios.
-
-- [Pienso de puesta Scratch and Peck en migas (25 lb)](../tienda/p/pienso-de-puesta-scratch-and-peck-en-migas-25-lb/) — pienso de puesta en migas para valorar como base de la dieta.
-- [Pienso Purina Layena en pellets para ponedoras (25 lb)](../tienda/p/pienso-purina-layena-en-pellets-para-ponedoras-25-lb/) — alternativa de puesta en formato pellet.
-- [Grit de cuarcita Mile Four para crecimiento y puesta, 4 lb](../tienda/p/grit-de-cuarcita-mile-four-para-crecimiento-y-puesta-4-lb/) — grit insoluble para ayudar a triturar alimentos cuando corresponda.
-- [Levadura de cerveza con ajo y niacina para aves, 5 lb](../tienda/p/levadura-de-cerveza-con-ajo-y-niacina-para-aves-5-lb/) — complemento de la dieta que no sustituye al pienso completo.
-
-[Ver todo el material para el gallinero →](../tienda/)

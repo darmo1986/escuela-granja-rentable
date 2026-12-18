@@ -85,9 +85,9 @@ function montarFinArticulo(article, target){
   etiqueta.style.cssText='margin:0 0 4px;font-size:12px';
   hueco.append(etiqueta);
   const linkFin=document.createElement('a'),imgFin=document.createElement('img');
-  linkFin.href=root+'tienda/';
+  linkFin.href=root+'ebooks/';
   imgFin.src=root+'img/banners/banner-alimenta.webp';
-  imgFin.alt='Tienda de Granja Rentable';
+  imgFin.alt='Guías en PDF de Granja Rentable';
   imgFin.style.cssText='display:block;width:100%;height:auto';
   linkFin.append(imgFin);
   hueco.append(linkFin);

@@ -4,6 +4,7 @@ titulo_seo: "Gallinas criollas: rústicas, puesta variable"
 descripcion: "Ventajas y límites reales de las gallinas criollas: rusticidad, pastoreo y longevidad frente a una puesta menor, y cómo seleccionar las mejores."
 categoria: ponedoras
 fecha: 2026-10-11
+actualizado: 2026-12-18
 borrador: false
 imagen: "img/blog/gallinas-criollas.webp"
 imagen_og: "img/blog/gallinas-criollas-og.webp"
@@ -12,6 +13,9 @@ relacionados:
   - reposicion-descarte-tras-muda
   - precio-huevo-5-negocios
   - por-que-mis-gallinas-no-ponen-huevos
+fuentes:
+  - "FAO — Producción familiar de huevos en traspatio, capítulo de alimentación y puesta — https://www.fao.org/4/y4628e/y4628e03.htm"
+  - "Oregon State University Extension, PNW-477 — Feeding the Laying Hen (consumo, proteína y calcio de la ponedora) — https://extension.oregonstate.edu/catalog/pub/pnw477"
 ---
 
 ## Las gallinas de siempre, con sus pros y sus contras
@@ -24,9 +28,11 @@ Pero también hay que decirlo con honestidad: no ponen como una línea comercial
 
 No existe una raza criolla única. Criolla es la gallina local, cruzada durante años sin un estándar estricto, seleccionada por sobrevivir y poner en su entorno, no por un registro. Por eso varían tanto: unas son grandes y otras pequeñas, unas ponen huevos marrones y otras blancos o verdosos, unas son tranquilas y otras muy activas. Esa diversidad es su fortaleza: en cada lote hay aves adaptadas a ese clima, ese suelo y ese manejo.
 
-Su gran ventaja es la adaptación. Una criolla soporta mejor el calor, aprovecha mejor el pastoreo, resiste mejor algunas enfermedades locales y sigue poniendo en condiciones en las que una línea comercial seleccionada para granjas controladas sufre más. Además, vive más años y mantiene una puesta aceptable durante más tiempo, aunque con altibajos.
+Su gran ventaja es la adaptación. Una criolla soporta mejor el calor, aprovecha mejor el pastoreo y sigue poniendo en condiciones en las que una línea comercial seleccionada para granjas controladas sufre más. Además, vive más años y mantiene una puesta aceptable durante más tiempo, aunque con altibajos.
 
 ## Ventajas y límites, sin adornos
+
+Las cifras de la tabla son orientativas: la puesta de una criolla depende mucho del pastoreo, del clima y de la selección del lote, y la de una línea comercial es la que declaran las fichas de las estirpes en condiciones controladas. La [FAO, en su material sobre producción familiar de huevos](https://www.fao.org/4/y4628e/y4628e03.htm), describe cómo cambia la producción a lo largo del ciclo y entre sistemas de manejo.
 
 | Aspecto | Gallina criolla | Línea comercial de puesta |
 | --- | --- | --- |
@@ -45,7 +51,7 @@ La cluequez merece un párrafo aparte: muchas criollas se encluecan, es decir, d
 
 ## Alimentación: pastorean, pero no viven del aire
 
-Un mito frecuente es que la criolla "se mantiene sola" con lo que encuentra. Pastorear ayuda mucho: insectos, hierba, semillas y tierra le dan proteína extra, variedad y una yema más intensa. Pero una gallina en puesta necesita entre 115 y 125 gramos de alimento al día, con 16 a 18 por ciento de proteína y 3,5 a 4 por ciento de calcio, y el pastoreo solo no cubre esas cifras.
+Un mito frecuente es que la criolla «se mantiene sola» con lo que encuentra. Pastorear ayuda mucho: insectos, hierba, semillas y tierra le dan proteína extra, variedad y una yema más intensa. Pero una gallina en puesta necesita del orden de 115 a 125 gramos de alimento al día, con un 16 a 18 por ciento de proteína y un 3,5 a 4 por ciento de calcio en la ración, como recogen las [guías de alimentación de la ponedora de Oregon State University, PNW-477](https://extension.oregonstate.edu/catalog/pub/pnw477), y el pastoreo solo no cubre esas cifras.
 
 El manejo correcto es el mismo que con cualquier ponedora: balanceado de ponedoras como base, disponible todo el día, pastoreo como complemento y conchilla aparte para el calcio. La diferencia es que la criolla aprovecha mejor el complemento y perdona más un día de manejo imperfecto. Pero perdonar no es lo mismo que rendir: sin base completa, la puesta cae igual, solo que más despacio.
 
@@ -53,7 +59,7 @@ El manejo correcto es el mismo que con cualquier ponedora: balanceado de ponedor
 
 Las criollas necesitan lo mismo que cualquier gallina, con dos matices: les gusta moverse y necesitan espacio de pastoreo, y muchas son buenas voladoras que saltan cercas bajas. Un patio amplio, con sombra, con un gallinero seco y ventilado, con perchas y nidales con cama limpia, es suficiente. Si el cerco es bajo, algunas se escaparán a poner fuera: un cerco de buena altura y nidales cómodos y oscuros las animan a poner dentro.
 
-La observación diaria vale igual que con otras aves: una criolla enferma se esconde entre el lote y, como son activas, el cambio de comportamiento se nota rápido si las miras todos los días. Y la cuarentena de 2 a 3 semanas para aves nuevas es igual de obligatoria: la rusticidad no protege contra una enfermedad que entra con un ave nueva.
+La observación diaria vale igual que con otras aves: una criolla enferma se esconde entre el lote y, como son activas, el cambio de comportamiento se nota rápido si las miras todos los días. Y las aves nuevas necesitan el mismo periodo de separación y observación que en cualquier lote: la rusticidad no protege contra una enfermedad que entra con un ave nueva. El periodo y las condiciones para juntarlas se acuerdan con el veterinario según los antecedentes de ambos grupos, como explica la guía de [cuarentena de gallinas nuevas](cuarentena-gallinas-nuevas.html).
 
 ## Cómo mejorar tu lote sin perder la rusticidad
 
@@ -80,13 +86,3 @@ Ninguna de las dos opciones es mejor en absoluto: depende de tu objetivo. Y much
 Las gallinas criollas llevan generaciones alimentando familias sin pedir casi nada. Con buena alimentación, un gallinero seco y un poco de selección, te devuelven huevos, rusticidad y años de compañía en el patio.
 
 Si quieres aprender manejo, alimentación y selección de ponedoras paso a paso, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te acompaña desde la primera pollita.
-
-## Material que te hace falta para criar gallinas criollas
-
-Equipa el patio con recursos de alimentación, agua y un recinto adaptado al grupo.
-
-- [Comedero colgante galvanizado Harris Farms de 15 libras](../tienda/p/comedero-colgante-galvanizado-harris-farms-de-15-libras/) — para ofrecer el pienso de base.
-- [Bebedero colgante Harris Farms de 3,5 galones para gallinas](../tienda/p/bebedero-colgante-harris-farms-de-3-5-galones-para-gallinas/) — para disponer de agua en el recinto.
-- [Corral walk-in CAMMOO 9,8x6,6x6,6 ft con cubierta](../tienda/p/corral-walk-in-cammoo-9-8x6-6x6-6-ft-con-cubierta/) — estructura para delimitar el patio, revisando cierres y protección.
-
-[Ver todo el material para el gallinero →](../tienda/)

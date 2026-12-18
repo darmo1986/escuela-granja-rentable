@@ -13,6 +13,9 @@ relacionados:
   - pienso-iniciador-pollitos
   - alimentacion-gallinas-por-etapas
   - alimentacion-gallinas-ponedoras
+actualizado: 2026-12-17
+fuentes:
+  - "Alabama Cooperative Extension System, «Feeding the Laying Hen»: el gallo en gallineros pequeños suele compartir el alimento de las ponedoras, con necesidades distintas."
 ---
 
 Un gallo adulto no produce huevos y tampoco tiene las mismas necesidades que un pollito en crecimiento. Para elegir su alimento, empieza por su edad, su actividad y el grupo con el que vive. Comprar el saco con más proteína no resuelve por sí solo la decisión.
@@ -30,7 +33,7 @@ Un alimento que se llama «para todas las aves» requiere leer sus instrucciones
 
 ## Si come junto con las gallinas
 
-La extensión de Alabama explica que en muchos pequeños gallineros el gallo comparte el alimento de las ponedoras, aunque sus necesidades son diferentes. Eso no permite afirmar que cualquier dieta de puesta sea ideal para todos los gallos durante toda su vida.
+La [extensión de Alabama](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/) explica que en muchos pequeños gallineros el gallo comparte el alimento de las ponedoras, aunque sus necesidades son diferentes. Eso no permite afirmar que cualquier dieta de puesta sea ideal para todos los gallos durante toda su vida.
 
 Si quieres cambiar la organización, pregunta al fabricante por una base adecuada al grupo y por cómo aportar el calcio de las ponedoras. No retires ese aporte a las gallinas sin resolver su dieta completa. Consulta también la [guía para lotes de distintas edades](alimentacion-aves-edades-mezcladas.html).
 
@@ -59,12 +62,3 @@ No lo añadas automáticamente. Revisa el alimento que ya recibe y separa las ne
 
 Consulta [Feeding the Laying Hen, de Alabama Cooperative Extension](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/), incluido su apartado sobre gallos. Esta guía aborda manejo alimentario general; un programa de reproductores requiere ajustar objetivos y raciones al lote.
 
-## Material que te hace falta para organizar la comida de gallos y ponedoras
-
-Si conviven gallos y ponedoras, comprueba el destino de cada alimento y separa sus accesos cuando sea necesario.
-
-- [Pienso Mile Four de grano entero para ponedoras, 2 lb](../tienda/p/pienso-mile-four-de-grano-entero-para-ponedoras-2-lb/) — opción destinada a las ponedoras, no una recomendación de dieta para gallos.
-- [Comedero colgante galvanizado Harris Farms de 15 libras](../tienda/p/comedero-colgante-galvanizado-harris-farms-de-15-libras/) — recipiente para organizar el acceso al alimento.
-- [Gusanos de harina secos 5 lb, premio proteico para gallinas](../tienda/p/gusanos-de-harina-secos-5-lb-premio-proteico-para-gallinas/) — premio ocasional que no sustituye una dieta completa.
-
-[Ver todo el material para el gallinero →](../tienda/)

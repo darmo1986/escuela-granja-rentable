@@ -41,6 +41,18 @@ class VentasNivel(unittest.TestCase):
         self.assertIn("2,99 €", html)
         self.assertIn("El alta y la baja se hacen en YouTube", html)
 
+    def test_accesos_de_portada_en_el_flujo_de_lectura(self):
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(html.count('class="gr-barra"'), 1)
+        barra = html.index('class="gr-barra"')
+        self.assertLess(html.index('class="gr-shortcuts"'), barra)
+        self.assertLess(barra, html.index('</main>'))
+        enlaces = re.findall(r'href="([^"]+)"', html[barra:html.index('</nav>', barra)])
+        self.assertEqual(enlaces, ['curso.html', 'ebooks/', 'https://www.youtube.com/@GranjaRentable/join'])
+        css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
+        for regla in re.findall(r'\.gr-barra\s*\{([^}]*)\}', css):
+            self.assertNotRegex(regla, r'position:\s*(fixed|sticky|absolute)')
+
     def test_ebooks_siguen_a_tres_dolares(self):
         html = (ROOT / "ebooks/index.html").read_text(encoding="utf-8")
         # Once ebooks visibles a 3,00 USD: siete a la venta y cuatro de proteína
@@ -101,8 +113,8 @@ class VentasNivel(unittest.TestCase):
     def test_l03_no_cobra_la_maquina(self):
         html = (ROOT / "lecciones/l03.html").read_text(encoding="utf-8")
         self.assertIn("Esta web no cobra la máquina", html)
-        self.assertIn("B0793HHZ1L", html)
-        self.assertIn("amazon.com", html)
+        self.assertNotIn("B0793HHZ1L", html)
+        self.assertNotRegex(html, r'href="[^"]*amazon\.com')
         self.assertNotIn("amazon.com.mx", html)
         self.assertNotIn("amazon.es", html)
 

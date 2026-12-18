@@ -1,9 +1,10 @@
 ---
-titulo: "Cuarentena para gallinas nuevas: 30 días"
-titulo_seo: "Cuarentena para gallinas nuevas: 30 días"
-descripcion: "Por qué toda gallina nueva debe pasar cuarentena, cómo montar un espacio separado, qué observar cada día y cómo integrarla sin llevar enfermedades."
+titulo: "Cuarentena de gallinas nuevas antes de reunir el lote"
+titulo_seo: "Cuarentena de gallinas nuevas antes de reunir el lote"
+descripcion: "Cómo preparar un espacio aparte para gallinas nuevas, qué pedir al criadero y qué revisar con el veterinario antes de juntarlas."
 categoria: salud
 fecha: 2026-10-16
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/cuarentena-gallinas-nuevas.webp"
 imagen_og: "img/blog/cuarentena-gallinas-nuevas-og.webp"
@@ -14,71 +15,57 @@ relacionados:
   - bioseguridad-10-puntos-granja
 ---
 
-## La enfermedad entra con el ave nueva
+**Antes de reservar las gallinas, comprueba dónde van a vivir mientras estén separadas de las que ya tienes.** Si el único sitio disponible es un rincón del mismo gallinero, conviene aplazar la compra hasta resolver el alojamiento.
 
-La mayoría de las enfermedades que arruinan un lote sano no llegan por el aire ni por el pienso: llegan con una gallina nueva que parecía sana. Muchas enfermedades tienen un periodo en el que el ave contagia sin mostrar síntomas, y una gallina estresada por el traslado puede enfermar días después de llegar, cuando ya está mezclada con las demás.
+La cuarentena consiste en mantener aparte a las recién llegadas mientras se evalúa su estado sanitario. Un ave puede parecer sana y portar una infección. El [Departamento de Agricultura de Victoria, Australia](https://agriculture.vic.gov.au/biosecurity/animal-diseases/poultry-diseases/quarantine-advice-when-introducing-new-birds), también aconseja tomar en cuenta a las aves que regresan de una exposición donde tuvieron contacto con otras.
 
-Por eso la cuarentena no es opcional ni exagerada: es la medida más barata y más eficaz de todo el gallinero. Treinta días de separación cuestan poco y salvan lotes enteros. Como mínimo, 2 a 3 semanas; como protocolo recomendado, 30 días completos.
+## ¿Cuánto debe durar la cuarentena?
 
-## Montar la cuarentena: separado de verdad
+Para incorporar aves a un grupo de edades distintas, la [Agencia Canadiense de Inspección de Alimentos, apartado 2.1.1](https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard), recomienda consultar a un veterinario o especialista avícola para definir el período. La [guía de Victoria, en su apartado sobre duración](https://agriculture.vic.gov.au/biosecurity/animal-diseases/poultry-diseases/quarantine-advice-when-introducing-new-birds), advierte que cumplir el plazo previsto nunca justifica juntar al grupo con un ave enferma.
 
-La cuarentena no es un rincón del mismo gallinero. Necesita:
+Antes del traslado, pregunta al servicio oficial de sanidad animal de tu zona qué restricciones y documentos se aplican a ese origen y destino. Lleva al veterinario los antecedentes de ambos grupos. Acuerden cuánto mantenerlos separados, qué controles hacen falta y qué circunstancias obligarían a revisar la decisión. Si existe una orden sanitaria, sigue las condiciones que indique la autoridad competente.
 
-- **Un espacio aparte:** un gallinero pequeño, una jaula amplia o un corral separado, sin contacto directo con el lote. Cuanto más lejos, mejor; si no puedes alejarlo mucho, que al menos no compartan comederos, bebederos ni cama.
-- **Utensilios propios:** comedero, bebedero y herramientas solo para la cuarentena. Compartir un cubo o una pala es compartir la enfermedad.
-- **Orden de trabajo:** atiende primero al lote sano y después a la cuarentena, y lávate las manos y cambia de calzado entre uno y otro si puedes. Es un hábito de un minuto que corta la transmisión por tus propias manos y botas.
-- **Agua, pienso y sombra:** la cuarentena no es un castigo. La gallina nueva necesita agua fresca, balanceado de ponedoras, sombra y un lugar seco para descansar. Un ave estresada enferma más fácil, así que la cuarentena debe ser cómoda.
+## Qué pedirle al criadero
 
-## Qué observar cada día
+Pregunta si todas las gallinas proceden del mismo lugar y si han estado mezcladas con aves de otros proveedores. Pide los antecedentes sanitarios y los comprobantes de vacunación del grupo que vas a recibir. El [Senasa de Argentina recomienda conocer el origen sanitario en los intercambios de aves de traspatio](https://www.argentina.gob.ar/node/512211).
 
-Dedica unos minutos al día a mirar a la gallina nueva, siempre a la misma hora para notar cambios. Esta lista cubre lo esencial:
+Guarda el comprobante de compra junto con la fecha de entrega, la cantidad de aves y el contacto del proveedor. Si la factura solo indica «pollitas», pregunta qué dato permite identificar la partida. Puedes ordenar los antecedentes en el [registro de vacunación por lote](calendario-vacunacion-gallinas.html).
 
-| Qué mirar | Señal de alarma |
+## Prepara el espacio pensando en el trabajo de cada día
+
+Antes de recibirlas, ensaya el recorrido con los recipientes vacíos. La [guía de Victoria sobre preparación de la cuarentena y orden de atención](https://agriculture.vic.gov.au/biosecurity/animal-diseases/poultry-diseases/quarantine-advice-when-introducing-new-birds) propone separar tanto a las aves como los utensilios y atender al grupo recién llegado al final.
+
+- **Alojamiento.** Reserva un recinto independiente, protegido de depredadores y sin contacto con las aves residentes. Revisa con el veterinario si la ubicación y la separación son adecuadas para tu terreno.
+- **Agua y alimento.** Prepara comederos, bebederos y recipientes de almacenamiento propios. Comprueba que puedas abastecer a ambos grupos sin pasar la misma cubeta de un corral al otro.
+- **Ropa y calzado.** Deja un cambio exclusivo junto al acceso de la cuarentena y un lugar para lavarte las manos antes y después de entrar.
+- **Orden de atención.** En el trabajo habitual, atiende primero a las residentes y después a las recién llegadas. Explica ese orden a quien te sustituye.
+
+Si te falta una herramienta en el segundo recinto y tienes que volver al primero con las botas de la cuarentena, ya sabes qué detalle resolver antes de que lleguen las gallinas.
+
+## Si recibes aves de dos orígenes
+
+Imagina que ya tienes un grupo en cuarentena y te ofrecen otras pollitas para aprovechar el viaje de un proveedor. Te quedan sitio y comederos, pero un solo recinto independiente.
+
+La [recomendación de Victoria para entradas sucesivas](https://agriculture.vic.gov.au/biosecurity/animal-diseases/poultry-diseases/quarantine-advice-when-introducing-new-birds) es evitar la mezcla de grupos durante la cuarentena. En este ejemplo conviene posponer la segunda entrega. Si las aves ya se mezclaron, anota cuándo ocurrió y qué grupos tuvieron contacto. Mantén la separación respecto a las residentes y consulta al veterinario para reevaluar el plan antes de tomar como válida la fecha que tenías anotada.
+
+## Qué registrar y cuándo pedir ayuda
+
+Durante la atención habitual, fíjate en cada ave. Puedes encontrar alimento consumido en el comedero común sin saber si todas comieron. Para describir un cambio, la [guía canadiense de vigilancia de lotes, apartado 2.2](https://inspection.canada.ca/en/animal-health/terrestrial-animals/biosecurity/standards-and-principles/national-avian-farm-biosecurity-standard), propone considerar comportamiento, consumo, producción y mortalidad.
+
+| Dato para la consulta | Ejemplo hipotético |
 | --- | --- |
-| Apetito y agua | No come ni bebe, o come mucho menos que el primer día |
-| Heces | Diarrea persistente, sangre o color extraño varios días |
-| Respiración | Estornudos, secreción nasal, ojos hinchados o respiración con ruido |
-| Plumaje y piel | Plumas erizadas, calvas nuevas, costras o parásitos visibles |
-| Comportamiento | Apartada, inmóvil, con la cabeza escondida o sin reaccionar |
-| Puesta | Huevos con cáscara rara o puesta que se detiene sin causa clara |
+| Grupo y momento | Pollitas del criadero del norte, al abrir el recinto. |
+| Cambio observado | Una permanece apartada mientras las demás comen. |
+| Contactos recientes | Ayer se usó en ambos recintos la misma pala. |
 
-Un día malo aislado no es diagnóstico: el traslado estresa y una gallina puede comer poco el primer día. Lo que alarma es la tendencia: varios días seguidos empeorando, o dos o más señales a la vez.
+Si observas un ave enferma, mantén los grupos separados y consulta al veterinario sin esperar a que otras presenten el mismo cambio. Evita trasladarla por tu cuenta. La [guía de Victoria sobre enfermedad durante la cuarentena](https://agriculture.vic.gov.au/biosecurity/animal-diseases/poultry-diseases/quarantine-advice-when-introducing-new-birds) recomienda buscar asesoría veterinaria.
 
-## Si aparece un síntoma
+**Si hay una muerte súbita, dificultad respiratoria o sospecha de influenza aviar, evita el contacto con las aves y avisa de inmediato al veterinario y al servicio oficial de sanidad animal.** En Argentina puedes consultar los [signos y canales de aviso del Senasa para traspatio](https://www.argentina.gob.ar/node/503333). No demores la llamada por completar la ficha.
 
-No mezcles nunca un ave con síntomas con el lote sano "a ver si se le pasa". Mantenla en cuarentena, consulta al veterinario y describe lo que has observado día a día: tus notas valen más que cualquier descripción vaga. Si el veterinario pauta un tratamiento, sigue el plazo completo y el plazo de seguridad de los huevos que te indique.
+## Antes de abrir el recinto
 
-Si el ave muere en cuarentena, no la eches al mismo sitio que la cama del lote ni la dejes al alcance de otros animales: retírala con cuidado, limpia el espacio y observa al resto de la cuarentena con más atención durante los días siguientes.
+Repasa con el veterinario si se cumplieron las condiciones acordadas, si queda alguna revisión pendiente y si hubo nuevas llegadas o contactos. Comprueba que no haya restricciones oficiales que impidan reunir al grupo. Si hay dudas, conserva la separación y acláralas antes de abrir.
 
-## La integración: de noche y con espacio
-
-Si los 30 días pasan sin síntomas, la gallina puede integrarse. Hazlo de noche, cuando el lote está tranquilo en las perchas, y con espacio extra al día siguiente: más de un comedero y bebedero, para que las nuevas no tengan que pelear por comer, y un corral donde puedan apartarse.
-
-Los primeros días habrá picoteos de jerarquía: es normal mientras no haya sangre ni persecución constante. Si una gallina nueva es acosada sin descanso, vuelve a separarla unos días y reintenta la integración con otra compañera: dos nuevas juntas se defienden mejor que una sola.
-
-## Los errores que más se repiten
-
-- **Cuarentena de 3 días "porque se ve sana":** las enfermedades no se ven en 3 días. El mínimo son 2 a 3 semanas, y lo recomendado son 30 días.
-- **Cuarentena dentro del mismo gallinero:** sin separación real, no hay cuarentena.
-- **Mezclar edades sin cuarentena:** las pollitas son las primeras en enfermar cuando entra algo nuevo.
-- **Comprar y mezclar el mismo día:** la impaciencia es la vía de entrada más frecuente. Un mes de espera no es nada comparado con perder el lote.
-
-## Cuarentena con varias aves nuevas
-
-Cuando llegan varias gallinas nuevas a la vez, la cuarentena se hace en grupo: todas juntas en el espacio separado, observadas igual que si fueran una. La ventaja es que se acompañan y se estresan menos; el riesgo es que una enferma contagie a las demás antes de que la veas. Por eso la observación diaria es aún más importante con grupos: mira a cada ave, no al grupo en general.
-
-Si una del grupo enferma, no la mezcles con el lote sano ni la devuelvas con las demás sin criterio: mantenla separada dentro de la cuarentena si puedes, y alarga la observación del resto unos días más. Y al terminar, limpia todo el espacio de cuarentena antes de usarlo otra vez: cama fuera, comederos y bebederos lavados y el suelo seco. Una cuarentena que no se limpia entre usos es una cuarentena que guarda la enfermedad anterior para la siguiente tanda.
-
-La cuarentena es aburrida, no se ve y no da huevos. Y es, precisamente por eso, la medida que distingue al granjero que conserva su lote del que empieza de cero cada año.
+Cuando el espacio quede libre y se permita limpiarlo, incluye los utensilios y los recipientes en la [limpieza entre grupos que indica la guía de Victoria](https://agriculture.vic.gov.au/biosecurity/animal-diseases/poultry-diseases/quarantine-advice-when-introducing-new-birds). Para preparar el resto del recorrido, revisa los [diez puntos de bioseguridad de la granja](bioseguridad-10-puntos-granja.html).
 
 Si quieres aprender bioseguridad y manejo de ponedoras paso a paso, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te acompaña desde la primera pollita.
-
-## Material que te hace falta para preparar la cuarentena
-
-Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
-
-- [Jaula plegable Midwest iCrate de 48", una puerta](../tienda/p/jaula-plegable-midwest-icrate-de-48-una-puerta/) — para habilitar un espacio separado si resulta adecuado para el tamaño y bienestar del ave.
-- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para desinfectar superficies compatibles siguiendo la etiqueta.
-- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — barrera de higiene para tareas de manejo.
-
-[Ver todo el material para el gallinero →](../tienda/)
