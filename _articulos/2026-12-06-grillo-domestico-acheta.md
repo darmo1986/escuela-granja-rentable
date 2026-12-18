@@ -1,9 +1,10 @@
 ---
-titulo: "Grillo doméstico para gallinas: guía de cría"
-titulo_seo: "Grillo doméstico para gallinas: guía de cría"
-descripcion: "Cómo criar Acheta domesticus como complemento: 28–32 °C, cosecha sobre 45 días y la norma europea del pienso."
+titulo: "¿Conviene criar grillos para alimentar a las gallinas?"
+titulo_seo: "¿Conviene criar grillos para alimentar a las gallinas?"
+descripcion: "Calcula qué parte de la proteína vuelve en los grillos y revisa cómo cambió el consumo en un ensayo con harina de grillo en pollos."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-18
 borrador: false
 guia: empezar
 imagen: "img/blog/grillo-domestico-acheta.webp"
@@ -15,72 +16,57 @@ relacionados:
   - mosca-soldado-negra
   - gusano-de-la-harina
 fuentes:
-  - "[FAO y Universidad de Khon Kaen, guía de 2020](https://doi.org/10.4060/cb2446en): 28–32 °C, 40–70 % de humedad y 42–55 días hasta adulto."
-  - "[FAO, Six-legged livestock, 2013](https://www.fao.org/4/i3246e/i3246e.pdf): eclosión a los 7–10 días y cosecha hacia los 45 días en Tailandia."
-  - "[FAO, Edible insects, 2013, tabla 6.3](https://www.fao.org/4/i3253e/i3253e.pdf): grillos adultos, 8–25 g de proteína por 100 g en fresco."
-  - "[Rumpold y Schlüter, 2014](https://doi.org/10.3362/2046-1887.2014.013): 66,6 % de proteína bruta en seco en una comparación, no un intervalo."
+  - "[Lundy y Parrella. Eficiencia de conversión de la proteína en Acheta domesticus](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0118785)"
+  - "[Feedipedia. Grillo doméstico fresco, análisis de composición](https://www.feedipedia.org/node/12267)"
+  - "[Nieto y colaboradores. Harina de grillo en pollos de crecimiento lento, resumen](https://pubmed.ncbi.nlm.nih.gov/36739802/)"
+  - "[EFSA. Evaluación de riesgos en la producción de insectos para alimentación](https://www.efsa.europa.eu/en/efsajournal/pub/4257)"
 ---
 
+El primer gasto de criar grillos para las gallinas puede estar en el mismo saco de alimento que querías ahorrar. Si de ahí sale comida para los insectos, anota cuánto retiras. Sin ese dato, una caja llena de grillos puede parecer un ahorro aunque sigas comprando la misma cantidad de alimento cada mes.
 
-## Qué es y por qué interesa
+## Empieza por lo que entra en la caja
 
-El grillo doméstico (*Acheta domesticus*) es un ortóptero que se cría en cajas desde hace años. Interesa como bocado proteico, no como ración. El índice está en [proteína y forraje](proteina.html).
+Lundy y Parrella estudiaron el [aprovechamiento de distintas fuentes de alimento por el grillo doméstico, *Acheta domesticus*](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0118785). Una de sus preguntas fue qué parte de la proteína que se destinó a los grillos acabó en los insectos cosechados.
 
-En fresco, la FAO agrupa a los grillos adultos en **8–25 g de proteína por 100 g** (tabla 6.3 de *Edible insects*, 2013). Ese intervalo es amplio porque mezcla estudios. En materia seca, Rumpold y Schlüter (2014) publican **66,6 %** de proteína bruta para el adulto en una comparación con soja y harina de pescado: es un valor de esa tabla, no un rango de tu colonia. El nitrógeno por 6,25 incluye quitina y puede pasar de la proteína verdadera.
+Cuando los grillos recibieron pienso para aves, los investigadores encontraron poca ventaja en esa conversión frente a las referencias de producción industrial de pollos que usaron como comparación. El estudio no midió lo que le cuesta producir una docena de huevos a una familia. Esa cuenta depende de los recursos que use cada granja.
 
-## Instalación mínima y materiales
+Si ya llevas registros de una cría, elige una tanda completa. Incluye las pérdidas y evita sumar las mejores cosechas de varias tandas mientras cuentas el alimento de una sola.
 
-Una caja lisa con tapa, cartones de huevo para que trepen, un bebedero que no los ahogue (esponja o gravilla húmeda) y un recipiente bajo con sustrato para huevos. La FAO, al describir granjas de Tailandia, cita cartón de huevo y un lecho de cáscara de arroz, que algunos criadores ni usan. Empieza con una sola caja que puedas vaciar.
+| Registro | Qué anotar |
+| --- | --- |
+| Alimento destinado a los grillos | Cantidad de cada material, origen y composición conocida. |
+| Cosecha | Peso de los grillos, presentación y parte descartada. |
+| Trabajo y energía | Tiempo dedicado y consumo adicional de equipos. |
+| Gallinero | Alimento usado por las aves y huevos aprovechables en el mismo periodo. |
 
-## Temperatura y humedad
+## ¿Cuánto del peso fresco es proteína?
 
-La guía de la FAO y la Universidad de Khon Kaen (2020) sitúa el óptimo entre **28 y 32 °C**, con **40–70 %** de humedad relativa. Por debajo o por encima el desarrollo se frena y, en extremos, hay muertes. La misma guía, en sus preguntas, responde **28–30 °C** y la misma humedad. En 2013, la ficha de Tailandia decía que la producción es viable por encima de 20 °C y que lo ideal eran 28–30 °C. Mide la caja, no el pasillo.
+La [tabla de Feedipedia para el grillo doméstico fresco](https://www.feedipedia.org/node/12267) recoge cuatro datos por indicador. El promedio de materia seca fue **28,4 % del peso fresco** y el de proteína bruta fue **63,3 % de la materia seca**.
 
-## Alimentación del cultivo
+El segundo porcentaje se aplica a la parte que queda al descontar el agua. Si multiplicas ambas medias para hacerte una idea de la escala, 100 g de grillos frescos darían unos 18 g de proteína bruta. Es una aproximación aritmética. Multiplicar dos promedios no permite conocer la composición exacta de una partida.
 
-En las granjas tailandesas descritas por la FAO se usaba pienso de pollo de 21 % de proteína hasta unos 20 días y luego una mezcla con pienso del 14 %, y verdura los días previos a la cosecha. Eso es un ejemplo de granja, no una fórmula para copiar en casa. Para un tupper basta un pienso seco limpio y un poco de vegetal fresco que retires si se pudre.
+En la libreta conviene reservar una columna para indicar si el laboratorio expresó el resultado en fresco o sobre materia seca. Puedes repasar esa distinción en la guía para [leer la etiqueta del alimento](leer-etiqueta-pienso-aves.html).
 
-No alimentes a los grillos con estiércol ni con restos de cocina, incluidos los domésticos. Un vegetal comprado para la caja, que retires si se pudre, no es un resto de cocina.
+## Una cuenta para revisar la cosecha
 
-## Ciclo y cosecha
+**Ejemplo ficticio.** Supón que el registro de todos los materiales destinados a una tanda suma 500 g de proteína. El análisis y el peso de los grillos aprovechables dan 150 g de proteína en la cosecha.
 
-En la ficha de 2013, los huevos eclosionan a los **7–10 días** con temperatura estable y la puesta de la hembra dura **7–14 días**. La cosecha del grillo doméstico ronda los **45 días**. La guía de 2020 precisa un promedio de 45 días, con un intervalo de **42–55 días** hasta adulto, y la eclosión del grillo doméstico en unos **10–14 días**. No prometas esa fecha si la caja está a 18 °C.
+Siguiendo el [cálculo de recuperación de proteína del estudio de Lundy y Parrella](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0118785), divides 150 entre 500 y multiplicas por 100. El resultado es 30 %. De cada 100 g de proteína de entrada, recuperaste 30 g en los grillos que pudiste aprovechar.
 
-## Cómo dárselo a las aves
+Ese porcentaje describe lo que ocurrió en la cría de insectos. **No significa que puedas quitar el 30 % del alimento de las gallinas.** Tampoco indica cuánto de esa proteína aprovecharían las aves. Si desconoces la composición de algún material importante, deja la cuenta pendiente y registra los pesos por separado.
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. El grillo vivo salta: tapa el recipiente hasta el momento de servirlo. Seco, una tanda enmohecida se tira entera.
+## Qué ocurrió cuando los pollos comieron harina de grillo
 
-## Errores comunes
+En un [ensayo con pollos machos de crecimiento lento](https://pubmed.ncbi.nlm.nih.gov/36739802/), Nieto y su equipo compararon dietas formuladas con igual contenido de proteína y energía. Un grupo recibió harina de soya como fuente principal de proteína y el otro recibió harina de grillo doméstico.
 
-Cosechar a ciegas un día fijo, dejar verdura podrida, o creer que 66,6 % en seco equivale a 66,6 % del grillo que acabas de sacar de la caja. También, usar el grillo para «estirar» el iniciador de los pollitos.
+Al principio, los pollos del grupo con harina de grillo comieron menos y ganaron menos peso. En la última etapa consumieron más alimento que el grupo con soya. Si solo compararas el consumo del final, perderías de vista lo ocurrido al inicio.
 
-## Olores, plagas y fugas
+La investigación trató de harinas en dietas formuladas para pollos. Queda abierta la pregunta de cómo responderían tus ponedoras o cuánto costaría mantener la producción de huevos.
 
-Huelen cuando el lecho está húmedo y sucio. Ácaros y otras colonias enfermas pueden tumbar la caja: si hay muerte masiva, no des esa tanda a las aves y limpia. La tapa y el cartón evitan fugas. No los sueltes fuera.
+## Cuándo dejar la decisión en pausa
 
-## Seguridad e higiene
+Si desconoces qué comieron los grillos o cómo se procesaron, detén la evaluación antes de ofrecerlos. La [EFSA explica por qué el material usado en la cría y el procesamiento influyen en los riesgos](https://www.efsa.europa.eu/en/efsajournal/pub/4257). Consulta con la autoridad local qué usos admite para aves de producción y revisa la alimentación con un profesional de nutrición avícola antes de cambiarla.
 
-Lava las manos después de manipularlos. La FAO recoge alergias en personas con contacto frecuente con insectos, y reactividad cruzada con marisco y ácaros. Quien ya reacciona al marisco debe tener cuidado al manipular la colonia. No seques grillos con olor agrio.
+Para comparar alternativas, reúne los registros de alimento, trabajo y energía junto con los de producción. Si solo conoces el peso de la cosecha, todavía no puedes atribuirle un ahorro. En [proteína y forraje](proteina.html) encontrarás otras fuentes para comparar.
 
-## Nota legal
-
-Esta especie está entre las siete de 2017/893. El [Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893) listó siete especies para proteína animal transformada de insecto, entonces hacia la acuicultura: mosca soldado negra, mosca doméstica, gusano de la harina, gusano menor de la harina, grillo doméstico, grillo de bandas y grillo de campo. El considerando 6 prohíbe alimentar esos insectos con proteínas de rumiante, residuos de cocina, harinas de carne y hueso o estiércol. El [Reglamento (UE) 2021/1372](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1372) modificó la prohibición de proteína derivada de animales para animales de granja no rumiantes. Esa modificación trata la proteína animal transformada, no un veto a los insectos vivos. El [Comité PAFF de nutrición animal, el 15 y 16 de febrero de 2024](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf), aclaró que los insectos vivos pueden usarse como pienso en la UE, salvo en rumiantes. Los restos de cocina, incluidos los domésticos, no valen como sustrato. Tampoco el estiércol. El anexo III del [Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767) prohíbe las heces como alimento animal. La lista puede cambiar: mira el anexo vigente del Reglamento (UE) 142/2011 y la norma de tu país. No los liberes: una suelta no es un manejo. Esta página no es un permiso de venta ni un dictamen veterinario.
-
-## Preguntas frecuentes
-
-### ¿A los 45 días ya puedo cosechar sí o sí?
-
-No. 42–55 días es el intervalo de la guía FAO de 2020 para el grillo doméstico en condiciones favorables. Si la caja está fría, cuenta más.
-
-### ¿El 66,6 % sirve para formular el pienso de las gallinas?
-
-No. Es proteína bruta en seco de una comparación, no la composición de tu cosecha ni una ración. Las aves siguen con su pienso completo.
-
-### ¿Puedo criarlos con sobras de la cocina?
-
-No. Los restos de cocina, incluidos los domésticos, no valen como sustrato, aunque sean solo verdura del plato. Usa pienso seco o vegetal comprado para la colonia. Fuera de la UE, pregunta la norma local antes de vender.
-
-## Si quieres ordenar la ración completa
-
-Estas páginas son gratuitas. Todavía no hay un ebook de proteína ni de estos cultivos. Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras). El pienso completo sigue siendo la ración.
-
+Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras).
