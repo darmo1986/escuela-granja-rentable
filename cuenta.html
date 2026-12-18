@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mi cuenta | Granja Rentable</title>
-<meta name="description" content="Una cuenta para el curso, la calculadora, las enfermedades y el reto. El curso se lee igual sin entrar.">
+<meta name="description" content="Consulta tu cuenta de Granja Rentable. Puedes leer el curso y las fichas de enfermedades sin iniciar sesión.">
 <link rel="canonical" href="https://granjarentable.com/cuenta.html">
 <meta name="robots" content="noindex,follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mi cuenta | Granja Rentable">
-<meta property="og:description" content="Una cuenta para el curso, la calculadora, las enfermedades y el reto. El curso se lee igual sin entrar.">
+<meta property="og:description" content="Consulta tu cuenta de Granja Rentable. Puedes leer el curso y las fichas de enfermedades sin iniciar sesión.">
 <meta property="og:image" content="https://granjarentable.com/img/og-default.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="Gallinas en un gallinero de Granja Rentable">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Mi cuenta | Granja Rentable">
-<meta name="twitter:description" content="Una cuenta para el curso, la calculadora, las enfermedades y el reto. El curso se lee igual sin entrar.">
+<meta name="twitter:description" content="Consulta tu cuenta de Granja Rentable. Puedes leer el curso y las fichas de enfermedades sin iniciar sesión.">
 <meta name="twitter:image" content="https://granjarentable.com/img/og-default.jpg">
 <meta name="theme-color" content="#1F5E2E">
 <link rel="icon" href="favicon.ico">
@@ -138,21 +138,25 @@
 <main id="contenido">
 <article class="legal" id="cuenta">
 <h1>Mi cuenta</h1>
-<p>Una sola cuenta para el curso, la calculadora, las fichas de enfermedades y el reto. Puedes leer el curso y las fichas sin entrar.</p>
-<div id="cuenta-cuerpo"><p>Cargando…</p></div>
+<p>Puedes consultar el <a href="curso.html">curso</a> y las <a href="enfermedades.html">fichas de enfermedades</a> sin iniciar sesión.</p>
+<div id="cuenta-cuerpo"><noscript><p>Activa JavaScript para consultar tu cuenta.</p></noscript></div>
 <script>
-/* === Supabase Auth — Mi cuenta — RELLENA TUS DATOS ABAJO === */
+/* Mi cuenta */
 var SUPABASE_URL = "https://apdcgizpgguhmbgzsymx.supabase.co";
 var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFwZGNnaXpwZ2d1aG1iZ3pzeW14Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIzMTUyMDEsImV4cCI6MjEwNzg5MTIwMX0.GGYSN6hlUojhmF4qB59aWH1wdh7lHNezPHlfD1KkQCE";
 (function(){
   var cuerpo = document.getElementById("cuenta-cuerpo");
   function html(s){ var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
-  if (SUPABASE_URL.indexOf("PEGAR_AQUI") === 0) {
-    cuerpo.innerHTML = "<p>Falta configurar Supabase en este archivo (ver SETUP.md).</p><p><a class='btn gold' href='registro.html'>Ir al registro</a></p>";
-    return;
+  function sinAcceso() {
+    cuerpo.innerHTML = "<p role='status'>No se pudo cargar el acceso. Inténtalo más tarde.</p><p><a class='btn sec' href='registro.html'>Ir al registro</a></p>";
   }
-  var sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+  if (SUPABASE_URL.indexOf("PEGAR_AQUI") === 0 || !window.supabase) return sinAcceso();
+  var sb;
+  try { sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY); }
+  catch (e) { return sinAcceso(); }
+  cuerpo.textContent = "Cargando…";
   sb.auth.getSession().then(function(r){
+    if (!r || r.error || !r.data) return sinAcceso();
     var session = r.data.session;
     if (!session) { location.href = "registro.html"; return; }
     var user = session.user;
@@ -166,7 +170,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     document.getElementById("btn-salir").addEventListener("click", function(){
       sb.auth.signOut().then(function(){ location.href = "registro.html"; });
     });
-  });
+  }).catch(sinAcceso);
   /* Refresca la vista si la sesión cambia (p. ej. vuelta del login con Google) */
   sb.auth.onAuthStateChange(function(ev, session){
     if (ev === "SIGNED_OUT") location.href = "registro.html";
