@@ -1,9 +1,10 @@
 ---
-titulo: "Lombriz roja californiana para las aves"
-titulo_seo: "Lombriz roja californiana para las aves"
-descripcion: "Eisenia fetida no es un insecto. Edwards sitúa la cría en 15–24 °C y 80–90 % de humedad. Sin cifra de proteína."
+titulo: "¿Puedo dar a mis gallinas lombriz roja del compost?"
+titulo_seo: "¿Puedo dar a mis gallinas lombriz roja del compost?"
+descripcion: "Distingue lombrices del compost, humus y harina de lombriz. Revisa su procedencia y conoce los límites de los estudios en aves."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-18
 borrador: false
 guia: empezar
 imagen: "img/blog/lombriz-roja-californiana.webp"
@@ -15,68 +16,48 @@ relacionados:
   - mosca-soldado-negra
   - forraje-verde-hidroponico
 fuentes:
-  - "[Edwards y Arancon, The science of vermiculture](https://urbanwormcompany.com/wp-content/uploads/2014/09/THE-SCIENCE-OF-VERMICULTURE-Edwards-Arancon.pdf): óptimo de crecimiento 25 °C, tolerancia 0–35 °C, cría preferida 15–24 °C y humedad 80–90 %."
-  - "[Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767): prohibición de usar heces como alimento animal."
+  - "[Universidad Estatal de Oregón. Compostaje con lombrices, EM 9034](https://extension.oregonstate.edu/catalog/em-9034-composting-worms)"
+  - "[Feedipedia. Harina de lombriz, apartado de metales y contaminantes](https://feedipedia.fao.org/feeds/earthworm-meal?tab=safety)"
+  - "[Manual MSD de veterinaria. Helmintiasis en aves de producción](https://www.msdvetmanual.com/es/aves-de-corral/helmintiasis/helmintiasis-en-aves-de-producci%C3%B3n)"
+  - "[Hesami y colaboradores. Polvo de lombriz y vermihumus en codornices reproductoras, resumen](https://onlinelibrary.wiley.com/doi/10.1111/jpn.13453)"
 ---
 
+Si tienes una caja de lombrices para la huerta, **reserva esa caja para producir abono**. Que las gallinas busquen lombrices en el patio puede hacer que parezca buena idea llevarles un puñado al comedero. Antes de hacerlo, piensa en todo lo que ha entrado en esa caja desde que la preparaste.
 
-## Qué es y por qué interesa
+La [Universidad Estatal de Oregón](https://extension.oregonstate.edu/catalog/em-9034-composting-worms) describe cómo la lombriz roja *Eisenia fetida* transforma residuos orgánicos en abono. Su guía enseña a obtener un producto útil para el suelo. Para decidir si una partida de lombrices es apta para alimentar a las aves hacen falta otras comprobaciones.
 
-La lombriz roja californiana (*Eisenia fetida*) es un anélido de compost, no un insecto. Puede ser un bocado para gallinas que ya comen pienso. No entra en la lista de insectos del Reglamento (UE) 2017/893 porque esa lista es de insectos. El índice está en [proteína y forraje](proteina.html).
+## Qué tienes entre manos
 
-No doy un porcentaje de proteína. La lombriz viva arrastra tierra y alimento en el tubo digestivo, y la harina depende de cómo se lave y se seque. Sin un análisis de la tanda, un número único sería inventado.
+A veces se usa la palabra «lombriz» para hablar de materiales muy distintos. Conviene aclarar qué estás pesando antes de calcular cuánto podrías aprovechar.
 
-## Instalación mínima y materiales
+| Lo que tienes | Qué representa ese peso |
+| --- | --- |
+| Un puñado del lecho | Una mezcla de lombrices, humedad y material que aún se está transformando. |
+| Humus de lombriz | El abono obtenido al procesar la materia orgánica. |
+| Una bolsa de harina de lombriz | El producto procesado que declara el proveedor. Pide la ficha de esa partida. |
 
-Una caja opaca, con tapa que respire y un grifo o agujeros para que no se encharque. Lecho de cartón, hoja seca o estiércol ya compostado, nunca gallinaza fresca. Edwards y Arancon recuerdan que estas lombrices mueren en residuos con mucho amoniaco, como la cama fresca de ave, y también con sal alta. El capullo de la foto es la puesta, no un fruto.
+En una libreta de granja, registra la cosecha de humus en la sección de la huerta. Si anotas ese mismo peso como alimento producido para las gallinas, el cálculo de ahorro empezará con un dato equivocado.
 
-## Temperatura y humedad
+## Por qué importa la historia del lecho
 
-Edwards sitúa el óptimo de crecimiento de *E. fetida* en **25 °C**, con tolerancia de **0 a 35 °C**. Para reproducir, el cuadro de condiciones preferidas es **15–24 °C**. La humedad preferida del lecho es **80–90 %**, con límites de **60–90 %**. Por debajo de 70 % el crecimiento que describen baja mucho. El lecho debe parecer una esponja escurrida, no una sopa. pH que toleran: por encima de 5 y por debajo de 9; si eligen, van hacia materiales más ácidos, con una preferencia aparente alrededor de 5.
+Imagina una parcela con dos cajas idénticas. En una llevas el registro de los materiales que agregaste. La otra llegó de una finca vecina y desconoces su historial. Hoy ambas tienen el mismo aspecto. ¿Qué puedes concluir?
 
-## Alimentación del cultivo
+En la primera puedes reconstruir el origen de los materiales. En la segunda falta incluso ese dato. El color y el olor de la tierra no resuelven qué sustancias pudieron acumular las lombrices. [Feedipedia recoge datos sobre la acumulación de metales](https://feedipedia.fao.org/feeds/earthworm-meal?tab=safety) en su organismo, entre ellos el cadmio y el plomo. Quitar la tierra de la superficie deja sin responder qué hay en los tejidos.
 
-Restos vegetales comprados para el lecho, cartón y papel sin tinta grasa, en capa fina. Los restos de cocina, incluidos los domésticos, no valen como sustrato. No entierres carne, aceites ni comida cocinada. Si el destino de la lombriz es el pico de un ave, no la críes en estiércol fresco: el Reglamento (CE) 767/2009 prohíbe las heces como alimento animal, y un lecho de gallinaza cruda además puede llevar salmonela. Un compost vegetal ya frío es otra cosa.
+También importa si las aves han tenido acceso al lecho. Según el [Manual de veterinaria de MSD](https://www.msdvetmanual.com/es/aves-de-corral/helmintiasis/helmintiasis-en-aves-de-producci%C3%B3n), las lombrices de tierra pueden ingerir huevos del parásito *Heterakis gallinarum* y albergar sus larvas. Un ave que ingiera una lombriz portadora podría adquirir el parásito.
 
-## Ciclo y cosecha
+Esa posibilidad no significa que todas las lombrices estén afectadas ni que puedas diagnosticar a una gallina por verla escarbar. Si encontraste aves dentro de la compostera, limita el acceso y anota cuándo ocurrió, qué grupo entró y qué materiales había. Si notas cambios en las aves, comunícalos al veterinario. La guía sobre [parásitos internos en gallinas](lombrices-gallinas.html) explica qué observaciones conviene registrar.
 
-No copio un número de días de huevo a adulto: el texto de Edwards que usé fija temperatura y humedad, no un calendario único de cosecha. Cosecha cuando el lecho tenga lombrices grandes, apartando el capullo si quieres que la caja siga. No des a las aves el compost entero como si fuera pienso.
+## ¿Más huevos significan más nacimientos?
 
-## Cómo dárselo a las aves
+Este detalle importa si guardas huevos para incubar. En un [ensayo con codornices japonesas reproductoras](https://onlinelibrary.wiley.com/doi/10.1111/jpn.13453), Hesami y su equipo estudiaron dietas con polvo de lombriz y humus. Encontraron resultados favorables en la producción de huevos en algunos grupos, pero también observaron que varias cantidades de polvo de lombriz perjudicaron la eclosión.
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Enjuaga la tierra suelta. Unas pocas lombrices en un plato se terminan; un cubo volcado en el patio se pudre y atrae ratas.
+Si solo lees el dato de puesta, te pierdes una parte decisiva del resultado. El estudio evaluó dietas preparadas para codornices. Su resumen tampoco permite confirmar que la especie de lombriz empleada fuera la misma que tienes en casa. Sería un salto aplicar sus conclusiones a gallinas que comen lombrices vivas de una compostera.
 
-## Errores comunes
+## Si te ofrecen harina de lombriz
 
-Echar gallinaza fresca «porque la lombriz es de estiércol». Dejar la caja al sol por encima de lo que toleran. Contar la lombriz como sustituto del pienso. Pesar el compost mojado y llamarlo proteína.
+Pide el nombre de la especie, la identificación del lote, su procedencia y los controles de contaminantes. Averigua si la presentación está admitida para aves de producción en tu país. Si el proveedor entrega únicamente un análisis del humus para el suelo, todavía te falta la información sobre la harina.
 
-## Olores, plagas y fugas
+Conserva el alimento completo de tu lote mientras aclaras esas dudas con un profesional de nutrición avícola. Para comparar otras opciones según el producto que realmente se analizó, puedes consultar [proteína y forraje](proteina.html).
 
-Huele cuando hay comida de más o sin aire. Moscas de la fruta y ácaros avisan de exceso. Las lombrices se van si el lecho quema o se seca. Tapa con luz tenue: huyen de la luz, no de una rendija grande.
-
-## Seguridad e higiene
-
-Guantes al remover. No uses lombrices de un lecho con estiércol fresco, carne o desconocido. Lávate. Esta guía no trata la lombriz parásita de la gallina: eso es otra página, [lombrices en gallinas](lombrices-gallinas.html), y no se resuelve criando *Eisenia*.
-
-## Nota legal
-
-No es un insecto y no está en la lista de harinas de insecto. Puedes ofrecerla viva a tus propias aves. No la vendas como harina de insecto autorizada. El [Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893) listó siete especies para proteína animal transformada de insecto, entonces hacia la acuicultura: mosca soldado negra, mosca doméstica, gusano de la harina, gusano menor de la harina, grillo doméstico, grillo de bandas y grillo de campo. El considerando 6 prohíbe alimentar esos insectos con proteínas de rumiante, residuos de cocina, harinas de carne y hueso o estiércol. El [Reglamento (UE) 2021/1372](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1372) modificó la prohibición de proteína derivada de animales para animales de granja no rumiantes. Esa modificación trata la proteína animal transformada, no un veto a los insectos vivos. El [Comité PAFF de nutrición animal, el 15 y 16 de febrero de 2024](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf), aclaró que los insectos vivos pueden usarse como pienso en la UE, salvo en rumiantes. Los restos de cocina, incluidos los domésticos, no valen como sustrato. Tampoco el estiércol. El anexo III del [Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767) prohíbe las heces como alimento animal. La lista puede cambiar: mira el anexo vigente del Reglamento (UE) 142/2011 y la norma de tu país. No aplica la lista de insectos, y tampoco autoriza criar sobre heces para luego alimentar aves. Esta página no es un permiso de venta ni un dictamen veterinario.
-
-## Preguntas frecuentes
-
-### ¿Qué proteína tiene?
-
-No la fijo. Depende de lo que lleve en el intestino y de si está viva o en harina. Sin análisis, no hay cifra honesta.
-
-### ¿Puedo alimentarlas con la cama del gallinero?
-
-No con cama fresca. Edwards describe toxicidad por amoniaco, y la norma europea no admite heces como alimento animal. Composta antes, y no des esas lombrices si el lecho fue estiércol crudo.
-
-### ¿Sustituye al pienso?
-
-No. Es un complemento ocasional para aves que ya comen alimento completo.
-
-## Si quieres ordenar la ración completa
-
-Estas páginas son gratuitas. Todavía no hay un ebook de proteína ni de estos cultivos. Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras). El pienso completo sigue siendo la ración.
-
+Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras).
