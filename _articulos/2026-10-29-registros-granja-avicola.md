@@ -1,100 +1,80 @@
 ---
 titulo: "Registros en tu granja avícola: qué anotar y por qué"
-titulo_seo: "Registros granja avícola: qué anotar cada día"
-descripcion: "Qué anotar cada día (postura, bajas, pienso), cómo calcular tus números y una plantilla lista para copiar."
+titulo_seo: "Registros de la granja avícola y cálculo de la puesta"
+descripcion: "Lleva un registro diario de aves, huevos, roturas y alimento. Aprende a calcular la puesta semanal cuando cambia el número de gallinas."
 categoria: ponedoras
 fecha: 2026-10-29
-actualizado: 2026-11-08
+actualizado: 2026-12-18
 borrador: false
 imagen: img/blog/registros-granja-avicola.webp
 imagen_og: img/blog/registros-granja-avicola-og.webp
 imagen_alt: "Cuaderno de registros de granja avícola con anotaciones"
 guia: empezar
-fuentes:
-  - "FAO, Small-scale poultry production (2004): https://www.fao.org/4/y5169e/y5169e.pdf"
-  - "FAO, Egg production: https://www.fao.org/4/Y4628E/y4628e03.htm"
 relacionados:
   - renovar-lotes-ponedoras-pollos-engorde
   - precio-huevo-5-negocios
   - cuanto-cuesta-producir-docena-huevos
 ---
 
-Un cuaderno a la misma hora vale más que la memoria. Sin números, un mes flojo y un mes bueno se mezclan, y al cabo de un tiempo solo queda la impresión de que «antes ponían más». El registro no hace que el lote ponga más: te dice si el cambio que hiciste (sombra, pienso, un ave separada) coincidió con más huevos, menos bajas o el mismo resultado.
+Una gallina puso un huevo y el huevo se rompió al recogerlo. ¿Lo cuentas? Para medir la puesta, sí. Para saber cuántos huevos enteros te quedaron, lo restas. Si cada persona que recoge los huevos usa un criterio diferente, al final de la semana será difícil saber si bajó la producción o aumentaron las roturas.
 
-La [FAO, en su manual de avicultura a pequeña escala](https://www.fao.org/4/y5169e/y5169e.pdf), recuerda que dar agua limpia es una prioridad que a menudo se descuida. En ese manual se cita que, en pollitos criados por la gallina que solo comen lo que encuentran, las bajas hasta las ocho semanas superan con frecuencia el 50 %, y que los depredadores explican buena parte. Esa cifra es de aves en pastoreo sin suplemento controlado, no una meta ni un pronóstico de tu corral. Sirve para una cosa: si no anotas la baja el día que ocurre, a fin de mes no sabes si perdiste dos aves o doce.
+Esta guía propone una forma de llevar el registro aunque tengas un solo gallinero y te turnes con otra persona. Puedes copiar las columnas en un cuaderno o usar como punto de partida la [hoja de registro de puesta y pienso](../hoja-registro-puesta.html).
 
-## Qué anotar cada día
+## Una ficha para cada lote
 
-Usa siempre las mismas columnas. Cinco bastan en un lote de puesta. Si crías pollos de engorde, cambia «huevos» por «peso del día de pesaje» y deja el resto igual.
+Anota en la portada del cuaderno el nombre del grupo, la fecha de llegada, la procedencia de las aves, su edad si la conoces y la cantidad inicial. Si llevas varios corrales, identifica cada uno. Haz lo mismo con los archivos del celular para encontrar la foto de una etiqueta o un comprobante sin revisar todos tus mensajes.
 
-- **Aves vivas** al empezar la ronda. Cuenta las que ves, no las que «deberían» estar.
-- **Huevos** recogidos, y aparte los rotos o picados. Un huevo roto no entra en la postura útil.
-- **Bajas**: el número y, si lo viste, si fue depredador, aplastamiento o un ave que ya estaba débil. No escribas un diagnóstico ni un producto.
-- **Pienso** en kilos que echaste, no «un saco». Si el saco es de 40 kg y te duró ocho días, anota 5 kg ese día solo si de verdad echaste eso; si no lo pesas, anota «medio saco» y el peso del saco en la primera página.
-- **Agua**: si se acabó, se ensució, se volcó o seguía clara. El detalle de calidad está en el artículo del agua en verano.
-- **Una observación** de una línea: calor, barro, muda, huevo sin cáscara, pelea, visita de un animal. Una frase, no un informe.
+La [Organización Mundial de Sanidad Animal, capítulo 6.5, página 3](https://www.woah.org/fileadmin/Home/esp/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf#page=3), recomienda conservar registros de producción, sanidad y mortalidad por grupo, además de los de limpieza y desinfección. Guarda junto a la ficha los documentos que te entregue el veterinario.
 
-## La misma hora, el mismo sitio
+## Qué anotar en cada ronda
 
-Elige un momento que ya exista: al recoger los huevos de la mañana, antes de irte al trabajo. Si un día anotas a las siete y otro a las nueve de la noche, el huevo de la tarde entra en días distintos y la postura salta sin que el lote haya cambiado.
+Acuerda una hora para contar las aves y otra para cerrar el registro diario. Si recoges huevos varias veces, escribe la cantidad de cada recorrido y suma al final. Cuando una persona ya haya anotado el total, marca la fila como cerrada para que el siguiente turno no vuelva a sumar la misma canasta.
 
-Deja el cuaderno donde lo vas a usar, no en la casa. Un lápiz atado con un cordel sobrevive a la humedad mejor que un bolígrafo. Si llueve, una bolsa cerrada basta. La hoja del móvil también vale si la abres siempre; lo que falla es cambiar de libreta, de chat y de memoria en la misma semana.
+| Campo | Qué escribir |
+| --- | --- |
+| Aves presentes | Cuenta las gallinas a la hora acordada. Registra por separado entradas, ventas, traslados y muertes con su hora. |
+| Huevos recogidos | Incluye los rotos que puedas identificar y cuéntalos también en una columna aparte. |
+| Alimento | Pesa lo servido y anota la unidad. Si recoges sobrantes o derrames, sepáralos del alimento nuevo. |
+| Agua | Registra la lectura del medidor si lo tienes. Deja constancia de fugas, cortes o bebederos volcados. |
+| Observaciones | Escribe qué viste, a qué hora, en qué corral y quién lo observó. |
 
-## Ejemplo para aprender la cuenta
+**Cero significa que comprobaste el dato.** Si nadie contó los huevos de la tarde, escribe «sin dato». Antes de cerrar la semana, revisa si la canasta de esa ronda se incluyó en el conteo siguiente. Cuando falte una recogida y no puedas recuperarla, identifica el periodo como incompleto.
 
-Los números de esta tabla no son un lote real. Están puestos para ver cómo se suma una semana de 10 gallinas. No los uses como objetivo.
+## Una semana en la que cambia el número de gallinas
 
-| Día | Aves | Huevos | Rotos | Bajas | Pienso (kg) | Nota |
-| --- | --- | --- | --- | --- | --- | --- |
-| Lun | 10 | 6 | 0 | 0 | 1,2 | Agua clara |
-| Mar | 10 | 7 | 1 | 0 | 1,2 | Un huevo picado |
-| Mié | 10 | 8 | 0 | 0 | 1,1 | |
-| Jue | 9 | 5 | 0 | 1 | 1,0 | Baja al anochecer, sin heridas |
-| Vie | 9 | 7 | 0 | 0 | 1,1 | |
-| Sáb | 9 | 6 | 0 | 0 | 1,1 | Mucho calor a mediodía |
-| Dom | 9 | 7 | 0 | 0 | 1,2 | |
+Este ejemplo es ficticio. El miércoles, después de la última recogida y antes de empezar el registro del jueves, salió una gallina por venta. Por eso se cuentan diez gallinas hasta el miércoles y nueve desde el jueves. El martes se rompió un huevo de los ocho recogidos. Ese huevo ya está incluido en el total del día.
 
-En siete días hay 46 huevos enteros (6+7+8+5+7+6+7) y 1 roto, que no entra en la postura útil. El jueves el lote pasa de 10 a 9. Si divides los huevos del jueves entre 10, castigas un día en el que ya faltaba un ave. Por eso la postura del día usa las aves vivas de esa mañana: 5 huevos / 9 aves.
+| Día | Gallinas | Huevos totales | Rotos | Servido en kg |
+| --- | --- | --- | --- | --- |
+| Lun | 10 | 6 | 0 | 1,2 |
+| Mar | 10 | 8 | 1 | 1,2 |
+| Mié | 10 | 8 | 0 | 1,1 |
+| Jue | 9 | 5 | 0 | 1,0 |
+| Vie | 9 | 7 | 0 | 1,1 |
+| Sáb | 9 | 6 | 0 | 1,1 |
+| Dom | 9 | 7 | 0 | 1,2 |
+| Suma | 66 | 47 | 1 | 7,9 |
 
-## Cómo sacar tus números
+El domingo siguen en el corral nueve gallinas. El 66 de la tabla cuenta **gallinas-día**. Cada gallina presente durante un día aporta una unidad. La suma es 10 + 10 + 10 + 9 + 9 + 9 + 9 = 66. Si multiplicaras las nueve del domingo por toda la semana, perderías del registro los días que estuvo la gallina vendida.
 
-Con la semana de ejemplo, las cuentas quedan así. Cambia los datos por los tuyos. El precio del saco lo pones tú: esta página no trae una tarifa.
+## Calcula la puesta y los huevos que te quedaron
 
-- **Postura del día** = huevos enteros / aves vivas de esa mañana × 100. El miércoles: 8 / 10 = 80 %. El jueves: 5 / 9 = 56 %. Es una foto de ese día, no una nota de la raza.
-- **Postura de la semana** = huevos enteros de la semana / suma de aves-día × 100. Aves-día es 10+10+10+9+9+9+9 = 66. Entonces 46 / 66 = 70 %. Así un día con menos aves no se compara mal con un día lleno.
-- **Pienso por ave y día** = kilos de la semana / aves-día. En el ejemplo, 7,9 kg / 66 = 0,12 kg, unos 120 g. Si no pesas el pienso, esta cuenta no sale: anota el peso del saco y los días que dura, y divide.
-- **Coste por huevo** = dinero del pienso del periodo / huevos enteros. Si esos 7,9 kg te costaron 4 dólares, 4 / 46 = 0,09 dólares por huevo, solo de pienso. Falta la amortización del gallinero, las bajas y tu tiempo. No lo llames beneficio.
-- **Mortalidad del periodo** = bajas / aves con las que empezaste × 100. Aquí 1 / 10 = 10 % en una semana de ejemplo. En un lote real, mira el mes, no un solo día, antes de asustarte.
+La [Universidad Agrícola Sher-e-Bangla explica el cálculo por gallina y día en la página 1](https://sau.edu.bd/uploads/pdf/dept/class_lecture/24_2020-08-11_5f32fee3c41d6.pdf#page=1). Divide los huevos producidos durante el periodo entre las gallinas-día del mismo periodo y multiplica por cien.
 
-Ninguna de estas cuentas dice qué raza es mejor ni cuántos huevos «tocan». Si un texto de esta web cita una cifra de producción, tiene que decir de qué guía o de qué organismo sale. Aquí las cifras del cuadro son solo aritmética.
+- **Puesta del martes.** Se recogieron 8 huevos de 10 gallinas. La puesta fue 8 ÷ 10 × 100 = 80 %. Quedaron 7 huevos enteros.
+- **Puesta semanal.** Los 47 huevos divididos entre 66 gallinas-día dan 71,2 % al multiplicar por cien y redondear a un decimal.
+- **Huevos enteros.** Al restar el roto quedan 46. Anota por separado los que se vendieron, se usaron en casa o tuvieron otro destino. Un huevo entero no equivale automáticamente a una venta.
 
-## Revisión de la semana, en este orden
+## Qué puedes saber del alimento
 
-1. Suma huevos enteros, rotos y bajas. Tarda dos minutos si las columnas están llenas.
-2. Marca el día en que la postura cayó más. Lee solo la nota de ese día: calor, barro, un ave nueva, un bebedero vacío.
-3. Compara los kilos de pienso con la semana anterior. Si comen menos y ponen menos, el problema puede ser el agua, el calor o un ave que no llega al comedero, no «el pienso de siempre».
-4. Cuenta las bajas del mes, no de la semana suelta. Una baja en treinta días no es lo mismo que una cada semana.
-5. Separa en la nota lo que viste (cojera, cresta pálida, huevo blando) de lo que imaginas. Lo que viste se lo puedes contar al veterinario. Lo que imaginas, no.
-6. Elige una sola prueba para la semana siguiente: más sombra, un bebedero más, recoger el huevo a otra hora, o apartar al ave que las demás pican. No cambies pienso, lote y horario a la vez: si no, el cuaderno no te dice qué funcionó.
+En el ejemplo, el alimento servido suma 7,9 kg. Al pasar a gramos y dividir entre 66 gallinas-día, obtienes unos **120 gramos servidos por gallina y día**. Es el promedio del ejemplo. Parte del alimento pudo quedar en el comedero o caer al piso. Para acercarte al consumo del grupo, revisa [cómo medir el desperdicio de pienso](reducir-desperdicio-pienso.html).
 
-Si el lote sigue débil después de agua, sombra y espacio, llama al veterinario. Este registro no sustituye esa llamada y no incluye nombres de productos ni dosis.
+Si esos 7,9 kg costaron 4 dólares en el ejemplo, el gasto de alimento servido por huevo entero es 4 ÷ 46, unos 0,09 dólares. Para calcular el costo completo faltan otros gastos. El [capítulo de la FAO sobre producción de huevos](https://www.fao.org/4/Y4628E/y4628e03.htm) incluye también los costos de criar las pollitas antes de que empiecen a poner.
 
-La misma tabla, en blanco y lista para imprimir o abrir en una hoja de cálculo, está en la [hoja de registro de puesta y pienso](../hoja-registro-puesta.html). No pide correo. Los números de ejemplo de esta guía no van rellenos en esa descarga.
+## Cómo usar las notas al cambiar de turno
 
-## Una hoja que cabe en el bolsillo
+Compara las recogidas de la mañana y la tarde, busca cambios en las roturas y revisa qué ocurrió ese día. «El bebedero del fondo estaba vacío al mediodía» le indica al siguiente turno dónde mirar. «Hoy pusieron menos por falta de agua» atribuye una causa que el cuaderno por sí solo no demuestra.
 
-En la primera página escribe: fecha de entrada del lote, número de aves, de dónde vinieron y el peso del saco de pienso con su precio. Eso no se repite cada día.
+Si crías pollos de engorde, conserva la ficha de entradas y salidas y el registro de alimento y agua. Sustituye las columnas de huevos por la fecha del pesaje, el número de aves pesadas, la unidad y los pesos obtenidos. La [guía de seguimiento del peso](peso-pollos-engorde-seguimiento.html) te ayuda a comparar las mediciones de una misma tanda.
 
-Cada día, una fila. Al cierre del mes, una fila de totales: aves al día 1, aves al día 30, huevos enteros, bajas, kilos y dinero del pienso. Con dos meses seguidos ya puedes ver si la muda, el calor o un saco distinto coinciden con la caída. Sin esos dos meses, cualquier consejo de fuera es una suposición.
-
-Guarda el cuaderno aunque cambies de lote. La página del lote viejo te dice cuánto pienso se fue en aves que ya no están, y eso es el coste que más se olvida.
-
-## Material que te hace falta para llevar los registros de tu granja
-
-Estos materiales ayudan a identificar aves y conservar mediciones del lote.
-
-- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — cuaderno para anotar datos diarios.
-- [Anillas de identificación para gallinas Shappy (120 uds., 6 colores)](../tienda/p/anillas-de-identificacion-para-gallinas-shappy-120-uds-6-colores/) — identificación por colores, ajustando el tamaño a cada ave.
-- [Báscula digital para huevos con pantalla retroiluminada](../tienda/p/bascula-digital-para-huevos-con-pantalla-retroiluminada/) — para registrar el peso de los huevos.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Si observas aves enfermas, consulta al veterinario sin esperar al cierre semanal. Ante muertes inesperadas o signos respiratorios o nerviosos, avisa de inmediato a la autoridad sanitaria de tu zona. El [Senasa de Argentina publica las señales y vías de aviso para ese país](https://www.argentina.gob.ar/senasa/influenza-aviar). Ten a mano la identificación del lote, la hora del primer cambio y cuántas aves están afectadas. Si falta un dato, comunícalo tal como está.
