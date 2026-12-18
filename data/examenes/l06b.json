@@ -1,0 +1,189 @@
+{
+  "leccion": 10,
+  "codigo": "L06B",
+  "titulo": "Gallos y genética (2): genética fácil y selección de reproductores",
+  "aprobado_minimo": 10,
+  "nota_version": "Son 15 preguntas. Aplica el ejercicio de las dos tazas y compara los registros de puesta.",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "Quieres que las hijas mantengan la puesta después de los primeros meses. ¿Qué registro responde mejor a ese objetivo?",
+      "opciones": [
+        "La fecha del primer huevo de cada pollita",
+        "El peso del primer huevo de cada pollita",
+        "La producción por períodos sucesivos a edades comparables",
+        "La cantidad recogida en la semana de mayor puesta"
+      ],
+      "correcta": 2,
+      "explicacion": "Para saber si mantienen la producción tienes que seguir su evolución. La fecha de inicio y la mejor semana responden a otras preguntas."
+    },
+    {
+      "id": 2,
+      "pregunta": "Una familia depende de sus gallinas para incubar y criar pollitos. ¿Qué conviene hacer al seleccionar reproductoras?",
+      "opciones": [
+        "Valorar por separado la puesta y el desempeño en la crianza",
+        "Ordenarlas por el total de huevos e ignorar las nidadas",
+        "Usar el peso del huevo para estimar la capacidad de criar",
+        "Tomar la primera fecha de puesta como señal de buena crianza"
+      ],
+      "correcta": 0,
+      "explicacion": "La gallina que empolla interrumpe la puesta. Si la familia depende de la incubación natural, perder una buena criadora puede perjudicar su objetivo."
+    },
+    {
+      "id": 3,
+      "pregunta": "Dos gallos tienen cresta en rosa, pero llevan combinaciones distintas de alelos para ese rasgo. ¿Qué comparten?",
+      "opciones": [
+        "La misma combinación genética para la cresta",
+        "La misma probabilidad de transmitir cada variante",
+        "El mismo potencial de puesta de sus hijas",
+        "El mismo fenotipo de cresta observado"
+      ],
+      "correcta": 3,
+      "explicacion": "El fenotipo es lo que se observa. El genotipo describe la combinación genética, que puede diferir en aves de apariencia similar."
+    },
+    {
+      "id": 4,
+      "pregunta": "En el modelo de la clase, sin la variante dominante de guisante, ¿qué significa que la variante rosa sea dominante?",
+      "opciones": [
+        "Se transmite con mayor frecuencia que la otra variante",
+        "Una copia basta para que se manifieste la cresta en rosa",
+        "El ave que la lleva tiene dos copias iguales",
+        "La variante recesiva desaparece de la descendencia"
+      ],
+      "correcta": 1,
+      "explicacion": "La dominancia describe cómo se expresa el rasgo. Un gallo con dos versiones distintas puede transmitir la recesiva."
+    },
+    {
+      "id": 5,
+      "pregunta": "En el ejercicio de las tazas, el gallo tiene un papel rosa y otro simple. La gallina tiene dos simples. ¿Qué se espera en cada cría?",
+      "opciones": [
+        "Un 25 % de probabilidad de cresta simple",
+        "Un 50 % de probabilidad de cresta simple",
+        "Un 75 % de probabilidad de cresta simple",
+        "Un 100 % de probabilidad de cresta simple"
+      ],
+      "correcta": 1,
+      "explicacion": "La madre aporta siempre la variante simple. La probabilidad de que el padre aporte también la simple es de una entre dos."
+    },
+    {
+      "id": 6,
+      "pregunta": "En el modelo sin la variante dominante de guisante, un gallo de cresta en rosa y una gallina de cresta simple tienen pocas crías, todas de cresta en rosa. ¿Qué puedes concluir?",
+      "opciones": [
+        "El gallo tiene necesariamente dos copias de rosa",
+        "La gallina transmitió la variante dominante",
+        "La siguiente cría tendrá cresta simple para equilibrar la tanda",
+        "El gallo podría tener una o dos copias de rosa"
+      ],
+      "correcta": 3,
+      "explicacion": "El azar puede dar varias crías iguales seguidas. Una cría de cresta simple con filiación confirmada sí demostraría que el padre aportó la variante recesiva."
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Por qué resulta insuficiente el ejercicio de las dos tazas para predecir cuántos huevos pondrá una hija?",
+      "opciones": [
+        "La cantidad de huevos depende de muchos genes y del ambiente",
+        "La puesta se hereda solo por la línea materna",
+        "La edad del primer huevo determina el total por sí sola",
+        "El tamaño del huevo permite deducir toda la puesta"
+      ],
+      "correcta": 0,
+      "explicacion": "La producción es un rasgo complejo. Tanto el padre como la madre aportan variantes y las condiciones de crianza influyen en el resultado."
+    },
+    {
+      "id": 8,
+      "pregunta": "¿Cómo se interpreta una estimación de heredabilidad en una población de gallinas?",
+      "opciones": [
+        "Indica qué fracción de los huevos de una gallina se debe al padre",
+        "Indica la probabilidad de que una hija iguale a su madre",
+        "Describe qué parte de la variación entre aves se atribuye a diferencias genéticas en esas condiciones",
+        "Fija el porcentaje de puesta que se conservará al cambiar de ambiente"
+      ],
+      "correcta": 2,
+      "explicacion": "La medida describe variación dentro de una población y un ambiente determinados. No predice el número de huevos de una hija concreta."
+    },
+    {
+      "id": 9,
+      "pregunta": "Un candidato con buenos antecedentes familiares empieza a cojear. ¿Qué decisión es prudente?",
+      "opciones": [
+        "Clasificar la cojera como hereditaria por aparecer en un reproductor",
+        "Descartar a todas sus hermanas por compartir el origen",
+        "Darle prioridad por los antecedentes mientras se aclara la causa",
+        "Posponer la elección y pedir valoración veterinaria"
+      ],
+      "correcta": 3,
+      "explicacion": "La movilidad importa para el bienestar y la reproducción. La observación de una cojera no basta para determinar su causa."
+    },
+    {
+      "id": 10,
+      "pregunta": "Las hermanas del Pinto y otras gallinas usaron los mismos nidales. Solo se contó la canasta común. ¿Qué dato es defendible?",
+      "opciones": [
+        "La producción individual de cada hermana, repartida por igual",
+        "La producción conjunta de las aves que aportaron a la canasta",
+        "La producción exclusiva de las hermanas del Pinto",
+        "La identidad de la mejor ponedora del corral"
+      ],
+      "correcta": 1,
+      "explicacion": "El total pertenece al grupo. Sin saber a qué gallina corresponde cada huevo, no se puede asignar una puesta individual."
+    },
+    {
+      "id": 11,
+      "pregunta": "El número de gallinas vivas cambió durante un período. Para calcular la puesta por gallina y día, ¿entre qué divides los huevos del período antes de multiplicar por cien?",
+      "opciones": [
+        "El número de gallinas que había el último día",
+        "La suma de las gallinas que pusieron huevo cada día",
+        "La suma de las gallinas vivas de cada día del período",
+        "El número inicial de gallinas multiplicado por los días"
+      ],
+      "correcta": 2,
+      "explicacion": "Cada día se cuentan todas las gallinas vivas, incluidas las que no pusieron. Usar el número inicial durante todo el período corresponde a otra medida."
+    },
+    {
+      "id": 12,
+      "pregunta": "Un día nadie hizo el conteo. ¿Cómo evitas confundir ese vacío con una caída de la puesta?",
+      "opciones": [
+        "Marca el día sin dato y distingue esa situación de un cero comprobado",
+        "Repite el conteo del día anterior para completar la ficha",
+        "Anota cero porque no quedó ningún huevo registrado",
+        "Usa el mejor día de la semana como estimación de ese día"
+      ],
+      "correcta": 0,
+      "explicacion": "Un cero indica que se comprobó que no hubo huevos. Si falta un conteo, no se puede presentar ese período como completo."
+    },
+    {
+      "id": 13,
+      "pregunta": "¿Qué resulta útil trasladar a otro gallinero del ejemplo de la gallina Penedesenca?",
+      "opciones": [
+        "Definir por adelantado el rasgo y la edad de medición",
+        "Aplicar su calendario a toda raza y sistema de cría",
+        "Sustituir el conteo de huevos por un pesaje a edad fija",
+        "Usar el color del huevo como medida del número de huevos"
+      ],
+      "correcta": 0,
+      "explicacion": "El programa define controles con edades concretas para esa población. En otro gallinero se adapta el calendario al objetivo y se comparan aves en etapas equivalentes."
+    },
+    {
+      "id": 14,
+      "pregunta": "Las hermanas de un gallo pusieron más que sus compañeras, pero en el otro corral falló el bebedero. ¿Qué conviene hacer?",
+      "opciones": [
+        "Atribuir toda la diferencia al origen de las hermanas",
+        "Restar una cantidad fija de huevos al corral con agua",
+        "Eliminar de la libreta el registro de la incidencia",
+        "Conservar la incidencia y buscar un período comparable"
+      ],
+      "correcta": 3,
+      "explicacion": "Una diferencia de acceso al agua puede alterar la puesta. El registro ayuda a detectar cuándo el manejo impide separar los efectos."
+    },
+    {
+      "id": 15,
+      "pregunta": "Dos gallos son hermanos de padre y madre. Para elegir entre ellos por la puesta de su descendencia, ¿qué información adicional sería más útil?",
+      "opciones": [
+        "La puesta de su madre, que es común a ambos",
+        "La puesta de las hijas identificadas de cada uno, considerando madres, edad y manejo",
+        "La fecha de nacimiento de las hermanas comunes",
+        "La forma de la cresta que comparten los dos machos"
+      ],
+      "correcta": 1,
+      "explicacion": "Los hermanos pueden transmitir combinaciones distintas. Los registros de sus hijas ayudan a diferenciarlos si también se consideran las madres y el ambiente."
+    }
+  ]
+}
