@@ -1,9 +1,10 @@
 ---
 titulo: "Calor tropical y amoníaco en el gallinero"
 titulo_seo: "Calor tropical y amoníaco en el gallinero"
-descripcion: "Cómo proteger a tus gallinas del calor fuerte y del amoníaco de la cama: señales de alerta, ventilación, agua y rutina diaria para el calor."
+descripcion: "Revisa el agua, la sombra y el movimiento del aire en días de calor húmedo. Aprende qué anotar y por qué el amoníaco se mide con instrumentos."
 categoria: salud
 fecha: 2026-10-08
+actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/calor-tropical-amoniaco-gallinero-foto.webp"
 imagen_og: "img/blog/calor-tropical-amoniaco-gallinero-foto-og.webp"
@@ -15,77 +16,58 @@ relacionados:
   - lombrices-gallinas
 ---
 
-## Dos enemigos que llegan juntos
+Imagina que por la mañana el bebedero está lleno y a la sombra. Por la tarde el sol llega hasta el agua y las gallinas se amontonan en la única esquina con sombra. ¿Qué cambió en esas horas? **Revisa el gallinero cuando hace más calor y compara lo que ocurre en distintos puntos**, siempre que puedas hacerlo con seguridad.
 
-En clima cálido, el calor y el amoníaco son los dos problemas que más daño hacen en silencio. El calor baja la puesta, afina la cáscara y, en casos graves, mata gallinas. El amoníaco, que sale de la cama húmeda mezclada con excrementos, irrita ojos y vías respiratorias y abre la puerta a enfermedades. Y se potencian: con calor, las gallinas beben más, mojan más la cama, y la cama mojada suelta más amoníaco.
+El jadeo y las alas separadas del cuerpo pueden aparecer cuando las gallinas intentan perder calor. La [Universidad de Arizona describe estas señales y la importancia de una sombra ventilada](https://extension.arizona.edu/news/managing-chickens-extreme-heat). Si ves aves que no responden, muestran debilidad marcada o tienen gran dificultad para respirar, busca atención veterinaria de urgencia. El [Manual de veterinaria de MSD advierte que estas situaciones requieren atención inmediata](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio). No esperes a completar mediciones ni atribuyas el problema al clima solo porque sea una tarde calurosa.
 
-La buena noticia es que ambos se controlan con lo mismo: ventilación, sombra, agua fresca y cama seca. No hace falta tecnología cara, hace falta rutina diaria en la época de calor.
+## Por qué importa la humedad en un día caluroso
 
-## Cómo sufre la gallina con calor
+Al jadear, las aves pierden calor por la evaporación de agua en las vías respiratorias. Cuando el aire ya contiene mucha humedad, este mecanismo pierde eficacia. La [Universidad de Minnesota explica cómo influyen la temperatura y la humedad dentro del galpón](https://es.extension.umn.edu/agricultura/animales-y-ganado/las-aves-de-corral/Prevenci%C3%B3n-del-estr%C3%A9s-por-calor-en-aves-de-corral). También advierte que añadir más humedad mediante nebulización puede empeorar las condiciones.
 
-Las gallinas no sudan. Regulan su temperatura jadeando, abriendo las alas y buscando sombra. Cuando la temperatura pasa de 28 a 30 grados, ya comen menos, ponen menos y la cáscara sale más fina. Por encima de 35 grados, el riesgo de bajas es real, sobre todo en gallinas pesadas, en gallineros sin ventilación y en horas de la tarde.
+Por eso interesa registrar ambas lecturas en el área que ocupan las aves. El pronóstico del pueblo te ayuda a prepararte, pero poca información te da sobre la esquina bajo el techo donde se concentra el lote. Si solo tienes un termómetro, anota la temperatura y deja la humedad como dato pendiente.
 
-Las señales de alerta son claras: jadeo con el pico abierto, alas separadas del cuerpo, gallinas quietas a la sombra que no comen, cresta y barbillas muy rojas, y una caída de la puesta que coincide con los días de más calor. Si ves gallinas tumbadas, con el pico abierto y sin reaccionar, es una emergencia: hay que enfriarlas de inmediato con agua fresca y sombra, y moverlas a un lugar ventilado.
+Hay otra humedad que conviene revisar por separado. Es la del material que cubre el piso. Un higrómetro mide la humedad del aire. Para encontrar una fuga bajo el bebedero también tienes que mirar la cama.
 
-El agua es la primera defensa. Con calor, una gallina puede beber el doble de lo habitual, alrededor de un litro al día. Sin agua fresca, deja de poner en 24 horas y el riesgo de muerte sube rápido. Los bebederos deben estar a la sombra, con agua limpia y fresca, y hay que revisarlos varias veces al día en época de calor: un bebedero al sol se convierte en agua caliente en pocas horas.
+## Sigue el agua hasta la última gallina
 
-## Medidas contra el calor que de verdad funcionan
+Con calor puede aumentar la demanda de agua. En el [boletín técnico de Hy-Line sobre el suministro de agua a ponedoras](https://www.hyline.com/Upload/Resources/TU%20HEAT%20SPN.pdf#page=3), la revisión incluye el caudal, el funcionamiento de los bebederos y el espacio disponible. Una cantidad fija por ave tomada de otro lote puede quedarse corta. Mantén agua limpia y fresca disponible en todo momento.
 
-- **Sombra siempre:** techo con aislamiento o doble techo, árboles, mallas de sombra sobre el patio. La sombra es la medida más barata y más eficaz.
-- **Ventilación cruzada:** aberturas en lados opuestos del gallinero para que el aire corra, sin corrientes directas sobre las gallinas dormidas. El aire estancado es peor que el aire caliente en movimiento.
-- **Techo claro o reflectante:** un techo oscuro al sol convierte el gallinero en un horno. Pintarlo de blanco o cubrirlo con material claro baja varios grados dentro.
-- **Agua fresca varias veces al día:** bebederos a la sombra, revisados por la mañana, al mediodía y por la tarde. Añadir un segundo bebedero en verano no es un lujo, es una necesidad.
-- **Comida en horas frescas:** ofrece el alimento principal a primera hora de la mañana y al atardecer, cuando las gallinas comen con ganas. Al mediodía, con calor, apenas comen.
-- **Densidad razonable:** demasiadas gallinas juntas generan más calor corporal y más humedad. En época de calor, menos densidad es más salud.
-- **Nebulización con cuidado:** mojar el ambiente refresca, pero mojar la cama es un error: la cama mojada suelta amoníaco. Si nebulizas, que sea fino y sin encharcar.
-- **No manejar a las gallinas al mediodía:** agarrar, vacunar o trasladar aves con calor fuerte las estresa y puede matarlas. Esos trabajos van a primera hora.
+- Comprueba que llegue agua a los puntos más alejados cuando varias aves beben a la vez. Un depósito lleno confirma la reserva, pero todavía falta comprobar la entrega.
+- Mira si la sombra sigue cubriendo los puntos de bebida por la tarde. Si las aves se aglomeran, revisa si todas pueden acercarse y si conviene repartir los bebederos en varias zonas frescas, como [propone la Universidad de Arizona](https://extension.arizona.edu/news/managing-chickens-extreme-heat).
+- Si el registro de agua aumenta, busca también derrames y fugas. El agua que marca el medidor incluye la que se pierde antes de que las gallinas puedan beberla.
 
-## El amoníaco: el gas que no se ve
+Si falla el suministro, activa el respaldo de agua segura y solicita ayuda para restablecerlo de inmediato. Prevé cómo funcionará ese respaldo si la bomba y los ventiladores dependen de la misma conexión eléctrica.
 
-El amoníaco se forma cuando la humedad de la cama descompone los excrementos. No se ve, pero se huele: si al entrar al gallinero notas un olor fuerte que pica en los ojos y en la nariz, el nivel ya es alto para las gallinas, que respiran a la altura de la cama todo el día. La prueba correcta es agacharse a la altura de las aves y oler ahí, no de pie en la puerta.
+## Qué puedes comprobar sobre la ventilación
 
-Los efectos son serios: irritación de ojos y tráquea, toses, estornudos, menor resistencia a enfermedades respiratorias y, con exposición prolongada, lesiones en los ojos y en las vías respiratorias que bajan la puesta durante semanas. Los pollitos y las aves jóvenes son los más sensibles.
+Un gallinero con aberturas en paredes opuestas puede recibir muy poco aire cuando no hay viento. En un galpón con ventiladores también importa cómo se reparte el aire. La [guía de Minnesota, en el apartado de ventilación](https://es.extension.umn.edu/agricultura/animales-y-ganado/las-aves-de-corral/Prevenci%C3%B3n-del-estr%C3%A9s-por-calor-en-aves-de-corral), destaca la circulación a la altura de las aves y las limitaciones de ambos sistemas.
 
-Las causas son casi siempre las mismas: cama húmeda, bebederos que gotean, mala ventilación, demasiadas aves y cama que no se remueve. La solución empieza por la causa, no por tapar el olor: arregla el bebedero que gotea, mejora la ventilación, retira las zonas apelmazadas y añade cama seca. Remover la cama con frecuencia la airea y retrasa la formación de amoníaco. En casos puntuales, la cal agrícola bien aplicada sobre la cama ayuda a secar, pero no sustituye a la ventilación ni a la cama seca, y hay que usarla con cuidado para no irritar a las aves.
+Revisa desde un lugar seguro si una lona de sombra tapa las entradas de aire, si hay una salida obstruida o si algún ventilador dejó de funcionar. Observa si las aves evitan una parte del gallinero. Un técnico puede comprobar qué caudal llega realmente y si el aire se distribuye por todo el espacio.
 
-## Señales y respuesta rápida
+La [figura 6 de Hy-Line](https://www.hyline.com/Upload/Resources/TU%20HEAT%20SPN.pdf#page=5) ilustra por qué hay que elegir la fila y la columna correctas. En su tabla métrica, a 32 °C, la columna para 1.000 ponedoras Hy-Line Brown de 19 semanas o más indica entre 9.340 y 12.000 m³ de aire por hora. La temperatura identifica una fila de la tabla. No establece el momento exacto en que una gallina empieza a sufrir ni garantiza que el lote esté protegido.
 
-| Señal | Problema probable | Respuesta inmediata |
-| --- | --- | --- |
-| Jadeo generalizado al mediodía | Calor fuerte | Más sombra, agua fresca, ventilación |
-| Puesta baja solo en días de calor | Comen menos por calor | Comida en horas frescas, agua fresca |
-| Cáscara fina en verano | Menos calcio por menor consumo | Conchilla aparte siempre disponible |
-| Olor fuerte al entrar al gallinero | Amoníaco alto | Ventilar, retirar cama húmeda, cama seca |
-| Ojos llorosos y estornudos | Amoníaco o polvo | Ventilación, cama seca, menos polvo |
-| Gallinas tumbadas sin reaccionar | Golpe de calor | Sombra, agua fresca, enfriar con cuidado |
-| Cama apelmazada y oscura | Exceso de humedad | Retirar, secar, arreglar bebederos |
+La [guía de ventilación y amoníaco](ventilacion-amoniaco-gallinero.html) usa esa misma referencia. La [calculadora de ventilación](../medir/ventilacion-avicola.html) te permite registrar las aberturas altas, por encima de las aves, y comparar un caudal de referencia con tus mediciones. Si cambian la edad, la línea de las aves o las condiciones del sitio, pide una evaluación adaptada a tu gallinero.
 
-## Errores frecuentes en época de calor
+## Cómo investigar una zona de cama mojada
 
-- **Cerrar el gallinero para que no entre calor:** un gallinero cerrado se calienta más, no menos, y acumula amoníaco. El calor se combate con sombra y aire en movimiento, nunca encerrando a las aves.
-- **Un solo bebedero para todo el lote:** con calor, las gallinas dominantes controlan el bebedero y las demás beben poco. Dos bebederos separados, a la sombra, reparten mejor el agua.
-- **Mojar la cama para refrescar:** el suelo mojado refresca un rato y después suelta amoníaco durante horas. Refresca el ambiente y la sombra, no la cama.
-- **Esperar a que las gallinas pidan agua:** las gallinas no piden agua, dejan de poner y luego se tumban. La revisión del agua es una tarea fija del mediodía, no algo que se hace si sobra tiempo.
-- **Olvidar a las gallinas cluecas y a los pollitos:** las cluecas echadas y los pollitos pequeños sufren el calor antes que el resto del lote. Revisa nidos y criadoras con más frecuencia en los días de calor fuerte.
+El amoníaco se libera durante la descomposición de los excrementos. La humedad de la cama y la temperatura influyen en la concentración del gas, que puede irritar los ojos y las vías respiratorias. La [Universidad de Georgia explica esa relación en su manual de calidad del aire](https://peqh.uga.edu/2023/05/air-quality-and-its-management/).
 
-## La rutina diaria en época de calor
+**Evita acercar la cara a la cama para olerla.** Con la exposición repetida puedes perder sensibilidad. La [Universidad de Georgia recomienda comprobar fugas y medir el amoníaco en distintos puntos](https://poultry.caes.uga.edu/content/dam/caes-subsite/poultry/documents/archived-poultry-tips/TIS-THE-SEASON-FOR-AMMONIA-IN-HIGH-RISE-LAYER-HOUSES-JAN-05.pdf#page=2). Si al entrar sufres irritación o sospechas una exposición peligrosa, aléjate hacia el aire fresco y solicita ayuda de emergencia. Consulta las [indicaciones de los CDC sobre exposición al amoníaco](https://www.cdc.gov/chemical-emergencies/chemical-fact-sheets/ammonia.html).
 
-- **Mañana temprano:** agua fresca, comida principal, revisión rápida de las aves y de la cama. Trabajos de manejo, solo ahora.
-- **Mediodía:** revisar que el agua siga fresca y a la sombra, abrir toda la ventilación, comprobar que la sombra cubre el patio.
-- **Tarde:** segunda ración de comida, recogida de huevos para que no se calienten en el nidal, revisión de bebederos.
-- **Noche:** gallinero ventilado pero sin corrientes directas, cama seca, y una última revisión de agua.
+Cuando sea seguro, localiza el origen del agua y corrige las fugas sin dejar al lote sin servicio. Revisa la cama deteriorada y la renovación de aire con la persona responsable de la instalación. Una mancha húmeda justifica averiguar qué ocurre, pero por sí sola no indica la cantidad de gas presente.
 
-Con esta rutina, la mayoría de los lotes pasa la época de calor con la puesta solo un poco más baja de lo habitual, en lugar de desplomarse. El calor no se puede eliminar, pero sí se puede gestionar, y las gallinas lo agradecen en huevos y en salud.
+Pide que se mida con un instrumento adecuado a la altura de las aves. La [hoja de auditoría de American Humane para ponedoras sin jaula](https://www.americanhumane.org/wp-content/uploads/2025/02/AHS-Layers-Cage-Free-Audit-Tool-2025.pdf#page=30) registra tanto el valor máximo como el promedio. Conservar ambos evita que una lectura baja junto a la entrada oculte un valor alto al fondo.
 
-Si quieres aprender el manejo completo del gallinero en clima cálido, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) lo explica con vídeo y ejemplos.
+## Un registro para comparar dos recorridos
 
-## Material que te hace falta para mantener la cama y el agua en época de calor
+Imagina que, después de una lluvia, la cama aparece mojada junto a la pared. Una persona sospecha que se filtró agua por el techo y otra notó un bebedero que gotea. Anota por separado la marca en la pared y el punto de goteo. Si corriges la fuga y la mancha vuelve cuando llueve, tendrás una pista para revisar la cubierta.
 
-Estos materiales apoyan la renovación de cama, la higiene y la distribución de agua.
+| Dato | Qué comparar |
+| --- | --- |
+| Hora y lugar | El mismo punto por la mañana y durante la tarde calurosa. |
+| Ambiente | Temperatura, humedad relativa, sombra y equipos en funcionamiento. |
+| Agua | Qué puntos entregan agua y dónde hay filas o pérdidas. |
+| Cama | Dónde aparece la humedad y si vuelve tras el arreglo. |
+| Amoníaco | Lectura, unidad, ubicación y hora. Si falta la medición, déjala pendiente. |
 
-- [Cama de cáñamo RentACoop para gallinero, 300 L (30 lb)](../tienda/p/cama-de-canamo-rentacoop-para-gallinero-300-l-30-lb/) — material de cama para sustituir las zonas húmedas.
-- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — desinfectante para superficies compatibles, según etiqueta.
-- [Bebedero colgante Little Giant de 5 galones, pack de 2](../tienda/p/bebedero-colgante-little-giant-de-5-galones-pack-de-2/) — dos recipientes para repartir los puntos de bebida a la sombra.
-- [Recogedor y rastrillo 2 en 1 The Coop Scoop para gallinero](../tienda/p/recogedor-y-rastrillo-2-en-1-the-coop-scoop-para-gallinero/) — herramienta para retirar restos y cama deteriorada.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Comprueba el resultado de cada arreglo en condiciones parecidas. Si antes las aves se agrupaban junto al único bebedero a la sombra, vuelve en ese horario y verifica si ahora también pueden beber en el resto del patio. Para seguir organizando las tareas del gallinero puedes consultar el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html).
