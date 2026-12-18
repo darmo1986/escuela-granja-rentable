@@ -140,6 +140,8 @@ def limpiar(rel, html):
         salida = re.sub(r'''\b(href|src|action)=(["'])(?![/#]|[a-z][a-z0-9+.-]*:)([^"']+)\2''',
                         lambda m: f'{m[1]}={m[2]}/{m[3]}{m[2]}', salida, flags=re.I)
     if rel == 'comparativas.html':
+        # Reaplicar la retirada a cabecera y pie tras reconstruir el cuerpo editorial.
+        salida = documento('comparativas-editorial.html', salida).salida()
         titulo = 'Comparativas de razas de gallinas | Granja Rentable'
         resumen = 'Compara razas de gallinas por clima, doble propósito, tamaño del patio y color del huevo.'
         for campo, valor in [('description', resumen), ('og:description', resumen),
