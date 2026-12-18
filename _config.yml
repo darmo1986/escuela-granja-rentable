@@ -27,6 +27,8 @@ exclude:
   - afiliados.html
 
   - afiliados-condiciones.html
+
+  - comparativas
   - _articulos
   - blog/plantillas
   - blog/pruebas
