@@ -7,7 +7,7 @@ fecha: 2026-10-07
 actualizado: 2026-12-18
 borrador: false
 imagen: "img/blog/cascara-huevos-blandos-rotos.webp"
-imagen_og: "img/blog/cascara-huevos-blandos-rotos.webp"
+imagen_og: "img/blog/cascara-huevos-blandos-rotos-og.webp"
 imagen_alt: "Gallina marrón junto a huevos con cáscara firme en un nidal limpio, fondo verde desenfocado"
 relacionados:
   - por-que-mis-gallinas-no-ponen-huevos
