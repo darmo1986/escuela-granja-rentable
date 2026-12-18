@@ -28,6 +28,8 @@ Azul. El tono puede variar. Una cáscara azul, por sí sola, no demuestra que un
 
 El estándar describe cresta de guisante, barba y patillas de plumas, además de cola. Los mechones de la Araucana estadounidense son un rasgo distinto. «Easter Egger» se usa para aves de huevo de color que no cumplen el estándar de una raza reconocida; «Americana» en un anuncio tampoco acredita el origen.
 
+[Compara Ameraucana y Araucana](https://granjarentable.com/razas.html?raza1=ameraucana&raza2=araucana#comparar-razas) en la misma tabla, con los datos disponibles de cada ficha.
+
 ## Antes de comprar
 
 Pide fotos de hembras y machos adultos, la variedad que crían y un ejemplo del huevo de esa línea. Si buscas conservar la raza, pregunta también por la procedencia de los reproductores. Cuida el alojamiento, el acceso al agua y el espacio de corral como con otras ponedoras.
