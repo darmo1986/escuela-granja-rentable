@@ -955,6 +955,13 @@ def quitar_comprar(html):
 
 def aplicar_menu(html, rel, menu_html, pie_html, hay_posts):
     html = quitar_comprar(html)
+    # Los pies estáticos anteriores al blog omitían el segundo apellido.
+    # Solo se normalizan sus dos firmas, sin cambiar créditos del contenido.
+    def firma_pie(m):
+        return re.sub(r"<p>Juan Pablo González(, creador educativo de avicultura)?</p>",
+                      lambda p: f"<p>{esc(AUTOR)}{p[1] or ''}</p>", m[0])
+
+    html = re.sub(r'<footer class="foot">.*?</footer>', firma_pie, html, flags=re.S)
     if 'id="site-nav"' not in html:
         return poner_version(html), False
     raiz = raiz_de(rel)
