@@ -14,7 +14,7 @@ relacionados:
 
 ## Copas Lil'Clucker: montaje y presión de agua
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: revisión de fichas de fabricante; no se probaron fugas ni desempeño con aves.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: revisión de fichas de fabricante; no se probaron fugas ni desempeño con aves.*
 
 Las copas automáticas pueden convertir un recipiente compatible en varios puntos de bebida, pero "cualquier cubo" es una promesa demasiado amplia. La ficha de Lil'Clucker muestra distintas opciones y un paquete de cinco dentro de la familia de copas naranjas; el fabricante describe copas de 3 pulgadas y una perforación de 3/8 de pulgada. Para apretar la tuerca se necesita acceso al interior del recipiente ([ficha oficial](https://lilclucker.com/products/large-automatic-chicken-waterer-cups-and-tees-orange)).
 

@@ -15,7 +15,7 @@ relacionados:
 
 ## Malla Land Guard de 1/2 pulgada: qué verificar
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: comparación de páginas de fabricante; no se instaló ni probó ninguna malla.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: comparación de páginas de fabricante; no se instaló ni probó ninguna malla.*
 
 "Hardware cloth" suele referirse a una malla metálica soldada con aberturas relativamente pequeñas. Sirve como una de las piezas de un recinto, pero ni el nombre ni el tamaño de la abertura demuestran que un gallinero sea a prueba de depredadores. El resultado también depende del soporte, uniones, fijaciones, perímetro, material y ejecución del montaje.
 

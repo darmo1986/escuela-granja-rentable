@@ -16,7 +16,7 @@ relacionados:
 
 ## Guantes RAPICCA de 16 pulgadas: medidas y límites
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: evaluación documental; no se ensayó el guante ni su resistencia.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: evaluación documental; no se ensayó el guante ni su resistencia.*
 
 Un guante largo puede cubrir parte del antebrazo durante tareas de manejo, pero la longitud anunciada no dice por sí sola si se ajustará bien ni qué riesgo protege. La página oficial de RAPICCA ofrece una variante de 16 pulgadas y declara una manga de 7,5 pulgadas y un par por paquete. También indica limpiarlo con paño húmedo y dejarlo secar colgado; no lavarlo ni secarlo a máquina ([instrucciones y detalles del fabricante](https://www.rapicca.com/products/rapicca-animal-handling-gloves-bite-proof-kevlar-reinforced-leather-padding-dog-cat-scratch-bird-handling-falcon-gloves-grabbing-reptile-squirrel-snake-bite-16in-grey-black)).
 

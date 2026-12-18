@@ -15,7 +15,7 @@ relacionados:
 
 ## Brinsea EcoGlow 600: placa de calor para pollitos
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: lectura del manual y fichas oficiales; no se realizó prueba térmica ni de consumo.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: lectura del manual y fichas oficiales; no se realizó prueba térmica ni de consumo.*
 
 Una placa radiante no funciona como una lámpara que calienta todo el aire del recinto. La Brinsea EcoGlow Safety 600 ofrece una superficie bajo la que los pollitos pueden refugiarse y de la que pueden apartarse. El fabricante publica 12 W, alimentación de 12 V con transformador incluido, patas ajustables y capacidad orientativa de hasta 20 pollitos recién nacidos; la ficha menciona 10–12 pollitos mayores según tamaño y edad ([en la página del modelo](https://www.brinsea.com/p-619-ecoglow-safety-600-chick-brooder.aspx)). No es una garantía de espacio suficiente para cualquier lote.
 

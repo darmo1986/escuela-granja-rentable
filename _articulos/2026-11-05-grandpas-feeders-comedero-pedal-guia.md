@@ -17,7 +17,7 @@ relacionados:
 
 ## Grandpa's Feeders: guía del comedero de pedal
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: análisis de documentación del fabricante; no se han probado el comedero ni su eficacia frente a plagas.*
+*Autora: Equipo editorial de Granja Rentable. Juan Pablo González García es creador educativo de avicultura en Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: análisis de documentación del fabricante; no se han probado el comedero ni su eficacia frente a plagas.*
 
 Un comedero de pedal abre el acceso al pienso cuando el ave pisa una plataforma. Ese mecanismo puede ayudar a controlar quién llega al alimento, pero no demuestra por sí solo que elimine roedores, aves silvestres o desperdicio. Grandpa's Feeders vende, al menos, dos tamaños. La variante enlazada en esta guía es la Standard; las especificaciones de esta tabla describen la familia de productos según el fabricante.
 
