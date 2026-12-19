@@ -1,77 +1,67 @@
 ---
 titulo: "Gallinas que ponen huevos azules y verdes"
 titulo_seo: "Gallinas que ponen huevos azules y verdes"
-descripcion: "Compara Araucana, Ameraucana y Cream Legbar: qué huevos ponen, cómo distinguirlas y qué pedir antes de comprar."
+descripcion: "Distingue Araucana, Ameraucana y Cream Legbar, descubre de dónde sale el verde oliva y aprende a comprobar qué huevos pone cada línea."
 categoria: ponedoras
 fecha: 2026-11-25
 borrador: false
 imagen: "img/blog/huevos-azules-verdes-razas.webp"
 imagen_og: "img/blog/huevos-azules-verdes-razas-og.webp"
 imagen_alt: "Huevos azules y verdes en un nido de paja junto a una gallina de plumaje moteado"
-actualizado: 2026-11-28
-fuentes:
-  - "Wang et al. — An EAV-HP Insertion in 5′ Flanking Region of SLCO1B3 Causes Blue Eggshell in the Chicken (PLOS Genetics, 2013) — https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003183"
-  - "Hobby Farms — Chickens That Lay Colored Eggs: 7 Breeds to Consider — https://www.hobbyfarms.com/7-chickens-to-raise-for-colorful-eggs-3/"
-  - "Texas A&M AgriLife — Why are eggs different colors? — https://agrilifetoday.tamu.edu/2025/04/01/why-are-eggs-different-colors/"
+actualizado: 2026-12-18
 relacionados:
   - mejores-razas-gallinas-ponedoras
   - gallinas-criollas
   - empezar-con-10-gallinas-ponedoras
+fuentes:
+  - "Araucana Club of America, Standard of Perfection. En Estados Unidos, descripción de ausencia de cola, mechones laterales y cáscara turquesa o azul — https://araucana.net/sop/"
+  - "The Poultry Club, exposición británica de 2024, página 44 del PDF, clases 1125 y 1147. Tríos de Araucana con y sin cola. Se distingue este programa de un estándar universal — https://www.poultryclub.org/media/resources/files/NationalShowSchedule2024.pdf#page=44"
+  - "Ameraucana Breeders Club, Breed Standard, primera parte y tabla de rasgos de macho y hembra. Cáscara azul, barba, patillas y cola — https://ameraucanabreedersclub.org/standard.html"
+  - "The Poultry Club, Autosexing Cream Legbar. Copete, huevo azul y distinción de variedades — https://www.poultryclub.org/breeds/chickens/soft-feather-light/autosexing-cream-legbar/"
+  - "Wang y cols., PLOS Genetics. Resumen, introducción y figura 1. Biliverdina, expresión de SLCO1B3 en la glándula de la cáscara e herencia dominante en las poblaciones examinadas — https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003183"
+  - "Ostertag y cols., Pigmentation of White, Brown, and Green Chicken Eggshells. Resumen e introducción. Pigmentos de las cáscaras verdes y marrones — https://pmc.ncbi.nlm.nih.gov/articles/PMC6682939/"
+  - "Ameraucana Alliance, Ameraucana Chickens. Apartados de diferencias con Araucana y uso del nombre Easter Egger en Estados Unidos — https://ameraucana.org/Ameraucana%20Chickens"
 ---
 
-[Compara Araucana, Marans y Leghorn](/razas.html?raza1=araucana&raza2=marans&raza3=leghorn#comparar-razas) para ver de un vistazo el color del huevo, la puesta de referencia y el peso de cada raza.
+Un huevo azul en un nido compartido deja una pregunta pendiente. ¿Cuál de las gallinas lo puso? La respuesta importa tanto si quieres comprar una ponedora de huevos azules como si estás eligiendo reproductores. La Araucana, la Ameraucana y la Cream Legbar figuran entre las opciones, y también hay cruces que dan huevos de colores.
 
-## Por qué algunos huevos salen azules
+Si tienes a la vista un anuncio, empieza por distinguir tres cosas. El color que aparece en la foto, la procedencia de las aves y lo que se ha observado en las hijas de esa misma pareja pueden ser datos muy distintos.
 
-El color de la cáscara no lo pone la gallina por fuera como si pintara: lo decide su genética. En los huevos azules, el pigmento responsable es la biliverdina, un pigmento derivado de la bilis, que se deposita en toda la cáscara mientras esta se forma. Por eso un huevo azul es azul por dentro y por fuera: si rompes la cáscara y miras el interior, verás el mismo color. Con los huevos marrones pasa lo contrario: el pigmento marrón se aplica al final, solo por fuera, como una capa de pintura.
+## Tres razas que conviene distinguir
 
-En 2013, un estudio publicado en PLOS Genetics identificó la causa: una inserción de ADN de un retrovirus antiguo junto al gen SLCO1B3 activa ese gen en la glándula de la cáscara, que transporta la biliverdina hasta el huevo en formación. El rasgo es dominante: basta una copia del gen para que la gallina ponga huevos azules, aunque las gallinas con dos copias suelen ponerlos de un azul más intenso. Apareció de forma independiente en Chile y en China, en dos integraciones distintas del mismo retrovirus.
+**Araucana.** En Estados Unidos, el [estándar del Araucana Club of America](https://araucana.net/sop/) describe aves sin cola, con mechones de plumas a los lados de la cabeza y huevos de cáscara turquesa o azul. En cambio, el [programa de la exposición británica de The Poultry Club, página 44](https://www.poultryclub.org/media/resources/files/NationalShowSchedule2024.pdf#page=44), contempla tríos de Araucana con y sin cola. Si un criador te muestra una [Araucana](../razas/araucana.html) con cola, pregúntale qué estándar sigue antes de descartarla.
 
-## Araucana, la original de Chile
+**Ameraucana.** El [Ameraucana Breeders Club describe en su estándar estadounidense](https://ameraucanabreedersclub.org/standard.html) huevos azules, cola, barba bajo el pico y patillas a los lados de la cara. Esas patillas y los mechones de la Araucana se confunden con facilidad en una foto de frente. Para comparar, pide también una vista de perfil del ave adulta y revisa la [ficha de la Ameraucana](../razas/ameraucana.html).
 
-La [Araucana](../razas/araucana.html) tiene su origen en aves de Chile y se conoce por sus huevos azules o verdes. El aspecto depende del estándar: en Estados Unidos se describe sin cola, mientras que en el Reino Unido se presentan Araucanas con y sin cola. No uses un solo rasgo para decidir si un ave es de raza.
+**Cream Legbar.** La [ficha británica de The Poultry Club](https://www.poultryclub.org/breeds/chickens/soft-feather-light/autosexing-cream-legbar/) destaca el copete de plumas sobre la cabeza y la puesta de huevos azules. Si ves un anuncio que dice solamente «Legbar», pregunta por la variedad. La ficha distingue la [Cream Legbar](../razas/cream-legbar.html) de otras variedades del grupo.
 
-Si vas a comprar para cría, pregunta qué estándar sigue el criador y solicita fotos de los reproductores, no solo del huevo.
+## Qué le da el tono azul o verde a la cáscara
 
-## Ameraucana y Cream Legbar
+La biliverdina es uno de los pigmentos que dan el tono azul. En un [estudio de gallinas Araucana de origen chileno y de dos poblaciones chinas, Wang y su equipo](https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003183) relacionaron la cáscara azul con una variante genética que activa el gen SLCO1B3 en la zona donde se forma la cáscara. En esas poblaciones el rasgo se heredaba de forma dominante. Una gallina podía poner huevos azules aun si había heredado la variante de un solo progenitor.
 
-La [Ameraucana](../razas/ameraucana.html) se desarrolló en Estados Unidos a partir de poblaciones que ya ponían huevos azules. El estándar estadounidense reconoce una raza con cola, barba y patillas. No debe confundirse con una Araucana ni con un cruce vendido como «Americana». Para prever la puesta, pide datos de la línea que realmente vas a comprar.
+Esto ayuda a interpretar un anuncio de huevos fértiles. La cáscara que tienes en la mano se formó en la gallina que puso el huevo. Que sea azul te da una pista sobre esa gallina. Por sí sola no revela qué variante heredó la futura pollita ni qué aportó el gallo.
 
-La [Cream Legbar](../razas/cream-legbar.html), desarrollada en Reino Unido cruzando [Plymouth Rock](../razas/plymouth-rock.html) barrada, [Leghorn](../razas/leghorn.html) dorada y Araucana, es la otra gran favorita. Pone huevos de color azul cielo, a veces con un toque verdoso, y tiene una ventaja práctica enorme: es autosexable, es decir, los pollitos macho y hembra se distinguen por el color del plumón nada más nacer. Es activa y buena buscadora de comida, y también ronda los 180 a 200 huevos al año.
+¿Y el verde? En un [análisis de cáscaras de gallina de varios colores, Ostertag y su equipo](https://pmc.ncbi.nlm.nih.gov/articles/PMC6682939/) detectaron en las verdes una combinación de biliverdina y protoporfirina IX. Este último pigmento también participa en la coloración marrón. Por eso la gama de verdes se entiende mejor al considerar ambos pigmentos. Mirar el interior de la cáscara rota permite comparar tonos, pero no identifica el cruce que produjo ese huevo.
 
-## Huevos verdes y oliva: azul más marrón
+## Qué significa que te ofrezcan una Easter Egger
 
-Si el huevo azul es biliverdina en toda la cáscara, el huevo verde es esa misma base azul con una capa de pigmento marrón por encima. Cuando la capa marrón es ligera, el resultado es verde claro; cuando es intensa, sale el verde oliva oscuro que tanto gusta en las cestas de colores. Y hay una prueba casera: el interior de la cáscara de un huevo verde sigue siendo azul.
+La [Ameraucana Alliance distingue las Easter Egger de las razas reconocidas en Estados Unidos](https://ameraucana.org/Ameraucana%20Chickens). Usa ese nombre para aves de ascendencia mixta con el rasgo del huevo azul. Si en un anuncio lees «Americana», pide al criador que aclare si se refiere a la raza Ameraucana o a un cruce.
 
-No suelen venir de una raza pura, sino de cruces: el más conocido es el de una ponedora azul con una de huevo marrón oscuro, como la [Marans](../razas/marans.html), cuyas hijas, llamadas Olive Eggers, ponen huevos oliva. Las Easter Eggers, por su parte, son cruces con el gen azul pero sin estándar de raza: pueden poner huevos azules, verdes, rosados o crema, y cada ave es una sorpresa. Si compras Easter Eggers, que el vendedor no te prometa un color exacto: no puede saberlo con seguridad.
+Si te ofrecen una «Olive Egger» y buscas un tono verde oliva concreto, pregunta qué colores aparecieron en las hijas de los mismos reproductores. Pide ver también los tonos más claros. Una foto del huevo más oscuro de toda la temporada te dice muy poco sobre el resto de la producción.
 
-## ¿Ponen menos huevos? Qué esperar de la puesta
+## Cómo comprobar una oferta antes de elegir
 
-La pregunta que todo el mundo se hace: ¿los huevos de color saben distinto? No. El color de la cáscara no cambia el sabor ni el valor nutritivo del huevo: por dentro, un huevo azul es igual que uno marrón o blanco. Lo que cambia es la cantidad: las razas de huevos azules son razas tradicionales y ponen menos que una ponedora comercial, que puede superar los 300 huevos al año. Con 180 a 250 huevos al año por gallina, una familia con cuatro o cinco gallinas azules tiene huevos de sobra, pero no es la raza para quien busca la máxima producción.
+Imagina que un criador te muestra una canasta de huevos de varios colores. En el corral conviven dos familias de gallinas y todas usan los mismos nidos. El criador sabe qué huevos recogió ese día, pero no puede identificar cuál de las familias puso los verdes.
 
-También conviene saber que el tono puede variar un poco con la edad de la gallina, la época del año y la puesta: al principio de la puesta los huevos suelen salir de color más intenso y el tono se va suavizando con los meses. Eso es normal y no indica ningún problema de salud ni de alimentación.
+¿Qué puedes concluir? Que en ese corral se recogieron huevos verdes. Para saber más, cambia la pregunta según lo que quieras llevarte.
 
-## Cuidados y qué mirar antes de comprar
+| Si buscas | Qué pedir |
+| --- | --- |
+| Una gallina adulta que ya pone | Un registro de huevos que se hayan podido atribuir a esa gallina. |
+| Pollitas jóvenes | Fotos y registros de hermanas mayores de los mismos progenitores, si las hay. |
+| Huevos fértiles para criar | Identificación del grupo reproductor, origen del gallo y colores observados en la descendencia anterior. |
+| Una raza para exposición | Estándar que usa el criador y antecedentes de los reproductores. |
 
-Los cuidados de estas razas son los mismos que los de cualquier ponedora: pienso completo, agua limpia, nidales tranquilos, perchas y espacio para escarbar. La Cream Legbar, al ser activa y buena voladora, agradece un corral con altura o una valla algo más alta de lo habitual. En las Araucanas, los rasgos del plumaje varían según la línea; fíjate en el animal concreto y no presupongas su aspecto por el nombre.
+Si lo que te interesa es tener suficientes huevos cada semana, pide las fechas del registro, el número de gallinas presentes y la cantidad total recogida. Pregunta cuántos de esos huevos tenían el color que te interesa. Con esos datos puedes distinguir la producción total de la cantidad de huevos azules o verdes que realmente tendrías para armar tus docenas.
 
-Antes de comprar, pide ver las gallinas adultas y, si puedes, un huevo de la línea que vas a comprar. El color de la cáscara y la presencia de cola no prueban la raza. Si un anuncio dice «Americana» o «Easter Egger», pregunta de qué línea o cruce se trata en lugar de pagar por una raza que no está documentada.
-
-Puedes [comparar las fichas de huevos azules o verdes](../razas.html?filtro=color#razas-gallinas) y consultar [criaderos por país](../criaderos.html) antes de preguntar por disponibilidad.
-
-## Fuentes
-
-- [Araucana Club of America: estándar estadounidense](https://araucana.net/sop/).
-- [The Poultry Club: programa de la exposición nacional británica, con clases Araucana con y sin cola](https://www.poultryclub.org/media/resources/files/NationalShowSchedule2024.pdf).
-- [Ameraucana Breeders Club: historia y reconocimiento de la raza](https://ameraucanabreedersclub.org/history.html).
-- [Ameraucana Alliance: diferencias entre Ameraucana, Araucana y Easter Egger](https://www.ameraucana.org/Ameraucana%20Chickens).
-
-## Material que te hace falta para recoger y presentar huevos de colores
-
-Organiza los huevos por fecha y tamaño sin confundir el color con su calidad sanitaria.
-
-- [Hueveras de cartón Pecking Order para docena (50 uds.)](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — hueveras para presentar docenas de distintos colores.
-- [Estuches de pulpa para una docena de huevos grandes, 12 unidades](../tienda/p/estuches-de-pulpa-para-una-docena-de-huevos-grandes-12-unidades/) — envases de pulpa para huevos grandes; comprueba que encajen.
-- [Bolsa grande de recogida para huevos de gallina y pato](../tienda/p/bolsa-grande-de-recogida-para-huevos-de-gallina-y-pato/) — bolsa para facilitar la recogida en los nidales.
-
-[Ver todo el material para el gallinero →](../tienda/)
+Para contrastar opciones, [compara Araucana, Marans y Leghorn](/razas.html?raza1=araucana&raza2=marans&raza3=leghorn#comparar-razas), revisa las [fichas de gallinas de huevos azules y verdes](../razas.html?filtro=color#razas-gallinas) o consulta los [criaderos por país](../criaderos.html). Guarda junto a cada nombre una muestra de lo que ese criador pudo documentar y deja anotado lo que aún desconoces.
