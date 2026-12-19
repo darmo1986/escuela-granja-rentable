@@ -8,6 +8,7 @@ const delay=ms=>new Promise(r=>setTimeout(r,ms));
 // Manual regression with Node 22+, a local Chromium, and fictitious data only.
 // CHROMIUM=/path/to/chromium node blog/pruebas/copias_chromium.cjs
 const before=process.argv.includes('--before');
+const beforeExample=process.argv.includes('--before-example');
 const root=resolve(process.env.COPIAS_ROOT||join(__dirname,'../..'));
 const key='gr_calc_rentabilidad', week='gr-puesta-2026-12-14';
 async function until(fn){
@@ -158,6 +159,22 @@ async function until(fn){
       assert.equal((await fromStorage()).days[0][6],"'=nota literal");
       assert.equal(await readDownload(csvFile,exportCSV),special);
       console.log('CSV: ida/vuelta idéntica, compatibilidad con CSV anterior sin ambigüedad, apóstrofo literal conservado; siete formatos inválidos rechazados sin cambiar pantalla ni almacenamiento');
+    }
+    if(!before){
+      await go('calculadora.html?ejemplo=1&origen=ficticio&ejemplo=0#calc-form','#c-aves');
+      await until(()=>ev(`document.querySelector('#c-aves').value==='100' && JSON.parse(localStorage.getItem('${key}'))?.['c-aves']==='100'`));
+      const restored=beforeExample?'100':'99';
+      await upload('#importar-calc','{"v":1,"c-aves":"99"}','ficticio-desde-ejemplo.json');
+      await until(()=>ev(`document.readyState==='complete' && document.querySelector('#c-aves')?.value==='${restored}'`).catch(()=>false));
+      await delay(420);
+      const url=await ev("location.pathname+location.search+location.hash");
+      assert.equal(url,beforeExample?'/calculadora.html?ejemplo=1&origen=ficticio&ejemplo=0#calc-form':'/calculadora.html?origen=ficticio&ejemplo=0#calc-form');
+      assert.equal(await ev(`JSON.parse(localStorage.getItem('${key}'))['c-aves']`),restored);
+      await go(url.slice(1),'#c-aves');
+      assert.equal(await ev("document.querySelector('#c-aves').value"),restored);
+      const fromExample=await readDownload(file,"document.querySelector('#btn-exportar-calc').click()");
+      assert.equal(JSON.parse(fromExample)['c-aves'],restored);
+      console.log('JSON desde ejemplo=1: copia de 99; pantalla, almacenamiento y descarga tras recargar =',restored,'URL:',url);
     }
     console.log('CHROMIUM: '+await ev('navigator.userAgent'));
   }catch(e){console.error(log.slice(-3500));throw e;}

@@ -1169,7 +1169,14 @@
           if (nota) nota.textContent = "No se pudo confirmar el guardado. La página no se recargó; conserva el archivo original.";
           return;
         }
-        location.reload();
+        // La demostración volvería a cargar y guardar sus valores al recargar la URL original.
+        if (/[?&]ejemplo=1(?:&|$)/.test(location.search)) {
+          var destino = new URL(location.href);
+          destino.search = destino.search.slice(1).split("&").filter(function (parte) {
+            return parte !== "ejemplo=1";
+          }).join("&");
+          location.replace(destino.href);
+        } else location.reload();
       }).catch(function () {
         var nota = $("calc-copia-nota");
         if (nota) nota.textContent = "No se pudo leer el archivo. No se ha aplicado.";
