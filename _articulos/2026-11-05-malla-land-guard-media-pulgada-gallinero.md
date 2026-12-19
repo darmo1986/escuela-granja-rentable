@@ -1,9 +1,10 @@
 ---
-titulo: "Malla Land Guard de 1/2 pulgada: qué verificar"
-titulo_seo: "Malla Land Guard de 1/2 pulgada: qué verificar"
-descripcion: "Qué confirmar de la malla Land Guard antes de comprar y cómo comparar abertura, calibre, dimensiones y montaje."
+titulo: "Malla Land Guard de 1/2 pulgada en el gallinero"
+titulo_seo: "Malla Land Guard de 1/2 pulgada en el gallinero"
+descripcion: "Distingue la abertura de la malla del ancho del rollo. Aprende a medir cada hueco del gallinero y a revisar uniones, puertas y ventanas."
 categoria: ponedoras
 fecha: 2026-11-05
+actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/land-guard-19-gauge-hardware-cloth-qt070.webp"
 imagen_og: "img/blog/land-guard-19-gauge-hardware-cloth-qt070-og.webp"
@@ -13,21 +14,24 @@ relacionados:
   - empezar-con-10-gallinas-ponedoras
 ---
 
-## Malla Land Guard de 1/2 pulgada: qué verificar
+## ¿Por dónde podría entrar un animal si la malla está intacta?
 
-*Autora: Equipo editorial de Granja Rentable. Revisión editorial: Juan Pablo González García, creador de contenido educativo de avicultura (Granja Rentable). Revisión documental: 5 de noviembre de 2026. Método: comparación de páginas de fabricante; no se instaló ni probó ninguna malla.*
+Cierra la puerta del gallinero y mira la esquina inferior del lado del pestillo. Si al empujar suavemente la puerta se abre un hueco, cambiar la malla del centro dejaría el mismo problema. Conviene empezar por identificar el punto que cede.
 
-"Hardware cloth" suele referirse a una malla metálica soldada con aberturas relativamente pequeñas. Sirve como una de las piezas de un recinto, pero ni el nombre ni el tamaño de la abertura demuestran que un gallinero sea a prueba de depredadores. El resultado también depende del soporte, uniones, fijaciones, perímetro, material y ejecución del montaje.
+La [Universidad de Connecticut](https://extension.uconn.edu/publication/backyard-poultry-healthy-birds/) recomienda proteger las aberturas con malla metálica de tipo *hardware cloth*, asegurar los pestillos de puertas y ventanas y cerrar el corral. También advierte que los depredadores pueden romper la malla gallinera ligera.
 
-| Producto/ficha | Especificaciones que la fuente sí confirma | Datos que faltan para la variante objetivo |
-|---|---|---|
-| Land Guard, línea galvanizada | El fabricante publica una opción de malla galvanizada de 1/2 pulgada ([en su colección](https://landguardgarden.com/a/shop/collections/hardware-cloth)). | La fuente consultada no confirma calibre 19 ni rollo 48 × 100 pies para el SKU del catálogo. |
-| Fencer Wire, comparable | El fabricante publica 19 gauge, abertura 1/2 × 1/2 y una opción de 4 × 100 pies ([en su ficha](https://fencerwire.com/products/19-gauge-galvanized-hardware-cloth-with-mesh-size-1-2-x-1-2)). | Es otro fabricante/producto; sus datos no se trasladan a Land Guard. |
+## Qué significa media pulgada
 
-Por tanto, el rollo "Land Guard 19 Gauge Hardware Cloth 1/2 in 48×100 ft" del catálogo queda **pendiente de confirmar**. No publicamos calibre ni medidas como hechos hasta localizar una ficha primaria de ese rollo. Si después se confirma que mide 48 pulgadas por 100 pies, el área geométrica nominal sería 400 pies cuadrados antes de solapes, recortes y desperdicio; no utilices ese cálculo para planificar el proyecto hasta verificar la variante.
+En la [ficha de la malla galvanizada Land Guard](https://landguardgarden.com/products/half-inch-galvanized-hardware-cloth-mesh-fence), **1/2 pulgada** identifica la abertura nominal de la cuadrícula. Equivale a **12,7 milímetros**, según la [conversión de pulgadas del NIST](https://www.nist.gov/pml/owm/si-units-length). Para comprobar la abertura de tu malla, coloca una regla entre las caras interiores de dos alambres vecinos. Mide en ambos sentidos.
 
-El fabricante comparable Fencer Wire recomienda guantes al cortar y manipular bordes, y fijaciones apropiadas. Es una precaución general razonable, pero no una instrucción de Land Guard. Si la incorporas a la instalación, orienta o cubre los bordes para evitar que queden expuestos al contacto, y revisa las uniones periódicamente. No atribuyas estas indicaciones a Land Guard sin su manual.
+El ancho del rollo es otra medida. Por ejemplo, la variante de 36 pulgadas de esa ficha mide 91,44 centímetros de ancho. Si la superficie que necesitas cubrir de apoyo a apoyo supera ese ancho, una sola tira en esa orientación quedará corta, aunque sobre mucho rollo a lo largo. La medida de la abertura tampoco indica el grosor del alambre.
 
-**Criterios de compra:** abertura, calibre, galvanizado o recubrimiento, ancho y largo del rollo, peso, tipo de soldadura y contenido real del paquete. Calcula área útil incluyendo solapes y aberturas; compara costo solo con variantes verificadas. La abertura de media pulgada, incluso si se confirma, no garantiza resistencia frente a un animal concreto.
+## Cómo revisar cada tramo del gallinero
 
-**Conclusión documental:** la línea oficial de Land Guard ofrece malla galvanizada de media pulgada, pero la variante exacta del catálogo aún no está identificada. No se hace recomendación del rollo de 48 × 100 pies hasta resolverlo.
+1. **Dibuja el marco.** Anota el alto y el ancho hasta los puntos donde se puede sujetar la malla. Incluye la parte que debe quedar sobre el soporte. Señala dónde terminará cada pieza antes de cortar.
+2. **Recorre todo el borde.** Busca alambres sueltos, uniones separadas y listones que se muevan. Señala en el dibujo dónde falla el soporte y dónde está dañada la propia malla.
+3. **Prueba los cierres desde fuera.** Abre y cierra puertas y ventanas. Comprueba que el pestillo vuelva a enganchar y revisa también el lado de las bisagras. Repite la comprobación después de reparar el tramo.
+
+Si las paredes están firmes, continúa por arriba y por la unión con el suelo. La [guía de diseño de gallineros de la Universidad Estatal de Oregón](https://extension.oregonstate.edu/catalog/ec-1644-living-land-backyard-chicken-coop-design) explica por qué conviene revisar tanto la cubierta del corral como la entrada de animales que excavan. Anota por separado los puntos que encuentres en cada zona.
+
+*Equipo editorial de Granja Rentable. Juan Pablo González García es creador de contenido educativo de avicultura. Revisamos la ficha de Land Guard y las recomendaciones universitarias. No probamos la resistencia de esta malla frente a depredadores.*

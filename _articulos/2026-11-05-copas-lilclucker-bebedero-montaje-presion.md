@@ -1,9 +1,10 @@
 ---
-titulo: "Copas Lil'Clucker: montaje y presión de agua"
-titulo_seo: "Copas Lil'Clucker: montaje y presión de agua"
-descripcion: "Revisa el tamaño del pack, perforación, recipiente y presión antes de instalar copas Lil'Clucker en un bebedero."
+titulo: "Copas Lil'Clucker para gallinas: montaje y fugas"
+titulo_seo: "Copas Lil'Clucker para gallinas: montaje y fugas"
+descripcion: "Cómo instalar las copas en un depósito por gravedad, revisar la presión y distinguir una fuga en la unión de una falla de llenado."
 categoria: ponedoras
 fecha: 2026-11-05
+actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/lilclucker-bebedero-automatico-vasos-ponedoras.webp"
 imagen_og: "img/blog/lilclucker-bebedero-automatico-vasos-ponedoras-og.webp"
@@ -12,21 +13,22 @@ relacionados:
   - empezar-con-10-gallinas-ponedoras
 ---
 
-## Copas Lil'Clucker: montaje y presión de agua
+## ¿La copa pierde agua o dejó de llenarse?
 
-*Autora: Equipo editorial de Granja Rentable. Revisión editorial: Juan Pablo González García, creador de contenido educativo de avicultura (Granja Rentable). Revisión documental: 5 de noviembre de 2026. Método: revisión de fichas de fabricante; no se probaron fugas ni desempeño con aves.*
+Si la cama está mojada debajo del bebedero, seca la unión entre la copa y el depósito y observa dónde aparece la primera gota. Si sale por la unión, revisa el sello. Si cae por el borde de la copa, comprueba si el agua sigue entrando cuando ya está llena.
 
-Las copas automáticas pueden convertir un recipiente compatible en varios puntos de bebida, pero "cualquier cubo" es una promesa demasiado amplia. La ficha de Lil'Clucker muestra distintas opciones y un paquete de cinco dentro de la familia de copas naranjas; el fabricante describe copas de 3 pulgadas y una perforación de 3/8 de pulgada. Para apretar la tuerca se necesita acceso al interior del recipiente ([ficha oficial](https://lilclucker.com/products/large-automatic-chicken-waterer-cups-and-tees-orange)).
+En las copas automáticas grandes de Lil'Clucker, el peso del agua controla la válvula. Cuando la gallina bebe, la copa se aligera, sube y abre el paso. Al llenarse, baja y lo cierra. La copa necesita espacio para moverse en ambos sentidos.
 
-| Sistema | Datos de instalación publicados | Qué revisar |
-|---|---|---|
-| Lil'Clucker Cups | Copa de 3 pulgadas; orificio de 3/8 pulgadas; montaje directo sujeto al grosor del recipiente y acceso interior. | Confirma el número de copas y conexiones de la variante específica; Amazon aún no está verificado. |
-| Miller/Little Giant Drinking Cups | El fabricante publica paquete de dos, orificio de 3/8 pulgadas y opción para PVC/plástico ([ficha oficial](https://miller-mfg.com/products/poultry-drinking-cups-2-pack)). | Compara cuenco abierto frente a mecanismo de barra activado por picoteo; los sistemas no son idénticos. |
+## Antes de perforar el depósito
 
-Lil'Clucker describe uso por gravedad en recipientes adecuados de pared delgada y ofrece conexión con tees compatibles de PVC de 1/2 pulgada. La ficha indica que esas conexiones pueden venderse por separado, así que no afirmamos que vengan con todos los packs. Para líneas de PVC, el fabricante limita la presión a menos de 3 PSI; una fuente de mayor presión requiere regulador adecuado o válvula de flotador. No conectes una copa directamente a la red doméstica sin controlar la presión.
+La [guía de montaje del fabricante](https://lilclucker.com/products/large-automatic-chicken-waterer-cups-orange) indica una pared delgada y acceso al interior para apretar la tuerca. Para el montaje directo, usa una broca de **3/8 de pulgada**. La arandela de goma queda plana por fuera y la tuerca de mariposa se aprieta a mano por dentro.
 
-Antes de instalar, confirma material y grosor del recipiente, acceso para apretar, diámetro de perforación, piezas del paquete y forma de suministro de agua. Después revisa cada unión y comprueba el llenado. No hay una proporción oficial de copas por gallina en la fuente consultada; cinco unidades no garantizan por sí solas que todo lote tenga acceso suficiente. Mantén una fuente conocida durante la transición si las aves aún no usan el nuevo sistema.
+Este modelo trabaja por gravedad a **menos de 3 psi**. Si la alimentación viene de una línea de mayor presión, el fabricante indica usar un regulador adecuado o una válvula de flotador. Comprueba la presión que llega a las copas antes de conectarlas.
 
-**Criterios de compra:** mecanismo y acceso al agua, paquete exacto, compatibilidad del depósito, presión, piezas adicionales, posibilidad de limpiar el cuenco y prevención de fugas. El precio por copa solo tiene sentido cuando se incluyen depósito y conexiones necesarios.
+## Cómo comprobar cada punto de bebida
 
-**Conclusión documental:** la página del fabricante aporta condiciones de montaje útiles, pero no verifica una oferta específica de Amazon ni una bandada cubierta por cinco copas.
+Retira un poco de agua de cada copa con un utensilio limpio y observa si vuelve a llenarse y se detiene. Si una queda vacía mientras las demás funcionan, comprueba que le llegue agua, que pueda inclinarse y que la entrada de la válvula esté limpia. Si la unión gotea, revisa la posición de la arandela, el ajuste de la tuerca y la presión.
+
+Mantén otro bebedero con agua limpia mientras haces las comprobaciones. La [Universidad Estatal de Utah](https://extension.usu.edu/poultry/research/principles-of-feeding-small-flocks-of-chickens-at-home) recomienda contar con puntos de bebida de reserva ante fugas o derrames.
+
+*Equipo editorial de Granja Rentable. Juan Pablo González García es creador de contenido educativo de avicultura. Revisamos las instrucciones de montaje y mantenimiento de estas copas. No hicimos pruebas de presión, fugas ni uso con aves.*
