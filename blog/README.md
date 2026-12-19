@@ -122,3 +122,12 @@ Una categoría con menos de 3 artículos publicados lleva `noindex` y no entra e
 La web no se copia de la rama. Al fusionar, en GitHub: **Settings → Pages → Build and deployment → Source = GitHub Actions**. La acción corre el generador, Jekyll escribe `_site/` y Pages publica solo esa carpeta. El Markdown de `_articulos/` y las plantillas no se pueden descargar.
 
 Los huecos de anuncio del blog siguen el interruptor de `js/config.js`. Con false las páginas no llevan hueco.
+
+## Noticias diarias
+
+La sección [Noticias](/noticias/) usa el mismo flujo: Markdown en
+`_noticias/` con fecha en el nombre, foto en `img/blog/` (`noticia-…`) y
+`borrador: false` para publicar. El generador crea la página, la pone
+primera en el índice, la muestra en el bloque «Noticias de hoy» de la
+portada y la añade al sitemap. La guía completa está en
+[blog/NOTICIAS.md](NOTICIAS.md).

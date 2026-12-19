@@ -112,6 +112,7 @@ PROHIBIDO = re.compile(
 VOCABULARIO = re.compile(r"pollos?\s+de\s+carne|broilers?", re.I)
 RESERVADOS = SLUGS_CAT | {"index", "pagina"}
 CARPETA_POSTS = "_articulos"
+CARPETA_NOTICIAS = "_noticias"
 MAX_TITULO = 60
 MAX_DESCRIPCION = 150
 SUFIJO_TITULO = " | Granja Rentable"
@@ -160,6 +161,8 @@ def clave_nav(rel):
     rel = rel.replace("\\", "/")
     if rel.startswith("blog/"):
         return "articulos"
+    if rel.startswith("noticias/"):
+        return "noticias"
     if rel.startswith(("normativa-avicola/", "granja-avicola-escalas/", "material-profesional/",
                        "datos-del-lote/", "zona-academica-avicola/")):
         return "guias"
@@ -2072,6 +2075,263 @@ def actualizar_portada(html, posts):
                   html, count=1, flags=re.S)
 
 
+# ---------------------------------------------------------------------------
+# Noticias diarias (_noticias/). Mismo flujo que Artículos: el texto vive en
+# Markdown con fecha en el nombre, no sale mientras ponga borrador: true y
+# sin imagen no se publica. Cómo se escribe una: blog/NOTICIAS.md.
+# ---------------------------------------------------------------------------
+
+TEXTO_NOTICIAS = (
+    "Cada día, la actualidad avícola que le importa al pequeño criador: precios y mercado, "
+    "sanidad, normativa, ferias y concursos de razas en España y Latinoamérica, "
+    "contada en corto y con su imagen."
+)
+DESCRIPCION_NOTICIAS = (
+    "Noticias de avicultura del día para pequeños criadores: precios, sanidad, "
+    "normativa, ferias y razas en España y Latinoamérica."
+)
+
+
+def normalizar_noticia(raiz, ruta, datos, cuerpo, origen, incluir_borradores):
+    nombre = ruta.stem
+    coincidencia = re.fullmatch(r"(\d{4}-\d{2}-\d{2})-(.+)", nombre)
+    if not coincidencia:
+        raise Fallo(f"{origen}: el nombre tiene que empezar por la fecha (AAAA-MM-DD-titulo.md).")
+    slug = coincidencia.group(2)
+    if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", slug) or slug == "index":
+        raise Fallo(f"{origen}: el nombre del archivo no vale como dirección ({slug}).")
+    titulo = campo(datos, "titulo")
+    if not titulo:
+        raise Fallo(f"{origen}: falta el titulo.")
+    titulo_seo = campo(datos, "titulo_seo") or titulo
+    descripcion = campo(datos, "descripcion")
+    if not descripcion:
+        raise Fallo(f"{origen}: falta la descripcion.")
+    exigir_largo(titulo, MAX_TITULO, origen, "el titulo")
+    exigir_largo(titulo_seo, MAX_TITULO, origen, "el titulo_seo")
+    exigir_largo(descripcion, MAX_DESCRIPCION, origen, "la descripcion")
+    exigir_limpio(titulo, origen, "el titulo")
+    exigir_limpio(titulo_seo, origen, "el titulo_seo")
+    exigir_limpio(descripcion, origen, "la descripcion")
+    if "fecha" not in datos or not str(datos.get("fecha", "")).strip():
+        raise Fallo(f"{origen}: falta la fecha.")
+    fecha = a_fecha(datos["fecha"], origen, "fecha")
+    actualizado = fecha
+    if str(datos.get("actualizado", "")).strip():
+        actualizado = a_fecha(datos["actualizado"], origen, "actualizado")
+    if "borrador" in datos and str(datos.get("borrador", "")).strip() != "":
+        borrador = a_bool(datos["borrador"], origen, "borrador")
+    else:
+        borrador = True
+    fuentes = datos.get("fuentes", "")
+    if fuentes == "":
+        fuentes = []
+    if not isinstance(fuentes, list) or not all(isinstance(x, str) and x.strip() for x in fuentes):
+        raise Fallo(f"{origen}: fuentes es una lista de textos.")
+    for fuente in fuentes:
+        exigir_limpio(fuente, origen, "fuentes")
+    imagen = campo(datos, "imagen")
+    imagen_og = campo(datos, "imagen_og")
+    imagen_alt = campo(datos, "imagen_alt")
+    exigir_limpio(imagen_alt, origen, "imagen_alt")
+    se_publica = (not borrador) or incluir_borradores
+    if imagen or se_publica:
+        if not imagen:
+            raise Fallo(f"{origen}: sin imagen no se publica. Sube un webp de {ANCHO_FOTO}×{ALTO_FOTO} a img/blog/ (nombre noticia-…).")
+        revisar_imagen(raiz, imagen, ANCHO_FOTO, ALTO_FOTO, origen, "imagen")
+        if not imagen_og:
+            raise Fallo(f"{origen}: falta imagen_og, el webp de {ANCHO_OG}×{ALTO_OG} para redes.")
+        revisar_imagen(raiz, imagen_og, ANCHO_OG, ALTO_OG, origen, "imagen_og")
+        if len(imagen_alt) < 20 or "pendiente" in imagen_alt.lower():
+            raise Fallo(f"{origen}: imagen_alt tiene que describir la foto (más de unas palabras, nunca «pendiente»).")
+    errores_md = []
+    html = markdown_a_html(cuerpo, origen, errores_md)
+    if errores_md:
+        raise Fallo(" ".join(errores_md))
+    imagen_800 = ""
+    if imagen.endswith(".webp"):
+        candidata = imagen[:-5] + "-800.webp"
+        if (raiz / candidata).is_file():
+            imagen_800 = candidata
+    return {
+        "origen": origen,
+        "slug": slug,
+        "titulo": titulo,
+        "titulo_seo": titulo_seo,
+        "descripcion": descripcion,
+        "fecha": fecha,
+        "actualizado": actualizado,
+        "borrador": borrador,
+        "publicar": not borrador,
+        "imagen": imagen,
+        "imagen_800": imagen_800,
+        "imagen_og": imagen_og,
+        "imagen_alt": imagen_alt,
+        "fuentes": [x.strip() for x in fuentes],
+        "html": html,
+    }
+
+
+def cargar_noticias(raiz, incluir_borradores):
+    carpeta = raiz / CARPETA_NOTICIAS
+    errores, noticias, vistos = [], [], set()
+    if not carpeta.is_dir():
+        return noticias, errores
+    for ruta in sorted(carpeta.glob("*.md")):
+        origen = f"{CARPETA_NOTICIAS}/{ruta.name}"
+        try:
+            datos, cuerpo = parsear_frontmatter(ruta.read_text(encoding="utf-8"), origen)
+        except Fallo as exc:
+            errores.append(str(exc))
+            continue
+        except UnicodeError:
+            errores.append(f"{origen}: el archivo no está en UTF-8.")
+            continue
+        try:
+            noticia = normalizar_noticia(raiz, ruta, datos, cuerpo, origen, incluir_borradores)
+        except Fallo as exc:
+            errores.append(str(exc))
+            continue
+        if noticia["slug"] in vistos:
+            errores.append(f"{origen}: ya hay otra noticia con la dirección {noticia['slug']}.")
+            continue
+        vistos.add(noticia["slug"])
+        noticias.append(noticia)
+    noticias.sort(key=lambda n: (n["fecha"], n["slug"]), reverse=True)
+    return noticias, errores
+
+
+def url_noticia(slug):
+    return "/noticias/" + slug + ".html"
+
+
+def tarjeta_noticia(noticia, raiz):
+    href = url_noticia(noticia["slug"])
+    return f'''<article class="pcard">
+<a class="pcard-media post-media" href="{esc(href)}"><img src="{esc(raiz + noticia["imagen"])}" alt="{esc(noticia["imagen_alt"])}"{attrs_srcset(raiz, noticia)} width="1200" height="675" loading="lazy" decoding="async"></a>
+<div class="pcard-body">
+<p class="pcard-cat">{esc(fecha_larga(noticia["fecha"]))}</p>
+<h3><a href="{esc(href)}">{esc(noticia["titulo"])}</a></h3>
+<p>{esc(noticia["descripcion"])}</p>
+<a class="post-more" href="{esc(href)}">Leer la noticia →</a>
+</div>
+</article>'''
+
+
+def ld_noticia(noticia, canonical):
+    articulo = {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": noticia["titulo"],
+        "description": noticia["descripcion"],
+        "image": SITIO + "/" + noticia["imagen_og"],
+        "datePublished": noticia["fecha"].isoformat(),
+        "dateModified": noticia["actualizado"].isoformat(),
+        "inLanguage": "es-419",
+        "author": {"@type": "Person", "name": AUTOR},
+        "publisher": {
+            "@type": "Organization",
+            "name": EDITOR,
+            "logo": {"@type": "ImageObject", "url": LOGO},
+        },
+        "mainEntityOfPage": canonical,
+        "articleSection": "Noticias",
+    }
+    migas = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Noticias", "item": SITIO + "/noticias/"},
+            {"@type": "ListItem", "position": 3, "name": noticia["titulo"], "item": canonical},
+        ],
+    }
+    return ('<script type="application/ld+json">' + json_seguro(articulo) + "</script>\n"
+            + '<script type="application/ld+json">' + json_seguro(migas) + "</script>")
+
+
+def ld_noticias():
+    migas = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
+            {"@type": "ListItem", "position": 2, "name": "Noticias", "item": SITIO + "/noticias/"},
+        ],
+    }
+    return '<script type="application/ld+json">' + json_seguro(migas) + "</script>"
+
+
+def html_noticia(noticia):
+    raiz = "../"
+    migas = ('<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › '
+             '<a href="/noticias/">Noticias</a> › '
+             f'<span aria-current="page">{esc(noticia["titulo"])}</span></nav>')
+    meta = fecha_larga(noticia["fecha"]) + " · " + esc(AUTOR)
+    if noticia["actualizado"] != noticia["fecha"]:
+        meta += " · Actualizada el " + fecha_larga(noticia["actualizado"])
+    nota = (f'<p class="post-meta">El <a href="{raiz}quienes-somos.html#equipo-editorial">Equipo editorial de Granja Rentable</a> '
+            'revisa el texto con las fuentes citadas.</p>')
+    cabeza = (f'<header class="page-hero post-head">\n{migas}\n'
+              f'<p class="kicker">Noticias</p>\n'
+              f'<h1>{esc(noticia["titulo"])}</h1>\n<p class="post-meta">{meta}</p>\n{nota}\n</header>')
+    foto = (f'<figure class="post-foto"><img src="{esc(raiz + noticia["imagen"])}" alt="{esc(noticia["imagen_alt"])}"'
+            f'{attrs_srcset(raiz, noticia)} width="1200" height="675"></figure>')
+    fuentes = html_fuentes(noticia["fuentes"])
+    return (cabeza + "\n" + foto
+            + '\n<div class="panel prose post-body">\n' + noticia["html"] + "\n" + fuentes
+            + '\n<p class="post-volver"><a href="/noticias/">Volver a Noticias ↑</a></p>'
+            + "\n</div>")
+
+
+def pagina_noticias(noticias, incluir_borradores=False):
+    visibles = [n for n in noticias if n["publicar"] or incluir_borradores]
+    hero = ('<section class="page-hero">\n'
+            '<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › '
+            '<span aria-current="page">Noticias</span></nav>\n'
+            '<p class="kicker">Noticias</p>\n<h1>Noticias de avicultura</h1>\n'
+            f'<p>{esc(TEXTO_NOTICIAS)}</p>\n'
+            '<p>Aquí solo entra lo del día y lo que la gente está buscando: si no es actualidad '
+            'o no ayuda a cuidar mejor el gallinero, no se publica.</p>\n</section>')
+    if visibles:
+        listado = ('<h2>Últimas noticias</h2>\n<div class="pgrid">\n'
+                   + "\n".join(tarjeta_noticia(n, "../") for n in visibles) + "\n</div>")
+    else:
+        listado = ('<p class="blog-vacio">La redacción está en marcha y la primera noticia llega enseguida. '
+                   'Mientras tanto, tienes los <a href="/blog/">artículos</a> y las '
+                   '<a href="/guias.html">guías prácticas</a>.</p>')
+    return hero + "\n" + listado
+
+
+def actualizar_portada_noticias(html, noticias):
+    """El bloque «Noticias de hoy» de la portada se renueva con las noticias."""
+    if "<!-- inicio-noticias:inicio -->" not in html:
+        return html
+    publicadas = [n for n in noticias if n.get("publicar")]
+    if publicadas:
+        n = publicadas[0]
+        tarjeta = (
+            f'<article class="gr-article"><a href="noticias/{esc(n["slug"])}.html">'
+            f'<img src="{esc(n["imagen"])}" alt="{esc(n["imagen_alt"])}"{attrs_srcset("", n)} '
+            'width="1200" height="675" loading="lazy" decoding="async"><div>'
+            f'<p class="gr-kicker">{esc(fecha_larga(n["fecha"]))}</p>'
+            f'<h3>{esc(n["titulo"])}</h3><p>{esc(n["descripcion"])}</p>'
+            '<span class="gr-card-link">Leer la noticia →</span>'
+            '</div></a></article>')
+        cuerpo = '<div class="gr-articles">' + tarjeta + '</div>'
+    else:
+        cuerpo = (f'<p>{esc(TEXTO_NOTICIAS)}</p>'
+                  '<p><a class="btn gold" href="noticias/">Ver las noticias →</a></p>')
+    bloque = ('<section class="gr-section" aria-labelledby="noticias-titulo">'
+              '<div class="gr-section-head"><div><p class="gr-kicker">ACTUALIDAD AVÍCOLA</p>'
+              '<h2 id="noticias-titulo">Noticias de hoy</h2></div>'
+              '<a href="noticias/">Todas las noticias →</a></div>'
+              + cuerpo + '</section>')
+    return re.sub(r'<!-- inicio-noticias:inicio -->.*?<!-- inicio-noticias:fin -->',
+                  lambda _: '<!-- inicio-noticias:inicio -->\n' + bloque + '\n<!-- inicio-noticias:fin -->',
+                  html, count=1, flags=re.S)
+
+
 # Destino si algún texto aún nombra una ficha. Lo físico va a los ebooks.
 FICHA_DESTINO = {
     "comedero-tolva": "ebooks/",
@@ -2246,6 +2506,8 @@ def paginas_html(raiz):
             continue
         if rel.startswith("blog/") and rel not in GUIAS_HTML_SITEMAP:
             continue
+        if rel.startswith("noticias/"):
+            continue
         yield rel, ruta
 
 
@@ -2299,6 +2561,7 @@ def actualizar_sitemap(texto, entradas):
             loc = re.escape(SITIO + "/" + rel)
             texto = re.sub(r"\s*<url>\s*<loc>" + loc + r"</loc>.*?</url>", "", texto, flags=re.S)
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/blog[^<]*</loc>.*?</url>", "", texto, flags=re.S)
+    texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable.com/noticias[^<]*</loc>.*?</url>", "", texto, flags=re.S)
     # La tienda se conserva en el repositorio, no en el sitemap ni en Pages.
     texto = re.sub(r"\s*<url>\s*<loc>https://granjarentable\.com/(?:tienda(?:/[^<]*)?|comparativas/[^<]*|recomendados\.html)</loc>.*?</url>", "", texto, flags=re.S)
     # También se retiran las fichas viejas de producto físico en /producto/.
@@ -2540,6 +2803,9 @@ def planificar(raiz, incluir_borradores=False):
                 errores.append(f"{post['origen']}: relacionados apunta a {slug}, que no está publicado.")
     if errores:
         return errores, {}, []
+    noticias, errores_noticias = cargar_noticias(raiz, incluir_borradores)
+    if errores_noticias:
+        return errores_noticias, {}, []
     activo = anuncios_activos(raiz)
     try:
         menu_html = (raiz / "blog" / "plantillas" / "menu.html").read_text(encoding="utf-8")
@@ -2559,6 +2825,7 @@ def planificar(raiz, incluir_borradores=False):
             nuevo = limpiar_tienda(rel, nuevo)
             if rel == "index.html":
                 nuevo = actualizar_portada(nuevo, visibles)
+                nuevo = actualizar_portada_noticias(nuevo, noticias)
             elif rel == "guias.html":
                 # El contador estático y el filtro de guias.js parten de las mismas tarjetas.
                 cantidad = len(re.findall(r'<a\b[^>]*\sdata-guide(?=[\s=>])', nuevo))
@@ -2655,6 +2922,21 @@ def planificar(raiz, incluir_borradores=False):
             shell, rel, titulo, post["descripcion"], canonical, robots, "article",
             SITIO + "/" + post["imagen_og"], post["imagen_alt"], extra,
             html_post(post, publicados, catalogo, raiz, activo), menu_html, pie_html)
+    for noticia in noticias:
+        if not noticia["publicar"] and not incluir_borradores:
+            continue
+        rel = f"noticias/{noticia['slug']}.html"
+        canonical = SITIO + "/noticias/" + noticia["slug"] + ".html"
+        archivos[rel] = envolver(
+            shell, rel, titulo_visible(noticia["titulo_seo"]), noticia["descripcion"],
+            canonical, "index,follow", "article",
+            SITIO + "/" + noticia["imagen_og"], noticia["imagen_alt"],
+            ld_noticia(noticia, canonical), html_noticia(noticia), menu_html, pie_html)
+    archivos["noticias/index.html"] = envolver(
+        shell, "noticias/index.html", "Noticias de avicultura | Granja Rentable",
+        DESCRIPCION_NOTICIAS, SITIO + "/noticias/", "index,follow", "website",
+        OG_PREDETERMINADA, OG_PREDETERMINADA_ALT, ld_noticias(),
+        pagina_noticias(noticias, incluir_borradores), menu_html, pie_html)
     entradas = []
     if publicados:
         fuente_fecha = visibles or publicados
@@ -2673,6 +2955,13 @@ def planificar(raiz, incluir_borradores=False):
         if post.get("noindex"):
             continue
         entradas.append((SITIO + "/blog/" + post["slug"] + ".html", post["actualizado"].isoformat()))
+    publicadas_noticias = [n for n in noticias if n["publicar"]]
+    if publicadas_noticias:
+        entradas.append((SITIO + "/noticias/", max(n["actualizado"] for n in publicadas_noticias).isoformat()))
+        for n in publicadas_noticias:
+            entradas.append((SITIO + "/noticias/" + n["slug"] + ".html", n["actualizado"].isoformat()))
+    else:
+        entradas.append((SITIO + "/noticias/", None))
     entradas.extend(entradas_guias_html(raiz, {f"blog/{p['slug']}.html" for p in publicados}))
     sitemap = raiz / "sitemap.xml"
     if sitemap.is_file():
@@ -2685,6 +2974,14 @@ def planificar(raiz, incluir_borradores=False):
     if blog.is_dir():
         for ruta in blog.glob("*.html"):
             rel = f"blog/{ruta.name}"
+            if rel not in archivos:
+                texto = ruta.read_text(encoding="utf-8", errors="replace")
+                if MARCA_PAGINA in texto:
+                    borrar.append(rel)
+    carpeta_noticias = raiz / "noticias"
+    if carpeta_noticias.is_dir():
+        for ruta in carpeta_noticias.glob("*.html"):
+            rel = f"noticias/{ruta.name}"
             if rel not in archivos:
                 texto = ruta.read_text(encoding="utf-8", errors="replace")
                 if MARCA_PAGINA in texto:
