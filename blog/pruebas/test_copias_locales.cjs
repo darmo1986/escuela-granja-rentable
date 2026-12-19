@@ -30,14 +30,16 @@ function UI(store, allow = true) {
   const document = {
     getElementById:get, createElement:element,
     querySelector:() => ({tBodies:[{rows}],tHead:{rows:[{cells:labels.map(textContent => ({textContent}))}]}}),
-    querySelectorAll:() => [{id:'c-aves',type:'text'}]
+    querySelectorAll:() => [{id:'c-aves',type:'text',
+      get value(){return get('c-aves').value;},cloneNode(){return element();}
+    }]
   };
   const ctx = {
     document, localStorage:store, Option:class {}, confirm:() => allow, Blob,
     URL:{createObjectURL(blob){download=blob;return 'blob:ficticio';},revokeObjectURL(){}},
     window:{addEventListener(n){windowEvents.add(n);},removeEventListener(n){windowEvents.delete(n);}},
     location:{reload(){reloads++;}}, setTimeout(){}, clearTimeout(){}, saveTimer:0,
-    $:get, STORE:'gr_calc_rentabilidad'
+    $:get, STORE:'gr_calc_rentabilidad', copiaEditada:false
   };
   return {
     ctx,get,windowEvents,
@@ -55,7 +57,10 @@ function calculator(store, allow) {
   const start=src.includes('    function copiaValida') ? src.indexOf('    function copiaValida') : src.indexOf('    var btnExpCalc');
   const end=src.indexOf('    $("btn-print")',start);
   assert.ok(start>=0 && end>start);
-  vm.runInNewContext(src.slice(start,end),ui.ctx);
+  const captureStart=src.indexOf('  function capturaCopia');
+  const captureEnd=src.indexOf('  function guardar()',captureStart);
+  vm.runInNewContext(src.slice(captureStart,captureEnd)+src.slice(start,end),ui.ctx);
+  try { ui.get('c-aves').value=JSON.parse(store.getItem('gr_calc_rentabilidad'))?.['c-aves']??''; } catch {}
   return ui;
 }
 async function csvFixture() {

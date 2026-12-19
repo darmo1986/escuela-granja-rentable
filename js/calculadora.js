@@ -535,6 +535,7 @@
   var feederRazaTouched = false;
   var feederAvesTouched = false;
   var saveTimer = 0;
+  var copiaEditada = false;
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
@@ -885,18 +886,20 @@
     }).join("");
   }
 
+  function capturaCopia() {
+    var data = { v: 1 };
+    document.querySelectorAll("[data-save]").forEach(function (el) {
+      if (el.type === "radio") {
+        if (el.checked) data[el.name] = el.value;
+      } else data[el.id] = el.value;
+    });
+    return data;
+  }
+
   function guardar() {
     clearTimeout(saveTimer);
     saveTimer = setTimeout(function () {
-      try {
-        var data = { v: 1 };
-        document.querySelectorAll("[data-save]").forEach(function (el) {
-          if (el.type === "radio") {
-            if (el.checked) data[el.name] = el.value;
-          } else data[el.id] = el.value;
-        });
-        localStorage.setItem(STORE, JSON.stringify(data));
-      } catch (e) {}
+      try { localStorage.setItem(STORE, JSON.stringify(capturaCopia())); } catch (e) {}
     }, 200);
   }
 
@@ -1051,7 +1054,12 @@
       if (!feederAvesTouched) $("f-aves").value = $("c-aves").value;
       pintarComedero();
     });
-    $("btn-ejemplo").addEventListener("click", ejemplo);
+    document.querySelectorAll("[data-save]").forEach(function (el) {
+      function marcarEdicion() { copiaEditada = true; }
+      el.addEventListener("input", marcarEdicion);
+      el.addEventListener("change", marcarEdicion);
+    });
+    $("btn-ejemplo").addEventListener("click", function () { copiaEditada = true; ejemplo(); });
     var guardarCuenta = $("btn-guardar-cuenta");
     if (guardarCuenta) guardarCuenta.addEventListener("click", function () {
       var nota = $("calc-cuenta-nota");
@@ -1060,11 +1068,7 @@
         if (nota) nota.textContent = "Entra para guardarla en la cuenta. En este navegador sigue igual.";
         return;
       }
-      var data = { v: 1 };
-      document.querySelectorAll("[data-save]").forEach(function (el) {
-        if (el.type === "radio") { if (el.checked) data[el.name] = el.value; }
-        else data[el.id] = el.value;
-      });
+      var data = capturaCopia();
       var raza = $("c-raza");
       var nombre = (raza && raza.selectedOptions && raza.selectedOptions[0] ? raza.selectedOptions[0].textContent : "Cálculo");
       var hecho = GRAuth.guardarCalculo(nombre, data);
@@ -1075,6 +1079,7 @@
       });
     });
     $("btn-reset").addEventListener("click", function () {
+      copiaEditada = false;
       try { localStorage.removeItem(STORE); } catch (e) {}
       mesesTouched = false;
       feederRazaTouched = false;
@@ -1088,8 +1093,18 @@
       refrescar();
     });
     function copiaValida(data) {
-      return !!data && typeof data === "object" && !Array.isArray(data) && data.v === 1 &&
-        Object.keys(data).every(function (k) { return k === "v" || typeof data[k] === "string"; });
+      if (!data || typeof data !== "object" || Array.isArray(data) || data.v !== 1) return false;
+      var campos = Array.from(document.querySelectorAll("[data-save]"));
+      return Object.keys(data).every(function (key) {
+        return key === "v" || (typeof data[key] === "string" && campos.some(function (el) {
+          if (el.type === "radio") return el.name === key && el.value === data[key];
+          if (el.id !== key) return false;
+          var prueba = el.cloneNode(false);
+          if (el.tagName === "SELECT") return Array.from(el.options).some(function (op) { return op.value === data[key]; });
+          prueba.value = data[key];
+          return prueba.value === data[key] && (el.type !== "number" || prueba.validity.valid);
+        }));
+      });
     }
     function copiaTieneDatos(data) {
       return Array.prototype.some.call(document.querySelectorAll("[data-save]"), function (el) {
@@ -1101,11 +1116,21 @@
     if (btnExpCalc) btnExpCalc.addEventListener("click", function () {
       var nota = $("calc-copia-nota");
       try {
-        var raw = localStorage.getItem(STORE);
-        var data = raw === null ? { v: 1 } : JSON.parse(raw);
-        if (!copiaValida(data)) throw new Error("copia");
-        if (!copiaTieneDatos(data)) {
-          if (nota) nota.textContent = "No hay datos guardados para copiar. No se descargó ningún archivo.";
+        var raw = null;
+        try { raw = localStorage.getItem(STORE); } catch (e) { if (!copiaEditada) throw e; }
+        if (!copiaEditada) {
+          var guardado = raw === null ? { v: 1 } : JSON.parse(raw);
+          if (!copiaValida(guardado)) throw new Error("copia");
+          if (!copiaTieneDatos(guardado)) {
+            if (nota) nota.textContent = "No hay datos guardados para copiar. No se descargó ningún archivo.";
+            return;
+          }
+        }
+        // El temporizador de guardado o una cuota llena no pueden decidir el contenido de la copia.
+        var data = capturaCopia();
+        if (!copiaValida(data) || !copiaTieneDatos(data) ||
+          Array.from(document.querySelectorAll("[data-save]")).some(function (el) { return el.validity && el.validity.badInput; })) {
+          if (nota) nota.textContent = "Hay un valor incompleto o no válido en pantalla. Revísalo antes de descargar la copia.";
           return;
         }
         var blob = new Blob([JSON.stringify(data, null, 1)], { type: "application/json" });
@@ -1115,8 +1140,10 @@
         a.download = "calculadora-granja-rentable-copia.json";
         a.click();
         setTimeout(function () { URL.revokeObjectURL(url); }, 10000);
-        if (nota) nota.textContent = "Copia descargada. Guárdala fuera de este navegador.";
-      } catch (e) { if (nota) nota.textContent = "No se pudo leer o descargar la copia guardada. No borres los datos del navegador."; }
+        if (nota) nota.textContent = raw === JSON.stringify(data)
+          ? "Copia descargada. Guárdala fuera de este navegador."
+          : "Copia de los datos en pantalla descargada. El guardado en este navegador no se ha podido confirmar todavía.";
+      } catch (e) { if (nota) nota.textContent = "No se pudo leer o descargar la copia. No borres los datos del navegador."; }
     });
     var impCalc = $("importar-calc");
     if (impCalc) impCalc.addEventListener("change", function () {
