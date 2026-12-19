@@ -14,17 +14,24 @@ RAIZ = Path(__file__).resolve().parents[1]
 DESCARGAS = RAIZ / "descargas"
 
 
+def _restaurar(a85):
+    destino = a85.with_suffix("")
+    crudo = a85.read_bytes()
+    datos = base64.a85decode(b"".join(crudo.split()), adobe=True)
+    destino.write_bytes(datos)
+    print(f"Restaurado {destino.relative_to(RAIZ)} ({len(datos)} bytes)")
+    return 1
+
+
 def main():
     restaurados = 0
     for a85 in sorted(DESCARGAS.glob("*.pdf.a85")):
-        destino = a85.with_suffix("")
-        crudo = a85.read_bytes()
-        datos = base64.a85decode(b"".join(crudo.split()), adobe=True)
-        destino.write_bytes(datos)
-        restaurados += 1
-        print(f"Restaurado {destino.relative_to(RAIZ)} ({len(datos)} bytes)")
+        restaurados += _restaurar(a85)
+    # Las fotos de las noticias viajan igual: img/blog/noticia-*.webp.a85
+    for a85 in sorted((RAIZ / "img" / "blog").glob("noticia-*.webp.a85")):
+        restaurados += _restaurar(a85)
     if not restaurados:
-        print("Sin ficheros .a85 en descargas/: nada que restaurar.")
+        print("Sin ficheros .a85: nada que restaurar.")
 
 
 if __name__ == "__main__":
