@@ -45,7 +45,7 @@ En verano, Florida resume el ciclo en **7–10 días**. Los huevos eclosionan en
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. El 15 % del ensayo de Hwangbo es larva seca dentro de un pienso experimental, no un puñado vivo sobre el comedero. No lo copies como receta. Lava el utensilio. No des larvas criadas en estiércol.
+Si compras harina de larva de mosca doméstica y la pasas a otro envase, conserva la etiqueta original. Busca la empresa responsable y el número de lote, dos datos que recoge el [artículo 15 del Reglamento (CE) 767/2009](https://www.boe.es/doue/2009/229/L00001-00028.pdf#page=11) sobre etiquetado de piensos. Si el proveedor avisa de un problema, podrás comprobar qué envase corresponde a la partida afectada. Si conservas varias partidas, termínalas por separado para no perder ese rastro. Descarta las larvas criadas en estiércol.
 
 ## Errores comunes
 

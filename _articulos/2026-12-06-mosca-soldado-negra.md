@@ -45,7 +45,7 @@ Según Eawag, la hembra pone unos **400–800** huevos y muere poco después. Lo
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Antes de servir, separa las larvas del residuo. No des a las aves el sustrato entero.
+Si te ofrecen larvas de mosca soldado negra para el gallinero, pregunta qué comieron y cómo las procesaron. ¿El proveedor solo te dice que «reciclan residuos»? Pídele que identifique esos residuos. Según la [Autoridad Europea de Seguridad Alimentaria (EFSA)](https://www.efsa.europa.eu/en/press/news/151008a), tanto el alimento de los insectos como su procesamiento influyen en los riesgos de contaminación. Si desconoces el origen de la tanda, déjala fuera del comedero. Antes de servir, separa las larvas del residuo. No des a las aves el sustrato entero.
 
 ## Errores comunes
 

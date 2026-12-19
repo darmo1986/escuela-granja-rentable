@@ -17,7 +17,7 @@ relacionados:
   - forraje-verde-hidroponico
 fuentes:
   - "[Dorothy y colaboradores, 2018, citando a Makkar y Becker, 1997, y a Egwui y colaboradores, 2013](https://www.ijcmas.com/7-7-2018/M.S.%20Dorothy,%20et%20al.pdf): 23 % y 26,4 % de proteína bruta en hoja."
-  - "[Kakengi y colaboradores, 2007, Livestock Research for Rural Development 19(8)](https://www.lrrd.org/lrrd19/8/kake19120.htm): ensayo en ponedoras con harina de hoja de moringa sustituyendo a la de girasol; hasta el 10 % de inclusión sin perjuicio, y bajada de la puesta con niveles mayores."
+  - "[Kakengi y colaboradores, 2007, Livestock Research for Rural Development 19(8)](https://www.lrrd.org/lrrd19/8/kake19120.htm): ensayo en ponedoras sobre consumo de alimento, puesta y conversión al sustituir harina de girasol por harina de hoja de moringa."
   - "[Abbas, 2013, Turkish Journal of Veterinary and Animal Sciences 37: 492-496](https://www.researchgate.net/publication/273987696_The_use_of_Moringa_oleifera_in_poultry_diets): revisión del uso de moringa en dietas avícolas y niveles de inclusión estudiados."
 ---
 
@@ -52,7 +52,7 @@ No hay un ciclo de días como en un insecto. Se cosechan hojas y brotes, y el á
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Unas hojas picadas encima del pienso, o una harina seca en cantidad pequeña, se observan. Si las aves dejan el pienso o las heces cambian, retira la moringa y vuelve a la ración de siempre. No es el calcio de la cáscara ni el iniciador de los pollitos.
+Separa las hojas de moringa de las ramitas, pica unas pocas hojas limpias y ofrécelas aparte a las ponedoras. Así podrás ver si las picotean y retirar lo que dejen sin tirar el pienso. ¿Sirven los porcentajes del ensayo para saber cuántas hojas cortar? [Kakengi y su equipo](https://www.lrrd.org/lrrd19/8/kake19120.htm) secaron las hojas, las molieron y ajustaron la cantidad de harina de girasol en cada dieta. Esos porcentajes se refieren a la harina de hoja seca en la mezcla y no se pueden trasladar a puñados de hojas frescas. Mantén la ración completa de las ponedoras y reserva para los pollitos su [pienso de inicio](pienso-iniciador-pollitos.html).
 
 ## Errores comunes
 

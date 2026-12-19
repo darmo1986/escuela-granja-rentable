@@ -46,7 +46,7 @@ Huevo, larva, pupa y adulto. La larva es lo que se ofrece. En los trabajos que r
 
 ## Cómo dárselo a las aves
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. Un ensayo no es una ración casera. Rumpold y Schlüter (2014) citan trabajos en los que la larva sustituyó parte de la soja en pienso de pollos sin que ellos fijen aquí un porcentaje para copiar. No lo conviertas en «el 15 % de la ración» si el trabajo que tienes delante no es el de tu lote.
+Si la bolsa solo dice «larvas secas», busca el nombre científico en la ficha del proveedor. El [Reglamento (UE) 2017/893](https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-81011) distingue el gusano de la harina (*Tenebrio molitor*) del escarabajo de la cama (*Alphitobius diaperinus*). Si compraste larvas del segundo, descarta los valores de proteína de esta guía y pide el análisis del producto que tienes. Comprueba también si la etiqueta expresa el contenido de proteína sobre materia seca o sobre el producto tal como se ofrece. Solo compara las cifras si corresponden a la misma especie y están expresadas sobre la misma base.
 
 ## Errores comunes
 
