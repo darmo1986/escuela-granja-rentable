@@ -683,7 +683,7 @@ class Generador(unittest.TestCase):
         self.assertIn("Guías prácticas para tu granja", portada)
         self.assertNotIn("Empieza tu granja", portada.split("<div data-promo-items>", 1)[1].split("</aside>", 1)[0])
         self.assertIn('img/logo-oscuro.svg" alt=""', portada)
-        self.assertIn("Compra ya", portada)
+        self.assertIn('<span class="banner-ebook-cta">Ver los ebooks</span>', portada)
         self.assertIn("utm_campaign=ebook-pack", portada)
         self.assertEqual(portada.count("js/registro-banners.js"), 1)
         paginas = []
