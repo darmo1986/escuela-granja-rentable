@@ -19,6 +19,7 @@ exclude:
   - apps-script/Codigo.gs
   - apps-script/*.html
   - _archivo-tienda
+  - "**/*.a85"
 
   - tienda
 
