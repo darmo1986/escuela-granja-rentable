@@ -2733,6 +2733,15 @@ def main(argv):
         return 1
     incluir = "--incluir-borradores" in argv
     raiz = Path(__file__).resolve().parents[1]
+    # Los PDF de descargas/ viajan como texto ASCII85 (el binario se corrompe
+    # al subirlo con herramientas de texto): se restaura el binario exacto
+    # antes de generar, para que la publicación sirva la versión buena.
+    try:
+        import decodificar_pdf
+
+        decodificar_pdf.main()
+    except Exception as exc:  # un fallo aquí no debe tumbar la publicación
+        print(f"Aviso: no se restauraron los PDF ({exc}).", file=sys.stderr)
     errores = generar(raiz, incluir_borradores=incluir)
     if errores:
         for error in errores:
