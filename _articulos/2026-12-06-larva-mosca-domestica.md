@@ -1,9 +1,10 @@
 ---
-titulo: "Larva de mosca doméstica: guía y riesgos"
-titulo_seo: "Larva de mosca doméstica: guía y riesgos"
-descripcion: "Musca domestica está en la lista UE, pero es un vector. En verano el ciclo dura 7–10 días."
+titulo: "Larvas de mosca doméstica en el gallinero: qué hacer"
+titulo_seo: "Larvas de mosca doméstica en el gallinero: qué hacer"
+descripcion: "Qué hacer al encontrar larvas cerca del pienso y qué estudió en realidad el ensayo sobre Musca domestica en pollos de engorde."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-17
 borrador: false
 guia: empezar
 imagen: "img/blog/larva-mosca-domestica.webp"
@@ -15,63 +16,56 @@ relacionados:
   - mosca-soldado-negra
   - gusano-de-la-harina
 fuentes:
-  - "[Universidad de Florida, Featured Creatures, Musca domestica](https://entnemdept.ufl.edu/projex/gallery/dl/Beneficial_Arthropods_Parasitoids/TEXT/DIP_House_fly_Musca_domestica.html): en verano el ciclo dura 7–10 días."
-  - "[Rumpold y Schlüter, 2014](https://doi.org/10.3362/2046-1887.2014.013): resumen de Hwangbo y colaboradores, 2009, con hasta 15 % de larva seca en pollos de engorde."
-  - "[Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893): especie listada, sin estiércol ni residuos de cocina."
+  - "Universidad de California, manejo de la mosca doméstica. OMSA, Código Terrestre, capítulo 6.5."
+  - "Hwangbo y colaboradores, Journal of Environmental Biology, 2009. Normativa europea y referencias de inocuidad enlazadas en el texto."
 ---
 
+**Si encuentras larvas en el alimento de tus aves, aparta el producto afectado y evita que lo consuman.** Conserva la etiqueta del saco y el número de lote para consultar al proveedor. No mezcles el contenido con alimento nuevo ni lo uses para criar insectos.
 
-## Qué es y por qué interesa
+## Qué revisar según dónde encontraste las larvas
 
-La larva de la mosca doméstica (*Musca domestica*) es uno de los insectos de la lista europea y, a la vez, un mal vecino del gallinero: el adulto transporta microbios de la basura al comedero. Criarla al lado de las aves pide más higiene que un grillo, no menos. El índice está en [proteína y forraje](proteina.html).
+Una larva junto al depósito y otra dentro de un saco recién abierto plantean preguntas diferentes. Anota dónde estaba cada una antes de atribuir el problema al fabricante o al manejo del gallinero.
 
-No doy un intervalo de proteína. Las tablas de la FAO (2013) que usé no aíslan esta larva con un rango propio, y no voy a copiar un promedio de «todas las moscas». Rumpold y Schlüter (2014) resumen un trabajo de Hwangbo y colaboradores (2009) que usó **hasta un 15 %** de larva seca en la dieta de pollos de engorde. Eso es el tope de aquel ensayo, no la ración de tu patio.
+| Lugar del hallazgo | Qué revisar primero |
+| --- | --- |
+| Dentro del saco al abrirlo. | Lote, fecha de entrega y estado del empaque. |
+| En el fondo del depósito. | Cuándo se vació por completo y si se mezclaron partidas. |
+| En el piso bajo un comedero. | Alimento derramado, humedad y posibles fugas de agua. |
+| En el área de residuos. | Cierres de los recipientes y retiro de desechos. |
 
-## Instalación mínima y materiales
+Supongamos que en el fondo del depósito quedan restos de un saco anterior y que ayer agregaste uno nuevo. Hoy encuentras larvas. Si comunicas solo el número de la última bolsa, el proveedor revisará una parte de la historia. Identifica los dos lotes cuando sea posible y anota qué aves tuvieron acceso al contenido. Si no guardaste una etiqueta, deja constancia de ese dato pendiente.
 
-Si aun así pruebas, hazlo lejos de la cocina y de los comederos: una caja cerrada con malla fina, sustrato húmedo que no sea estiércol y una trampa para los adultos que nazcan. Sin malla, estás criando la mosca de la casa. No es un proyecto para el alféizar.
+El proveedor y el responsable veterinario pueden evaluar el producto y la posible exposición del lote. Si las aves ya comieron de ese depósito, comunícalo en la consulta. No intentes recuperar el alimento retirando a mano las larvas visibles.
 
-## Temperatura y humedad
+## Cómo reducir el problema en el gallinero
 
-La Universidad de Florida describe el ciclo de los meses cálidos, no un termostato de granja. No copio unos grados de laboratorio que esa ficha no fija. El calor del verano acorta el ciclo; el frío lo alarga. Si no puedes medir y cerrar la caja, no empieces.
+La [Universidad de California explica cómo la mosca doméstica adulta puede transportar bacterias y virus](https://ipm.ucanr.edu/home-and-landscape/flies/). En su guía de control recomienda retirar los residuos orgánicos, mantener bien cerrados los recipientes de basura y cerrar el paso a las moscas mediante mallas.
 
-## Alimentación del cultivo
+En el área de alimento revisa los cierres de los depósitos y recoge cuanto antes los derrames. La [Organización Mundial de Sanidad Animal, en su capítulo de bioseguridad avícola](https://www.woah.org/fileadmin/Home/esp/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf#page=4), incluye el control de plagas y la protección del alimento almacenado. Si el problema se repite, lleva el registro de lugares y fechas a un profesional de control de plagas.
 
-La ficha de Florida dice que la hembra pone en un sustrato rico, y pone el estiércol como ejemplo biológico. Ese ejemplo choca con la norma si la larva va a pienso: en la UE no alimentes el insecto con estiércol ni con restos de cocina, incluidos los domésticos. Un sustrato vegetal húmedo y limpio es el único encaje prudente, y aun así el adulto sigue siendo un vector si se escapa.
+## De dónde salió la idea de sustituir el pienso
 
-## Ciclo y cosecha
+En un [ensayo de Hwangbo y colaboradores con pollos de engorde](https://jeb.co.in/journal_issues/200907_jul09/paper_24.pdf#page=1) se comparó una dieta de referencia con dietas experimentales que incluían larvas secas de *Musca domestica*. Los autores evaluaron, entre otros resultados, el aumento de peso y la calidad de la carne.
 
-En verano, Florida resume el ciclo en **7–10 días**. Los huevos eclosionan en **8–20 horas**. La larva pasa tres estadios y pupa a los **4–7 días**. El adulto sale **2–3 días** después. La hembra pone tandas de **75–150** huevos. Cosecha larvas antes de que pupen, con tamiz, y no dejes pupas donde nacerán moscas sueltas.
+El ensayo incluyó una dieta con una proporción de larvas mayor que la de las dietas que los autores destacaron por la ganancia de peso. **Confundir un resultado favorable con un límite de seguridad puede llevar a cambiar el alimento sin fundamento.** El experimento no determina qué parte de un alimento completo puedes quitar en casa. Tampoco se evaluó la seguridad de recoger larvas de un depósito infestado para dárselas a ponedoras.
 
-## Cómo dárselo a las aves
+La [evaluación de riesgos de la EFSA](https://www.efsa.europa.eu/en/press/news/151008a) explica por qué importa conocer la especie, el material del que se alimentó el insecto y el proceso aplicado. Una foto del hallazgo deja esas preguntas abiertas.
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. El 15 % del ensayo de Hwangbo es larva seca dentro de un pienso experimental, no un puñado vivo sobre el comedero. No lo copies como receta. Lava el utensilio. No des larvas criadas en estiércol.
+## Nota legal sobre la mosca doméstica en alimentación animal
 
-## Errores comunes
+El [Reglamento europeo 2017/893](https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-81011) incluyó *Musca domestica* entre las especies para obtener proteína animal transformada. Su considerando 6 recoge la prohibición de alimentar a los insectos destinados a esa producción con estiércol o residuos de cocina. El [Reglamento 2021/1372, sección F](https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-81163) fija condiciones específicas para la producción y el uso de esa proteína en aves de corral.
 
-Criar en la gallinaza porque «es lo natural». Dejar la caja abierta. Pensar que estar en la lista europea borra el riesgo de moscas en la comida. Usar el 15 % como dosis casera.
-
-## Olores, plagas y fugas
-
-Huele si el sustrato es basura. La fuga es una plaga de moscas en la vivienda y en el gallinero. Malla, tapa y una sola caja. Si se te va de las manos, cierra el cultivo: no lo «sueltes para que las gallinas las cacen».
-
-## Seguridad e higiene
-
-Esta especie se asocia a residuos y a patógenos. Lávate. No seques larvas de un sustrato podrido. No pongas la caja en la cocina. Si alguien de la casa tiene una herida o prepara comida, la colonia no va en esa habitación.
-
-## Nota legal
-
-Esta especie está entre las siete de 2017/893. El [Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893) listó siete especies para proteína animal transformada de insecto, entonces hacia la acuicultura: mosca soldado negra, mosca doméstica, gusano de la harina, gusano menor de la harina, grillo doméstico, grillo de bandas y grillo de campo. El considerando 6 prohíbe alimentar esos insectos con proteínas de rumiante, residuos de cocina, harinas de carne y hueso o estiércol. El [Reglamento (UE) 2021/1372](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1372) modificó la prohibición de proteína derivada de animales para animales de granja no rumiantes. Esa modificación trata la proteína animal transformada, no un veto a los insectos vivos. El [Comité PAFF de nutrición animal, el 15 y 16 de febrero de 2024](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf), aclaró que los insectos vivos pueden usarse como pienso en la UE, salvo en rumiantes. Los restos de cocina, incluidos los domésticos, no valen como sustrato. Tampoco el estiércol. El anexo III del [Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767) prohíbe las heces como alimento animal. La lista puede cambiar: mira el anexo vigente del Reglamento (UE) 142/2011 y la norma de tu país. Estar en la lista no autoriza el estiércol ni una mosca suelta en el comedor. Esta página no es un permiso de venta ni un dictamen veterinario.
+Si te ofrecen un ingrediente comercial, confirma su procedencia y el uso permitido ante la autoridad de alimentación animal de tu país. Antes de cambiar la fórmula, pide una revisión de inocuidad y composición con el veterinario y el profesional en nutrición avícola.
 
 ## Preguntas frecuentes
 
-### ¿El ciclo siempre dura una semana?
+### ¿Ver una mosca significa que todo el alimento está afectado?
 
-En el verano que describe la Universidad de Florida, 7–10 días. Con frío, más. No es un reloj.
+La presencia de un adulto cerca de la puerta no identifica el origen del problema. Revisa por separado el depósito, los sacos, los comederos y los residuos. Documenta cualquier hallazgo dentro del alimento.
 
-### ¿Puedo cambiar el 15 % del pienso por larvas?
+### ¿Puedo aplicar lo que leí sobre la mosca soldado negra?
 
-No con esta página. Ese 15 % es el máximo de un ensayo con larva seca en pollos de engorde, resumido por Rumpold y Schlüter. Tu lote sigue con el pienso completo.
+Son especies distintas. En la [guía de mosca soldado negra](mosca-soldado-negra.html) se examinan harinas de *Hermetia illucens*. Sus análisis no describen a *Musca domestica* ni al material que encuentres en el gallinero.
 
 ## Si quieres ordenar la ración completa
 

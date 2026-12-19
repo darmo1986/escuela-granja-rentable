@@ -1,9 +1,10 @@
 ---
-titulo: "Langosta migratoria: criar sin liberarla"
-titulo_seo: "Langosta migratoria: criar sin liberarla"
-descripcion: "Locusta migratoria no está en la lista de pienso de 2017. En fresco, el grupo de langostas adultas tiene 13–28 g/100 g."
+titulo: "Langosta migratoria y gallinas: especie y riesgos"
+titulo_seo: "Langosta migratoria y gallinas: especie y riesgos"
+descripcion: "Qué hacer si aparecen langostas en el campo y por qué las etiquetas para personas no acreditan el uso de Locusta migratoria en piensos."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-17
 borrador: false
 guia: empezar
 imagen: "img/blog/langosta-migratoria.webp"
@@ -15,67 +16,57 @@ relacionados:
   - grillo-domestico-acheta
   - cucaracha-dubia
 fuentes:
-  - "[FAO, Edible insects, 2013, tabla 6.3](https://www.fao.org/4/i3253e/i3253e.pdf): adultos de langostas y saltamontes del grupo, 13–28 g/100 g en fresco; larvas, 14–18."
-  - "[Reglamento (UE) 2021/1975](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1975): proteína bruta del producto para personas, 11–21 % en congelado, 43–53 % en seco y 50–60 % en polvo."
-  - "[Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893): la langosta migratoria no está en la lista de pienso."
+  - "FAO y SENASA de Argentina, especies y vigilancia fitosanitaria. Feedipedia, residuos de plaguicidas."
+  - "Reglamentos europeos de alimentación humana y animal, Ministerio de Agricultura de España y Comité PAFF."
 ---
 
+**Si aparecen langostas en tu parcela, no las recojas para las gallinas.** Una foto de un paquete de langostas comestibles tampoco te ayuda a decidir qué hacer con las que llegaron al cultivo. Empieza por averiguar de qué especie se trata y si hay avisos de sanidad vegetal en la zona.
 
-## Qué es y por qué interesa
+## Qué hacer si aparecen en el campo
 
-La langosta migratoria (*Locusta migratoria*) es un saltamontes de gran tamaño y una plaga agrícola cuando forma banda. No está en la lista europea de especies para harina de insecto: puedes darla viva a tus propias aves y no puedes vender su harina como pienso en la UE. Según el país, criar langostas puede exigir un permiso de sanidad vegetal: pregúntalo antes de montar la jaula. No la sueltes. El índice está en [proteína y forraje](proteina.html).
+Anota el lugar, la fecha y si viste unos pocos insectos aislados o una concentración que se mueve por el terreno. Si puedes hacerlo sin acercarte a una zona tratada, toma una foto general y otra donde se vea bien el insecto. Consulta al servicio de sanidad vegetal de tu localidad antes de mover ejemplares. No los lleves al corral ni los sueltes en otra parcela.
 
-La FAO (2013, tabla 6.3) agrupa langostas y saltamontes, entre ellos *Locusta migratoria*, en **14–18 g/100 g** en fresco para la larva y **13–28 g/100 g** para el adulto. Es un grupo de especies, en crudo, no la harina de tu jaula. Para personas, el Reglamento (UE) 2021/1975 fija especificaciones de un producto comercial: proteína bruta **11–21 %** en congelado, **43–53 %** en seco y **50–60 %** en polvo. Eso es alimento humano autorizado, no un permiso para criar plaga ni un pienso de aves. El factor 6,25 vuelve a contar nitrógeno de la quitina.
+Hay una buena razón para ser prudente incluso cuando tú no has fumigado. El [apartado de Feedipedia sobre plaguicidas en langostas y saltamontes](https://www.feedipedia.org/node/198) recoge el riesgo de residuos en insectos silvestres expuestos a campañas de control. Saber lo que aplicaste en tu terreno deja abierta la pregunta de dónde estuvieron antes.
 
-## Instalación mínima y materiales
+Si las aves ya tuvieron acceso a una zona tratada, aparta al lote de esa zona y consulta al veterinario y al servicio agrícola local. Si conoces el producto utilizado, conserva la etiqueta y anota la fecha de aplicación. Pide indicaciones sobre el destino de los huevos o la carne antes de consumirlos o venderlos.
 
-Una jaula alta, con malla que no deje pasar ninfas, ramas para la muda y un suelo que puedas limpiar. Hace falta espacio vertical. No es un bote. Si no puedes cerrarla de verdad, no empieces: una langosta en la huerta no es un experimento.
+## Cuando la palabra «migratoria» confunde
 
-## Temperatura y humedad
+La [FAO distingue varias especies de langosta](https://www.fao.org/locusts/es/). Entre ellas aparecen formas de *Locusta migratoria* y la langosta del desierto, *Schistocerca gregaria*.
 
-No copio un termostato. Las fuentes de esta página fijan composición y norma, no un intervalo de cría doméstica que yo haya podido contrastar. Las langostas son de clima cálido y se aletargan con el frío de la mañana: la FAO lo dice de la recolección silvestre, no como receta de jaula. Mide la tuya y no inventes los grados.
+En Argentina, el [plan del SENASA para la langosta sudamericana](https://www.argentina.gob.ar/noticias/actualizacion-del-programa-nacional-de-langostas-y-tucuras-para-manejo-de-las-plagas) se refiere a *Schistocerca cancellata*. También puede desplazarse entre regiones. El organismo destaca la importancia de avisar a tiempo si se detectan agrupamientos.
 
-## Alimentación del cultivo
+Imagina que en un grupo de vecinos alguien escribe «llegó la langosta migratoria» y otra persona responde con la etiqueta de un alimento europeo. La primera puede estar describiendo un desplazamiento que acaba de ver. La segunda está hablando de una especie determinada y de un producto procesado. Con esos mensajes no puedes identificar los insectos de la parcela.
 
-Hierba o cereal fresco comprado o cortado para la jaula, y un seco limpio si no hay pasto. Cambia el verde antes de que fermente. No uses plantas tratadas con insecticida: la FAO recuerda residuos en langostas recogidas tras campañas de control. No les des estiércol ni restos de cocina, incluidos los domésticos.
+## Qué dice en realidad la etiqueta para personas
 
-## Ciclo y cosecha
+El [Reglamento europeo 2021/1975, anexo, cuadro de especificaciones](https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-81529) describe al adulto de *Locusta migratoria* para alimentación humana en presentaciones congelada, desecada y en polvo. La definición identifica hasta qué partes del insecto corresponden a cada presentación.
 
-No doy un número de días de huevo a adulto. No está en las tablas que cité y no lo relleno. Si cosechas, hazlo dentro de la jaula. Quita patas espinosas si vas a secar para personas: la FAO recoge obstrucciones intestinales en gente y en monos por las espinas de la tibia. No traslades ese aviso a las gallinas como si fuera un estudio en aves: aquí no lo es. Para las aves, mejor pocas piezas y controladas que un saco de patas.
+Por eso, antes de usar una tabla de composición, revisa qué se pesó.
 
-## Cómo dárselo a las aves
+| Si la tabla dice… | Qué falta para compararla |
+| --- | --- |
+| Langostas y saltamontes. | La especie y la etapa de los ejemplares. |
+| Adultos en fresco. | Cuánta agua contiene la muestra. |
+| Polvo para consumo humano. | Qué partes incluye y a qué producto corresponde. |
 
-Ofrece una porción pequeña, viva o bien seca, aparte del pienso completo de gallinas, codornices o pollos de engorde. No hay una dosis en gramos que sirva para todos los lotes, y esta guía no inventa una. Empieza con lo que las aves terminen en pocos minutos y anota si dejan el pienso. No se lo des a los pollitos en lugar del iniciador: esa etapa está en [pienso de inicio](pienso-iniciador-pollitos.html). Retira el sobrante el mismo día. El seco solo vale si se secó limpio, sin moho, y se guarda seco. El vivo va en un recipiente liso para que no se meta en la cama. No las sueltes en el corral «para que las cacen». Eso es una suelta.
+Para comparar dos análisis con distinta humedad hay que expresarlos sobre una [misma base de materia seca](https://animalrange.montana.edu/documents/Asfeddm.pdf#page=1). Incluso con esa corrección, una mezcla de especies sigue siendo una mezcla. No uses el dato del polvo para personas para formular la ración de tus aves.
 
-## Errores comunes
+## Nota legal para una compra de langostas
 
-Creer que la autorización como alimento humano (2021/1975) permite venderlas como pienso. Confundir 13–28 g en fresco con 43–53 % del producto seco. Abrir la jaula en el huerto.
+Si te ofrecen harina, pregunta en qué categoría se vende y para qué animales. La lista europea de especies para proteína animal transformada del [Reglamento 2017/893](https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-81011) no incluía *Locusta migratoria*. Tampoco figura en la [relación del Ministerio de Agricultura de España, apartado 2.3](https://www.mapa.gob.es/es/ganaderia/temas/alimentacion-animal/doccncaa4_2020preguntasyrespuestasusodeinsectosenalimentacionanimal-aprobado20-05-2025_tcm30-559201.pdf#page=8).
 
-## Olores, plagas y fugas
-
-La jaula huele a verde podrido si no retiras el pasto. La fuga es el problema: es una especie de plaga. Revisa cremalleras y mallas. Si se escapa una, no la eches al campo.
-
-## Seguridad e higiene
-
-La FAO cita langostas tratadas con insecticidas en el campo: no recolectes de una zona fumigada para dar de comer. Lávate. El polvo de muchas mudas irrita a quien ya es alérgico a insectos. No es un juguete para niños pequeños.
-
-## Nota legal
-
-Esta especie no está entre las siete de 2017/893, así que su harina no se vende como pienso en la UE. Puedes criarla para darla viva a tus propias aves. El [Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893) listó siete especies para proteína animal transformada de insecto, entonces hacia la acuicultura: mosca soldado negra, mosca doméstica, gusano de la harina, gusano menor de la harina, grillo doméstico, grillo de bandas y grillo de campo. El considerando 6 prohíbe alimentar esos insectos con proteínas de rumiante, residuos de cocina, harinas de carne y hueso o estiércol. El [Reglamento (UE) 2021/1372](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1372) modificó la prohibición de proteína derivada de animales para animales de granja no rumiantes. Esa modificación trata la proteína animal transformada, no un veto a los insectos vivos. El [Comité PAFF de nutrición animal, el 15 y 16 de febrero de 2024](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf), aclaró que los insectos vivos pueden usarse como pienso en la UE, salvo en rumiantes. Los restos de cocina, incluidos los domésticos, no valen como sustrato. Tampoco el estiércol. El anexo III del [Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767) prohíbe las heces como alimento animal. La lista puede cambiar: mira el anexo vigente del Reglamento (UE) 142/2011 y la norma de tu país. No la liberes. Es una plaga de cultivos. Puede hacer falta un permiso de sanidad vegetal, según el país: no lo des por concedido. La norma de alimento humano no es una licencia de suelta ni de harina para pienso. Esta página no es un permiso de venta ni un dictamen veterinario.
+Para la langosta viva, el [punto M.05 del acta del Comité PAFF](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf&prefLang=da#page=16) recoge una evaluación caso por caso por las autoridades de control. No concede una autorización específica para esa especie. Consulta por separado a la autoridad de alimentación animal y a la de sanidad vegetal de tu país antes de comprar, trasladar o criar ejemplares.
 
 ## Preguntas frecuentes
 
-### ¿Está autorizada como el grillo para pienso de granja?
+### ¿Y si el proveedor dice que son de criadero?
 
-No para vender harina: no está en la lista de 2017/893. Darla viva a tus propias aves encaja con lo que aclaró el Comité PAFF en febrero de 2024. El Reglamento (UE) 2021/1975 autoriza formulaciones para personas, que es otra norma. Y el permiso de sanidad vegetal, si tu país lo pide, va aparte.
+Pídele la identificación de la especie, la procedencia del lote y el documento que respalda su destino para aves. La palabra «criadero» por sí sola deja esas preguntas sin resolver.
 
-### ¿Qué cifra de proteína uso?
+### ¿Puedo usar los insectos de mi terreno si no veo señales de fumigación?
 
-Depende de la base. En fresco, el grupo de la tabla FAO va de 13 a 28 g/100 g en adultos. En el producto seco para personas, la especificación es 43–53 %. No son el mismo alimento.
-
-### ¿Puedo cazarlas del cultivo y dárselas a las gallinas?
-
-No si hubo insecticida. La FAO documenta residuos en langostas recogidas tras controles. Y no completes la ración con ellas.
+No los incorpores al alimento. A simple vista no puedes descartar la exposición a [plaguicidas usados en campañas de control](https://www.feedipedia.org/node/198). Si buscas opciones para tus aves, revisa las diferencias entre ingredientes en [proteína y forraje](proteina.html).
 
 ## Si quieres ordenar la ración completa
 
