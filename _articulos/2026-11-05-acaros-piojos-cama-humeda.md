@@ -39,11 +39,7 @@ Si viste algo entre las plumas, anota el aspecto y la zona del cuerpo. Los [pioj
 
 El goteo ayuda a localizar una posible pérdida de agua. La fotografía y la hora ayudan al veterinario a valorar el segundo hallazgo, incluso si la cama vuelve a secarse. Para la consulta, agrega la fecha, el lote y cuántas aves presentan cambios. Si hay aves enfermas, contacta con el veterinario sin esperar a completar el registro.
 
-## Material que te hace falta para la higiene y el manejo de la cama
-
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
 
-- [Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³)](../tienda/p/viruta-de-pino-manna-pro-fresh-flakes-para-cama-de-gallinero-4-pies/) — material para renovar la cama húmeda.
-- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de higiene, cambiándolos entre zonas.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³) — material para renovar la cama húmeda.
+- Guantes de nitrilo desechables 6 mil, negros, sin látex — para las tareas de higiene, cambiándolos entre zonas.

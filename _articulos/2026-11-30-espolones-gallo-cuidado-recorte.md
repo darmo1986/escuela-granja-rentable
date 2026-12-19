@@ -34,11 +34,7 @@ No arranques el espolón retorciéndolo ni lo cortes al ras de la pata: además 
 
 Con una revisión cada pocos meses y un recorte ligero cuando haga falta, los espolones dejan de ser un peligro y el gallo sigue cumpliendo su papel en el gallinero sin hacer daño.
 
-## Material que te hace falta para preparar el manejo seguro del gallo
-
 El material no sustituye la valoración veterinaria ni permite cortar un espolón sin formación.
 
-- [Guantes de serraje Wells Lamont HydraHyde 1019XL](../tienda/p/guantes-de-piel-wells-lamont-2-pares/) — para proteger las manos durante tareas de manejo sin confiar en ellos como protección total.
-- [Caja de transporte para aves Premier 1](../tienda/p/caja-de-transporte-para-aves-premier-1/) — para organizar un traslado seguro si hace falta una revisión profesional.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Guantes de serraje Wells Lamont HydraHyde 1019XL — para proteger las manos durante tareas de manejo sin confiar en ellos como protección total.
+- Caja de transporte para aves Premier 1 — para organizar un traslado seguro si hace falta una revisión profesional.

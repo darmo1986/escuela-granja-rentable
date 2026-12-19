@@ -30,7 +30,7 @@ llegar a las **18 semanas con el peso correcto, el lote uniforme y
 las pollitas sanas**. Si lo consigues, la puesta arranca fuerte y
 se mantiene. Si no, arrastras el problema todo el año.
 
-La lección en vídeo L05A sigue en preparación. Esta guía no la ofrece como clase terminada. El curso que ya se puede ver empieza en la [lección L01](../lecciones/l01.html).
+La lección en vídeo L05A ya está publicada. Puedes verla en la [lección L05A](../lecciones/l05a.html).
 
 Los primeros 30 días están explicados a fondo en
 [cómo criar pollitos: guía de los primeros 30 días](criar-pollitos-30-dias.html).

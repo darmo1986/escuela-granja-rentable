@@ -59,12 +59,8 @@ Después de confirmar los pedidos, usa la [hoja de pedidos y cobros de huevos (E
 
 Para unir la lista de clientes a los datos del gallinero, usa la guía de [registros de una granja avícola](registros-granja-avicola.html). Si todavía estás eligiendo cómo entregar, revisa [venta de huevos de consumo](negocio-venta-huevos-consumo.html).
 
-## Material que te hace falta para organizar los pedidos semanales
-
 Estos materiales facilitan el registro y la preparación de las cantidades confirmadas.
 
-- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — cuaderno para llevar el registro de producción y pedidos.
-- [Hueveras de cartón Pecking Order para docena (50 uds.)](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — envases para preparar las docenas confirmadas.
-- [Organizador de refrigerador con cajones para 40 huevos](../tienda/p/organizador-de-refrigerador-con-cajones-para-40-huevos/) — organizador para separar existencias si corresponde conservarlas refrigeradas.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Diario Essential Chicken Keeper Journal, 3 años, 8x10" — cuaderno para llevar el registro de producción y pedidos.
+- Hueveras de cartón Pecking Order para docena (50 uds.) — envases para preparar las docenas confirmadas.
+- Organizador de refrigerador con cajones para 40 huevos — organizador para separar existencias si corresponde conservarlas refrigeradas.

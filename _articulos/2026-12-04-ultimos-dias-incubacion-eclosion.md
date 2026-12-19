@@ -40,12 +40,8 @@ Deja a los recién nacidos dentro de la incubadora hasta que estén secos y espo
 
 Preparar la eclosión es, en el fondo, preparar tu paciencia: volteo detenido a tiempo, humedad alta y estable, y manos quietas. Con eso, la mayoría de los huevos viables hacen solos el resto del trabajo.
 
-## Material que te hace falta para preparar los últimos días de incubación
-
 Comprueba el manual y evita manipular huevos o abrir la incubadora sin necesidad durante la eclosión.
 
-- [Incubadora Nurture Right 360 de Harris Farms (22 huevos)](../tienda/p/incubadora-nurture-right-360-de-harris-farms-22-huevos/) — para comparar el equipo y el procedimiento de parada del volteo.
-- [IncuTherm Plus: termohigrómetro digital con sonda para incubadora](../tienda/p/incutherm-plus-termohigrometro-digital-con-sonda-para-incubadora/) — para contrastar las lecturas sin perturbar la tanda.
-- [Placa de calor Brinsea EcoGlow 600 para hasta 20 pollitos](../tienda/p/placa-de-calor-brinsea-ecoglow-600-para-hasta-20-pollitos/) — para preparar la criadora antes del nacimiento, según su capacidad.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Incubadora Nurture Right 360 de Harris Farms (22 huevos) — para comparar el equipo y el procedimiento de parada del volteo.
+- IncuTherm Plus: termohigrómetro digital con sonda para incubadora — para contrastar las lecturas sin perturbar la tanda.
+- Placa de calor Brinsea EcoGlow 600 para hasta 20 pollitos — para preparar la criadora antes del nacimiento, según su capacidad.

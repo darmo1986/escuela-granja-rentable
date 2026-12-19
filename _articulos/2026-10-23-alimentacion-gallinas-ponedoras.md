@@ -81,11 +81,7 @@ Revisa el calcio que ya aporta el alimento completo. Antes de añadir otra fuent
 
 Multiplica los kilos utilizados, incluidas las pérdidas, por el precio por kilo. Divide el resultado entre las docenas aprovechables del mismo periodo. Si no hubo huevos aprovechables, registra el gasto sin calcular un costo por docena.
 
-## Material que te hace falta para organizar la alimentación y el agua de las ponedoras
-
 El equipo ayuda a reducir pérdidas y facilitar el acceso, pero no sustituye revisar la ración y la salud del lote.
 
-- [Comedero de pedal Grandpa's Feeders 20 lb antirratas](../tienda/p/comedero-de-pedal-grandpa-s-feeders-20-lb-antirratas/) — para valorar un comedero cerrado y controlar el desperdicio de pienso.
-- [Copas bebedero automáticas Lil'Clucker para gallinas (5 uds.)](../tienda/p/copas-bebedero-automaticas-lil-clucker-para-gallinas-5-uds/) — para organizar puntos de agua con presión y acceso adecuados.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Comedero de pedal Grandpa's Feeders 20 lb antirratas — para valorar un comedero cerrado y controlar el desperdicio de pienso.
+- Copas bebedero automáticas Lil'Clucker para gallinas (5 uds.) — para organizar puntos de agua con presión y acceso adecuados.

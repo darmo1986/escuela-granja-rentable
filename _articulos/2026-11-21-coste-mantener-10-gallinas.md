@@ -49,13 +49,9 @@ Supón que recogiste 240 huevos y apartaste 12 rotos. Quedan 228 útiles, equiva
 
 La [FAO, capítulo 1 y cuadro de costos](https://www.fao.org/4/y4628e/y4628e03.htm) calcula el alimento multiplicando kilos por costo por kilo. La [Extensión de la Universidad de Maryland](https://extension.umd.edu/resource/backyard-layer-flock-economics-how-much-does-it-cost-you-produce-dozen-eggs-fs-2025-0783) explica cómo repartir los costos del lote y calcular el costo por docena. Aquí se usan las docenas útiles para distinguirlas de las recogidas.
 
-## Material que te hace falta para equipar y presupuestar el gallinero
-
 Compara estos gastos de equipo y consumibles con el presupuesto real de tus diez ponedoras.
 
-- [Comedero de pedal Grandpa's Feeders 20 lb antirratas](../tienda/p/comedero-de-pedal-grandpa-s-feeders-20-lb-antirratas/) — comedero de pedal para limitar el acceso de roedores al alimento.
-- [Pienso Purina Layena en pellets para ponedoras (25 lb)](../tienda/p/pienso-purina-layena-en-pellets-para-ponedoras-25-lb/) — pienso de puesta en pellets para ponedoras, según su etapa y etiqueta.
-- [Hueveras de cartón Pecking Order para docena (50 uds.)](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — envases para organizar las docenas recogidas.
-- [Contenedor hermético Vittles Vault para 40 lb de pienso](../tienda/p/contenedor-hermetico-vittles-vault-para-40-lb-de-pienso/) — recipiente hermético para guardar el pienso protegido de la humedad.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Comedero de pedal Grandpa's Feeders 20 lb antirratas — comedero de pedal para limitar el acceso de roedores al alimento.
+- Pienso Purina Layena en pellets para ponedoras (25 lb) — pienso de puesta en pellets para ponedoras, según su etapa y etiqueta.
+- Hueveras de cartón Pecking Order para docena (50 uds.) — envases para organizar las docenas recogidas.
+- Contenedor hermético Vittles Vault para 40 lb de pienso — recipiente hermético para guardar el pienso protegido de la humedad.
