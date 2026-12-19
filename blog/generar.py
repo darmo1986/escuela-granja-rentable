@@ -1878,9 +1878,9 @@ CIERRES_TEMA = {
     ),
     "como-elegir-incubadora": (
         "La incubadora de la lección",
-        "Para ver capacidad, precio y envío, la ficha está en Amazon.com (Estados Unidos). El cargo lo confirma Amazon, no esta página.",
-        "https://www.amazon.com/dp/B0793HHZ1L?tag=granjarentabl-20",
-        "Ver la incubadora en Amazon.com",
+        "Capacidad, volteo y control de temperatura y humedad se repasan en la lección L03, con el tipo de máquina que encaja según la tanda y el presupuesto.",
+        "lecciones/l03.html",
+        "Ir a la lección de la incubadora",
     ),
     "temperatura-humedad-incubar": (
         "Repasa la lección de la incubadora",

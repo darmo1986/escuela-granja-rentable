@@ -4,6 +4,7 @@ titulo_seo: "Grandpa's Feeders: guía del comedero de pedal"
 descripcion: "Compara los tamaños Standard y Large, el entrenamiento y los límites del comedero Grandpa's Feeders antes de elegir."
 categoria: alimentacion
 fecha: 2026-11-05
+actualizado: 2026-12-19
 borrador: false
 noindex: true
 imagen: "img/blog/grandpas-feeders-standard-comedero-automatico.webp"
@@ -17,9 +18,9 @@ relacionados:
 
 ## Grandpa's Feeders: guía del comedero de pedal
 
-*Autora: Equipo editorial de Granja Rentable. Revisor técnico: Juan Pablo González García, avicultor y creador de Granja Rentable. Revisión documental: 5 de noviembre de 2026. Método: análisis de documentación del fabricante; no se han probado el comedero ni su eficacia frente a plagas.*
+*Equipo editorial de Granja Rentable. Juan Pablo González García es creador de contenido educativo de avicultura. Revisión documental: 5 de noviembre de 2026. Método: análisis de documentación del fabricante; no se han probado el comedero ni su eficacia frente a plagas.*
 
-Un comedero de pedal abre el acceso al pienso cuando el ave pisa una plataforma. Ese mecanismo puede ayudar a controlar quién llega al alimento, pero no demuestra por sí solo que elimine roedores, aves silvestres o desperdicio. Grandpa's Feeders vende, al menos, dos tamaños. La variante enlazada en esta guía es la Standard; las especificaciones de esta tabla describen la familia de productos según el fabricante.
+Un comedero de pedal abre el acceso al pienso cuando el ave pisa una plataforma. Ese mecanismo puede ayudar a controlar quién llega al alimento, pero no demuestra por sí solo que elimine roedores, aves silvestres o desperdicio. Grandpa's Feeders vende, al menos, dos tamaños. La variante de referencia en esta guía es la Standard; las especificaciones de esta tabla describen la familia de productos según el fabricante.
 
 | Variante según Grandpa's Feeders | Capacidad declarada | Medidas aproximadas publicadas | Estimación del fabricante |
 |---|---|---|---|
@@ -36,9 +37,3 @@ No publicamos un umbral de peso para activar el mecanismo: los valores de peso d
 Criterios de compra: variante y capacidad, espacio de acceso, ajuste/activación, instrucciones de transición, tipo de alimento, mantenimiento y compatibilidad con la edad y tamaño de las aves. Guarda el pienso cerrado y recoge derrames: el pedal no sustituye esas medidas ni garantiza protección contra plagas.
 
 Conclusión documental: puede entrar en una comparación si tu objetivo es controlar el acceso al comedero y puedes dedicar tiempo al entrenamiento. No afirmamos que reduzca una cantidad concreta de pienso ni que sea eficaz contra ratas sin prueba.
-
-### Ver en Amazon
-
-[Consultar la ficha exacta en Amazon — variante Standard](https://www.amazon.com/dp/B00TXW0UQK?tag=granjarentabl-20)
-
-*Este enlace es de afiliado; Granja Rentable puede recibir una comisión si compras, sin coste adicional para ti. Precio y disponibilidad pueden cambiar. ASIN de la variante Standard verificado el 4 de noviembre de 2026; Amazon bloqueó la re-verificación el 5 de noviembre, por lo que conviene confirmar la ficha antes de comprar.*
