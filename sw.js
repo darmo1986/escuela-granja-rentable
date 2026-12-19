@@ -8,7 +8,7 @@
      Apps Script) y cualquier otro origen no se tocan.
    - No se guardan descargas (APK, PDF, XLSX) ni vídeos.
    Los datos de las apps viven en localStorage y no pasan por aquí. */
-var CACHE = "gr-pwa-v1";
+var CACHE = "gr-pwa-v2";
 
 var NUCLEO = [
   "/",
