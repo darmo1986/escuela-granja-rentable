@@ -1942,6 +1942,41 @@ def html_cierre(slug, raiz):
     )
 
 
+def html_fuentes(fuentes):
+    """Conserva las notas en prosa y separa las referencias enlazadas."""
+    if not fuentes:
+        return ""
+    nota = " ".join(fuentes)
+    if "](" not in nota:
+        # «Fuentes primarias enlazadas…» ya introduce su propia explicación.
+        prefijo = re.match(r"^Fuentes\b:?", nota, re.I)
+        if prefijo:
+            return ('<p class="fuentes"><strong>' + esc(prefijo[0]) + '</strong>'
+                    + esc(nota[prefijo.end():]) + '</p>')
+        return '<p class="fuentes"><strong>Fuentes:</strong> ' + esc(nota) + '</p>'
+
+    def referencia(texto):
+        # Solo convertir referencias HTTPS o páginas del blog. El resto sigue
+        # siendo texto escapado, incluso si contiene marcado HTML.
+        partes = []
+        pos = 0
+        for match in re.finditer(r"\[([^\[\]]+)\]\(([^()\s]+(?:\([^()\s]*\)[^()\s]*)*)\)", texto):
+            etiqueta, url = match.groups()
+            externa = url.startswith("https://") and host_de(url)
+            interna = re.fullmatch(r"[a-z0-9-]+\.html(?:#[\w-]+)?", url)
+            if not (externa or interna) or enlace_rechazado(url):
+                continue
+            partes.append(esc(texto[pos:match.start()]))
+            partes.append(enlace(etiqueta, url, "fuentes", []))
+            pos = match.end()
+        partes.append(esc(texto[pos:]))
+        return "".join(partes)
+
+    items = "".join("<li>" + referencia(f) + "</li>" for f in fuentes)
+    return ('<section class="fuentes" aria-labelledby="fuentes-articulo">'
+            '<h2 id="fuentes-articulo">Fuentes</h2><ul>' + items + '</ul></section>')
+
+
 def html_post(post, publicados, catalogo, raiz_sitio, activo):
     raiz = "../"
     migas = ('<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › '
@@ -1970,9 +2005,7 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
             f'{attrs_srcset(raiz, post)} width="1200" height="675">{credito}</figure>')
     guia_href, guia_titulo, _ = GUIAS[post["guia"]]
     guia = (f'<p>La guía fija de este tema es <a href="{raiz}{esc(guia_href)}">{esc(guia_titulo)}</a>.</p>')
-    fuentes = ""
-    if post["fuentes"]:
-        fuentes = '<p class="fuentes"><strong>Fuentes:</strong> ' + " ".join(esc(f) for f in post["fuentes"]) + "</p>"
+    fuentes = html_fuentes(post["fuentes"])
     red = ""
     if post["red"]:
         red = ('<p class="post-meta">Este texto sale de <a href="' + esc(post["red"])
