@@ -112,7 +112,7 @@ Son recipientes alargados que permiten beber a varias aves.
 
 Ningún tipo es automáticamente el mejor para todas las explotaciones. En la [comparativa en vídeo de campana, tetina y cazoleta](../comparativas/bebederos.html) puedes ver las diferencias de acceso, suciedad y limpieza.
 
-Si ya tienes claro qué sistema necesita tu gallinero, consulta la [comparativa de bebederos de tetina y colgantes](../comparativas/comparativa-bebederos-tetina-vs-colgante.html). Allí puedes contrastar formatos y capacidades del catálogo, revisar las fichas y decidir qué opción encaja con tu instalación antes de ir a Amazon.
+Si ya tienes claro qué sistema necesita tu gallinero, consulta la [comparativa de bebederos de tetina y colgantes](../comparativas/comparativa-bebederos-tetina-vs-colgante.html). Allí puedes contrastar formatos y capacidades del catálogo, revisar las fichas y decidir qué opción encaja con tu instalación antes de hacerte con ella.
 
 ## Bebederos para pollitos: qué cambia respecto a las adultas
 
