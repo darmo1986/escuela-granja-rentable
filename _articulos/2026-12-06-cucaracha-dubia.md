@@ -15,6 +15,12 @@ relacionados:
   - proteina
   - grillo-domestico-acheta
   - supergusano-zophobas
+fuentes:
+  - "Cerreta y colaboradores, Zoo Biology, PMID 34418140. El resumen especifica especie, etapas, dirección de las diferencias de proteína y grasa, y límite por tamaño de muestra — https://pubmed.ncbi.nlm.nih.gov/34418140/"
+  - "Senasa de Argentina, Alimentos para animales. Acceso a productos inscritos y datos de contacto de la coordinación de registro. No se afirma que la dubia esté inscrita — https://www.argentina.gob.ar/senasa/alimentos-para-animales"
+  - "EFSA Journal 2015, 13(10), 4257, página 1. Factores relacionados con los peligros biológicos y químicos en insectos. Copia del dictamen original en Feedipedia — https://www.feedipedia.org/sites/default/files/public/efsa_2015b.pdf#page=1"
+  - "MAPA de España, documento CNCAA 4/2020, versión 4, páginas 7 y 8, apartados 2.2 y 2.3. Diversas condiciones para insectos vivos y lista de especies para proteína animal transformada — https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/alimentacion-animal/informacion-de-interes/otros-documentos/procedimientos-y-documentos-cncaa-publicos/2020-doccncaa4_2020preguntasyrespuestasusodeinsectosenalimentacionanimal-aprobado04-06-2024.pdf#page=8"
+  - "Autoridad ambiental de Argentina, sección sobre la dispersión de especies dentro del territorio. Precaución general, sin declarar invasora a Blaptica dubia — https://www.argentina.gob.ar/ambiente/biodiversidad/exoticas-invasoras/eei"
 ---
 
 Te ofrecen una caja de cucarachas dubia para tus gallinas y te mandan una foto de la etiqueta. Dice «alimento vivo para reptiles». El vendedor añade un estudio sobre su contenido de proteína. **Antes de comprar, pide que te documenten el uso en ponedoras cuyos huevos se destinan al consumo humano.** Guarda la foto y el nombre del producto para hacer la consulta.
