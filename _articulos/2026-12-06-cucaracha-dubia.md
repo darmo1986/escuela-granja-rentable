@@ -1,9 +1,10 @@
 ---
-titulo: "Cucaracha dubia: guía de cría sin soltarla"
-titulo_seo: "Cucaracha dubia: guía de cría sin soltarla"
-descripcion: "Blaptica dubia como complemento exótico: no está en la lista europea de 2017 y no hay cifra fiable de proteína ni de grados."
+titulo: "Cucaracha dubia para gallinas: qué conviene comprobar"
+titulo_seo: "Cucaracha dubia para gallinas: qué conviene comprobar"
+descripcion: "Qué indica un análisis de Blaptica dubia, cómo revisar una oferta de insectos vivos y cuándo dejar el producto fuera del comedero."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-18
 borrador: false
 guia: empezar
 imagen: "img/blog/cucaracha-dubia.webp"
@@ -15,68 +16,58 @@ relacionados:
   - grillo-domestico-acheta
   - supergusano-zophobas
 fuentes:
-  - "[Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893): la dubia no está entre las siete especies."
-  - "[FAO, Edible insects, 2013](https://www.fao.org/4/i3253e/i3253e.pdf): no hay una fila de Blaptica dubia en las tablas 6.2 y 6.3."
+  - "Cerreta y colaboradores, Zoo Biology, PMID 34418140. El resumen especifica especie, etapas, dirección de las diferencias de proteína y grasa, y límite por tamaño de muestra — https://pubmed.ncbi.nlm.nih.gov/34418140/"
+  - "Senasa de Argentina, Alimentos para animales. Acceso a productos inscritos y datos de contacto de la coordinación de registro. No se afirma que la dubia esté inscrita — https://www.argentina.gob.ar/senasa/alimentos-para-animales"
+  - "EFSA Journal 2015, 13(10), 4257, página 1. Factores relacionados con los peligros biológicos y químicos en insectos. Copia del dictamen original en Feedipedia — https://www.feedipedia.org/sites/default/files/public/efsa_2015b.pdf#page=1"
+  - "MAPA de España, documento CNCAA 4/2020, versión 4, páginas 7 y 8, apartados 2.2 y 2.3. Diversas condiciones para insectos vivos y lista de especies para proteína animal transformada — https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/alimentacion-animal/informacion-de-interes/otros-documentos/procedimientos-y-documentos-cncaa-publicos/2020-doccncaa4_2020preguntasyrespuestasusodeinsectosenalimentacionanimal-aprobado04-06-2024.pdf#page=8"
+  - "Autoridad ambiental de Argentina, sección sobre la dispersión de especies dentro del territorio. Precaución general, sin declarar invasora a Blaptica dubia — https://www.argentina.gob.ar/ambiente/biodiversidad/exoticas-invasoras/eei"
 ---
 
+Te ofrecen una caja de cucarachas dubia para tus gallinas y te mandan una foto de la etiqueta. Dice «alimento vivo para reptiles». El vendedor añade un estudio sobre su contenido de proteína. **Antes de comprar, pide que te documenten el uso en ponedoras cuyos huevos se destinan al consumo humano.** Guarda la foto y el nombre del producto para hacer la consulta.
 
-## Qué es y por qué interesa
+## Qué dice en realidad el estudio sobre la dubia
 
-La cucaracha dubia (*Blaptica dubia*) es una especie exótica que algunos criadores usan como alimento vivo de mascotas. No es la cucaracha de la cocina. Que se críe para reptiles no acredita su uso en aves destinadas a producir alimentos. El índice está en [proteína y forraje](proteina.html).
+En una [investigación de Cerreta y colaboradores publicada en Zoo Biology](https://pubmed.ncbi.nlm.nih.gov/34418140/) se comparó la composición de varias especies de cucarachas usadas como alimento para insectívoros. Una de ellas fue *Blaptica dubia*, la especie que nos interesa aquí.
 
-No doy un porcentaje de proteína. La FAO (2013) no tiene una fila de *Blaptica dubia* en las tablas 6.2 y 6.3. Hay promedios de orden en revisiones posteriores, pero mezclan especies y no los convierto en la ficha de la dubia.
+Los autores analizaron tanto ejemplares juveniles, llamados ninfas, como adultos. En las muestras de dubia, los adultos tenían más proteína bruta y menos grasa que las ninfas. Los propios investigadores advirtieron que la muestra era demasiado pequeña para hacer un análisis estadístico. Por eso sería arriesgado atribuirle la misma composición a cualquier caja de dubias que recibas.
 
-## Instalación mínima y materiales
+Hay otra diferencia que te interesa si vendes huevos. El trabajo analizó los insectos. No midió la puesta ni el consumo de pienso de gallinas alimentadas con ellos. Si el anuncio te promete que vas a producir más huevos, pídele al vendedor que te muestre dónde se midió ese resultado en ponedoras.
 
-Una caja alta, lisa y con tapa fina que deje pasar aire y no deje pasar crías. Cartón de huevo vertical, como en la foto, les da superficie. Un bebedero que no ahogue (cristal con algodón o verdura) y un sitio seco. No hace falta un vivero. Sí hace falta que la caja no se pueda volcar ni quedar abierta junto a una ventana.
+## Cómo saber si el certificado corresponde a la caja
 
-## Temperatura y humedad
+Imagina que en la etiqueta aparece el nombre de una empresa y en el informe de laboratorio figura otra. Puede que una produzca los insectos y la otra los distribuya. Lo que te hace falta es poder seguir la misma partida desde el productor hasta la caja.
 
-No copio grados. En las fuentes revisadas para esta guía (FAO 2013 y la norma europea) no hay un intervalo de temperatura y humedad de *Blaptica dubia* que pueda citar sin inventarlo. Si la colonia deja de reproducirse, la habitación puede estar fuera de lo que ese grupo necesita: mide, no adivines, y no publiques una cifra de un foro como si fuera un ensayo.
+| Lo que te enviaron | Qué preguntar |
+| --- | --- |
+| Foto con el nombre de la especie | ¿Dónde están el código del lote y la identificación del productor? |
+| Análisis de una muestra de adultos | ¿La caja contiene adultos, ninfas o una mezcla? ¿De qué lote salió la muestra? |
+| Porcentaje de proteína | ¿Se calculó sobre el producto con su humedad o sobre materia seca? |
+| Certificado para un producto deshidratado | ¿Qué documento corresponde a los ejemplares vivos que vas a recibir? |
 
-## Alimentación del cultivo
+Si el único dato disponible es la proteína, falta revisar la seguridad del ingrediente. En su [dictamen sobre insectos destinados a alimentación](https://www.feedipedia.org/sites/default/files/public/efsa_2015b.pdf#page=1), la Autoridad Europea de Seguridad Alimentaria señala que los riesgos químicos y biológicos dependen, entre otros factores, de lo que comieron los insectos y del procesamiento posterior. Pregunta por esos antecedentes y por los controles del lote.
 
-Pienso seco limpio y un vegetal comprado para la caja, que retires si fermenta. No uses estiércol ni restos de cocina, incluidos los domésticos.
+## Para consultar importa la presentación
 
-## Ciclo y cosecha
+Si estás en Argentina, la [página del Senasa sobre alimentos para animales](https://www.argentina.gob.ar/senasa/alimentos-para-animales) da acceso a la consulta de productos inscritos y al contacto de la coordinación de registro. Ten a mano los datos del envase. Si el nombre que te da el vendedor corresponde a otro producto o no encuentras la presentación exacta, pide una aclaración al organismo.
 
-No doy días de ciclo. No encontré, en las fuentes de esta página, un intervalo publicado que separe huevo, ninfa y adulto de la dubia con la misma claridad que en el grillo o en la mosca soldado. Cosecha solo ejemplares que reconozcas, de la caja, nunca del campo. Deja siempre reproductores si quieres que la colonia siga.
+En España, la [guía del Ministerio de Agricultura sobre insectos en alimentación animal, apartados 2.2 y 2.3](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/alimentacion-animal/informacion-de-interes/otros-documentos/procedimientos-y-documentos-cncaa-publicos/2020-doccncaa4_2020preguntasyrespuestasusodeinsectosenalimentacionanimal-aprobado04-06-2024.pdf#page=8), trata por separado los ejemplares vivos y la proteína animal transformada. La dubia no figura en la lista de especies de la que se puede obtener ese tipo de proteína en la versión consultada. Para insectos vivos, el documento recoge otras condiciones. La lista de proteína transformada por sí sola no responde a la pregunta sobre una caja de dubias vivas.
 
-## Cómo dárselo a las aves
+Puedes adaptar esta consulta a tu país y adjuntar la etiqueta.
 
-¿La caja de dubias dice «alimento vivo para reptiles»? Antes de comprarla, pregunta al proveedor si puede documentar su uso en gallinas que producen huevos para consumo. La [Comisión Europea](https://food.ec.europa.eu/system/files/2021-03/reg-com_ani-nutrit_20210209_sum.pdf#page=3) recuerda que las normas nacionales de seguridad también se aplican a la venta de insectos vivos para alimentar animales de producción. Si tienes dudas, consulta a la autoridad de alimentación animal de tu país con una foto de la etiqueta. Hasta aclararlo, mantén la colonia cerrada y fuera del gallinero. No la liberes en el patio.
+«Tengo gallinas ponedoras en mi localidad y los huevos son para consumo familiar. Me ofrecen ejemplares vivos de *Blaptica dubia* con una etiqueta para reptiles. ¿Se admite este producto para mis gallinas? ¿Qué documentación debo exigir al proveedor?».
 
-## Errores comunes
+Si vendes los huevos, indícalo expresamente. Incluye también el lugar de procedencia de los insectos y tu municipio. Hasta aclarar el uso de esa presentación, deja el producto fuera del comedero.
 
-Soltarlas «porque en invierno se mueren». Tratarlas como si estuvieran autorizadas para vender harina de insecto en la UE. Copiar una temperatura de un grupo de Facebook. Dar la caja entera, cartón incluido, a las gallinas.
+## Antes de iniciar una cría en casa
 
-## Olores, plagas y fugas
+Haz dos consultas por separado. Pregunta a la autoridad ambiental si en tu localidad se permite mantener, criar y transportar esta especie. Pregunta a sanidad animal si las aves que producen huevos para consumo pueden recibir el producto que planeas obtener. Conserva las respuestas con el nombre científico y el lugar al que se refieren. Una respuesta sobre la venta de ejemplares para reptiles deja abierta la segunda pregunta.
 
-Huelen si el fondo está húmedo y con comida vieja. Otras cucarachas y ácaros entran con cartón sucio: usa cartón limpio. La fuga es el fallo grave. Revisa la tapa cada vez que abres. Si se escapa una, no la eches al jardín: captúrala o elimínala.
+Si la actividad está autorizada, deja por escrito quién revisa el cierre al terminar la jornada, dónde se anota una fuga y a quién se informa. Incluye qué hacer si abandonas el proyecto. Antes de recibir la primera caja, comprueba con el proveedor si acepta devoluciones y bajo qué condiciones se podrían trasladar los ejemplares.
 
-## Seguridad e higiene
+## Si los ejemplares ya están en casa
 
-Lava las manos. No críes dubias en la misma encimera donde preparas comida. Quien tiene alergia a cucarachas o a marisco debe evitar el polvo de la caja. La FAO describe alergias por contacto repetido con insectos; no es exclusivo de esta especie, y tampoco está cuantificado aquí para la dubia.
+**No sueltes las dubias en el patio ni en el gallinero.** Evita fugas y pregunta a la autoridad ambiental de tu zona cómo proceder. La [información ambiental de Argentina sobre la dispersión de especies](https://www.argentina.gob.ar/ambiente/biodiversidad/exoticas-invasoras/eei) explica por qué también importa el traslado dentro de un país. La situación local de la dubia debe consultarse por separado.
 
-## Nota legal
+Para revisar las alternativas con un profesional de nutrición avícola, puedes comparar las fichas de [proteína y forraje](proteina.html) y llevarle la [etiqueta del alimento que ya reciben tus gallinas](leer-etiqueta-pienso-aves.html).
 
-Esta especie no figura entre las siete del anexo de 2017. El [Reglamento (UE) 2017/893](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32017R0893) listó siete especies para proteína animal transformada de insecto, entonces hacia la acuicultura: mosca soldado negra, mosca doméstica, gusano de la harina, gusano menor de la harina, grillo doméstico, grillo de bandas y grillo de campo. El considerando 6 prohíbe alimentar esos insectos con proteínas de rumiante, residuos de cocina, harinas de carne y hueso o estiércol. El [Reglamento (UE) 2021/1372](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32021R1372) modificó la prohibición de proteína derivada de animales para animales de granja no rumiantes. Esa modificación trata la proteína animal transformada, no un veto a los insectos vivos. El [Comité PAFF de nutrición animal, el 15 y 16 de febrero de 2024](https://food.ec.europa.eu/document/download/48254f32-f70b-4758-b385-db7edf45627b_en?filename=reg-com_ani-nutrit_20240215_sum.pdf), aclaró que los insectos vivos pueden usarse como pienso en la UE, salvo en rumiantes. Los restos de cocina, incluidos los domésticos, no valen como sustrato. Tampoco el estiércol. El anexo III del [Reglamento (CE) 767/2009](https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:32009R0767) prohíbe las heces como alimento animal. La lista puede cambiar: mira el anexo vigente del Reglamento (UE) 142/2011 y la norma de tu país. No la liberes. Es exótica. Aunque el frío de muchas zonas de España y del Cono Sur le cueste reproducirse fuera, soltarla no es un ensayo inocente ni un control de plagas. Esta página no es un permiso de venta ni un dictamen veterinario.
-
-## Preguntas frecuentes
-
-### ¿Por qué no hay grados ni porcentaje?
-
-Porque las fuentes usadas en esta guía no traen un intervalo claro para *Blaptica dubia*. Inventar 28 °C o un 40 % de proteína sería falso.
-
-### ¿Puedo venderla como pienso en la Unión Europea?
-
-La lista de 2017/893 no la incluye. Criarla para tus aves no equivale a un pienso legal a la venta. Pregunta a la autoridad de tu país.
-
-### ¿Se la doy a los pollitos recién nacidos?
-
-No como ración. El iniciador no se sustituye. Un insecto grande tampoco es un primer alimento.
-
-## Si quieres ordenar la ración completa
-
-Estas páginas son gratuitas. Todavía no hay un ebook de proteína ni de estos cultivos. Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras). El pienso completo sigue siendo la ración.
-
+Si estás organizando el lote, consulta la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras).

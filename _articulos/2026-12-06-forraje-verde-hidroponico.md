@@ -1,9 +1,10 @@
 ---
 titulo: "Forraje verde hidropónico: proteína y agua"
 titulo_seo: "Forraje verde hidropónico: proteína y agua"
-descripcion: "El tapete de cereal es sobre todo agua. Un ensayo comparó cinco granos a 7 días y midió un 25 % menos de materia seca en cebada."
+descripcion: "Calcula cuánta agua, materia seca y proteína hay en una bandeja de forraje hidropónico. Compara el grano inicial con el tapete cosechado."
 categoria: alimentacion
 fecha: 2026-12-06
+actualizado: 2026-12-18
 borrador: false
 guia: empezar
 imagen: "img/blog/forraje-verde-hidroponico.webp"
@@ -15,71 +16,60 @@ relacionados:
   - moringa-para-aves
   - lenteja-de-agua-lemna
 fuentes:
-  - "[Soder y colaboradores, 2018](https://doi.org/10.15232/pas.2017-01676): cinco cereales a siete días y pérdida del 25 % de materia seca al brotar cebada."
-  - "[Granja Rentable, guía de diez semillas](forraje-hidroponico-gallinas.html): elección del grano, prueba de una bandeja y enlace al vídeo."
-  - "[Granja Rentable, vídeo](https://www.youtube.com/watch?v=3MEgWi-09Uo): corte y presentación del tapete."
+  - "Sandilands, Khattak y Houdijk, Poultry Science 105, 106161. PDF del SRUC, página 3, preparación de la cebada, pesaje antes del remojo y distribución húmeda, dieta de base — https://pure.sruc.ac.uk/ws/files/103831033/1-s2.0-S0032579125014014-main.pdf#page=3"
+  - "Universidad Estatal de Montana, Dry Matter and As Fed Conversions, página 1. Definiciones y conversiones de cantidad y de composición entre producto con humedad y base seca — https://animalrange.montana.edu/documents/Asfeddm.pdf"
+  - "National Animal Nutrition Program, páginas 2 y 3. Cálculo de gramos de proteína bruta y conversión entre las dos bases. Se usa solo la aritmética — https://animalnutrition.org/sites/default/files/2022-01/Dry%20Matter%20vs%20As-Fed.pdf#page=2"
+  - "USDA ARS, publicación 344380, resumen técnico del trabajo de Soder y colaboradores (2018). Cinco cereales, comparación del peso fresco y del rendimiento de materia seca en el estudio 1 — https://www.ars.usda.gov/research/publications/publication/?seqNo115=344380"
 ---
 
+Imagina que de un kilo de grano obtienes cinco kilos de forraje. La báscula puede estar bien y, aun así, la bandeja puede contener menos proteína que al inicio. Para comprobarlo necesitas pesar la cosecha y averiguar **qué parte de cada peso corresponde al agua**.
 
-## Qué es y por qué interesa
+## Qué le estás pidiendo a la báscula
 
-El forraje verde hidropónico es un tapete de grano germinado, con hoja y raíz, en bandeja y sin tierra. Pesa más que el grano porque ha bebido agua. No es proteína nueva por arte de magia. El índice está en [proteína y forraje](proteina.html).
+El forraje verde hidropónico se cultiva sin tierra. Al final puedes tener un tapete con raíces, hojas y restos del grano. En el [ensayo de Sandilands y su equipo, sección sobre producción de cebada germinada](https://pure.sruc.ac.uk/ws/files/103831033/1-s2.0-S0032579125014014-main.pdf#page=3) se distingue el grano antes del remojo del grano húmedo escurrido. Si pesas después del remojo, ya estás contando parte del agua incorporada.
 
-La guía larga de semillas ya está escrita: [forraje hidropónico para gallinas](forraje-hidroponico-gallinas.html), con el [vídeo de las diez semillas](https://www.youtube.com/watch?v=3MEgWi-09Uo) y el [corto de tres](https://www.youtube.com/shorts/21jTTDNSjeE). Esta página no repite la tabla. Sitúa el tapete junto a insectos y otras plantas, y deja las cifras donde tienen fuente.
+Anota el lote de semilla y pesa el grano antes de mojarlo. Al cosechar, descuenta el peso de la bandeja vacía. Anota si pesaste el tapete completo o solo la parte verde y cuánto tiempo lo dejaste escurrir. Si una bandeja aún gotea y la otra se pesó bien escurrida, esa diferencia de agua también aparece en tu registro.
 
-Soder y colaboradores compararon cebada, avena, trigo, centeno y triticale a **siete días**. En cebada midieron una pérdida del **25 %** de materia seca al brotar. Más kilos frescos pueden ser menos kilos secos. No doy un porcentaje de proteína del tapete: ese trabajo no es una tabla de proteína para gallinas, y no voy a inventarla. El ensayo de cebada hidropónica en ponedoras publicado en Poultry Science se usó como complemento junto a una dieta de base, no como único alimento.
+## Qué buscar en un informe de laboratorio
 
-## Instalación mínima y materiales
+La [guía de conversiones de la Universidad Estatal de Montana](https://animalrange.montana.edu/documents/Asfeddm.pdf) distingue el alimento **tal cual**, con su humedad, de la **materia seca**, lo que queda al descontar el agua. Incluso el grano que parece seco al tacto puede contener agua.
 
-Una bandeja con drenaje, grano entero sin tratamiento de siembra, agua limpia y un sitio aireado. El detalle de las diez semillas, de la cebada como punto de partida y de la cuenta de coste está en la [guía de semillas](forraje-hidroponico-gallinas.html). La foto de esta página es grano que empieza a echar raíz, no un tapete cosechado ni un rendimiento.
+Para comparar el grano inicial y el forraje cosechado, solicita los resultados de ambas muestras. Asegúrate de que la parte analizada coincida con la que pesaste. Un análisis de hojas por separado deja fuera las raíces y el grano que también podrían estar en la báscula.
 
-## Temperatura y humedad
+- **Humedad o materia seca.** Si el informe indica la humedad en porcentaje del peso fresco, réstala de 100 para obtener el porcentaje de materia seca.
+- **Proteína bruta.** Busca la columna que dice «sobre materia seca» o «tal cual». Si el informe da un solo porcentaje sin identificar la base, pide esa aclaración antes de multiplicar.
 
-No fijo unos grados de habitación. La guía de semillas ya dice que temperatura, ventilación y viabilidad cambian el resultado, y que los siete días sirven para programar una revisión, no como garantía. Humedad sin charco. Si hay moho, se tira la bandeja entera.
+## La cuenta completa de una bandeja
 
-## Alimentación del cultivo
+**Ejemplo ficticio.** Los pesos y los análisis de esta tabla sirven para practicar la cuenta. Cada bandeja necesita sus propios datos.
 
-El grano se alimenta de sus reservas y del agua. No hace falta abono en una bandeja de una semana. No uses semilla vestida con fitosanitario de siembra: eso no es comida. No uses harina ni copos.
+| Dato | Grano inicial | Tapete escurrido |
+| --- | --- | --- |
+| Peso tal cual | 1.000 g | 5.000 g |
+| Materia seca | 88 % | 14 % |
+| Peso de materia seca | 880 g | 700 g |
+| Peso de agua | 120 g | 4.300 g |
+| Proteína bruta sobre materia seca | 12,5 % | 15 % |
+| Proteína bruta total | 110 g | 105 g |
 
-## Ciclo y cosecha
+Para pasar de porcentajes a gramos usa la [conversión de cantidades y nutrientes, páginas 2 y 3](https://animalnutrition.org/sites/default/files/2022-01/Dry%20Matter%20vs%20As-Fed.pdf#page=2). En el grano, 1.000 × 0,88 da 880 g de materia seca. De esos 880 g, la proteína representa 880 × 0,125 = 110 g.
 
-Programa una mirada a los **siete días**, que es el plazo del ensayo de Soder, y decide con lo que veas. Corta o sirve un trozo de tapete. Pesa el grano que entró y el fresco que sale, y no llames ahorro a la diferencia: parte es agua, y en la cebada de ese estudio se perdió materia seca.
+En el tapete, 5.000 × 0,14 da 700 g de materia seca. Luego 700 × 0,15 da **105 g de proteína bruta**. El porcentaje de proteína subió del 12,5 % al 15 % porque el peso de la materia seca cayó proporcionalmente más que el de la proteína. La bandeja terminó con 5 g menos de proteína en total.
 
-## Cómo dárselo a las aves
+También puedes comprobar el cambio de peso. Hay 4.180 g más de agua y 180 g menos de materia seca. Al restar salen los 4.000 g adicionales que marcaba la báscula. Esta cuenta mide el agua presente en la cosecha. Para saber cuánta agua gastaste en riegos y lavados tendrías que registrarla aparte.
 
-Ofrece un trozo de tapete aparte del [pienso de las ponedoras](alimentacion-gallinas-ponedoras.html). Al retirar los restos, fíjate en qué picotearon. Si solo comieron las puntas y dejaron las raíces con el grano, prueba con un trozo más pequeño antes de sembrar más bandejas. En el [ensayo de Sandilands y su equipo](https://pmc.ncbi.nlm.nih.gov/articles/PMC12720316/) pesaron por separado la cebada germinada y el alimento de base. Puedes hacer lo mismo en la [hoja de puesta](../hoja-registro-puesta.html). En «Kg de pienso añadidos» apunta solo lo que repusiste del saco. En «Nota» registra cuánto forraje fresco ofreciste y cuánto sobró.
+¿Y si el laboratorio ya informa la proteína **tal cual**? Para este tapete daría 2,1 %. Multiplica directamente los 5.000 g frescos por 0,021 y volverás a obtener 105 g. Si descuentas la humedad otra vez, el resultado quedará por debajo del real.
 
-## Errores comunes
+## Cuándo sirve el resultado para decidir
 
-Comprar semilla tratada. Dejar la bandeja encharcada. Creer que cinco kilos frescos son cinco kilos de pienso. Ampliar a diez bandejas antes de ver si las aves se lo comen.
+Si solo conoces el peso fresco, deja en blanco las cantidades de materia seca y proteína que no mediste. En la [comparación de cinco cereales de Soder y colaboradores, estudio 1](https://www.ars.usda.gov/research/publications/publication/?seqNo115=344380), la cebada y la avena destacaron por peso fresco, pero la avena obtuvo el mayor rendimiento en materia seca. El trabajo se hizo para granjas lecheras y aquí solo usamos la comparación de las bandejas.
 
-## Olores, plagas y fugas
+¿Qué pasó con la puesta cuando las gallinas recibieron cebada germinada? En el [estudio de seis semanas en ponedoras Lohmann Brown](https://pure.sruc.ac.uk/ws/files/103831033/1-s2.0-S0032579125014014-main.pdf#page=2), las aves mantuvieron una dieta de base. Los investigadores no encontraron diferencias estadísticamente significativas en la producción de huevos entre tratamientos. El ensayo no establece cuántos kilos de alimento completo podrías retirar.
 
-Huele a fermentado cuando no drena. Moscas de la fruta llegan al grano húmedo. No es una especie que se escape al río, pero el grano tratado o mohoso no va al compost del huerto sin pensarlo. Tira a la basura lo que haya llevado fitosanitario.
+Lleva por separado los datos de la bandeja y los del gallinero. En la [hoja de puesta y pienso](../hoja-registro-puesta.html) puedes seguir el consumo del alimento habitual y la puesta. Para valorar cambios de dieta, comparte los registros y los análisis con un especialista en nutrición avícola.
 
-## Seguridad e higiene
+## Otras guías para continuar
 
-Lava la bandeja entre tandas. No sirvas un tapete viscoso o con moho. El agua es de beber, no de un cubo con restos. Esta práctica no está en la lista de insectos porque no es un insecto.
+Si estás eligiendo el grano, consulta la [comparación de diez semillas](forraje-hidroponico-gallinas.html). El índice de [proteína y forraje](proteina.html) reúne otras fuentes para comparar. Para revisar el alimento según la etapa, tienes las guías de [inicio de los pollitos](pienso-iniciador-pollitos.html) y [alimentación de ponedoras](alimentacion-gallinas-ponedoras.html).
 
-## Nota legal
-
-El Reglamento (UE) 2017/893 no regula este forraje: regula proteína de insecto. El grano de siembra tratado no es un alimento para aves; la etiqueta de esas semillas lo excluye. Antes de vender tapete como pienso, pregunta la norma de tu país. No hay aquí una especie exótica que soltar, y tampoco un permiso para sustituir el saco.
-
-## Preguntas frecuentes
-
-### ¿El brote tiene más proteína que el grano?
-
-No lo afirmo con un porcentaje. Lo que sí está medido, en la cebada de Soder y colaboradores, es una pérdida de materia seca del 25 % al brotar. El peso fresco sube sobre todo por agua.
-
-### ¿A los siete días se cosecha siempre?
-
-Es el día en que ese ensayo comparó cinco cereales. Sirve de calendario de revisión. Si el grano no nació o hay moho, no hay cosecha.
-
-### ¿Dónde está el vídeo?
-
-En la [guía de las diez semillas](forraje-hidroponico-gallinas.html) y en YouTube: [vídeo completo](https://www.youtube.com/watch?v=3MEgWi-09Uo).
-
-## Si quieres ordenar la ración completa
-
-Estas páginas son gratuitas. Todavía no hay un ebook de proteína ni de estos cultivos. Para ordenar la base del lote, abre la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y, si tienes ponedoras, [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras). El pienso completo sigue siendo la ración.
-
+Para profundizar, consulta la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras).
