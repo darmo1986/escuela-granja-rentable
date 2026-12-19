@@ -3039,6 +3039,13 @@ def main(argv):
         decodificar_pdf.main()
     except Exception as exc:  # un fallo aquí no debe tumbar la publicación
         print(f"Aviso: no se restauraron los PDF ({exc}).", file=sys.stderr)
+    # Los iconos binarios (favicon) viajan igual, como texto ASCII85.
+    try:
+        import decodificar_iconos
+
+        decodificar_iconos.main()
+    except Exception as exc:  # un fallo aquí no debe tumbar la publicación
+        print(f"Aviso: no se restauraron los iconos ({exc}).", file=sys.stderr)
     errores = generar(raiz, incluir_borradores=incluir)
     if errores:
         for error in errores:
