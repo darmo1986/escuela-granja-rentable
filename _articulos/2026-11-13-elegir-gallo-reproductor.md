@@ -58,12 +58,8 @@ Antes de cambiar de reproductor, escribe qué problema has confirmado y qué evi
 
 Vídeo de Granja Rentable: [Líneas de sangre en gallos: cómo mantenerlas sin perder calidad](https://www.youtube.com/watch?v=QH8iwUVtl6s)
 
-## Material que te hace falta para identificar y evaluar tu lote reproductor
-
 Estos equipos ayudan a documentar reproductores y observar las tandas de incubación.
 
-- [Anillas de identificación para gallinas Shappy (120 uds., 6 colores)](../tienda/p/anillas-de-identificacion-para-gallinas-shappy-120-uds-6-colores/) — para identificar ejemplares con talla adecuada.
-- [Incubadora Nurture Right 360 de Harris Farms (22 huevos)](../tienda/p/incubadora-nurture-right-360-de-harris-farms-22-huevos/) — para incubar tandas de huevos identificadas.
-- [Ovoscopio LED Incu-Bright para todos los tamaños de huevo](../tienda/p/ovoscopio-led-incu-bright-para-todos-los-tamanos-de-huevo/) — para observar el interior del huevo durante la incubación, sin certificar parentesco ni fertilidad por sí solo.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Anillas de identificación para gallinas Shappy (120 uds., 6 colores) — para identificar ejemplares con talla adecuada.
+- Incubadora Nurture Right 360 de Harris Farms (22 huevos) — para incubar tandas de huevos identificadas.
+- Ovoscopio LED Incu-Bright para todos los tamaños de huevo — para observar el interior del huevo durante la incubación, sin certificar parentesco ni fertilidad por sí solo.

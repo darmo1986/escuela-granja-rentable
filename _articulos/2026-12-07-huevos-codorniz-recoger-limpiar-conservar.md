@@ -48,6 +48,6 @@ Recoger, revisar, limpiar lo necesario, guardar en frío y anotar la fecha: esa 
 
 Estos equipos apoyan la recogida, la clasificación y la incubación de los huevos pequeños; úsalos como apoyo de la rutina diaria.
 
-- [Bandeja para 48 huevos de codorniz compatible con Nurture Right 360](../tienda/p/bandeja-para-48-huevos-de-codorniz-compatible-con-nurture-right-360/) — para colocar los huevos de codorniz en la incubadora sin que rueden.
-- [Báscula digital para huevos con pantalla retroiluminada](../tienda/p/bascula-digital-para-huevos-con-pantalla-retroiluminada/) — para clasificar los huevos por peso antes de incubar o vender.
-- [Hueveras de cartón Pecking Order para docena, 50 uds](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — para guardar y entregar las tandas con su fecha anotada.
+- Bandeja para 48 huevos de codorniz compatible con Nurture Right 360 — para colocar los huevos de codorniz en la incubadora sin que rueden.
+- Báscula digital para huevos con pantalla retroiluminada — para clasificar los huevos por peso antes de incubar o vender.
+- Hueveras de cartón Pecking Order para docena, 50 uds — para guardar y entregar las tandas con su fecha anotada.

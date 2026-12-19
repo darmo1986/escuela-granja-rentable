@@ -38,13 +38,9 @@ Imagina que las pollitas de una granja traen un comprobante y las de otra llegan
 
 Para la consulta, lleva las referencias de cada grupo y pregunta qué antecedentes faltan, quién actualizará el registro y a quién avisar si hay cambios en las aves. Guarda por separado las fechas previstas y las actuaciones documentadas. El calendario y cualquier cambio corresponden al veterinario.
 
-## Material que te hace falta para organizar el registro y la bioseguridad
-
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
 
-- [Diario Essential Chicken Keeper Journal, 3 años, 8x10"](../tienda/p/diario-essential-chicken-keeper-journal-3-anos-8x10/) — para anotar fechas, lotes y actuaciones sanitarias.
-- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — barrera de higiene para tareas de manejo.
-- [Respirador desechable 3M 8210 N95, paquete de 20](../tienda/p/respirador-desechable-3m-8210-n95-paquete-de-20/) — protección respiratoria frente a partículas cuando el equipo sea adecuado y esté bien ajustado.
-- [Jaula plegable Midwest iCrate de 48", una puerta](../tienda/p/jaula-plegable-midwest-icrate-de-48-una-puerta/) — para preparar un espacio separado con condiciones apropiadas.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Diario Essential Chicken Keeper Journal, 3 años, 8x10" — para anotar fechas, lotes y actuaciones sanitarias.
+- Guantes de nitrilo desechables 6 mil, negros, sin látex — barrera de higiene para tareas de manejo.
+- Respirador desechable 3M 8210 N95, paquete de 20 — protección respiratoria frente a partículas cuando el equipo sea adecuado y esté bien ajustado.
+- Jaula plegable Midwest iCrate de 48", una puerta — para preparar un espacio separado con condiciones apropiadas.

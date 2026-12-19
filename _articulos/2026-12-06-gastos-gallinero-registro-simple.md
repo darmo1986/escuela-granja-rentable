@@ -44,6 +44,6 @@ Empieza hoy con lo que tengas a mano: un cuaderno, cuatro columnas y la discipli
 
 Estos equipos apoyan el control de la producción y las ventas; úsalos como apoyo del cuaderno y ajusta tus decisiones a tus propios números.
 
-- [Báscula digital para huevos con pantalla retroiluminada](../tienda/p/bascula-digital-para-huevos-con-pantalla-retroiluminada/) — para clasificar los huevos por peso antes de vender o anotar la producción.
-- [Hueveras de cartón Pecking Order para docena, 50 uds](../tienda/p/hueveras-de-carton-pecking-order-para-docena-50-uds/) — para presentar y entregar las docenas que vendas.
-- [Etiquetas personalizadas para hueveras hechas en EE. UU., de 40 a 5 000](../tienda/p/etiquetas-personalizadas-para-hueveras-hechas-en-ee-uu-40-a-5-000/) — para identificar tus docenas si vendes a clientes fijos.
+- Báscula digital para huevos con pantalla retroiluminada — para clasificar los huevos por peso antes de vender o anotar la producción.
+- Hueveras de cartón Pecking Order para docena, 50 uds — para presentar y entregar las docenas que vendas.
+- Etiquetas personalizadas para hueveras hechas en EE. UU., de 40 a 5 000 — para identificar tus docenas si vendes a clientes fijos.

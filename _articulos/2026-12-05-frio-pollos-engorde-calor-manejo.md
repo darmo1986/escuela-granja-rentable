@@ -40,12 +40,8 @@ Con frío, el ave gasta más energía en mantenerse caliente, así que el comede
 
 Vigila estas señales cada mañana: amontonamiento persistente, pollitos con las patas frías, crecimiento disparejo dentro del lote y cama húmeda en parches. Si el lote crece disparejo, empieza a [controlar el peso semanal](peso-pollos-engorde-seguimiento.html) para separar a los atrasados y corregir a tiempo. Con calor seguro, sin corrientes y con cama seca, el invierno pasa sin frenar el engorde.
 
-## Material que te hace falta para controlar el ambiente de los pollos de engorde
-
 Estos equipos apoyan la vigilancia del ambiente; sigue el manual, observa a los pollitos y consulta al veterinario ante signos de enfermedad.
 
-- [Placa de calor Brinsea EcoGlow 600 para hasta 20 pollitos](../tienda/p/placa-de-calor-brinsea-ecoglow-600-para-hasta-20-pollitos/) — para valorar una fuente de calor en criadoras pequeñas, según capacidad y manual.
-- [Termohigrómetro Govee H5075 con Bluetooth](../tienda/p/termohigrometro-govee-h5075-con-bluetooth/) — para registrar temperatura y humedad ambiente.
-- [Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³)](../tienda/p/viruta-de-pino-manna-pro-fresh-flakes-para-cama-de-gallinero-4-pies/) — para preparar una cama seca y mantenerla limpia.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Placa de calor Brinsea EcoGlow 600 para hasta 20 pollitos — para valorar una fuente de calor en criadoras pequeñas, según capacidad y manual.
+- Termohigrómetro Govee H5075 con Bluetooth — para registrar temperatura y humedad ambiente.
+- Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³) — para preparar una cama seca y mantenerla limpia.

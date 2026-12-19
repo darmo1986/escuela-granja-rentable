@@ -35,11 +35,7 @@ Si ya tienes una foto, acompáñala con la fecha, la hora, el lugar exacto y el 
 
 Si las aves están decaídas o tienen la cresta muy pálida, consulta de inmediato. Pide una identificación veterinaria antes de elegir cualquier producto.
 
-## Material que te hace falta para la revisión de productos y la higiene del gallinero
-
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
 
-- [Desinfectante concentrado REScue (1 galón)](../tienda/p/desinfectante-concentrado-rescue-1-galon/) — para desinfectar superficies compatibles según etiqueta.
-- [Guantes de nitrilo desechables 6 mil, negros, sin látex](../tienda/p/guantes-de-nitrilo-desechables-6-mil-negros-sin-latex/) — para las tareas de higiene, cambiándolos entre zonas.
-
-[Ver todo el material para el gallinero →](../tienda/)
+- Desinfectante concentrado REScue (1 galón) — para desinfectar superficies compatibles según etiqueta.
+- Guantes de nitrilo desechables 6 mil, negros, sin látex — para las tareas de higiene, cambiándolos entre zonas.
