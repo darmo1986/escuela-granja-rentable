@@ -21,6 +21,11 @@ OBJETIVOS = [
     RAIZ / "favicon.ico.a85",
 ]
 
+# Los banners del menú y del carrusel principal viajan igual, como ASCII85.
+_carpeta_banners = RAIZ / "img" / "banners"
+if _carpeta_banners.is_dir():
+    OBJETIVOS += sorted(_carpeta_banners.glob("*.webp.a85"))
+
 
 def main():
     restaurados = 0
