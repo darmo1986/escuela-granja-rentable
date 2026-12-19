@@ -195,6 +195,10 @@ Haz esta auditoría antes de comprar nada:
 
 El enemigo invisible no se vence tapándose la nariz: se vence midiendo donde respira la gallina y dándole al aire una ruta que funcione también el día en que no sopla ni una pluma.
 
+## Vídeo relacionado
+
+Este tema tiene un vídeo largo para los miembros del canal: [Ventilación y amoniaco en el gallinero: cuánto aire necesitan tus gallinas](https://www.youtube.com/watch?v=_NbsFznfpMQ) (contenido de miembros/suscriptores de YouTube).
+
 ## Fuentes
 
 - Hy-Line, [Managing Fully Beaked Flocks, páginas 3 y 4](https://www.hyline.com/Upload/Resources/TU%20FULL%20ENG.pdf#page=3). Amoniaco y picaje.

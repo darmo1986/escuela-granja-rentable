@@ -120,3 +120,7 @@ Y recuerda la base de todo: gallinas sanas, bien comidas y con
 buen manejo. Sin eso no hay huevos, ni pollitas, ni nada. La base
 está en [qué comen las gallinas ponedoras](alimentacion-gallinas-ponedoras.html)
 y en el curso gratis de la web.
+
+## Vídeo relacionado
+
+Este mismo tema está en vídeo en el canal: [El precio del huevo sube: ¿qué significa para tu granja?](https://www.youtube.com/watch?v=L0GYY4NuIgs) (Granja Rentable, YouTube).

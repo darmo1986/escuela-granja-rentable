@@ -92,6 +92,10 @@ No hay un plazo único. Con corral ventilado de rejilla, agua y comida, muchas m
 
 Evita los baños fríos. La Universidad de Kentucky aconseja recoger los huevos con frecuencia y limitar el acceso al nido por la noche. Mantén siempre el agua y el alimento a su alcance.
 
+## Vídeo relacionado
+
+Este mismo tema está en vídeo en el canal: [Gallina clueca: cómo quitar la cloquez y cuándo aprovecharla](https://www.youtube.com/watch?v=4neNoiGBNaU) (Granja Rentable, YouTube).
+
 ## Fuentes
 
 - University of Kentucky Cooperative Extension, [Broodiness in Chickens, ASC-247, 2021](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ASC247.pdf).

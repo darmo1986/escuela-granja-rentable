@@ -43,3 +43,7 @@ Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata
 
 - Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³) — material para renovar la cama húmeda.
 - Guantes de nitrilo desechables 6 mil, negros, sin látex — para las tareas de higiene, cambiándolos entre zonas.
+
+## Vídeo relacionado
+
+Este mismo tema está en vídeo en el canal: [¡ALERTA! Parásitos en Gallinas: Detecta y Elimina Ácaros y Piojos](https://www.youtube.com/watch?v=VvCb1GtGZDg) (Granja Rentable, YouTube).

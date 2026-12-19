@@ -52,3 +52,7 @@ Imagina que recibes dos mensajes. El primero dice «la gallina blanca de la entr
 Para describir esa dificultad al caminar tienes la [guía de observación de la marcha](cojera-gallinas-causas-revision.html). Si el profesional necesita datos adicionales, pregúntale cuáles puedes reunir sin acercarte a las aves. Deja las decisiones sobre medicación, curas o traslado en sus manos.
 
 Al cambiar de turno, anota quién recibió la indicación y quién hará la siguiente llamada. Así la persona que llega puede continuar la conversación con el veterinario sin depender de un mensaje perdido en otro teléfono.
+
+## Vídeo relacionado
+
+Este mismo tema está en vídeo en el canal: [Botiquín casero para el gallinero con lo que ya tienes en casa](https://www.youtube.com/watch?v=lX4GKy914p4) (Granja Rentable, YouTube).

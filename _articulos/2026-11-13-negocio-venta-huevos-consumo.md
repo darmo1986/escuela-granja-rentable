@@ -75,3 +75,7 @@ Prepara la recogida, presentación y anuncio de tus huevos según las condicione
 - Etiquetas personalizadas para hueveras, hechas en EE. UU. (40 a 5.000) — etiquetas para identificar los envases según los requisitos aplicables.
 - Bolsa grande de recogida para huevos de gallina y pato — bolsa para transportar los huevos durante la recogida.
 - Cinco carteles con estacas para anunciar huevos frescos — carteles para anunciar huevos en puntos permitidos.
+
+## Vídeo relacionado
+
+Este mismo tema está en vídeo en el canal: [12 ideas para vender tus huevos a mejor precio](https://www.youtube.com/watch?v=akW7OZj-L6U) (Granja Rentable, YouTube).

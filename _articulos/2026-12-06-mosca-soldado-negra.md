@@ -83,3 +83,7 @@ En la Unión Europea, el [Reglamento 2017/893, considerando 6](https://www.boe.e
 Para la producción y el uso de proteína animal transformada de insectos de granja en aves de corral hay [condiciones específicas en la sección F del Reglamento europeo 2021/1372](https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-81163). Si estás en otro país, consulta a la autoridad de alimentación animal de tu zona con la etiqueta, la especie del insecto, la presentación y el destino del producto.
 
 Para comparar otros ingredientes puedes volver al [índice de proteína y forraje](proteina.html). Si estás organizando la alimentación del lote, consulta la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) o [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras).
+
+## Vídeo relacionado
+
+Este mismo tema está en vídeo en el canal: [Mosca soldado negra sin cagarla](https://www.youtube.com/watch?v=YICOV2i7utw) (Granja Rentable, YouTube).
