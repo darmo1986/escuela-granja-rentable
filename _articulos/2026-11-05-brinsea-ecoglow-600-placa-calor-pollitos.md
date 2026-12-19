@@ -1,9 +1,10 @@
 ---
-titulo: "Brinsea EcoGlow 600: placa de calor para pollitos"
-titulo_seo: "Brinsea EcoGlow 600: placa de calor para pollitos"
-descripcion: "Revisa capacidad anunciada, montaje y límites de la EcoGlow 600; corregimos cómo valorar el calor de una placa radiante."
+titulo: "Cómo ajustar la Brinsea EcoGlow 600 para pollitos"
+titulo_seo: "Cómo ajustar la Brinsea EcoGlow 600 para pollitos"
+descripcion: "Cómo comprobar la temperatura del cuarto, medir el espacio sobre la cama y ajustar la placa al tamaño de los pollitos."
 categoria: engorde
 fecha: 2026-11-05
+actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/brinsea-ecoglow-safety-600-opinion.webp"
 imagen_og: "img/blog/brinsea-ecoglow-safety-600-opinion-og.webp"
@@ -13,22 +14,22 @@ relacionados:
   - errores-pollitos-al-nacer
 ---
 
-## Brinsea EcoGlow 600: placa de calor para pollitos
+## ¿Por qué marca tan poco el termómetro bajo la placa?
 
-*Autora: Equipo editorial de Granja Rentable. Revisión editorial: Juan Pablo González García, creador de contenido educativo de avicultura (Granja Rentable). Revisión documental: 5 de noviembre de 2026. Método: lectura del manual y fichas oficiales; no se realizó prueba térmica ni de consumo.*
+Si colocas un termómetro ambiental bajo la placa, la lectura del aire puede hacerte pensar que a los pollitos les falta calor. La EcoGlow calienta a los pollitos por radiación desde la cara inferior del panel. [Brinsea explica cómo evaluar ese calor](https://www.brinsea.com/t-ecoglow.aspx) observando cómo se distribuyen las aves.
 
-Una placa radiante no funciona como una lámpara que calienta todo el aire del recinto. La Brinsea EcoGlow Safety 600 ofrece una superficie bajo la que los pollitos pueden refugiarse y de la que pueden apartarse. El fabricante publica 12 W, alimentación de 12 V con transformador incluido, patas ajustables y capacidad orientativa de hasta 20 pollitos recién nacidos; la ficha menciona 10–12 pollitos mayores según tamaño y edad ([en la página del modelo](https://www.brinsea.com/p-619-ecoglow-safety-600-chick-brooder.aspx)). No es una garantía de espacio suficiente para cualquier lote.
+El termómetro sí te sirve para comprobar el ambiente del cuarto. El [manual de la EcoGlow Safety 600](https://www.brinsea.com/manuals/EcoGlow600manual.pdf) indica uso en interiores, sin corrientes de aire y con una temperatura ambiente que se mantenga por encima de **10 °C** durante la noche. Ese límite se refiere al cuarto. Evita usarlo como temperatura objetivo para los pollitos.
 
-| Modelo | Datos publicados por su fabricante | Pregunta de compra |
-|---|---|---|
-| Brinsea EcoGlow 600 | 12 W; 12 V; hasta 20 recién nacidos como cifra orientativa. | ¿Puedes cumplir el espacio, altura, ambiente y montaje que pide su manual? |
-| RentACoop 12×12 | 22 W; fabricante anuncia hasta 20 pollitos y ajuste de altura entre 1 y 9 pulgadas ([en su ficha](https://rentacoop.com/products/rentacoop-chick-brooder-heating-plate-brooder-heat-plate-warms-up-to-20-chicks-chick-heater-with-25-adjustable-heights-and-22-watts-safer-alternative-to-heat-lamps-12-x-12)). | Compara dimensiones, altura y accesorios; no son resultados de pruebas equivalentes. |
-| K&H Thermo-Poultry Brooder | Fabricante anuncia versiones de 25 W/hasta 15 aves y 40 W/hasta 30 ([en su página](https://khpet.com/products/thermo-poultry-brooder)). | Contrasta la talla anunciada con tu espacio y lote, sin dar por equivalentes las capacidades. |
+## Cómo revisar la altura después de cambiar la cama
 
-**Corrección importante:** el borrador anterior sugería que el comportamiento no sustituye un termómetro colocado donde corresponde. Eso era incorrecto para evaluar el calor de esta placa. Brinsea indica que la temperatura del aire no es una forma fiable de medir el calor radiante y recomienda observar el comportamiento de las aves ([en el manual](https://www.brinsea.com/manuals/EcoGlow600manual.pdf) y [su guía de uso](https://www.brinsea.com/t-ecoglow.aspx)). Observa si los pollitos se distribuyen y pueden entrar y salir de debajo de la placa; sigue la guía del fabricante y no conviertas esa observación en diagnóstico veterinario.
+Imagina que agregas viruta y dejas las patas en la misma posición. Ahora los pollitos tienen menos espacio para entrar. Desconecta el equipo antes de moverlo y mide desde la superficie de la cama hasta la parte inferior de la placa, incluso en el extremo más bajo.
 
-El manual requiere uso interior y una temperatura ambiente nocturna mínima de 50 °F/10 °C. También pide una separación mínima de 30 mm sobre la cama, prohíbe cubrir o enterrar la placa y advierte de riesgo de incendio si se instala mal. La fuente debe quedar seca y elevada del suelo; desconecta antes de mover o limpiar. No se debe anunciar "cero riesgo de incendio".
+Las [instrucciones de seguridad de Brinsea](https://www.brinsea.com/manuals/EcoGlow600manual.pdf#page=1) exigen dejar al menos **30 mm** de separación. Es el mínimo de seguridad. Nunca entierres la placa en la cama ni la cubras con mantas. Mantén la fuente de alimentación seca y elevada del suelo.
 
-**Criterios de compra:** edad y tamaño del lote, área bajo la placa, ajuste a medida que crecen, potencia/alimentación, ambiente interior, seguridad del cable, limpieza y garantía. No incluimos medidas externas porque ficha y manual describen dimensiones distintas del equipo/panel y habría que etiquetarlas sin confundirlas.
+## Cuando los pollitos crecen a ritmos distintos
 
-**Conclusión documental:** la EcoGlow puede compararse con otras placas por potencia, capacidad anunciada y requisitos de instalación. No afirmamos ahorro del 95 %, superioridad ni pruebas de desempeño.
+Observa si los más grandes pueden entrar y salir con facilidad y si los pequeños encuentran sitio bajo el panel. Para un lote de tamaños distintos, la [guía de ajuste de Brinsea](https://www.brinsea.com/t-ecoglow.aspx) permite dejar un extremo más alto que el otro. Respeta la separación mínima en ambos lados.
+
+Si varios pollitos intentan entrar y quedan fuera, revisa cuánto espacio libre queda bajo la placa. Elevar las patas aumenta la altura disponible, pero la superficie del panel sigue siendo la misma. Vuelve a comprobar el acceso de todo el lote a medida que crece.
+
+*Equipo editorial de Granja Rentable. Juan Pablo González García es creador de contenido educativo de avicultura. Revisamos el manual y la guía de ajuste de Brinsea. No medimos la temperatura de la placa ni probamos su capacidad con pollitos.*
