@@ -15,6 +15,13 @@ relacionados:
   - proteina
   - grillo-domestico-acheta
   - larva-mosca-domestica
+fuentes:
+  - "BOE, Reglamento UE 2017/893, considerando 6. Prohibición del estiércol y los residuos de cocina para los insectos destinados a producir proteína animal transformada — https://www.boe.es/buscar/doc.php?id=DOUE-L-2017-81011"
+  - "BOE, Reglamento UE 2021/1372, anexo y sección F. Condiciones específicas para producir y utilizar proteína animal transformada de insectos de granja en aves de corral — https://www.boe.es/buscar/doc.php?id=DOUE-L-2021-81163"
+  - "Schiavone y colaboradores, Journal of Animal Science and Biotechnology, resultados y tabla 2. Proteína y extracto etéreo de ambas harinas por kilo de materia seca, y diferencia en energía metabolizable aparente en pollos de engorde — https://link.springer.com/article/10.1186/s40104-017-0181-5"
+  - "Universidad Estatal de Montana, Dry Matter and As Fed Conversions, página 1. Definiciones y conversión a producto tal cual. Las cifras del ejemplo son ficticias — https://animalrange.montana.edu/documents/Asfeddm.pdf#page=1"
+  - "EFSA Journal 2015, 13(10), 4257, página 1. Influencia del sustrato y del procesamiento en los peligros biológicos y químicos. Copia del dictamen original en Feedipedia — https://www.feedipedia.org/sites/default/files/public/efsa_2015b.pdf#page=1"
+  - "MAPA de España, documento CNCAA 4/2020, versión 4, página 23, inciso b. Los residuos de cocinas domésticas se incluyen entre los de cocina — https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/alimentacion-animal/informacion-de-interes/otros-documentos/procedimientos-y-documentos-cncaa-publicos/2020-doccncaa4_2020preguntasyrespuestasusodeinsectosenalimentacionanimal-aprobado04-06-2024.pdf#page=23"
 ---
 
 Te ofrecen dos harinas de mosca soldado negra, *Hermetia illucens*. Una ficha anuncia más proteína que la otra. Antes de decidir, busca las palabras «materia seca» o «tal cual» junto a cada cifra. **El orden de las dos ofertas puede cambiar cuando comparas lo que realmente contiene cada kilo que recibes.**
