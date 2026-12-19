@@ -13,6 +13,14 @@ relacionados:
   - mejores-razas-gallinas-ponedoras
   - gallinas-criollas
   - empezar-con-10-gallinas-ponedoras
+fuentes:
+  - "Araucana Club of America, Standard of Perfection. En Estados Unidos, descripción de ausencia de cola, mechones laterales y cáscara turquesa o azul — https://araucana.net/sop/"
+  - "The Poultry Club, exposición británica de 2024, página 44 del PDF, clases 1125 y 1147. Tríos de Araucana con y sin cola. Se distingue este programa de un estándar universal — https://www.poultryclub.org/media/resources/files/NationalShowSchedule2024.pdf#page=44"
+  - "Ameraucana Breeders Club, Breed Standard, primera parte y tabla de rasgos de macho y hembra. Cáscara azul, barba, patillas y cola — https://ameraucanabreedersclub.org/standard.html"
+  - "The Poultry Club, Autosexing Cream Legbar. Copete, huevo azul y distinción de variedades — https://www.poultryclub.org/breeds/chickens/soft-feather-light/autosexing-cream-legbar/"
+  - "Wang y cols., PLOS Genetics. Resumen, introducción y figura 1. Biliverdina, expresión de SLCO1B3 en la glándula de la cáscara e herencia dominante en las poblaciones examinadas — https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003183"
+  - "Ostertag y cols., Pigmentation of White, Brown, and Green Chicken Eggshells. Resumen e introducción. Pigmentos de las cáscaras verdes y marrones — https://pmc.ncbi.nlm.nih.gov/articles/PMC6682939/"
+  - "Ameraucana Alliance, Ameraucana Chickens. Apartados de diferencias con Araucana y uso del nombre Easter Egger en Estados Unidos — https://ameraucana.org/Ameraucana%20Chickens"
 ---
 
 Un huevo azul en un nido compartido deja una pregunta pendiente. ¿Cuál de las gallinas lo puso? La respuesta importa tanto si quieres comprar una ponedora de huevos azules como si estás eligiendo reproductores. La Araucana, la Ameraucana y la Cream Legbar figuran entre las opciones, y también hay cruces que dan huevos de colores.
