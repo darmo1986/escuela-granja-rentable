@@ -14,6 +14,11 @@ relacionados:
   - renovar-lotes-ponedoras-pollos-engorde
   - precio-huevo-5-negocios
   - cuanto-cuesta-producir-docena-huevos
+fuentes:
+  - "OMSA, Código Terrestre, capítulo 6.5, página 3, apartado 1 d y e. Registro de producción, mortalidad y sanidad por parvada, limpieza y desinfección y supervisión veterinaria — https://www.woah.org/fileadmin/Home/esp/Health_standards/tahc/current/chapitre_biosecu_poul_production.pdf#page=3"
+  - "Sher-e-Bangla Agricultural University, Layer (Egg) Production Index, página 1. Producción diaria y del periodo por gallina-día. Se utilizan los huevos producidos, no solo los íntegros — https://sau.edu.bd/uploads/pdf/dept/class_lecture/24_2020-08-11_5f32fee3c41d6.pdf#page=1"
+  - "FAO, Egg production, capítulo 1. Registro de costos y ventas e imputación del costo de recría anterior a la puesta — https://www.fao.org/4/Y4628E/y4628e03.htm"
+  - "Senasa de Argentina, Influenza aviar, signos y vías de notificación ante mortandad y cambios nerviosos o respiratorios — https://www.argentina.gob.ar/senasa/influenza-aviar"
 ---
 
 Una gallina puso un huevo y el huevo se rompió al recogerlo. ¿Lo cuentas? Para medir la puesta, sí. Para saber cuántos huevos enteros te quedaron, lo restas. Si cada persona que recoge los huevos usa un criterio diferente, al final de la semana será difícil saber si bajó la producción o aumentaron las roturas.
