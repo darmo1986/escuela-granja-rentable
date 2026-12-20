@@ -39,6 +39,12 @@ No añadas pigmentos a ojo ni en cantidad libre. Parte del pienso comercial ya t
 
 Y un aviso que conviene repetir: una yema más oscura no significa un huevo más nutritivo. El color mide pigmento, no vitaminas ni proteína; un huevo de yema pálida de una gallina bien alimentada no es un huevo peor.
 
-## El error que la deja blanca
+## Por qué puede quedar pálida
 
-Dar solo maíz o solo trigo deja yemas pálidas porque falta variedad de pigmentos: es el caso de las [gallinas alimentadas solo con maíz](gallinas-solo-maiz.html). Combina verde fresco con la ración habitual y revisa la puesta: si comen bien, la ración es completa y aun así la yema no cambia tras dos semanas, revisa también la salud del lote, porque una yema que palidece de golpe sin cambio de dieta puede acompañar a problemas digestivos o parasitarios, y eso ya es materia de observación y, si hay más signos, de veterinario. El plan de alimentación de [Alimenta bien a tus ponedoras](../ebooks/#alimenta-ponedoras) ordena la ración por etapas para no descuadrarla al añadir complementos.
+El maíz no tiene un solo efecto: la variedad y su contenido en pigmentos importan, como muestra la comparación del ensayo. Y una ración de un solo grano no es una dieta completa: consulta el caso de las [gallinas alimentadas solo con maíz](gallinas-solo-maiz.html). Mantén una ración equilibrada y revisa la puesta: si comen bien, la ración es completa y aun así la yema no cambia tras dos semanas, revisa también la salud del lote, porque una yema que palidece de golpe sin cambio de dieta puede acompañar a problemas digestivos o parasitarios, y eso ya es materia de observación y, si hay más signos, de veterinario. El plan de alimentación de [Alimenta bien a tus ponedoras](../ebooks/#alimenta-ponedoras) ordena la ración por etapas para no descuadrarla al añadir complementos.
+
+## Cómo comparar el color sin engañarte con la foto
+
+Antes de cambiar la alimentación, apunta qué pienso usas, cuándo abriste el saco y cómo se veían las yemas. Compara varios huevos en las mismas condiciones: frescos, abiertos sobre el mismo plato claro, con la misma luz y sin filtros. Si usas una escala de color, anota el intervalo que ves, no solo el huevo más llamativo. Una foto con luz más cálida puede dar la impresión de que cambió la dieta aunque no sea así.
+
+Si vas a comparar dos periodos, mantén la ración completa y no cambies varios ingredientes a la vez. Anota también si cambia el consumo de pienso o la puesta. Así puedes decidir si quieres conservar el cambio sin usar el color como sustituto de esos indicadores. Si ya cambiaste de pienso y de complemento el mismo día, no atribuyas el resultado a uno de ellos. La guía de [alimento casero frente a balanceado](alimento-casero-vs-balanceado.html) ayuda a distinguir una ración completa de los ingredientes que solo la complementan.
