@@ -29,7 +29,7 @@ fuentes:
   - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: vigilancia de enfermedades de declaración obligatoria."
 ---
 
-**La cría de avestruces (*Struthio camelus*) no es avicultura de traspatio: es ganadería de gran formato que exige cercados altos sin aristas, mucho terreno drenado, manejo físico seguro y un plan comercial cerrado antes de invertir.** Un avestruz adulto supera los 2 metros de altura y los 100–130 kg de peso, y una sola patada hacia delante puede causar lesiones graves al cuidador.
+**La cría de avestruces** (*Struthio camelus*) **no es avicultura de traspatio: es ganadería de gran formato que exige cercados altos sin aristas, mucho terreno drenado, manejo físico seguro y un plan comercial cerrado antes de invertir.** Un avestruz adulto supera los 2 metros de altura y los 100–130 kg de peso, y una sola patada hacia delante puede causar lesiones graves al cuidador.
 
 En esta guía técnica tienes los seis pilares fundamentales para evaluar o estructurar una explotación de avestruces con criterios reales: espacio e instalaciones, alimentación por fases, cuidados diarios e incubación, limpieza y bioseguridad, enfermedades más frecuentes, requisitos básicos y cómo calcular el margen de beneficio sin caer en expectativas irreales.
 
