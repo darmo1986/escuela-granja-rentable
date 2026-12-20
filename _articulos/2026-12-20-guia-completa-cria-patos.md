@@ -42,7 +42,7 @@ Elegir bien la raza define desde el primer día el espacio, la altura del cercad
 | **Khaki Campbell** | Puesta de huevos | 250–300 huevos/año en buenas líneas | Ligera, activa, excelente forrajeadora; no suele encluecar bien |
 | **Corredor Indio (Indian Runner)** | Puesta y control de plagas | 200–280 huevos/año | Postura erguida, muy caminadora, nerviosa si se la acorrala |
 | **Pato Pekín (Pekin)** | Carne de engorde rápido | Alcanza peso de faena en 7–10 semanas | Muy dócil, **no vuela** (cercado bajo), alto consumo de agua |
-| **Pato Muscovy / criollo (*Cairina moschata*)** | Carne magra y doble propósito | Carne más magra; buena madre clueca | **Vuela con facilidad**, silencioso (no grazna), **35 días de incubación** |
+| **Pato Muscovy / criollo** (*Cairina moschata*) | Carne magra y doble propósito | Carne más magra; buena madre clueca | **Vuela con facilidad**, silencioso (no grazna), **35 días de incubación** |
 | **Rouen** | Doble propósito / carne lenta | Crecimiento más pausado que el Pekín | Pesado y tranquilo, útil en pequeños corrales mixtos |
 
 ### Diferencias fundamentales entre criar patos y criar gallinas
