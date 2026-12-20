@@ -1,11 +1,16 @@
+import base64
 import importlib.util
 import tempfile
 import unittest
 from pathlib import Path
 
+RAIZ_REPO = Path(__file__).resolve().parents[2]
 spec = importlib.util.spec_from_file_location('verificador', Path(__file__).resolve().parents[1] / 'verificar_publicacion.py')
 v = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(v)
+spec_decodificador = importlib.util.spec_from_file_location('decodificador', RAIZ_REPO / 'blog' / 'decodificar_iconos.py')
+decodificador = importlib.util.module_from_spec(spec_decodificador)
+spec_decodificador.loader.exec_module(decodificador)
 
 
 class Publicacion(unittest.TestCase):
@@ -32,6 +37,14 @@ class Publicacion(unittest.TestCase):
             ruta = self.raiz / rel
             ruta.parent.mkdir(parents=True, exist_ok=True)
             ruta.write_text('PWA')
+        for rel in ('img/favicon.png', 'img/app/icono.webp',
+                    'img/app/destacada.jpg', 'img/app/destacada.webp'):
+            ruta = self.raiz / rel
+            ruta.parent.mkdir(parents=True, exist_ok=True)
+            ruta.write_bytes((RAIZ_REPO / rel).read_bytes())
+        ico_a85 = (RAIZ_REPO / 'favicon.ico.a85').read_bytes()
+        (self.raiz / 'favicon.ico').write_bytes(
+            base64.a85decode(b''.join(ico_a85.split()), adobe=True))
         for rel in ('app.html', 'app-gallinas/index.html',
                     'app-codornices/huevos/index.html', 'app-codornices/carne/index.html',
                     'calculadora.html', 'hoja-registro-puesta.html'):
@@ -47,6 +60,40 @@ class Publicacion(unittest.TestCase):
 
     def test_salida_valida(self):
         self.assertEqual(self.errores(), [])
+
+    def test_rechaza_hash_incorrecto_en_activos_de_marca(self):
+        for rel in v.SHA256_ASSETS_MARCA_PUBLICADOS:
+            with self.subTest(asset=rel):
+                (self.raiz / rel).write_bytes(b'emblema antiguo')
+                errores = self.errores()
+                self.assertTrue(any(
+                    f'Contenido de marca inesperado en {rel}' in error
+                    for error in errores
+                ))
+
+    def test_rechaza_favicon_publicado_ausente(self):
+        (self.raiz / 'favicon.ico').unlink()
+        self.assertTrue(any(
+            'Falta un archivo de marca publicado: favicon.ico' in error
+            for error in self.errores()
+        ))
+
+    def test_decodificador_falla_si_falta_fuente_obligatoria(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(FileNotFoundError):
+                decodificador.restaurar_iconos(Path(tmp))
+
+    def test_decodificador_rechaza_bytes_no_aprobados(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            (raiz / 'favicon.ico.a85').write_bytes(
+                base64.a85encode(b'emblema antiguo', adobe=True))
+            (raiz / 'img').mkdir()
+            (raiz / 'img/favicon.png.a85').write_bytes(
+                (RAIZ_REPO / 'img/favicon.png.a85').read_bytes())
+            with self.assertRaisesRegex(ValueError, 'SHA-256 no aprobado'):
+                decodificador.restaurar_iconos(raiz)
+            self.assertFalse((raiz / 'favicon.ico').exists())
 
     def test_detecta_exclusion_por_prefijo_de_alias_y_razas(self):
         for ruta in ('tienda.html', 'comparativas.html'):

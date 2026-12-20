@@ -109,7 +109,7 @@ class TestArchivosPwa(unittest.TestCase):
         self.assertIn('peticion.method !== "GET"', sw)
         self.assertIn('url.origin !== self.location.origin', sw)
         self.assertIn('addEventListener("fetch"', sw)
-        self.assertIn('"gr-pwa-v1"', sw)
+        self.assertIn('"gr-pwa-v2"', sw)
 
     def test_registro_e_instalacion(self):
         js = (RAIZ / "js" / "pwa.js").read_text(encoding="utf-8")
