@@ -137,15 +137,15 @@
     },
     {
       "id": 12,
-      "pregunta": "Un huevo «claro» o infértil al ovoscopiar…",
+      "pregunta": "Al observar un huevo al trasluz solo ves la sombra de la yema, sin vasos visibles. ¿Qué puedes anotar con seguridad?",
       "opciones": [
-        "Tiene una red densa de venas",
-        "Se ve casi transparente, solo con sombra suave de yema, sin venas",
-        "Siempre tiene anillo de sangre",
-        "Hay que dejarlo hasta el día 21 por si acaso"
+        "El gallo no fecundó ese huevo",
+        "El embrión murió en los primeros días",
+        "El huevo se ve claro en esta revisión y la causa queda por confirmar",
+        "La temperatura de la incubadora detuvo el desarrollo"
       ],
-      "correcta": 1,
-      "explicacion": "Claro = sin desarrollo visible; se descarta."
+      "correcta": 2,
+      "explicacion": "Aviagen explica que tanto un huevo sin fecundar como uno con una pérdida embrionaria muy temprana pueden verse claros. Anota el día de la observación."
     },
     {
       "id": 13,
@@ -173,15 +173,15 @@
     },
     {
       "id": 15,
-      "pregunta": "Si dejas huevos claros (infértiles) dentro de la incubadora…",
+      "pregunta": "Pusiste a incubar 12 huevos, retiraste 2 y nacieron 9 pollitos vivos. ¿Qué porcentaje de nacimientos obtuviste sobre la carga inicial?",
       "opciones": [
-        "Nacen igual de bien",
-        "Ocupan sitio, gastan electricidad y falsean tu porcentaje de nacimiento",
-        "Mejoran la humedad automáticamente",
-        "Evitan que exploten los contaminados"
+        "75 %",
+        "90 %",
+        "25 %",
+        "Falta conocer cuántos huevos eran fértiles"
       ],
-      "correcta": 1,
-      "explicacion": "No van a nacer; distorsionan el cálculo de eclosión y desperdician capacidad."
+      "correcta": 0,
+      "explicacion": "La Universidad de Kentucky usa todos los huevos cargados al inicio. El resultado es 9 ÷ 12 × 100 = 75 %. El 90 % corresponde solo a los 10 que quedaron."
     },
     {
       "id": 16,
@@ -197,15 +197,15 @@
     },
     {
       "id": 17,
-      "pregunta": "Si al día 5–6 no ves claro el desarrollo en una cáscara oscura, ¿qué debes hacer?",
+      "pregunta": "El día 5 te cuesta ver el interior de un huevo de cáscara oscura y dudas de si hay desarrollo. ¿Qué haces?",
       "opciones": [
-        "Tirar el huevo siempre",
-        "Marcarlo, devolverlo y volver a ovoscopiar más tarde",
-        "Abrir la cáscara con un cuchillo",
-        "Bajar la temperatura a 30 °C"
+        "Registrarlo como infértil y retirarlo",
+        "Anotar una pérdida embrionaria confirmada",
+        "Descontarlo del total inicial de la tanda",
+        "Identificarlo, devolverlo a la incubadora y volver a revisarlo más adelante"
       ],
-      "correcta": 1,
-      "explicacion": "MSU: si dudas, devuélvelo y reprueba (p. ej. al día 7 o 14–16)."
+      "correcta": 3,
+      "explicacion": "La Universidad Estatal de Misisipi recomienda repetir la revisión si hay dudas. En los primeros días es más difícil distinguir el desarrollo a través de una cáscara oscura."
     },
     {
       "id": 18,

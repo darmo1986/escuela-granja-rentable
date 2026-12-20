@@ -10,15 +10,15 @@
       "opciones": [
         "Si no lo hueles, no hay amoníaco",
         "Solo se mide al final del lote",
-        "Ross y Cobb recomiendan < 10 ppm; si te pican los ojos ya está alto, pero hay que medirlo (tiras, tubos o medidor)",
+        "Puedes acostumbrarte al olor, así que necesitas medir la concentración",
         "El amoníaco mejora el crecimiento"
       ],
       "correcta": 2,
-      "explicacion": "El límite legal (explotaciones a > 33 kg/m²) es 20 ppm; ideal < 10. Quien está siempre dentro se acostumbra (UGA), por eso se mide."
+      "explicacion": "La Universidad de Kentucky explica que con el tiempo el olfato pierde sensibilidad al amoníaco."
     },
     {
       "id": 2,
-      "pregunta": "En granjas que trabajan por encima de 33 kg/m², ¿qué máximo de amoníaco fija la directiva europea?",
+      "pregunta": "En España, ¿qué límite de amoníaco fija el RD 692/2010 para las explotaciones sujetas a esa norma que superan los 33 kg de peso vivo por m²?",
       "opciones": [
         "20 ppm, medido a la altura de la cabeza de los pollos",
         "100 ppm",
@@ -26,19 +26,19 @@
         "20 ppm, medido a la altura del techo"
       ],
       "correcta": 0,
-      "explicacion": "Directiva 2007/43/CE (RD 692/2010): ≤ 20 ppm a la altura de la cabeza de los pollos. Ross y Cobb recomiendan < 10; el panel de la EFSA propone no pasar de 15."
+      "explicacion": "El anexo II del RD 692/2010 fija un máximo de 20 ppm a la altura de la cabeza de los pollos para esas densidades."
     },
     {
       "id": 3,
-      "pregunta": "¿Cuándo y dónde se mide el amoníaco?",
+      "pregunta": "Si la ventilación funciona por ciclos, ¿cuándo y dónde conviene medir el amoníaco?",
       "opciones": [
-        "Por la mañana temprano, antes de ventilar, en varios puntos y a la altura de los pollos",
+        "Justo antes del siguiente arranque programado, a la altura de la cabeza de los pollos",
         "A mediodía, con todo ventilado, a la altura de tu cara",
         "Solo en la puerta de la nave",
         "No hace falta medir: basta con el olfato"
       ],
       "correcta": 0,
-      "explicacion": "Es el peor momento del día. Quien está siempre dentro se acostumbra al olor (Universidad de Georgia), por eso hay que medirlo."
+      "explicacion": "La Universidad de Kentucky recomienda medir al nivel de las aves antes del siguiente arranque. Mantén el ciclo normal de ventilación."
     },
     {
       "id": 4,
@@ -126,63 +126,63 @@
     },
     {
       "id": 11,
-      "pregunta": "Sospechas de gripe aviar o de enfermedad de Newcastle. ¿Qué tienes que hacer?",
+      "pregunta": "En España, ¿qué haces si sospechas gripe aviar o enfermedad de Newcastle?",
       "opciones": [
         "Esperar una semana a ver si se pasa",
-        "Tratar con antibióticos por tu cuenta",
-        "Vender los pollos cuanto antes",
-        "Avisar sin esperar a los servicios veterinarios oficiales: son de declaración obligatoria"
+        "Esperar a que llegue el resultado del laboratorio",
+        "Avisar únicamente al proveedor de pollitos",
+        "Avisar inmediatamente a los servicios veterinarios oficiales"
       ],
       "correcta": 3,
-      "explicacion": "Ambas son de declaración obligatoria. Además, si las bajas se disparan o mueren varios sin síntomas previos, hay que llamar al veterinario ese mismo día."
+      "explicacion": "La Ley 8/2003 de sanidad animal exige comunicar la sospecha de una enfermedad de declaración obligatoria sin esperar la confirmación."
     },
     {
       "id": 12,
-      "pregunta": "¿Qué órgano ataca la enfermedad de Gumboro y a qué edad suele aparecer?",
+      "pregunta": "¿Qué órgano del sistema inmunitario afecta la enfermedad de Gumboro?",
       "opciones": [
-        "El hígado, solo en pollos adultos",
-        "Las patas, el primer día de vida",
-        "La bolsa de Fabricio, el órgano de las defensas del pollo joven, entre las 3 y las 6 semanas",
-        "Los ojos, solo en verano"
+        "El hígado",
+        "Las patas",
+        "La bolsa de Fabricio",
+        "Los ojos"
       ],
       "correcta": 2,
-      "explicacion": "Gumboro (birnavirus muy resistente) baja las defensas y deja al pollo expuesto a otras enfermedades. Prevención: bioseguridad y vacuna según el veterinario."
+      "explicacion": "El Manual veterinario MSD explica que el daño en la bolsa de Fabricio puede debilitar las defensas del pollo."
     },
     {
       "id": 13,
-      "pregunta": "¿Cuándo se vacuna habitualmente contra la enfermedad de Marek?",
+      "pregunta": "Al recibir pollitos, ¿qué información sobre vacunación pides a la planta de incubación?",
       "opciones": [
-        "A las seis semanas, en el agua",
-        "Nunca: no existe vacuna",
-        "Justo antes del sacrificio",
-        "En la incubadora: dentro del huevo o el primer día de vida"
+        "El calendario habitual de otro criadero",
+        "Las vacunas de la tanda anterior",
+        "Solo las vacunas que recibieron las reproductoras",
+        "Las vacunas que recibió el lote de pollitos que te entregan"
       ],
       "correcta": 3,
-      "explicacion": "Marek (herpesvirus) se contagia por el polvo y la caspa de las plumas; la vacuna se pone en la incubadora, dentro del huevo o el primer día."
+      "explicacion": "La guía de Alberta Farm Animal Care aconseja consultar al proveedor sobre la vacunación de las aves que recibes. Guarda la respuesta con el código del lote."
     },
     {
       "id": 14,
-      "pregunta": "La coccidiosis la causa un parásito, Eimeria. ¿Qué la favorece sobre todo?",
+      "pregunta": "¿Qué situación puede favorecer la coccidiosis en los pollos?",
       "opciones": [
-        "La cama húmeda y templada, donde los ooquistes se vuelven infectivos en pocos días",
+        "Que la cama esté húmeda y templada",
         "La luz natural",
         "El alimento en migaja",
         "La malla electrosoldada"
       ],
       "correcta": 0,
-      "explicacion": "Señales: pollos erizados que comen menos y diarrea a veces con sangre. Prevención: cama seca, buenos bebederos, densidad correcta y anticoccidianos en el alimento o vacuna."
+      "explicacion": "El Manual veterinario MSD explica que la humedad y la temperatura influyen en el desarrollo del parásito. La cama húmeda por sí sola no confirma la enfermedad."
     },
     {
       "id": 15,
-      "pregunta": "Pollitos de la primera semana débiles, con la tripa hinchada y el ombligo húmedo y rojizo. ¿Qué es lo más probable?",
+      "pregunta": "Ves pollitos débiles con el ombligo inflamado. Al avisar al veterinario, ¿qué información le das?",
       "opciones": [
-        "Onfalitis: infección del ombligo, casi siempre por falta de higiene en la incubadora o huevos sucios",
-        "Ascitis",
-        "Golpe de calor",
-        "Enfermedad de Marek"
+        "Edad, número de afectados, cuándo empezó y qué cambios observaste",
+        "Solo el nombre de la enfermedad que sospechas",
+        "Solo la temperatura actual del gallinero",
+        "El número de pollitos comprados, sin indicar cuántos están afectados"
       ],
       "correcta": 0,
-      "explicacion": "La onfalitis aparece la primera semana; la prevención está en la higiene de la incubadora y de los huevos (lección 3)."
+      "explicacion": "La guía de ACIAR recomienda reunir los antecedentes del lote. Describe lo observado y deja el diagnóstico al veterinario."
     },
     {
       "id": 16,
@@ -190,59 +190,59 @@
       "opciones": [
         "Una infección del ombligo",
         "Un parásito del intestino",
-        "Acumulación de líquido en el abdomen porque el corazón y los pulmones no dan abasto con un crecimiento tan rápido",
+        "Acumulación de líquido en cavidades del cuerpo, como el abdomen",
         "Una enfermedad de la piel por la cama"
       ],
       "correcta": 2,
-      "explicacion": "La empeoran el frío, la mala ventilación y la altitud. Prevención: buena ventilación sin frío, buen aire y no forzar el crecimiento."
+      "explicacion": "El Manual veterinario MSD describe varias causas posibles de ascitis. Corresponde al veterinario determinar la causa."
     },
     {
       "id": 17,
-      "pregunta": "Aparecen muertos boca arriba pollos sanos y grandes, muchas veces machos, a veces tras un aleteo breve. ¿Qué es?",
+      "pregunta": "Encuentras varias aves muertas de forma inesperada, algunas boca arriba. ¿Cómo procedes?",
       "opciones": [
-        "Coccidiosis",
-        "Síndrome de muerte súbita",
-        "Ataque de zorro",
-        "Falta de agua"
+        "Das por confirmada la causa por la posición del cuerpo",
+        "Avisas de inmediato al veterinario e indicas cuántas encontraste y cuándo",
+        "Esperas al recuento semanal para comunicar las bajas",
+        "Atribuyes todas las muertes al crecimiento rápido"
       ],
       "correcta": 1,
-      "explicacion": "Está ligado al crecimiento muy rápido y a fallos del corazón. Prevención: programa de luz con horas de oscuridad, evitar sustos y estrés y no forzar el crecimiento."
+      "explicacion": "El Manual veterinario MSD explica que el diagnóstico de muerte súbita requiere más información que la postura del ave. Comunica las bajas de inmediato."
     },
     {
       "id": 18,
-      "pregunta": "En España, ¿qué se necesita para tratar un lote con antibióticos?",
+      "pregunta": "En España, ¿qué documento necesitas para comprar antibióticos para tu lote de pollos?",
       "opciones": [
-        "Solo hace falta si los pollos son ecológicos",
-        "Basta con lo que sobró del lote anterior",
-        "Receta veterinaria tras examinar a los animales; la prescripción se comunica a PRESVET y hay que respetar el tiempo de espera antes del sacrificio",
-        "Nada, se compran libremente"
+        "La factura de compra del alimento",
+        "La receta del lote anterior",
+        "Una receta veterinaria para ese lote",
+        "El certificado de origen de los pollitos"
       ],
       "correcta": 2,
-      "explicacion": "Reglamento (UE) 2019/6 y RD 666/2023: receta, sin uso preventivo rutinario ni para crecer, comunicación a PRESVET, tiempo de espera."
+      "explicacion": "El Reglamento (UE) 2019/6, artículos 34 y 105, exige prescripción para los antimicrobianos veterinarios y una evaluación de los animales."
     },
     {
       "id": 19,
-      "pregunta": "¿Qué es el tiempo de espera de un medicamento?",
+      "pregunta": "¿Qué es el tiempo de espera de un medicamento en animales destinados a producir alimentos?",
       "opciones": [
         "El tiempo que tarda el veterinario en venir",
-        "Los días que dura la caja de la vacuna",
-        "El tiempo que debe pasar entre la última dosis y el sacrificio para que no queden residuos en la carne",
+        "El plazo de validez de la receta",
+        "El intervalo mínimo entre la última administración y la obtención de alimentos del animal",
         "El tiempo entre dos lotes"
       ],
       "correcta": 2,
-      "explicacion": "Lo marcan la receta y el prospecto. Si el pollo se sacrifica antes, esa carne no puede ir al consumo: apunta tratamiento, fecha y tiempo de espera."
+      "explicacion": "El artículo 4.34 del Reglamento (UE) 2019/6 busca evitar residuos en cantidades nocivas para la salud pública. Respeta el tiempo de espera indicado en la receta."
     },
     {
       "id": 20,
-      "pregunta": "Vas a vacunar en el agua de bebida. ¿Qué es correcto?",
+      "pregunta": "El registro de vacunación del lote está incompleto. ¿Qué haces antes de decidir cómo continuar?",
       "opciones": [
-        "Añadir más cloro para que la vacuna dure",
-        "Cortar el cloro unas 48 h antes, usar estabilizante, que se la beban en 1,5–2 horas y mantener la cadena de frío",
-        "Dejar la vacuna al sol para que se active",
-        "Vacunar solo a los pollos enfermos"
+        "Copias el registro de otro lote de la misma edad",
+        "Confirmas los datos con el proveedor y revisas los antecedentes con el veterinario",
+        "Das por hecho que el lote recibió todas las vacunas habituales",
+        "Consideras que ninguna de las aves fue vacunada"
       ],
       "correcta": 1,
-      "explicacion": "Ross y Cobb: el cloro inactiva la vacuna; estabilizante, 90–120 min de consumo, frío según el prospecto. El programa lo decide el veterinario."
+      "explicacion": "Alberta Farm Animal Care recomienda consultar al proveedor y hablar con el veterinario. Un dato ausente no demuestra si el lote recibió o no una vacuna."
     }
   ]
 }

@@ -114,27 +114,27 @@
     },
     {
       "id": 10,
-      "pregunta": "Tu lote es de 100 aves. ¿Qué plazas orienta la L02 para enfermería y cuarentena?",
+      "pregunta": "Vas a recibir juntas 25 pollitas y tienes 20 plazas de cuarentena. ¿Qué debes resolver antes de que lleguen?",
       "opciones": [
-        "Ninguna: con 100 aves no hacen falta",
-        "Unas 5 plazas de enfermería y unas 20 de cuarentena",
-        "50 de enfermería y 50 de cuarentena",
-        "1 de enfermería y 1 de cuarentena"
+        "Reservar las 20 plazas solo para las que se vean enfermas",
+        "Ajustar la compra o preparar las cinco plazas de cuarentena que faltan",
+        "Contar las plazas de aves heridas como si fueran de cuarentena",
+        "Dejar que las cinco restantes entren directamente con el lote habitual"
       ],
       "correcta": 1,
-      "explicacion": "Estimación práctica: enfermería para un 5 % del lote y cuarentena para tu mayor compra, alrededor del 20 %. En 100 aves: 5 y 20."
+      "explicacion": "Faltan cinco plazas. Como explica la Universidad de California en Davis, las aves recién llegadas deben mantenerse separadas del lote aunque parezcan sanas. Las cifras son de este ejercicio."
     },
     {
       "id": 11,
-      "pregunta": "¿Dónde se coloca la zona de cuarentena respecto al gallinero principal?",
+      "pregunta": "¿Cómo preparas la cuarentena antes de incorporar aves al lote habitual?",
       "opciones": [
-        "Pegada al gallinero, para vigilarla sin caminar",
-        "Dentro del mismo gallinero, separada solo por una cuerda",
-        "Lejos, a unos 30 metros, a sotavento y con equipo propio",
-        "En cualquier sitio, si se limpia una vez al mes"
+        "Compartes comederos con el lote habitual",
+        "Reservas un extremo del mismo comedero",
+        "Preparas una zona separada con bebederos y equipo de uso exclusivo",
+        "Preparas la zona cuando aparezca el primer signo de enfermedad"
       ],
       "correcta": 2,
-      "explicacion": "Distancia, sotavento y material propio reducen el contagio. La cuarentena de aves nuevas dura unos 30 días. El orden del día es sanas, luego cuarentena y al final enfermería."
+      "explicacion": "La Universidad de California en Davis recomienda contar desde la llegada con una zona separada y equipo propio para evitar el contacto con el lote habitual."
     },
     {
       "id": 12,
@@ -414,15 +414,15 @@
     },
     {
       "id": 35,
-      "pregunta": "Si dejas dentro los huevos claros, sin desarrollo, ¿qué consecuencia señala la L03?",
+      "pregunta": "Pusiste a incubar 24 huevos. Retiraste 4 durante la incubación y nacieron 15 pollitos vivos. ¿Qué porcentaje nació sobre la carga inicial?",
       "opciones": [
-        "Nacen igual de bien que el resto",
-        "Suben la humedad ellos solos",
-        "Ocupan sitio, gastan luz y falsean el porcentaje de nacimiento",
-        "Evitan que se estropeen los huevos contaminados"
+        "75 %",
+        "83,3 %",
+        "62,5 %",
+        "No se puede calcular sin conocer la fertilidad"
       ],
       "correcta": 2,
-      "explicacion": "Un claro no va a nacer. Conviene sacarlo. Un huevo podrido, además, puede reventar y contaminar la tanda."
+      "explicacion": "Según la Universidad de Kentucky, los nacimientos sobre la carga inicial se calculan con todos los huevos que entraron. Son 15 ÷ 24 × 100 = 62,5 %. Usar los 20 restantes daría 75 % sobre otro grupo. Un huevo claro por sí solo no confirma infertilidad, como explica Aviagen."
     },
     {
       "id": 36,
@@ -498,15 +498,15 @@
     },
     {
       "id": 42,
-      "pregunta": "Tu medidor marca 25 ppm de amoníaco al entrar por la mañana. ¿Cómo está?",
+      "pregunta": "En una nave española sujeta al anexo II del Real Decreto 692/2010, el medidor indica 25 ppm de amoníaco a la altura de la cabeza de los pollos. ¿Cómo interpretas el dato?",
       "opciones": [
-        "Bien: 25 ppm queda por debajo del ideal de 10 ppm",
-        "Alto: lo ideal es menos de 10 ppm y el límite legal, por encima de 33 kg/m², es 20 ppm",
-        "Bajo: hay que cerrar la ventilación",
-        "Da igual: el amoníaco no se mide, solo se huele"
+        "Está por debajo de 20 ppm",
+        "Supera en 5 ppm el máximo de 20 ppm aplicable a esa nave",
+        "Coincide con el máximo de 20 ppm",
+        "Hay que decidirlo solo por el olor"
       ],
       "correcta": 1,
-      "explicacion": "Ross y Cobb orientan menos de 10 ppm. Si te pican los ojos, está alto. Se mide por la mañana, antes de ventilar, a la altura de los pollos."
+      "explicacion": "El anexo II, apartado 2.a, del Real Decreto 692/2010 fija un máximo de 20 ppm en las condiciones que regula. Registra el lugar y la hora de la medición sin interrumpir la ventilación mínima."
     },
     {
       "id": 43,
@@ -642,15 +642,15 @@
     },
     {
       "id": 54,
-      "pregunta": "Ves una gallina con una herida que sangra. ¿Qué haces primero, según la L02?",
+      "pregunta": "Una ponedora tiene una herida que sangra y el grupo la sigue picoteando. ¿Cuál es la prioridad?",
       "opciones": [
-        "La dejas en el lote para que el grupo la respete",
-        "La pasas a la enfermería, le tapas la herida y bajas la luz a unos 5–10 lux",
-        "Subes la luz para vigilarla mejor dentro del grupo",
-        "Le das más grano y la devuelves enseguida con las demás"
+        "Esperar a que termine el reparto de alimento",
+        "Proteger al ave de nuevas agresiones y solicitar atención veterinaria inmediata",
+        "Esperar a que otra ave presente el mismo problema",
+        "Completar el informe de producción antes de pedir ayuda"
       ],
       "correcta": 1,
-      "explicacion": "La sangre atrae al resto. Además de aislarla, la L02 añade enriquecimiento y más comederos. Si hay síntomas en el lote, llama al veterinario."
+      "explicacion": "El Real Decreto 348/2000 de España contempla atención inmediata y separación si procede. La prioridad es proteger al ave y pedir ayuda. Registra lo observado sin retrasar la atención."
     },
     {
       "id": 55,
@@ -690,15 +690,15 @@
     },
     {
       "id": 58,
-      "pregunta": "¿Cuál de estas combinaciones es una señal de que el gallinero de ponedoras va por encima de su capacidad, según la L02?",
+      "pregunta": "Varias gallinas tienen plumas rotas y algunas no consiguen llegar al comedero. ¿Qué haces?",
       "opciones": [
-        "Todas comen a la vez y la cama está suelta",
-        "Amoníaco, plumas rotas y huevos en el suelo",
-        "Las bajas han bajado y nadie jadea",
-        "La luz ronda las 14 horas y los nidos se usan"
+        "Das por confirmada una enfermedad concreta",
+        "Revisas el acceso al alimento, el espacio y los cambios de manejo, y registras lo observado",
+        "Calculas el número exacto de aves que sobran a partir de las plumas rotas",
+        "Das por hecho que todas comen si queda alimento en el comedero"
       ],
       "correcta": 1,
-      "explicacion": "La L02 también cuenta como sobrecarga que no coman todas a la vez, las aves rezagadas, el jadeo y el aumento de bajas. Con varias señales, quita aves o amplía."
+      "explicacion": "La guía británica de bienestar de ponedoras señala que cada ave debe tener acceso al alimento. Investiga el picaje con el veterinario antes de atribuirlo a una causa."
     },
     {
       "id": 59,
