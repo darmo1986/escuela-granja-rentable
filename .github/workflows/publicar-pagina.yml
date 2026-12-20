@@ -39,6 +39,12 @@ jobs:
           python3 blog/pruebas/test_sin_tienda.py
           node blog/pruebas/test_alias_tienda.cjs
 
+      - name: Generar y validar el mapa estático de ayudas avícolas
+        run: |
+          python3 blog/generar_ayudas.py
+          python3 blog/generar_ayudas.py --check
+          python3 blog/pruebas/test_ayudas_avicultura.py
+
       - name: Preparar Pages
         uses: actions/configure-pages@v5
 

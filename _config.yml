@@ -34,6 +34,7 @@ exclude:
   - blog/plantillas
   - blog/pruebas
   - blog/generar.py
+  - blog/generar_ayudas.py
   - blog/iconos_pwa.py
   - blog/aplicar_pwa.py
   - blog/sin_tienda.py
