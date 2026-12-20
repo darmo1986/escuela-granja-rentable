@@ -962,8 +962,39 @@ def quitar_comprar(html):
     return re.sub(r'\n?<a class="btn gold js-comprar"[^>]*>\s*Comprar\s*</a>', "", html)
 
 
+def limpiar_enlaces_comerciales_comunes(html):
+    """Retira afiliación y correo de ventas solo de los componentes comunes."""
+    def limpiar_acciones(m):
+        def conservar_o_quitar(enlace):
+            return "" if re.search(r'afiliad|ebooks|tienda|comparativ|amazon|amzn|condiciones de venta', enlace.group(0), re.I) else enlace.group(0)
+        return re.sub(r'<a\b[^>]*>[\s\S]*?</a>', conservar_o_quitar, m.group(0), flags=re.I)
+
+    html = re.sub(r'<div class="top-actions">[\s\S]*?</div>', limpiar_acciones, html, count=1, flags=re.I)
+
+    def limpiar_pie(m):
+        pie = m.group(0)
+        destinos = re.compile(r'afiliados|ebooks|tienda|comparativas|condiciones-(?:venta|afiliados)|amazon|amzn', re.I)
+        etiquetas = re.compile(r'afiliad|ebooks|tienda|comparativ|gu[ií]as en pdf|condiciones de venta|condiciones de afiliados|amazon|amzn|ropa y regalos', re.I)
+
+        def quitar_elemento(coincidencia):
+            bloque = coincidencia.group(0)
+            return "" if destinos.search(bloque) or etiquetas.search(bloque) else bloque
+
+        pie = re.sub(r'\s*<li>\s*<a\b[^>]*>[\s\S]*?</a>\s*</li>', quitar_elemento, pie, flags=re.I)
+        pie = re.sub(
+            r'<div>\s*<p class="foot-brand">[^<]*(?:ebooks|tienda|afiliad|comparativ|gu[ií]as en pdf)[^<]*</p>\s*<ul>[\s\S]*?</ul>\s*</div>',
+            "", pie, flags=re.I)
+        pie = re.sub(r'<a\b[^>]*>[\s\S]*?</a>', quitar_elemento, pie, flags=re.I)
+        pie = re.sub(
+            r'\s*<p>\s*<!--email_off-->\s*<a\b[^>]*href=["\']mailto:ventas@granjarentable\.com["\'][^>]*>[^<]*</a>\s*<!--/email_off-->\s*</p>',
+            "", pie, flags=re.I)
+        return pie
+
+    return re.sub(r'<footer\b[^>]*>[\s\S]*?</footer>', limpiar_pie, html, flags=re.I)
+
+
 def aplicar_menu(html, rel, menu_html, pie_html, hay_posts):
-    html = quitar_comprar(html)
+    html = limpiar_enlaces_comerciales_comunes(quitar_comprar(html))
     # Los pies estáticos anteriores al blog omitían el segundo apellido.
     # Solo se normalizan sus dos firmas, sin cambiar créditos del contenido.
     def firma_pie(m):
@@ -2506,7 +2537,7 @@ def paginas_html(raiz):
             continue
         if rel.startswith("blog/") and rel not in GUIAS_HTML_SITEMAP:
             continue
-        if rel.startswith("noticias/"):
+        if rel.startswith("noticias/") and rel != "noticias/index.html":
             continue
         yield rel, ruta
 
