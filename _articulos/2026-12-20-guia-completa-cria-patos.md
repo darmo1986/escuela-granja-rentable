@@ -42,7 +42,7 @@ Elegir bien la raza define desde el primer día el espacio, la altura del cercad
 | **Khaki Campbell** | Puesta de huevos | 250–300 huevos/año en buenas líneas | Ligera, activa, excelente forrajeadora; no suele encluecar bien |
 | **Corredor Indio (Indian Runner)** | Puesta y control de plagas | 200–280 huevos/año | Postura erguida, muy caminadora, nerviosa si se la acorrala |
 | **Pato Pekín (Pekin)** | Carne de engorde rápido | Alcanza peso de faena en 7–10 semanas | Muy dócil, **no vuela** (cercado bajo), alto consumo de agua |
-| **Pato Muscovy / criollo (*Cairina moschata*)** | Carne magra y doble propósito | Carne más magra; buena madre clueca | **Vuela con facilidad**, silencioso (no grazna), **35 días de incubación** |
+| **Pato Muscovy / criollo** (*Cairina moschata*) | Carne magra y doble propósito | Carne más magra; buena madre clueca | **Vuela con facilidad**, silencioso (no grazna), **35 días de incubación** |
 | **Rouen** | Doble propósito / carne lenta | Crecimiento más pausado que el Pekín | Pesado y tranquilo, útil en pequeños corrales mixtos |
 
 ### Diferencias fundamentales entre criar patos y criar gallinas
@@ -105,7 +105,7 @@ Los patitos crecen y empluman rápido, por lo que necesitan calor artificial dur
 
 - **Fotoperiodo en ponedoras:** las patas ponedoras responden bien a unas 14–16 horas de luz al día en temporada de puesta. Por la noche, deja una luz piloto muy tenue si el grupo se asusta con facilidad (los patos tienden al pánico nocturno ante ruidos o linternas).
 - **Proporción macho/hembra:** mantén **1 macho por cada 4–6 hembras** en razas ligeras (Khaki Campbell, Corredor Indio) y **1 macho por cada 3–5 hembras** en razas pesadas (Pekín, Muscovy). Demasiados machos estresan y lastiman a las hembras durante la cópula, especialmente en el agua.
-- **Incubación:** los huevos de pato común (*Anas platyrhynchos*: Pekín, Khaki Campbell, Corredor Indio, Rouen) tardan **28 días** en nacer; los de **pato Muscovy (*Cairina moschata*) tardan 35 días**. En incubadora de aire forzado se trabaja en torno a **37,5 °C**, con humedad ligeramente más alta que en gallinas (55–60 % en incubación y 70–75 % en eclosión) y refrescado/pulverizado según el manual de tu incubadora.
+- **Incubación:** los huevos de pato común (*Anas platyrhynchos*: Pekín, Khaki Campbell, Corredor Indio, Rouen) tardan **28 días** en nacer; los de **pato Muscovy** (*Cairina moschata*) **tardan 35 días**. En incubadora de aire forzado se trabaja en torno a **37,5 °C**, con humedad ligeramente más alta que en gallinas (55–60 % en incubación y 70–75 % en eclosión) y refrescado/pulverizado según el manual de tu incubadora.
 
 ## Limpieza, control de humedad y bioseguridad
 
@@ -137,8 +137,8 @@ Intoxicación grave producida por la toxina de *Clostridium botulinum*, que prol
 ### 3. Deficiencia de niacina y problemas locomotores (pododermatitis y *angel wing*)
 
 - **Déficit de niacina:** frecuente en patitos alimentados con pienso de pollitos de gallina sin suplementación; provoca debilidad, temblores al caminar y patas arqueadas.
-- **Pododermatitis (*bumblefoot*):** costras negras e inflamación en las almohadillas plantares por pisar suelos abrasivos (hormigón rugoso, grava cortante) o camas húmedas cargadas de estiércol.
-- **Ala de ángel (*angel wing*):** giro hacia fuera de las puntas de las alas en patos jóvenes asociado a dietas desequilibradas (exceso de proteína/energía en crecimiento o pan blanco en parques).
+- **Pododermatitis** (*bumblefoot*): costras negras e inflamación en las almohadillas plantares por pisar suelos abrasivos (hormigón rugoso, grava cortante) o camas húmedas cargadas de estiércol.
+- **Ala de ángel** (*angel wing*): giro hacia fuera de las puntas de las alas en patos jóvenes asociado a dietas desequilibradas (exceso de proteína/energía en crecimiento o pan blanco en parques).
 - **Prevención:** dieta formulada por fases, cama seca y mullida, superficies sin aristas y consulta al veterinario avícola ante cualquier cojera.
 
 ### 4. Aspergilosis y enfermedades bacterianas (*Riemerella anatipestifer*, *Pasteurella*)
