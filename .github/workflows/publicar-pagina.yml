@@ -39,6 +39,9 @@ jobs:
           python3 blog/pruebas/test_sin_tienda.py
           node blog/pruebas/test_alias_tienda.cjs
 
+      - name: Restaurar iconos y banners desde ASCII85
+        run: python3 blog/decodificar_iconos.py
+
       - name: Preparar Pages
         uses: actions/configure-pages@v5
 
