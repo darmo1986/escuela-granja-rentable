@@ -36,7 +36,7 @@ Predomina el plumaje negro, pero puede haber plumas claras o doradas en el cuell
 
 ### Si encuentras huevos fuera del nidal
 
-Embrapa y la Universidad Federal de Piauí observaron huevos en el suelo en una granja de Nazária. Eso describe un lote, no a todas las Canela-Preta. Si ocurre en tu corral, anota cuántos huevos encuentras fuera antes de cambiar una sola cosa del nidal. Sigue esta [prueba de una semana](https://granjarentable.com/blog/nidos-gallinas-ponedoras.html#apartado-prueba-de-una-semana). [2]
+Embrapa y la Universidad Federal de Piauí observaron huevos en el suelo en una granja de Nazária. Eso describe un lote, no a todas las Canela-Preta. Si ocurre en tu corral, anota cuántos huevos encuentras fuera antes de cambiar una sola cosa del nidal. Sigue esta [prueba de una semana](https://granjarentable.com/blog/nidos-gallinas-ponedoras.html#apartado-como-saber-si-el-cambio-ayudo). [2]
 
 ## Consejo práctico
 
