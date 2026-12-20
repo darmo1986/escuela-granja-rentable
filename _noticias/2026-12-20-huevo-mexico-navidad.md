@@ -1,6 +1,6 @@
 ---
-titulo: "El huevo llega a 50 pesos el kilo en México antes de Navidad"
-descripcion: "En Pachuca el kilo de huevo se vende hasta en 50 pesos en las tienditas de barrio, frente a 35 en el mercado: la demanda de diciembre aprieta y la brecha entre mayoreo y menudeo marca lo que se queda en la cadena."
+titulo: "El huevo llega a 50 pesos el kilo en México"
+descripcion: "En Pachuca el kilo de huevo se vende hasta en 50 pesos en las tienditas de barrio, frente a 35 en el mercado: diciembre aprieta el precio."
 fecha: 2026-12-20
 borrador: false
 imagen: img/blog/noticia-huevo-mexico-navidad.webp
