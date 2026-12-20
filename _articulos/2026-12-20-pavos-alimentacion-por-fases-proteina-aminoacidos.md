@@ -175,7 +175,7 @@ Con esos datos puedes comparar lotes y decidir si un cambio de pienso o de manej
 - **Problemas de patas:** pueden relacionarse con el crecimiento, el suelo o desequilibrios nutricionales; consulta al veterinario avícola.
 - **Pienso con moho:** descártalo; los mohos pueden producir toxinas perjudiciales.
 
-Si aparecen muertes repentinas o signos compatibles con gripe aviar o enfermedad de Newcastle, **aísla a las aves y avisa a las autoridades de sanidad animal**.
+Si aparecen muertes repentinas o signos compatibles con gripe aviar o enfermedad de Newcastle, **aísla a las aves y avisa a las autoridades de sanidad animal** y al veterinario avícola.
 
 ## Preguntas frecuentes
 
@@ -199,12 +199,7 @@ Porque es uno de los aminoácidos esenciales que primero limitan el crecimiento 
 
 No. El forraje complementa la dieta, pero los pavos necesitan un pienso completo equilibrado para cada fase.
 
-## Fuentes y referencias
-
-- **Poultry Hub Australia (University of New England):** [Nutrient requirements of turkeys](https://www.poultryhub.org/all-about-poultry/nutrition/nutrient-requirements-of-turkeys) — tabla de nutrientes por fase (Leeson y Summers).
-- **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — piensos, consumo orientativo y agua.
-- **Merck Veterinary Manual:** [Nutritional Requirements of Poultry](https://www.merckvetmanual.com/poultry/nutrition-and-management-poultry/nutritional-requirements-of-poultry) — principios generales de nutrición avícola.
-- **Crédito fotográfico:** Pieter Delicaat, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pute_Meleagris_gallopavo_domesticus_Kalkar_PM230809_01.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).## Almacenamiento y conservación del pienso
+## Almacenamiento y conservación del pienso
 
 Un pienso de buena calidad puede estropearse si se almacena mal:
 
@@ -232,4 +227,9 @@ Anota la fecha de cada cambio de fase para relacionarla con el crecimiento del l
 - ¿Incluye algún aditivo regulado y qué periodo de retirada indica la etiqueta?
 - ¿Cuáles son las condiciones de conservación recomendadas?
 
+## Fuentes y referencias
 
+- **Poultry Hub Australia (University of New England):** [Nutrient requirements of turkeys](https://www.poultryhub.org/all-about-poultry/nutrition/nutrient-requirements-of-turkeys) — tabla de nutrientes por fase (Leeson y Summers).
+- **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — piensos, consumo orientativo y agua.
+- **Merck Veterinary Manual:** [Nutritional Requirements of Poultry](https://www.merckvetmanual.com/poultry/nutrition-and-management-poultry/nutritional-requirements-of-poultry) — principios generales de nutrición avícola.
+- **Crédito fotográfico:** Pieter Delicaat, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pute_Meleagris_gallopavo_domesticus_Kalkar_PM230809_01.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).

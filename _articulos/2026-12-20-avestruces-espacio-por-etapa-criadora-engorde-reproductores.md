@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.webp"
 imagen_og: "img/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores-og.webp"
-imagen_alt: "Dos avestruces caminando en un parque amplio de tierra con cercado al fondo"
-imagen_credito: "Foto: Ad Meskens, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oudtshoorn_Ostrich_Farm_02.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Avestruz de plumaje oscuro y cuello largo desnudo de pie en un parque de hierba junto a un cercado de malla"
+imagen_credito: "Foto: Stephan van Helden, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strau%C3%9Fengehege_oberhalb_des_Geiersgrunds_zwischen_Priesendorf_und_Trunstadt.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:
@@ -258,4 +258,4 @@ La FAO advierte de que puede provocar crecimiento lento, acumulación de enferme
 - **FAO (M. M. Shanawany y J. H. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — espacio en criadora, hacinamiento, ejercicio, diseño de corrales y superficie de parques de reproductores.
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) y [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites).
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) y [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds).
-- **Crédito fotográfico:** Ad Meskens, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oudtshoorn_Ostrich_Farm_02.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Crédito fotográfico:** Stephan van Helden, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strau%C3%9Fengehege_oberhalb_des_Geiersgrunds_zwischen_Priesendorf_und_Trunstadt.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
