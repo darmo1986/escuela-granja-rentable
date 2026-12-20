@@ -30,39 +30,39 @@
     },
     {
       "id": 3,
-      "pregunta": "¿Cuál es la densidad máxima base para pollos de engorde según la Directiva 2007/43/CE y el RD 692/2010?",
+      "pregunta": "En España, si el Real Decreto 692/2010 se aplica a tu explotación, ¿cuál es el límite general de peso vivo por m² útil sin autorización para superarlo?",
       "opciones": [
-        "33 kg/m² (39 o 42 solo cumpliendo condiciones adicionales)",
-        "10 kg/m²",
-        "No existe límite",
+        "33 kg/m²",
+        "39 kg/m²",
+        "42 kg/m²",
         "50 kg/m²"
       ],
       "correcta": 0,
-      "explicacion": "Base 33 kg/m²; 39 kg/m² con documentación y condiciones ambientales; 42 kg/m² con además mortalidad baja en 7 lotes."
+      "explicacion": "El artículo 5 fija 33 kg/m² en todo momento. Para superar ese límite se necesitan autorización y requisitos adicionales. El artículo 2 indica qué explotaciones quedan fuera."
     },
     {
       "id": 4,
-      "pregunta": "Con pollos que salen a 2,5 kg y una densidad de 30 kg/m², ¿cuántos caben en 20 m²?",
+      "pregunta": "En un ejercicio con 20 m² útiles y 30 kg de peso vivo por m², ¿cuántos pollos de 2,5 kg corresponden a ese peso total?",
       "opciones": [
-        "50",
+        "200",
         "240",
         "600",
-        "1.000"
+        "720"
       ],
       "correcta": 1,
-      "explicacion": "30 ÷ 2,5 = 12 pollos/m²; 12 × 20 m² = 240 pollos."
+      "explicacion": "20 × 30 = 600 kg de peso vivo. Al dividir 600 entre 2,5 resultan 240 pollos. Si cada uno pesara 3 kg, el mismo total correspondería a 200 aves. La densidad del ejercicio es un supuesto."
     },
     {
       "id": 5,
-      "pregunta": "Para vender pollo «campero», ¿cuánto parque exterior mínimo necesita cada pollo?",
+      "pregunta": "Para la mención «campero» en la carne de pollo de la Unión Europea, ¿qué superficie mínima de parque exterior corresponde a cada pollo?",
       "opciones": [
-        "10 cm² por pollo",
-        "Al menos 1 m² por pollo (2 m² en campero tradicional)",
-        "Solo un patio de cemento",
-        "Ninguno"
+        "0,5 m²",
+        "1 m²",
+        "2 m²",
+        "4 m²"
       ],
       "correcta": 1,
-      "explicacion": "Campero: ≤ 13 pollos/m² y ≤ 27,5 kg/m² dentro, ≥ 1 m² de parque por pollo y ≥ 56 días; tradicional: 2 m² y ≥ 81 días."
+      "explicacion": "El anexo VI del Reglamento Delegado (UE) 2026/343 exige al menos 1 m² por pollo para «campero» y 2 m² para «campero tradicional». También importan la edad, el acceso al parque, la vegetación y la alimentación."
     },
     {
       "id": 6,

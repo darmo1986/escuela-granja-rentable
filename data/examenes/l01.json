@@ -37,7 +37,7 @@
         "Menos del 5 %"
       ],
       "correcta": 2,
-      "explicacion": "La FAO indica que el alimento representa entre el 60 y el 80 % del costo de insumos."
+      "explicacion": "La FAO sitúa ese intervalo en la producción comercial intensiva. Para tu lote, divide el gasto en alimento entre el gasto total en insumos del mismo período y multiplica por 100."
     },
     {
       "id": 4,
@@ -53,15 +53,15 @@
     },
     {
       "id": 5,
-      "pregunta": "Según objetivos orientativos de Cobb 500 citados, ¿qué peso y conversión se mencionan hacia el día 35?",
+      "pregunta": "Según la tabla de Cobb 500 de 2022 para lotes mixtos, ¿qué peso y conversión alimenticia acumulada corresponden al día 35?",
       "opciones": [
-        "Unos 1,0 kg con conversión 3,5",
-        "Unos 2,2 kg con conversión cercana a 1,5",
-        "Unos 5 kg con conversión 1,0",
-        "No se menciona ninguna cifra"
+        "3,278 kg y 1,555",
+        "2,521 kg y 1,441",
+        "3,278 kg y 1,441",
+        "2,521 kg y 1,555"
       ],
       "correcta": 1,
-      "explicacion": "Se citan ~2,2 kg hacia el día 35 con FCR cercano a 1,5 (objetivo de catálogo, no garantía)."
+      "explicacion": "La tabla de Cobb 500 para lotes mixtos indica 2,521 kg y 1,441 al día 35. Los valores de 3,278 kg y 1,555 corresponden al día 42. Verifica siempre la edad y la línea."
     },
     {
       "id": 6,
@@ -77,15 +77,15 @@
     },
     {
       "id": 7,
-      "pregunta": "¿Cuándo suele llegar el primer ingreso en engorde con líneas comerciales y buen manejo?",
+      "pregunta": "Vas a iniciar un lote de engorde para venderlo. ¿Qué conviene confirmar antes de comprar los pollitos?",
       "opciones": [
-        "En cinco a ocho semanas",
-        "En un año",
-        "En tres años",
-        "Al día siguiente de comprar los pollitos"
+        "Quién comprará el lote, en qué presentación, qué cantidad necesita y cuándo pagará",
+        "Solo el día en que los pollos podrían alcanzar el peso previsto",
+        "Solo la cantidad de pollitos disponibles en la incubadora",
+        "Cuántos pollos vendió otro criador en un mercado distinto"
       ],
       "correcta": 0,
-      "explicacion": "El engorde es el camino más rápido: a menudo 5–8 semanas."
+      "explicacion": "La FAO explica que la demanda depende de las preferencias del mercado. Habla con el comprador para comprobar qué necesita y cuándo te pagará."
     },
     {
       "id": 8,
@@ -113,19 +113,19 @@
     },
     {
       "id": 10,
-      "pregunta": "Según la ficha de ISA Brown citada, ¿cuántos huevos por gallina alojada se orientan entre las semanas 18 y 100?",
+      "pregunta": "Una ficha llega a la semana 72 y otra a la 100. ¿Qué debes comparar para elegir una línea por su producción?",
       "opciones": [
-        "Unos 50",
-        "Unos 150",
-        "Unos 476",
-        "Unos 900"
+        "Los totales publicados, aunque se hayan contado durante períodos distintos",
+        "El porcentaje de puesta de un día y los huevos acumulados de todo un ciclo",
+        "Los huevos por ave alojada durante las mismas edades y en el mismo sistema",
+        "Los totales de cada ficha, con tal de que las dos líneas sean de ponedoras"
       ],
       "correcta": 2,
-      "explicacion": "ISA Brown: ~476 huevos HH en ese periodo (objetivo de ficha)."
+      "explicacion": "Las fichas de ISA Brown dan objetivos para una edad y un sistema determinados. Compara el mismo período, alojamiento e indicador antes de interpretar una diferencia."
     },
     {
       "id": 11,
-      "pregunta": "¿Cuántos huevos al año estima la FAO para una gallina de patio tradicional en sistemas muy básicos?",
+      "pregunta": "¿Cuántos huevos por gallina y año recoge la tabla 10.1 de la FAO en el ejemplo histórico tradicional con acceso irregular al agua y al alimento?",
       "opciones": [
         "20 a 30",
         "200 a 250",
@@ -133,11 +133,11 @@
         "Más de 600"
       ],
       "correcta": 0,
-      "explicacion": "FAO/Bessei: orientativamente 20–30 huevos/año en sistemas muy básicos."
+      "explicacion": "La FAO recoge entre 20 y 30 huevos por gallina y año en ese caso específico de Asia. Otras condiciones de manejo dan resultados distintos."
     },
     {
       "id": 12,
-      "pregunta": "¿Qué consumo medio de alimento en puesta se cita para ISA Brown?",
+      "pregunta": "¿Qué consumo medio por ave y día indica la ficha española de ISA Brown en jaula entre las semanas 18 y 100?",
       "opciones": [
         "Unos 40 g/ave/día",
         "Unos 112 g/ave/día",
@@ -145,7 +145,7 @@
         "Un kilo al día"
       ],
       "correcta": 1,
-      "explicacion": "Ficha ISA Brown: ~112 g por ave y día."
+      "explicacion": "La ficha de ISA Brown en jaula indica 112 g por ave y día. La de alojamiento alternativo indica 121 g para el mismo período."
     },
     {
       "id": 13,
@@ -197,27 +197,27 @@
     },
     {
       "id": 17,
-      "pregunta": "Respecto al tiempo hasta el primer ingreso, ¿qué orden describe mejor la lección?",
+      "pregunta": "¿Cómo calculas cuánto dinero necesitas para cubrir los gastos de un lote antes de cobrar?",
       "opciones": [
-        "Genética más rápido, luego engorde, luego ponedoras",
-        "Engorde el más rápido; genética el más largo",
-        "Los tres igual de rápidos",
-        "Ponedoras siempre más rápidas que el engorde"
+        "Sumas únicamente lo que gastarás el día de la venta",
+        "Anotas el dinero disponible, los pagos y los cobros previstos en orden de fecha y revisas cuándo te faltaría dinero",
+        "Cuentas el valor de los pedidos como dinero disponible el día en que los recibes",
+        "Calculas el total de ventas del año sin revisar las fechas"
       ],
       "correcta": 1,
-      "explicacion": "Engorde: semanas; genética: temporadas/años."
+      "explicacion": "La Universidad Estatal de Colorado explica por qué importa la fecha de cada entrada y salida de dinero. Un pedido pendiente de cobro todavía no aporta efectivo."
     },
     {
       "id": 18,
-      "pregunta": "Si necesitas dinero en pocas semanas, ¿qué camino recomienda la guía de decisión?",
+      "pregunta": "Los pollos alcanzan el peso acordado el jueves, los entregas el viernes y el cliente te paga el lunes. ¿Hasta cuándo necesitas cubrir los gastos con el dinero disponible?",
       "opciones": [
-        "Solo genética",
-        "Engorde",
-        "Esperar tres años sin aves",
-        "Comprar gallos caros sin plan"
+        "Hasta el jueves, cuando llegan al peso acordado",
+        "Hasta el lunes, cuando recibes el pago",
+        "Hasta el viernes, cuando entregas el lote",
+        "Hasta el día en que el comprador confirma el pedido"
       ],
       "correcta": 1,
-      "explicacion": "Ingreso rápido → engorde."
+      "explicacion": "En este ejemplo el dinero entra el lunes. La Universidad Estatal de Colorado recomienda planificar los gastos según el momento en que dispondrás de los fondos."
     },
     {
       "id": 19,

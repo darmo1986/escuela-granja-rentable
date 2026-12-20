@@ -65,15 +65,15 @@
     },
     {
       "id": 6,
-      "pregunta": "Según Mississippi State, ¿cuántos días incuban aproximadamente la codorniz japonesa, el pato y el pavo?",
+      "pregunta": "Según las tablas de Mississippi State, ¿qué duración orientativa corresponde a la codorniz japonesa (Coturnix) y a la de Virginia (Bobwhite), en ese orden?",
       "opciones": [
-        "Codorniz 21, pato 21, pavo 21",
-        "Codorniz 17, pato 28, pavo 28",
-        "Codorniz 28, pato 17, pavo 21",
-        "Codorniz 10, pato 14, pavo 16"
+        "23–24 días y 17 días",
+        "17 días y 23–24 días",
+        "21 días en las dos especies",
+        "17 días y 28 días"
       ],
       "correcta": 1,
-      "explicacion": "Coturnix 17 días; pato y pavo 28 días (con distintos días de fin de volteo)."
+      "explicacion": "La tabla distingue 17 días para Coturnix y 23–24 para Bobwhite. Identifica la especie antes de calcular la fecha probable."
     },
     {
       "id": 7,
@@ -101,15 +101,15 @@
     },
     {
       "id": 9,
-      "pregunta": "Para un uso doméstico de 6 a 30 huevos, ¿qué rango de precio orientativo da la lección (estimación España 2026)?",
+      "pregunta": "Vas a incubar dos docenas de huevos de gallina en una sola tanda. ¿Qué compruebas antes de pagar?",
       "opciones": [
-        "4.000–10.000 €",
-        "40–150 €",
-        "2.500–5.000 €",
-        "Menos de 10 €"
+        "Solo el número de huevos de codorniz que anuncia la caja",
+        "Que quepan los 24 huevos de gallina, que se puedan voltear y que puedas limpiar la bandeja",
+        "El número de huevos que recogerás durante todo el año",
+        "Solo el tamaño exterior de la máquina"
       ],
       "correcta": 1,
-      "explicacion": "Estimación Granja Rentable: unos 40–150 € para 6–30 huevos."
+      "explicacion": "Dos docenas son 24 huevos. Comprueba la capacidad útil para esa especie y los accesorios de la oferta. La guía de Texas A&M explica los sistemas de volteo."
     },
     {
       "id": 10,
