@@ -39,6 +39,7 @@ exclude:
   - blog/aplicar_pwa.py
   - blog/sin_tienda.py
   - blog/verificar_publicacion.py
+  - blog/construir_sitemap_publicado.py
   - blog/README.md
   - vendor/bundle
   - vendor/cache

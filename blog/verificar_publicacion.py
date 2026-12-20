@@ -12,6 +12,11 @@ try:
 except ModuleNotFoundError:
     from blog.sin_tienda import documento, retirada
 
+BLOG_DIR = Path(__file__).resolve().parent
+if str(BLOG_DIR) not in sys.path:
+    sys.path.insert(0, str(BLOG_DIR))
+from construir_sitemap_publicado import construir_sitemap, validar_sitemap
+
 
 class Destacados(HTMLParser):
     def __init__(self):
@@ -79,9 +84,8 @@ def verificar_salida(destino, version, posts, categorias):
     sitemap = destino / 'sitemap.xml'
     if sitemap.is_file():
         urls = [u.text or '' for u in ElementTree.parse(sitemap).findall('.//{*}loc')]
-        if len(urls) != len(set(urls)):
-            errores.append('El sitemap contiene URL duplicadas.')
         errores.extend('Destino retirado en sitemap: ' + u for u in urls if retirada(urlsplit(u).path))
+        errores.extend(validar_sitemap(destino))
     else:
         errores.append('Falta el sitemap en el sitio construido.')
     for ruta in ('manifest.webmanifest', 'sw.js', 'js/pwa.js',
@@ -98,7 +102,7 @@ def verificar_salida(destino, version, posts, categorias):
         pagina = destino / ruta
         if pagina.is_file() and 'rel="manifest"' not in pagina.read_text(encoding='utf-8'):
             errores.append('Página sin enlace al manifiesto de instalación: ' + ruta)
-    for privado in ['_articulos', '_fuentes', 'blog/plantillas', 'blog/pruebas', 'blog/generar.py', 'blog/sin_tienda.py', 'blog/verificar_publicacion.py', 'blog/iconos_pwa.py', 'blog/aplicar_pwa.py']:
+    for privado in ['_articulos', '_fuentes', 'blog/plantillas', 'blog/pruebas', 'blog/generar.py', 'blog/sin_tienda.py', 'blog/verificar_publicacion.py', 'blog/construir_sitemap_publicado.py', 'blog/iconos_pwa.py', 'blog/aplicar_pwa.py']:
         if (destino / privado).exists():
             errores.append('El sitio construido contiene una fuente interna: ' + privado)
     return errores
@@ -113,7 +117,7 @@ def main():
     if errores:
         print('\n'.join(errores), file=sys.stderr)
         return 1
-    print('Sitio construido verificado: artículos, categorías, novedades, curso principal, versiones y exclusión de fuentes.')
+    print('Sitio construido verificado: páginas, sitemap completo, artículos, novedades, versiones y exclusión de fuentes.')
     return 0
 
 
