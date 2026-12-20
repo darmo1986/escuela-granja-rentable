@@ -137,27 +137,27 @@
     },
     {
       "id": 12,
-      "pregunta": "Según el Real Decreto 637/2021, ¿qué debe conseguir el vallado perimetral de una granja que vende?",
+      "pregunta": "En España, una explotación reducida de ponedoras no vende huevos. ¿Qué distingue el Real Decreto 637/2021 entre el perímetro y las ventanas?",
       "opciones": [
-        "Solo que sea bonito",
-        "Que las gallinas salgan a la calle",
-        "Nada, el vallado es opcional",
-        "Impedir la entrada de personas ajenas, reducir la de mamíferos y controlar entradas y salidas"
+        "Queda exenta de ambos requisitos porque no vende huevos",
+        "La malla de las ventanas sustituye al aislamiento del perímetro",
+        "Queda exenta del perímetro, pero se le exige la malla del artículo 6.12.b",
+        "Se le exige el perímetro del artículo 6.12.a y queda exenta de la malla del 6.12.b"
       ],
       "correcta": 3,
-      "explicacion": "Además debe estar siempre en buen estado y los huecos de ventilación llevar malla contra aves."
+      "explicacion": "El artículo 1.6 mantiene el apartado 6.12.a para esta explotación. El perímetro controla accesos y reduce la entrada de mamíferos. La exención del apartado b afecta a las aberturas de la nave. El autoconsumo tiene otras exclusiones en el artículo 1.5."
     },
     {
       "id": 13,
-      "pregunta": "¿Qué recomienda Virginia Tech para que los depredadores no entren escarbando bajo la valla?",
+      "pregunta": "¿Qué orientación da Virginia Tech para dificultar que los depredadores entren por debajo de una valla?",
       "opciones": [
-        "Poner la malla a 1 metro del suelo",
-        "Dejar el borde suelto",
-        "Enterrar la malla unos 30 cm y doblarla hacia fuera unos 15 cm",
-        "Usar solo cuerda"
+        "Enterrar solo los postes y dejar la malla a ras del suelo",
+        "Doblar el borde hacia arriba sin enterrarlo",
+        "Enterrar la malla al menos 12 pulgadas y doblar el borde unas 6 pulgadas hacia fuera",
+        "Cubrir el parque por arriba y dejar libre el borde inferior"
       ],
       "correcta": 2,
-      "explicacion": "El depredador escarba junto a la valla y se encuentra con más malla."
+      "explicacion": "Virginia Tech propone al menos 30,48 cm de profundidad y unos 15 cm de doblez hacia fuera para dificultar la excavación. Es una recomendación práctica, no una medida obligatoria del real decreto español."
     },
     {
       "id": 14,
