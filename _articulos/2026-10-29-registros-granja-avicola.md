@@ -4,7 +4,7 @@ titulo_seo: "Registros de la granja avícola y cálculo de la puesta"
 descripcion: "Lleva un registro diario de aves, huevos, roturas y alimento. Aprende a calcular la puesta semanal cuando cambia el número de gallinas."
 categoria: ponedoras
 fecha: 2026-10-29
-actualizado: 2026-12-18
+actualizado: 2026-12-19
 borrador: false
 imagen: img/blog/registros-granja-avicola.webp
 imagen_og: img/blog/registros-granja-avicola-og.webp
@@ -81,5 +81,7 @@ Si esos 7,9 kg costaron 4 dólares en el ejemplo, el gasto de alimento servido p
 Compara las recogidas de la mañana y la tarde, busca cambios en las roturas y revisa qué ocurrió ese día. «El bebedero del fondo estaba vacío al mediodía» le indica al siguiente turno dónde mirar. «Hoy pusieron menos por falta de agua» atribuye una causa que el cuaderno por sí solo no demuestra.
 
 Si crías pollos de engorde, conserva la ficha de entradas y salidas y el registro de alimento y agua. Sustituye las columnas de huevos por la fecha del pesaje, el número de aves pesadas, la unidad y los pesos obtenidos. La [guía de seguimiento del peso](peso-pollos-engorde-seguimiento.html) te ayuda a comparar las mediciones de una misma tanda.
+
+Este cuaderno sirve para comparar lotes; no sustituye los trámites ni los registros administrativos. Si tu explotación está en España, consulta la [ficha española de capacidad avícola](/normativa-avicola/index.html#capacidad). El [artículo 18 del RD 637/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609#a1-10) exige autorización previa para inscribir nuevas explotaciones, salvo las de autoconsumo, y para ejecutar ampliaciones. La [disposición transitoria primera](https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609#dt) mantiene la inscripción o autorización de las explotaciones ya inscritas o autorizadas, sin perjuicio de que sus ampliaciones deban ajustarse al artículo 18. En otros países, confirma el procedimiento con la autoridad competente de tu zona.
 
 Si observas aves enfermas, consulta al veterinario sin esperar al cierre semanal. Ante muertes inesperadas o signos respiratorios o nerviosos, avisa de inmediato a la autoridad sanitaria de tu zona. El [Senasa de Argentina publica las señales y vías de aviso para ese país](https://www.argentina.gob.ar/senasa/influenza-aviar). Ten a mano la identificación del lote, la hora del primer cambio y cuántas aves están afectadas. Si falta un dato, comunícalo tal como está.

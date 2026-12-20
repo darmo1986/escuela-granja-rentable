@@ -4,6 +4,7 @@ titulo_seo: "Codornices para principiantes: empezar y calcular costes"
 descripcion: "Las codornices japonesas pueden poner muy jóvenes. Aprende alojamiento, alimentación, incubación y cómo calcular los costes."
 categoria: codornices
 fecha: 2026-11-09
+actualizado: 2026-12-19
 borrador: false
 video: ffJn1pQj5Fk
 autor: "Equipo editorial de Granja Rentable"
@@ -364,11 +365,11 @@ Comprueba qué presentaciones prefieren los clientes y si realmente están dispu
 
 Lo que sigue es orientativo y no sustituye la consulta a la administración:
 
-- **Registro de la explotación.** El Real Decreto 637/2021, de ordenación de las granjas avícolas, incluye a las codornices entre las aves de corral, y su artículo 16 establece que el Registro General de Explotaciones Ganaderas (REGA) recoge todas las explotaciones avícolas de España. Las comunidades autónomas son las que inscriben las explotaciones.
-- **Autoconsumo frente a venta.** Ese real decreto define la explotación de autoconsumo como la que tiene una capacidad pequeña, calculada con una tabla de equivalencias, y **no vende en ningún caso** animales, carne ni huevos. Si vendes, ya no es de autoconsumo y pasa, como mínimo, a la categoría de explotación reducida, con más requisitos.
-- **Venta de huevos.** Las normas europeas de comercialización de huevos (categorías A y B, tallas, marcado) se refieren a los huevos de gallina de la especie *Gallus gallus*. Eso no significa que los huevos de codorniz puedan venderse sin requisitos: siguen sometidos a las normas de higiene, envasado y etiquetado de los alimentos.
+- **Clasificación y capacidad.** El Real Decreto 637/2021 incluye codornices entre las aves de corral para producción de carne y de huevos. La equivalencia de capacidad cambia según la actividad; consulta la [tabla española por especie y actividad](/normativa-avicola/index.html#capacidad) y la [norma consolidada del BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609).
+- **Registro y autorización.** Las comunidades autónomas inscriben las explotaciones en el registro que alimenta REGA. El autoconsumo no puede superar 0,15 UGM ni comercializar animales, carne, huevos u otras producciones; su titular debe hacer una comunicación previa para incluir la explotación en REGA. El [artículo 18 del RD 637/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609#a1-10) exige autorización previa para inscribir nuevas explotaciones, salvo autoconsumo, y para ejecutar ampliaciones. La [disposición transitoria primera](https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609#dt) mantiene la inscripción o autorización de las explotaciones ya inscritas o autorizadas; sus ampliaciones deben ajustarse al artículo 18. La categoría de explotación reducida llega hasta 0,75 UGM; si se supera ese límite, consulta a la autoridad autonómica qué régimen corresponde.
+- **Higiene de los huevos.** El suministro directo por el productor de huevos al consumidor final o a establecimientos minoristas que abastecen directamente al consumidor debe cumplir el artículo 20.3 del [RD 1086/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-15872), además de las partes aplicables de los Reglamentos (CE) 852/2004 y 853/2004. [AESAN explica estos requisitos](https://www.aesan.gob.es/seguridad-alimentaria/higiene-alimentos/huevos-ovoproductos). No extrapoles automáticamente a huevos de codorniz las reglas de comercialización citadas para huevos de gallina *Gallus gallus*.
 
-Antes de criar para vender, consulta a los **servicios veterinarios oficiales o a la oficina comarcal agraria de tu comunidad autónoma** (registro de la explotación) y a la **autoridad sanitaria** de tu comunidad autónoma (envasado, etiquetado y venta). Fuera de España, las obligaciones pueden ser distintas.
+Antes de instalar la explotación o comercializar productos, consulta a los **servicios veterinarios oficiales o a la oficina comarcal agraria de tu comunidad autónoma** sobre clasificación, registro y autorización, y a la **autoridad sanitaria** sobre higiene y el canal previsto. La [ficha de España de nuestra guía de trámites](/normativa-avicola/index.html#espana) enlaza las fuentes y distingue los límites por actividad. Fuera de España, las obligaciones pueden ser distintas.
 
 ## 15. Codornices frente a gallinas: ventajas y limitaciones
 
