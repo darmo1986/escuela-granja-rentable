@@ -55,15 +55,15 @@
     },
     {
       "id": 5,
-      "pregunta": "Como repaso de L05A: ¿qué diferencia existe entre la conchilla como fuente de calcio y el grit insoluble?",
+      "pregunta": "En un día se pusieron 30 huevos y se rompieron 2. ¿Cómo registras los huevos de ese día?",
       "opciones": [
-        "Ambos aportan el mismo calcio nutricional",
-        "La conchilla aporta calcio; el grit insoluble ayuda a triturar alimentos en la molleja",
-        "El grit insoluble sustituye la conchilla para formar la cáscara",
-        "La conchilla sirve solo para triturar alimentos y no aporta calcio"
+        "28 puestos, 2 rotos y 26 enteros",
+        "30 puestos, 2 rotos y 28 enteros",
+        "32 puestos, 2 rotos y 30 enteros",
+        "28 puestos, ninguno roto y 28 enteros"
       ],
       "correcta": 1,
-      "explicacion": "Son productos con funciones distintas; las piedras insolubles no sustituyen el calcio nutricional."
+      "explicacion": "Los dos huevos rotos también se pusieron. Registra 30 para calcular la puesta. Para el recuento de huevos enteros quedan 30 − 2 = 28."
     },
     {
       "id": 6,
