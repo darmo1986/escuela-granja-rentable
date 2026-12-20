@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/avestruces-impactacion-gastrica-causas-prevencion.webp"
 imagen_og: "img/blog/avestruces-impactacion-gastrica-causas-prevencion-og.webp"
-imagen_alt: "Avestruz común adulto con cuello erguido y plumaje oscuro en un cercado de tierra"
-imagen_credito: "Foto: AnRo0002, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Struthio_camelus_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Varios avestruces comunes adultos sobre hierba verde en un parque exterior"
+imagen_credito: "Foto: Jojo, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Struthio_camelus_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:
@@ -155,4 +155,4 @@ Sí. Según la FAO y el Merck Veterinary Manual, disponer de espacio amplio y ha
 - **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — suelos de criadora, cuerpos extraños, motilidad digestiva y manejo preventivo de polluelos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
-- **Crédito fotográfico:** AnRo0002, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Struthio_camelus_01.jpg), dominio público ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)).
+- **Crédito fotográfico:** Jojo, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Struthio_camelus_01.jpg), licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).

@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/patos-deficiencia-niacina-patitos-prevencion.webp"
 imagen_og: "img/blog/patos-deficiencia-niacina-patitos-prevencion-og.webp"
-imagen_alt: "Patito amarillo de pocos días sobre una mesa de madera mirando hacia un lado"
-imagen_credito: "Foto: Michael T. (mt23), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baby_Duck.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Patito amarillo de pocos días sobre una toalla blanca mirando hacia un lado"
+imagen_credito: "Foto: Jumpingmaniac, dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baby_Duck.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:
@@ -156,4 +156,4 @@ No es recomendable. Además del riesgo de deficiencia de niacina, los aditivos f
 - **Merck Veterinary Manual:** [Vitamin Deficiencies in Poultry](https://www.merckvetmanual.com/poultry/nutrition-and-management-poultry/vitamin-deficiencies-in-poultry) — deficiencia de niacina en aves acuáticas y signos en patas.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
-- **Crédito fotográfico:** Michael T. (mt23), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baby_Duck.jpg), licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
+- **Crédito fotográfico:** Jumpingmaniac, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Baby_Duck.jpg), dominio público.

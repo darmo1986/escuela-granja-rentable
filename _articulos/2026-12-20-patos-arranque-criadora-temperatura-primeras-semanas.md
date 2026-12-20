@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/patos-arranque-criadora-temperatura-primeras-semanas.webp"
 imagen_og: "img/blog/patos-arranque-criadora-temperatura-primeras-semanas-og.webp"
-imagen_alt: "Tres patitos recién nacidos agrupados sobre suelo limpio en su primera semana de vida"
-imagen_credito: "Foto: Anja98, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laufentenkueken3.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Grupo de patitos recién nacidos agrupados sobre cama de paja seca en su primera semana de vida"
+imagen_credito: "Foto: deJungen, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laufentenkueken3.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:
@@ -182,4 +182,4 @@ Un pienso de iniciación específico para patos o aves acuáticas en migaja o mi
 - **University of Wisconsin–Madison Extension:** [Care of Ducks](https://livestock.extension.wisc.edu/articles/care-of-ducks/) — manejo de criadora, temperatura, hidratación segura y alimentación.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
-- **Crédito fotográfico:** Anja98, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laufentenkueken3.jpg), licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
+- **Crédito fotográfico:** deJungen, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Laufentenkueken3.jpg), licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).
