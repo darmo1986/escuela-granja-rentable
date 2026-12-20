@@ -1,10 +1,10 @@
 ---
-titulo: "Codornices para principiantes: empezar y calcular costes"
-titulo_seo: "Codornices para principiantes: empezar y calcular costes"
-descripcion: "Las codornices japonesas pueden poner muy jóvenes. Aprende alojamiento, alimentación, incubación y cómo calcular los costes."
+titulo: "Codorniz japonesa: manejo, alimentación y puesta"
+titulo_seo: "Codorniz japonesa: manejo, alimentación y puesta"
+descripcion: "Guía divulgativa sobre alojamiento, alimentación, incubación y bienestar de la codorniz japonesa; consulta las fuentes y los requisitos locales."
 categoria: codornices
 fecha: 2026-11-09
-actualizado: 2026-12-19
+actualizado: 2026-12-20
 borrador: false
 video: ffJn1pQj5Fk
 autor: "Equipo editorial de Granja Rentable"
@@ -369,7 +369,9 @@ Lo que sigue es orientativo y no sustituye la consulta a la administración:
 - **Registro y autorización.** Las comunidades autónomas inscriben las explotaciones en el registro que alimenta REGA. El autoconsumo no puede superar 0,15 UGM ni comercializar animales, carne, huevos u otras producciones; su titular debe hacer una comunicación previa para incluir la explotación en REGA. El [artículo 18 del RD 637/2021](https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609#a1-10) exige autorización previa para inscribir nuevas explotaciones, salvo autoconsumo, y para ejecutar ampliaciones. La [disposición transitoria primera](https://www.boe.es/buscar/act.php?id=BOE-A-2021-12609#dt) mantiene la inscripción o autorización de las explotaciones ya inscritas o autorizadas; sus ampliaciones deben ajustarse al artículo 18. La categoría de explotación reducida llega hasta 0,75 UGM; si se supera ese límite, consulta a la autoridad autonómica qué régimen corresponde.
 - **Higiene de los huevos.** El suministro directo por el productor de huevos al consumidor final o a establecimientos minoristas que abastecen directamente al consumidor debe cumplir el artículo 20.3 del [RD 1086/2020](https://www.boe.es/buscar/act.php?id=BOE-A-2020-15872), además de las partes aplicables de los Reglamentos (CE) 852/2004 y 853/2004. [AESAN explica estos requisitos](https://www.aesan.gob.es/seguridad-alimentaria/higiene-alimentos/huevos-ovoproductos). No extrapoles automáticamente a huevos de codorniz las reglas de comercialización citadas para huevos de gallina *Gallus gallus*.
 
-Antes de instalar la explotación o comercializar productos, consulta a los **servicios veterinarios oficiales o a la oficina comarcal agraria de tu comunidad autónoma** sobre clasificación, registro y autorización, y a la **autoridad sanitaria** sobre higiene y el canal previsto. La [ficha de España de nuestra guía de trámites](/normativa-avicola/index.html#espana) enlaza las fuentes y distingue los límites por actividad. Fuera de España, las obligaciones pueden ser distintas.
+Antes de instalar la explotación o comercializar productos, consulta a los **servicios veterinarios oficiales o a la oficina comarcal agraria de tu comunidad autónoma** sobre clasificación, registro y autorización, y a la **autoridad sanitaria** sobre higiene y el canal previsto. La [ficha de España de nuestra guía de trámites](/normativa-avicola/index.html#espana) enlaza las fuentes y distingue los límites por actividad. El [índice por país](/normativa-avicola/index.html) también contiene fichas de España, México, Perú, EE. UU., Argentina y Colombia, pero se centra en huevos de gallina para consumo: no extrapoles sus categorías a codornices y confirma siempre el trámite local.
+
+Para orientarte sobre cambios sanitarios, consulta la [página de enfermedades avícolas](/enfermedades.html); para otros materiales, visita el [índice de guías prácticas](/guias.html). Ninguno sustituye la evaluación de un veterinario ni la consulta a la autoridad.
 
 ## 15. Codornices frente a gallinas: ventajas y limitaciones
 

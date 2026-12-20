@@ -67,6 +67,20 @@ CATEGORIAS = (
 )
 CATS = {c[0]: {"nombre": c[1], "slug": c[2], "guia": c[3]} for c in CATEGORIAS}
 SLUGS_CAT = {c[2] for c in CATEGORIAS}
+CATEGORIA_SEO = {
+    "ponedoras": {
+        "titulo": "Gallinas ponedoras: puesta y manejo | Granja Rentable",
+        "descripcion": "Recorre artículos sobre recría, alimentación, nidos, agua y registros de puesta en gallinas ponedoras; consulta las referencias de cada tema.",
+    },
+    "engorde": {
+        "titulo": "Pollos de engorde: peso y manejo | Granja Rentable",
+        "descripcion": "Explora artículos sobre alimentación, agua, peso, densidad y genética de pollos de engorde; consulta las referencias y límites de cada tema.",
+    },
+    "codornices": {
+        "titulo": "Codorniz japonesa: manejo y cuidados | Granja Rentable",
+        "descripcion": "Alojamiento, agua, alimentación, puesta y bioseguridad en codorniz japonesa. Revisa las fuentes de cada tema antes de adaptar el manejo.",
+    },
+}
 ESPECIES = {
     "pollos": "Pollos", "gallinas": "Gallinas", "codornices": "Codornices",
     "patos": "Patos", "pavos": "Pavos", "general": "Avicultura general",
@@ -2891,8 +2905,10 @@ def planificar(raiz, incluir_borradores=False):
                 '<body><a href="/blog/">Ver todos los artículos de avicultura</a></body></html>\n')
             continue
         canonical = SITIO + "/blog/" + meta["slug"] + ".html"
-        titulo = f"{meta['nombre']} | Artículos | Granja Rentable"
-        descripcion = f"Lecturas de {meta['nombre'].lower()} agrupadas por nivel. Dentro de cada grupo aparecen primero las más recientes."
+        seo = CATEGORIA_SEO.get(clave)
+        titulo = seo["titulo"] if seo else f"{meta['nombre']} | Artículos | Granja Rentable"
+        descripcion = (seo["descripcion"] if seo else
+                       f"Lecturas de {meta['nombre'].lower()} agrupadas por nivel. Dentro de cada grupo aparecen primero las más recientes.")
         hero = (f'<section class="page-hero">\n<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › <a href="/blog/">Artículos</a> › '
                 f'<span aria-current="page">{esc(meta["nombre"])}</span></nav>\n'
                 f'<p class="kicker">Artículos</p>\n<h1>{esc(meta["nombre"])}</h1>\n'

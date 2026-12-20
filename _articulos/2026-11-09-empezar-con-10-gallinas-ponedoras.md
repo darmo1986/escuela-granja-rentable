@@ -1,9 +1,10 @@
 ---
-titulo: "Cómo empezar con 10 gallinas ponedoras desde cero"
-titulo_seo: "Cómo empezar con 10 gallinas ponedoras desde cero"
-descripcion: "Aprende a empezar con 10 gallinas ponedoras: gallinero, alimentación, agua, costes y errores que debes evitar antes de comprar."
+titulo: "Gallinas ponedoras: guía para empezar con 10 aves"
+titulo_seo: "Gallinas ponedoras: guía para empezar con 10 aves"
+descripcion: "Prepara alojamiento, agua y alimentación; registra la puesta y comprueba los requisitos locales antes de iniciar o ampliar el lote."
 categoria: ponedoras
 fecha: 2026-11-09
+actualizado: 2026-12-20
 borrador: false
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/empezar-con-10-gallinas-ponedoras.webp"
@@ -239,6 +240,8 @@ La prevención sanitaria comienza con medidas sencillas:
 
 No administres antibióticos ni otros tratamientos por intuición. El diagnóstico, la medicación y los tiempos de espera deben ajustarse a la normativa y al criterio profesional.
 
+La [página de enfermedades avícolas](../enfermedades.html) reúne recursos de orientación; ante signos de enfermedad, consulta a un veterinario. Para revisar otros recursos antes de ampliar el lote, vuelve al [índice de guías prácticas](../guias.html).
+
 ## 7. ¿Cuántos huevos ponen diez gallinas?
 
 No sería correcto prometer una cifra diaria o mensual sin conocer las aves.
@@ -345,6 +348,8 @@ Antes de ofrecer huevos a restaurantes, comercios o particulares, consulta a la 
 También debes comprobar si existen restricciones temporales de movimiento, confinamiento o bioseguridad por enfermedades aviares.
 
 Primero verifica que puedes realizar la actividad legalmente; después calcula si te interesa económicamente.
+
+Para una primera consulta documental sobre huevos de gallina para consumo, revisa las fichas del índice de trámites de [España](../normativa-avicola/index.html#espana), [México](../normativa-avicola/index.html#mexico), [Perú](../normativa-avicola/index.html#peru), [Estados Unidos](../normativa-avicola/index.html#estados-unidos), [Argentina](../normativa-avicola/index.html#argentina) y [Colombia](../normativa-avicola/index.html#colombia). El índice no sustituye la comprobación de los requisitos estatales, autonómicos, provinciales o municipales que correspondan a tu ubicación.
 
 ## 11. Errores frecuentes al empezar con gallinas ponedoras
 
