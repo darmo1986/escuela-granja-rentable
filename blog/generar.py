@@ -2967,6 +2967,11 @@ def planificar(raiz, incluir_borradores=False):
     if sitemap.is_file():
         texto, profesionales = sitemap_profesional(sitemap.read_text(encoding="utf-8"), recursos)
         archivos["sitemap.xml"] = actualizar_sitemap(texto, entradas + profesionales)
+        sitemap_generado = archivos["sitemap.xml"]
+        for noticia in publicadas_noticias:
+            url_noticia = SITIO + "/noticias/" + noticia["slug"] + ".html"
+            if sitemap_generado.count(f"<loc>{url_noticia}</loc>") != 1:
+                errores.append(f"{noticia['origen']}: la URL publicada debe aparecer exactamente una vez en sitemap.xml: {url_noticia}")
     else:
         errores.append("No está sitemap.xml.")
     borrar = []
