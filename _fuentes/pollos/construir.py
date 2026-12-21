@@ -218,10 +218,23 @@ def bloque_video(medio, credito_html, esc):
 
 
 TITULOS_CORTOS = {
+    "kuroiler": "Pollo Kuroiler: peso y cría en libertad | Granja Rentable",
     "arbor-acres-plus": "Pollo Arbor Acres Plus: peso y manejo | Granja Rentable",
     "hubbard-efficiency-plus": "Pollo Hubbard Efficiency Plus: peso y manejo | Granja Rentable",
     "hubbard-redbro-ja57": "Pollo Hubbard Redbro y JA57: peso y manejo | Granja Rentable",
     "sasso": "Pollo Sasso: peso, conversión y manejo | Granja Rentable",
+}
+
+
+DESCRIPCIONES = {
+    "arbor-acres-plus": "Consulta los objetivos de peso y conversión del Arbor Acres Plus por edad, su comparación con el Ross 308 y las fuentes de Aviagen.",
+    "cobb-500": "Consulta la tabla de peso y conversión del Cobb 500 por edad, sus cuidados y las fuentes de los objetivos de crecimiento.",
+    "hubbard-efficiency-plus": "Revisa el peso y la conversión por edad de los pollos de engorde de la línea Hubbard Efficiency Plus y consulta los objetivos del proveedor.",
+    "hubbard-redbro-ja57": "Compara los resultados del Redbro y el Ross 308 en el estudio citado y distingue esos datos de los objetivos de la reproductora JA57.",
+    "indian-river": "Revisa los objetivos de peso y conversión por edad del pollo Indian River, su comparación con el Ross 308 y las guías de Aviagen.",
+    "kuroiler": "Conoce el Kuroiler, un ave de doble propósito. Consulta los pesos de los machos en un estudio de cría en libertad en Uganda y su comparación con aves locales.",
+    "ross-708": "Consulta los objetivos de peso y conversión del Ross 708, su uso para despiece y la comparación con el Ross 308 en las guías de Aviagen.",
+    "sasso": "Consulta las tablas de peso y conversión del cruce Gris Cendré con SA51A y las referencias de Sasso para pollos de crecimiento lento.",
 }
 
 
@@ -234,7 +247,7 @@ def pagina(slug, cuerpo, medio, piezas, razas):
     titulo = f"{h1}: peso, conversión y manejo | Granja Rentable"
     # Títulos acortados a 65 caracteres o menos (Calidad, 15 dic 2026).
     titulo = TITULOS_CORTOS.get(slug, titulo)
-    desc = razas.meta_desc(razas.intro(cuerpo))
+    desc = DESCRIPCIONES[slug]
     img_abs = f"{SITIO}/{medio['foto']}"
     ld = {
         "@context": "https://schema.org", "@type": "Article",

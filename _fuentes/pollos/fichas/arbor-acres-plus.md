@@ -34,6 +34,6 @@ Pesos y conversión parecidos a los del Ross 308. [1][2]
 Mismas exigencias de nave y pienso que cualquier broiler rápido. [1]
 
 ## Fuentes
-1. Aviagen, «Arbor Acres Plus Broiler Performance Objectives 2022». https://aviagen.com/assets/Tech_Center/AA_Broiler/ArborAcres-BroilerPerformanceObjectives2022-EN.pdf
-2. Aviagen, Ross 308 PO 2022. https://aviagen.com/assets/Tech_Center/Ross_Broiler/RossxRoss308-BroilerPerformanceObjectives2022-EN.pdf
-3. Penn State Extension. https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers
+1. [Aviagen, «Arbor Acres Plus Broiler Performance Objectives 2022»](https://aviagen.com/assets/Tech_Center/AA_Broiler/ArborAcres-BroilerPerformanceObjectives2022-EN.pdf).
+2. [Aviagen, Ross 308 PO 2022](https://aviagen.com/assets/Tech_Center/Ross_Broiler/RossxRoss308-BroilerPerformanceObjectives2022-EN.pdf).
+3. [Penn State Extension, guía de cría de pollos en pastoreo](https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers).

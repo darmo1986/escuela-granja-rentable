@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-codornices-rentabilidad-negocio
   - codornices-alojamiento-seguro
   - codornices-limpieza-cama
-fuentes:
-  - "Poultry Extension, «Raising Japanese quail in small and backyard flocks»: las ponedoras suelen alojarse en jaulas porque en suelo esconden los huevos en la cama."
-  - "EFSA, resumen sobre bienestar de las codornices de granja: espacio, altura, tamaño de grupo y calidad del suelo."
 ---
 
 Elegir entre jaulas en batería y un aviario en suelo cambia la forma de recoger los huevos, la limpieza, el espacio por ave y el tiempo de trabajo. No hay un sistema que gane siempre. Depende de si produces huevos para venta, de cuántas aves tienes y de cuánto tiempo puedes dedicar a la cama y a buscar huevos escondidos.

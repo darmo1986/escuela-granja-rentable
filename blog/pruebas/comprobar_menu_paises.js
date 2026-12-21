@@ -26,7 +26,7 @@ for (const nombre of ['menu', 'pie-sitio']) {
   assert.ok(limpio(html).includes(limpio(plantilla.replace(/@@RAIZ@@/g, '../'))), nombre);
 }
 assert.deepEqual([...html.matchAll(/<script\b[^>]* src="([^"?]+)[^"]*"/g)].map(m => m[1]),
-  ['../js/boot.js','../js/config.js','../js/app.js','../js/site.js']);
+  ['../js/boot.js','../js/config.js','../js/app.js','../js/site.js','../js/pwa.js']);
 assert.ok(html.indexOf('../js/boot.js') < html.indexOf('</head>'));
 assert.ok(html.indexOf('../js/site.js') > html.indexOf('</footer>'));
 assert.equal(html.match(/<link rel="canonical"/g)?.length, 1);
@@ -156,15 +156,22 @@ const enlacesActa = [...acta.matchAll(/^\| ([^|]+?) \| \[.+?\]\((https:\/\/[^)]+
 const idPais = pais => pais.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/ /g,'-');
 assert.equal(new Set(enlacesActa.map(m => m[2])).size, 33);
 assert.equal(enlacesActa.length, 33);
+// La ficha de España se amplió el 19 de diciembre, después del acta.
+const ampliacionEspana = [
+  'https://www.boe.es/buscar/act.php?id=BOE-A-2004-6426',
+  'https://www.mapa.gob.es/es/ganaderia/temas/trazabilidad-animal/sitran',
+  'https://www.aesan.gob.es/seguridad-alimentaria/higiene-alimentos/huevos-ovoproductos',
+];
 for (const hash of [...fichas, ...parciales]) {
   const pais = hash.slice(1);
   const esperados = enlacesActa.filter(m => idPais(m[1]) === pais).map(m => m[2]);
   assert.ok(esperados.length > 0, pais);
+  if (pais === 'espana') esperados.push(...ampliacionEspana);
   const urls = [...porPais.get(pais).matchAll(/href="(https?:\/\/[^"]+)"/g)].map(m => m[1]);
   assert.deepEqual(urls.sort(), esperados.sort(), pais);
 }
 const fuentesMain = [...html.match(/<main[^>]*>([\s\S]*?)<\/main>/)[1].matchAll(/href="(https?:\/\/[^"]+)"/g)];
-assert.deepEqual(new Set(fuentesMain.map(m=>m[1])), new Set(enlacesActa.map(m=>m[2])));
+assert.deepEqual(new Set(fuentesMain.map(m=>m[1])), new Set([...enlacesActa.map(m=>m[2]), ...ampliacionEspana]));
 assert.match(porPais.get('argentina'), /233\/2026 derogó los incisos d y e/);
 assert.match(porPais.get('nicaragua'), /más de 500 aves o lo que determine el Programa/);
 assert.doesNotMatch(porPais.get('nicaragua'), /croquis|planos de construcción|Procedimiento%20para%20autorizacion/);
@@ -181,4 +188,4 @@ assert.deepEqual(filas.map(fila => fila.slice(1)), [
   ['1 a 100', 'Sí / No'], ['101 a 1.000', 'Sí / Sí'], ['1.001 a 10.000', 'Sí / Sí'],
   ['10.001 a 22.500', 'Sí / Sí'], ['22.501 a 150.000', 'Sí / Sí'], ['Más de 150.000', 'Sí / Sí']
 ]);
-console.log('13 fichas (9 y 4 parciales) y 33 direcciones coinciden con el acta. Seis tramos de Ecuador con nota AFC.');
+console.log('13 fichas (9 y 4 parciales), 33 direcciones del acta y 3 de la ampliación de España. Seis tramos de Ecuador con nota AFC.');

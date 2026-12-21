@@ -22,8 +22,6 @@ relacionados:
   - conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave
   - conejos-jaulas-conejeras-medidas-suelo-reposapatas
   - guia-completa-cria-conejos-cunicultura
-fuentes:
-  - "FAO, The Rabbit: Husbandry, Health and Production: regulación del calor en el conejo, temperatura, humedad, ventilación y corrientes."
 ---
 
 Los conejos soportan mal el calor. La FAO explica que sus glándulas sudoríparas no son funcionales y que la única forma controlada de perder calor por evaporación es aumentar la frecuencia respiratoria. Cuando la temperatura ambiente alcanza, y sobre todo cuando supera, los **35 °C**, los conejos ya no pueden regular su temperatura interna y aparece la hipertermia.

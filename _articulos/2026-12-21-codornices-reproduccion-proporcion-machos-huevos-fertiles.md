@@ -22,9 +22,6 @@ relacionados:
   - codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma
   - codornices-incubacion-17-dias-temperatura-humedad-volteo
   - guia-completa-codornices-rentabilidad-negocio
-fuentes:
-  - "Poultry Extension, «Raising Japanese quail in small and backyard flocks»: madurez, plumaje de macho y hembra, glándula cloacal y horas de luz."
-  - "Mississippi State University Extension, guía de incubación: la codorniz Coturnix incuba en 17 días."
 ---
 
 Para obtener huevos fértiles de codorniz hace falta un grupo de reproductores bien sexado, con machos y hembras sanos, luz suficiente para la actividad reproductiva y un manejo que permita saber de qué aves salen los huevos. La fertilidad no se ve en el huevo recién puesto: se comprueba al incubar o al mirarlo al trasluz unos días después.

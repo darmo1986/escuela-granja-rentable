@@ -22,8 +22,6 @@ relacionados:
   - guia-completa-cria-conejos-cunicultura
   - conejos-jaulas-conejeras-medidas-suelo-reposapatas
   - conejos-agua-bebederos-chupete-higiene-tuberias
-fuentes:
-  - "FAO, The Rabbit: Husbandry, Health and Production: amoniaco, ventilación, humedad, limpieza y desinfección de jaulas y locales."
 ---
 
 El amoniaco de una conejera sale de la orina y las heces que se acumulan y fermentan bajo las jaulas. La FAO indica que niveles altos de amoniaco en el aire, de **20 a 30 partes por millón**, debilitan mucho las vías respiratorias altas de los conejos y abren la puerta a bacterias. También indica que el contenido máximo admisible de amoniaco en el aire que respiran los conejos es de **5 ppm**.

@@ -21,10 +21,7 @@ nivel: inicio
 relacionados:
   - guia-completa-cria-conejos-cunicultura
   - conejos-razas-carne-neozelandes-californiano-hibridos
-  - codornices-agua-bebederos
-fuentes:
-  - "FAO, The Rabbit: Husbandry, Health and Production: bebederos abiertos, botella invertida, chupete, presión y higiene del agua."
-  - "Merck Veterinary Manual, «Management of Rabbits»: agua y manejo."
+  - conejos-jaulas-conejeras-medidas-suelo-reposapatas
 ---
 
 El agua es parte de la alimentación del conejo. Un chupete atascado deja al animal sin beber aunque el depósito esté lleno. Un chupete que gotea moja el suelo y ensucia la jaula. Por eso la revisión diaria no consiste en mirar el depósito desde lejos, sino en comprobar que cada bebedero funciona.

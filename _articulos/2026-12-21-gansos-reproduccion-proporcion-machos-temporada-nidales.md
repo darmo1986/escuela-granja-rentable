@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-cria-gansos-ocas
   - gansos-razas-toulouse-embden-chino-romano-comparativa
   - gansos-espacio-pradera-refugio-cercados-depredadores
-fuentes:
-  - "FAO, Goose Production, capítulo 6: selección de reproductores, proporción de machos, formación del grupo, peso antes de la puesta, nidales y temporada de puesta."
-  - "FAO, Goose Production, capítulo 4: sexaje de ansarones y de gansos adultos."
 ---
 
 La reproducción de los gansos es estacional y el número de huevos al año es bajo comparado con otras aves de corral. La FAO señala que, en la mayoría de las razas, el total anual no supera los **30 a 50 huevos**, y a veces menos, incluso con buen manejo. Por eso cada huevo fértil cuenta, y el lote reproductor se prepara meses antes de que empiece la puesta.
@@ -190,7 +187,7 @@ La FAO recomienda recogerlos al menos cada dos horas para que no se rompan ni se
 ## Fuentes y referencias
 
 - **FAO:** [Goose Production, capítulo 6, Breeder flock management](https://www.fao.org/4/y4359e/y4359e08.htm) — selección, proporción de machos, formación del grupo, peso, temporada y nidales.
-- **FAO:** [Goose Production, capítulo 4, Geese identification](https://www.fao.org/4/y4359e/y4359e07.htm) — sexaje de ansarones y adultos.
+- **FAO:** [Goose Production, capítulo 5. Male and female reproductive systems](https://www.fao.org/4/y4359e/y4359e07.htm) — sexaje de ansarones y adultos.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Meg Zimbeck, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foie_Gras_Geese_%28Normandie%29.jpg), licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).

@@ -37,8 +37,8 @@ Cumple los criterios del ECC según el estudio, y tiene menos mortalidad. [1]
 Tarda unos 6 días más que el Ross 308 en llegar a 2,5 kg, gasta más pienso por kilo y caben menos pollos por nave. [1]
 
 ## Fuentes
-1. Van Horne y Vissers (Wageningen University & Research), «Economics of slow growing broilers», memo para Eurogroup for Animals, 21 dic 2022, tabla 1. Copia leída en https://www.greenme.it/wp-content/uploads/2023/07/studio_polli.pdf
-2. Hubbard, «PS Performance Objectives – JA57 (ENFRES)», biblioteca https://www.hubbardbreeders.com/library : 235,7 huevos a 65 semanas. El PS de Redbro da 215,9.
-3. Hubbard, «Hubbard Premium: Slow & Intermediate Growth Breeds». https://www.hubbardbreeders.com/hubbard-premium
+1. [Van Horne y Vissers (Wageningen University & Research), «Economics of slow growing broilers», memo para Eurogroup for Animals, 21 dic 2022, tabla 1](https://www.greenme.it/wp-content/uploads/2023/07/studio_polli.pdf) (copia consultada).
+2. [Biblioteca de Hubbard, «PS Performance Objectives – JA57 (ENFRES)»](https://www.hubbardbreeders.com/library): 235,7 huevos a 65 semanas. El PS de Redbro da 215,9.
+3. [Hubbard, «Hubbard Premium: Slow & Intermediate Growth Breeds»](https://www.hubbardbreeders.com/hubbard-premium).
 
 Falta: los objetivos oficiales del broiler Redbro (el PDF devolvía una página HTML). Una cifra de búsqueda (2,5 kg en unos 40 días, conversión 1,62) no se ha podido verificar y no se usa.

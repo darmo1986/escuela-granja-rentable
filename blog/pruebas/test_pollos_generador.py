@@ -1,6 +1,7 @@
 """Regresiones del catálogo de pollos y del menú compartido."""
 import importlib.util
 import json
+import re
 from pathlib import Path
 import tempfile
 import unittest
@@ -44,6 +45,24 @@ class CatalogoPollosTest(unittest.TestCase):
                 self.assertIn('data-nav="pollos" aria-current="page"', self.razas.bloque_menu(html))
                 self.assertNotIn("Sin dato fiable", html)
                 self.assertNotIn("Sin datos de conversión", html)
+
+    def test_descripciones_y_fuentes_de_las_fichas(self):
+        piezas = self.razas.piezas_plantilla("pollos")
+        descripciones = set()
+        for slug in P.ORDEN:
+            with self.subTest(slug=slug):
+                html = P.pagina(slug, self.fichas[slug], self.medios[slug], piezas, self.razas)
+                desc = re.search(r'<meta name="description" content="([^"]+)">', html)[1]
+                self.assertNotRegex(desc, r"\[\d+\]|…")
+                self.assertNotIn(desc, descripciones)
+                descripciones.add(desc)
+                self.assertIn(f'property="og:description" content="{desc}"', html)
+                self.assertIn(f'name="twitter:description" content="{desc}"', html)
+                fuentes = html.split("<h2>Fuentes</h2>")[1].split("</ol>")[0]
+                self.assertGreater(fuentes.count("<li>"), 0)
+                for referencia in fuentes.split("<li>")[1:]:
+                    self.assertRegex(referencia, r'<a href="https://[^"]+"[^>]*>[^<]+</a>')
+                    self.assertNotRegex(referencia, r">https?://")
 
     def test_sitemap_anade_solo_la_url_que_falta(self):
         original = leer(RAIZ / "sitemap.xml")

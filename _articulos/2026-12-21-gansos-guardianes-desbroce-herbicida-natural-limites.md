@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-cria-gansos-ocas
   - gansos-espacio-pradera-refugio-cercados-depredadores
   - gansos-alimentacion-pastoreo-hierba-pienso-por-etapas
-fuentes:
-  - "FAO, Goose Production, capítulo 12: gansos como desbrozadores, cultivos, manejo, cercados y límites."
-  - "FAO, Goose Production, capítulo 2: comportamiento de los gansos."
 ---
 
 Los gansos pastan y comen sobre todo hierbas, y por eso se han usado para desbrozar cultivos. La FAO dedica un capítulo a los gansos como desbrozadores y explica por qué funcionan, cómo se manejan y dónde están sus límites. También se les atribuye a menudo un papel de guardianes, porque son aves ruidosas y atentas. Ese papel no sustituye un cercado ni la vigilancia de la finca.

@@ -20,11 +20,8 @@ temas:
 nivel: todos
 relacionados:
   - guia-completa-cria-gansos-ocas
-  - guia-completa-cria-patos
-  - patos-razas-carne-pekin-vs-muscovy-criollo
-fuentes:
-  - "FAO (R. Buckland y G. Guy), «Goose Production» (Animal Production and Health Paper 154): descripción de razas pesadas (Embden, Toulouse), medianas (Romano/Pilgrim) y ligeras (Chino/Swan goose), pesos vivos, puesta anual y aptitud comercial."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad y enfermedades de declaración obligatoria."
+  - gansos-alimentacion-pastoreo-hierba-pienso-por-etapas
+  - gansos-espacio-pradera-refugio-cercados-depredadores
 ---
 
 **Elegir la raza adecuada de ganso doméstico decide desde el primer día si vas a tener una canal blanca pesada fácil de desplumar, un grupo incansable para desbrozar frutales con mayor producción de huevos o un corral demasiado ruidoso para tus vecinos.** No existe una «mejor raza universal»: un ganso Embden, un Toulouse, un Chino y un Romano responden a objetivos de finca completamente distintos.

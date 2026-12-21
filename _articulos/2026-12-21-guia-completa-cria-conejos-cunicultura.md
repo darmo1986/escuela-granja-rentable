@@ -20,12 +20,8 @@ temas:
 nivel: todos
 relacionados:
   - conejos-razas-carne-neozelandes-californiano-hibridos
-  - guia-completa-codornices-rentabilidad-negocio
-  - guia-completa-cria-gansos-ocas
-fuentes:
-  - "FAO (F. Lebas, P. Coudert, H. de Rochambeau y R. G. Thébault), «The Rabbit: Husbandry, Health and Production» (Animal Production and Health Series 21): biología digestiva (fibra y cecotrofia), gestación (~31 días), manejo de jaulas, ventilación, sanidad y economía cunícola."
-  - "Merck Veterinary Manual, «Management of Rabbits»: alojamiento, temperatura óptima, ventilación, agua limpia, prevención de pododermatitis y nutrición rica en fibra."
-  - "Merck Veterinary Manual, «Viral Diseases of Rabbits»: enfermedad hemorrágica vírica del conejo (RHDV) y mixomatosis, bioseguridad y control veterinario."
+  - conejos-jaulas-conejeras-medidas-suelo-reposapatas
+  - conejos-alimentacion-pienso-heno-fibra-agua-etapas
 ---
 
 **La cunicultura (cría de conejos domésticos, *Oryctolagus cuniculus*) es una de las actividades ganaderas más eficientes en aprovechamiento del espacio y velocidad reproductiva: una coneja tiene una gestación corta de alrededor de 31 días, camadas numerosas y una excelente conversión de pienso rico en fibra en carne blanca muy magra.** Sin embargo, el conejo es también un animal extremadamente sensible a tres fallos que arruinan rápido a los principiantes: el **estrés por calor**, la **falta de fibra o cambios bruscos de dieta** y los **errores de ventilación y bioseguridad**.

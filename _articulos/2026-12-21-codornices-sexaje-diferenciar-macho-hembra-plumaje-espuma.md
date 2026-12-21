@@ -22,9 +22,6 @@ relacionados:
   - criar-codornices-desde-cero
   - codornices-ponedoras-cuidados
   - codornices-grupos-picaje
-fuentes:
-  - "Poultry Extension (Universidad de Kentucky y Delaware State University), «Raising Japanese quail in small and backyard flocks»: plumaje de garganta y pecho, glándula cloacal del macho y pesos orientativos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 Sexar codornices japonesas (*Coturnix japonica*) consiste en separar machos y hembras cuando el plumaje y los caracteres sexuales ya permiten verlo con fiabilidad. No es un trámite estético: de ello dependen la proporción de reproductores, el ruido del gallinero, las peleas y el destino de las aves de carne o de puesta.

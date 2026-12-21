@@ -20,11 +20,8 @@ temas:
 nivel: todos
 relacionados:
   - gansos-razas-toulouse-embden-chino-romano-comparativa
-  - guia-completa-cria-patos
-  - patos-botulismo-aguas-estancadas-prevencion
-fuentes:
-  - "FAO (R. Buckland y G. Guy), «Goose Production» (Animal Production and Health Paper 154): capacidad herbívora y pastoreo de gansos, sistemas de alojamiento, manejo de ansarones, incubación (28–32 días), nutrición, sanidad y comercialización."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad frente a aves acuáticas silvestres y protocolo de declaración obligatoria."
+  - gansos-arranque-ansarones-primera-semana-temperatura-agua
+  - gansos-espacio-pradera-refugio-cercados-depredadores
 ---
 
 **El ganso doméstico (*Anser anser domesticus* y *Anser cygnoides domesticus*) es el único ave de corral verdaderamente herbívora capaz de transformar hierba fresca y praderas en carne de alto valor gastronómico con una dependencia del pienso mucho menor que pollos, pavos o patos.** Resistente al frío, longevo y con un instinto territorial que lo convierte además en un gran «centinela» de finca, el ganso encaja especialmente bien en explotaciones con pasto disponible y venta directa o estacional (Navidad, otoño o gastronomía local).

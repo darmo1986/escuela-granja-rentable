@@ -19,12 +19,9 @@ temas:
   - instalaciones
 nivel: inicio
 relacionados:
-  - temperatura-humedad-incubar
-  - incubacion-dia-a-dia
-  - huevos-fertiles-guardar-antes-incubar
-fuentes:
-  - "FAO, Goose Production (Animal Production and Health Paper 154), capítulo 9: arranque de ansarones, temperaturas, densidad, agua, cama y pienso de inicio."
-  - "Merck Veterinary Manual, enfermedades de declaración obligatoria en aves: gripe aviar y Newcastle."
+  - gansos-incubacion-30-dias-temperatura-humedad-enfriamiento
+  - gansos-agua-bebederos-estanques-higiene-sin-barro
+  - gansos-alimentacion-pastoreo-hierba-pienso-por-etapas
 ---
 
 El arranque de los ansarones comprende, según la FAO, las **tres primeras semanas** de vida. En ese periodo el ave pasa del calor de la incubadora o del nido a un ambiente que todavía necesita una fuente de calor local. El éxito depende menos de un equipo sofisticado que de revisar a menudo si los ansarones están cómodos y tienen pienso y agua.

@@ -35,4 +35,4 @@ En el estudio, el 78,9 % de los hogares dijo que su carne sabía mejor que la de
 Para sacarle partido hay que comprar el pollito a Keggfarms o a sus distribuidores. Sin datos de conversión. [1]
 
 ## Fuentes
-1. Sharma J. et al., «Higher weight gain by Kuroiler chickens than indigenous chickens raised under scavenging conditions by rural households in Uganda», Livestock Research for Rural Development 27(9), 2015. https://www.lrrd.org/lrrd27/9/shar27178.html
+1. [Sharma J. et al., «Higher weight gain by Kuroiler chickens than indigenous chickens raised under scavenging conditions by rural households in Uganda», Livestock Research for Rural Development 27(9), 2015](https://www.lrrd.org/lrrd27/9/shar27178.html).

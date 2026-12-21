@@ -36,7 +36,7 @@ Carne muy sabrosa según Sasso, y vale para doble propósito. [1]
 Conversión alta (2,9 a 84 días) y ciclos largos. [1]
 
 ## Fuentes
-1. Sasso Poultry (Hendrix Genetics), «Gris Cendré». https://europe.sasso-poultry.com/en/europe-products/colored-chickens/light-male-breeders/gris-cendre/ : tablas de peso y conversión.
-2. Sasso Poultry, «T44NI». https://europe.sasso-poultry.com/en/europe-products/colored-chickens/light-male-breeders/t44ni/
+1. [Sasso Poultry (Hendrix Genetics), «Gris Cendré»](https://europe.sasso-poultry.com/en/europe-products/colored-chickens/light-male-breeders/gris-cendre/): tablas de peso y conversión.
+2. [Sasso Poultry, «T44NI»](https://europe.sasso-poultry.com/en/europe-products/colored-chickens/light-male-breeders/t44ni/).
 
 Falta: la tabla oficial del clásico «Sasso rojo» XL451 (XL44 × SA51A). Gallsa (España) lo vende, pero su ficha PDF no se ha leído.

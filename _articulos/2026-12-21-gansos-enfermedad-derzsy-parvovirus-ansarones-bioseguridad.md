@@ -22,8 +22,6 @@ relacionados:
   - gansos-arranque-ansarones-primera-semana-temperatura-agua
   - gansos-limpieza-cama-ventilacion-vacio-sanitario
   - guia-completa-cria-gansos-ocas
-fuentes:
-  - "FAO, Goose Production, capítulo 14: enfermedad de Derzsy, edad de mayor riesgo, signos, inmunidad materna y recomendaciones de control."
 ---
 
 La enfermedad de Derzsy es una enfermedad vírica muy contagiosa que afecta a los gansos jóvenes. La FAO la describe también como parvovirosis, porque la causa un parvovirus, y recoge otros nombres como peste del ganso. En su forma aguda puede causar una mortalidad muy alta en los ansarones más pequeños.

@@ -21,9 +21,7 @@ nivel: todos
 relacionados:
   - guia-completa-cria-gansos-ocas
   - gansos-razas-toulouse-embden-chino-romano-comparativa
-  - temperatura-humedad-incubar
-fuentes:
-  - "FAO, Goose Production, capítulo 9: densidades en nave, carga en pasto, refugio, agua y protección frente a depredadores."
+  - gansos-limpieza-cama-ventilacion-vacio-sanitario
 ---
 
 El espacio de un ganso no se mide solo dentro del gallinero. En crecimiento, la FAO distingue la cría en confinamiento, el pastoreo y los sistemas mixtos. En pasto, la superficie útil depende de la calidad de la hierba. Por la noche, el grupo necesita un refugio que lo proteja del sol, de la lluvia fuerte y de los depredadores.

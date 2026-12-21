@@ -19,11 +19,9 @@ temas:
   - negocio-profesional
 nivel: todos
 relacionados:
-  - temperatura-humedad-incubar
-  - incubacion-dia-a-dia
-  - huevos-fertiles-guardar-antes-incubar
-fuentes:
-  - "FAO, Goose Production (Animal Production and Health Paper 154), capítulo 9: alimentación de arranque y crecimiento, pasto, restricción de grano, grit y acabado."
+  - guia-completa-cria-gansos-ocas
+  - gansos-arranque-ansarones-primera-semana-temperatura-agua
+  - gansos-espacio-pradera-refugio-cercados-depredadores
 ---
 
 Los gansos aprovechan el pasto mejor que otras aves de corral, pero eso no significa que la hierba sola cubra todas las etapas. La FAO distingue el arranque de las tres primeras semanas, el crecimiento y un acabado final. En cada fase cambian la proteína del pienso, el papel del forraje y la cantidad de grano.

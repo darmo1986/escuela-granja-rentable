@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-cria-gansos-ocas
   - gansos-arranque-ansarones-primera-semana-temperatura-agua
   - gansos-alimentacion-pastoreo-hierba-pienso-por-etapas
-fuentes:
-  - "FAO, Geese: cama, refugio y manejo del agua."
-  - "Merck Veterinary Manual: gripe aviar y Newcastle como enfermedades de declaración obligatoria."
 ---
 
 Los gansos mojan la cama con facilidad. Bebedores, deyecciones líquidas y entrada de barro desde el exterior convierten el refugio en un foco de humedad si la limpieza no es frecuente. Una cama seca, aire renovado y un vacío entre lotes reducen problemas de patas, plumas sucias y carga de suciedad. No eliminan todas las enfermedades.
@@ -201,7 +198,7 @@ Reduce la suciedad y ayuda a la bioseguridad, pero no permite afirmar que la enf
 
 ## Fuentes y referencias
 
-- **FAO:** [Geese](https://www.fao.org/4/y4359e/y4359e00.htm) — cría, alojamiento y manejo del ganso.
+- **FAO:** [Goose Production](https://www.fao.org/4/y4359e/y4359e00.htm) — cría, alojamiento y manejo del ganso.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Tommy9281, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emden_Flock.jpg), licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).

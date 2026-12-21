@@ -22,8 +22,6 @@ relacionados:
   - guia-completa-cria-conejos-cunicultura
   - conejos-alimentacion-pienso-heno-fibra-agua-etapas
   - conejos-razas-carne-neozelandes-californiano-hibridos
-fuentes:
-  - "FAO, The Rabbit: Husbandry, Health and Production: consumo de gazapos de engorde, conversión del conjunto de la granja, fibra, diámetro del gránulo y peso de sacrificio respecto al peso adulto."
 ---
 
 El engorde, o cebo, es el periodo que va del destete a la salida de los conejos para carne. En ese tramo, el resultado depende del peso con el que salen del destete, del pienso, de la salud digestiva y del momento en que se alcanza el peso de mercado. Medir el consumo y el peso cada semana permite saber si el lote avanza como esperas.

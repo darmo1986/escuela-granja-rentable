@@ -21,10 +21,7 @@ nivel: inicio
 relacionados:
   - guia-completa-cria-conejos-cunicultura
   - conejos-razas-carne-neozelandes-californiano-hibridos
-  - criar-codornices-desde-cero
-fuentes:
-  - "FAO, The Rabbit: Husbandry, Health and Production: gestación, palpación entre 10 y 14 días y nidal."
-  - "Merck Veterinary Manual, «Management of Rabbits»: gestación de 31 a 33 días, palpación hacia el día 12 y nidal a los 28–29 días."
+  - conejos-parto-nidal-cuidados-gazapos-primera-semana
 ---
 
 La reproducción de conejos se organiza con fechas. Hay que anotar la monta, comprobar si la coneja ha quedado gestante, preparar el nidal y revisar el parto. Sin registro, es fácil presentar tarde a la hembra, poner el nidal cuando ya está sucio o no detectar una gestación fallida.

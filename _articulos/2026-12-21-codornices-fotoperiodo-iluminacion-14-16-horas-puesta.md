@@ -22,8 +22,6 @@ relacionados:
   - guia-completa-codornices-rentabilidad-negocio
   - codornices-ponedoras-cuidados
   - codornices-no-ponen-causas
-fuentes:
-  - "Poultry Extension, «Raising Japanese quail in small and backyard flocks»: 14 a 18 horas de luz para mantener la puesta y 8 horas para machos no reproductores y aves de carne."
 ---
 
 El fotoperiodo es el número de horas de luz que recibe el lote cada día. En la codorniz japonesa ponedora, la luz influye en el inicio y en el mantenimiento de la puesta. Si los días se acortan y no hay luz artificial, muchas ponedoras bajan la producción. Si hay demasiada luz en aves de carne o en machos que no se destinan a reproducción, aumenta la actividad de pelea y monta.
