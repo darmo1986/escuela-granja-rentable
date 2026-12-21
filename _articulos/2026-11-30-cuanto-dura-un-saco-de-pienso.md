@@ -10,8 +10,6 @@ imagen_og: "img/blog/duracion-saco-pienso-og.webp"
 imagen_alt: "Un saco de 25 kg cubre 20 días si el lote usa 1,25 kg al día. Cuando queden 5 kg, habrá pienso para cuatro días."
 actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"
-fuentes:
-  - "Manual de veterinaria de MSD, «Manejo de aves de traspatio»: consumo diario de pienso de la ponedora adulta y manejo de la alimentación en corrales caseros."
 relacionados:
   - reducir-desperdicio-pienso
   - almacenar-pienso-gallinas
@@ -36,15 +34,7 @@ Al contar también el pienso del comedero evitas registrar un gasto cada vez que
 
 ## La misma cuenta por gallina
 
-El ejemplo de arriba corresponde a diez ponedoras: 1,25 kg al día entre diez son unos 125 g por gallina y día, en la parte alta del consumo habitual de una ponedora adulta, que el [Manual de veterinaria de MSD, en su guía de manejo de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio), sitúa en torno a 100-120 g según el tamaño del ave, la temperatura y si sale a picotear fuera. Con ese consumo por ave puedes estimar la duración antes de pesar nada:
-
-| Nº de ponedoras | Gasto estimado al día | Saco de 20 kg | Saco de 25 kg |
-| --- | --- | --- | --- |
-| 6 | 0,6-0,75 kg | 27-33 días | 33-42 días |
-| 10 | 1-1,25 kg | 16-20 días | 20-25 días |
-| 20 | 2-2,5 kg | 8-10 días | 10-12 días |
-
-Es una estimación para planificar la compra, no un sustituto de pesar: el frío, la muda y el desperdicio en el comedero mueven la cifra real, y por eso el método de las dos pesadas manda.
+En este ejemplo, **1,25 kg de pienso gastado al día entre diez gallinas son 125 g por gallina y día**. Es una forma de repartir el gasto del lote. Incluye las pérdidas, así que no indica cuánto comió cada gallina ni cuánto pienso debes darle. Para calcular lo que te queda, manda el gasto medido con las dos pesadas.
 
 ## ¿Cuántos días cubre cada saco?
 
