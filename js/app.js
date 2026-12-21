@@ -288,16 +288,43 @@ function paintProgress(){
   lis.forEach((li,i)=>{const id=li.dataset.id,st=li.querySelector('.st'),a=li.querySelector('a');
     li.classList.remove('done','locked');
     if(a){if(a.getAttribute('href'))a.dataset.lessonHref=a.getAttribute('href');if(a.dataset.lessonHref)a.setAttribute('href',a.dataset.lessonHref);a.removeAttribute('aria-disabled');if(a.title==='Aprueba antes la lección anterior')a.removeAttribute('title');}
-    if(passed(id)){n++;li.classList.add('done');st.textContent='✔ '+prog()[id].mejor+' pts';}
-    else if(lis.slice(0,i).some(prev=>!passed(prev.dataset.id))){li.classList.add('locked');st.textContent='🔒';if(a){a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.title='Aprueba antes la lección anterior';}}
+    if(passed(id))n++;
+    if(lis.slice(0,i).some(prev=>!passed(prev.dataset.id))){li.classList.add('locked');st.textContent='🔒';if(a){a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.title='Aprueba antes la lección anterior';}}
+    else if(passed(id)){li.classList.add('done');st.textContent='✔ '+prog()[id].mejor+' pts';}
     else {st.textContent='';if(!next)next=li;}
   });
   const tot=lis.length;
+  // Ponedoras avanza en orden, sin sumar requisitos al examen final.
+  const previas=lis.map(li=>li.dataset.id);
+  document.querySelectorAll('.lesson.play[data-id^="l05"]').forEach(li=>{
+    const id=li.dataset.id, a=li.querySelector('a.lrow');
+    const falta=previas.find(k=>!passed(k));
+    previas.push(id);
+    if(!a)return;
+    if(!a.dataset.lessonHref)a.dataset.lessonHref=a.getAttribute('href');
+    let estado=a.querySelector('.st');
+    if(!estado){
+      estado=document.createElement('span');
+      estado.className='dur st';
+      a.querySelector('.lt').appendChild(estado);
+    }
+    li.classList.toggle('locked',!!falta);
+    li.classList.toggle('done',!falta&&passed(id));
+    if(falta){
+      a.removeAttribute('href');
+      a.setAttribute('aria-disabled','true');
+      estado.textContent='Primero aprueba '+falta.toUpperCase();
+    }else{
+      a.href=a.dataset.lessonHref;
+      a.removeAttribute('aria-disabled');
+      estado.textContent=passed(id)?'Aprobado · '+prog()[id].mejor+'/15':(id==='l05c'?'Abrir lectura →':'Abrir lección →');
+    }
+  });
   const bar=document.getElementById('pbar'),txt=document.getElementById('ptxt');
   if(bar)bar.style.width=(100*n/tot)+'%';
   if(txt)txt.textContent='Progreso: '+n+' de '+tot+' tests de lección aprobados'+(passed('final')?(n<tot?' · Tu aprobado del examen final sigue guardado. Para volver a abrirlo, aprueba los tests pendientes.':' · Examen final aprobado 🎓'):'');
   const fb=document.getElementById('finalbtn');
-  if(fb){if(!fb.dataset.label){fb.dataset.label=fb.textContent;fb.dataset.href=fb.getAttribute('href')||'examen-final.html';}fb.classList.toggle('dis',n<tot);if(n<tot){fb.textContent='🔒 Examen final (aprueba los tests de las lecciones)';fb.removeAttribute('href');fb.setAttribute('aria-disabled','true');}else{fb.textContent=fb.dataset.label;fb.setAttribute('href',fb.dataset.href);fb.removeAttribute('aria-disabled');}}
+  if(fb){if(!fb.dataset.label){fb.dataset.label=fb.textContent;fb.dataset.href=fb.getAttribute('href')||'examen-final.html';}fb.classList.toggle('dis',n<tot);if(n<tot){fb.textContent='🔒 Examen final (aprueba las cinco lecciones principales)';fb.removeAttribute('href');fb.setAttribute('aria-disabled','true');}else{fb.textContent=fb.dataset.label;fb.setAttribute('href',fb.dataset.href);fb.removeAttribute('aria-disabled');}}
   const b=document.getElementById('continuar');
   if(!b)return;
   if(!b.dataset.label){b.dataset.label=b.textContent;b.dataset.href=b.getAttribute('href')||'lecciones/l01.html';}
@@ -461,6 +488,11 @@ async function renderDynamicLesson(){
   const id=new URLSearchParams(location.search).get('id')||'';
   const data=await cursoWeb();
   if(!data||!ID_RE.test(id)){host.innerHTML='<p>No encontramos esa lección. <a href="'+root+'curso.html">Volver al curso</a>.</p>';return;}
+  // Las cinco fichas principales contienen la lectura que falta en el lector genérico.
+  if(/^(l0[1-3]|l04[ab])$/.test(id)){
+    location.replace(root+'lecciones/'+id+'.html'+location.hash);
+    return;
+  }
   const lessons=data.lecciones||[];
   const idx=lessons.findIndex(x=>x.id===id);
   const L=idx>=0?lessons[idx]:null;
@@ -480,7 +512,8 @@ async function renderDynamicLesson(){
   }
   if(L.descripcion)html+='<section class="texto lockable"><h2>De qué trata</h2><p>'+esc(L.descripcion)+'</p></section>';
   if(withExam){
-    html+='<section class="quiz lockable" data-exam="'+esc(root+'data/examenes/'+L.examen)+'" data-pass="10" data-key="'+esc(L.id)+'"><h2>Test de la lección</h2><p>Apruebas con 10 aciertos.</p><div class="qwrap">Cargando test…</div></section>';
+    html+='<section id="test" class="quiz lockable" data-exam="'+esc(root+'data/examenes/'+L.examen)+'" data-pass="10" data-key="'+esc(L.id)+'"><h2>Test de la lección</h2><p>Apruebas con 10 aciertos.</p><div class="qwrap">Cargando test…</div></section>';
+    if(id==='l05a')html+='<p class="lockable">Cuando apruebes L05A, sigue con <a href="'+esc(root)+'leccion.html?id=l05b">L05B · Producción y calidad del huevo</a>.</p>';
   }
   host.innerHTML=html;
   const t=document.querySelector('title');
