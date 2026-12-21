@@ -14,27 +14,30 @@ relacionados:
   - densidad-pollos-engorde-metro
 ---
 
-Pesar a tus pollos de engorde cada semana es la forma más sencilla de saber si el lote avanza bien. La vista engaña: un día los ves grandes y al siguiente te parecen iguales, mientras la báscula cuenta lo que de verdad importa, que es si ganan peso de forma constante y pareja entre todos.
+El peso orienta cuando sabes qué aves entraron en la muestra y cómo se midieron. Un promedio puede subir porque pesaste aves más grandes que la vez anterior, no porque el lote haya mejorado. Usa el mismo método y guarda el número de aves incluidas, además del resultado.
 
 ## Cómo pesar sin complicarte
 
-Elige una muestra fija de 10 o 20 aves marcadas y pésalas siempre el mismo día, a la misma hora y antes de repartir el pienso de la mañana. Usa una báscula de cocina para los pollitos y una de equipaje o de plataforma cuando ya no quepan; lo importante es usar siempre la misma. Anota cada peso junto con la edad en días del lote, como se explica en la guía de [pollos de engorde](../pollos-engorde.html).
+Comprueba que la báscula está en una superficie estable, en la unidad correcta y con tara del recipiente. Si cambias de báscula, anótalo y comprueba ambas con un objeto de peso conocido antes de comparar sus lecturas. Elige un momento y método que puedas repetir sin retirar comida o agua para provocar una cifra comparable.
 
-No peses solo a los más grandes ni solo a los pequeños: la muestra debe mezclarse al azar para que el promedio represente al grupo. Si un día el promedio baja o se queda igual, repite al día siguiente antes de sacar conclusiones, porque un bebedero vacío o una noche de frío alteran el dato.
+Si quieres describir al lote, toma aves de distintas zonas sin elegirlas por tamaño ni solo por lo fácil que resulte cogerlas. Si sigues aves identificadas, el registro describe a esas aves: no rellenes una baja con otra sin anotarlo. La [Universidad de Georgia](https://site.extension.uga.edu/poultrytips/2026/10/monitoring-poultry-body-weight-automatically/) describe el pesaje manual de una muestra y explica por qué peso y uniformidad conviene interpretarlos juntos. Ajusta el tamaño de muestra al lote; no hay una cantidad de aves que sirva para todos.
 
 ## Qué mirar además del promedio
 
-Tan importante como el peso medio es la uniformidad: si unos pesan el doble que otros, hay un problema de acceso al comedero, de jerarquía o de salud en los rezagados. Revisa que haya boca de comedero suficiente para todos a la vez y que el agua nunca falte, porque sin agua dejan de comer en horas.
+Conserva el peso de cada ave si quieres ver diferencias. El peso conjunto solo permite calcular la media si también guardaste el número de aves; no permite saber cuántas estaban rezagadas. Anota la edad exacta, el grupo, la tara, las aves pesadas y lo sucedido desde la última medición. Un cambio de lote, de báscula o de criterio de selección rompe la comparación si pasa inadvertido.
 
-Lleva también el registro del pienso que entra al galpón cada semana. Con el peso ganado y el alimento consumido puedes calcular la [conversión del lote](../calculadora.html) y comparar unas semanas con otras, no con tablas de otros, porque cada estirpe, clima y manejo dan ritmos distintos.
+### Ejemplo de lectura sin convertir el dato en un objetivo
 
-## Cuándo preocuparse
+Supón que el registro semanal de un lote de prueba da una media aceptable, pero al abrir la hoja descubres que la primera semana pesaste junto a los comederos y la segunda junto a una puerta. No atribuyas el cambio al pienso. Repite con el mismo método en varias zonas y apunta las incidencias. Si los pesos bajos se agrupan repetidamente donde cuesta llegar al agua, comprueba primero el caudal y el acceso: es una pista para investigar, no un diagnóstico.
 
-Preocúpate si el lote deja de ganar peso dos semanas seguidas, si muchos quedan muy por debajo del resto o si aparecen cojeras, jadeo constante o plumas erizadas junto al bajo crecimiento. Esas combinaciones piden revisar ventilación, densidad, cama y calidad del agua antes de pensar en el pienso.
+## Si el peso total y el promedio parecen contar historias distintas
 
-Ante mortalidad que sube, aves que no se levantan o síntomas que afectan a todo el grupo, separa a las peores y consulta al veterinario con tus registros de peso en la mano: con datos semanales el diagnóstico es mucho más rápido. La lista de [enfermedades comunes](../enfermedades.html) te ayuda a describir lo que ves con palabras precisas cuando pidas ayuda.
+Anota por separado aves que quedan en el lote, aves pesadas y aves que salieron. Si esta semana pesaste menos, el peso acumulado de la muestra puede bajar aunque la media suba. Y un lote con menos aves puede pesar menos en conjunto aunque los animales restantes hayan ganado peso. Antes de decidir, verifica en qué unidades quedó cada campo y qué pregunta responde.
 
-Estos accesorios ayudan al seguimiento, pero no sustituyen una báscula de capacidad y precisión adecuadas para aves vivas.
+Una hoja sencilla puede tener columnas para fecha, edad, zona, número de aves, peso total de la muestra con tara descontada y promedio. Guarda aparte los pesos individuales si quieres comparar dispersión. No pongas cero si no mediste una zona: déjala como «sin dato» y no calcules el promedio del galpón como si la hubieras incluido.
 
-- Diario Essential Chicken Keeper Journal, 3 años, 8x10" — para registrar pesos, fechas y consumos.
-- Termohigrómetro Govee H5075 con Bluetooth — para anotar las condiciones ambientales junto a los datos del lote.
+## Cómo poner los kilos en contexto
+
+Compara resultados de la misma edad y, si usas una curva de la línea genética, coteja además si es para machos, hembras o lotes mixtos. Un objetivo publicado no promete el mismo resultado en otra granja. No confundas el pienso comprado con el consumido: si hubo compras grandes o derrames, el gasto de una semana no mide por sí solo la [conversión alimenticia](/blog/conversion-alimenticia-pollos-engorde.html).
+
+Si hay una desviación que persiste, contrasta acceso a [agua y bebederos](/blog/agua-pollos-engorde-bebederos-manejo.html), ambiente y alimento antes de cambiar todo a la vez. Ante aves que no se levantan, bajas que aumentan u otros signos de enfermedad, consulta al veterinario con las edades, los pesos y las fechas; no esperes otro pesaje para pedir ayuda.

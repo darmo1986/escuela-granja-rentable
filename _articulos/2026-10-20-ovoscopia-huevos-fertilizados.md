@@ -15,53 +15,32 @@ relacionados:
   - como-elegir-incubadora
 ---
 
-## Ovoscopia: cómo saber si un huevo está fertilizado
+La ovoscopia consiste en iluminar un huevo para ver señales de desarrollo. Un sistema de vasos visible indica que hubo desarrollo embrionario; un huevo que se ve claro al principio no permite distinguir con seguridad entre falta de fecundación, pérdida muy temprana o una observación hecha antes de tiempo. El título resume lo que buscamos, pero mirar al trasluz no es una prueba de fertilidad previa a la incubación.
 
-La ovoscopia es mirar el interior del huevo al trasluz para ver si hay un embrión vivo. Es la forma más rápida de separar los huevos fértiles de los que no van a nacer, y te ahorra espacio en la incubadora.
+## Qué necesitas y cómo preparar la revisión
 
-### Qué necesitas
+Usa una linterna LED que enfoque bien, una habitación oscura y una hoja para apuntar fecha, especie, día de incubación y número de cada huevo. Lávate y sécate las manos. Sujeta el huevo sin agitarlo, acerca la luz al extremo ancho y evita que se escape luz por los lados. Organiza el espacio antes de abrir la incubadora para trabajar con calma y devolver pronto los huevos que continúan.
 
-- Una **linterna potente** o un ovoscopio (vale una linterna LED de bolsillo).
-- Una **habitación oscura**. Cuanta menos luz ambiente, mejor se ve.
-- Manos limpias y movimientos suaves: no agites los huevos.
+## Qué esperar en huevos de gallina
 
-Coloca la linterna pegada a la parte ancha del huevo y mira desde el lado opuesto.
+La [guía Hatching Quality Chicks de Mississippi State University Extension](https://extension.msstate.edu/publications/hatching-quality-chicks) explica qué aspecto pueden tener los vasos, los huevos claros y los embriones que dejaron de desarrollarse. Usa estas observaciones como referencia para gallina, no como calendario para otras especies.
 
-### Día 7: la primera revisión
+| Momento orientativo | Puedes encontrar | Qué anotar |
+| --- | --- | --- |
+| Alrededor de la primera semana | Vasos visibles o interior difícil de leer | Distingue «hay desarrollo» de «no conseguí verlo» |
+| Alrededor de la segunda semana | Más sombra y cámara de aire más definida | Compara con tu anotación anterior, no con otro huevo de color distinto |
+| Antes de la fase de nacimiento | Menos espacio iluminado | No abras de rutina solo para volver a mirar; sigue el manual y la fase de la especie |
 
-A los 7 días de incubación ya se ve claramente qué pasa dentro:
+Un anillo sin vasos reconocibles puede ser compatible con una pérdida temprana. No uses por sí solo el color de una sombra o que no hayas visto moverse al embrión para decidir. Una cáscara pigmentada y una luz que escapa por los bordes dificultan la revisión. Marca y registra el huevo dudoso en vez de descartarlo solo por una observación temprana, siempre que la cáscara esté íntegra y no haya fugas ni mal olor.
 
-- **Huevo fértil:** se ven venas rojas en forma de araña y una mancha oscura (el embrión) que a veces se mueve.
-- **Huevo claro (infértil):** se ve uniforme y transparente, sin venas. No va a nacer: sácalo.
-- **Anillo de sangre:** un círculo rojo sin venas. El embrión murió al principio: sácalo.
+## Ejemplo: tres huevos y una lectura desigual
 
-Marca con lápiz (nunca con rotulador) los huevos dudosos y revísalos de nuevo el día 10.
+Un huevo muestra vasos, otro está oscuro porque su cáscara deja pasar poca luz y el tercero parece claro. Registra el primero como «desarrollo visible» y deja los otros como «lectura pendiente», especificando qué viste. En la siguiente comprobación usa el mismo foco, posición y día correctamente contado. Si la lectura sigue incierta, no conviertas la nota en una certeza retrospectiva. Registrar «incierto» te ayuda a interpretar el resultado de la tanda sin culpar antes de tiempo al gallo o a la máquina.
 
-### Día 14: la segunda revisión
+## Qué guardar para comparar dos tandas
 
-A los 14 días el embrión ocupa buena parte del huevo:
+Registra por separado huevos cargados, huevos con desarrollo visible, retirados por integridad y nacidos. Si un huevo no se pudo leer, cuenta la observación como dudosa, no como claro. Si cambias luego el denominador, indícalo: nacidos entre cargados y nacidos entre los que mostraban desarrollo contestan preguntas distintas.
 
-- **Huevo viable:** se ve oscuro casi por completo, con la cámara de aire bien marcada en la parte ancha.
-- **Huevo muerto:** se ve un anillo de sangre o el contenido se mueve suelto como líquido al girarlo con cuidado.
+Si todos los huevos de cáscara clara se distinguen bien y varios oscuros no, puede haber un problema de iluminación y no una diferencia real entre grupos. Cierra la entrada de luz ambiente, apoya el foco sin presionar y conserva las notas del primer vistazo; no vuelvas a clasificar una tanda anterior a partir del recuerdo. Estos apuntes también ayudan a detectar que el día anotado o la numeración se desplazó cuando cargaste huevos en fechas diferentes.
 
-Saca todos los huevos muertos: si uno se rompe dentro de la incubadora, contamina al resto.
-
-### Día 18: última mirada antes del nacimiento
-
-Antes de pasar a la fase de nacimiento (subir la humedad y dejar de voltear), haz una última revisión rápida. Todo huevo que siga claro o con anillo de sangre, fuera.
-
-### 5 consejos de experto
-
-1. **No hagas ovoscopia antes del día 5.** Aún no se ve nada y solo enfrías los huevos.
-2. **Sé rápido.** No tengas cada huevo fuera de la incubadora más de 1-2 minutos.
-3. **Lávate las manos.** La grasa y la suciedad tapan los poros de la cáscara.
-4. **Los huevos oscuros cuestan más.** En cáscaras marrones o verdes usa una linterna más potente.
-5. **Ante la duda, déjalo.** Un huevo dudoso el día 7 puede estar claro el día 14. Nunca tires un huevo fértil por impaciencia.
-
-La ovoscopia bien hecha ayuda porque la incubadora trabaja solo con huevos viables: si retiras a tiempo los huevos claros o con el embrión muerto, reduces el riesgo de que se pudran y contaminen al resto. Hazla con las manos limpias y con rapidez para no enfriar los huevos.
-
-La luz y el pesaje permiten documentar observaciones durante la incubación.
-
-- Ovoscopio LED Incu-Bright para todos los tamaños de huevo — para observar el interior del huevo al trasluz.
-- Ovoscopio LED de alta intensidad Titan a pilas — alternativa portátil para iluminar los huevos.
-- Báscula digital para huevos con pantalla retroiluminada — para registrar pesos comparables de los huevos.
+Para elegir cuándo observar y cuándo dejar de abrir, consulta [la incubación día a día](/blog/incubacion-dia-a-dia.html) y [la guía de volteo](/blog/volteo-huevos-incubadora.html). Si la tanda falla, conserva los registros y contrástalos con [las causas de baja eclosión](/blog/por-que-no-nacen-errores-incubacion.html) antes de cambiar varios parámetros a la vez.

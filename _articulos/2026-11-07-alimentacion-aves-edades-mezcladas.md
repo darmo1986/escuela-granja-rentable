@@ -47,6 +47,12 @@ Durante varios días observa al grupo más pequeño, al más tímido y al que su
 
 No cambies a la vez alimento, recinto, horarios y número de comederos si puedes organizar una transición supervisada. Registrar cada cambio ayuda a investigar después cualquier problema.
 
+## Caso práctico: las pollitas alcanzan la tolva de las adultas
+
+Empieza por comprobar lo que ocurre cuando hay más aves comiendo. Si observas que las pollitas alcanzan el pienso de puesta o que no llegan a su propio comedero porque lo bloquea una adulta, anota qué paso usan y cuándo ocurre. Organiza una separación estable de los alimentos y verifica que ambos grupos tengan agua y acceso libre. Un paso que hoy admite solo al grupo pequeño puede dejar de funcionar cuando crezca; un acceso que acaba en una esquina también dificulta la retirada de un ave tímida.
+
+Al rellenar los comederos, usa recipientes identificados con «inicio», «recría» o «puesta», según los productos que realmente utilices. Mantén la etiqueta original porque indica para quién está formulado cada alimento. Compara lo que entra, lo que sobra y el derrame; si falta el dato de un grupo, anótalo como desconocido en lugar de dividir el total por igual. Antes de juntar animales que venían de un recinto distinto, consulta la [guía de incorporación de pollitas a un lote adulto](/blog/juntar-pollitas-gallinas-adultas.html): separar comederos no sustituye la transición del grupo.
+
 ## Preguntas frecuentes
 
 ### ¿Puedo mezclar los sacos de inicio y puesta?
