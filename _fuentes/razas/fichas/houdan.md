@@ -63,5 +63,5 @@ Revisa que el copete no limite la visión ni quede húmedo durante periodos frí
 
 ## Fuentes
 
-- The Livestock Conservancy, ficha de Houdan: https://livestockconservancy.org/houdan-chicken/
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:2018-07-22_Houdan_hen.jpg
+- [The Livestock Conservancy, ficha de Houdan](https://livestockconservancy.org/houdan-chicken/)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:Houdan_chicken_-_Willowbank_Wildlife_Reserve_-_Christchurch,_NZ_-_DSC01705.jpg)

@@ -91,6 +91,6 @@ Es una raza rústica de clima atlántico: soporta bien la lluvia y el frío húm
 ## Fuentes
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Galiña de Mos — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/galina-mos/datos_morfologicos).
-2. La recuperación de la raza la impulsan la Xunta de Galicia, desde el Centro de Recursos Zooxenéticos de Galicia en el Pazo de Fontefiz, y la Asociación de Avicultores de Raza Galiña de Mos (AVIMOS).
+2. La recuperación de la raza la impulsan la Xunta de Galicia, desde el Centro de Recursos Zooxenéticos de Galicia en el Pazo de Fontefiz, y la [Asociación de Avicultores de Raza Galiña de Mos (AVIMOS)](https://servicio.mapa.gob.es/arca2/asociacionesCriadores/102679).
 3. [Datos productivos del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/galina-mos/datos_productivos).
 4. [Patrón racial de Galicia (Decreto 149/2011)](https://www.lex.gal/normativa/detalle/1664?mod=false).

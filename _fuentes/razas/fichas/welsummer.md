@@ -86,10 +86,10 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Poultry Club of Great Britain, «Welsummer». https://www.poultryclub.org/breeds/chickens/soft-feather-light/welsummer/ : origen en Welsum, razas que la forman, importación en 1928, huevo marrón grande con motas.
-2. The Welsummer Club (Reino Unido), «Breed Standard». https://welsummer.org/ws_breedstandard.htm : pesos mínimos (gallo 7 lb, gallina 6 lb), huevo marrón rojizo oscuro, a menudo de más de 85 g.
-3. Oklahoma State University, «Welsummer Chickens». https://breeds.okstate.edu/poultry/chickens/welsummer-chickens : doble propósito, 6–7 lb, 4 huevos por semana, huevo marrón rojizo y moteado, inteligente y amistosa aunque no muy mansa, aguanta el invierno.
-4. Welsumerclub (Países Bajos), «Welsumer». https://www.welsumerclub.nl/welsumer/ : unos 180 huevos al año, huevo de 73–85 g, aclarado del color con la puesta, carácter tranquilo, libertad o corral, gallo 2,75–3 kg y gallina 2–2,5 kg.
-5. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : resistente al frío, viva pero bastante mansa, huevo marrón oscuro.
+1. [The Poultry Club of Great Britain, «Welsummer»](https://www.poultryclub.org/breeds/chickens/soft-feather-light/welsummer/): origen en Welsum, razas que la forman, importación en 1928, huevo marrón grande con motas.
+2. [The Welsummer Club (Reino Unido), «Breed Standard»](https://welsummer.org/ws_breedstandard.htm): pesos mínimos (gallo 7 lb, gallina 6 lb), huevo marrón rojizo oscuro, a menudo de más de 85 g.
+3. [Oklahoma State University, «Welsummer Chickens»](https://breeds.okstate.edu/poultry/chickens/welsummer-chickens): doble propósito, 6–7 lb, 4 huevos por semana, huevo marrón rojizo y moteado, inteligente y amistosa aunque no muy mansa, aguanta el invierno.
+4. [Welsumerclub (Países Bajos), «Welsumer»](https://www.welsumerclub.nl/welsumer/): unos 180 huevos al año, huevo de 73–85 g, aclarado del color con la puesta, carácter tranquilo, libertad o corral, gallo 2,75–3 kg y gallina 2–2,5 kg.
+5. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): resistente al frío, viva pero bastante mansa, huevo marrón oscuro.
 
 Nota: los kilos convertidos desde libras son cálculo propio (1 lb = 0,454 kg). Las fuentes no coinciden en el temperamento; se dan las dos versiones.

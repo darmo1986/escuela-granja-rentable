@@ -87,9 +87,9 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. Oklahoma State University, «Silkie (Bantam) Chicken». https://breeds.okstate.edu/poultry/chickens/silkie-bantam-chickens : origen asiático y Marco Polo, enana en EE. UU. y de tamaño normal en el Reino Unido, pesos APA (36/32 oz) y PCGB (1,81/1,36 kg; enanos 600/500 g), no vuela, huevo crema o tintado, uso ornamental.
-2. The Poultry Club of Great Britain, «Silkie». https://www.poultryclub.org/breeds/chickens/soft-feather-light/silkie/ : origen discutido (India, China, Japón), cloquez persistente como rasgo de la raza.
-3. American Silkie Bantam Club, «About Silkies». https://americansilkiebantamclub.org/about-silkies/ : Marco Polo, mansa, se pone clueca incluso sin huevos, se usa para incubar codornices y faisanes, pone menos que la Leghorn o la Rhode Island Red, huevo mediano de blanco a marrón claro.
-4. Poultry Hub Australia (Universidad de Nueva Inglaterra), «Silkie». https://www.poultryhub.org/all-about-poultry/species/fancy-chicken-breeds/silkie : unos 120 huevos al año, pluma no impermeable, mansa, clueca, cinco dedos, piel negra azulada, gallo 1,8 kg y gallina 1,4 kg, enanos de 600/500 g, huevo crema o tintado.
+1. [Oklahoma State University, «Silkie (Bantam) Chicken»](https://breeds.okstate.edu/poultry/chickens/silkie-bantam-chickens): origen asiático y Marco Polo, enana en EE. UU. y de tamaño normal en el Reino Unido, pesos APA (36/32 oz) y PCGB (1,81/1,36 kg; enanos 600/500 g), no vuela, huevo crema o tintado, uso ornamental.
+2. [The Poultry Club of Great Britain, «Silkie»](https://www.poultryclub.org/breeds/chickens/soft-feather-light/silkie/): origen discutido (India, China, Japón), cloquez persistente como rasgo de la raza.
+3. [American Silkie Bantam Club, «About Silkies»](https://americansilkiebantamclub.org/about-silkies/): Marco Polo, mansa, se pone clueca incluso sin huevos, se usa para incubar codornices y faisanes, pone menos que la Leghorn o la Rhode Island Red, huevo mediano de blanco a marrón claro.
+4. [Poultry Hub Australia (Universidad de Nueva Inglaterra), «Silkie»](https://www.poultryhub.org/all-about-poultry/species/fancy-chicken-breeds/silkie): unos 120 huevos al año, pluma no impermeable, mansa, clueca, cinco dedos, piel negra azulada, gallo 1,8 kg y gallina 1,4 kg, enanos de 600/500 g, huevo crema o tintado.
 
 Nota: las onzas pasadas a kilos son cálculo propio (1 oz = 28,35 g), redondeadas.

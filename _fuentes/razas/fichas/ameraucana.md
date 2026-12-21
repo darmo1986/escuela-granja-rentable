@@ -1,7 +1,7 @@
 ---
 slug: ameraucana
 fecha: 2026-11-28
-descripcion: Ameraucana, ponedora estadounidense de huevos azules con cola, barba y patillas. Aprende a distinguirla de la Araucana y de los cruces Easter Egger.
+descripcion: "La Ameraucana pone huevos azules y tiene cola, barba y patillas. Aprende a distinguirla de la Araucana y de los cruces de huevo azul."
 ---
 
 # Gallina Ameraucana
@@ -34,7 +34,7 @@ El estándar describe cresta de guisante, barba y patillas de plumas, además de
 
 Pide fotos de hembras y machos adultos, la variedad que crían y un ejemplo del huevo de esa línea. Si buscas conservar la raza, pregunta también por la procedencia de los reproductores. Cuida el alojamiento, el acceso al agua y el espacio de corral como con otras ponedoras.
 
-Lee también la guía para comparar huevos azules y verdes: https://granjarentable.com/blog/huevos-azules-verdes-razas.html
+Lee también la [guía para comparar huevos azules y verdes](https://granjarentable.com/blog/huevos-azules-verdes-razas.html).
 
 ## Cómo es la Ameraucana
 
@@ -67,7 +67,7 @@ La ficha no detalla desventajas de manejo.
 
 ## Fuentes
 
-- Ameraucana Breeders Club, historia de la raza: https://ameraucanabreedersclub.org/history.html
-- Ameraucana Breeders Club, estándar: https://www.ameraucanabreedersclub.org/standard.html
-- Ameraucana Alliance, diferencias entre razas y cruces: https://www.ameraucana.org/Ameraucana%20Chickens
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:Ameraucana.jpg
+- [Ameraucana Breeders Club, historia de la raza](https://ameraucanabreedersclub.org/history.html)
+- [Ameraucana Breeders Club, estándar](https://www.ameraucanabreedersclub.org/standard.html)
+- [Ameraucana Alliance, diferencias entre razas y cruces](https://www.ameraucana.org/Ameraucana%20Chickens)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:Black_Ameraucana_Cockerel_from_Neumann_Farms.jpg)

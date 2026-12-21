@@ -1,7 +1,7 @@
 ---
 titulo: "Índio Gigante"
 titulo_seo: "Índio Gigante: altura y peso mínimos"
-descripcion: "El Índio Gigante es una gallina alta de Brasil. Las transcripciones del estándar de la ABRACIG dan una altura y un peso mínimos."
+descripcion: "Conoce el origen brasileño y las patas largas del Índio Gigante. La ficha distingue la altura y el peso mínimos de las medidas de cada ave."
 categoria: razas
 fecha: 2026-12-06
 borrador: false
@@ -69,5 +69,5 @@ La puesta que transcriben es una cifra aproximada, no un rango. El peso y la alt
 
 ## Fuentes
 
-1. Transcripción del estándar de la ABRACIG en «Qual o padrão do Índio Gigante». https://galogigante.com/qual-o-padrao-do-indio-gigante/ : mínimos de 4,5 kg y 1,05 m en el gallo y de 3 kg y 95 cm en la gallina, cresta en guisante o en bola, unos 160 huevos, varias cáscaras.
-2. Wikipedia, «Índio Gigante», que remite al estándar de la ABRACIG. https://en.wikipedia.org/wiki/%C3%8Dndio_Gigante : peso mínimo, cresta y origen en Brasil.
+1. [Transcripción del estándar de la ABRACIG en «Qual o padrão do Índio Gigante»](https://galogigante.com/qual-o-padrao-do-indio-gigante/): mínimos de 4,5 kg y 1,05 m en el gallo y de 3 kg y 95 cm en la gallina, cresta en guisante o en bola, unos 160 huevos, varias cáscaras.
+2. [Wikipedia, «Índio Gigante», que remite al estándar de la ABRACIG](https://en.wikipedia.org/wiki/%C3%8Dndio_Gigante): peso mínimo, cresta y origen en Brasil.

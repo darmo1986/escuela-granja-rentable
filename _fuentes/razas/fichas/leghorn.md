@@ -88,10 +88,10 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Leghorn – Non Industrial – Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/leghorn-chicken/ : origen e historia, aptitud, peso 6/4,5 lb, puesta 150–320, huevo blanco grande a extragrande, temperamento, clima, cresta y frío, para quién es, consejo de espacio.
-2. Oklahoma State University, Breeds of Livestock, «Leghorn Chickens». https://breeds.okstate.edu/poultry/chickens/leghorn-chickens : origen, peso estándar APA (gallo 6 lb, gallina 4,5 lb), puesta de «200 o más», huevo blanco, vuela y rara vez se pone clueca.
-3. The Poultry Club of Great Britain, «Leghorn». https://www.poultryclub.org/breeds/chickens/soft-feather-light/leghorn/ : origen italiano y llegada a Inglaterra hacia 1870.
-4. University of Maryland Extension, «What Kind of Chickens?». https://www.extension.umd.edu/resource/what-kind-chickens : unos 200 huevos al año.
-5. University of Nebraska–Lincoln Extension, «Chicken Breed Chart to Help Choose Your Chicken». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 4,5–6 lb, no marcada como resistente al frío, nerviosa y ruidosa, no clueca.
+1. [The Livestock Conservancy, «Leghorn – Non Industrial – Chicken»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/leghorn-chicken/): origen e historia, aptitud, peso 6/4,5 lb, puesta 150–320, huevo blanco grande a extragrande, temperamento, clima, cresta y frío, para quién es, consejo de espacio.
+2. [Oklahoma State University, Breeds of Livestock, «Leghorn Chickens»](https://breeds.okstate.edu/poultry/chickens/leghorn-chickens): origen, peso estándar APA (gallo 6 lb, gallina 4,5 lb), puesta de «200 o más», huevo blanco, vuela y rara vez se pone clueca.
+3. [The Poultry Club of Great Britain, «Leghorn»](https://www.poultryclub.org/breeds/chickens/soft-feather-light/leghorn/): origen italiano y llegada a Inglaterra hacia 1870.
+4. [University of Maryland Extension, «What Kind of Chickens?»](https://www.extension.umd.edu/resource/what-kind-chickens): unos 200 huevos al año.
+5. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart to Help Choose Your Chicken»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): 4,5–6 lb, no marcada como resistente al frío, nerviosa y ruidosa, no clueca.
 
 Nota: los kilos son conversión propia de las libras de la fuente (1 lb = 0,454 kg), redondeados.

@@ -37,7 +37,7 @@ Blanco, mediano. [1][2]
 
 ## Temperamento
 
-Muy activa y voladora; casi nunca se pone clueca. Es de las razas más independientes: no busca el contacto con las personas. [1][2]
+Es activa, se asusta con facilidad y rara vez se pone clueca. [1]
 
 ## Clima
 
@@ -85,8 +85,8 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Heritage Chicken Breed Comparison Chart» (2026). https://livestockconservancy.org/wp-content/uploads/2026/03/PickaBreedChickens2026.pdf : Holanda, 5/4 lb, huevo blanco mediano, 200–225 huevos al año, muy voladora, no clueca, cualquier clima, buena buscadora, pone durante más años que la mayoría.
-2. Ohio State University Extension, «Breed Selection of Chickens». https://u.osu.edu/poultry/category/backyard-poultry/page/3/ : variedades, huevo blanco mediano, excelente ponedora y buena buscadora.
-3. HGTV, «Heritage Chicken Breeds». https://www.hgtv.com/gardening/animals-and-wildlife/45-heritage-chicken-breeds-pictures?xp=door_footer : historia desde el siglo XVII, variedad moteada fijada en Inglaterra en el siglo XVIII, «Dutch Everyday Layer», «Moonies» por las lentejuelas, vuela lejos y le va el campo abierto.
+1. [The Livestock Conservancy, «Heritage Chicken Breed Comparison Chart» (2026)](https://livestockconservancy.org/wp-content/uploads/2026/03/PickaBreedChickens2026.pdf): Holanda, 5/4 lb, huevo blanco mediano, 200–225 huevos al año, muy voladora, no clueca, cualquier clima, buena buscadora, pone durante más años que la mayoría.
+2. [Ohio State University Extension, «Breed Selection of Chickens»](https://u.osu.edu/poultry/category/backyard-poultry/page/3/): variedades, huevo blanco mediano, excelente ponedora y buena buscadora.
+3. [HGTV, «Heritage Chicken Breeds»](https://www.hgtv.com/gardening/animals-and-wildlife/45-heritage-chicken-breeds-pictures?xp=door_footer): historia desde el siglo XVII, variedad moteada fijada en Inglaterra en el siglo XVIII, «Dutch Everyday Layer», «Moonies» por las lentejuelas, vuela lejos y le va el campo abierto.
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados. Las fuentes no coinciden en la puesta (unas dan unos 150 huevos al año y la tabla de la Conservancy 200–225); se sigue la tabla de la Conservancy, que es la fuente más completa.

@@ -129,7 +129,7 @@ def en_linea(t):
 
 def sin_notas_de_foto(cuerpo):
     """Quita las líneas que piden una foto que aún no está. No inventa otra imagen."""
-    lineas = [ln for ln in cuerpo.splitlines() if not re.search(r"pendiente|Pendientes:", ln, re.I)]
+    lineas = [ln for ln in cuerpo.splitlines() if not re.search(r"\bpendientes?\b", ln, re.I)]
     return "\n".join(lineas)
 
 
@@ -477,6 +477,8 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     titulo = titulo_seo(medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable")
     fecha = datos.get("fecha") or FECHA_DEFECTO
     desc = meta_desc(sin_marcado(intro(cuerpo)))
+    if desc.endswith("…") and datos.get("descripcion"):
+        desc = meta_desc(sin_marcado(datos["descripcion"]))
     img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
     w, h = dims
     alt_og = medio["alt"]
@@ -504,12 +506,8 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
                  f'<source src="../img/razas/{slug}.mp4" type="video/mp4">\n</video>\n'
                  f'<figcaption>{esc(medio["video_alt"])}. {credito_html(medio["video_credito"], "Vídeo")}</figcaption>\n</figure>')
     texto = md_a_html(sin_notas_de_foto(cuerpo))
-    texto = re.sub(
-        r"<h2>Fotos</h2>\n(?=<h2>)",
-        '<h2>Fotos</h2>\n<div class="raza-hueco" aria-hidden="true"></div>\n',
-        texto,
-        count=1,
-    )
+    # Al quitar las notas internas puede no quedar ninguna foto en el apartado.
+    texto = re.sub(r"<h2>Fotos</h2>\n(?=<h2>)", "", texto, count=1)
     # Anuncio antes de «Aptitud», como en las fichas publicadas.
     texto = texto.replace("<h2>Aptitud</h2>",
         "\n\n\n\n\n" + '<div class="anuncio-tercio" data-anuncio-tercio></div><h2>Aptitud</h2>', 1)
@@ -854,14 +852,14 @@ def parecidas_de(fichas, medios):
     return salida
 
 
-def frase_color(texto):
+def frase_color(texto, *, breve=False):
     t = re.sub(r"\[\d+\]", "", texto)
     t = " ".join(t.split())
     partes = re.findall(r".+?[.!?](?:\s|$)", t)
     if not partes:
         return t[:200]
     elegido = partes[0]
-    if len(partes) > 1 and len(elegido) + len(partes[1]) <= 220:
+    if not breve and len(partes) > 1 and len(elegido) + len(partes[1]) <= 220:
         elegido += partes[1]
     return elegido.strip()
 
@@ -942,7 +940,7 @@ def pagina_colores(fichas, medios, dims, piezas):
     desc = "Razas según el color de huevo de su ficha: azul o verde, marrón oscuro, marrón, crema y blanco. El tono varía."
     clasificadas = {clave: [] for clave, _, _ in GRUPOS_COLOR}
     orden = []
-    for slug, _, cuerpo in fichas:
+    for slug, datos, cuerpo in fichas:
         color = seccion(cuerpo, ["Color del huevo"])
         if medios[slug].get("sin_color_documentado"):
             if color:
@@ -953,7 +951,7 @@ def pagina_colores(fichas, medios, dims, piezas):
         grupos = grupos_de_color(color)
         if not grupos:
             raise SystemExit(f"{slug}: el color del huevo no entra en ningún grupo: {color[:80]}")
-        frase = frase_color(color)
+        frase = frase_color(color, breve=datos.get("color_guia") == "breve")
         for grupo in grupos:
             clasificadas[grupo].append((slug, frase))
         orden.append((medios[slug]["nombre"].lower(), slug, medios[slug]["nombre"]))

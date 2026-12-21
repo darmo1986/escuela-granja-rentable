@@ -6,6 +6,7 @@ categoria: razas
 fecha: 2026-12-06
 borrador: false
 slug: "gallina-surena"
+color_guia: breve
 ---
 
 # Sureña
@@ -65,4 +66,4 @@ El estándar consultado no publica una puesta anual. Sin esa cifra no se puede p
 
 ## Fuentes
 
-1. FESACOCUR, «Estándar Sureña» (PDF, revisión 15/07/2023, código ESGA020). https://fesacocur.es/wp-content/uploads/2025/09/Estandar-20-Surena-Fesacocur.pdf : origen andaluz, gallo de 3,400 a 3,900 kg, gallina de 2,800 a 3,300 kg, huevo blanco de 65 g mínimo, variedad cuclillo o franciscana.
+1. [FESACOCUR, «Estándar Sureña» (PDF, revisión 15/07/2023, código ESGA020)](https://fesacocur.es/wp-content/uploads/2025/09/Estandar-20-Surena-Fesacocur.pdf): origen andaluz, gallo de 3,400 a 3,900 kg, gallina de 2,800 a 3,300 kg, huevo blanco de 65 g mínimo, variedad cuclillo o franciscana.

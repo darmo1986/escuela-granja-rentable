@@ -6,6 +6,7 @@ categoria: razas
 fecha: 2026-12-06
 borrador: false
 slug: "combatiente-espanol"
+color_guia: breve
 ---
 
 # Combatiente español
@@ -73,6 +74,6 @@ Los dos documentos no dan el mismo peso del gallo: un rango de 1,380 a 1,840 kg 
 
 ## Fuentes
 
-1. MAPA, «Combatiente español». https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/combatiente-espanol : raza autóctona; el nombre viene de la aptitud para la que fue seleccionada.
-2. MAPA, «Programa de cría de la raza aviar Combatiente Español» (PDF, 2021). https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/catalogo/raza-autoctona-de-fomento/aviar/combatiente-espanol/documentacion/pc_combatienteespanol_v200821.pdf : gallo de 1,380 a 1,840 kg, huevo blanco, cresta sencilla o en roseta.
-3. MAPA, datos morfológicos. https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/combatiente-espanol/datos_morfologicos : 2 kg el macho y 1,5 kg la hembra.
+1. [MAPA, «Combatiente español»](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/combatiente-espanol): raza autóctona; el nombre viene de la aptitud para la que fue seleccionada.
+2. [MAPA, «Programa de cría de la raza aviar Combatiente Español» (PDF, 2021)](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/catalogo/raza-autoctona-de-fomento/aviar/combatiente-espanol/documentacion/pc_combatienteespanol_v200821.pdf): gallo de 1,380 a 1,840 kg, huevo blanco, cresta sencilla o en roseta.
+3. [MAPA, datos morfológicos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/combatiente-espanol/datos_morfologicos): 2 kg el macho y 1,5 kg la hembra.

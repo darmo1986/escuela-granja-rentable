@@ -85,10 +85,10 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. Stichting Zeldzame Huisdierrassen (Fundación neerlandesa de razas raras), «Barnevelder». https://szh.nl/dieren/kip/barnevelder/ : origen y cruces de 1850–1875, unos 180 huevos al año, huevo grande muy oscuro, puesta en invierno, hoy ave ornamental.
-2. Barnevelderclub (Países Bajos), «Standaard Barnevelder». https://www.barnevelderclub.nl/het-ras/standaard-barnevelder : gallo 3–3,5 kg, gallina 2,5–2,75 kg, huevo grande muy marrón oscuro.
-3. Oklahoma State University, «Barnevelders Chicken». https://breeds.okstate.edu/poultry/chickens/barnevelders-chickens : estandarización de 1922, «hasta unos 300 huevos», huevo marrón rojizo, resistente, clima frío y húmedo, cría a sus pollitos.
-4. British Barnevelder Club, «Breed Standards» (2021). http://barnevelderclub.uk/breed-standards : llegada al Reino Unido hacia 1921, gallo 3,20–3,60 kg, gallina 2,70–3,20 kg, huevo marrón.
-5. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : tranquila y mansa, se adapta al encierro o la libertad, huevo marrón oscuro, puesta excelente.
+1. [Stichting Zeldzame Huisdierrassen (Fundación neerlandesa de razas raras), «Barnevelder»](https://szh.nl/dieren/kip/barnevelder/): origen y cruces de 1850–1875, unos 180 huevos al año, huevo grande muy oscuro, puesta en invierno, hoy ave ornamental.
+2. [Barnevelderclub (Países Bajos), «Standaard Barnevelder»](https://www.barnevelderclub.nl/het-ras/standaard-barnevelder): gallo 3–3,5 kg, gallina 2,5–2,75 kg, huevo grande muy marrón oscuro.
+3. [Oklahoma State University, «Barnevelders Chicken»](https://breeds.okstate.edu/poultry/chickens/barnevelders-chickens): estandarización de 1922, «hasta unos 300 huevos», huevo marrón rojizo, resistente, clima frío y húmedo, cría a sus pollitos.
+4. [British Barnevelder Club, «Breed Standards» (2021)](http://barnevelderclub.uk/breed-standards): llegada al Reino Unido hacia 1921, gallo 3,20–3,60 kg, gallina 2,70–3,20 kg, huevo marrón.
+5. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): tranquila y mansa, se adapta al encierro o la libertad, huevo marrón oscuro, puesta excelente.
 
 Nota: la Universidad Estatal de Oklahoma también da pesos APA de 8,5/6,5 lb (3,9/2,9 kg), por encima de los clubes europeos. En la ficha se usan los clubes de la raza.

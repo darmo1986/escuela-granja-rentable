@@ -6,6 +6,7 @@ categoria: razas
 fecha: 2026-12-06
 borrador: false
 slug: "espanola-cara-blanca"
+color_guia: breve
 ---
 
 # Española cara blanca
@@ -78,5 +79,5 @@ No está en el listado en línea del catálogo del MAPA. El peso del estándar e
 
 ## Fuentes
 
-1. Heritage Poultry Conservancy, «Spanish Chicken» (12 de noviembre de 2019). https://heritagepoultry.org/blog/spanish-chicken : clase mediterránea de la APA desde 1874, huevo blanco grande, no se echa, pesos de estándar 8 lb el gallo y 6,5 lb la gallina, carácter algo nervioso y activo, riesgo de congelación en la cresta, origen discutido (Holanda a partir de la castellana, sin descripción en la historia española).
-2. FESACOCUR, «Estándar Española cara blanca» (PDF, revisión 30/09/2024, código ESGA006). https://fesacocur.es/wp-content/uploads/2025/09/Estandar-6-CaraBlanca-.pdf : origen Spanish oscuro, a partir de España o de gallinas negras españolas, presentada en Inglaterra; variedad grande de 2,5 a 3 kg el gallo y de 2 a 2,5 kg la gallina; huevo blanco de 55 g mínimo; cara y orejillas blancas.
+1. [Heritage Poultry Conservancy, «Spanish Chicken» (12 de noviembre de 2019)](https://heritagepoultry.org/blog/spanish-chicken): clase mediterránea de la APA desde 1874, huevo blanco grande, no se echa, pesos de estándar 8 lb el gallo y 6,5 lb la gallina, carácter algo nervioso y activo, riesgo de congelación en la cresta, origen discutido (Holanda a partir de la castellana, sin descripción en la historia española).
+2. [FESACOCUR, «Estándar Española cara blanca» (PDF, revisión 30/09/2024, código ESGA006)](https://fesacocur.es/wp-content/uploads/2025/09/Estandar-6-CaraBlanca-.pdf): origen Spanish oscuro, a partir de España o de gallinas negras españolas, presentada en Inglaterra; variedad grande de 2,5 a 3 kg el gallo y de 2 a 2,5 kg la gallina; huevo blanco de 55 g mínimo; cara y orejillas blancas.
