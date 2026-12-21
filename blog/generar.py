@@ -49,6 +49,21 @@ ANCHO_OG = 1200
 ALTO_OG = 630
 MARCA_PAGINA = "<!-- pagina-generada: blog -->"
 
+BLOQUE_COMUNIDAD = (
+    '<section class="gr-comunidad" style="background:#14532d;color:#fff;border-radius:14px;'
+    'padding:26px 22px;margin:26px auto;max-width:900px;text-align:center">'
+    '<h2 style="margin:0 0 8px;color:#fff">Comunidad Granja Rentable en Facebook</h2>'
+    '<p style="margin:0 auto 16px;max-width:640px">Pregunta tus dudas, enseña tus aves y '
+    'aprende de otros avicultores. Cada noche publicamos las novedades del día: noticias, '
+    'vídeos nuevos y recursos gratis de la web.</p>'
+    '<a href="https://www.facebook.com/groups/1250470537867413/" '
+    'style="display:inline-block;background:#facc15;color:#14532d;font-weight:700;'
+    'padding:12px 26px;border-radius:999px;text-decoration:none">Unirme al grupo</a>'
+    '</section>'
+)
+
+
+
 CLAVES = {
     "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "red",
@@ -2280,6 +2295,7 @@ def html_noticia(noticia):
     fuentes = html_fuentes(noticia["fuentes"])
     return (cabeza + "\n" + foto
             + '\n<div class="panel prose post-body">\n' + noticia["html"] + "\n" + fuentes
+            + '\n' + BLOQUE_COMUNIDAD
             + '\n<p class="post-volver"><a href="/noticias/">Volver a Noticias ↑</a></p>'
             + "\n</div>")
 
@@ -2300,7 +2316,7 @@ def pagina_noticias(noticias, incluir_borradores=False):
         listado = ('<p class="blog-vacio">La redacción está en marcha y la primera noticia llega enseguida. '
                    'Mientras tanto, tienes los <a href="/blog/">artículos</a> y las '
                    '<a href="/guias.html">guías prácticas</a>.</p>')
-    return hero + "\n" + listado
+    return hero + "\n" + listado + "\n" + BLOQUE_COMUNIDAD
 
 
 def actualizar_portada_noticias(html, noticias):
