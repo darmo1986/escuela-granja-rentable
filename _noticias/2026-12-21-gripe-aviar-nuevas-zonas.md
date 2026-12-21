@@ -1,6 +1,6 @@
 ---
-titulo: "Gripe aviar: nuevas zonas de riesgo y vigilancia en el BOE"
-descripcion: "El BOE amplía las zonas frente a la gripe aviar: Cullera pasa a especial riesgo y Aguasal y Olmedo a vigilancia, con efectos desde mañana."
+titulo: "Cambian las zonas de riesgo y vigilancia por gripe aviar"
+descripcion: "El 22 de diciembre de 2026, Cullera entra en zona de especial riesgo por gripe aviar. Aguasal y Olmedo pasan a zona de especial vigilancia."
 fecha: 2026-12-21
 borrador: false
 imagen: img/blog/noticia-gripe-aviar-zonas-riesgo.webp
@@ -9,20 +9,31 @@ imagen_og: img/blog/noticia-gripe-aviar-zonas-riesgo-og.webp
 fuentes:
   - "Boletín Oficial del Estado (BOE) · [Resolución de 14 de diciembre de 2026, BOE-A-2026-26658](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26658), publicada el 21 de diciembre de 2026"
   - "Animal's Health · [España actualiza las zonas de riesgo y vigilancia frente a la gripe aviar](https://www.animalshealth.es/avicultura/espana-actualiza-zonas-riesgo-vigilancia-frente-gripe-aviar/amp) (21 de diciembre de 2026)"
-  - "Ministerio de Agricultura, Pesca y Alimentación (MAPA), vía Animal's Health · [Medidas preventivas frente a la gripe aviar a partir del 3 de diciembre](https://www.animalshealth.es/avicultura/espana-eleva-nivel-riesgo-gripe-aviar-activa-medidas-preventivas-partir-3-diciembre/amp)"
+  - "Ministerio de Agricultura, Pesca y Alimentación (MAPA) · [Medidas preventivas en las zonas de especial riesgo y vigilancia](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/sanidad-animal-e-higiene-ganadera/sanidad-animal/noticias-sanidad-animal/documentos-de-noticias/nota-ia_activaci-n-orden-2026.pdf#page=5), nota del 30 de noviembre de 2026, apartado 3, páginas 5 y 6."
+  - "BOE · [Orden APA/2442/2006, texto consolidado](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13654). Artículos 4 y 5 y anexos I, II y III."
   - "Foto: Sanzd · [La Albufera de Valencia, en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Albufera_Valencia.jpg), licencia CC BY-SA 4.0"
 ---
 
-El Boletín Oficial del Estado (BOE) publica hoy, domingo 21 de diciembre, la Resolución de 14 de diciembre de 2026 de la Dirección General de Sanidad de la Producción Agroalimentaria y Bienestar Animal que modifica los anexos I, II y III de la Orden APA/2442/2006, la norma que fija las medidas de protección frente a la influenza aviar. La resolución produce efectos desde mañana, 22 de diciembre, y responde a las comunicaciones de tres comunidades autónomas: Castilla-La Mancha, la Comunitat Valenciana y Castilla y León.
+El Boletín Oficial del Estado (BOE) publicó el 21 de diciembre de 2026 la [Resolución de 14 de diciembre](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26658) que modifica los anexos I, II y III de la Orden APA/2442/2006 sobre influenza aviar. Los cambios en Castilla-La Mancha, la Comunitat Valenciana y Castilla y León surten efecto el **22 de diciembre de 2026**.
 
 ## Qué cambia, municipio a municipio
 
-La novedad con nombre propio es **Cullera (Valencia)**, que la Generalitat Valenciana ha pedido incluir en el anexo II, el de las **zonas de especial riesgo**. En Castilla y León, la Junta ha pedido incorporar **Aguasal y Olmedo (Valladolid)** al anexo III, el de las **zonas de especial vigilancia**. Castilla-La Mancha, por su parte, ha comunicado cambios en los tres anexos: su listado de humedales del anexo I queda reescrito con 14 espacios —entre ellos las Tablas de Daimiel, la laguna de Pétrola, la laguna del Hito y la Acequilla del Henares— y se actualizan sus municipios de especial riesgo y de especial vigilancia en Albacete, Ciudad Real, Cuenca, Guadalajara y Toledo.
+**Cullera (Valencia)** se incorpora al [anexo II, zonas de especial riesgo](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13654#anii). **Aguasal y Olmedo (Valladolid)** se incorporan al [anexo III, zonas de especial vigilancia](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13654#aniii).
 
-## Qué significa si tienes aves en esos municipios
+En Castilla-La Mancha se actualizan las listas de municipios de Albacete, Ciudad Real, Cuenca, Guadalajara y Toledo. El [anexo I](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13654#ani) recoge 14 espacios de la comunidad, entre ellos las Tablas de Daimiel, la laguna de Pétrola, la laguna del Hito y la Acequilla del Henares.
 
-Estar en el anexo II o en el III no es un trámite de papel: desde el pasado 3 de diciembre, el Ministerio de Agricultura tiene activadas en las zonas de especial riesgo y de especial vigilancia las medidas del artículo 5.1 de esa misma orden. Para el criador de Cullera que entra ahora en zona de riesgo, eso se traduce en lo que ya rige en el resto de municipios listados: no criar las aves al aire libre salvo autorización con telas pajareras u otro dispositivo que impida el contacto con aves silvestres; dar la comida y el agua en el interior o bajo refugio protegido; no dar agua de depósitos a los que puedan acceder aves silvestres sin tratarla; no criar patos y gansos junto con otras aves de corral; y no llevar aves a ferias, muestras ni concentraciones al aire libre salvo autorización expresa tras una evaluación de riesgo favorable. En Aguasal y Olmedo, en zona de vigilancia, toca reforzar la bioseguridad y la vigilancia diaria y comunicar cualquier signo sospechoso a los servicios veterinarios oficiales.
+## Qué medidas se aplican en ambas zonas
 
-## Qué hacer hoy
+El [aviso del MAPA](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/sanidad-animal-e-higiene-ganadera/sanidad-animal/noticias-sanidad-animal/documentos-de-noticias/nota-ia_activaci-n-orden-2026.pdf#page=5) fijó el 3 de diciembre de 2026 como fecha de activación de las medidas del [artículo 5.1](https://www.boe.es/buscar/act.php?id=BOE-A-2006-13654#a5) para las zonas de los anexos II y III. La incorporación de Cullera, Aguasal y Olmedo a esas listas surte efecto el 22 de diciembre.
 
-Si tu gallinero está en Cullera, Aguasal, Olmedo o en cualquier municipio de Castilla-La Mancha, comprueba hoy mismo en el texto del BOE si tu municipio figura en el anexo II o en el III, porque las obligaciones no son las mismas en uno y en otro. Y si estás cerca de uno de los humedales del anexo I, aunque tu municipio no aparezca, el riesgo que vigilan estas listas es el de las aves silvestres que pasan por ese humedal: malla fina en los huecos, comida y agua bajo techo y nada de compartir bebedero con las visitas aladas. Contra la resolución cabe recurso de alzada en el plazo de un mes desde mañana. Granja Rentable es un proyecto de contenido educativo de avicultura: ante cualquier duda sobre tu caso concreto, la referencia son los servicios veterinarios oficiales de tu comunidad autónoma.
+El apartado 3 de la nota explica en qué condiciones puede autorizarse la cría al aire libre y cómo proteger el alimento y el agua del contacto con aves silvestres. También detalla las restricciones para usar agua de depósitos accesibles a esas aves, criar patos y gansos junto con otras especies de aves de corral y llevar aves a ferias y concentraciones.
+
+Para revisar tu gallinero, consulta [quién tiene acceso al agua y al alimento](/blog/bioseguridad-10-puntos-granja.html#apartado-4-quien-mas-tiene-acceso-al-agua-y-al-alimento). Si crías pollos de engorde, la lección L04B del [curso de avicultura](/curso.html#temario-publicado) trata la bioseguridad del lote.
+
+## Cómo comprobar si tu municipio figura en el BOE
+
+Busca tu municipio en los anexos II y III de la orden y confirma la provincia. El anexo I enumera humedales. La [ficha de España](/normativa-avicola/index.html#espana) explica los trámites generales de registro.
+
+La resolución establece un plazo máximo de un mes para presentar un recurso de alzada, contado a partir del día siguiente a su publicación en el BOE.
+
+La [guía sobre gripe aviar en gallinas](/blog/gripe-aviar-gallinas.html) es un recurso educativo. Si tienes dudas sobre tu caso, consulta a los servicios veterinarios oficiales de tu comunidad autónoma y comunícales de inmediato cualquier sospecha.
