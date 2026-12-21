@@ -1,16 +1,17 @@
 ---
 titulo: "Plymouth Rock"
-titulo_seo: "Plymouth Rock: ficha de raza | Granja Rentable"
-descripcion: "Gallina estadounidense clásica de doble propósito. La más conocida es la barrada («Barred Rock»). Es tranquila y aguanta bien el frío."
+titulo_seo: "Gallina Plymouth Rock: puesta, peso y carácter"
+descripcion: "La Plymouth Rock pone huevos marrones. Compara la puesta de gallinas de distintas edades y conoce el carácter de esta raza de doble propósito."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-21
 borrador: false
 slug: "plymouth-rock"
 ---
 
 # Plymouth Rock
 
-Gallina estadounidense clásica de doble propósito. La más conocida es la barrada («Barred Rock»). Es tranquila y aguanta bien el frío.
+La Plymouth Rock pone huevos marrones. Compara la puesta de gallinas de distintas edades y conoce el carácter de esta raza de doble propósito.
 
 ## Origen
 
@@ -30,6 +31,16 @@ Son los pesos del estándar APA. [1][2]
 ## Puesta anual
 
 Unos 200 huevos al año. Pone fuerte los primeros años y después baja poco a poco. [1]
+
+## Cómo comparar la puesta de una Plymouth Rock joven y una adulta
+
+Imagina que heredaste un grupo de barradas y ahora te ofrecen pollitas de la misma raza. El grupo adulto ya produce. Las nuevas todavía tienen que empezar. Una cuenta que arranca el día de la compra y otra que empieza con el primer huevo responden preguntas distintas.
+
+1. **Reconstruye la edad de cada grupo.** Pide la fecha de nacimiento o la temporada a la que pertenece. Si solo tienes una estimación, indícala así en la libreta.
+2. **Elige una fecha de inicio.** Para conocer los huevos disponibles desde la compra, incluye la espera. Para comparar la puesta a edades similares, usa semanas que estén registradas en ambos grupos.
+3. **Mira la evolución.** Revisa si el cambio fue gradual o si coincidió con un problema de agua, una muda o días más cortos. [The Livestock Conservancy](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/plymouth-rock-chicken/) describe un descenso gradual después de los primeros años. Una caída repentina merece revisarse por separado.
+
+Antes de reemplazar al grupo, compara el resultado con una [Sussex](https://granjarentable.com/razas/sussex.html) de edad semejante y consulta [cómo calcular los huevos por gallina alojada](https://granjarentable.com/blog/mejores-razas-gallinas-ponedoras.html). Si consultas datos de temporada en [Noticias](https://granjarentable.com/noticias/), verifica que el periodo del reporte coincida con el que estás evaluando.
 
 ## Color del huevo
 
@@ -85,9 +96,9 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Plymouth Rock Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/plymouth-rock-chicken/ : historia y fechas, aptitud, peso 9,5/7,5 lb, unos 200 huevos al año, huevo marrón grande, temperamento, frío, para quién es.
-2. Oklahoma State University, «Plymouth Rock Chickens». https://breeds.okstate.edu/poultry/chickens/plymouth-rock-chickens : origen y cruces, pesos estándar (9,5/7,5 lb), huevo marrón, docilidad, defectos comunes (aves pequeñas o estrechas).
-3. The Poultry Club of Great Britain, «Plymouth Rock». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/plymouth-rock/ : primera exposición en 1869 y llegada al Reino Unido en 1871.
-4. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 7,5–9,5 lb, resistente al frío, tranquila y dócil.
+1. [The Livestock Conservancy, «Plymouth Rock Chicken»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/plymouth-rock-chicken/): historia y fechas, aptitud, peso 9,5/7,5 lb, unos 200 huevos al año, huevo marrón grande, temperamento, frío, para quién es.
+2. [Oklahoma State University, «Plymouth Rock Chickens»](https://breeds.okstate.edu/poultry/chickens/plymouth-rock-chickens): origen y cruces, pesos estándar (9,5/7,5 lb), huevo marrón, docilidad, defectos comunes (aves pequeñas o estrechas).
+3. [The Poultry Club of Great Britain, «Plymouth Rock»](https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/plymouth-rock/): primera exposición en 1869 y llegada al Reino Unido en 1871.
+4. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): 7,5–9,5 lb, resistente al frío, tranquila y dócil.
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados. El blog actual de Granja Rentable da 200–250 huevos al año; la fuente fiable encontrada solo respalda «unos 200».

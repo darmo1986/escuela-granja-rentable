@@ -1,16 +1,17 @@
 ---
 titulo: "Rhode Island Red"
-titulo_seo: "Rhode Island Red: ficha de raza | Granja Rentable"
-descripcion: "Gallina roja de doble propósito, muy conocida en todo el mundo. Pone bien y es resistente."
+titulo_seo: "Gallina Rhode Island Red: puesta, peso y carácter"
+descripcion: "La Rhode Island Red es una ponedora de huevo marrón y doble propósito. Descubre por qué varía su puesta y qué pedirle al criador."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-21
 borrador: false
 slug: "rhode-island-red"
 ---
 
 # Rhode Island Red
 
-Gallina roja de doble propósito, muy conocida en todo el mundo. Pone bien y es resistente.
+La Rhode Island Red es una ponedora de huevo marrón y doble propósito. Descubre por qué varía su puesta y qué pedirle al criador.
 
 ## Origen
 
@@ -31,6 +32,16 @@ The Livestock Conservancy da «más de» 8 lb y 6 lb (3,6 y 2,7 kg) [1]. El est�
 
 Entre 150 y 300 huevos al año. The Livestock Conservancy da de 200 a 300 [1], y la Universidad Estatal de Oklahoma, de 150 a 200. [2] La Extensión de la Universidad de Maryland habla de unos 200. [4]
 Las estirpes seleccionadas para puesta dan la parte alta del rango, y las de tipo antiguo, la baja.
+
+## Cómo elegir una Rhode Island Red por su puesta
+
+Si una oferta dice «ponedora roja», averigua primero de qué aves se trata. El color del plumaje por sí solo no identifica a una Rhode Island Red. Incluso dentro de la raza, seleccionar por el aspecto de las reproductoras y seleccionar por la puesta del grupo pueden dar resultados distintos.
+
+1. **Pregunta para qué se seleccionó la familia.** Si buscas huevos marrones de consumo, pide ver la puesta de las adultas. Si también quieres incubación natural, pregunta qué gallinas han empollado y criado pollitos.
+2. **Compara las fuentes por separado.** [Oklahoma State](https://breeds.okstate.edu/poultry/chickens/rhode-island-red-chickens) y [The Livestock Conservancy](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/rhode-island-red-chicken/) publican referencias distintas. Tomar el extremo superior de una y aplicarlo a cualquier gallina roja puede dejarte corto de huevos.
+3. **Pide el registro completo.** Señala las semanas en que hubo gallinas empollando, cambios de grupo o una interrupción de la recolección. Conserva esos días en la cuenta si buscas saber cuánto podrás entregar en toda la temporada.
+
+Si quieres mantener el color marrón, revisa también la [Plymouth Rock](https://granjarentable.com/razas/plymouth-rock.html). Si el color es secundario, contrasta las dos con la [Leghorn](https://granjarentable.com/razas/leghorn.html) y consulta [cómo comparar sus cifras de puesta](https://granjarentable.com/blog/mejores-razas-gallinas-ponedoras.html). Al leer [Noticias del sector](https://granjarentable.com/noticias/), comprueba si el dato se refiere a huevo marrón en general o a una línea identificada.
 
 ## Color del huevo
 
@@ -86,10 +97,10 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Rhode Island Red – Non Industrial Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/rhode-island-red-chicken/ : origen, aptitud, peso (más de 8/6 lb), puesta 200–300, huevo marrón grande, temperamento, resistencia, estirpes de tipo antiguo.
-2. Oklahoma State University, «Rhode Island Red Chickens». https://breeds.okstate.edu/poultry/chickens/rhode-island-red-chickens : origen, reconocimiento por la APA, pesos APA (8,5/6,5 lb) y PCGB (3,85/2,95 kg), puesta 150–200, huevo marrón, gallos agresivos, el color se aclara al sol.
-3. The Poultry Club of Great Britain, «Rhode Island Red». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/rhode-island-red/ : origen asiático (Shanghai, Malay, Java) y fechas.
-4. University of Maryland Extension, «What Kind of Chickens?». https://www.extension.umd.edu/resource/what-kind-chickens : unos 200 huevos al año.
-5. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : resistente al frío, 6,5–8,5 lb, tranquila y algo dócil, puede ser agresiva.
+1. [The Livestock Conservancy, «Rhode Island Red – Non Industrial Chicken»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/rhode-island-red-chicken/): origen, aptitud, peso (más de 8/6 lb), puesta 200–300, huevo marrón grande, temperamento, resistencia, estirpes de tipo antiguo.
+2. [Oklahoma State University, «Rhode Island Red Chickens»](https://breeds.okstate.edu/poultry/chickens/rhode-island-red-chickens): origen, reconocimiento por la APA, pesos APA (8,5/6,5 lb) y PCGB (3,85/2,95 kg), puesta 150–200, huevo marrón, gallos agresivos, el color se aclara al sol.
+3. [The Poultry Club of Great Britain, «Rhode Island Red»](https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/rhode-island-red/): origen asiático (Shanghai, Malay, Java) y fechas.
+4. [University of Maryland Extension, «What Kind of Chickens?»](https://www.extension.umd.edu/resource/what-kind-chickens): unos 200 huevos al año.
+5. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): resistente al frío, 6,5–8,5 lb, tranquila y algo dócil, puede ser agresiva.
 
 Nota: los kilos convertidos desde libras son cálculo propio (1 lb = 0,454 kg), redondeados. Las fuentes no coinciden en la fecha de la cresta en rosa: [1] dice 1905 y [2] y [3] dicen 1906.

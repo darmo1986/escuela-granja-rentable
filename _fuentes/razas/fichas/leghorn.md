@@ -1,16 +1,17 @@
 ---
 titulo: "Leghorn"
-titulo_seo: "Leghorn: ficha de raza | Granja Rentable"
-descripcion: "Ponedora ligera de huevo blanco. Es la base de la mayoría de las gallinas blancas de granja comercial. Esta ficha habla de la Leghorn de raza, no…"
+titulo_seo: "Gallina Leghorn: puesta, peso y carácter | Granja Rentable"
+descripcion: "La Leghorn pone huevos blancos. Aprende a distinguir una gallina de raza de una ponedora comercial y a interpretar su producción anual."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-21
 borrador: false
 slug: "leghorn"
 ---
 
 # Leghorn
 
-Ponedora ligera de huevo blanco. Es la base de la mayoría de las gallinas blancas de granja comercial. Esta ficha habla de la Leghorn de raza, no de las líneas híbridas industriales.
+La Leghorn pone huevos blancos. Aprende a distinguir una gallina de raza de una ponedora comercial y a interpretar su producción anual.
 
 ## Origen
 
@@ -31,6 +32,16 @@ Son los pesos del estándar estadounidense (APA). [1][2]
 
 Entre 150 y 320 huevos al año, según la estirpe y el manejo. [1] La Universidad Estatal de Oklahoma habla de unos 200 o más [2], y la Extensión de la Universidad de Maryland de unos 200. [4]
 La cifra alta corresponde a estirpes muy seleccionadas, no a cualquier gallina de patio.
+
+## ¿Es una Leghorn de raza o una ponedora blanca comercial?
+
+Te ofrecen dos grupos de pollitas blancas. Uno viene de un criador de Leghorn. Para el otro te enseñan una tabla de una línea comercial. Las dos ofertas pueden ser interesantes, pero la tabla del segundo grupo solo sirve para las aves que identifica.
+
+1. **Pide el nombre por escrito.** Si hay una ficha comercial, revisa el nombre completo y el sistema de alojamiento. Si el criador conserva una estirpe de raza, pregunta cómo selecciona a las reproductoras.
+2. **Busca el periodo de registro.** Las referencias anuales de [The Livestock Conservancy](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/leghorn-chicken/) y de la [Universidad de Maryland](https://www.extension.umd.edu/resource/what-kind-chickens) ayudan a interpretar la raza. Para una línea comercial, busca hasta qué semana de edad se contaron los huevos.
+3. **Compara la oferta con tu corral.** Observa cómo se mueven las adultas cuando alguien entra. Revisa si puedes recoger los huevos sin perseguir a las aves y si el cierre del patio es adecuado para una gallina que vuela bien.
+
+Si tu prioridad es sumar huevos sin importar el color, contrasta la Leghorn con la [Rhode Island Red](https://granjarentable.com/razas/rhode-island-red.html). En la [comparativa de ponedoras](https://granjarentable.com/blog/mejores-razas-gallinas-ponedoras.html) puedes ver cómo cambia el resultado según se cuenten unidades o kilos. Para valorar una noticia sobre producción, revisa el sistema y la edad del lote en la fuente que enlaza [Noticias](https://granjarentable.com/noticias/).
 
 ## Color del huevo
 
@@ -88,10 +99,10 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Leghorn – Non Industrial – Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/leghorn-chicken/ : origen e historia, aptitud, peso 6/4,5 lb, puesta 150–320, huevo blanco grande a extragrande, temperamento, clima, cresta y frío, para quién es, consejo de espacio.
-2. Oklahoma State University, Breeds of Livestock, «Leghorn Chickens». https://breeds.okstate.edu/poultry/chickens/leghorn-chickens : origen, peso estándar APA (gallo 6 lb, gallina 4,5 lb), puesta de «200 o más», huevo blanco, vuela y rara vez se pone clueca.
-3. The Poultry Club of Great Britain, «Leghorn». https://www.poultryclub.org/breeds/chickens/soft-feather-light/leghorn/ : origen italiano y llegada a Inglaterra hacia 1870.
-4. University of Maryland Extension, «What Kind of Chickens?». https://www.extension.umd.edu/resource/what-kind-chickens : unos 200 huevos al año.
-5. University of Nebraska–Lincoln Extension, «Chicken Breed Chart to Help Choose Your Chicken». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 4,5–6 lb, no marcada como resistente al frío, nerviosa y ruidosa, no clueca.
+1. [The Livestock Conservancy, «Leghorn – Non Industrial – Chicken»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/leghorn-chicken/): origen e historia, aptitud, peso 6/4,5 lb, puesta 150–320, huevo blanco grande a extragrande, temperamento, clima, cresta y frío, para quién es, consejo de espacio.
+2. [Oklahoma State University, Breeds of Livestock, «Leghorn Chickens»](https://breeds.okstate.edu/poultry/chickens/leghorn-chickens): origen, peso estándar APA (gallo 6 lb, gallina 4,5 lb), puesta de «200 o más», huevo blanco, vuela y rara vez se pone clueca.
+3. [The Poultry Club of Great Britain, «Leghorn»](https://www.poultryclub.org/breeds/chickens/soft-feather-light/leghorn/): origen italiano y llegada a Inglaterra hacia 1870.
+4. [University of Maryland Extension, «What Kind of Chickens?»](https://www.extension.umd.edu/resource/what-kind-chickens): unos 200 huevos al año.
+5. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart to Help Choose Your Chicken»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): 4,5–6 lb, no marcada como resistente al frío, nerviosa y ruidosa, no clueca.
 
 Nota: los kilos son conversión propia de las libras de la fuente (1 lb = 0,454 kg), redondeados.
