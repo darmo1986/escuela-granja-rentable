@@ -22,10 +22,6 @@ relacionados:
   - codornices-razas-lineas-ponedoras-carne-jumbo
   - criar-codornices-desde-cero
   - codornices-alimentacion-por-etapas
-fuentes:
-  - "Journal of Poultry Science (Vol. 58, 2021), revisión sobre biología, precocidad sexual (inicio de puesta hacia las 6 semanas), incubación de ~17 días y producción en codorniz japonesa (Coturnix japonica)."
-  - "Animals (MDPI, 2023), revisión técnica sobre producción, sistemas de alojamiento, bienestar y parámetros productivos de la codorniz japonesa."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria y bioseguridad."
 ---
 
 **La codorniz japonesa (*Coturnix japonica*) es el ave de granja más rápida y compacta para empezar a producir huevos o carne en poco espacio: incuba en unos 17 días, empieza a poner alrededor de las 6 semanas de vida y exige una fracción mínima de la superficie que necesita un gallinero.** Sin embargo, su pequeño tamaño engaña a muchos principiantes: si no controlas la ventilación, el desperdicio de pienso, la limpieza de bandejas y el canal comercial antes de ampliar el lote, el margen desaparece en horas de trabajo y bajas evitables.
@@ -34,7 +30,7 @@ Esta guía pilar reúne los seis pilares técnicos de una explotación rentable 
 
 ## Por qué la codorniz japonesa destaca frente a otras aves de granja
 
-La ventaja biológica de *Coturnix japonica* está documentada en la literatura avícola (*Journal of Poultry Science* y *Animals*, MDPI):
+Para estimar la duración de la incubación de *Coturnix japonica*, consulta la [tabla por especie de Mississippi State University Extension](https://extension.msstate.edu/agriculture/livestock/poultry/incubation-duration-periods). Los estudios citados al final sobre crecimiento y eficiencia alimenticia no cubren todos los datos de esta tabla.
 
 | Parámetro productivo | Referencia habitual en codorniz japonesa | Qué significa para tu granja |
 | --- | --- | --- |
@@ -134,8 +130,8 @@ No automediques; separa a las aves afectadas y consulta a tu veterinario avícol
 
 ## Fuentes y referencias
 
-- **Journal of Poultry Science (2021):** [Japanese Quail (*Coturnix japonica*) Biology and Production](https://www.jstage.jst.go.jp/article/jpsa/58/2/58_0200020/_html/-char/en) — precocidad sexual, ciclo de incubación y parámetros productivos.
-- **Animals (MDPI, 2023):** [Japanese Quail Production, Housing and Welfare](https://www.mdpi.com/2076-2615/13/11/1765) — sistemas de alojamiento, manejo y bienestar en codorniz japonesa.
+- **Journal of Poultry Science (2021):** [A Growth Performance and Nonlinear Growth Curve Functions of Large- and Normal-Sized Japanese Quail (Coturnix japonica)](https://www.jstage.jst.go.jp/article/jpsa/58/2/58_0200020/_html/-char/en) — crecimiento de codornices japonesas de tamaño grande y normal.
+- **Animals (MDPI, 2023):** [Genetic Parameter Estimates of Growth Curve and Feed Efficiency Traits in Japanese Quail](https://www.mdpi.com/2076-2615/13/11/1765) — crecimiento y eficiencia alimenticia de la codorniz japonesa.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — bioseguridad y declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — bioseguridad y declaración obligatoria.
 - **Crédito fotográfico:** Edelmauswaldgeist, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vogelpark_Olching_57.jpg), dominio público ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)).

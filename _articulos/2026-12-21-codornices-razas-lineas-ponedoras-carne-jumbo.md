@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-codornices-rentabilidad-negocio
   - criar-codornices-desde-cero
   - codornices-alimentacion-por-etapas
-fuentes:
-  - "Journal of Poultry Science (Vol. 58, 2021), selección de líneas de puesta, líneas pesadas de carne y mutaciones de plumaje en codorniz japonesa (Coturnix japonica)."
-  - "Animals (MDPI, 2023), comparación de aptitud productiva (huevo vs. carne) y manejo en Coturnix japonica."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad y enfermedades de declaración obligatoria."
 ---
 
 **Aunque casi todas las codornices de granja pertenecen a la misma especie —la codorniz japonesa (*Coturnix japonica*)—, no todas rinden igual: elegir una línea ligera de puesta cuando quieres vender carne, o meter líneas Jumbo muy pesadas en jaulas diseñadas para ponedoras ligeras, reduce directamente tu rentabilidad.** Además, el color del plumaje no es solo estética: algunas variedades son **autosexables** desde las 3 semanas de edad, lo que ahorra horas de trabajo y evita errores al separar machos de hembras.
@@ -112,8 +108,8 @@ Siempre que vayas a mantener varias generaciones propias, conviene introducir ma
 
 ## Fuentes y referencias
 
-- **Journal of Poultry Science (2021):** [Japanese Quail (*Coturnix japonica*) Biology and Production](https://www.jstage.jst.go.jp/article/jpsa/58/2/58_0200020/_html/-char/en) — líneas productivas, selección por puesta/carne y genética de plumaje.
-- **Animals (MDPI, 2023):** [Japanese Quail Production, Housing and Welfare](https://www.mdpi.com/2076-2615/13/11/1765) — aptitud productiva y manejo en *Coturnix japonica*.
+- **Journal of Poultry Science (2021):** [A Growth Performance and Nonlinear Growth Curve Functions of Large- and Normal-Sized Japanese Quail (Coturnix japonica)](https://www.jstage.jst.go.jp/article/jpsa/58/2/58_0200020/_html/-char/en) — crecimiento de codornices japonesas de tamaño grande y normal.
+- **Animals (MDPI, 2023):** [Genetic Parameter Estimates of Growth Curve and Feed Efficiency Traits in Japanese Quail](https://www.mdpi.com/2076-2615/13/11/1765) — crecimiento y eficiencia alimenticia de la codorniz japonesa.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Nekomata obecná, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:K%C5%99epelka_japonsk%C3%A1_-_zlat%C3%A9_zbarven%C3%AD.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).

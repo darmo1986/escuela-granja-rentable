@@ -21,8 +21,6 @@ relacionados:
   - guia-completa-cria-conejos-cunicultura
   - conejos-alimentacion-pienso-heno-fibra-agua-etapas
   - conejos-jaulas-conejeras-medidas-suelo-reposapatas
-fuentes:
-  - "FAO, The rabbit: destete a 28, 35 o 42 días según el ritmo reproductivo; destete semiintensivo a las cuatro o cinco semanas."
 ---
 
 El destete separa a los gazapos de la madre y de la leche. Es un cambio de alimentación, de alojamiento y de grupo. Si se hace de golpe, sin que los gazapos ya coman pienso y sin agua accesible, aumenta el riesgo de problemas digestivos. La edad de destete depende del ritmo de la explotación, no de una sola cifra válida para todos.

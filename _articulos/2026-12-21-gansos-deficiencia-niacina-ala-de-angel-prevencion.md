@@ -22,8 +22,6 @@ relacionados:
   - gansos-alimentacion-pastoreo-hierba-pienso-por-etapas
   - gansos-arranque-ansarones-primera-semana-temperatura-agua
   - guia-completa-cria-gansos-ocas
-fuentes:
-  - "Merck Veterinary Manual, «Vitamin Deficiencies in Poultry»: deficiencia de niacina en pavos, patos y ansarones, signos en las patas y aporte recomendado para gansos."
 ---
 
 Los ansarones crecen deprisa y necesitan una alimentación completa. El Merck Veterinary Manual indica que los pavos, los patos, los faisanes y los **ansarones** se ven mucho más afectados por la falta de niacina que los pollos. El ala de ángel es otro problema de crecimiento, que afecta a la punta del ala, y no debe confundirse con la falta de niacina.

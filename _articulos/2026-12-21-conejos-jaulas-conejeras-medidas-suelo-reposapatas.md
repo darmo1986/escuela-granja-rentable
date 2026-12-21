@@ -19,13 +19,9 @@ temas:
   - empezar
 nivel: inicio
 relacionados:
-  - criar-codornices-desde-cero
-  - temperatura-humedad-incubar
-  - incubacion-dia-a-dia
-fuentes:
-  - "FAO, The Rabbit: Husbandry, Health and Production: alojamiento, suelos de rejilla, medidas de jaulas de reproductores y ventilación."
-  - "Merck Veterinary Manual, «Management of Rabbits»: manejo y alojamiento."
-  - "Merck Veterinary Manual, enfermedades víricas de los conejos: RHDV y mixomatosis."
+  - guia-completa-cria-conejos-cunicultura
+  - conejos-agua-bebederos-chupete-higiene-tuberias
+  - conejos-parto-nidal-cuidados-gazapos-primera-semana
 ---
 
 La jaula de un conejo no es solo un recinto para que no se escape. Tiene que permitir comer, beber, descansar, limpiar las deyecciones y, en el caso de la coneja, criar sin aplastar a los gazapos. La FAO dedica un capítulo al alojamiento y recuerda que el conejo doméstico conserva conductas de refugio, territorio y marcaje. Un cambio brusco de ruido o de olor puede alterarlo.

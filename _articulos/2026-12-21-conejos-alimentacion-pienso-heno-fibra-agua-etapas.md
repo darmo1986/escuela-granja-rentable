@@ -19,13 +19,9 @@ temas:
   - empezar
 nivel: inicio
 relacionados:
-  - criar-codornices-desde-cero
-  - temperatura-humedad-incubar
-  - incubacion-dia-a-dia
-fuentes:
-  - "FAO, The Rabbit: Husbandry, Health and Production: fibra bruta, almidón alrededor del destete y cecotrofia."
-  - "Merck Veterinary Manual, «Nutrition of Rabbits»: fibra, heno y fermentación del intestino posterior."
-  - "Merck Veterinary Manual, enfermedades víricas de los conejos: RHDV y mixomatosis."
+  - guia-completa-cria-conejos-cunicultura
+  - conejos-destete-gazapos-30-35-dias-estres-digestivo
+  - conejos-agua-bebederos-chupete-higiene-tuberias
 ---
 
 El conejo es un herbívoro de intestino posterior. Separa las partículas del alimento: las grandes, ricas en fibra poco digestible, avanzan y salen como heces duras; las pequeñas pasan al ciego, donde fermentan. Después expulsa cecotrofos, heces blandas que reingiere. Esa fisiología explica por qué la fibra no es un relleno opcional y por qué un cambio brusco de pienso puede desencadenar diarrea.

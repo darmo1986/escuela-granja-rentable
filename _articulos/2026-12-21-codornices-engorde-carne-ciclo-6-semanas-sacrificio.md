@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-codornices-rentabilidad-negocio
   - codornices-razas-lineas-ponedoras-carne-jumbo
   - codornices-alimentacion-por-etapas
-fuentes:
-  - "Poultry Extension, «Raising Japanese quail in small and backyard flocks»: madurez hacia las seis semanas, líneas Jumbo de 250 a 300 g y 8 horas de luz en aves de carne."
-  - "Mississippi State University Extension, «Quail Feeding Programs»: inicio hasta 6 u 8 semanas y acabado en aves de carne."
 ---
 
 El engorde de codornices de carne es un ciclo corto. Poultry Extension indica que la codorniz japonesa madura en unas **seis semanas**. Las líneas Jumbo se han seleccionado para crecer deprisa y, según esa fuente, pesan **250–300 g**. El ciclo comercial se mueve alrededor de ese momento, pero la salida no debe fijarse solo por el calendario: hay que mirar el peso del lote, el estado de las aves y el mercado.

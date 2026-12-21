@@ -22,10 +22,6 @@ relacionados:
   - codornices-no-ponen-causas
   - codornices-muda-estacional-envejecimiento-renovacion-lote
   - guia-completa-codornices-rentabilidad-negocio
-fuentes:
-  - "Poultry Extension, «Raising Japanese quail in small and backyard flocks»: huevo de codorniz japonesa, peso medio y características de la cáscara."
-  - "Merck Veterinary Manual, «Vitamin Deficiencies in Poultry»: la vitamina D3 y la calidad de la cáscara en ponedoras."
-  - "Merck Veterinary Manual, «Nutritional Requirements of Poultry»: calcio, fósforo y sodio en la calidad de la cáscara."
 ---
 
 Un huevo de codorniz con cáscara blanda, fina o rota se pierde para la venta y, si se rompe en la jaula, ensucia a los demás. La cáscara depende sobre todo de la alimentación de la ponedora, pero también de la edad, el calor, el estrés y algunas enfermedades. Antes de cambiar nada, conviene observar cuántos huevos salen defectuosos y desde cuándo.

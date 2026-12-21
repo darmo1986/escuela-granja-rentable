@@ -35,7 +35,7 @@ def pagina():
     html = Descargas()
     content = (DIR / "index.html").read_text(encoding="utf-8")
     html.feed(content)
-    assert "Juan Pablo González, creador educativo de avicultura" in content
+    assert "Juan Pablo González García, creador educativo de avicultura" in content
     assert content.count("Ejemplo simulado.</strong>") == 2
     for name in ("control-pienso", "pedidos-huevos"):
         assert html.ids[name] == 1, name

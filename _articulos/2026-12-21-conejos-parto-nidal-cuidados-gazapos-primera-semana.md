@@ -22,8 +22,6 @@ relacionados:
   - guia-completa-cria-conejos-cunicultura
   - conejos-jaulas-conejeras-medidas-suelo-reposapatas
   - conejos-alimentacion-pienso-heno-fibra-agua-etapas
-fuentes:
-  - "FAO, The rabbit: nido con pelo y material, parto de 15 a 30 minutos, camadas y lactancia una vez cada 24 horas."
 ---
 
 El parto de la coneja, o paridera, suele ser rápido y a menudo ocurre cuando no hay nadie mirando. La FAO indica que dura de **15 a 30 minutos**. Al final de la gestación, la coneja prepara un nido con su propio pelo y con materiales como paja o virutas. No siempre hace el nido, y a veces pare fuera del nidal.

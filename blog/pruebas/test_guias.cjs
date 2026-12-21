@@ -17,7 +17,12 @@ const library=fs.readFileSync(path.join(root,'guias.html'),'utf8');
 const links=[...library.matchAll(/data-guide href="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(links.length,new Set(links).size);
 assert(library.includes(links.length+' guías disponibles'));
-for (const name of ['forraje-hidroponico-gallinas','margen-docena-recogida-reparto','conversion-alimenticia-pollos-engorde']){
+assert(links.includes('pollos-engorde.html'));
+for (const name of [
+  'forraje-hidroponico-gallinas','margen-docena-recogida-reparto','conversion-alimenticia-pollos-engorde',
+  'guia-completa-codornices-rentabilidad-negocio','guia-completa-cria-patos','guia-completa-cria-pavos',
+  'guia-completa-cria-avestruces','guia-completa-cria-gansos-ocas','guia-completa-cria-conejos-cunicultura'
+]){
   assert(links.includes('blog/'+name+'.html'));
   assert(fs.readdirSync(path.join(root,'_articulos')).some(f=>f.endsWith('-'+name+'.md')));
 }

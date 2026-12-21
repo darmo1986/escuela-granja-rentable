@@ -21,9 +21,7 @@ nivel: inicio
 relacionados:
   - guia-completa-cria-gansos-ocas
   - gansos-razas-toulouse-embden-chino-romano-comparativa
-  - codornices-agua-bebederos
-fuentes:
-  - "FAO, Goose Production, capítulos 6 y 9: agua disponible, bebederos que no derramen, zona drenante y estanques no obligatorios para reproductores."
+  - gansos-limpieza-cama-ventilacion-vacio-sanitario
 ---
 
 Los gansos beben mucho y derraman agua. Si el bebedero está sobre cama o sobre tierra blanda, alrededor se forma barro. Ese barro moja el plumaje, ensucia el refugio y complica la limpieza. El objetivo no es quitarles el agua, sino ofrecerla de forma que puedan beber sin convertir la zona de descanso en un lodazal.

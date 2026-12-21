@@ -22,8 +22,6 @@ relacionados:
   - codornices-no-ponen-causas
   - codornices-ponedoras-cuidados
   - codornices-fotoperiodo-iluminacion-14-16-horas-puesta
-fuentes:
-  - "Poultry Extension, «Raising Japanese quail in small and backyard flocks»: puesta desde unas siete semanas y producción económica durante al menos un año."
 ---
 
 La puesta de las codornices no se mantiene igual durante toda la vida del lote. Poultry Extension indica que la codorniz japonesa puede producir huevos hacia las siete semanas y que seguirá produciendo huevos de forma económica durante **al menos un año**. Después, la producción tiende a bajar. La muda es otro momento en el que la puesta puede detenerse durante un tiempo.

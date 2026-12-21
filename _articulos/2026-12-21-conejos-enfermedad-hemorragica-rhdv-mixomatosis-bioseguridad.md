@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-cria-conejos-cunicultura
   - conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave
   - conejos-reproduccion-monta-gestacion-31-dias-palpacion
-fuentes:
-  - "Merck Veterinary Manual, «Viral Diseases of Rabbits»: enfermedad hemorrágica del conejo, variantes, transmisión y mixomatosis."
-  - "FAO, The Rabbit: Husbandry, Health and Production: enfermedad hemorrágica vírica, edad de mayor susceptibilidad y prevención de la mixomatosis."
 ---
 
 La enfermedad hemorrágica vírica y la mixomatosis son dos enfermedades víricas graves de los conejos domésticos. Las dos pueden causar muchas bajas, y las dos requieren actuar con rapidez y avisar a las autoridades. El criador no puede diagnosticarlas por su cuenta, pero sí reconocer signos de sospecha y aplicar bioseguridad.

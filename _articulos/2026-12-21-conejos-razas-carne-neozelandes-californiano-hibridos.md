@@ -20,11 +20,8 @@ temas:
 nivel: todos
 relacionados:
   - guia-completa-cria-conejos-cunicultura
-  - guia-completa-codornices-rentabilidad-negocio
-  - guia-completa-cria-gansos-ocas
-fuentes:
-  - "FAO (F. Lebas, P. Coudert, H. de Rochambeau y R. G. Thébault), «The Rabbit: Husbandry, Health and Production» (Animal Production and Health Series 21): características de razas medianas de carne (Neozelandés Blanco, Californiano), razas pesadas (Gigante/Mariposa) y ventaja del cruzamiento industrial e híbridos."
-  - "Merck Veterinary Manual, «Management of Rabbits» y «Viral Diseases of Rabbits»: manejo de reproductores, prevención de pododermatitis en razas pesadas y bioseguridad frente a RHDV y mixomatosis."
+  - conejos-reproduccion-monta-gestacion-31-dias-palpacion
+  - conejos-jaulas-conejeras-medidas-suelo-reposapatas
 ---
 
 **Si quieres producir carne de conejo con buena conversión alimenticia y camadas numerosas, no caigas en la trampa de comprar razas gigantes creyendo que «cuanto más grande el conejo, más carne da»: en cunicultura rentable mandan las razas medianas de carne (Neozelandés Blanco y Californiano) y sus cruces o híbridos comerciales.** Las razas gigantes crecen más despacio, tardan más meses en entrar en reproducción, consumen más pienso de mantenimiento y sufren muchos más problemas de patas en jaula.

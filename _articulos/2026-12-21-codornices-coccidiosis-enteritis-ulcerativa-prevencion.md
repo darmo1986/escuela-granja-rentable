@@ -22,9 +22,6 @@ relacionados:
   - codornices-jaulas-bateria-vs-aviario-suelo-espacio
   - guia-completa-codornices-rentabilidad-negocio
   - codornices-senales-enfermedad
-fuentes:
-  - "Merck Veterinary Manual, «Coccidiosis in Poultry»: agente, transmisión, esporulación de ooquistes y particularidades en aves de caza como la codorniz."
-  - "Merck Veterinary Manual, «Ulcerative Enteritis in Poultry»: enfermedad de las codornices, signos, factores predisponentes y persistencia de las esporas."
 ---
 
 La coccidiosis y la enteritis ulcerativa son dos enfermedades intestinales que pueden causar diarrea, decaimiento y bajas en codornices. Sus signos se parecen, y el diagnóstico corresponde al veterinario. Lo que sí está en manos del criador es la higiene: rejillas limpias, deyecciones retiradas, agua limpia y una densidad que no favorezca el contagio.

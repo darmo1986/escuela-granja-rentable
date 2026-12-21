@@ -22,11 +22,6 @@ relacionados:
   - temperatura-humedad-incubar
   - volteo-huevos-incubadora
   - codornices-primeros-siete-dias
-fuentes:
-  - "Mississippi State University Extension, «Important incubation factors»: periodo de 17 días, 100 °F en incubadora de aire forzado, bulbo húmedo 85–86 °F y 90 °F en los últimos días, y corte de volteo."
-  - "Mississippi State University Extension, «Incubation duration periods»: 17 días para la codorniz Coturnix."
-  - "Mississippi State University Extension, «Hatchery Management Guide for Game Bird and Small Poultry Flock Owners»: volteo y manejo de incubadoras de aves de caza y codorniz."
-  - "Poultry Extension (Universidad de Kentucky), «Raising Japanese quail in small and backyard flocks»: huevo moteado, riesgo de ahogamiento de los polluelos y criadora."
 ---
 
 La codorniz japonesa (*Coturnix japonica*) completa la incubación en **17 días**, según Mississippi State University Extension. Ese dato sirve para fechar la tanda, pero no sustituye el control diario de temperatura, humedad, volteo y ventilación. Un huevo pequeño pierde agua deprisa y un polluelo recién nacido cabe por rendijas que una gallina no usaría, así que la incubadora y la criadora tienen que estar preparadas antes de cargar los huevos.

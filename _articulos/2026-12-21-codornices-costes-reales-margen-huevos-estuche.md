@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-codornices-rentabilidad-negocio
   - huevos-codorniz-recoger-limpiar-conservar
   - codornices-ponedoras-cuidados
-fuentes:
-  - "Poultry Extension, «Raising Japanese quail in small and backyard flocks»: huevo de unos 10 g, puesta desde unas siete semanas y mercado local."
-  - "Elaboración editorial: plantilla de cálculo sin precios inventados."
 ---
 
 El margen de los huevos de codorniz no sale de una cifra general. Sale de restar, en un periodo concreto, todos los costes reales a los ingresos reales de los estuches vendidos. Si falta el precio del pienso, el número de huevos rotos o el coste del envase, el margen queda incompleto.
