@@ -81,6 +81,41 @@ CATEGORIAS = (
     ("gallos", "Gallos: cuidados y manejo", "gallos", "empezar"),
 )
 CATS = {c[0]: {"nombre": c[1], "slug": c[2], "guia": c[3]} for c in CATEGORIAS}
+# Presentación del archivo. Los nombres de categoría, filtros y rutas siguen en CATS.
+ARCHIVOS_BLOG = {
+    "ponedoras": (
+        "Gallinas ponedoras, nidos y puesta",
+        "Consulta artículos por nivel sobre el primer huevo, la elección de nidos, el registro de la puesta y la calidad de la cáscara.",
+        "/razas.html", "Ver fichas de razas de gallinas"),
+    "engorde": (
+        "Pollos de engorde, espacio y crecimiento",
+        "Elige tu nivel de lectura y revisa cómo preparar el espacio, registrar el peso de los pollos y comparar líneas de engorde.",
+        "/pollos-engorde.html", "Comparar líneas de engorde"),
+    "salud": (
+        "Salud y bioseguridad de las aves",
+        "Encuentra artículos por nivel sobre la limpieza del gallinero, la ventilación, la humedad de la cama y la llegada de aves nuevas.",
+        "/enfermedades.html", "Consultar las fichas de enfermedades"),
+    "incubacion": (
+        "Incubación de huevos y nacimiento de aves",
+        "Explora por nivel cómo elegir una incubadora, conservar huevos fértiles, observar su desarrollo y preparar la eclosión.",
+        "/guia-incubadora.html", "Ver la guía de incubación por especie"),
+    "alimentacion": (
+        "Alimentación y agua para aves de corral",
+        "Busca por nivel artículos sobre el alimento en cada etapa, la elección de comederos y bebederos y el almacenamiento del pienso.",
+        "/calculadoras.html", "Consultar las calculadoras de alimento"),
+    "negocios": (
+        "Negocios con gallinas y costos de granja",
+        "Revisa por nivel cómo estimar la inversión inicial, registrar gastos y calcular el costo de producir huevos antes de venderlos.",
+        "/calculadora.html", "Abrir la calculadora de rentabilidad"),
+    "codornices": (
+        "Cuidados y alimentación de codornices",
+        "Consulta por nivel las lecturas sobre agua, alimentación por etapas, limpieza de la cama y ventilación para codornices.",
+        "/app.html", "Ver las aplicaciones para codornices"),
+    "gallos": (
+        "Gallos, reproducción y manejo del grupo",
+        "Elige una lectura por nivel sobre cómo seleccionar un gallo reproductor, introducirlo en el grupo o preparar el gallinero para el frío.",
+        "/razas.html#gallos", "Explorar las fichas de gallos"),
+}
 SLUGS_CAT = {c[2] for c in CATEGORIAS}
 ESPECIES = {
     "pollos": "Pollos", "gallinas": "Gallinas", "codornices": "Codornices",
@@ -139,7 +174,7 @@ TITULO_MAX_EXTRA = {
     "por-que-no-nacen-errores-incubacion": 75,
 }
 VERSION_ACTIVOS = "20261218-acceso"
-VERSION_ESTILO = "20261220-menu-movil"
+VERSION_ESTILO = "20261221-guias"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
 VERSION_PORTADA = "20261117-franja"
@@ -151,7 +186,7 @@ CLAVES_HERRAMIENTAS = {"calculadora", "calculadoras", "hoja-puesta", "app", "jue
 GRUPOS_NAV = {
     "herramientas": CLAVES_HERRAMIENTAS,
     "guias": {"guias", "articulos", "curso", "recursos-video", "enfermedades"},
-    "razas": {"razas", "pollos", "criaderos", "test-razas"},
+    "razas": {"razas", "pollos", "criaderos", "test-razas", "comparativas"},
     "contacto": {"contacto"},
 }
 
@@ -1854,7 +1889,7 @@ def bloque_guias(raiz):
     piezas = []
     for clave in ("empezar", "espacio", "incubadora"):
         href, titulo, texto = GUIAS[clave]
-        piezas.append(f"<article><h2><a href=\"{esc(raiz + href)}\">{esc(titulo)}</a></h2><p>{esc(texto)}</p></article>")
+        piezas.append(f"<article><h3><a href=\"{esc(raiz + href)}\">{esc(titulo)}</a></h3><p>{esc(texto)}</p></article>")
     return ("<section class=\"blog-guias\">\n<p class=\"kicker\">Para empezar</p>\n<h2>Elige tu siguiente paso</h2>\n"
             "<p>Si empiezas desde cero, compara las actividades. Si ya tienes aves, revisa el espacio o prepara tu próxima incubación.</p>\n<div class=\"guia-list\">\n"
             + "\n".join(piezas) + "\n</div>\n</section>")
@@ -2757,6 +2792,8 @@ def sitemap_profesional(texto, recursos):
 
 
 def tipo_lectura(rel):
+    if rel == "curso.html":
+        return "Curso", [], []
     if rel in PROFESIONALES:
         return PROFESIONALES[rel][:3]
     if rel in GUIAS_HEREDADAS:
@@ -2822,7 +2859,7 @@ def filtro_blog(clave, etiqueta, opciones):
             + '</select></label>')
 
 
-def buscador_blog(posts, recursos=()):
+def buscador_blog(posts, recursos=(), noticias=()):
     """Un único índice local. Los selectores se forman con lo que sí está publicado."""
     indice = [
         {"titulo": p["titulo"], "descripcion": p["descripcion"],
@@ -2835,6 +2872,14 @@ def buscador_blog(posts, recursos=()):
     ]
     if not indice:
         return ""
+    # No mezclar las noticias con las categorías, artículos paginados ni sugerencias de guías.
+    for noticia in noticias:
+        if noticia["publicar"]:
+            indice.append({
+                "titulo": noticia["titulo_seo"], "href": url_noticia(noticia["slug"]),
+                "descripcion": f'{fecha_larga(noticia["fecha"])} · {noticia["descripcion"]}',
+                "categoria": "Noticias", "especies": [], "temas": [], "nivel": "",
+            })
     vistos = {f["href"] for f in indice}
     for recurso in recursos:
         if recurso["href"] not in vistos:
@@ -2846,7 +2891,7 @@ def buscador_blog(posts, recursos=()):
         filtros += filtro_blog(clave, etiqueta, [v for v in tabla.values() if v in presentes])
     return ('''<form class="panel blog-buscador" role="search" aria-label="Buscar en Granja Rentable" data-blog-buscar hidden>
 <label for="buscar-articulo">Buscar artículos y recursos</label>
-<p id="buscar-articulo-ayuda">Busca entre artículos, guías y herramientas. Combina los filtros para encontrar una lectura por ave, tema y nivel.</p>
+<p id="buscar-articulo-ayuda">Busca artículos, noticias, guías, herramientas o el curso. Usa el filtro de sección para acotar los resultados.</p>
 <div class="blog-buscador-campos"><input id="buscar-articulo" type="search" maxlength="120" autocomplete="off" aria-describedby="buscar-articulo-ayuda" aria-controls="resultados-articulos"><button class="btn sec" type="button" data-blog-limpiar>Limpiar filtros y búsqueda</button></div>
 <div class="blog-filtros">''' + filtros + '''
 <label>Orden<select data-blog-orden aria-controls="resultados-articulos">
@@ -2930,7 +2975,7 @@ def planificar(raiz, incluir_borradores=False):
         return [str(exc)], {}, []
     catalogo = cargar_catalogo(raiz)
     recursos = recursos_busqueda(raiz, archivos)
-    busqueda = buscador_blog(visibles, recursos)
+    busqueda = buscador_blog(visibles, recursos, noticias)
     titulo_blog = "Artículos de avicultura para tu granja | Granja Rentable"
     descripcion_blog = "Artículos de avicultura por especie, tema y nivel. Encuentra guías, calculadoras y lecturas para pollos de engorde, gallinas y codornices."
     og_portada = OG_PREDETERMINADA
@@ -2943,15 +2988,16 @@ def planificar(raiz, incluir_borradores=False):
             titulo_pagina = titulo_blog
             descripcion_pagina = descripcion_blog
             h1 = "Artículos de avicultura"
-            lead = "Elige una categoría para leer por nivel o recorre las publicaciones desde la más reciente."
+            lead = "Busca por tema o elige una categoría para leer por nivel."
         else:
             titulo_pagina = f"Artículos de avicultura, página {numero} | Granja Rentable"
             descripcion_pagina = (f"Página {numero} de los artículos de avicultura de Granja Rentable: "
                                   "gallinas, pollos, incubación, salud, alimentación, negocios y codornices.")
             h1 = f"Artículos de avicultura, página {numero}"
             lead = "Las publicaciones siguen el orden de fecha. En cada categoría puedes elegir el nivel de lectura."
+        actualidad = ' Consulta también las <a href="/noticias/">noticias de avicultura</a>.' if numero == 1 else ""
         hero = ('<section class="page-hero">\n<p class="kicker">Artículos</p>\n'
-                f"<h1>{esc(h1)}</h1>\n<p>{esc(lead)}</p>\n</section>")
+                f"<h1>{esc(h1)}</h1>\n<p>{esc(lead)}{actualidad}</p>\n</section>")
         contenido = "\n".join(parte for parte in [
             hero,
             anuncio("banner", activo),
@@ -2985,12 +3031,12 @@ def planificar(raiz, incluir_borradores=False):
                 '<body><a href="/blog/">Ver todos los artículos de avicultura</a></body></html>\n')
             continue
         canonical = SITIO + "/blog/" + meta["slug"] + ".html"
-        titulo = f"{meta['nombre']} | Artículos | Granja Rentable"
-        descripcion = f"Lecturas de {meta['nombre'].lower()} agrupadas por nivel. Dentro de cada grupo aparecen primero las más recientes."
+        asunto, descripcion, destino, enlace = ARCHIVOS_BLOG[clave]
+        titulo = titulo_visible(asunto)
         hero = (f'<section class="page-hero">\n<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › <a href="/blog/">Artículos</a> › '
                 f'<span aria-current="page">{esc(meta["nombre"])}</span></nav>\n'
                 f'<p class="kicker">Artículos</p>\n<h1>{esc(meta["nombre"])}</h1>\n'
-                f'<p>{esc(descripcion)}</p>\n</section>')
+                f'<p>{esc(descripcion)} <a href="{esc(destino)}">{esc(enlace)}</a>.</p>\n</section>')
         rejilla = secciones_nivel(grupo) + ruta_profesional(recursos, clave)
         for lectura in recursos:
             if lectura["categoria"] == meta["nombre"]:

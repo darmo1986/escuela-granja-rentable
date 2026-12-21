@@ -1,4 +1,5 @@
 """Comprobaciones del índice público del buscador del blog."""
+from datetime import date
 import importlib.util
 import json
 import re
@@ -39,6 +40,34 @@ class Buscador(unittest.TestCase):
         html = g.buscador_blog([entrada('codornices-agua', categoria='codornices')])
         self.assertEqual(self.indice(html)[0]['categoria'], 'Cuidados de codornices')
         self.assertIn('cuidados-codornices.html', g.categorias_nav('codornices'))
+
+    def test_noticias_publicadas_sin_borradores_ni_rutas_duplicadas(self):
+        noticia = dict(publicar=True, slug="ayudas-salmonela-andalucia", fecha=date(2026, 12, 19),
+                       titulo_seo="Ayudas avícolas en Andalucía", descripcion="Información sobre la convocatoria.")
+        ruta = g.url_noticia(noticia["slug"])
+        borrador = dict(noticia, publicar=False, slug="borrador")
+        html = g.buscador_blog([entrada()], [{"href": ruta}], [noticia, borrador])
+        filas = self.indice(html)
+        self.assertEqual([f["href"] for f in filas], ["/blog/pollitos.html", ruta])
+        self.assertEqual(filas[1]["categoria"], "Noticias")
+        self.assertIn(g.fecha_larga(noticia["fecha"]), filas[1]["descripcion"])
+
+    def test_curso_solo_si_es_publico_y_canonico(self):
+        pagina = f'<link rel="canonical" href="{g.SITIO}/curso.html"><h1>Curso de avicultura</h1>'
+        def buscar(texto):
+            return g.recursos_busqueda(Path(__file__).parent, {"curso.html": texto})
+        self.assertEqual([f["href"] for f in buscar(pagina)], ["/curso.html"])
+        self.assertEqual(buscar(pagina + '<meta name="robots" content="noindex">'), [])
+        self.assertEqual(buscar(pagina.replace("/curso.html", "/")), [])
+
+    def test_archivos_con_titulos_y_descripciones_propios(self):
+        self.assertEqual(set(g.ARCHIVOS_BLOG), set(g.CATS))
+        for campo in (0, 1):
+            self.assertEqual(len({f[campo] for f in g.ARCHIVOS_BLOG.values()}), len(g.CATS))
+        for titulo, descripcion, destino, texto in g.ARCHIVOS_BLOG.values():
+            self.assertLessEqual(len(g.titulo_visible(titulo)), g.MAX_TITULO)
+            self.assertLessEqual(len(descripcion), g.MAX_DESCRIPCION)
+            self.assertTrue(destino.startswith("/") and texto)
 
     def test_texto_no_cierra_el_script(self):
         titulo = "</script><b>Texto</b>"
