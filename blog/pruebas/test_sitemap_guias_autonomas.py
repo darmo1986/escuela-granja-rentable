@@ -45,6 +45,19 @@ class SitemapGuias(unittest.TestCase):
             ruta.unlink()
             regenerar(segunda, 0)
 
+    def test_redireccion_con_canonica_propia(self):
+        with TemporaryDirectory() as carpeta:
+            raiz = Path(carpeta)
+            for rel in g.GUIAS_HTML_SITEMAP:
+                ruta = raiz / rel
+                ruta.parent.mkdir(parents=True, exist_ok=True)
+                ruta.write_text(
+                    f'<link rel="canonical" href="{g.SITIO}/{rel}">'
+                    '<meta name="robots" content="index,follow">'
+                    '<meta content="0; url=/guias.html" http-equiv="Refresh">',
+                    encoding="utf-8")
+            self.assertEqual(list(g.entradas_guias_html(raiz, set())), [])
+
     def test_seccion_del_menu(self):
         self.assertEqual(g.clave_nav("normativa-avicola/index.html"), "guias")
         self.assertEqual(g.clave_nav("granja-avicola-escalas/pollos-engorde.html"), "guias")

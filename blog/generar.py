@@ -2642,13 +2642,17 @@ class MetadatosSitemap(HTMLParser):
         super().__init__()
         self.canonicals = []
         self.noindex = False
+        self.redirige = False
 
     def handle_starttag(self, tag, attrs):
         datos = {k: v or "" for k, v in attrs}
         if tag == "link" and "canonical" in datos.get("rel", "").lower().split():
             self.canonicals.append(datos.get("href", ""))
-        elif tag == "meta" and datos.get("name", "").lower() in {"robots", "googlebot"}:
-            self.noindex |= bool(set(re.split(r"[\s,]+", datos.get("content", "").lower())) & {"noindex", "none"})
+        elif tag == "meta":
+            if datos.get("name", "").lower() in {"robots", "googlebot"}:
+                self.noindex |= bool(set(re.split(r"[\s,]+", datos.get("content", "").lower())) & {"noindex", "none"})
+            if datos.get("http-equiv", "").strip().lower() == "refresh":
+                self.redirige = True
 
 
 def entradas_guias_html(raiz, generadas):
@@ -2664,7 +2668,7 @@ def entradas_guias_html(raiz, generadas):
         meta = MetadatosSitemap()
         meta.feed(ruta.read_text(encoding="utf-8"))
         meta.close()
-        if meta.canonicals == [url] and not meta.noindex:
+        if meta.canonicals == [url] and not meta.noindex and not meta.redirige:
             yield url, None
 
 
@@ -2714,7 +2718,6 @@ class DatosLectura(MetadatosSitemap):
         self.en_titulo = False
         self.titulo = ""
         self.descripcion = ""
-        self.redirige = False
 
     def handle_starttag(self, tag, attrs):
         super().handle_starttag(tag, attrs)
@@ -2724,8 +2727,6 @@ class DatosLectura(MetadatosSitemap):
             a = {k: v or "" for k, v in attrs}
             if a.get("name", "").lower() == "description":
                 self.descripcion = a.get("content", "")
-            if a.get("http-equiv", "").lower() == "refresh":
-                self.redirige = True
 
     def handle_data(self, datos):
         if self.en_titulo:
