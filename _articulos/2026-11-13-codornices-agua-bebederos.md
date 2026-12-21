@@ -1,9 +1,10 @@
 ---
-titulo: "Agua para codornices: bebederos, acceso y limpieza"
-titulo_seo: "Agua para codornices: bebederos, acceso y limpieza"
-descripcion: "Comprueba que tus codornices pueden beber: selección del bebedero, acceso de polluelos, fugas, limpieza y registro diario del agua."
+titulo: "Bebederos para codornices y control del acceso al agua"
+titulo_seo: "Bebederos para codornices y control del acceso al agua"
+descripcion: "Cómo revisar bebederos de polluelos y codornices de postura, localizar una salida bloqueada y distinguir una fuga de un cambio en el consumo."
 categoria: "codornices"
 fecha: "2026-11-13"
+actualizado: 2026-12-21
 borrador: "false"
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/codornices-agua-bebederos.webp"
@@ -15,7 +16,8 @@ relacionados:
   - codornices-limpieza-cama
   - codornices-calor-frio-ventilacion
 fuentes:
-  - "Fuentes primarias enlazadas en el texto, consultadas el 13 de noviembre de 2026. Tablas de observación y organización: elaboración editorial de Granja Rentable."
+  - "SPCA Nueva Zelanda. [Cuidados de la codorniz](https://www.spca.nz/advice-and-welfare/article/caring-for-quail). Acceso al agua, alimentación y protección del recinto."
+  - "Poultry Extension. [Cría de codorniz japonesa en lotes pequeños](https://poultry.extension.org/articles/poultry-management/raising-japanese-quail-in-small-and-backyard-flocks/). Polluelos, agua, alojamiento y luz."
 imagen_credito: "Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2_week_old_Japanese_quail_chicks_3.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. Imagen de referencia de las aves; el diseño del alojamiento y el equipo se explica en el texto."
 ---
 
@@ -48,11 +50,26 @@ Revisa funcionamiento al comenzar la jornada y después de rellenar, limpiar o m
 
 Anota cuánto añades y qué queda cuando puedas medirlo de forma consistente. Registra fugas y agua retirada durante la limpieza. Una subida de lo desaparecido del depósito no demuestra por sí sola mayor consumo: puede ser una pérdida del sistema.
 
+### Cómo localizar el problema cuando un grupo bebe y otro no
+
+Si alguna zona se queda sin agua, restablece el acceso con el sistema de respaldo antes de investigar la avería. Esta revisión sirve para localizar el fallo sin dejar a las aves esperando.
+
+1. **Comprueba la salida.** Revisa el punto que usan las aves y el más alejado del depósito, siguiendo el manual del sistema. Si funciona uno y otro no, anota desde dónde aparece la diferencia.
+2. **Observa el acceso.** Si sale agua, mira qué pasa cuando una codorniz se acerca. ¿Puede llegar desde el refugio? ¿Otra ave ocupa la única entrada? ¿El recipiente se mueve al tocarlo?
+3. **Distingue edad y tamaño.** Repite la comprobación con las aves más pequeñas. [Poultry Extension](https://poultry.extension.org/articles/poultry-management/raising-japanese-quail-in-small-and-backyard-flocks/) advierte que los polluelos de codorniz japonesa pueden ahogarse incluso en poca agua. Revisa la seguridad del recipiente antes de volver a instalarlo.
+4. **Cierra la revisión.** Anota el punto afectado y confirma que las aves vuelven a beber. Si disponen de agua y aun así no la toman o se ven decaídas, consulta al veterinario.
+
 ## Si aparece cama mojada, busca la causa
 
 Marca el punto húmedo, revisa la unión más cercana y comprueba si el recipiente se inclina al usarlo. Distingue una fuga continua de un derrame durante el llenado. Retirar cama mojada sin reparar el origen obliga a repetir el trabajo y oculta el fallo.
 
 Limpia los recipientes y sus componentes conforme a las instrucciones del equipo. Usa agua apropiada para bebida y evita que herramientas sucias entren en contacto con el circuito limpio. Continúa con la [guía de limpieza y cama](codornices-limpieza-cama.html) para organizar las tareas.
+
+## Cómo relacionar el agua con los huevos del día
+
+Un registro de recargas sirve para localizar pérdidas si lo comparas siempre con el mismo punto de partida. Mide el agua inicial y la añadida, resta la que queda y separa el agua retirada para lavar. Si hay una fuga que no pudiste medir, marca ese día como incompleto para estimar la bebida.
+
+En un lote de [codornices de postura](codornices-ponedoras-cuidados.html), conserva el horario de la incidencia junto al conteo de huevos y al alimento utilizado. Si la avería coincide con una caída de puesta, tendrás una pista para investigar. Comprueba también qué ocurrió en el resto del recinto antes de atribuirle la causa.
 
 ## Qué registrar cuando algo cambia
 

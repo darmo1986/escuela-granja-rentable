@@ -1,9 +1,10 @@
 ---
-titulo: "Qué comen las codornices: alimentación por etapas"
-titulo_seo: "Qué comen las codornices: alimentación por etapas"
-descripcion: "Aprende a elegir alimento para codorniz japonesa según edad y objetivo, revisar su etiqueta y registrar cambios sin improvisar dietas."
+titulo: "Alimentación de codornices de cría y de postura"
+titulo_seo: "Alimentación de codornices de cría y de postura"
+descripcion: "Compara alimentos para codornices según la etapa, interpreta proteína y calcio en la etiqueta y calcula los gramos usados por docena de huevos."
 categoria: "codornices"
 fecha: "2026-11-13"
+actualizado: 2026-12-21
 borrador: "false"
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/codornices-alimentacion-por-etapas.webp"
@@ -15,7 +16,9 @@ relacionados:
   - codornices-primeros-siete-dias
   - pienso-iniciador-pollitos
 fuentes:
-  - "Fuentes primarias enlazadas en el texto, consultadas el 13 de noviembre de 2026. Tablas de observación y organización: elaboración editorial de Granja Rentable."
+  - "Mississippi State University Extension. [Programas de alimentación de codornices](https://extension.msstate.edu/agriculture/livestock/poultry/quail-feeding-programs). Inicio de la puesta y destino del lote de Coturnix."
+  - "Alabama Cooperative Extension System. [Alimentación de aves de caza](https://www.aces.edu/blog/topics/farming/feeding-game-birds-pheasant-quail-and-partridge/). Tabla 5 sobre codorniz japonesa."
+  - "Vieira y colaboradores (2024). [Densidad, enriquecimiento y producción de la codorniz japonesa](https://www.scielo.br/j/asas/a/CgYvyDBjgvTPSHdVdJvNdrL/?format=pdf&lang=en#page=4). Acta Scientiarum. Animal Sciences, métodos y tabla 2."
 imagen_credito: "Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2_week_old_Japanese_quail_chicks_1.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
 ---
 
@@ -30,6 +33,25 @@ Si más adelante ofreces insectos o forraje, hazlo aparte del pienso completo. L
 [Mississippi State University](https://extension.msstate.edu/agriculture/livestock/poultry/quail-feeding-programs) diferencia los programas de coturnix de los de bobwhite: las primeras maduran antes y requieren un programa adaptado a su destino. Por eso no copies automáticamente un calendario de una especie a otra.
 
 La misma fuente distingue dietas de inicio, acabado y reproducción. El alimento de puesta tiene un objetivo diferente al destinado a polluelos. La elección no debe hacerse solo por el porcentaje de proteína ni por una foto en el envase.
+
+## Cómo leer una ficha de alimentación de codornices
+
+La [tabla 5 de Alabama Extension](https://www.aces.edu/blog/topics/farming/feeding-game-birds-pheasant-quail-and-partridge/) compara inicio y crecimiento, finalización para carne y reproducción en codorniz japonesa. Estos son los valores publicados para dos nutrientes. Las columnas corresponden a categorías de esa tabla. El alimento completo para tu lote debe indicar la especie y el destino apropiados.
+
+| Destino en la tabla 5 | Proteína cruda | Calcio |
+| --- | --- | --- |
+| Inicio y crecimiento | 24 a 26 % | 0,80 % |
+| Finalización para carne | 17 a 19 % | 0,70 % |
+| Reproductoras adultas | 18 a 20 % | 2,50 % |
+
+El 18 % de proteína aparece dentro de los dos últimos intervalos. Si eligieras solo por esa cifra, podrías llevarte el alimento de finalización para una ponedora. La diferencia en calcio muestra por qué esa decisión sería insuficiente. La tabla también distingue energía, fósforo y aminoácidos. Restar los dos porcentajes de calcio no permite calcular una cantidad de suplemento que debas agregar.
+
+1. Busca «codorniz japonesa» o «Coturnix» en la ficha. Si solo dice «aves», pide al fabricante la especificación que corresponde a tu especie.
+2. Comprueba si es un alimento completo o un componente que requiere formulación. Conserva el nombre exacto del producto y el lote.
+3. Identifica la etapa en la que se encuentran tus aves. Para hembras destinadas a producir huevos, confirma que el programa cubra la transición a postura.
+4. Si el fabricante no indica el uso en ponedoras, consulta con un profesional de nutrición avícola antes de comprar o mezclar productos.
+
+Esta comparación enseña a interpretar la etiqueta. No convierte los valores de reproductoras de una publicación en una receta universal para todas las líneas de [codorniz ponedora](codornices-razas-lineas-ponedoras-carne-jumbo.html).
 
 ## Lleva estos datos a tu proveedor
 
@@ -55,6 +77,29 @@ No añadas calcio por rutina a un grupo de polluelos porque se comercialice para
 Anota alimento al inicio, cantidades añadidas y existencias al final. Registra aparte los derrames recuperados, las aves presentes y cualquier cambio de recipiente. Esa diferencia es alimento desaparecido, no necesariamente alimento ingerido: también puede incluir pérdidas.
 
 Utiliza siempre el mismo criterio de pesada. Una comparación de jornadas solo resulta útil si sabes cuántas aves había y si el alimento o el equipo cambiaron. No conviertas un consumo medio observado en una ración obligatoria para todos los animales.
+
+### Caso real. Menos alimento por ave y más alimento por docena
+
+[Vieira y colaboradores](https://www.scielo.br/j/asas/a/CgYvyDBjgvTPSHdVdJvNdrL/?format=pdf&lang=en#page=4) compararon alojamientos con distinta ocupación en un ensayo con 224 codornices japonesas. La tabla 2 reúne los resultados de tres períodos de 21 días. Los tamaños de grupo identifican las condiciones del estudio y no indican cuántas aves debes alojar en tu instalación.
+
+| Medida publicada | Grupo de 7 por jaula | Grupo de 9 por jaula |
+| --- | --- | --- |
+| Alimento por ave y día | 27,46 g | 26,42 g |
+| Puesta por ave y día | 92,70 % | 82,89 % |
+| Alimento por docena producida | 0,356 kg | 0,384 kg |
+
+Al mirar solo la primera fila, el segundo grupo parece necesitar menos alimento. Al mirar las tres, se ve que tuvo una puesta inferior en 9,81 puntos porcentuales y utilizó 28 g más por docena producida. Para hacer una comparación útil en tu lote, procede así.
+
+1. Pesa el alimento inicial y las reposiciones. Resta el sobrante final. Separa y registra las pérdidas que puedas medir.
+2. Usa el mismo período para contar huevos y alimento. Si el comedero se comparte con otro grupo, identifica esa limitación antes de atribuir todo el consumo a las ponedoras.
+3. Multiplica los gramos utilizados por 12 y divide entre los huevos producidos. Repite con los huevos aprovechables si quieres saber qué efecto tienen los descartes. Deja sin calcular cualquier cociente con divisor cero.
+4. Revisa cuánto cambió la puesta y cuánto cambió el desperdicio. Si los gramos por docena suben, comprueba ambos datos antes de cambiar de producto. Reducir el alimento disponible para que baje la primera cifra puede ocultar el problema que quieres resolver.
+
+El [registro de postura de Granja Rentable](/app-codornices/huevos/) calcula gramos por docena apta cuando hay registros de alimento, huevos y descartes. La tabla del ensayo informa alimento por docena producida. Identifica siempre el denominador antes de comparar.
+
+## Vídeos relacionados
+
+[¿Cuánto pienso comen 100 codornices al mes?](https://www.youtube.com/watch?v=B-Ad5BGl2jM) explica cómo medir alimento y merma. Para hacer tu cálculo, sustituye los ejemplos del video por los pesajes de tu lote.
 
 ## Guarda bien el saco y evita cambios sin registro
 

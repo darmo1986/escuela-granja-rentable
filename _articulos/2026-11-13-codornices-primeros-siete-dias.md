@@ -1,9 +1,10 @@
 ---
-titulo: "Codornices recién nacidas: cuidados de la primera semana"
-titulo_seo: "Codornices recién nacidas: cuidados de la primera semana"
-descripcion: "Prepara la criadora de codorniz japonesa: calor, agua, alimento, suelo y un registro práctico para sus primeros siete días."
+titulo: "Cómo criar codornices japonesas durante la primera semana"
+titulo_seo: "Cómo criar codornices japonesas durante la primera semana"
+descripcion: "Prepara la criadora, interpreta cómo se agrupan los polluelos de codorniz y revisa el agua y el alimento con una tabla para los primeros siete días."
 categoria: "codornices"
 fecha: "2026-11-13"
+actualizado: 2026-12-21
 borrador: "false"
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/codornices-primeros-siete-dias.webp"
@@ -15,7 +16,8 @@ relacionados:
   - criar-pollitos-30-dias
   - codornices-ponedoras-cuidados
 fuentes:
-  - "Fuentes primarias enlazadas en el texto, consultadas el 13 de noviembre de 2026. Tablas de observación y organización: elaboración editorial de Granja Rentable."
+  - "Poultry Extension. [Cría de codorniz japonesa en lotes pequeños](https://poultry.extension.org/articles/poultry-management/raising-japanese-quail-in-small-and-backyard-flocks/). Polluelos, agua, alojamiento y luz."
+  - "Mississippi State University Extension. [Temperaturas de la criadora](https://extension.msstate.edu/agriculture/livestock/poultry/quail-brooding-temperatures). Tabla por edad y distribución de los polluelos."
 imagen_credito: "Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1_week_old_Japanese_quail_chicks_02.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
 ---
 
@@ -35,6 +37,17 @@ Prueba el equipo térmico siguiendo su manual. Mantén una zona cálida y espaci
 
 Mide cerca del nivel que ocupan los polluelos. Contrasta la lectura con su distribución: agrupación intensa bajo el calor, huida de la zona caliente o acumulación a un lado requieren revisar el ambiente. No interpretes una conducta aislada como diagnóstico ni subas el calor automáticamente ante cualquier polluelo decaído.
 
+### Qué hacer cuando el termómetro y las aves parecen contradecirse
+
+La [guía de temperatura de Mississippi State](https://extension.msstate.edu/agriculture/livestock/poultry/quail-brooding-temperatures) describe varias distribuciones posibles. Si todas las crías se juntan a un lado, conviene averiguar qué ocurre en el lado que evitan. Aumentar la potencia de la fuente de calor sin revisar el aire puede dejar el mismo rincón incómodo.
+
+1. Mira al grupo desde cierta distancia antes de abrir la criadora. Si acaba de asustarse, distingue el amontonamiento por tu entrada del patrón que mantiene en reposo.
+2. Identifica si las crías se concentran debajo del calor, en un solo costado o lejos de la zona caliente. Anota también si otras se desplazan y beben con normalidad.
+3. Comprueba la lectura en el lugar que ocupan y en el que evitan. Si se agrupan a un lado, revisa por dónde entra el aire. Si todas se alejan de la fuente, comprueba el equipo y si pueden apartarse lo suficiente.
+4. Corrige el problema ambiental con el equipo adecuado y observa de nuevo. Si un ave sigue apartada, débil o con dificultad para respirar, solicita ayuda veterinaria.
+
+La pregunta útil al terminar la revisión es si el grupo puede elegir dónde estar. Comprueba que las aves más pequeñas también llegan a los recipientes. Una foto del conjunto tomada desde el mismo lugar puede servir para comparar la distribución entre observaciones.
+
 ## Organiza las revisiones de la semana
 
 | Momento | Qué comprobar | Qué dejar anotado |
@@ -52,6 +65,16 @@ Realiza varias observaciones a lo largo del día, especialmente después de inst
 Escoge un bebedero indicado para polluelos de codorniz que limite la entrada del cuerpo al agua. Observa que alcanzan la bebida y revisa fugas y zonas mojadas. No sustituyas esa comprobación por un cuenco grande pensado para aves adultas.
 
 Ofrece alimento completo destinado a su especie y etapa, con una presentación que puedan ingerir. Anota el nombre del producto y el lote del saco. Continúa con la [guía de alimentación por etapas](codornices-alimentacion-por-etapas.html) para revisar la etiqueta.
+
+### Del primer registro a la futura postura
+
+Si estás criando futuras ponedoras, conserva la fecha de nacimiento y la identificación de cada tanda. Cuando pases a un recinto mayor, anota si cambió el tipo de bebedero y confirma que las aves lo usan. La [prueba del agua](codornices-agua-bebederos.html) ayuda a separar un fallo de la salida de un problema de acceso.
+
+Cuando puedas confirmar cuántas hembras hay, abre una ficha para ese grupo. Mantén su procedencia y sus cambios de alimento junto al [registro de las codornices de postura](codornices-ponedoras-cuidados.html). Si todavía desconoces el sexo, conserva el conteo del grupo como tal.
+
+## Vídeos relacionados
+
+[Tu primera semana con codornices, día a día](https://www.youtube.com/watch?v=tXj8Q3eRIGg) recorre la preparación y las primeras revisiones del lote en el canal de Granja Rentable.
 
 ## Prepara el relevo y las incidencias
 
