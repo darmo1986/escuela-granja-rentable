@@ -86,6 +86,8 @@ En la práctica: llama a tu veterinario y a los servicios veterinarios oficiales
 
 Para la **salmonela zoonótica** (Enteritidis y Typhimurium), España aplica **programas nacionales de control** en gallinas reproductoras y ponedoras, pollos de engorde y pavos, según el Reglamento (CE) 2160/2003, como explica el [MAPA](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/salmonella/salmonella_general). Si produces huevos o carne para la venta, tu veterinario y tu comunidad autónoma te dirán qué controles te tocan.
 
+[Ayudas andaluzas para autocontroles (2027)](/noticias/ayudas-salmonela-andalucia.html)
+
 ## Otras enfermedades que conviene conocer
 
 - [Coccidiosis en pollitos](https://granjarentable.com/blog/coccidiosis-pollitos.html), otra causa de diarrea en las primeras semanas.
