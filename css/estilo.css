@@ -49,6 +49,8 @@ html { scroll-behavior: smooth; }
 .herramientas-nav { display:flex; flex-wrap:wrap; gap:8px; margin:1rem 0; }
 .herramientas-nav a { display:inline-flex; align-items:center; min-height:44px; padding:8px 14px; border:1px solid var(--line); border-radius:12px; background:var(--paper); text-decoration:none; font-weight:700; }
 .calc-grid > section[id] { scroll-margin-top:10rem; }
+#razas-gallinas, #comparar-razas, #gallos, #lineas-comerciales,
+#quiz, #memoria { scroll-margin-top:10rem; }
 .calc-out.is-stale { border-left:3px solid var(--gold); padding-left:12px; font-style:italic; }
 body {
   margin: 0;
@@ -818,7 +820,7 @@ main ol a, main ul a, .fuentes a, .raza-video-yt a { overflow-wrap: anywhere; wo
 .guia-list { display: grid; gap: 12px; }
 @media (min-width: 800px) { .guia-list { grid-template-columns: 1fr 1fr 1fr; } }
 .guia-list article { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; box-shadow: var(--shadow); }
-.guia-list h2 { font-size: 1.15rem; margin-top: 0; }
+.guia-list h2, .guia-list h3 { font-size: 1.15rem; margin-top: 0; }
 .prose { max-width: 42rem; }
 
 .path-grid { display: grid; gap: 12px; margin: 0 0 14px; }

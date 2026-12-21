@@ -9,6 +9,7 @@
 <a href="/razas.html#razas-gallinas">Todas las razas de gallinas</a>
 <a data-nav="pollos" href="/pollos-engorde.html">Pollos de engorde</a>
 <a href="/razas.html#gallos">Gallos</a>
+<a data-nav="comparativas" href="/comparativas.html">Guías para elegir una raza</a>
 <a href="/razas.html#comparar-razas">Comparar razas</a>
 <a data-nav="test-razas" href="/test-razas.html">¿Qué raza me conviene?</a>
 <a data-nav="criaderos" href="/criaderos.html">Criaderos por país</a>
@@ -21,7 +22,7 @@
 </div>
 <div class="nav-sub" id="nav-guias">
 <a href="/guias.html">Guías prácticas</a>
-<a data-nav="articulos" href="/blog/">Artículos</a>
+<a data-nav="articulos" href="/blog/">Artículos y buscador</a>
 <a href="/blog/proteina.html">Proteína y forraje</a>
 <a data-nav="enfermedades" href="/enfermedades.html">Enfermedades</a>
 <a data-nav="curso" href="/curso.html">Curso gratis</a>
@@ -59,7 +60,9 @@
 .gr-tira-banners-menu a{position:absolute;inset:0 12px auto;height:100%}
 .gr-tira-banners-menu img{display:block;width:100%;height:100%;object-fit:cover;border-radius:12px}
 .gr-tira-banners-menu .tb2{animation:grtiram 12s infinite}
-@keyframes grtiram{0%,44%{opacity:0}52%,94%{opacity:1}100%{opacity:0}}
+@keyframes grtiram{0%,44%,100%{opacity:0;pointer-events:none}52%,94%{opacity:1;pointer-events:auto}}
+.gr-tira-banners-menu .tb1:focus-visible + .tb2{animation:none;opacity:0;pointer-events:none}
+.gr-tira-banners-menu .tb2:focus-visible{animation:none;opacity:1}
 </style>
 <div style="position:relative;aspect-ratio:21/9;max-height:300px">
 <a class="tb1" href="/noticias/" style="position:absolute;inset:0;height:100%"><img src="/img/banners/banner-noticias.webp" alt="Noticias de avicultura: cada día en granjarentable.com" width="3061" height="1312" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:12px"></a>
