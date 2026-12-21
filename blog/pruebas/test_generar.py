@@ -193,6 +193,41 @@ class Generador(unittest.TestCase):
         self.assertIn(">Artículos<", (self.tmp / "index.html").read_text(encoding="utf-8"))
         self.assertIn("https://granjarentable.com/blog/", (self.tmp / "sitemap.xml").read_text(encoding="utf-8"))
 
+    def test_imagen_markdown_local_segura_y_rechazo_remoto(self):
+        errores = []
+        html = generar.markdown_a_html(
+            "![Gallina en el gallinero](/img/blog/gallina.webp)", "prueba", errores)
+        self.assertEqual(errores, [])
+        self.assertIn('<img src="/img/blog/gallina.webp"', html)
+        self.assertIn('alt="Gallina en el gallinero"', html)
+        self.assertIn('loading="lazy"', html)
+
+        errores = []
+        html = generar.markdown_a_html(
+            "![Imagen remota](https://ejemplo.test/foto.webp)", "prueba", errores)
+        self.assertTrue(any("imagen inline inválida" in e for e in errores))
+        self.assertNotIn("<img", html)
+
+    def test_articulo_pilar_no_recibe_banners_ni_cierre_premium(self):
+        slug = "por-que-mis-gallinas-no-ponen-huevos"
+        original = '<main><p>Contenido educativo.</p></main>'
+        salida = generar.colocar_banners(
+            f"blog/{slug}.html", original, self.tmp, post={"slug": slug})
+        self.assertEqual(salida, original)
+        self.assertNotIn(slug, generar.CIERRES_TEMA)
+
+    def test_articulo_publicado_entra_una_vez_en_sitemap(self):
+        slug = "por-que-mis-gallinas-no-ponen-huevos"
+        post(self.tmp, f"2026-12-21-{slug}.md", titulo="¿Por qué mis gallinas no ponen huevos?",
+             descripcion="Guía práctica de revisión de la puesta.", categoria="ponedoras",
+             fecha="2026-12-21", actualizado="2026-12-21", leccion="", producto="",
+             relacionados=[], fuentes=["Fuente técnica"],
+             _cuerpo="## Revisión inicial\n\nObserva el lote y registra los cambios.")
+        self.assertEqual(generar.generar(self.tmp), [])
+        sitemap = (self.tmp / "sitemap.xml").read_text(encoding="utf-8")
+        url = f"https://granjarentable.com/blog/{slug}.html"
+        self.assertEqual(sitemap.count(f"<loc>{url}</loc>"), 1)
+
     def test_sitemap_conserva_guias_html_durante_dos_builds(self):
         rutas = generar.GUIAS_HTML_SITEMAP
         base = "https://granjarentable.com/"

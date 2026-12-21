@@ -496,16 +496,14 @@ def markdown_a_html(texto, origen, errores):
         if marcador_imagen.startswith("!["):
             imagen_inline = re.fullmatch(r"!\[([^\]\n]+)\]\(([^)\s]+)\)", marcador_imagen)
             if not imagen_inline:
-                errores.append(f"{origen}: imagen inline inválida; usa texto alternativo y una ruta local /img/.")
+                errores.append(f"{origen}: imagen inline inválida; usa texto alternativo descriptivo y una ruta local de img/blog/.")
             else:
                 alt, src = imagen_inline.groups()
-                local = re.fullmatch(
-                    r"(?:\.\./img/blog/[a-z0-9_-]+\.webp|/?img/[a-z0-9/_-]+\.(?:webp|png|jpe?g))",
-                    src, re.I)
-                if not alt.strip() or not local:
-                    errores.append(f"{origen}: imagen inline inválida; usa texto alternativo y una ruta local /img/.")
-                elif src.startswith("../img/blog/") and len(alt.strip()) < 20:
-                    errores.append(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
+                ruta_blog = re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", src)
+                ruta_local = re.fullmatch(r"/?img/blog/[a-z0-9_-]+\.webp", src, re.I)
+                if (not (ruta_blog or ruta_local) or len(alt.strip()) < 20
+                        or "pendiente" in alt.lower()):
+                    errores.append(f"{origen}: imagen inline inválida; usa texto alternativo descriptivo y una ruta local de img/blog/.")
                 else:
                     html.append(
                         '<figure class="post-foto post-foto-inline"><img src="' + esc(src)
@@ -842,7 +840,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
             rel = url.lstrip("/")
         else:
             raise Fallo(f"{origen}: las imágenes dentro del texto deben ser WebP locales de img/blog/.")
-        if len(alt.strip()) < 20:
+        if len(alt.strip()) < 20 or "pendiente" in alt.lower():
             raise Fallo(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
         revisar_imagen(raiz, rel, ANCHO_FOTO, ALTO_FOTO, origen, "imagen dentro del texto")
     errores_md = []
@@ -1713,6 +1711,8 @@ def colocar_banners(rel, html, raiz, post=None):
     """
     if post and post.get("sin_promociones"):
         return quitar_promociones_articulo(html)
+    if post and post.get("slug") == "por-que-mis-gallinas-no-ponen-huevos":
+        return quitar_banners(html)
     if not pagina_con_banner(rel) or "</main>" not in html:
         return html
     html = quitar_banners(html)
@@ -2002,12 +2002,6 @@ CIERRES_TEMA = {
         "lecciones/l03.html",
         "Ir a la lección de la incubadora",
     ),
-    "por-que-mis-gallinas-no-ponen-huevos": (
-        "Si quieres que revisemos tu lote",
-        "El asesoramiento Premium son 29 € por un mes y 10 consultas por escrito sobre manejo, instalaciones y costes. No es una urgencia veterinaria ni un diagnóstico.",
-        "premium.html",
-        "Ver el asesoramiento Premium",
-    ),
     "negocio-venta-pollitos-genetica": (
         "Vídeos de genética para miembros",
         "La membresía de 2,99 € al mes incluye vídeos exclusivos, como el de genética de ponedoras. Se contrata en YouTube, con «Hazte miembro», o con la suscripción de la página de Facebook.",
@@ -2074,6 +2068,8 @@ def html_fuentes(fuentes):
 
 
 def html_post(post, publicados, catalogo, raiz_sitio, activo):
+    if post["slug"] == "por-que-mis-gallinas-no-ponen-huevos":
+        activo = False
     raiz = "../"
     migas = ('<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › '
              f'<a href="/blog/">Artículos</a> › '
