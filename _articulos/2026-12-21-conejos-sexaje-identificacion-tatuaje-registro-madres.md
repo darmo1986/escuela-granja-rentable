@@ -95,3 +95,25 @@ La ficha de reproductora —colgada en la propia jaula en funda impermeable y re
 4. **Controla la carga de los machos:** anotar cada monta en la ficha del semental permite detectar pronto si los fallos de fertilidad vienen de un macho concreto y no de las hembras.
 
 Si durante el manejo de reproductores observas heridas auriculares tras una identificación, abscesos o problemas reproductivos repetidos, consulta con un **veterinario especializado en cunicultura**. Organizar los datos desde el primer lote convierte la cunicultura en una actividad medible y escalable; sigue explorando guías técnicas en granjarentable.com.
+
+## Preguntas frecuentes
+
+### ¿A qué edad conviene sexar los gazapos para cometer menos errores?
+El momento práctico recomendado por la FAO es el destete, alrededor de los 30 a 35 días de edad, confirmando de nuevo el sexo entre las 8 y las 12 semanas en los ejemplares elegidos como futuros reproductores.
+
+### ¿Por qué nunca se debe levantar a un conejo por las orejas para sexarlo?
+Porque el esqueleto lumbar del conejo es ligero frente a la fuerza de sus patas traseras; sujetarlo sin apoyar el cuarto trasero puede causarle una lesión espinal grave si patalea, además de provocar estrés innecesario.
+
+### ¿Es mejor tatuar la oreja o poner crotales a los reproductores?
+Para reproductores definitivos, el tatuaje en la cara interna de la oreja suele ser preferible porque es permanente y no se engancha en la malla de la jaula, mientras que los crotales pueden desgarrar la oreja si se enredan.
+
+### ¿Qué datos mínimos debe llevar la ficha de cada coneja madre?
+Número de identificación individual, origen (padre y madre), fecha de monta y macho empleado, resultado de palpación, fecha de parto, nacidos vivos y muertos, adopciones, número y peso de gazapos destetados e incidencias sanitarias.
+
+### ¿Para qué sirve anotar el padre y la madre de los reemplazos en un conejar pequeño?
+Sirve para evitar cruces consanguíneos entre hermanos o entre padres e hijas, seleccionar futuras reproductoras a partir de las madres realmente más productivas y detectar rápido si un problema de fertilidad procede de un semental concreto.
+
+## Fuentes y referencias
+
+- FAO, *The Rabbit: Husbandry, Health and Production* (capítulo 6, «Management», técnica de sexaje al destete, sistemas de identificación auricular y fichas de registro).
+- Merck Veterinary Manual, «Management of Rabbits» (manejo físico seguro para prevenir lesiones vertebrales, identificación individual y control reproductivo).

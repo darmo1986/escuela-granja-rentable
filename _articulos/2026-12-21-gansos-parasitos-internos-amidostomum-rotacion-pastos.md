@@ -85,3 +85,25 @@ Nunca administres antiparasitarios por tu cuenta ni repitas tratamientos prevent
 Asimismo, si en un lote de gansos en exterior aparecen bajas súbitas, síntomas respiratorios severos, tortícolis o signos neurológicos compatibles con gripe aviar o enfermedad de Newcastle, aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario de inmediato.
 
 Mantener praderas rotadas, bebederos sin barro y registros sanitarios ordenados es la base de una cría rentable. Descubre más guías técnicas sobre gansos y sanidad avícola en granjarentable.com.
+
+## Preguntas frecuentes
+
+### ¿Cómo se contagian los gansos de Amidostomum anseris?
+Es un nematodo de ciclo biológico directo: los huevos salen en las heces, las larvas maduran en la hierba húmeda o charcos cercanos a los bebederos y los gansos las ingieren al pastar hierba corta o beber agua contaminada.
+
+### ¿Por qué sufren mucho más los ansarones que los gansos adultos?
+Los adultos suelen tolerar cargas bajas actuando como portadores que contaminan la pradera, mientras que los ansarones tienen una molleja delicada y defensas inmaduras, por lo que sufren adelgazamiento rápido, anemia y mayor riesgo de bajas.
+
+### ¿Rotar las parcelas de pasto elimina el parásito por completo?
+Ninguna medida elimina el riesgo por completo, pero rotar cercados antes de que la hierba quede rapada al suelo, destinar siempre el pasto más limpio a los ansarones y evitar barro alrededor de los bebederos reduce de forma muy notable la carga larvaria.
+
+### ¿Cómo se confirma si un lote tiene Amidostomum u otro parásito interno?
+No se puede diagnosticar mirando las heces a simple vista porque los signos digestivos se solapan con coccidiosis y tenias. El diagnóstico fiable lo realiza un veterinario avícola mediante análisis coprológico en laboratorio o necropsia en caso de bajas.
+
+### ¿Debo desparasitar de forma preventiva por mi cuenta cada temporada?
+No conviene administrar antiparasitarios sin diagnóstico ni receta veterinaria: el uso sin criterio favorece resistencias parasitarias, puede no actuar sobre el parásito real y exige respetar plazos de espera legales en aves de carne o puesta.
+
+## Fuentes y referencias
+
+- FAO, *Goose Production* (capítulo 14, «Goose Diseases», helmintiasis en pastoreo e impacto de *Amidostomum anseris* en ansarones).
+- Merck Veterinary Manual, «Helminthiasis in Poultry» (ciclo biológico directo de *Amidostomum anseris*, lesiones en la molleja, signos clínicos y diagnóstico veterinario).

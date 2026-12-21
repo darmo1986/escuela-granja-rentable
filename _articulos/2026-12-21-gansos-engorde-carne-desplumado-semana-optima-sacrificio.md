@@ -76,3 +76,26 @@ Desplumar un ganso es más exigente que desplumar un pollo porque su plumaje es 
 - **Enfriamiento inmediato de la canal:** una vez eviscerada y lavada con agua potable, la canal debe enfriarse con rapidez para frenar el crecimiento bacteriano y conservar la textura y el sabor de la carne.
 
 Si detectas cualquier lesión anormal en vísceras, hígado o piel durante la preparación del lote, detén el consumo y consulta a un **veterinario avícola** o al servicio de inspección veterinaria. Planificar la genética, la pradera y la semana exacta de plumaje maduro marca la diferencia entre una campaña rentable y un cuello de botella. Sigue profundizando en el manejo rentable de aves acuáticas en granjarentable.com.
+
+## Preguntas frecuentes
+
+### ¿Cuál es la mejor semana para sacrificar gansos de carne sin problemas de cañones?
+Según las ventanas fisiológicas descritas por la FAO, la primera ventana limpia suele situarse en torno a las 9 a 10 semanas en engorde intensivo, la segunda alrededor de las 15 a 16 semanas y las siguientes en extensivo cada 6 semanas aproximadas (por ejemplo, hacia las 21 a 22 semanas), cuando el plumaje ha madurado por completo.
+
+### ¿Cómo compruebo en la finca si el plumaje está maduro antes de llevar el lote al matadero?
+Revisa una muestra de cinco a diez aves separando las plumas del pecho, el abdomen y la base de las alas. Si la base del raquis está seca y sin sangre ni brotes masivos de cañones cortos, el lote está listo; si abundan cañones sanguinolentos, conviene esperar dos o tres semanas.
+
+### ¿Cuántas horas de ayuno necesitan los gansos antes del sacrificio?
+La FAO recomienda retirar el alimento entre 8 y 12 horas antes del sacrificio para reducir el contenido intestinal y el riesgo de contaminación durante la evisceración, manteniendo siempre agua limpia disponible hasta el final.
+
+### ¿Por qué es más difícil desplumar un ganso que un pollo?
+Porque el ganso posee un plumaje mucho más denso, una capa gruesa de plumón y aceites impermeabilizantes naturales que dificultan la penetración del agua de escaldado; por eso exige temperaturas controladas (60 a 68 °C con agitación) y, en procesado especializado, acabado con cera alimentaria.
+
+### ¿Puedo sacrificar gansos en casa si quiero vender la carne?
+No para venta general: si la carne se comercializa fuera del autoconsumo permitido por tu normativa local, el sacrificio, la inspección veterinaria y el enfriamiento deben realizarse en un matadero autorizado con cadena de frío verificada.
+
+## Fuentes y referencias
+
+- FAO, *Goose Production* (capítulo 9, «Geese for Meat Production», sistemas intensivo y extensivo, pesos orientativos y ventanas de sacrificio).
+- FAO, *Goose Production* (capítulo 10, «Feather and Down Production», ciclos periódicos de madurez del plumaje y prevención de cañones).
+- FAO, *Goose Production* (capítulo 13, «Killing and Processing», ayuno previo, temperaturas orientativas de escaldado de 60 a 68 °C, desplumado con cera y enfriamiento de la canal).

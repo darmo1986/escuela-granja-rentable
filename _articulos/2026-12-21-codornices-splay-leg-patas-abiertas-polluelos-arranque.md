@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.webp"
 imagen_og: "img/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque-og.webp"
-imagen_alt: "Codorniz doméstica apoyada con firmeza sobre suelo seco de tierra y paja corta"
-imagen_credito: "Foto: Dûrzan Cîrano, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kerro-_Coturnix_coturnix.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Polluelos recién nacidos de codorniz japonesa junto a huevos moteados sobre malla antideslizante en nacedora"
+imagen_credito: "Foto: Izvora, Dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Litle_coturnix.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:
@@ -83,3 +83,26 @@ Esa revisión suele abarcar tres frentes:
 - Control de consanguinidad y estado sanitario general del lote reproductor.
 
 Ninguna rutina preventiva garantiza eliminar las deformidades de nacimiento por completo, pero combinar un suelo con tracción firme desde el segundo cero, una incubadora calibrada y reproductoras bien alimentadas reduce estos casos a algo excepcional. Encuentra más guías prácticas de incubación y manejo de codornices en granjarentable.com.
+
+## Preguntas frecuentes
+
+### ¿Cuál es la causa más frecuente del splay leg en polluelos de codorniz?
+La causa principal es una superficie resbaladiza en la nacedora o durante los primeros días de criadora (plástico liso, periódico o cartón brillante) que impide que los dedos agarren y provoca que las patas se abran hacia los lados.
+
+### ¿La incubadora puede provocar patas abiertas aunque el suelo sea rugoso?
+Sí. Según las guías de incubación de Mississippi State University Extension, las temperaturas ligeramente altas, las fluctuaciones térmicas y la humedad desajustada al final de la incubación generan eclosiones débiles y aumentan las deformidades de patas al nacimiento.
+
+### ¿Qué superficie debo poner en la nacedora y en la criadora los primeros cinco días?
+En la nacedora conviene usar malla antideslizante lavable de goma fina o papel absorbente rugoso bien tensado; en la criadora, papel absorbente grueso cambiado con frecuencia durante los primeros cuatro o cinco días antes de pasar a viruta limpia y seca.
+
+### ¿Cuándo debo preocuparme por toda la tanda y consultar al veterinario avícola?
+Un caso aislado suele ser puntual, pero si supera el 3 al 5 % de los nacimientos o aparece junto con dedos torcidos y debilidad generalizada, conviene revisar con un veterinario avícola la calibración de la incubadora, la nutrición de las reproductoras y la consanguinidad del lote.
+
+### ¿A qué temperatura inicial deben arrancar los polluelos de codorniz?
+Mississippi State University Extension sitúa la temperatura de arranque en torno a 35 °C (95 °F) al nivel del polluelo durante la primera semana, bajando gradualmente unos 2,5 a 3 °C por semana y comprobando siempre que no se amontonen por frío ni jadeen por calor.
+
+## Fuentes y referencias
+
+- Mississippi State University Extension, «Important Incubation Factors» y «Hatchery Management Guide for Game Bird and Small Poultry Flock Owners» (suelo antideslizante en nacedora y causas de deformidades al nacimiento).
+- Mississippi State University Extension, «Quail Brooding Temperatures» (temperatura inicial de cría y manejo ambiental de la primera semana).
+- Merck Veterinary Manual, «Nutritional Requirements of Poultry» (nutrición de reproductoras y viabilidad del polluelo).

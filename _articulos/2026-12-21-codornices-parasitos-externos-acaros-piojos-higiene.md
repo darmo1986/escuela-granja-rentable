@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-parasitos-externos-acaros-piojos-higiene.webp"
 imagen_og: "img/blog/codornices-parasitos-externos-acaros-piojos-higiene-og.webp"
-imagen_alt: "Codorniz doméstica de plumaje moteado erguida sobre hierba verde con plumas limpias y ordenadas"
-imagen_credito: "Foto: christoph_moning, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_coturnix,_Fraunberg,_Bayern,_Deutschland_1.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Grupo de codornices japonesas domésticas de plumaje moteado y blanco dentro de una jaula metálica"
+imagen_credito: "Foto: Kirill Tsukanov, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_MSU_Faculty_of_Biology,_2.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:
@@ -90,3 +90,26 @@ Recuerda también que si un brote de debilidad o caída de puesta viene acompañ
 - **Reutilizar cartones de huevos de otras granjas:** es una vía clásica y silenciosa de entrada de ácaros en explotaciones familiares.
 
 Para seguir reforzando el manejo diario y los protocolos sanitarios de tu proyecto avícola, consulta más guías técnicas en granjarentable.com.
+
+## Preguntas frecuentes
+
+### ¿Por qué no veo ácaros en mis codornices de día si están inquietas y baja la puesta?
+El ácaro rojo de las aves (*Dermanyssus gallinae*) no permanece sobre el animal durante las horas de luz: se refugia en grietas de jaulas, uniones metálicas, madera y bajos de bandejas, y sale de noche a alimentarse. Para detectarlo conviene revisar las jaulas con linterna al anochecer o colocar testigos de cartón ondulado durante 48 horas.
+
+### ¿Qué diferencia hay entre el ácaro rojo y el ácaro del norte?
+El ácaro rojo vive en el entorno de la jaula y solo sube al ave por la noche, mientras que el ácaro del norte (*Ornithonyssus sylviarum*) completa casi todo su ciclo sobre el propio animal, dejando el plumón alrededor de la cloaca sucio o grisáceo.
+
+### ¿Los baños de arena eliminan una infestación activa de ácaros o piojos?
+No. En sistemas sobre cama, los baños de arena fina y seca ayudan a mantener el plumaje en buen estado y favorecen la conducta natural de acicalamiento, pero no resuelven una infestación establecida ni sustituyen a la limpieza profunda ni al diagnóstico del veterinario avícola.
+
+### ¿Puedo aplicar un antiparasitario comercial o remedio casero a las codornices ponedoras?
+Nunca debes aplicar productos ni improvisar dosis por tu cuenta. En aves de puesta, los residuos pueden pasar al huevo y una dosis inadecuada puede resultar tóxica para aves tan pequeñas; solo un veterinario avícola debe pautar el protocolo autorizado y los plazos de espera.
+
+### ¿Cómo evito que vuelvan a entrar parásitos externos tras limpiar la nave?
+Aplica cuarentena de dos a tres semanas a cualquier codorniz nueva, impide la entrada de aves silvestres y roedores con malla fina, evita reutilizar cajas o cartones de huevos de otras granjas y realiza vacío sanitario con lavado mecánico y secado completo entre lotes.
+
+## Fuentes y referencias
+
+- Merck Veterinary Manual, «Mites of Poultry» (biología de *Dermanyssus gallinae* y *Ornithonyssus sylviarum*, detección y control ambiental).
+- Merck Veterinary Manual, «Lice of Poultry» (piojos masticadores aviares, transmisión directa y signos en el plumaje).
+- FAO, *Small-Scale Poultry Production: Technical Guide* (higiene de instalaciones y bioseguridad preventiva).

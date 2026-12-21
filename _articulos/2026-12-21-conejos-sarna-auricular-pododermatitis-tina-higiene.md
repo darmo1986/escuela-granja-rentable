@@ -85,3 +85,27 @@ Ninguna rutina higiénica evita por completo todos los problemas dermatológicos
 Si en algún momento observas, además de lesiones cutáneas, inflamación de párpados y genitales, nódulos en la cara o muertes súbitas compatibles con mixomatosis o enfermedad hemorrágica vírica (RHDV), aísla a los animales y avisa a las autoridades de sanidad animal y al veterinario de inmediato.
 
 Mantener piel, orejas y patas sanas se traduce en madres más longevas y camadas uniformes. Consulta más guías prácticas de cunicultura en granjarentable.com.
+
+## Preguntas frecuentes
+
+### ¿Debo quitar con pinzas las costras de la sarna auricular antes de llevar el conejo al veterinario?
+No. Arrancar las costras en seco provoca dolor intenso, sangrado y heridas abiertas que facilitan infecciones secundarias del oído medio. Aísla al conejo, limpia su jaula y acude a un veterinario especializado en cunicultura para el tratamiento adecuado.
+
+### ¿La pododermatitis plantar se contagia de un conejo a otro?
+No es una enfermedad contagiosa por sí misma, sino una lesión mecánica por presión, humedad, suelo de malla inadecuado y falta de reposapatas que luego puede infectarse con bacterias si no se corrige el entorno y no la trata un veterinario.
+
+### ¿Puede contagiarse la tiña de los conejos a las personas?
+Sí. La dermatofitosis por *Trichophyton mentagrophytes* es una zoonosis. Por eso hay que manipular a los animales sospechosos con guantes desechables, al final de la rutina diaria, lavar bien manos y ropa y extremar la limpieza de pelos en jaulas y nidales.
+
+### ¿Cómo prevengo el mal de patas en conejas reproductoras pesadas?
+Instala reposapatas limpios y desmontables en todas las jaulas de reproductores, revisa que no haya alambres oxidados ni cortantes, controla el sobrepeso de las madres y mantén la nave seca y bien ventilada.
+
+### ¿Cada cuánto tiempo conviene revisar orejas, hocico y patas en el conejar?
+Al menos una vez por semana y siempre que manipules un reproductor para monta, palpación o pesaje. Una revisión de quince segundos detecta costras incipientes, calvas o enrojecimiento plantar antes de que el problema se extienda.
+
+## Fuentes y referencias
+
+- Merck Veterinary Manual, «Parasitic Diseases of Rabbits» (sarna auricular por *Psoroptes cuniculi*, transmisión y manejo higiénico).
+- Merck Veterinary Manual, «Noninfectious Diseases of Rabbits» (pododermatitis ulcerativa, factores predisponentes de suelo, humedad y peso).
+- Merck Veterinary Manual, «Bacterial and Mycotic Diseases of Rabbits» (dermatofitosis por *Trichophyton mentagrophytes*, riesgo zoonótico y control ambiental).
+- FAO, *The Rabbit: Husbandry, Health and Production* (higiene de instalaciones y prevención de afecciones cutáneas en cunicultura).
