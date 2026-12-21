@@ -1,6 +1,6 @@
 ---
-titulo: "Gripe aviar: Cullera entra en zona de riesgo y Aguasal y Olmedo, en vigilancia"
-descripcion: "El BOE de hoy, 21 de diciembre, amplía las listas frente a la gripe aviar: Cullera pasa a zona de especial riesgo y Aguasal y Olmedo, a especial vigilancia, con efectos desde mañana."
+titulo: "Gripe aviar: Cullera entra en zona de riesgo"
+descripcion: "El BOE de hoy amplía las listas de gripe aviar: Cullera, a zona de riesgo; Aguasal y Olmedo, a vigilancia. Efectos desde mañana."
 fecha: 2026-12-21
 borrador: false
 imagen: img/blog/noticia-gripe-aviar-zonas-riesgo.webp
