@@ -466,14 +466,15 @@ var FICHAS_MANUALES = [
 
 /* Borradores que hoy son una redirección, no una ficha vacía. */
 var REDIRECCIONES = {
-  "piojos": { a: "/enfermedades/acaro-rojo.html", texto: "Ácaro rojo y piojos" },
+  "piojos": { a: "/enfermedades/acaro-rojo.html#piojos", texto: "Ácaro rojo y piojos" },
   "digestivas": null, "carencias": null, "huevo-retenido": null,
   "prolapso": null, "pododermatitis": null, "sarna-patas": null, "pollitos": null
 };
 
 function redireccion(titulo, destino, texto) {
   var url = SITIO + destino;
-  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<link rel="icon" href="../favicon.ico">\n<title>' + esc(titulo) + '</title>\n<link rel="canonical" href="' + esc(url) + '">\n<meta name="robots" content="noindex,follow">\n<meta http-equiv="refresh" content="0; url=' + esc(url) + '">\n<script>location.replace("' + esc(url) + '");</script>\n</head>\n<body>\n<p><a href="' + esc(url) + '">' + esc(texto) + '</a></p>\n</body>\n</html>\n';
+  var canonica = url.split("#")[0];
+  return '<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n<link rel="icon" href="../favicon.ico">\n<title>' + esc(titulo) + '</title>\n<link rel="canonical" href="' + esc(canonica) + '">\n<meta name="robots" content="noindex,follow">\n<meta http-equiv="refresh" content="0; url=' + esc(url) + '">\n<script>location.replace("' + esc(url) + '");</script>\n</head>\n<body>\n<p><a href="' + esc(url) + '">' + esc(texto) + '</a></p>\n</body>\n</html>\n';
 }
 
 validar();
