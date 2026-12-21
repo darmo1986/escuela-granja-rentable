@@ -1,44 +1,45 @@
 ---
-titulo: "Gastos del gallinero: registro simple que funciona"
-titulo_seo: "Gastos del gallinero: registro simple que funciona"
-descripcion: "Registro simple de gastos del gallinero: qué anotar cada semana, cómo revisarlo a fin de mes y qué mirar antes de gastar más."
+titulo: "Cómo registrar los gastos del gallinero semana a semana"
+titulo_seo: "Gastos del gallinero: registro semanal y cierre de mes"
+descripcion: "Organiza los gastos del gallinero en cuatro columnas. Separa ventas y autoconsumo, revisa los comprobantes y compara los gastos al cierre de mes."
 categoria: negocios
 fecha: 2026-12-06
+actualizado: 2026-12-21
 borrador: false
 imagen: "img/blog/registros-granja-avicola.webp"
 imagen_og: "img/blog/registros-granja-avicola-og.webp"
 imagen_alt: "Cuaderno de registros del gallinero con anotaciones de gastos y producción"
+fuentes:
+  - "FAO, [Producción de huevos, capítulo 1](https://www.fao.org/4/Y4628E/y4628e03.htm), sección Production costs and profits. La propuesta de cuatro columnas es de Granja Rentable."
 relacionados:
   - coste-mantener-10-gallinas
   - negocio-venta-huevos-consumo
   - precio-huevo-5-negocios
 ---
 
-La mayoría de los gallineros pequeños no pierden dinero por un gasto grande, sino por muchos gastos chicos que nadie anotó: un saco de pienso aquí, una malla allá, un bebedero de repuesto, el transporte a buscar las pollitas. Ninguno duele solo, pero juntos deciden si el gallinero se sostiene o solo da trabajo. Llevar un registro simple de gastos no es contabilidad de empresa: es apuntar lo que entra y lo que sale para decidir con datos en vez de con memoria.
+¿Cuánto pagaste en transporte la última vez que compraste pienso? Si solo anotaste el precio del saco, al cerrar el mes te faltará parte del gasto. La [FAO recomienda registrar los costos y los ingresos por venta de huevos](https://www.fao.org/4/Y4628E/y4628e03.htm). Puedes empezar con un cuaderno y los comprobantes de compra.
 
-## Qué anotar: cuatro columnas bastan
+## Cuatro columnas para registrar pagos y cobros
 
-Un cuaderno o una hoja con cuatro columnas sirve para empezar: fecha, concepto, gasto y entrada. En concepto escribe con detalle suficiente para entenderlo un mes después ("saco de pienso de 25 kg", no solo "pienso"). En entradas anota lo que el gallinero produce o genera: docenas vendidas o consumidas en casa, pollitas vendidas, gallinaza entregada. Si consumes los huevos en casa, anótalos también como entrada valorada a precio de mercado: eso que no compras también cuenta.
+Escribe la fecha, el concepto, el gasto y el cobro. Si compras pienso y pagas el transporte por separado, dedica una fila a cada pago. Cuando vendas huevos, indica en el concepto cuántas docenas entregaste y anota el dinero recibido en la columna de cobros. Lleva aparte el [registro de producción del lote](registros-granja-avicola.html) para distinguir cuántos huevos recogiste y cuántos se quedaron en casa.
 
-Separa los gastos en tres grupos para que la revisión tenga sentido: alimentación (pienso, granos, suplementos), que suele ser el gasto mayor — por eso conviene saber [cuánto rinde un saco de pienso](cuanto-dura-un-saco-de-pienso.html) antes de culpar al precio; instalaciones y equipo (mallas, bebederos, comederos, reparaciones); y sanidad y manejo (vacunas, desparasitantes, cama, transporte). Cuando un mes se dispara el gasto, estos grupos te dicen dónde mirar primero.
+Puedes agrupar los gastos en alimentación, instalaciones y equipo, y manejo del lote. Si sube el gasto de alimento, revisa [cuánto rinde un saco de pienso](cuanto-dura-un-saco-de-pienso.html) y cuántos sacos compraste antes de atribuir la diferencia al precio.
 
-## La rutina semanal: cinco minutos bastan
+## Cómo revisar los gastos de la semana
 
-El registro falla cuando se deja para "el fin de semana" y luego nadie recuerda los importes. La rutina que funciona es anotar en el momento o una vez por semana, siempre el mismo día. Guarda los tickets de compra en una caja o hazles foto con el móvil: el papel se pierde y la memoria redondea hacia abajo.
+Guarda los comprobantes de compra y contrástalos con los apuntes. Si falta un gasto, añádelo con su fecha. Si dos personas anotaron el mismo pago, cuéntalo una sola vez.
 
-Anota también la producción semanal de huevos junto a los gastos. Sin ese dato no hay forma de relacionar lo que gastas con lo que el gallinero devuelve. Si vendes parte de la producción, este registro es la base para [vender huevos con los costes claros](negocio-venta-huevos-consumo.html): sabrás cuánto te cuesta cada docena antes de ponerle precio.
+Revisa cuántos huevos recogiste, cuántos vendiste y cuántos se destinaron al autoconsumo. Si vendes una parte de la producción, consulta [cómo calcular el costo por docena vendida](negocio-venta-huevos-consumo.html).
 
 ## Revisión de fin de mes: tres preguntas
 
-Una vez al mes, suma cada grupo de gastos y las entradas, y respóndete tres preguntas. Primera: ¿cuánto gasté en total y en qué grupo se fue más? Segunda: ¿cuánto produjo el gallinero (huevos, ventas, autoconsumo)? Tercera: ¿hay algún gasto que se repite y puedo reducir (desperdicio de pienso, bebederos que gotean, compras pequeñas con transporte caro)?
+Suma los gastos de cada grupo y los cobros por separado. ¿Qué grupo absorbió más dinero? ¿Cuánto cobraste por las ventas? ¿Qué gasto puedes revisar, como un transporte repetido o el agua perdida por un bebedero que gotea?
 
-Si el grupo de alimentación se come casi todo, revisa el desperdicio antes que la marca del pienso: comederos mal regulados y ratas tiran más dinero que la diferencia entre dos sacos. El [coste de mantener unas gallinas](coste-mantener-10-gallinas.html) te da una referencia para comparar tus números con un caso calculado paso a paso.
+Para comparar tus partidas con un ejemplo, consulta el [costo de mantener diez gallinas](coste-mantener-10-gallinas.html).
 
 ## Errores comunes del cuaderno
 
-El primero es anotar solo los gastos grandes e ignorar los chicos: son los que más se repiten. El segundo es mezclar los gastos del gallinero con los de la casa en el mismo cuaderno sin separarlos. El tercero es no anotar el autoconsumo: si la familia come los huevos, eso es valor que el gallinero genera y debe aparecer en las entradas. Y el cuarto es llevar el registro tres semanas y abandonarlo: un cuaderno incompleto desinforma más que no llevar ninguno, porque da una foto parcial.
-
-Empieza hoy con lo que tengas a mano: un cuaderno, cuatro columnas y la disciplina de anotar cada semana. En dos o tres meses tendrás tus propios números, y decidir (ampliar, cambiar de manejo, ajustar precios) dejará de ser una corazonada.
+Mezclar compras de la casa con las del gallinero infla el gasto. Dejar fuera compras pequeñas lo reduce. Si tu familia consume los huevos, registra esas unidades aparte. El ahorro familiar no es dinero cobrado.
 
 ## Material que te ayuda a llevar el registro del gallinero
 
