@@ -53,6 +53,15 @@ class Enfermedades(unittest.TestCase):
         if not any(a["id"] == "lombrices" and a["estado"] == "completo" for a in DATOS["articulos"]):
             self.assertNotIn("lombrices", (ZONA / "categoria/parasitarias.html").read_text(encoding="utf-8"))
 
+    def test_atajo_piojos_conserva_canonica_de_la_ficha(self):
+        pagina = (ZONA / "piojos.html").read_text(encoding="utf-8")
+        ficha = "https://granjarentable.com/enfermedades/acaro-rojo.html"
+        self.assertIn(f'<link rel="canonical" href="{ficha}">', pagina)
+        self.assertIn('name="robots" content="noindex,follow"', pagina)
+        self.assertIn(f'content="0; url={ficha}#piojos"', pagina)
+        self.assertIn(f'location.replace("{ficha}#piojos")', pagina)
+        self.assertIn(f'<a href="{ficha}#piojos">', pagina)
+
 
 if __name__ == "__main__":
     unittest.main()
