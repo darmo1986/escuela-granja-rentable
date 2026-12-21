@@ -2300,7 +2300,9 @@ def pagina_noticias(noticias, incluir_borradores=False):
         listado = ('<p class="blog-vacio">La redacción está en marcha y la primera noticia llega enseguida. '
                    'Mientras tanto, tienes los <a href="/blog/">artículos</a> y las '
                    '<a href="/guias.html">guías prácticas</a>.</p>')
-    return hero + "\n" + listado
+    curso = ('<p>Si estás empezando, consulta el <a href="/curso.html#temario-publicado">'
+             'temario del curso gratis de avicultura</a> para planificar tu granja.</p>')
+    return hero + "\n" + listado + "\n" + curso
 
 
 def actualizar_portada_noticias(html, noticias):
