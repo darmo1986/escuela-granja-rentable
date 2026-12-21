@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.webp"
 imagen_og: "img/blog/avestruces-parasitos-internos-libyostrongylus-rotacion-og.webp"
-imagen_alt: "Dos avestruces comunes adultos, hembra grisácea y macho negro, en un parque soleado con árboles"
-imagen_credito: "Foto: Álvaro de la Paz Franco, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruces_por_la_ventana.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Grupo de avestruces comunes adultos en corrales de madera al aire libre durante una inspección de manejo en granja"
+imagen_credito: "Foto: Marusya kul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KulikovL_003.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:
@@ -128,4 +128,4 @@ No. Aplicar antiparasitarios sin diagnóstico favorece resistencias y puede incu
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — manejo sanitario general en ratites.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
-- **Crédito fotográfico:** Álvaro de la Paz Franco, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruces_por_la_ventana.jpg), dominio público ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)).
+- **Crédito fotográfico:** Marusya kul, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KulikovL_003.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
