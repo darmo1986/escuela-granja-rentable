@@ -53,7 +53,7 @@ CLAVES = {
     "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
-    "noindex", "especies", "temas", "nivel",
+    "noindex", "sin_promociones", "especies", "temas", "nivel",
 }
 CATEGORIAS = (
     ("ponedoras", "Gallinas ponedoras", "gallinas-ponedoras", "empezar"),
@@ -761,6 +761,9 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
     noindex = False
     if "noindex" in datos and str(datos.get("noindex", "")).strip() != "":
         noindex = a_bool(datos["noindex"], origen, "noindex")
+    sin_promociones = False
+    if "sin_promociones" in datos and str(datos.get("sin_promociones", "")).strip() != "":
+        sin_promociones = a_bool(datos["sin_promociones"], origen, "sin_promociones")
     imagen = campo(datos, "imagen")
     imagen_og = campo(datos, "imagen_og")
     imagen_alt = campo(datos, "imagen_alt")
@@ -815,6 +818,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "imagen_credito_html": imagen_credito_html,
         "autor": autor,
         "noindex": noindex,
+        "sin_promociones": sin_promociones,
         "faq": extraer_faq(cuerpo),
         "video": video,
         "red": red,
@@ -1445,6 +1449,22 @@ def quitar_banners(html):
     return html
 
 
+def quitar_promociones_articulo(html):
+    """Quita banners y accesos a ebooks de una página editorial que los rechaza."""
+    html = quitar_banners(html)
+    html = re.sub(
+        r'<div class="nav-drop">\s*<div class="nav-row">[\s\S]*?data-nav="tienda"[\s\S]*?</div>'
+        r'\s*<div class="nav-sub" id="nav-tienda">[\s\S]*?</div>\s*</div>',
+        '', html, flags=re.I)
+    html = re.sub(r'<div>\s*<p class="foot-brand">Ebooks y tienda</p>[\s\S]*?</div>', '', html, flags=re.I)
+    html = re.sub(r'<a\b(?=[^>]*\bclass=["\'][^"\']*\bnav-ebooks\b)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
+    html = re.sub(r'<a\b(?=[^>]*\bhref=["\'][^"\']*ebooks/)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
+    html = re.sub(r'<a\b(?=[^>]*\bhref=["\'][^"\']*condiciones-venta\.html)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
+    html = re.sub(r'<p>(?:(?!</p>)[\s\S])*ventas@granjarentable\.com(?:(?!</p>)[\s\S])*</p>', '', html, flags=re.I)
+    html = re.sub(r'<li>\s*</li>', '', html, flags=re.I)
+    return html
+
+
 def parrafos_utiles(html, desde, hasta):
     utiles = []
     for coincidencia in re.finditer(r'<p(?:\s[^>]*)?>[\s\S]*?</p>', html[desde:hasta]):
@@ -1620,6 +1640,8 @@ def colocar_banners(rel, html, raiz, post=None):
     lo rellena js/app.js solo con consentimiento. El enlace de Amazon, si toca,
     queda al final y también quieto.
     """
+    if post and post.get("sin_promociones"):
+        return quitar_promociones_articulo(html)
     if not pagina_con_banner(rel) or "</main>" not in html:
         return html
     html = quitar_banners(html)

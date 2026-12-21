@@ -97,6 +97,8 @@ Di siempre **pollos de engorde**. No uses «pollo de carne» ni «broiler».
 
 `leccion` (l01, l03, l04a…) pone el botón de la lección. `producto` tiene que ser una ficha de `producto/`. El artículo no lleva precios. `guia` puede ser `empezar`, `espacio` o `incubadora`. `video` es solo el id de YouTube. `red` es el enlace https del post de Facebook o YouTube del que sale, si lo hay. `relacionados` es una lista opcional de hasta 3 direcciones de artículos ya publicados, sin `.html`. Esas tarjetas salen primero. `actualizado`, si es posterior a `fecha`, se muestra como fecha de revisión. `autor`, si se pone, sustituye la firma del artículo; si se omite, sigue siendo Juan Pablo González García. `noindex: true` publica el artículo con `noindex` y lo deja fuera del sitemap; no es un borrador.
 
+`sin_promociones: true` omite banners editoriales y accesos a ebooks, tienda y afiliados solo en ese artículo. Se usa cuando una publicación debe mantenerse sin elementos comerciales; no cambia las plantillas ni el comportamiento de las demás páginas.
+
 `imagen_alt` describe la foto. Sin imagen, o con una medida distinta, **no se publica**.
 
 ## 3. Guardar

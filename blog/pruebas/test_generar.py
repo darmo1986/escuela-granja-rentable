@@ -787,6 +787,27 @@ class Generador(unittest.TestCase):
         self.assertEqual(otra.count("data-banner="), html.count("data-banner="))
         self.assertEqual(otra.count("data-banner="), 1)
 
+    def test_sin_promociones_es_local_al_articulo(self):
+        post(self.tmp, "2026-11-10-sin-promociones.md", sin_promociones=True, leccion="", producto="")
+        post(self.tmp, "2026-11-11-con-promociones.md", leccion="", producto="")
+        self.assertEqual(generar.generar(self.tmp), [])
+        limpio = (self.tmp / "blog" / "sin-promociones.html").read_text(encoding="utf-8")
+        normal = (self.tmp / "blog" / "con-promociones.html").read_text(encoding="utf-8")
+        self.assertNotIn("banner-ebook", limpio)
+        self.assertNotIn("promo-carousel", limpio)
+        self.assertNotIn("data-anuncios-arriba", limpio)
+        self.assertNotIn('href="/ebooks/', limpio)
+        self.assertNotIn('href="../ebooks/', limpio)
+        self.assertNotIn(">Ebooks<", limpio)
+        self.assertNotIn("Ebooks y tienda", limpio)
+        self.assertNotIn('aria-label="Abrir Tienda"', limpio)
+        self.assertNotIn('href="/tienda/', limpio)
+        self.assertNotIn('href="/afiliados.html"', limpio)
+        self.assertNotIn('ventas@granjarentable.com', limpio)
+        self.assertNotIn('condiciones-venta.html', limpio)
+        self.assertIn("banner-ebook", normal)
+        self.assertIn('href="/ebooks/', normal)
+
 
 class ConfiguracionReal(unittest.TestCase):
     """Amazon de relleno y Adsterra retirado sin huecos publicitarios heredados."""
@@ -810,4 +831,3 @@ class ConfiguracionReal(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-
