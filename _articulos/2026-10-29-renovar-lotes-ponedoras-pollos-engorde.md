@@ -5,6 +5,7 @@ descripcion: "Compara ventas, producción y gastos antes de cambiar las ponedora
 categoria: ponedoras
 fecha: 2026-10-29
 borrador: false
+imagen_alt_cuerpo: "Gallinero vacío con paja, nidales de madera, guantes y un pulverizador"
 imagen: img/blog/renovar-lotes-ponedoras-pollos-engorde.webp
 imagen_og: img/blog/renovar-lotes-ponedoras-pollos-engorde-og.webp
 imagen_alt: "Gallinas ponedoras jóvenes en granja, lote renovado"

@@ -5,6 +5,7 @@ descripcion: "Los 7 errores más comunes que matan pollitos en sus primeros día
 categoria: engorde
 fecha: 2026-10-21
 borrador: false
+imagen_alt_cuerpo: "Pollito recién nacido junto a la cáscara rota del huevo"
 imagen: "img/blog/errores-pollitos-al-nacer.webp"
 imagen_og: "img/blog/errores-pollitos-al-nacer-og.webp"
 imagen_alt: "Pollito recién nacido con las patas enteras junto a la cáscara rota, al pie de una incubadora amarilla"

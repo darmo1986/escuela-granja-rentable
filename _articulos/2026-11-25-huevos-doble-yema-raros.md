@@ -5,6 +5,7 @@ descripcion: "Doble yema, huevos sin cáscara o diminutos: qué significan, cuá
 categoria: ponedoras
 fecha: 2026-11-25
 borrador: false
+imagen_alt_cuerpo: "Dos yemas en una mitad de la cáscara y la otra mitad vacía sobre fondo blanco"
 imagen: "img/blog/huevos-doble-yema-raros.webp"
 imagen_og: "img/blog/huevos-doble-yema-raros-og.webp"
 imagen_alt: "Huevo abierto con dos yemas en un bol junto a huevos de gallina en un nido de paja"

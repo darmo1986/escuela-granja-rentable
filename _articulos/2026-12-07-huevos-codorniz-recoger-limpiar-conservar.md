@@ -5,7 +5,9 @@ descripcion: "Recoge los huevos de codorniz a diario, límpialos sin dañar la c
 categoria: codornices
 fecha: 2026-12-07
 borrador: false
-imagen: "img/blog/codornices-limpieza-cama.webp"
+imagen_credito: "Foto: Ermell, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Wachteleier_im_Karton-20231205-RM-151854.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt_cuerpo: "Huevos moteados de codorniz en los compartimentos de un estuche de cartón"
+imagen: "img/blog/codornices-costes-reales-margen-huevos-estuche.webp"
 imagen_og: "img/blog/codornices-limpieza-cama-og.webp"
 imagen_alt: "Alojamiento de codornices con cama limpia y seca, base de una recogida de huevos higiénica"
 relacionados:

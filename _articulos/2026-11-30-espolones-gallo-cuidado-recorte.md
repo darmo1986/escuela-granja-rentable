@@ -5,6 +5,7 @@ descripcion: "Qué son los espolones del gallo, cuándo conviene recortarlos y c
 categoria: gallos
 fecha: 2026-11-30
 borrador: false
+imagen_alt_cuerpo: "Gallo de plumaje rojizo y negro que se acicala junto a una cerca"
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
 imagen_alt: "Gallo adulto sano de pie sobre cama limpia durante una revisión de salud en el gallinero"

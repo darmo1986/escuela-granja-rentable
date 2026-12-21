@@ -5,7 +5,9 @@ descripcion: "Por qué cojea una gallina: qué mirar en la planta y los dedos, e
 categoria: salud
 fecha: 2026-11-26
 borrador: false
-imagen: "img/blog/gallo-revision-salud.webp"
+imagen_credito: "Foto: Smoobs, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strange_drinking_position.jpg) Imagen adaptada de tamaño y encuadre."
+imagen_alt_cuerpo: "Gallina marrón de pie en el corral con las patas a la vista"
+imagen: "img/blog/agua-gallinas-ponedoras.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
 imagen_alt: "Persona revisando la pata y los dedos de un ave en un gallinero limpio y bien iluminado"
 actualizado: 2026-12-17

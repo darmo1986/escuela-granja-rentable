@@ -6,6 +6,7 @@ categoria: salud
 fecha: 2026-10-10
 actualizado: 2026-12-17
 borrador: false
+imagen_alt_cuerpo: "Gallinas marrones en el interior de un gallinero de madera"
 imagen: "img/blog/bioseguridad-10-puntos-granja.webp"
 imagen_og: "img/blog/bioseguridad-10-puntos-granja-og.webp"
 imagen_alt: "Gallinas marrones sanas en un gallinero limpio y ordenado, fondo verde desenfocado"

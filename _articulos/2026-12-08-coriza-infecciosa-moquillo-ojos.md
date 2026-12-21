@@ -5,7 +5,8 @@ descripcion: "Qué signos hacen sospechar coriza infecciosa en gallinas, por qu�
 categoria: salud
 fecha: 2026-12-08
 borrador: false
-imagen: "img/blog/codornices-senales-enfermedad.webp"
+imagen_alt_cuerpo: "Gallina marrón de cresta roja junto a la malla de un corral"
+imagen: "img/blog/cuarentena-gallinas-nuevas.webp"
 imagen_og: "img/blog/codornices-senales-enfermedad-og.webp"
 imagen_alt: "Gallina observada de cerca para detectar moquillo, ojos hinchados y otros signos de enfermedad respiratoria"
 actualizado: 2026-12-17

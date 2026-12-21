@@ -6,10 +6,11 @@ categoria: "negocios"
 fecha: "2026-11-13"
 borrador: "false"
 autor: "Equipo editorial de Granja Rentable"
-imagen: "img/blog/negocio-kits-gallineros.webp"
+imagen_alt_cuerpo: "Punto de bebida con depósitos, tubos y bebederos de tetina junto a un corral"
+imagen: "img/blog/agua-gallinas-ponedoras-bebederos.webp"
 imagen_og: "img/blog/negocio-kits-gallineros-og.webp"
 imagen_alt: "Incubadora vista desde arriba como ejemplo de equipo avícola"
-imagen_credito: "Foto: Alex Ford from Raleigh, NC, USA, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Small_Chicken_Egg_Incubator_overhead.jpg). Versiones web adaptadas de tamaño, formato y márgenes; se conserva la licencia indicada. Imagen de contexto sobre equipo avícola; no corresponde a un kit anunciado."
+imagen_credito: "Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bebederos01.jpg) Imagen adaptada de tamaño y encuadre."
 guia: "empezar"
 relacionados:
   - negocio-talleres-visitas-gallinas

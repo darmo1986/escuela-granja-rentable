@@ -5,6 +5,7 @@ descripcion: "Qué sobras de cocina pueden comer las gallinas, cuáles evitar, e
 categoria: alimentacion
 fecha: 2026-12-01
 borrador: false
+imagen_alt_cuerpo: "Gallinas de varios colores picoteando maíz y otros granos en el suelo"
 imagen: "img/blog/alimento-casero-vs-balanceado-foto.webp"
 imagen_og: "img/blog/alimento-casero-vs-balanceado-foto-og.webp"
 imagen_alt: "Gallinas ponedoras comiendo verduras y granos en un comedero dentro del gallinero"

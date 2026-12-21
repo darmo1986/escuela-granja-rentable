@@ -6,7 +6,8 @@ categoria: "ponedoras"
 fecha: "2026-12-02"
 actualizado: "2026-12-17"
 borrador: false
-imagen: "img/blog/nidos-gallinas-ponedoras-envato.webp"
+imagen_alt_cuerpo: "Gallina marrón junto a varios huevos en un nido de paja"
+imagen: "img/blog/cascara-huevos-blandos-rotos.webp"
 imagen_og: "img/blog/nidos-gallinas-ponedoras-envato-og.webp"
 imagen_alt: "Mano recogiendo huevos limpios de un nido con cama de paja dentro del gallinero"
 fuentes:

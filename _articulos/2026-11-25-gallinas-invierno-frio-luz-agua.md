@@ -5,6 +5,7 @@ descripcion: "Cómo pasan las gallinas el invierno: abrigo, horas de luz, agua q
 categoria: ponedoras
 fecha: 2026-11-25
 borrador: false
+imagen_alt_cuerpo: "Gallinas junto al gallinero sobre un terreno nevado, una de ellas sobre una paca de heno"
 imagen: "img/blog/gallinas-invierno-frio-luz-agua.webp"
 imagen_og: "img/blog/gallinas-invierno-frio-luz-agua-og.webp"
 imagen_alt: "Gallinas marrones en un corral con nieve al fondo y un bebedero protegido del frío"

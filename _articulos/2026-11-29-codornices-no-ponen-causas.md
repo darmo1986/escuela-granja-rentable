@@ -5,6 +5,7 @@ descripcion: "Por qué tus codornices dejan de poner huevos: luz, edad, pienso, 
 categoria: codornices
 fecha: 2026-11-29
 borrador: false
+imagen_alt_cuerpo: "Dos huevos moteados de codorniz vistos de cerca"
 imagen: "img/blog/codornices-ponedoras-cuidados.webp"
 imagen_og: "img/blog/codornices-ponedoras-cuidados-og.webp"
 imagen_alt: "Codornices ponedoras japonesas comiendo en un alojamiento limpio con bebedero y cama seca"

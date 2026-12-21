@@ -68,7 +68,7 @@ CLAVES = {
     "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
-    "noindex", "sin_promociones", "especies", "temas", "nivel",
+    "noindex", "sin_promociones", "especies", "temas", "nivel", "imagen_alt_cuerpo",
 }
 CATEGORIAS = (
     ("ponedoras", "Gallinas ponedoras", "gallinas-ponedoras", "empezar"),
@@ -874,6 +874,13 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
     html = markdown_a_html(cuerpo, origen, errores_md)
     if errores_md:
         raise Fallo(" ".join(errores_md))
+    # La foto del artículo y sus miniaturas pueden diferir de la portada social.
+    alt_cuerpo = imagen_alt
+    if "imagen_alt_cuerpo" in datos:
+        alt_cuerpo = campo(datos, "imagen_alt_cuerpo")
+        if not isinstance(alt_cuerpo, str) or len(alt_cuerpo) < 20 or re.search(r"\bpendiente\b", alt_cuerpo, re.I):
+            raise Fallo(f"{origen}: imagen_alt_cuerpo necesita un texto descriptivo de al menos 20 caracteres.")
+        exigir_limpio(alt_cuerpo, origen, "imagen_alt_cuerpo")
     imagen_800 = ""
     if imagen.endswith(".webp"):
         candidata = imagen[:-5] + "-800.webp"
@@ -899,6 +906,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "guia": guia,
         "leccion": leccion,
         "producto": producto,
+        "imagen_alt_cuerpo": alt_cuerpo,
         "imagen": imagen,
         "imagen_800": imagen_800,
         "imagen_og": imagen_og,
@@ -1854,7 +1862,7 @@ def attrs_srcset(raiz, post):
 def tarjeta(post, raiz):
     href = url_post(post["slug"])
     return f'''<article class="pcard">
-<a class="pcard-media post-media" href="{esc(href)}"><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt"])}"{attrs_srcset(raiz, post)} width="1200" height="675" loading="lazy" decoding="async"></a>
+<a class="pcard-media post-media" href="{esc(href)}"><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt_cuerpo"])}"{attrs_srcset(raiz, post)} width="1200" height="675" loading="lazy" decoding="async"></a>
 <div class="pcard-body">
 <p class="pcard-cat">{esc(CATS[post["categoria"]]["nombre"])}</p>
 <h3><a href="{esc(href)}">{esc(post["titulo"])}</a></h3>
@@ -2122,7 +2130,7 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
     credito = ""
     if post.get("imagen_credito_html"):
         credito = f'<figcaption>{post["imagen_credito_html"]}</figcaption>'
-    foto = (f'<figure class="post-foto"><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt"])}"'
+    foto = (f'<figure class="post-foto"><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt_cuerpo"])}"'
             f'{attrs_srcset(raiz, post)} width="1200" height="675">{credito}</figure>')
     guia_href, guia_titulo, _ = GUIAS[post["guia"]]
     guia = (f'<p>La guía fija de este tema es <a href="{raiz}{esc(guia_href)}">{esc(guia_titulo)}</a>.</p>')
@@ -2175,7 +2183,7 @@ def actualizar_portada(html, posts):
     for p in elegidos:
         tarjetas.append(
             f'<article class="gr-article"><a href="blog/{esc(p["slug"])}.html">'
-            f'<img src="{esc(p["imagen"])}" alt="{esc(p["imagen_alt"])}"{attrs_srcset("", p)} '
+            f'<img src="{esc(p["imagen"])}" alt="{esc(p["imagen_alt_cuerpo"])}"{attrs_srcset("", p)} '
             'width="1200" height="675" loading="lazy" decoding="async"><div>'
             f'<p class="gr-kicker">{esc(CATS[p["categoria"]]["nombre"])}</p>'
             f'<h3>{esc(p["titulo"])}</h3><p>{esc(p["descripcion"])}</p>'

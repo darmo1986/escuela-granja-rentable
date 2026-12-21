@@ -6,6 +6,7 @@ categoria: incubacion
 fecha: 2026-10-20
 borrador: false
 producto: incubadora-24egg-dual
+imagen_alt_cuerpo: "Esquema de ovoscopia con un punto oscuro y líneas rojas dentro de un huevo"
 imagen: "img/blog/ovoscopia-ejemplo.webp"
 imagen_og: "img/blog/ovoscopia-ejemplo-og.webp"
 imagen_alt: "Ovoscopia de huevos fertilizados en incubadora, embrión visible a contraluz"

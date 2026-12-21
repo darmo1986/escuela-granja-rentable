@@ -6,6 +6,7 @@ categoria: ponedoras
 fecha: 2026-11-05
 actualizado: 2026-12-19
 borrador: false
+imagen_alt_cuerpo: "Portada verde con el texto «Farm Innovators HB-60P»"
 imagen: "img/blog/farm-innovators-hb-60p-bebedero-calefactable-ponedoras.webp"
 imagen_og: "img/blog/farm-innovators-hb-60p-bebedero-calefactable-ponedoras-og.webp"
 imagen_alt: "Bebedero calefactable Farm Innovators HB-60P de 2 galones con tres nipples"

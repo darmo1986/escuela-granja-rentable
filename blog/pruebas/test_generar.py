@@ -153,6 +153,25 @@ class Generador(unittest.TestCase):
         self.assertEqual(generar.generar(self.tmp), [])
         self.assertFalse((self.tmp / "blog" / "sin-clave.html").exists())
 
+    def test_alt_del_cuerpo_en_articulo_y_listados(self):
+        foto = 'Gallina junto a un bebedero con la marca "A"'
+        post(self.tmp, "2026-11-02-bebedero.md", imagen_alt_cuerpo=foto)
+        self.assertEqual(generar.generar(self.tmp), [])
+        for pagina in ("bebedero", "incubacion", "index"):
+            html = (self.tmp / "blog" / f"{pagina}.html").read_text(encoding="utf-8")
+            self.assertIn(f'alt="{generar.esc(foto)}"', html)
+            self.assertNotIn(generar.esc(foto), html.split("</head>")[0])
+        articulo = (self.tmp / "blog" / "bebedero.html").read_text(encoding="utf-8")
+        self.assertIn('og:image:alt" content="Dibujo de un huevo al trasluz con un punto oscuro en el centro"', articulo)
+
+    def test_alt_del_cuerpo_opcional(self):
+        post(self.tmp, "2026-11-02-ovoscopia.md")
+        self.assertEqual(generar.generar(self.tmp), [])
+        salida = self.tmp / "blog" / "ovoscopia.html"
+        self.assertIn('alt="Dibujo de un huevo al trasluz con un punto oscuro en el centro"', salida.read_text(encoding="utf-8"))
+        post(self.tmp, "2026-11-02-ovoscopia.md", imagen_alt_cuerpo="Pendiente")
+        self.assertTrue(any("imagen_alt_cuerpo" in e for e in generar.generar(self.tmp)))
+
     def test_sin_imagen_no_escribe(self):
         post(self.tmp, "2026-11-02-sin-foto.md", imagen="", imagen_og="", borrador="false")
         (self.tmp / "blog" / "index.html").write_text("NO-TOCAR", encoding="utf-8")

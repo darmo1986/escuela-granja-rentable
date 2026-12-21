@@ -5,7 +5,9 @@ descripcion: "Cómo preparar los últimos tres días de incubación: detener el 
 categoria: incubacion
 fecha: 2026-12-04
 borrador: false
-imagen: "img/blog/por-que-no-nacen-errores-incubacion.webp"
+imagen_credito: "Foto: VauxhallCityFarm, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Incubator_with_freshly_hatched_chick.jpg) Imagen adaptada de tamaño y encuadre."
+imagen_alt_cuerpo: "Pollito recién nacido junto a la cáscara rota del huevo"
+imagen: "img/blog/errores-pollitos-al-nacer.webp"
 imagen_og: "img/blog/por-que-no-nacen-errores-incubacion-og.webp"
 imagen_alt: "Huevos en la bandeja de una incubadora en los últimos días antes de la eclosión"
 relacionados:

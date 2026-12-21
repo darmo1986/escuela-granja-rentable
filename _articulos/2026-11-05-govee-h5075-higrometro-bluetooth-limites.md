@@ -6,6 +6,7 @@ categoria: engorde
 fecha: 2026-11-05
 actualizado: 2026-12-19
 borrador: false
+imagen_alt_cuerpo: "Portada verde del higrómetro Govee H5075"
 imagen: "img/blog/govee-h5075-engorde-analisis.webp"
 imagen_og: "img/blog/govee-h5075-engorde-analisis-og.webp"
 imagen_alt: "Higrómetro y termómetro Bluetooth Govee H5075 para interior"

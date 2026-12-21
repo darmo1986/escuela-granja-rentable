@@ -7,6 +7,7 @@ fecha: 2026-11-05
 actualizado: 2026-12-19
 borrador: false
 noindex: true
+imagen_alt_cuerpo: "Portada verde con el texto «Grandpa’s Feeders Standard»"
 imagen: "img/blog/grandpas-feeders-standard-comedero-automatico.webp"
 imagen_og: "img/blog/grandpas-feeders-standard-comedero-automatico-og.webp"
 imagen_alt: "Comedero automático de pedal Grandpa's Feeders, variante Standard"
