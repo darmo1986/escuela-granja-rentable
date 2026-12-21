@@ -809,6 +809,49 @@ class Generador(unittest.TestCase):
         self.assertIn('href="/ebooks/', normal)
 
 
+    def test_imagen_markdown_local_segura_y_rechazo_remoto(self):
+        errores = []
+        html = generar.markdown_a_html(
+            "![Gallinas en un gallinero](/img/blog/escena.webp)", "imagen.md", errores)
+        self.assertFalse(errores)
+        self.assertIn('src="/img/blog/escena.webp"', html)
+        self.assertIn('alt="Gallinas en un gallinero"', html)
+        self.assertIn('loading="lazy"', html)
+        errores = []
+        generar.markdown_a_html(
+            "![Foto](https://ejemplo.invalid/foto.webp)", "imagen-remota.md", errores)
+        self.assertTrue(any("imagen inline inválida" in e for e in errores))
+
+    def test_sin_promociones_es_local_al_articulo(self):
+        post(self.tmp, "2026-11-10-sin-promociones.md", sin_promociones=True, leccion="", producto="")
+        post(self.tmp, "2026-11-11-con-promociones.md", leccion="", producto="")
+        self.assertEqual(generar.generar(self.tmp), [])
+        limpio = (self.tmp / "blog" / "sin-promociones.html").read_text(encoding="utf-8")
+        normal = (self.tmp / "blog" / "con-promociones.html").read_text(encoding="utf-8")
+        self.assertNotIn("banner-ebook", limpio)
+        self.assertNotIn("promo-carousel", limpio)
+        self.assertNotIn("data-anuncios-arriba", limpio)
+        self.assertNotIn('href="/ebooks/', limpio)
+        self.assertNotIn('href="../ebooks/', limpio)
+        self.assertNotIn(">Ebooks<", limpio)
+        self.assertNotIn("Ebooks y tienda", limpio)
+        self.assertNotIn('href="tienda.html"', limpio)
+        self.assertNotIn("Guías en PDF", limpio)
+        self.assertIn("data-banner-ebook", normal)
+        muestra = (
+            '<a href="/afiliados.html">Afiliados</a><a href="/registro.html">Regístrate</a>'
+            '<a href="/tienda/">Tienda</a><a href="https://amazon.example/item">Amazon</a>'
+            '<a href="/calculadora.html">Calculadora</a>'
+            '<section aria-labelledby="premium-titulo"><h2>Asesoramiento Premium</h2></section>'
+            '<div class="foot-group"><p class="foot-brand">Guías en PDF</p><ul></ul></div>'
+        )
+        muestra_limpia = generar.quitar_promociones_articulo(muestra)
+        for comercial in ("afiliados.html", "registro.html", "/tienda/", "amazon.example",
+                          "premium-titulo", "Guías en PDF"):
+            self.assertNotIn(comercial, muestra_limpia)
+        self.assertIn('/calculadora.html', muestra_limpia)
+
+
 class ConfiguracionReal(unittest.TestCase):
     """Amazon de relleno y Adsterra retirado sin huecos publicitarios heredados."""
 
