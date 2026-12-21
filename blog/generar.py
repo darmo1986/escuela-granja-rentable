@@ -511,6 +511,24 @@ def markdown_a_html(texto, origen, errores):
         if not linea.strip():
             i += 1
             continue
+        marcador_imagen = linea.strip()
+        if "![" in linea and not marcador_imagen.startswith("!["):
+            errores.append(f"{origen}: cada imagen dentro del texto debe ocupar una línea independiente.")
+        if marcador_imagen.startswith("!["):
+            imagen_inline = re.fullmatch(r"!\[([^\]\n]+)\]\((\.\./img/blog/[a-z0-9_-]+\.webp)\)", marcador_imagen)
+            if not imagen_inline:
+                errores.append(f"{origen}: las imágenes dentro del texto deben ser archivos WebP locales de img/blog/.")
+            else:
+                alt, url = imagen_inline.groups()
+                if len(alt.strip()) < 20:
+                    errores.append(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
+                html.append(
+                    '<figure class="post-foto post-foto-inline">'
+                    f'<img src="{esc(url)}" alt="{esc(alt.strip())}" width="{ANCHO_FOTO}" height="{ALTO_FOTO}" loading="lazy" decoding="async">'
+                    '</figure>'
+                )
+            i += 1
+            continue
         if linea.startswith("# "):
             errores.append(f"{origen}: el título del artículo va en los datos, no como # en el texto.")
             i += 1
