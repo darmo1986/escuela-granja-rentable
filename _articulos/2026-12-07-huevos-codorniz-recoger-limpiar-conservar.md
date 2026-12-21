@@ -6,7 +6,8 @@ categoria: codornices
 fecha: 2026-12-07
 borrador: false
 imagen: "img/blog/codornices-limpieza-cama.webp"
-imagen_og: "img/blog/codornices-limpieza-cama-og.webp"
+imagen_og: "img/blog/codornices-costes-reales-margen-huevos-estuche-og.webp"
+imagen_og_alt: "Huevos de codorniz con cáscara moteada en una bandeja de cartón"
 imagen_alt: "Alojamiento de codornices con cama limpia y seca, base de una recogida de huevos higiénica"
 relacionados:
   - criar-codornices-desde-cero

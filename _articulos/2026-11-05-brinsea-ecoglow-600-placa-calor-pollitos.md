@@ -8,6 +8,7 @@ actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/brinsea-ecoglow-safety-600-opinion.webp"
 imagen_og: "img/blog/brinsea-ecoglow-safety-600-opinion-og.webp"
+imagen_og_alt: "Portada verde de la guía sobre la placa de calor Brinsea EcoGlow"
 imagen_alt: "Placa de calor Brinsea EcoGlow Safety 600 para pollitos"
 relacionados:
   - criar-pollitos-30-dias

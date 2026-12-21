@@ -9,6 +9,7 @@ borrador: false
 noindex: true
 imagen: "img/blog/grandpas-feeders-standard-comedero-automatico.webp"
 imagen_og: "img/blog/grandpas-feeders-standard-comedero-automatico-og.webp"
+imagen_og_alt: "Portada verde de la guía sobre el comedero de pedal Grandpa's Feeders"
 imagen_alt: "Comedero automático de pedal Grandpa's Feeders, variante Standard"
 relacionados:
   - comedero-para-pollitos-como-elegir

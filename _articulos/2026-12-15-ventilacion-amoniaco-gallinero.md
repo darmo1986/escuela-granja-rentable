@@ -7,7 +7,8 @@ fecha: 2026-12-15
 actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras-bebederos.webp"
-imagen_og: "img/blog/agua-gallinas-ponedoras-bebederos-og.webp"
+imagen_og: "img/blog/calor-tropical-amoniaco-gallinero-foto-og.webp"
+imagen_og_alt: "Pollos de engorde a la sombra de un refugio abierto por los extremos"
 imagen_alt: "Gallinas en un gallinero con paja, junto a bebederos de tetina con depósitos y tuberías"
 imagen_credito: "Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bebederos01.jpg) Imagen adaptada de tamaño y encuadre."
 guia: espacio

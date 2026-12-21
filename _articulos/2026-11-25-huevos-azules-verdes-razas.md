@@ -7,6 +7,7 @@ fecha: 2026-11-25
 borrador: false
 imagen: "img/blog/huevos-azules-verdes-razas.webp"
 imagen_og: "img/blog/huevos-azules-verdes-razas-og.webp"
+imagen_og_alt: "Huevos de varios colores sobre una tela en una mesa de madera"
 imagen_alt: "Huevos azules y verdes en un nido de paja junto a una gallina de plumaje moteado"
 actualizado: 2026-12-18
 relacionados:

@@ -8,6 +8,7 @@ actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/manna-pro-fresh-flakes-cama-pino-engorde.webp"
 imagen_og: "img/blog/manna-pro-fresh-flakes-cama-pino-engorde-og.webp"
+imagen_og_alt: "Portada verde de la guía sobre la cama de pino Fresh Flakes"
 imagen_alt: "Virutas de pino Manna Pro Fresh Flakes para cama de gallinero"
 relacionados:
   - cuanto-cuesta-criar-100-pollos-engorde

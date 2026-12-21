@@ -7,6 +7,7 @@ fecha: 2026-12-13
 borrador: false
 imagen: "img/blog/como-elegir-incubadora.webp"
 imagen_og: "img/blog/como-elegir-incubadora-og.webp"
+imagen_og_alt: "Incubadora blanca cerrada con dos ventanas y una luz naranja encendida"
 imagen_alt: "Incubadora de huevos abierta y limpia lista para empezar una nueva tanda de incubación"
 relacionados:
   - volteo-huevos-incubadora

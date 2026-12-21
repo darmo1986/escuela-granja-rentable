@@ -8,6 +8,7 @@ borrador: false
 producto: incubadora-24egg-dual
 imagen: "img/blog/ovoscopia-ejemplo.webp"
 imagen_og: "img/blog/ovoscopia-ejemplo-og.webp"
+imagen_og_alt: "Esquema ilustrativo de ovoscopia con un punto oscuro y líneas rojas"
 imagen_alt: "Ovoscopia de huevos fertilizados en incubadora, embrión visible a contraluz"
 relacionados:
   - por-que-no-nacen-errores-incubacion

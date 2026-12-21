@@ -235,6 +235,7 @@ def pagina(slug, cuerpo, medio, piezas, razas):
     # Títulos acortados a 65 caracteres o menos (Calidad, 15 dic 2026).
     titulo = TITULOS_CORTOS.get(slug, titulo)
     desc = razas.meta_desc(razas.intro(cuerpo))
+    social = razas.descripcion_social(desc)
     img_abs = f"{SITIO}/{medio['foto']}"
     ld = {
         "@context": "https://schema.org", "@type": "Article",
@@ -276,7 +277,7 @@ def pagina(slug, cuerpo, medio, piezas, razas):
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{esc(titulo)}">
-<meta property="og:description" content="{esc(desc)}">
+<meta property="og:description" content="{esc(social)}">
 <meta property="og:image" content="{img_abs}">
 <meta property="og:image:width" content="{medio["w"]}">
 <meta property="og:image:height" content="{medio["h"]}">
@@ -284,8 +285,9 @@ def pagina(slug, cuerpo, medio, piezas, razas):
 <meta property="og:image:alt" content="{esc(medio["alt"])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(titulo)}">
-<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:description" content="{esc(social)}">
 <meta name="twitter:image" content="{img_abs}">
+<meta name="twitter:image:alt" content="{esc(medio["alt"])}">
 {head_fijo}<script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>

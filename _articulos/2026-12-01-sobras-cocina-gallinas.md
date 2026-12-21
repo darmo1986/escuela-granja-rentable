@@ -7,6 +7,7 @@ fecha: 2026-12-01
 borrador: false
 imagen: "img/blog/alimento-casero-vs-balanceado-foto.webp"
 imagen_og: "img/blog/alimento-casero-vs-balanceado-foto-og.webp"
+imagen_og_alt: "Gallinas de varios colores picoteando maíz y otros granos en el suelo"
 imagen_alt: "Gallinas ponedoras comiendo verduras y granos en un comedero dentro del gallinero"
 actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"

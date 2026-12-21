@@ -7,6 +7,7 @@ fecha: "2026-11-30"
 borrador: false
 imagen: "img/blog/duracion-saco-pienso.webp"
 imagen_og: "img/blog/duracion-saco-pienso-og.webp"
+imagen_og_alt: "Gráfico de ejemplo sobre el consumo de un saco de alimento"
 imagen_alt: "Un saco de 25 kg cubre 20 días si el lote usa 1,25 kg al día. Cuando queden 5 kg, habrá pienso para cuatro días."
 actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"

@@ -38,7 +38,7 @@ AUTOR = "Juan Pablo González García"
 EDITOR = "Granja Rentable"
 LOGO = SITIO + "/img/logo.jpg"
 OG_PREDETERMINADA = SITIO + "/img/og-default.jpg"
-OG_PREDETERMINADA_ALT = "Gallinas en un gallinero de Granja Rentable"
+OG_PREDETERMINADA_ALT = "Gallinas de plumaje marrón sobre el pasto al aire libre"
 POR_PAGINA = 12
 MINIMO_CATEGORIA = 3
 # Las categorías requieren el mínimo de artículos antes de indexarse.
@@ -66,7 +66,7 @@ BLOQUE_COMUNIDAD = (
 
 CLAVES = {
     "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
-    "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "red",
+    "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "imagen_og_alt", "video", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
     "noindex", "sin_promociones", "especies", "temas", "nivel",
 }
@@ -81,6 +81,25 @@ CATEGORIAS = (
     ("gallos", "Gallos: cuidados y manejo", "gallos", "empezar"),
 )
 CATS = {c[0]: {"nombre": c[1], "slug": c[2], "guia": c[3]} for c in CATEGORIAS}
+# Portada y resumen solo para compartir. La primera lectura puede ser de otra especie.
+TARJETAS_CATEGORIA = {
+    "ponedoras": ("mejores-razas-gallinas-ponedoras",
+                  "Compara razas de gallinas ponedoras y consulta las guías sobre la primera puesta, los nidos y la calidad del huevo."),
+    "engorde": ("cuanto-cuesta-criar-100-pollos-engorde",
+                "Guías de pollos de engorde para planificar el espacio, registrar el peso y calcular el costo de criar un lote."),
+    "incubacion": ("incubacion-dia-a-dia",
+                   "Desde la selección de huevos fértiles hasta la eclosión. Consulta cómo elegir la incubadora y seguir el desarrollo del huevo."),
+    "salud": ("bioseguridad-10-puntos-granja",
+              "Lecturas sobre bioseguridad, limpieza del gallinero y señales que conviene registrar para la consulta veterinaria."),
+    "alimentacion": ("alimento-casero-vs-balanceado",
+                     "Aprende a leer la etiqueta del alimento, comparar mezclas caseras con alimento balanceado y medir el desperdicio."),
+    "negocios": ("negocio-venta-huevos-consumo",
+                 "Explora opciones de venta de huevos y pollitas, organiza los pedidos y calcula los gastos de tu granja."),
+    "codornices": ("criar-codornices-desde-cero",
+                   "Guías sobre codornices japonesas, desde la cría y el alojamiento hasta la alimentación, la puesta y el manejo de los huevos."),
+    "gallos": ("elegir-gallo-reproductor",
+               "Cómo elegir un gallo reproductor, incorporarlo al gallinero y organizar la convivencia con otras aves."),
+}
 SLUGS_CAT = {c[2] for c in CATEGORIAS}
 ESPECIES = {
     "pollos": "Pollos", "gallinas": "Gallinas", "codornices": "Codornices",
@@ -846,6 +865,11 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
     imagen_og = campo(datos, "imagen_og")
     imagen_alt = campo(datos, "imagen_alt")
     exigir_limpio(imagen_alt, origen, "imagen_alt")
+    # El recorte de redes puede mostrar una escena distinta de la foto del artículo.
+    imagen_og_alt = campo(datos, "imagen_og_alt") or imagen_alt
+    if not isinstance(imagen_og_alt, str):
+        raise Fallo(f"{origen}: imagen_og_alt debe ser texto.")
+    exigir_limpio(imagen_og_alt, origen, "imagen_og_alt")
     if isinstance(datos.get("imagen_credito"), list):
         raise Fallo(f"{origen}: imagen_credito tiene que ser un texto, no una lista.")
     imagen_credito = campo(datos, "imagen_credito")
@@ -902,6 +926,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "imagen": imagen,
         "imagen_800": imagen_800,
         "imagen_og": imagen_og,
+        "imagen_og_alt": imagen_og_alt,
         "imagen_alt": imagen_alt,
         "imagen_credito_html": imagen_credito_html,
         "autor": autor,
@@ -2505,7 +2530,7 @@ def listado(posts, pagina, cortes):
     return html
 
 
-def envolver(shell, rel, titulo, descripcion, canonical, robots, og_type, og_image, og_alt, extra, contenido, menu_html, pie_html):
+def envolver(shell, rel, titulo, descripcion, canonical, robots, og_type, og_image, og_alt, extra, contenido, menu_html, pie_html, *, descripcion_social=None):
     raiz = raiz_de(rel)
     menu = menu_listo(menu_html, raiz, clave_nav(rel))
     pie = pie_html.replace("@@RAIZ@@", raiz)
@@ -2516,6 +2541,7 @@ def envolver(shell, rel, titulo, descripcion, canonical, robots, og_type, og_ima
         "@@RAIZ@@": raiz,
         "@@TITULO@@": esc(titulo),
         "@@DESCRIPCION@@": esc(descripcion),
+        "@@DESCRIPCION_SOCIAL@@": esc(descripcion_social or descripcion),
         "@@CANONICAL@@": esc(canonical),
         "@@ROBOTS@@": robots,
         "@@OG_TYPE@@": og_type,
@@ -3026,11 +3052,15 @@ def planificar(raiz, incluir_borradores=False):
             busqueda, '<div data-blog-listado>\n' + rejilla + "\n</div>",
             bloque_guias("../"), bloque_curso("../"), anuncio("rect", con_anuncios),
         ] if parte)
+        slug_portada, resumen = TARJETAS_CATEGORIA[clave]
+        portada = next((p for p in grupo if p["slug"] == slug_portada), None)
         archivos[rel] = envolver(
             shell, rel, titulo, descripcion, canonical,
             "index,follow" if indexable else "noindex,follow",
-            "website", og_portada, OG_PREDETERMINADA_ALT, ld_categoria(meta) + '<link rel="stylesheet" href="../css/blog-buscar.css"><link rel="stylesheet" href="../css/banners-ventas.css?v=20261127-amazon-shop">',
-            contenido, menu_html, pie_html)
+            "website", SITIO + "/" + portada["imagen_og"] if portada else og_portada,
+            portada["imagen_og_alt"] if portada else OG_PREDETERMINADA_ALT,
+            ld_categoria(meta) + '<link rel="stylesheet" href="../css/blog-buscar.css"><link rel="stylesheet" href="../css/banners-ventas.css?v=20261127-amazon-shop">',
+            contenido, menu_html, pie_html, descripcion_social=resumen if portada else None)
     for post in publicados:
         rel = f"blog/{post['slug']}.html"
         canonical = SITIO + "/blog/" + post["slug"] + ".html"
@@ -3039,7 +3069,7 @@ def planificar(raiz, incluir_borradores=False):
         robots = "noindex,follow" if post.get("noindex") else "index,follow"
         archivos[rel] = envolver(
             shell, rel, titulo, post["descripcion"], canonical, robots, "article",
-            SITIO + "/" + post["imagen_og"], post["imagen_alt"], extra,
+            SITIO + "/" + post["imagen_og"], post["imagen_og_alt"], extra,
             html_post(post, publicados, catalogo, raiz, activo), menu_html, pie_html)
     for noticia in noticias:
         if not noticia["publicar"] and not incluir_borradores:

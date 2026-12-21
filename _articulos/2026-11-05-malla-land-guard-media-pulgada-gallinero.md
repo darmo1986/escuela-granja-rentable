@@ -8,6 +8,7 @@ actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/land-guard-19-gauge-hardware-cloth-qt070.webp"
 imagen_og: "img/blog/land-guard-19-gauge-hardware-cloth-qt070-og.webp"
+imagen_og_alt: "Portada verde de la guía sobre la malla Land Guard"
 imagen_alt: "Malla metálica soldada Land Guard de media pulgada para gallinero"
 relacionados:
   - corral-anti-depredadores
