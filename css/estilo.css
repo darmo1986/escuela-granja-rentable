@@ -120,7 +120,7 @@ main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 18px 0 28
 .nav-ico { width: 32px; height: 32px; flex: none; display: inline-flex; }
 .nav-ico svg { width: 32px; height: 32px; display: block; }
 .nav-label { font-size: 1.2rem; font-weight: 800; line-height: 1.1; }
-.nav a, .nav-parent, .nav-redes, .nav-solo {
+.nav a, .nav-parent, .nav-redes, .nav-solo, .nav-more {
   color: #fff; text-decoration: none; font-weight: 800; min-height: 64px;
   display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 14px;
   background: rgba(255,255,255,.1); border: 0; width: 100%; text-align: left; cursor: pointer;
@@ -225,7 +225,8 @@ html[data-tema="claro"] .brand { color: #0F3D1C; background: transparent; }
 html[data-tema="claro"] .nav a,
 html[data-tema="claro"] .nav-parent,
 html[data-tema="claro"] .nav-redes,
-html[data-tema="claro"] .nav-solo { color: #0F3D1C; background: #E7F3EA; }
+html[data-tema="claro"] .nav-solo,
+html[data-tema="claro"] .nav-more { color: #0F3D1C; background: #E7F3EA; }
 html[data-tema="claro"] .nav a,
 html[data-tema="claro"] .nav-parent,
 html[data-tema="claro"] .nav-sub a { background: #E7F3EA; }
@@ -1078,15 +1079,17 @@ main { padding: 22px 0 44px; }
   box-shadow: 0 1px 0 #C4A035, 0 8px 22px rgba(15, 40, 22, .14);
 }
 .brand-name { letter-spacing: -.03em; }
-.nav a, .nav-parent, .nav-redes { transition: background .15s ease; }
+.nav a, .nav-parent, .nav-redes, .nav-more { transition: background .15s ease; }
 .top .nav a:hover,
 .top .nav-redes:hover,
-.top .nav-parent:hover { background: rgba(255, 255, 255, .2); }
+.top .nav-parent:hover,
+.top .nav-more:is(:hover, [aria-expanded="true"]) { background: rgba(255, 255, 255, .2); }
 .top .nav a.nav-wa:hover { background: #f4fff8; }
 html[data-tema="claro"] .top .nav a:hover,
 html[data-tema="claro"] .top .nav-redes:hover,
 html[data-tema="claro"] .top .nav-parent:hover,
-html[data-tema="claro"] .top .nav-solo:is(:hover, [aria-expanded="true"]) { background: #d7ebdd; }
+html[data-tema="claro"] .top .nav-solo:is(:hover, [aria-expanded="true"]),
+html[data-tema="claro"] .top .nav-more:is(:hover, [aria-expanded="true"]) { background: #d7ebdd; }
 @media (max-width: 1039px) {
   .top .bar {
     grid-template-columns: minmax(9.2rem, 1fr) minmax(5.5rem, 10rem) auto;
