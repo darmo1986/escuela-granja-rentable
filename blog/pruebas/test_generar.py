@@ -108,6 +108,32 @@ class Generador(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp)
 
+    def test_tarjetas_de_articulo_y_categoria(self):
+        slug, resumen = generar.TARJETAS_CATEGORIA["incubacion"]
+        alt = 'Huevos en la bandeja de una incubadora con marcas "A" y "B"'
+        post(self.tmp, f"2026-11-02-{slug}.md", imagen_og_alt=alt, relacionados=[])
+        self.assertEqual(generar.generar(self.tmp), [])
+        for pagina in (slug, "incubacion"):
+            html = (self.tmp / "blog" / f"{pagina}.html").read_text(encoding="utf-8")
+            for red in ("og", "twitter"):
+                self.assertIn(f'{red}:image" content="{generar.SITIO}/img/blog/prueba-og.webp"', html)
+                self.assertIn(f'{red}:image:alt" content="{generar.esc(alt)}"', html)
+            self.assertIn('alt="Dibujo de un huevo al trasluz con un punto oscuro en el centro"', html)
+        self.assertIn(f'og:description" content="{resumen}"', html)
+        self.assertIn(f'twitter:description" content="{resumen}"', html)
+        self.assertNotIn(resumen, html.split("<body", 1)[1])
+
+    def test_categoria_sin_portada_visible(self):
+        slug, resumen = generar.TARJETAS_CATEGORIA["incubacion"]
+        post(self.tmp, f"2026-11-02-{slug}.md", borrador="true")
+        post(self.tmp, "2026-11-02-otra-lectura.md", imagen_og="img/blog/otra-og.webp")
+        self.assertEqual(generar.generar(self.tmp), [])
+        categoria = (self.tmp / "blog" / "incubacion.html").read_text(encoding="utf-8")
+        self.assertNotIn(resumen, categoria)
+        for red in ("og", "twitter"):
+            self.assertIn(f'{red}:image" content="{generar.OG_PREDETERMINADA}"', categoria)
+            self.assertIn(f'{red}:image:alt" content="{generar.OG_PREDETERMINADA_ALT}"', categoria)
+
     def test_borrador_no_sale_y_el_menu_si(self):
         post(self.tmp, "2026-11-02-ovoscopia.md", borrador="true")
         errores = generar.generar(self.tmp)

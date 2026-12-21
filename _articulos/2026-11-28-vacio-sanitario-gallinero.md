@@ -7,7 +7,8 @@ fecha: 2026-11-28
 actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/bioseguridad-10-puntos-granja.webp"
-imagen_og: "img/blog/bioseguridad-10-puntos-granja-og.webp"
+imagen_og: "img/blog/renovar-lotes-ponedoras-pollos-engorde-og.webp"
+imagen_og_alt: "Gallinero de madera vacío con paja, nidales y un pulverizador"
 imagen_alt: "Gallinero vacío y limpio con cama nueva después del vacío sanitario entre lotes de aves"
 relacionados:
   - bioseguridad-10-puntos-granja

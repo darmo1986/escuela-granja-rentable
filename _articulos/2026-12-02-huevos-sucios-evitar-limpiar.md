@@ -7,7 +7,8 @@ fecha: "2026-12-02"
 actualizado: "2026-12-17"
 borrador: false
 imagen: "img/blog/nidos-gallinas-ponedoras-envato.webp"
-imagen_og: "img/blog/nidos-gallinas-ponedoras-envato-og.webp"
+imagen_og: "img/blog/cascara-huevos-blandos-rotos-og.webp"
+imagen_og_alt: "Gallina marrón junto a varios huevos en un nido de paja"
 imagen_alt: "Mano recogiendo huevos limpios de un nido con cama de paja dentro del gallinero"
 fuentes:
   - "AESAN (Agencia Española de Seguridad Alimentaria y Nutrición): pautas de higiene para huevos y ovoproductos."

@@ -8,6 +8,7 @@ actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/farm-innovators-hb-60p-bebedero-calefactable-ponedoras.webp"
 imagen_og: "img/blog/farm-innovators-hb-60p-bebedero-calefactable-ponedoras-og.webp"
+imagen_og_alt: "Portada verde de la guía sobre el bebedero de Farm Innovators"
 imagen_alt: "Bebedero calefactable Farm Innovators HB-60P de 2 galones con tres nipples"
 relacionados:
   - corral-anti-depredadores

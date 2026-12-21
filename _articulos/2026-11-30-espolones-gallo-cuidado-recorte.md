@@ -7,6 +7,7 @@ fecha: 2026-11-30
 borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
+imagen_og_alt: "Gallo de plumaje rojizo y negro que se acicala junto a una cerca"
 imagen_alt: "Gallo adulto sano de pie sobre cama limpia durante una revisión de salud en el gallinero"
 relacionados:
   - gallo-revision-salud

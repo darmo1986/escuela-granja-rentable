@@ -7,6 +7,7 @@ fecha: 2026-10-26
 borrador: false
 imagen: "img/blog/mejores-razas-gallinas-ponedoras.webp"
 imagen_og: "img/blog/mejores-razas-gallinas-ponedoras-og.webp"
+imagen_og_alt: "Tres gallinas de distintos plumajes en un corral"
 imagen_alt: "Diferentes razas de gallinas ponedoras: Rhode Island, Leghorn y Sussex"
 actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"

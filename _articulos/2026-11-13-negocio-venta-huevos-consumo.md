@@ -8,6 +8,7 @@ borrador: "false"
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/negocio-venta-huevos-consumo.webp"
 imagen_og: "img/blog/negocio-venta-huevos-consumo-og.webp"
+imagen_og_alt: "Huevos de gallina en una huevera verde, con uno abierto"
 imagen_alt: "Huevos de gallina en una huevera de cartón sobre una tabla, con uno abierto"
 guia: "empezar"
 relacionados:

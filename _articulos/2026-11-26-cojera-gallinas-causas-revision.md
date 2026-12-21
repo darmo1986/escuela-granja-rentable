@@ -6,7 +6,8 @@ categoria: salud
 fecha: 2026-11-26
 borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
-imagen_og: "img/blog/gallo-revision-salud-og.webp"
+imagen_og: "img/blog/cuarentena-gallinas-nuevas-og.webp"
+imagen_og_alt: "Gallina marrón junto a la malla de un corral"
 imagen_alt: "Persona revisando la pata y los dedos de un ave en un gallinero limpio y bien iluminado"
 actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"

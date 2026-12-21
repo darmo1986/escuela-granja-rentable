@@ -245,6 +245,16 @@ def meta_desc(texto, maximo=155):
     return corte[:corte.rfind(" ")].rstrip(",;:") + "…"
 
 
+def descripcion_social(desc, resumen=""):
+    """Si la entradilla quedó cortada, preferir una frase completa de la ficha."""
+    if desc.endswith("…"):
+        for texto in (desc, resumen):
+            primera = texto.partition(". ")[0]
+            if primera and not primera.endswith("…"):
+                return primera.rstrip(".") + "."
+    return desc
+
+
 def titulo_seo(texto):
     """Título único y de 60 caracteres como máximo, con la marca si cabe."""
     base = re.sub(r"\s*\|\s*Granja Rentable\s*$", "", texto).strip()
@@ -477,6 +487,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     titulo = titulo_seo(medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable")
     fecha = datos.get("fecha") or FECHA_DEFECTO
     desc = meta_desc(sin_marcado(intro(cuerpo)))
+    social = descripcion_social(desc, datos.get("descripcion", ""))
     img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
     w, h = dims
     alt_og = medio["alt"]
@@ -582,7 +593,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{esc(titulo)}">
-<meta property="og:description" content="{esc(desc)}">
+<meta property="og:description" content="{esc(social)}">
 <meta property="og:image" content="{img_abs}">
 <meta property="og:image:width" content="{w}">
 <meta property="og:image:height" content="{h}">
@@ -590,8 +601,9 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 <meta property="og:image:alt" content="{esc(alt_og)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(titulo)}">
-<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:description" content="{esc(social)}">
 <meta name="twitter:image" content="{img_abs}">
+<meta name="twitter:image:alt" content="{esc(alt_og)}">
 {head_fijo}<script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}
 </script>
@@ -1014,12 +1026,16 @@ def pagina_colores(fichas, medios, dims, piezas):
 <meta property="og:type" content="website">
 <meta property="og:title" content="{esc(titulo)}">
 <meta property="og:description" content="{esc(desc)}">
-<meta property="og:image" content="{SITIO}/img/og-default.jpg">
+<meta property="og:image" content="{SITIO}/img/blog/huevos-azules-verdes-razas-og.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_419">
+<meta property="og:image:alt" content="Huevos de varios colores sobre una tela en una mesa de madera">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(titulo)}">
 <meta name="twitter:description" content="{esc(desc)}">
-<meta name="twitter:image" content="{SITIO}/img/og-default.jpg">
+<meta name="twitter:image" content="{SITIO}/img/blog/huevos-azules-verdes-razas-og.webp">
+<meta name="twitter:image:alt" content="Huevos de varios colores sobre una tela en una mesa de madera">
 {head_fijo}<script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False)}
 </script>

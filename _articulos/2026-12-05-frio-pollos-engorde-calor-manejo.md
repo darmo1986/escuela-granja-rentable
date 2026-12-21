@@ -6,7 +6,8 @@ categoria: engorde
 fecha: 2026-12-05
 borrador: false
 imagen: "img/blog/densidad-pollos-engorde-metro-envato.webp"
-imagen_og: "img/blog/densidad-pollos-engorde-metro-envato-og.webp"
+imagen_og: "img/blog/cuanto-cuesta-criar-100-pollos-og.webp"
+imagen_og_alt: "Pollos de engorde blancos sobre la cama de una nave avícola"
 imagen_alt: "Pollos de engorde sobre cama en el galpón durante días fríos"
 relacionados:
   - densidad-pollos-engorde-metro

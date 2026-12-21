@@ -8,6 +8,7 @@ borrador: false
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/negocio-venta-huevos-consumo.webp"
 imagen_og: "img/blog/negocio-venta-huevos-consumo-og.webp"
+imagen_og_alt: "Huevos de gallina en una huevera verde, con uno abierto"
 imagen_alt: "Huevos de gallina en una huevera de cartón sobre una tabla, con uno abierto"
 imagen_credito: "Foto: Krzysztof Golik, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Egg_cartons_with_chicken_eggs_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
 relacionados:

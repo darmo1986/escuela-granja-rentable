@@ -6,7 +6,8 @@ categoria: engorde
 fecha: 2026-12-12
 borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras.webp"
-imagen_og: "img/blog/agua-gallinas-ponedoras-og.webp"
+imagen_og: "img/blog/cuanto-cuesta-criar-100-pollos-og.webp"
+imagen_og_alt: "Pollos de engorde blancos junto a una línea de bebederos"
 imagen_alt: "Pollos de engorde bebiendo agua limpia en bebederos dentro del galpón"
 relacionados:
   - peso-pollos-engorde-seguimiento

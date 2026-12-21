@@ -6,7 +6,8 @@ categoria: "alimentacion"
 fecha: "2026-11-07"
 borrador: false
 imagen: "img/blog/alimento-casero-vs-balanceado.webp"
-imagen_og: "img/blog/alimento-casero-vs-balanceado-og.webp"
+imagen_og: "img/blog/alimentacion-pollos-engorde-fases-og.webp"
+imagen_og_alt: "Pollos de engorde blancos junto a una línea de comederos rojos"
 imagen_alt: "Gallina marrón junto a un comedero con grano y verduras en una granja"
 relacionados:
   - leer-etiqueta-pienso-aves

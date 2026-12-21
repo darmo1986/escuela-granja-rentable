@@ -6,7 +6,8 @@ categoria: salud
 fecha: 2026-12-08
 borrador: false
 imagen: "img/blog/codornices-senales-enfermedad.webp"
-imagen_og: "img/blog/codornices-senales-enfermedad-og.webp"
+imagen_og: "img/blog/cuarentena-gallinas-nuevas-og.webp"
+imagen_og_alt: "Primer plano de una gallina marrón de cresta roja en un corral con malla"
 imagen_alt: "Gallina observada de cerca para detectar moquillo, ojos hinchados y otros signos de enfermedad respiratoria"
 actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"
