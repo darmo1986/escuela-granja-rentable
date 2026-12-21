@@ -15,11 +15,11 @@ relacionados:
   - reducir-desperdicio-pienso
   - cuanto-cuesta-producir-docena-huevos
 fuentes:
-  - "Extensión de Minnesota, Safe Handling of Treated Seed, apartado sobre la cadena de alimentación. Prevención de contaminación con semillas tratadas — https://blog-crop-news.extension.umn.edu/2019/04/safe-handling-of-treated-seed.html"
-  - "Sandilands y colaboradores, PDF del SRUC, página 3, dieta comercial común y cebada germinada como suplemento en ponedoras — https://pure.sruc.ac.uk/ws/files/103831033/1-s2.0-S0032579125014014-main.pdf#page=3"
-  - "FAO, Año Internacional del Mijo, sección Conozca los distintos tipos de mijo. Identificación del mijo africano, de cola de zorra y perla — https://www.fao.org/millets-2023/about/es"
-  - "USDA ARS, publicación 344380, resumen técnico. Ensayo de Soder de cinco cereales tras siete días de germinación — https://www.ars.usda.gov/research/publications/publication/?seqNo115=344380"
-  - "Universidad Estatal de Utah, Principles of Feeding Small Flocks of Chickens at Home, párrafo sobre calidad y retirada de alimento mohoso, rancio o dudoso — https://extension.usu.edu/poultry/research/principles-of-feeding-small-flocks-of-chickens-at-home"
+  - "Extensión de Minnesota, [Safe Handling of Treated Seed](https://blog-crop-news.extension.umn.edu/2019/04/safe-handling-of-treated-seed.html), apartado sobre la cadena de alimentación. Prevención de contaminación con semillas tratadas"
+  - "[Sandilands y colaboradores, PDF del SRUC](https://pure.sruc.ac.uk/ws/files/103831033/1-s2.0-S0032579125014014-main.pdf#page=3), página 3, dieta comercial común y cebada germinada como suplemento en ponedoras"
+  - "FAO, [Año Internacional del Mijo](https://www.fao.org/millets-2023/about/es), sección Conozca los distintos tipos de mijo. Identificación del mijo africano, de cola de zorra y perla"
+  - "[USDA ARS, publicación 344380](https://www.ars.usda.gov/research/publications/publication/?seqNo115=344380), resumen técnico. Ensayo de Soder de cinco cereales tras siete días de germinación"
+  - "Universidad Estatal de Utah, [Principles of Feeding Small Flocks of Chickens at Home](https://extension.usu.edu/poultry/research/principles-of-feeding-small-flocks-of-chickens-at-home), párrafo sobre calidad y retirada de alimento mohoso, rancio o dudoso"
 ---
 
 Te ofrecen cebada a granel y un saco de maíz que se vende para siembra. ¿Cuál conviene para una bandeja destinada al gallinero? Antes de mirar cuánto cuesta, pide que te muestren **el origen, el lote y el uso previsto del grano**. Si no puedes comprobarlos, deja pasar esa compra.

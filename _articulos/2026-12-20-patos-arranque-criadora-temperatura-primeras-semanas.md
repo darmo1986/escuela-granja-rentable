@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-deficiencia-niacina-patitos-prevencion
   - patos-razas-carne-pekin-vs-muscovy-criollo
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: curva de temperatura de 30 °C (85 °F) el día 1 bajando ~3 °C por semana, densidad semanal (de 0,03–0,05 m² en semana 1 a 0,17–0,21 m² en semana 4), ventilación, suelos de cama y rejilla."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Basic Duck Care»: manejo básico, agua limpia para enjuagar ojos y fosas nasales, higiene y prevención de enfriamiento."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: temperatura de arranque en criadora (32 °C / 90 °F bajando ~3–5 °C por semana), espacio, agua segura sin inmersión en patitos jóvenes, cama seca y alimentación con niacina."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Las primeras cuatro semanas de vida de un patito son sorprendentemente rápidas: crecen mucho más deprisa que los pollitos, producen mucha más humedad y requieren una criadora diseñada específicamente para mantener la cama seca y evitar enfriamientos.** Si aciertas con cuatro pilares —curva de temperatura, hidratación segura sin que puedan sumergirse, espacio creciente cada semana y plataforma drenada bajo el agua—, la mortalidad en arranque cae al mínimo y el lote despega con fuerza.

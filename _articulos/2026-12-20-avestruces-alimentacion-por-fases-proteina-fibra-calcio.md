@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
   - leer-etiqueta-pienso-aves
-fuentes:
-  - "MSD Veterinary Manual, tabla «Selected Nutritional Requirements for Ratite Production» (Doneley, 2006): proteína bruta, calcio y fibra por fase, edad y peso estimado."
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): digestibilidad de la fibra según la edad, alimentación por fases en Oudtshoorn, necesidades de crecimiento y de reproductores, y relación calcio-fósforo."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La alimentación del avestruz cambia mucho con la edad: los polluelos necesitan raciones con alrededor del 25 % de proteína bruta, mientras que los adultos en mantenimiento bajan hasta cerca del 8 % y las hembras en puesta suben el calcio hasta el 2,0–2,5 %.** Alimentar cada etapa con la ración adecuada permite aprovechar el crecimiento, evitar problemas digestivos y controlar el mayor coste de la explotación.
@@ -216,8 +212,8 @@ La FAO señala que la obesidad es uno de los principales problemas entre el año
 
 ## Fuentes y referencias
 
-- **MSD Veterinary Manual:** [Selected Nutritional Requirements for Ratite Production](https://www.msdvetmanual.com/multimedia/table/selected-nutritional-requirements-for-ratite-production) — proteína, calcio y fibra por fase.
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — digestibilidad de la fibra, alimentación por fases, crecimiento y reproductores.
+- **MSD Veterinary Manual:** [Selected Nutritional Requirements for Ratite Production](https://www.msdvetmanual.com/multimedia/table/selected-nutritional-requirements-for-ratite-production) (Doneley, 2006) — proteína, calcio y fibra por fase.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — digestibilidad de la fibra, alimentación por fases, crecimiento y reproductores.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Oleg Bor, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostriches_on_a_farm_in_Eastern_Siberia,_Russia.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).

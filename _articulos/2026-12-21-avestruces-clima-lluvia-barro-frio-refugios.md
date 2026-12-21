@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
   - avestruces-cria-polluelos-primeros-90-dias
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): tolerancia climática de avestruces adultos frente a sensibilidad al frío y la lluvia en polluelos, diseño de refugios secos y drenaje de suelos."
-  - "Merck Veterinary Manual, «Management of Ratites» y «Chick Management (Ratites)»: vulnerabilidad de polluelos a la humedad y corrientes, necesidad de refugios secos y prevención de resbalones en barro."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Los avestruces adultos toleran sorprendentemente bien el frío seco —incluso heladas moderadas—, pero tienen un enemigo climático real que provoca caídas, fracturas, hipotermia en jóvenes y problemas sanitarios: la combinación de lluvia persistente, viento frío y suelo convertido en barro resbaladizo.** A diferencia de los patos, el plumaje del avestruz (*Struthio camelus*) **no es impermeable**; cuando se empapa bajo un aguacero frío, pierde capacidad aislante con rapidez.
@@ -103,7 +99,7 @@ Comprueba que el refugio sea amplio, luminoso, sin puertas estrechas ni charcos 
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — adaptación climática, sensibilidad de polluelos a frío y lluvia, drenaje de parques y diseño de refugios.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — adaptación climática, sensibilidad de polluelos a frío y lluvia, drenaje de parques y diseño de refugios.
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — diseño de recintos secos, protección climática y prevención de lesiones.
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) — manejo térmico y protección de polluelos frente a humedad y corrientes.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.

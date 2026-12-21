@@ -22,11 +22,6 @@ relacionados:
   - bioseguridad-10-puntos-granja
   - leer-etiqueta-pienso-aves
   - cuarentena-gallinas-nuevas
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): sistemas de cría, cercados, instalaciones e incubación."
-  - "MSD / Merck Veterinary Manual, «Selected Nutritional Requirements for Ratite Production» (Doneley, Clinical Avian Medicine): proteína, calcio y fibra por fase desde preiniciador hasta reproductoras."
-  - "Merck Veterinary Manual, «Management of Ratites», «Chick Management (Ratites)», «Reproduction of Ratites» e «Infectious Diseases of Ratites»: manejo seguro, incubación a 36,4 °C, humedad, diarreas y enfermedades en ratites."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: vigilancia de enfermedades de declaración obligatoria."
 ---
 
 **La cría de avestruces** (*Struthio camelus*) **no es avicultura de traspatio: es ganadería de gran formato que exige cercados altos sin aristas, mucho terreno drenado, manejo físico seguro y un plan comercial cerrado antes de invertir.** Un avestruz adulto supera los 2 metros de altura y los 100–130 kg de peso, y una sola patada hacia delante puede causar lesiones graves al cuidador.

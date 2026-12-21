@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-hibridos-pecho-ancho-vs-razas-patrimoniales
   - pavos-comederos-bebederos-altura-desperdicio
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: edades de mercado en pavos comerciales y patrimoniales, consumo de pienso, manejo de criadora y alojamiento."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria y bioseguridad."
 ---
 
 **La mayoría de los criadores que pierden dinero con su primer lote de pavos de Navidad o Acción de Gracias no fallan en la cría: fallan en la hoja de cálculo.** Cuentan el precio del pavipollo y los sacos de pienso que recuerdan, pero olvidan sumar la calefacción de arranque, la viruta de toda la campaña, la mortalidad real, el matadero autorizado, el envasado al vacío y el transporte. Cuando llega diciembre, descubren que vendieron sus pavos casi al coste.

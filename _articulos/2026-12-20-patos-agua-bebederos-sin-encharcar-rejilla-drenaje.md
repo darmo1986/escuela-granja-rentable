@@ -22,12 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-razas-carne-pekin-vs-muscovy-criollo
   - agua-gallinas-ponedoras-bebederos
-fuentes:
-  - "Cornell University College of Veterinary Medicine, Duck Research Laboratory, «Duck Housing and Management»: ubicación del refugio, humedad de las deyecciones, manejo de cama y corrales, suelos de rejilla, bebederos y espacio de bebida."
-  - "Cornell University College of Veterinary Medicine, Duck Research Laboratory, «Duck Nutrition»: disponibilidad y temperatura del agua de bebida y agua para nadar."
-  - "NC State Extension, «Feeding Ducks»: altura de bebederos, colocación sobre rejilla o drenaje y limpieza."
-  - "University of Wisconsin–Madison Division of Extension, «Care of Ducks»: plataforma cubierta de rejilla para bebederos y agua para nadar."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Los patos beben y excretan más agua que las gallinas o los pavos, y sus deyecciones contienen más del 90 % de humedad, por lo que la zona de agua es el punto donde más fácilmente se encharca y se ensucia el corral.** Un diseño bien pensado, con bebederos adecuados, rejillas o plataformas y un buen drenaje, mantiene la cama seca, reduce olores y mejora la salud del lote.

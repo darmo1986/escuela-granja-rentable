@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-cama-viruta-humedad-pododermatitis
   - pavos-coccidiosis-sintomas-cama-prevencion
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: bioseguridad, saneamiento de criadoras y naves entre lotes, cama limpia y control sanitario básico en pavos."
-  - "Merck Veterinary Manual, «Coccidiosis in Poultry»: resistencia ambiental de ooquistes, higiene de cama y papel de la limpieza mecánica en la reducción de carga parasitaria."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad de instalaciones y protocolo de notificación ante enfermedades de declaración obligatoria."
 ---
 
 **El vacío sanitario bien ejecutado entre un lote de pavos y el siguiente es la herramienta más rentable de prevención sanitaria en toda la granja: reduce en gran medida la carga residual de bacterias, virus, esporas fúngicas y ooquistes antes de que entren los pavipollos nuevos.** Meter pavipollos de un día sobre una nave mal lavada o húmeda —peor aún, con restos de cama del lote anterior— condena al siguiente ciclo a problemas digestivos, pododermatitis temprana y retrasos de crecimiento difíciles de recuperar.

@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-agua-bebederos-sin-encharcar-rejilla-drenaje
   - patos-limpieza-cama-ventilacion-control-humedad
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: necesidades mínimas de espacio por edad, cercados bajos para Pekín frente a patos Muscovy que vuelan, cubierta contra depredadores nocturnos, suelos lisos no abrasivos y separación de grupos de edad."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Basic Duck Care»: refugio seco para acicalamiento y descanso, agua limpia para ojos y fosas nasales."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: alojamiento seco, ventilado y sin corrientes, protección nocturna frente a depredadores, espacio y cama profunda."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Diseñar bien el alojamiento de los patos no consiste en copiar un gallinero: los patos no usan perchas altas, ponen huevos en nidales a ras de suelo, generan mucha más humedad que las gallinas y exigen cercados distintos según si crías razas pesadas que no vuelan o patos Muscovy (criollos).** Además, son extremadamente vulnerables a depredadores nocturnos si pasan la noche sin un refugio cerrado y ventilado.

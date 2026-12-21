@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-alimentacion-por-fases-proteina-aminoacidos
   - pavos-espacio-por-ave-nave-parque-cercado
-fuentes:
-  - "The Livestock Conservancy, «Heritage Turkeys»: criterios de razas patrimoniales (apareamiento natural, ciclo de crecimiento lento en pastoreo, capacidad de incubación y crianza natural, resistencia al estrés y capacidad de forrajeo frente a líneas comerciales)."
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: manejo de pavos comerciales de pecho ancho (Broad Breasted White / Bronze), necesidades de pienso de alta proteína, espacio en criadora y engorde, y planificación de lotes."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Elegir entre pavos híbridos de pecho ancho (*Broad Breasted*) y razas patrimoniales (*Heritage*) define desde el primer día tu calendario de engorde, tu gasto en pienso, tus instalaciones y si podrás reproducir tu propia bandada o tendrás que comprar pavipollos cada campaña.** No existe una opción universalmente superior: la mejor elección depende de tu mercado, de tu superficie disponible y de cuánto puedes cobrar por kilo de carne.

@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-agua-bebederos-sin-encharcar-rejilla-drenaje
   - patos-deficiencia-niacina-patitos-prevencion
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Basic Duck Care» y «Duck Housing and Management»: diseño de bebederos, control de humedad de cama, pienso en pellet, ventilación y bioseguridad."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: requerimientos de niacina en patitos, manejo de cama húmeda, alimentación equilibrada y protección contra depredadores."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad frente a aves silvestres y enfermedades de declaración obligatoria."
 ---
 
 **Los patos domésticos son aves rústicas, resistentes y muy agradecidas, pero casi todos los disgustos de un principiante —cama convertida en ciénaga, patitos que dejan de caminar, huevos cubiertos de barro o ataques nocturnos— nacen de los mismos diez errores fáciles de evitar.** Corregirlos desde el primer día transforma por completo el trabajo diario y la rentabilidad de tu corral.

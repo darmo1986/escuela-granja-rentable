@@ -14,7 +14,7 @@ relacionados:
   - muda-gallinas-otono
   - por-que-mis-gallinas-no-ponen-huevos
 fuentes:
-  - "Mississippi State University Extension — Culling Hens (evaluación individual, muda y estimación de su duración) — https://extension.msstate.edu/agriculture/livestock/poultry/culling-hens"
+  - "Mississippi State University Extension — [Culling Hens](https://extension.msstate.edu/agriculture/livestock/poultry/culling-hens) (evaluación individual, muda y estimación de su duración)"
 ---
 
 ## Después de la muda, toca decidir

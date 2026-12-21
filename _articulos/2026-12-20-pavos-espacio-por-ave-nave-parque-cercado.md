@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-arranque-primera-semana-temperatura-agua
   - densidad-pollos-engorde-metro
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: superficie de criadora de 0 a 8 semanas, espacio interior por ave adulta, parque exterior desde los dos meses, riesgo de depredadores y de cabeza negra en sistemas con acceso al suelo, y materiales de cama recomendados."
-  - "Merck Veterinary Manual, «Histomoniasis in Poultry»: las gallinas como reservorio, persistencia de los huevos del nematodo cecal en el suelo y recomendación de no alojar pavos en terrenos contaminados por gallinas."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Calcular bien el espacio de los pavos desde el primer día evita el hacinamiento, la cama húmeda, el picaje y buena parte de los problemas sanitarios que arruinan un lote.** El pavo pasa de ser un pavipollo de pocos gramos a un ave adulta de varios kilos en pocos meses, así que la superficie que le basta en la criadora se queda corta muy pronto en la nave de engorde y en el parque.

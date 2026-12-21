@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
   - avestruces-impactacion-gastrica-causas-prevencion
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): parásitos internos clave del avestruz (nematodo gástrico Libyostrongylus douglassi o wireworm, tenia Houttuynia struthionis) y ectoparásitos (piojos, ácaros y garrapatas), control sanitario y manejo de parques."
-  - "Merck Veterinary Manual, «Chick Management (Ratites)» y «Management of Ratites»: bioseguridad, sistema todo dentro-todo fuera y control sanitario en granjas de ratites."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **El nematodo gástrico** *Libyostrongylus douglassi* **(conocido como gusano de alambre del estómago) es el parásito interno más dañino de las granjas de avestruces: daña la mucosa del proventrículo y la molleja, provoca pérdida de peso, estasis gástrica e impactaciones y puede causar alta mortalidad en polluelos y juveniles si los parques no se rotan ni se controlan.** Junto a la tenia *Houttuynia struthionis* y a los parásitos externos (piojos, ácaros y garrapatas), exige un programa preventivo basado en rotación de parques, higiene y diagnóstico coprológico con el veterinario avícola.
@@ -123,7 +119,7 @@ No. Aplicar antiparasitarios sin diagnóstico favorece resistencias y puede incu
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — parásitos internos (*Libyostrongylus douglassi*, *Houttuynia struthionis*), ectoparásitos y medidas sanitarias.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — parásitos internos (*Libyostrongylus douglassi*, *Houttuynia struthionis*), ectoparásitos y medidas sanitarias.
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) — bioseguridad y sistema todo dentro-todo fuera en ratites.
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — manejo sanitario general en ratites.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.

@@ -10,9 +10,9 @@ imagen_og: "img/blog/enriquecimiento-gallinero-aburrimiento-og.webp"
 imagen_alt: "Gallinas picoteando paja y bañándose en polvo dentro de un corral amplio con perchas de madera"
 actualizado: 2026-12-18
 fuentes:
-  - "Virginia Tech Extension — How Environmental Enrichments in Chicken Houses Can Benefit Producers — https://www.pubs.ext.vt.edu/APSC/apsc-245.html"
-  - "Van Staaveren et al. — A meta-analysis on the effect of environmental enrichment on feather pecking and feather damage in laying hens — https://agris.fao.org/search/en/providers/122436/records/67599a75c7a957febdfe05a9"
-  - "Dixon, Duncan y Mason — The effects of four types of enrichment on feather pecking behaviour in laying hens housed in barren environments — https://atrium.lib.uoguelph.ca/items/49f459d4-353a-468a-8974-2ca1f089ea47"
+  - "Virginia Tech Extension — [How Environmental Enrichments in Chicken Houses Can Benefit Producers](https://www.pubs.ext.vt.edu/APSC/apsc-245.html)"
+  - "Van Staaveren et al. — [A meta-analysis on the effect of environmental enrichment on feather pecking and feather damage in laying hens](https://agris.fao.org/search/en/providers/122436/records/67599a75c7a957febdfe05a9)"
+  - "Dixon, Duncan y Mason — [The effects of four types of enrichment on feather pecking behaviour in laying hens housed in barren environments](https://atrium.lib.uoguelph.ca/items/49f459d4-353a-468a-8974-2ca1f089ea47)"
 relacionados:
   - picaje-ponedoras
   - problemas-gallinero-picaje-huevos-rotos-humedad

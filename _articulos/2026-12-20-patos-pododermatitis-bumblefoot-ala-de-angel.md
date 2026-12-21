@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-espacio-refugio-cercados-depredadores
   - patos-alimentacion-por-fases-niacina-pellet
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: lesiones en patas y piernas por superficies ásperas o abrasivas, listones/rejillas con bordes cortantes y piedras mezcladas en el suelo de los parques de patos."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Nutrition»: transición correcta de proteína de 22 % en iniciación (0–2 semanas) a 16 % en crecimiento y engorde (2–7 semanas) y equilibrio nutricional de patos."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: importancia de cama absorbente seca, suelos adecuados y dieta equilibrada específica para aves acuáticas."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La pododermatitis plantar (*bumblefoot*) y el ala de ángel (*angel wing*) son dos problemas clásicos en patos domésticos que tienen algo muy importante en común: se pueden reducir al mínimo con buen diseño de suelo y una dieta por fases bien ajustada, pero resultan difíciles y costosos de resolver cuando ya están avanzados.**

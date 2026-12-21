@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-incubacion-28-dias-temperatura-humedad
   - pavos-espacio-por-ave-nave-parque-cercado
-fuentes:
-  - "The Livestock Conservancy, «Heritage Turkeys»: apareamiento natural de razas patrimoniales, capacidad de incubación y crianza, selección de reproductores, vida productiva y aptitud de pastoreo."
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: manejo general de pavos, alimentación por fases, espacio y sanidad."
-  - "Merck Veterinary Manual, «Mycoplasma gallisepticum Infection in Poultry»: transmisión vertical a través de huevos fértiles desde reproductores infectados y necesidad de núcleos sanos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Reproducir tus propios pavos patrimoniales permite cerrar el ciclo de la granja y no depender de incubadoras externas cada primavera, pero exige planificar cuatro detalles técnicos: una buena proporción macho/hembra, control del fotoperiodo, nidales seguros en lugares tranquilos y protección física de las hembras durante la monta.** Si falla cualquiera de esos cuatro puntos, la fertilidad se desploma o aparecen heridas serias en el dorso de las pavas.

@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-deformidades-patas-rotacion-tibiotarsal
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): duración de incubación (42 días), zona térmica estrecha (35,9–36,5 °C; referencia habitual 36,2–36,4 °C), humedad relativa baja (18–30 %), objetivo de pérdida de peso del 15 %, volteo de 2 a 12 veces al día y paso a nacedora sin volteo."
-  - "Merck Veterinary Manual, «Chick Management (Ratites)»: relación entre incubación o nacimiento defectuosos, edema neonatal, deformidades de patas y supervivencia temprana."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Incubar huevos de avestruz exige parámetros muy distintos a los de gallina: el ciclo dura 42 días, la temperatura se mueve en una ventana estrecha en torno a 36,2–36,4 °C y la humedad relativa debe mantenerse baja (18–30 %) para que el huevo pierda alrededor del 15 % de su peso inicial antes de nacer.** Si aplicas la temperatura y humedad típicas de pollos, el embrión muere por sobrecalentamiento o el polluelo nace edematoso, débil y con alto riesgo de deformidades de patas.
@@ -148,7 +144,7 @@ Porque el polluelo recién nacido tiene huesos todavía blandos y patas largas; 
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — duración de 42 días, temperatura (35,9–36,5 °C; 36,2 °C), humedad relativa (18–30 %), pérdida de peso del 15 % y volteo.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — duración de 42 días, temperatura (35,9–36,5 °C; 36,2 °C), humedad relativa (18–30 %), pérdida de peso del 15 % y volteo.
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) — relación entre incubación defectuosa, edema neonatal y deformidades de patas.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

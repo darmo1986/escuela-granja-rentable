@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-arranque-primera-semana-temperatura-agua
   - pavos-histomoniasis-cabeza-negra-prevencion
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: manejo de arranque de pavipollos, temperaturas, proteína específica, separación de gallinas, cama seca y edades de mercado."
-  - "Merck Veterinary Manual, «Histomoniasis in Poultry»: transmisión a través de gallinas y lombrices de tierra en pavos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad y enfermedades de declaración obligatoria."
 ---
 
 **Criar pavos por primera vez no es difícil, pero no es «criar pollos grandes»: aplicar al pavipollo las mismas rutinas de un pollo campero suele traducirse en bajas evitables en la primera semana, brotes de cabeza negra o un lote que se come su propio margen en pienso desperdiciado.** Conocer de antemano los diez errores más frecuentes te ahorra dinero, sustos y meses de trabajo perdido desde el primer día.

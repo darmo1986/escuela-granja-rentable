@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-comederos-bebederos-altura-desperdicio
   - pavos-espacio-por-ave-nave-parque-cercado
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: manejo ambiental de pavos, necesidad de agua fresca y limpia permanente, espacio y ventilación."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): fisiología térmica aviar ante calor combinado con humedad relativa alta (ineficacia del jadeo cuando el aire está saturado de humedad)."
 ---
 
 **Los pavos —especialmente los machos pesados en la segunda mitad del engorde— son muy vulnerables al estrés por calor: carecen de glándulas sudoríparas, tienen un plumaje denso y una gran masa muscular que genera mucho calor metabólico, por lo que una ola de calor mal gestionada puede frenar el crecimiento durante días o provocar bajas súbitas por golpe de calor.**
@@ -134,7 +130,7 @@ Colocando todos los bebederos y depósitos a la sombra, enterrando o cubriendo l
 ## Fuentes y referencias
 
 - **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — manejo ambiental, espacio, ventilación y agua fresca permanente en pavos.
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — fisiología aviar ante estrés por calor combinado con alta humedad relativa.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — fisiología aviar ante estrés por calor combinado con alta humedad relativa.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Justin Piper, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bourbon_Red_Turkey.JPG), dominio público.

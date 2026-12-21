@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-cercados-altura-materiales-seguridad
   - bioseguridad-10-puntos-granja
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): espacio en criadora, consecuencias del hacinamiento, ejercicio, diseño de corrales con salida y superficie mínima de los parques de reproductores."
-  - "Merck Veterinary Manual, «Chick Management (Ratites)» y «Management of Ratites»: manejo de polluelos y necesidades de ejercicio."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **El espacio que necesita un avestruz cambia radicalmente con la edad: la FAO recomienda unos 0,5 m² por polluelo en criadora durante las tres primeras semanas, que suben a 0,7 m² hasta las cinco semanas, mientras que un trío de adultos reproductores necesita como mínimo 0,1 ha de parque.** Planificar mal estas superficies provoca hacinamiento, crecimiento lento, picaje, problemas de patas y un aumento de las bajas, con impacto directo en el margen.

@@ -16,10 +16,10 @@ relacionados:
   - moringa-para-aves
   - lenteja-de-agua-lemna
 fuentes:
-  - "Sandilands, Khattak y Houdijk, Poultry Science 105, 106161. PDF del SRUC, página 3, preparación de la cebada, pesaje antes del remojo y distribución húmeda, dieta de base — https://pure.sruc.ac.uk/ws/files/103831033/1-s2.0-S0032579125014014-main.pdf#page=3"
-  - "Universidad Estatal de Montana, Dry Matter and As Fed Conversions, página 1. Definiciones y conversiones de cantidad y de composición entre producto con humedad y base seca — https://animalrange.montana.edu/documents/Asfeddm.pdf"
-  - "National Animal Nutrition Program, páginas 2 y 3. Cálculo de gramos de proteína bruta y conversión entre las dos bases. Se usa solo la aritmética — https://animalnutrition.org/sites/default/files/2022-01/Dry%20Matter%20vs%20As-Fed.pdf#page=2"
-  - "USDA ARS, publicación 344380, resumen técnico del trabajo de Soder y colaboradores (2018). Cinco cereales, comparación del peso fresco y del rendimiento de materia seca en el estudio 1 — https://www.ars.usda.gov/research/publications/publication/?seqNo115=344380"
+  - "[Sandilands, Khattak y Houdijk, Poultry Science 105, 106161](https://pure.sruc.ac.uk/ws/files/103831033/1-s2.0-S0032579125014014-main.pdf#page=3). PDF del SRUC, página 3, preparación de la cebada, pesaje antes del remojo y distribución húmeda, dieta de base"
+  - "Universidad Estatal de Montana, [Dry Matter and As Fed Conversions](https://animalrange.montana.edu/documents/Asfeddm.pdf), página 1. Definiciones y conversiones de cantidad y de composición entre producto con humedad y base seca"
+  - "[National Animal Nutrition Program, páginas 2 y 3](https://animalnutrition.org/sites/default/files/2022-01/Dry%20Matter%20vs%20As-Fed.pdf#page=2). Cálculo de gramos de proteína bruta y conversión entre las dos bases. Se usa solo la aritmética"
+  - "[USDA ARS, publicación 344380](https://www.ars.usda.gov/research/publications/publication/?seqNo115=344380), resumen técnico del trabajo de Soder y colaboradores (2018). Cinco cereales, comparación del peso fresco y del rendimiento de materia seca en el estudio 1"
 ---
 
 Imagina que de un kilo de grano obtienes cinco kilos de forraje. La báscula puede estar bien y, aun así, la bandeja puede contener menos proteína que al inicio. Para comprobarlo necesitas pesar la cosecha y averiguar **qué parte de cada peso corresponde al agua**.

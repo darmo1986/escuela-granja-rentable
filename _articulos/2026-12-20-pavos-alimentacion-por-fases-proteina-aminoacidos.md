@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - leer-etiqueta-pienso-aves
   - reducir-desperdicio-pienso
-fuentes:
-  - "Poultry Hub Australia (University of New England), «Nutrient requirements of turkeys», a partir de Leeson y Summers: proteína bruta, energía metabolizable, lisina, metionina, calcio y fósforo disponible por fase."
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: piensos de iniciación y crecimiento, consumo orientativo y agua."
-  - "Merck Veterinary Manual, «Nutritional Requirements of Poultry»: principios generales de nutrición avícola."
 ---
 
 **El pavo es una de las aves de corral más exigentes en proteína durante las primeras semanas: su pienso de iniciación ronda el 28 % de proteína bruta, y ese nivel baja de forma escalonada hasta cerca del 16 % en la fase final.** Alimentar cada fase con el pienso adecuado —ni más concentrado de lo necesario ni insuficiente— es la forma más directa de controlar el mayor coste de la cría de pavos sin comprometer el crecimiento.

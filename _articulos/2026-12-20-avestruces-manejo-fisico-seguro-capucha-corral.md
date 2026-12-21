@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-cercados-altura-materiales-seguridad
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
-fuentes:
-  - "Merck Veterinary Manual, «Management of Ratites»: sujeción física del avestruz (captura de la cabeza a mano o con cayado, colocación de capucha, mantenimiento de la cabeza por debajo del nivel del cuerpo para impedir la patada frontal, tendencia del ave a retroceder y necesidad de un asistente detrás)."
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): manejo en manga de madera (ostrich crush), uso del cayado de pastor y capucha para calmar al ave, y sujeción segura de polluelos sin dañar las patas ni el cuello."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Un avestruz adulto pesa más de 100 kg y puede lanzar una patada frontal hacia delante y abajo capaz de causar lesiones gravísimas a una persona; además, un mal agarre puede fracturar el cuello, las alas o las patas del propio animal.** Manejar avestruces con seguridad no depende de la fuerza bruta, sino de conocer su mecánica de patada, trabajar en equipo, usar correctamente la capucha y diseñar mangas y pasillos que reduzcan al mínimo el forcejeo.
@@ -118,7 +114,7 @@ Según la FAO, sujetando el cuerpo con una mano por debajo entre las patas y apl
 ## Fuentes y referencias
 
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — sujeción física del avestruz, capucha, posición de la cabeza, riesgo de patada frontal y trabajo con asistente.
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — manga de manejo (*ostrich crush*), cayado, capucha y sujeción segura de polluelos.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — manga de manejo (*ostrich crush*), cayado, capucha y sujeción segura de polluelos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Álvaro de la Paz Franco, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruces_por_la_ventana.jpg), dominio público ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)).

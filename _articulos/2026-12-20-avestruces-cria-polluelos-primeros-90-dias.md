@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
   - avestruces-impactacion-gastrica-causas-prevencion
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): temperatura de criadora (33–35 °C al inicio bajando a 21–23 °C a las 4 semanas), humedad relativa, aprendizaje de bebida y comida, tipos de suelos antideslizantes y elevados, ejercicio diario y manejo de polluelos."
-  - "Merck Veterinary Manual, «Chick Management (Ratites)»: sistema todo dentro-todo fuera, bioseguridad, espacio recomendado hasta 3 meses (100–133 pies² por ave), rechazo al confinamiento en hormigón, ejercicio y prevención de deformidades de patas y dedos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Los primeros 90 días de vida concentran la mayor parte de la mortalidad y de las pérdidas económicas en una granja de avestruces: pasado el tercer mes, las bajas caen drásticamente si el arranque ha sido correcto.** En esta etapa crítica no mandan los medicamentos, sino cinco factores de manejo: temperatura estable sin exceso de humedad, suelo antideslizante que no cause lesiones ni impactaciones, aprendizaje rápido del agua y el pienso, espacio amplio y ejercicio diario.
@@ -162,7 +158,7 @@ La FAO recomienda renovar el agua limpia al menos dos veces al día y aprovechar
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — temperatura de criadora, humedad relativa, agua, suelos antideslizantes, ejercicio diario y manejo de polluelos.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — temperatura de criadora, humedad relativa, agua, suelos antideslizantes, ejercicio diario y manejo de polluelos.
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) — espacio hasta 3 meses, sustratos, ejercicio y prevención de anomalías musculoesqueléticas.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

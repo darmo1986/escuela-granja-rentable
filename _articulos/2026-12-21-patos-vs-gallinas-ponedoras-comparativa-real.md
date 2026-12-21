@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-razas-ponedoras-khaki-campbell-corredor-indio
   - patos-limpieza-cama-ventilacion-control-humedad
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management» y «Basic Duck Care»: mayor consumo y excreción de agua en patos frente a gallinas, necesidades de cama, ventilación, iluminación suplementaria y alojamiento."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: manejo de patos domésticos, mayor humedad de cama frente a pollos, niacina y protección frente a depredadores."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Decidir entre montar una explotación de patos ponedores (como Khaki Campbell o Corredor Indio) o de gallinas ponedoras no se resuelve mirando solo cuántos huevos ponen al año: hay que comparar el consumo de pienso, las horas de limpieza por humedad, la resistencia al frío, el tamaño y precio del huevo y —sobre todo— quién te los va a comprar cada semana.**

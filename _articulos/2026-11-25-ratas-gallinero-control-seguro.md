@@ -10,8 +10,8 @@ imagen_og: "img/blog/ratas-gallinero-control-seguro-og.webp"
 imagen_alt: "Gallinero de madera bien cerrado con malla metálica y el pienso guardado en un recipiente hermético"
 actualizado: 2026-12-17
 fuentes:
-  - "Engormix — Control de roedores en explotaciones avícolas — https://www.engormix.com/avicultura/control-plagas-avicultura/control-roedores-explotaciones-planteles_a53164/"
-  - "Granja Online — ¿Cómo eliminar las ratas en el gallinero? — https://www.granjaonline.es/como-eliminar-las-ratas-en-el-gallinero/"
+  - "Engormix — [Control de roedores en explotaciones avícolas](https://www.engormix.com/avicultura/control-plagas-avicultura/control-roedores-explotaciones-planteles_a53164/)"
+  - "Granja Online — [¿Cómo eliminar las ratas en el gallinero?](https://www.granjaonline.es/como-eliminar-las-ratas-en-el-gallinero/)"
 relacionados:
   - bioseguridad-10-puntos-granja
   - corral-anti-depredadores
@@ -47,7 +47,7 @@ El tercer daño es directo: las ratas roban huevos recién puestos, atacan a los
 
 Ninguna trampa sustituye a un gallinero bien cerrado. La prevención es el trabajo más eficaz y el que dura más. Repasa el gallinero de fuera hacia dentro:
 
-- Inspecciona paredes, suelo, techo, puertas y ventanas buscando agujeros, grietas y rendijas. Un ratón se cuela por un hueco muy pequeño —las guías de control hablan de rendijas de menos de un centímetro—, y una rata roe para agrandar el suyo.
+- Inspecciona paredes, suelo, techo, puertas y ventanas buscando [agujeros, grietas y rendijas](https://www.granjaonline.es/como-eliminar-las-ratas-en-el-gallinero/). Un ratón se cuela por un hueco muy pequeño —las guías de control hablan de rendijas de menos de un centímetro—, y una rata roe para agrandar el suyo.
 - Cubre los huecos con malla metálica de calibre fino, bien fijada, y sella las rendijas con cemento o masilla. Revisa los sellados cada cierto tiempo, porque los roedores son persistentes y abren pasos nuevos.
 - Refuerza el suelo: una solera o una malla metálica enterrada bajo el gallinero impide que entren excavando por debajo.
 - Asegúrate de que las puertas cierran bien, sin hueco por debajo, y de que las ventanas llevan malla metálica.

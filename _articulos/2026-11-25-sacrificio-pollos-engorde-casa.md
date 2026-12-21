@@ -10,9 +10,9 @@ imagen_og: "img/blog/sacrificio-pollos-engorde-casa-og.webp"
 imagen_alt: "Pollos de engorde adultos en un corral amplio con hierba, listos para su manejo final"
 actualizado: 2026-11-25
 fuentes:
-  - "Real Decreto 37/2014, de 24 de enero, protección de los animales en el momento de la matanza (BOE) — https://www.boe.es/buscar/act.php?id=BOE-A-2014-1054&p=20220824&tn=1"
-  - "AESAN — Carne y productos cárnicos — https://www.aesan.gob.es/en/seguridad-alimentaria/higiene-alimentos/carne-carnicos"
-  - "Avicultura.com — Revisión comentada del Real Decreto 1086/2020 de flexibilidad en el sacrificio y comercialización — https://avicultura.com/revision-comentada-del-real-decreto-1086-2020-de-flexibilidad-en-el-sacrificio-y-comercializacion-y-su-aplicacion-en-las-aves-rurales/"
+  - "[Real Decreto 37/2014, de 24 de enero](https://www.boe.es/buscar/act.php?id=BOE-A-2014-1054&p=20220824&tn=1), protección de los animales en el momento de la matanza (BOE)"
+  - "AESAN — [Carne y productos cárnicos](https://www.aesan.gob.es/en/seguridad-alimentaria/higiene-alimentos/carne-carnicos)"
+  - "Avicultura.com — Revisión comentada del Real Decreto 1086/2020 de flexibilidad en el sacrificio y comercialización"
 relacionados:
   - cuanto-cuesta-criar-100-pollos-engorde
   - renovar-lotes-ponedoras-pollos-engorde
@@ -39,11 +39,11 @@ Si ves aves enfermas, con diarrea, respiración dificultosa o una mortalidad que
 
 ## Qué dice la norma en España
 
-En España, la protección de los animales en el momento de la matanza se rige por el Reglamento (CE) n.º 1099/2009 y por el Real Decreto 37/2014, de 24 de enero. Este real decreto establece que la matanza debe realizarla únicamente personal con el nivel de competencia adecuado, sin causar a los animales dolor, angustia o sufrimiento evitable. No basta, por tanto, con tener buena voluntad: la norma prevé certificados de competencia y controles oficiales.
+En España, la protección de los animales en el momento de la matanza se rige por el Reglamento (CE) n.º 1099/2009 y por el [Real Decreto 37/2014, de 24 de enero](https://www.boe.es/buscar/act.php?id=BOE-A-2014-1054&p=20220824&tn=1). Este real decreto establece que la matanza debe realizarla únicamente personal con el nivel de competencia adecuado, sin causar a los animales dolor, angustia o sufrimiento evitable. No basta, por tanto, con tener buena voluntad: la norma prevé certificados de competencia y controles oficiales.
 
 Los requisitos administrativos concretos de la matanza para consumo doméstico privado los fija el órgano competente de cada comunidad autónoma. Lo que vale en una comunidad puede no valer igual en otra, y la única forma segura de saberlo es preguntar antes a la autoridad competente de tu comunidad o a tu veterinario oficial.
 
-Hay que distinguir además dos situaciones muy distintas. Una es el autoconsumo privado, en el que la carne es solo para tu casa. Otra es vender o suministrar a tiendas o restaurantes: en ese caso la carne debe proceder de un matadero autorizado, con inspección oficial, salvo las excepciones expresamente autorizadas. El Real Decreto 1086/2020 permite en determinados casos el sacrificio en la propia explotación y el suministro directo de pequeñas cantidades, pero solo para ciertos sistemas de cría, con autorización previa y con límites de cantidad. No es una autorización general para sacrificar y vender en casa.
+Hay que distinguir además dos situaciones muy distintas. Una es el autoconsumo privado, en el que la carne es solo para tu casa. Otra es vender o suministrar a tiendas o restaurantes: en ese caso la carne debe proceder de un matadero autorizado, con inspección oficial, salvo las excepciones expresamente autorizadas. El Real Decreto 1086/2020 permite en determinados casos el sacrificio en la propia explotación y el [suministro directo de pequeñas cantidades](https://www.aesan.gob.es/en/seguridad-alimentaria/higiene-alimentos/carne-carnicos), pero solo para ciertos sistemas de cría, con autorización previa y con límites de cantidad. No es una autorización general para sacrificar y vender en casa.
 
 ## El matadero autorizado: la opción principal recomendada
 

@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-enteritis-viral-peste-pato-bioseguridad
   - patos-forrajeo-huerta-estanques-sistemas-integrados
-fuentes:
-  - "Merck Veterinary Manual, «Avian Influenza in Poultry and Wild Birds»: papel de aves acuáticas silvestres (Anseriformes) como reservorio natural, infección a menudo subclínica o con signos variables en patos domésticos, bioseguridad y declaración obligatoria."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry»: diagnóstico diferencial vírico y protocolo de declaración obligatoria."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Basic Duck Care» y «Duck Housing and Management»: bioseguridad, agua potable limpia y separación de aves silvestres."
 ---
 
 **Los patos ocupan un lugar único —y especialmente delicado— en la epidemiología de la gripe aviar (influenza aviar): mientras en gallinas y pavos las cepas de alta patogenicidad suelen provocar mortalidad fulminante casi de inmediato, en patos domésticos la infección puede cursar a veces con signos discretos o incluso pasar casi inadvertida mientras excretan virus al entorno.** Por eso las autoridades sanitarias de todo el mundo prestan una atención extrema a las explotaciones de aves acuáticas y exigen separarlas de las aves silvestres y de las gallinas.

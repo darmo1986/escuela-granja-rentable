@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-razas-carne-pekin-vs-muscovy-criollo
   - patos-arranque-criadora-temperatura-primeras-semanas
-fuentes:
-  - "Texas A&M AgriLife Extension, «Incubating and Hatching Eggs»: periodo de incubación de 28 días en pato común frente a 35 días en pato Muscovy (criollo), temperatura en aire forzado (37,5 °C / 99,5 °F), humedad relativa, volteo y cese del volteo en los últimos 3 días."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: manejo higiénico de huevos y alojamiento de patos."
-  - "Merck Veterinary Manual, «Omphalitis in Poultry» (abril 2024): prevención de infecciones umbilicales y del saco vitelino mediante higiene de huevos e incubadoras."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Incubar huevos de pato tiene dos reglas que ningún criador puede confundir: los patos domésticos comunes (Pekín, Khaki Campbell, Corredor Indio, Rouen) tardan 28 días en nacer, mientras que el pato Muscovy o criollo (*Cairina moschata*) tarda 35 días —una semana entera más— y no debe mezclarse en la misma bandeja de nacimiento.** Además, los huevos de aves acuáticas son mucho más propensos a ensuciarse de barro en el nidal y exigen una humedad ligeramente superior y una eclosión mucho más lenta y paciente que la del pollito de gallina.
@@ -132,7 +127,7 @@ Solo si los cargas con 7 días de diferencia (primero los Muscovy y 7 días desp
 
 - **Texas A&M AgriLife Extension:** [Incubating and Hatching Eggs](https://agrilifeextension.tamu.edu/library/agricultural-business/incubating-and-hatching-eggs/) — duración de 28 días en pato común y 35 días en Muscovy, temperatura, humedad y volteo.
 - **Cornell University Duck Research Laboratory:** [Duck Housing and Management](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-laboratory/duck-housing-and-management) — higiene de nidales y alojamiento de patos.
-- **Merck Veterinary Manual:** [Omphalitis in Poultry](https://www.merckvetmanual.com/poultry/omphalitis/omphalitis-in-poultry) — prevención de infecciones umbilicales mediante higiene de huevos e incubadoras.
+- **Merck Veterinary Manual:** [Omphalitis in Poultry](https://www.merckvetmanual.com/poultry/omphalitis/omphalitis-in-poultry) (revisión de abril de 2024) — prevención de infecciones umbilicales mediante higiene de huevos e incubadoras.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Judgefloro, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:01046jfDulong_Malabon_Inaon_Pulilan_Bulacan_Landmarksfvf_04.jpg), dominio público ([CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)).

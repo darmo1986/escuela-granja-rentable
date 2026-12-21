@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-razas-carne-pekin-vs-muscovy-criollo
   - bioseguridad-10-puntos-granja
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Domestic Ducks»: razas ponedoras, Khaki Campbell e Indian Runner, y puesta."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: temperatura, espacio por ave, suelo, cercados y cama."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Nutrition» y «Basic Duck Care»: alimentación, agua y requisitos básicos."
-  - "Merck Veterinary Manual, «Avian Influenza in Poultry and Wild Birds» y «Newcastle Disease in Poultry»: enfermedades de declaración obligatoria."
 ---
 
 **Si tu objetivo son los huevos, las razas de pato ponedoras como la Khaki Campbell y la Corredora India (Indian Runner) son la elección lógica: según el Laboratorio de Investigación de Patos de la Universidad de Cornell, estas razas pueden poner más de 230 huevos al año y, en algunos casos, más de 300.** Son aves de menor tamaño corporal que los patos de carne, y su rentabilidad depende de mantener una puesta constante con una alimentación, un alojamiento y una higiene bien planificados.

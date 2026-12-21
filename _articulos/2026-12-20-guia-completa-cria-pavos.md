@@ -22,11 +22,6 @@ relacionados:
   - bioseguridad-10-puntos-granja
   - leer-etiqueta-pienso-aves
   - ventilacion-amoniaco-gallinero
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: espacio en criadora y nave, temperatura de arranque, cama, agua y bioseguridad."
-  - "Poultry Hub Australia (University of New England) a partir de Leeson y Summers, «Nutrient requirements of turkeys»: niveles de proteína bruta, energía metabolizable, lisina, metionina, calcio y fósforo por fase."
-  - "Merck Veterinary Manual, «Histomoniasis in Poultry» (Blackhead Disease): transmisión por Heterakis gallinarum, mortalidad en pavos y separación respecto a gallinas."
-  - "Merck Veterinary Manual, «Avian Influenza in Poultry and Wild Birds» y «Newcastle Disease in Poultry»: vigilancia de enfermedades de declaración obligatoria y bioseguridad."
 ---
 
 **Criar pavos con buenos resultados exige respetar tres reglas desde el primer día: un arranque térmico preciso (37,5–38 °C a nivel del pavipollo), un pienso específico de pavos con 26–28 % de proteína en las primeras semanas y separación estricta respecto a las gallinas para evitar la histomoniasis.** Quien trata al pavo como si fuera una gallina grande suele perder el lote antes del tercer mes o disparar el coste del pienso sin entender por qué.
