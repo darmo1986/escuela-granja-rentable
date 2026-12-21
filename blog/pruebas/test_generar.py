@@ -267,6 +267,18 @@ class Generador(unittest.TestCase):
         errores = generar.generar(self.tmp)
         self.assertTrue(any("pollos de engorde" in e for e in errores))
 
+    def test_termino_en_url_de_fuente_no_bloquea_texto_editorial(self):
+        url = "https://mytexas.ag.tamu.edu/publications/the-home-broiler-flock/"
+        post(self.tmp, "2026-11-02-fuente-tecnica.md", borrador="false",
+             _cuerpo=f"Consulta [Texas A&M]({url}) sobre pollos de engorde.")
+        self.assertEqual(generar.generar(self.tmp), [])
+        html = (self.tmp / "blog" / "fuente-tecnica.html").read_text(encoding="utf-8")
+        self.assertIn(f'href="{url}"', html)
+        post(self.tmp, "2026-11-03-termino-visible.md", borrador="false",
+             fecha="2026-11-03", _cuerpo="No uses la palabra broiler en el texto editorial.")
+        errores = generar.generar(self.tmp)
+        self.assertTrue(any("pollos de engorde" in e for e in errores))
+
     def test_markdown_roto_no_toca_el_html(self):
         (self.tmp / "_articulos" / "roto.md").write_text("sin datos\n", encoding="utf-8")
         (self.tmp / "blog" / "index.html").write_text("NO-TOCAR", encoding="utf-8")
