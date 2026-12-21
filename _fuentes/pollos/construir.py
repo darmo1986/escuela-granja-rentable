@@ -185,7 +185,7 @@ def md_a_html(cuerpo, en_linea):
 
 def figura(medio, credito_html, esc, segunda=False):
     foto = medio["foto2" if segunda else "foto"]
-    alt = medio["alt2" if segunda else "alt"]
+    alt = medio["alt2"] if segunda else medio.get("alt_cuerpo", medio["alt"])
     w = medio["w2" if segunda else "w"]
     h = medio["h2" if segunda else "h"]
     credito = medio["credito2" if segunda else "credito"]
@@ -334,7 +334,7 @@ def tarjetas(fichas, medios, razas):
         html.append(
             f'<article class="raza">\n<div class="raza-media"><figure>\n'
             f'<a href="pollos/{slug}.html"><img src="{m["foto"]}" width="{m["w"]}" height="{m["h"]}" '
-            f'loading="lazy" alt="{razas.esc(m["alt"])}"></a>\n'
+            f'loading="lazy" alt="{razas.esc(m.get("alt_cuerpo", m["alt"]))}"></a>\n'
             f"<figcaption>{pie}</figcaption>\n</figure></div>\n"
             f'<div class="raza-body">\n<h2><a href="pollos/{slug}.html">{razas.esc(m["nombre"])}</a></h2>\n'
             f"<p>{razas.esc(extracto(razas.intro(fichas[slug]), razas.meta_desc))}</p>\n"

@@ -7,6 +7,7 @@ fecha: 2026-12-20
 actualizado: 2026-12-20
 borrador: false
 autor: "Juan Pablo González García"
+imagen_alt_cuerpo: "Tres polluelos de avestruz con plumón moteado sobre la hierba"
 imagen: "img/blog/avestruces-cria-polluelos-primeros-90-dias.webp"
 imagen_og: "img/blog/avestruces-cria-polluelos-primeros-90-dias-og.webp"
 imagen_alt: "Dos polluelos de avestruz común con plumón moteado caminando y picoteando sobre hierba"

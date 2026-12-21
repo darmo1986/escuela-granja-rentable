@@ -6,6 +6,7 @@ categoria: engorde
 fecha: 2026-11-05
 actualizado: 2026-12-19
 borrador: false
+imagen_alt_cuerpo: "Portada verde con el texto «Manna Pro Fresh Flakes»"
 imagen: "img/blog/manna-pro-fresh-flakes-cama-pino-engorde.webp"
 imagen_og: "img/blog/manna-pro-fresh-flakes-cama-pino-engorde-og.webp"
 imagen_alt: "Virutas de pino Manna Pro Fresh Flakes para cama de gallinero"

@@ -6,6 +6,7 @@ categoria: ponedoras
 fecha: 2026-11-05
 actualizado: 2026-12-19
 borrador: false
+imagen_alt_cuerpo: "Portada verde del bebedero Lil’Clucker"
 imagen: "img/blog/lilclucker-bebedero-automatico-vasos-ponedoras.webp"
 imagen_og: "img/blog/lilclucker-bebedero-automatico-vasos-ponedoras-og.webp"
 imagen_alt: "Copas automáticas naranjas Lil'Clucker para bebedero de gallinas"

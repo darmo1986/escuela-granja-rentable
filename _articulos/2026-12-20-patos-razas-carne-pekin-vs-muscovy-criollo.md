@@ -7,6 +7,7 @@ fecha: 2026-12-20
 actualizado: 2026-12-20
 borrador: false
 autor: "Juan Pablo González García"
+imagen_alt_cuerpo: "Patos Pekín blancos en la orilla y en el agua de un estanque"
 imagen: "img/blog/patos-razas-carne-pekin-vs-muscovy-criollo.webp"
 imagen_og: "img/blog/patos-razas-carne-pekin-vs-muscovy-criollo-og.webp"
 imagen_alt: "Patos Pekín blancos junto a un estanque, uno de pie en el borde y otro dentro del agua"

@@ -7,6 +7,7 @@ fecha: 2026-12-21
 actualizado: 2026-12-21
 borrador: false
 autor: "Juan Pablo González García"
+imagen_alt_cuerpo: "Gazapos de pelaje claro con los ojos cerrados, sostenidos en las manos de una persona"
 imagen: "img/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.webp"
 imagen_og: "img/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana-og.webp"
 imagen_alt: "Gazapos recién nacidos de conejo californiano, sin pelo y con los ojos cerrados, sostenidos juntos en las manos de una persona"

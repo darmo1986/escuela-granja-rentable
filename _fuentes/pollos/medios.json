@@ -2,6 +2,7 @@
   "perfiles": {
     "blanco": {
       "alt": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
+      "alt_cuerpo": "Pollos de engorde blancos de tipo comercial en un corral (imagen ilustrativa)",
       "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
       "foto": "img/pollos/broiler-blanco-comercial.webp",
       "w": 1600,

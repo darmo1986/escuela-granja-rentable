@@ -5,7 +5,9 @@ descripcion: "Calcula alimento dividido entre ganancia de peso y distingue inges
 categoria: "alimentacion"
 fecha: "2026-11-07"
 borrador: false
-imagen: "img/blog/alimento-casero-vs-balanceado.webp"
+imagen_credito: "Foto: Bob Nichols, USDA, dominio público ([PD-USGov-USDA](https://commons.wikimedia.org/wiki/Template:PD-USGov-USDA)) y [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20130822-OC-RBN-2964_(9682284804).jpg) Imagen adaptada de tamaño y encuadre."
+imagen_alt_cuerpo: "Pollos de engorde blancos comiendo en una línea de comederos rojos"
+imagen: "img/blog/alimentacion-pollos-engorde-fases.webp"
 imagen_og: "img/blog/alimento-casero-vs-balanceado-og.webp"
 imagen_alt: "Gallina marrón junto a un comedero con grano y verduras en una granja"
 relacionados:

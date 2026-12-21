@@ -6,6 +6,7 @@ categoria: ponedoras
 fecha: 2026-10-29
 actualizado: 2026-11-01
 borrador: false
+imagen_alt_cuerpo: "Varias gallinas beben de un bebedero rojo con depósito transparente"
 imagen: img/blog/agua-verano-gallinas-calidad-cantidad.webp
 imagen_og: img/blog/agua-verano-gallinas-calidad-cantidad-og.webp
 imagen_alt: "Gallina bebiendo agua fresca en verano"

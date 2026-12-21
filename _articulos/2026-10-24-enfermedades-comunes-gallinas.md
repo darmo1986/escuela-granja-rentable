@@ -6,6 +6,7 @@ categoria: salud
 fecha: 2026-10-24
 actualizado: 2026-12-17
 borrador: false
+imagen_alt_cuerpo: "Una persona con bata, guantes y estetoscopio examina una gallina sobre una mesa"
 imagen: "img/blog/enfermedades-comunes-gallinas.webp"
 imagen_og: "img/blog/enfermedades-comunes-gallinas-og.webp"
 imagen_alt: "Veterinario revisando gallina enferma en granja"

@@ -5,6 +5,7 @@ descripcion: "Cómo detectar ratas, cerrarles el paso y controlarlas sin poner e
 categoria: salud
 fecha: 2026-11-25
 borrador: false
+imagen_alt_cuerpo: "Gallina marrón entre cercas de malla junto a un gallinero de madera"
 imagen: "img/blog/ratas-gallinero-control-seguro.webp"
 imagen_og: "img/blog/ratas-gallinero-control-seguro-og.webp"
 imagen_alt: "Gallinero de madera bien cerrado con malla metálica y el pienso guardado en un recipiente hermético"

@@ -6,6 +6,7 @@ categoria: ponedoras
 fecha: 2026-11-05
 actualizado: 2026-12-19
 borrador: false
+imagen_alt_cuerpo: "Portada verde con el texto «Land Guard Hardware Cloth»"
 imagen: "img/blog/land-guard-19-gauge-hardware-cloth-qt070.webp"
 imagen_og: "img/blog/land-guard-19-gauge-hardware-cloth-qt070-og.webp"
 imagen_alt: "Malla metálica soldada Land Guard de media pulgada para gallinero"

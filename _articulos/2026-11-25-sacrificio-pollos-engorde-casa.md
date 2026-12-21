@@ -5,6 +5,7 @@ descripcion: "Cuándo está listo el lote, qué dice la norma sobre el autoconsu
 categoria: engorde
 fecha: 2026-11-25
 borrador: false
+imagen_alt_cuerpo: "Pollos blancos detrás de una malla junto a un letrero que dice «BIO»"
 imagen: "img/blog/sacrificio-pollos-engorde-casa.webp"
 imagen_og: "img/blog/sacrificio-pollos-engorde-casa-og.webp"
 imagen_alt: "Pollos de engorde adultos en un corral amplio con hierba, listos para su manejo final"

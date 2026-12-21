@@ -5,7 +5,8 @@ descripcion: "Agua en pollos de engorde: bebederos por edad, altura, limpieza di
 categoria: engorde
 fecha: 2026-12-12
 borrador: false
-imagen: "img/blog/agua-gallinas-ponedoras.webp"
+imagen_alt_cuerpo: "Pollos de engorde blancos junto a una línea de bebederos en el galpón"
+imagen: "img/blog/cuanto-cuesta-criar-100-pollos.webp"
 imagen_og: "img/blog/agua-gallinas-ponedoras-og.webp"
 imagen_alt: "Pollos de engorde bebiendo agua limpia en bebederos dentro del galpón"
 relacionados:

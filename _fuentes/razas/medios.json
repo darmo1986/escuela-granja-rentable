@@ -299,6 +299,7 @@
  "euskal-oiloa": {
   "nombre": "Euskal Oiloa",
   "alt": "Grupo de Euskal Oiloa: gallo rojo con cinco gallinas bajo un árbol",
+  "alt_cuerpo": "Gallo rojizo y varias gallinas Euskal Oiloa a la sombra de un árbol",
   "credito": {
    "autor": "Joxemai",
    "licencia": "CC BY-SA 3.0",
@@ -843,6 +844,7 @@
   "h1": "Gallina Dorking",
   "titulo": "Gallina Dorking: origen, puesta y cuidados | Granja Rentable",
   "alt": "Gallina Dorking gris plateada, con el quinto dedo visible en la pata levantada",
+  "alt_cuerpo": "Gallina Dorking gris plateada con una pata levantada y una anilla azul en la otra",
   "credito": {
    "autor": "3268zauber",
    "licencia": "CC BY-SA 3.0",
@@ -955,6 +957,7 @@
   "nombre": "Extremeña Azul",
   "titulo": "Gallina Extremeña Azul: huevo y puesta | Granja Rentable",
   "alt": "Ejemplares de la raza Extremeña Azul",
+  "alt_cuerpo": "Gallina Extremeña Azul de plumaje gris en primer plano, con otras gallinas al fondo",
   "credito": {
    "autor": "Rufonavarro",
    "licencia": "CC0 1.0",

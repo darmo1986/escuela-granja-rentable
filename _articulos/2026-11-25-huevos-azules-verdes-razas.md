@@ -5,6 +5,7 @@ descripcion: "Distingue Araucana, Ameraucana y Cream Legbar, descubre de dónde 
 categoria: ponedoras
 fecha: 2026-11-25
 borrador: false
+imagen_alt_cuerpo: "Huevos de varios colores sobre una tela en una mesa de madera"
 imagen: "img/blog/huevos-azules-verdes-razas.webp"
 imagen_og: "img/blog/huevos-azules-verdes-razas-og.webp"
 imagen_alt: "Huevos azules y verdes en un nido de paja junto a una gallina de plumaje moteado"

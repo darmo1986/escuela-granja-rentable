@@ -5,6 +5,7 @@ descripcion: "Sexado por plumas, por cloaca y por comportamiento: qué métodos 
 categoria: incubacion
 fecha: 2026-11-25
 borrador: false
+imagen_alt_cuerpo: "Pollitos de plumón amarillo agrupados en primer plano"
 imagen: "img/blog/sexado-pollitos-gallo-gallina.webp"
 imagen_og: "img/blog/sexado-pollitos-gallo-gallina-og.webp"
 imagen_alt: "Dos pollitos amarillos de pocos días sobre paja, observados de cerca en una mano"

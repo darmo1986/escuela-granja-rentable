@@ -481,7 +481,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     w, h = dims
     alt_og = medio["alt"]
     foto = (f'<figure class="enf-fig raza-foto">\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
-            f'alt="{esc(medio["alt"])}" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px">\n'
+            f'alt="{esc(medio.get("alt_cuerpo", medio["alt"]))}" fetchpriority="high" decoding="async" style="width:100%;height:auto;border-radius:12px">\n'
             f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>')
     ld = {
         "@context": "https://schema.org", "@type": "Article",
@@ -974,7 +974,7 @@ def pagina_colores(fichas, medios, dims, piezas):
             medio = medios[slug]
             foto = (
                 f'<figure>\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
-                f'alt="{esc(medio["alt"])}" loading="lazy" decoding="async">\n'
+                f'alt="{esc(medio.get("alt_cuerpo", medio["alt"]))}" loading="lazy" decoding="async">\n'
                 f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>\n'
             )
             break
@@ -1055,7 +1055,7 @@ def bloque_hub(fichas, medios, dims):
         clases = " ".join(etiquetas)
         marca = '<p class="raza-etiqueta">Raza española y autóctona</p>\n' if "espanola" in etiquetas else ""
         w, h = dims[slug]
-        media = (f'<figure>\n<a href="razas/{slug}.html"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{esc(m["alt"])}"></a>\n'
+        media = (f'<figure>\n<a href="razas/{slug}.html"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{esc(m.get("alt_cuerpo", m["alt"]))}"></a>\n'
                  f'<figcaption>{credito_html(m["credito"])}</figcaption>\n</figure>\n')
         tarjetas.append(
             f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media">{media}</div>\n'

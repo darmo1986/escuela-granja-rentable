@@ -5,7 +5,8 @@ descripcion: "Cómo proteger a los pollos de engorde del frío según su edad: t
 categoria: engorde
 fecha: 2026-12-05
 borrador: false
-imagen: "img/blog/densidad-pollos-engorde-metro-envato.webp"
+imagen_alt_cuerpo: "Pollitos alrededor de un bebedero bajo una lámpara de calor"
+imagen: "img/blog/coccidiosis-pollitos.webp"
 imagen_og: "img/blog/densidad-pollos-engorde-metro-envato-og.webp"
 imagen_alt: "Pollos de engorde sobre cama en el galpón durante días fríos"
 relacionados:

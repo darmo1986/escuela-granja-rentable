@@ -5,6 +5,7 @@ descripcion: "Perchas, baños de polvo y forrajeo: ideas sencillas para que tus 
 categoria: ponedoras
 fecha: 2026-11-25
 borrador: false
+imagen_alt_cuerpo: "Una gallina marrón se baña en tierra y levanta polvo con las alas"
 imagen: "img/blog/enriquecimiento-gallinero-aburrimiento.webp"
 imagen_og: "img/blog/enriquecimiento-gallinero-aburrimiento-og.webp"
 imagen_alt: "Gallinas picoteando paja y bañándose en polvo dentro de un corral amplio con perchas de madera"

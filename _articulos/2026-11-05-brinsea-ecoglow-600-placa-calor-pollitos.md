@@ -6,6 +6,7 @@ categoria: engorde
 fecha: 2026-11-05
 actualizado: 2026-12-19
 borrador: false
+imagen_alt_cuerpo: "Portada verde con el texto «Brinsea EcoGlow Safety 600»"
 imagen: "img/blog/brinsea-ecoglow-safety-600-opinion.webp"
 imagen_og: "img/blog/brinsea-ecoglow-safety-600-opinion-og.webp"
 imagen_alt: "Placa de calor Brinsea EcoGlow Safety 600 para pollitos"

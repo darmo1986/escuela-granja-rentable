@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-12-16
 actualizado: 2026-12-17
 borrador: false
+imagen_alt_cuerpo: "Gallina marrón frente a una mano que le ofrece granos de maíz"
 imagen: "img/blog/gallinas-solo-maiz.webp"
 imagen_og: "img/blog/gallinas-solo-maiz-og.webp"
 imagen_alt: "Gallinas ponedoras comiendo grano en el comedero del gallinero"

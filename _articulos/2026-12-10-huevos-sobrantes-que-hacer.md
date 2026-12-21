@@ -5,6 +5,7 @@ descripcion: "Calcula cuántos huevos aptos te sobran, conserva bien los que vas
 categoria: negocios
 fecha: 2026-12-10
 borrador: false
+imagen_alt_cuerpo: "Huevos en una huevera verde sobre una mesa de madera, con uno abierto"
 imagen: "img/blog/negocio-venta-huevos-consumo.webp"
 imagen_og: "img/blog/negocio-venta-huevos-consumo-og.webp"
 imagen_alt: "Huevos frescos de gallina en una huevera de cartón listos para repartir entre vecinos"

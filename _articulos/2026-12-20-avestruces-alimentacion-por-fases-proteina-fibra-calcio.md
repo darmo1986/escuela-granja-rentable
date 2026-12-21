@@ -7,6 +7,7 @@ fecha: 2026-12-20
 actualizado: 2026-12-20
 borrador: false
 autor: "Juan Pablo González García"
+imagen_alt_cuerpo: "Avestruces junto a un comedero de madera en un corral al aire libre"
 imagen: "img/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.webp"
 imagen_og: "img/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio-og.webp"
 imagen_alt: "Grupo de avestruces de granja comiendo en un comedero de madera bajo una malla de sombra"
