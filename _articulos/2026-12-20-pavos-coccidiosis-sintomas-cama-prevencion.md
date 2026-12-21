@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-arranque-primera-semana-temperatura-agua
   - coccidiosis-pollitos
-fuentes:
-  - "Merck Veterinary Manual, «Coccidiosis in Poultry»: especies de Eimeria patógenas en pavos, esporulación de ooquistes (1–2 días a 21–32 °C con humedad y oxígeno), periodo prepatente (4–6 días), signos clínicos, transmisión y resistencia ambiental."
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: pienso de iniciación específico para pavos, por qué el iniciador de pollitos es un mal sustituto debido a la especificidad de especie de los protozoos, incompatibilidad entre vacunación en incubadora y pienso medicado, limpieza diaria de comederos y bebederos, y cama de viruta."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La coccidiosis en pavipollos es una enfermedad intestinal causada por protozoos del género** *Eimeria* **que aparece sobre todo en las primeras ocho semanas de vida y puede provocar diarrea intensa, retraso del crecimiento y alta mortalidad.** La humedad de la cama, la temperatura de la criadora y errores básicos de manejo —como usar pienso de iniciación de pollitos o combinar vacunación con pienso medicado— multiplican el riesgo de brote.

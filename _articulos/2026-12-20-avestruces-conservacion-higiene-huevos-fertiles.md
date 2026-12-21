@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-reproduccion-trios-celo-temporada-puesta
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): recogida temprana de huevos en nidos de arena, contaminación por suelo húmedo y heces, conservación previa a 15–18 °C, límite práctico de almacenamiento antes de incubar, prevención de condensación y control higiénico."
-  - "Merck Veterinary Manual, «Chick Management (Ratites)»: impacto de las prácticas de incubación e higiene sobre la supervivencia y sanidad de los polluelos recién nacidos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La contaminación bacteriana y fúngica de un huevo de avestruz casi siempre ocurre en los primeros minutos tras la puesta —mientras la cáscara se enfría sobre arena sucia o barro— o por un lavado mal hecho antes de entrar en la incubadora.** Como cada huevo fértil representa una parte relevante de la producción anual de una hembra, perder huevos por mala higiene o almacenamiento incorrecto golpea directamente la rentabilidad de la explotación.
@@ -129,7 +125,7 @@ Con lápiz blando (no rotulador tóxico), anota el identificador del parque o tr
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — recogida de huevos, conservación a 15–18 °C, higiene, almacenamiento previo y preparación de incubación.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — recogida de huevos, conservación a 15–18 °C, higiene, almacenamiento previo y preparación de incubación.
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) — relación entre higiene de incubación y supervivencia temprana de polluelos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

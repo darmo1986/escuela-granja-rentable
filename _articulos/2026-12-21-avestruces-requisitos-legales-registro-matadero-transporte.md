@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-inversion-inicial-costes-margen-real
   - avestruces-newcastle-gripe-aviar-protocolo-alerta
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): identificación de animales, control sanitario, bienestar en el transporte vivo y sacrificio en mataderos adaptados para ratites."
-  - "Merck Veterinary Manual, «Management of Ratites»: identificación, manejo, transporte seguro y control veterinario."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: vigilancia sanitaria y enfermedades de declaración obligatoria."
 ---
 
 **Antes de comprar tus primeros avestruces o levantar cercados, el paso legal es exactamente el mismo en España, en la Unión Europea y en cualquier país de América Latina: verificar el uso ganadero del terreno, tramitar el registro oficial de explotación de ratites y confirmar qué matadero autorizado y qué transportista de animales vivos pueden dar servicio a tu finca.** Montar la granja primero y «arreglar los papeles después» suele terminar en sanciones, imposibilidad de mover animales con guía sanitaria o incapacidad legal de vender carne.
@@ -118,7 +114,7 @@ Aislar de inmediato a las aves, inmovilizar entradas y salidas de la granja y av
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — identificación, transporte de avestruces vivos, manejo en matadero y control sanitario.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — identificación, transporte de avestruces vivos, manejo en matadero y control sanitario.
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — identificación, manejo, transporte y bioseguridad.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

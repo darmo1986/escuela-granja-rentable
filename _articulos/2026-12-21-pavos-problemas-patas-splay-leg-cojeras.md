@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-arranque-primera-semana-temperatura-agua
   - pavos-cama-viruta-humedad-pododermatitis
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: manejo de suelos de arranque para evitar patas abiertas (splay leg), cama limpia, espacio y nutrición equilibrada en pavos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: vigilancia sanitaria y enfermedades de declaración obligatoria."
 ---
 
 **Los problemas de patas son una de las causas más frecuentes de bajas, sufrimiento animal y descarte de canales en pavos, especialmente en líneas pesadas de pecho ancho.** Un pavo que cojea no llega bien al comedero ni al bebedero, pierde peso, sufre picaje por parte de sus compañeros y pasa demasiado tiempo tumbado sobre la cama húmeda, lo que desemboca en ampollas pectorales y decomisos. La buena noticia es que la inmensa mayoría de estos problemas se pueden reducir en gran medida corrigiendo el suelo de arranque, la cama, la nutrición mineral y el espacio.

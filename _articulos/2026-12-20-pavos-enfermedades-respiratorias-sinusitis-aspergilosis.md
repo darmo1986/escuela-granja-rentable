@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-coccidiosis-sintomas-cama-prevencion
   - aspergilosis-aves
-fuentes:
-  - "Merck Veterinary Manual, «Mycoplasma gallisepticum Infection in Poultry» (revisión de septiembre de 2025): mayor sensibilidad del pavo, sinusitis infecciosa con inflamación de los senos infraorbitarios, transmisión vertical y horizontal, aerosoles, fómites y pérdidas productivas."
-  - "Merck Veterinary Manual, «Aspergillosis in Poultry»: neumonía de la criadora por Aspergillus fumigatus y otras especies, inhalación de esporas en cama húmeda que luego se seca y remueve, signos respiratorios y nerviosos, falta de contagio entre aves y ausencia de tratamiento curativo eficaz."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades respiratorias y sistémicas de declaración obligatoria."
 ---
 
 **El aparato respiratorio del pavo es especialmente sensible al polvo, al amoniaco, a las esporas de hongos y a bacterias como** *Mycoplasma gallisepticum***, que en esta especie provoca la conocida sinusitis infecciosa.** Prevenir estos cuadros depende sobre todo de tres factores que están en tu mano desde el primer día: cama limpia y sin moho, ventilación bien regulada y bioseguridad estricta para no introducir aves portadoras.
@@ -194,7 +190,7 @@ Aísla a las aves afectadas, revisa ventilación, cama y agua, y consulta al vet
 
 ## Fuentes y referencias
 
-- **Merck Veterinary Manual:** [Mycoplasma gallisepticum Infection in Poultry](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry) — sinusitis infecciosa en pavos, transmisión, signos clínicos e impacto productivo.
+- **Merck Veterinary Manual:** [Mycoplasma gallisepticum Infection in Poultry](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry) (revisión de septiembre de 2025) — sinusitis infecciosa en pavos, transmisión, signos clínicos e impacto productivo.
 - **Merck Veterinary Manual:** [Aspergillosis in Poultry](https://www.merckvetmanual.com/poultry/aspergillosis/aspergillosis-in-poultry) — neumonía de la criadora, esporas en cama, signos clínicos y prevención.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

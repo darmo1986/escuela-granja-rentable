@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-cria-polluelos-primeros-90-dias
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
-fuentes:
-  - "Merck Veterinary Manual, «Chick Management (Ratites)»: impactación proventricular en polluelos de ratites, factores de estrés y manejo, cambios bruscos de sustrato, espacio recomendado hasta 3 meses (100–133 pies² por ave), ejercicio y signos de alerta."
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): ingestión de cuerpos extraños y cama, riesgo de serrín, arena o hierba larga sin control, necesidad de ejercicio temprano para la motilidad digestiva, limpieza de parques y manejo en criadora."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La impactación gástrica (del proventrículo y la molleja) es uno de los problemas de manejo más destructivos en polluelos de avestruz durante los primeros meses de vida.** Aparece cuando el ave ingiere cantidades excesivas de cama, arena, piedras, tallos largos o cuerpos extraños —casi siempre empujada por estrés, cambios bruscos de sustrato, falta de espacio o errores de alimentación— hasta bloquear el tránsito digestivo y provocar deshidratación, emaciación y muerte si no se interviene a tiempo.
@@ -152,7 +148,7 @@ Sí. Según la FAO y el Merck Veterinary Manual, disponer de espacio amplio y ha
 ## Fuentes y referencias
 
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) — impactación proventricular, cambios de sustrato, estrés, espacio y ejercicio.
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — suelos de criadora, cuerpos extraños, motilidad digestiva y manejo preventivo de polluelos.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — suelos de criadora, cuerpos extraños, motilidad digestiva y manejo preventivo de polluelos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Jojo, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Struthio_camelus_01.jpg), licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).

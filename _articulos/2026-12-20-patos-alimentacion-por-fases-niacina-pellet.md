@@ -22,12 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-agua-bebederos-sin-encharcar-rejilla-drenaje
   - leer-etiqueta-pienso-aves
-fuentes:
-  - "NC State Extension (Peter R. Ferket y Gary S. Davis), «Feeding Ducks»: tabla de requerimientos de macronutrientes por fase, presentación en pellet frente a harina, tamaño del gránulo, altura de comederos, conservación del pienso y sensibilidad a aflatoxinas."
-  - "Poultry Hub Australia (University of New England), «Nutrient requirements of ducks»: proteína por etapa, importancia de la niacina y la riboflavina, sensibilidad a la sal, tabla de requerimientos mínimos y grit."
-  - "University of Wisconsin–Madison Division of Extension, «Care of Ducks»: presentación del pienso, inicio con migajas y cambio a pellet, consumo orientativo y diferencias entre patos de carne y ponedoras o reproductores."
-  - "Cornell University College of Veterinary Medicine, Duck Research Laboratory, «Duck Housing and Management» y «Duck Nutrition»: espacio de comedero, agua de bebida y humedad del pienso almacenado."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La alimentación de los patos exige tres cuidados propios de la especie: ajustar la proteína y el calcio en cada etapa, cubrir bien la niacina y otras vitaminas del grupo B, y ofrecer el pienso en migaja o pellet en lugar de harina fina.** Además, los patos son muy sensibles a las toxinas de los mohos, por lo que conservar el pienso seco y fresco es tan importante como elegir bien la fórmula.

@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-espacio-por-ave-nave-parque-cercado
   - bioseguridad-10-puntos-granja
-fuentes:
-  - "Merck Veterinary Manual, «Histomoniasis in Poultry» (revisión de marzo de 2024): agente, reservorios, transmisión por el huevo de Heterakis gallinarum y por lombrices, signos clínicos, lesiones, diagnóstico y medidas de prevención; ausencia de tratamientos y vacunas aprobados."
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: riesgo de cabeza negra en pavos expuestos al suelo en parques exteriores y cría en interior para controlar parásitos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La histomoniasis, conocida como cabeza negra, es una de las enfermedades más graves del pavo: en esta especie la mortalidad suele situarse entre el 80 % y el 100 %, y las gallinas pueden portarla sin mostrar síntomas.** Por eso la medida de prevención más importante es muy sencilla de enunciar y más difícil de cumplir en una granja mixta: criar a los pavos separados de las gallinas y de otras galliformes.
@@ -226,7 +222,7 @@ Entre 7 y 12 días después de la infección pueden aparecer apatía, menos apet
 
 ## Fuentes y referencias
 
-- **Merck Veterinary Manual:** [Histomoniasis in Poultry](https://www.merckvetmanual.com/poultry/histomoniasis/histomoniasis-in-poultry) — agente, transmisión, signos, lesiones, diagnóstico y prevención.
+- **Merck Veterinary Manual:** [Histomoniasis in Poultry](https://www.merckvetmanual.com/poultry/histomoniasis/histomoniasis-in-poultry) (revisión de marzo de 2024) — agente, transmisión, signos, lesiones, diagnóstico y prevención.
 - **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — riesgo de cabeza negra en pavos expuestos al suelo.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

@@ -22,12 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-arranque-criadora-temperatura-primeras-semanas
   - patos-razas-carne-pekin-vs-muscovy-criollo
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Nutrition»: necesidades de niacina en iniciación (55 mg/kg) y crecimiento/engorde (35 mg/kg) y requisitos nutricionales de patos Pekín."
-  - "Poultry Hub Australia, «Nutrient requirements of ducks»: necesidades de niacina por fase (55 mg/kg en starter y 35 mg/kg en grower/finisher), aminoácidos, minerales y vitaminas."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: mayor necesidad de niacina en patos que en pollos, riesgo de arqueamiento de patas por usar pienso de iniciación de pollitos y alternativas de formulación."
-  - "Merck Veterinary Manual, «Vitamin Deficiencies in Poultry»: papel de la niacina (vitamina B3), baja eficiencia de conversión de triptófano a niacina en aves acuáticas y signos clínicos (engrosamiento de corvejones y patas arqueadas en patitos)."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La deficiencia de niacina (vitamina B3) es la causa nutricional más frecuente de cojeras y patas arqueadas en patitos criados con pienso de iniciación de pollitos.** Los patos crecen mucho más deprisa que los pollitos en sus primeras semanas y necesitan mucha más niacina en la dieta; si reciben un pienso formulado para gallinas sin el nivel adecuado de esta vitamina, sus articulaciones y huesos de las patas se deforman en cuestión de días.

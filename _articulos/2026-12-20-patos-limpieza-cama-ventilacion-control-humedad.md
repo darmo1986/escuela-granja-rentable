@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-agua-bebederos-sin-encharcar-rejilla-drenaje
   - patos-espacio-refugio-cercados-depredadores
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: mayor excreción de agua en aves acuáticas, exigencia superior de ventilación y manejo de cama, suelos mixtos de cama y rejilla con bebederos sobre rejilla, retirada de zonas húmedas y ubicación exterior del agua en semi-confinamiento."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: capa inicial de unos 10 cm (4 pulgadas) de cama absorbente (viruta, paja picada o turba), mayor humedad que en pollos, retirada frecuente de manchas húmedas y ventilación sin corrientes."
-  - "Merck Veterinary Manual, «Aspergillosis in Poultry»: riesgo de proliferación de Aspergillus en cama húmeda y mohosa."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **El mayor reto sanitario y laboral de una nave de patos no es el frío, sino el exceso de agua: los patos beben y excretan mucha más humedad que las gallinas, por lo que una nave mal ventilada o con cama mal gestionada se convierte en un foco de amoniaco, barro, hongos y lesiones en patas en menos de 48 horas.** Dominar la combinación de cama absorbente, bebederos sobre rejilla y ventilación constante transforma el trabajo diario y dispara la salud del lote.

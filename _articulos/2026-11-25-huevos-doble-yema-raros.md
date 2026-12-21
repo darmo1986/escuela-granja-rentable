@@ -10,9 +10,9 @@ imagen_og: "img/blog/huevos-doble-yema-raros-og.webp"
 imagen_alt: "Huevo abierto con dos yemas en un bol junto a huevos de gallina en un nido de paja"
 actualizado: 2026-12-18
 fuentes:
-  - "Utah State University Extension — A Farmer's Guide to Egg Quality, Safety, and Flock Health — https://extension.usu.edu/small-acreage-livestock/research/a-farmers-guide-to-egg-quality-safety-and-flock-health"
-  - "Texas A&M AgriLife — Why are eggs different colors? — https://agrilifetoday.tamu.edu/2025/04/01/why-are-eggs-different-colors/"
-  - "University of Kentucky / eXtension — Avian Reproductive System, Female — https://poultry.extension.org/articles/poultry-anatomy/avian-reproductive-female/"
+  - "Utah State University Extension — [A Farmer's Guide to Egg Quality, Safety, and Flock Health](https://extension.usu.edu/small-acreage-livestock/research/a-farmers-guide-to-egg-quality-safety-and-flock-health)"
+  - "Texas A&M AgriLife — [Why are eggs different colors?](https://agrilifetoday.tamu.edu/2025/04/01/why-are-eggs-different-colors/)"
+  - "University of Kentucky / eXtension — [Avian Reproductive System, Female](https://poultry.extension.org/articles/poultry-anatomy/avian-reproductive-female/)"
 relacionados:
   - cascara-huevos-blandos-rotos
   - por-que-mis-gallinas-no-ponen-huevos

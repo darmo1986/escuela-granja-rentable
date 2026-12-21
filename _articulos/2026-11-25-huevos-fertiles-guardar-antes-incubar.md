@@ -10,8 +10,8 @@ imagen_og: "img/blog/huevos-fertiles-guardar-antes-incubar-og.webp"
 imagen_alt: "Huevos fértiles ordenados en una bandeja de cartón con la punta hacia abajo, listos para incubar"
 actualizado: 2026-11-25
 fuentes:
-  - "Guía de incubación, Gallinas Puras — https://www.gallinaspuras.com/guia-de-incubacion/"
-  - "Almacenamiento de huevos fértiles para la incubación, Pol y Edro — https://www.polyedro.es/almacenamiento-de-huevos-fertiles-para-la-incubacion/"
+  - "[Guía de incubación](https://www.gallinaspuras.com/guia-de-incubacion/), Gallinas Puras"
+  - "[Almacenamiento de huevos fértiles para la incubación](https://www.polyedro.es/almacenamiento-de-huevos-fertiles-para-la-incubacion/), Pol y Edro"
 relacionados:
   - temperatura-humedad-incubar
   - por-que-no-nacen-errores-incubacion
@@ -28,7 +28,7 @@ Por eso la guarda es la primera fase de la incubación: conservarlos bien es sen
 
 La regla principal es mantener el embrión por debajo de su "cero fisiológico", la temperatura a partir de la cual empieza a desarrollarse. Si el huevo se calienta por encima de ese punto durante la guarda, el embrión arranca a medias y muere antes de llegar a la incubadora. Por encima de unos 24 °C el riesgo ya es real, y en una cocina en primavera o verano se alcanzan esas temperaturas con facilidad.
 
-Las referencias coinciden en un rango ideal de guarda de entre 13 y 18 °C, con una humedad relativa en torno al 70-80 %. La guía de incubación de referencia recomienda unos 13 °C con un 75 % de humedad, y la Circular 813 de la Universidad de Florida sitúa el rango en 13 a 18 °C con una humedad del 70 al 85 %. Para guardas más largas conviene irse al extremo frío del rango.
+Las referencias coinciden en un rango ideal de guarda de entre 13 y 18 °C, con una humedad relativa en torno al 70-80 %. La [guía de incubación de referencia](https://www.gallinaspuras.com/guia-de-incubacion/) recomienda unos 13 °C con un 75 % de humedad, y la Circular 813 de la Universidad de Florida sitúa el rango en 13 a 18 °C con una humedad del 70 al 85 %. Para guardas más largas conviene irse al extremo frío del rango.
 
 El lugar ideal es un sótano, una despensa fresca o una habitación sin calefacción, lejos del sol y de las corrientes de aire. La nevera no sirve: es demasiado fría y seca, y al sacar los huevos se forma condensación sobre la cáscara. La estabilidad importa tanto como el valor exacto.
 
@@ -36,7 +36,7 @@ El lugar ideal es un sótano, una despensa fresca o una habitación sin calefacc
 
 La humedad de la guarda evita que el huevo pierda demasiada agua antes de incubar. Un ambiente demasiado seco reseca el contenido y reduce la fertilidad; un ambiente demasiado húmedo puede provocar condensación sobre la cáscara. El rango de referencia, entre el 70 y el 80 % de humedad relativa, es el equilibrio que recomiendan las guías. Si tu lugar de guarda es muy seco, un recipiente con agua cerca de las bandejas puede ayudar, sin mojar los huevos.
 
-La posición es igual de importante: guarda los huevos con el extremo ancho hacia arriba y la punta hacia abajo. En el extremo ancho está la cámara de aire, y esa orientación mantiene la yema en su sitio y al embrión bien colocado. Guardarlos al revés aumenta los embriones mal colocados: en un estudio citado por las guías, solo alrededor del 39 % se colocaron bien con la punta hacia arriba.
+La posición es igual de importante: guarda los huevos con el extremo ancho hacia arriba y la punta hacia abajo. En el extremo ancho está la cámara de aire, y esa orientación mantiene la yema en su sitio y al embrión bien colocado. Guardarlos al revés aumenta los embriones mal colocados: en un [estudio citado por las guías](https://www.polyedro.es/almacenamiento-de-huevos-fertiles-para-la-incubacion/), solo alrededor del 39 % se colocaron bien con la punta hacia arriba.
 
 Una bandeja de cartón sirve perfectamente: coloca cada huevo con la punta hacia abajo y anota la fecha de puesta.
 

@@ -14,8 +14,8 @@ relacionados:
   - precio-huevo-5-negocios
   - por-que-mis-gallinas-no-ponen-huevos
 fuentes:
-  - "FAO — Producción familiar de huevos en traspatio, capítulo de alimentación y puesta — https://www.fao.org/4/y4628e/y4628e03.htm"
-  - "Oregon State University Extension, PNW-477 — Feeding the Laying Hen (consumo, proteína y calcio de la ponedora) — https://extension.oregonstate.edu/catalog/pub/pnw477"
+  - "FAO — [Egg production](https://www.fao.org/4/y4628e/y4628e03.htm), capítulo 1. Producción familiar de huevos en traspatio, alimentación y puesta."
+  - "Oregon State University Extension, PNW-477 — [How to feed your laying hens](https://extension.oregonstate.edu/catalog/pub/pnw477) (alimentación, proteína y calcio de la ponedora)"
 ---
 
 ## Las gallinas de siempre, con sus pros y sus contras

@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-razas-ponedoras-khaki-campbell-corredor-indio
   - reducir-desperdicio-pienso
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Domestic Ducks»: razas de carne, crecimiento del Pekín, características del Muscovy e híbridos."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: temperatura, espacio por edad, suelo y cercados para Pekín y Muscovy."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Nutrition»: alimentación, calidad del pienso y agua."
-  - "Merck Veterinary Manual, «Avian Influenza in Poultry and Wild Birds» y «Newcastle Disease in Poultry»: enfermedades de declaración obligatoria."
 ---
 
 **Para producir carne de pato, las dos opciones más conocidas son el Pekín, un pato común de crecimiento muy rápido, y el Muscovy o criollo, una especie distinta con mucha pechuga y buena tolerancia al calor.** Según el Laboratorio de Investigación de Patos de la Universidad de Cornell, los Pekín comerciales bien alimentados pueden alcanzar unos 3,2 kg (7 lb) a las 7 semanas, mientras que el Muscovy destaca por el gran músculo de la pechuga del macho, aunque presenta una gran diferencia de tamaño entre sexos.

@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-alimentacion-por-fases-proteina-aminoacidos
   - pavos-histomoniasis-cabeza-negra-prevencion
-fuentes:
-  - "The Livestock Conservancy, «Heritage Turkeys»: capacidad de forrajeo activo en pastoreo de las razas patrimoniales de pavo y su adaptación a sistemas de pradera."
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: necesidades nutricionales del pavo (iniciador específico de alta proteína), riesgo de cabeza negra al salir a terreno usado por gallinas y protección frente a depredadores."
-  - "Merck Veterinary Manual, «Histomoniasis in Poultry»: supervivencia de huevos de Heterakis gallinarum en el suelo durante años y necesidad de no usar terrenos donde haya habido gallinas."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **El pastoreo rotativo en pavos aporta hierba tierna, insectos, ejercicio, menor estrés y un valor comercial añadido enorme en venta directa, pero no sustituye al pienso completo: en la práctica realista, el forraje complementa la ración sin reemplazar las necesidades de proteína y aminoácidos que el pavo exige para crecer bien.** Para que el pastoreo mejore de verdad tu margen sin provocar bajas por parásitos, depredadores o impactaciones, hay que gestionar bien la edad de salida, el grit insoluble, la rotación de parcelas y el historial del terreno.

@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-enteritis-viral-peste-pato-bioseguridad
   - patos-agua-bebederos-sin-encharcar-rejilla-drenaje
-fuentes:
-  - "Merck Veterinary Manual, «Botulism in Poultry (Limberneck, Western Duck Sickness)» (revisión de febrero de 2024): intoxicación por neurotoxinas preformadas de Clostridium botulinum en sedimentos de lagos/charcas y materia orgánica en descomposición, papel amplificador de cadáveres y larvas de mosca (maggots), parálisis flácida ascendente (patas, alas, cuello blando, párpados) y retirada rápida de cadáveres."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Health Care»: higiene del agua y prevención sanitaria en patos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **El botulismo en patos —conocido clásicamente como «cuello blando» (*limberneck*)— no es una infección contagiosa entre aves, sino una intoxicación mortal causada por ingerir neurotoxinas producidas por la bacteria** *Clostridium botulinum* **en aguas estancadas cálidas, lodos con materia orgánica en descomposición o larvas de mosca sobre cadáveres.** En verano puede matar decenas de patos en pocos días si no se elimina el foco de agua estancada y los restos orgánicos.
@@ -122,7 +118,7 @@ Cerrar el acceso a charcas estancadas y barrizales, suministrar siempre agua pot
 
 ## Fuentes y referencias
 
-- **Merck Veterinary Manual:** [Botulism in Poultry (Limberneck, Western Duck Sickness)](https://www.merckvetmanual.com/poultry/botulism/botulism-in-poultry) — etiología (*Clostridium botulinum*), ciclo de larvas de mosca y cadáveres, parálisis flácida y prevención.
+- **Merck Veterinary Manual:** [Botulism in Poultry (Limberneck, Western Duck Sickness)](https://www.merckvetmanual.com/poultry/botulism/botulism-in-poultry) (revisión de febrero de 2024) — etiología (*Clostridium botulinum*), ciclo de larvas de mosca y cadáveres, parálisis flácida y prevención.
 - **Cornell University Duck Research Laboratory:** [Health Care](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-lab/health-care) — higiene del agua y prevención sanitaria en patos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

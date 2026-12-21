@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
   - bioseguridad-10-puntos-granja
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): altura y características del vallado, tipos de cercado, pasillos entre parques de reproductores, esquinas redondeadas y superficie mínima de los parques."
-  - "Merck Veterinary Manual, «Management of Ratites»: manejo seguro de ratites y riesgos para aves y cuidadores."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Un buen cercado para avestruces debe ser visible, resistente, sin salientes y lo bastante alto: la FAO indica al menos 150 cm para aves de hasta 12 meses y 165–170 cm para aves mayores.** El avestruz es un ave grande, rápida y que puede correr asustada en línea recta contra la valla, así que un cercado mal diseñado provoca heridas, daños en la piel —que es uno de los productos de valor— y accidentes graves para el cuidador.

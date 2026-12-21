@@ -10,9 +10,9 @@ imagen_og: "img/blog/sexado-pollitos-gallo-gallina-og.webp"
 imagen_alt: "Dos pollitos amarillos de pocos días sobre paja, observados de cerca en una mano"
 actualizado: 2026-11-25
 fuentes:
-  - "Sexing Chicks in the Backyard Flock, Universidad de Arkansas (R. Keith Bramwell) — https://www.thepoultrysite.com/articles/sexing-chicks-in-the-backyard-flock"
-  - "Determinación del sexo en pollitos BB, Universidad Nacional de La Plata — https://sedici.unlp.edu.ar/handle/10915/169376"
-  - "Sexado de pollitos: técnicas clave en la avicultura moderna — https://ingenieroagroindustrial.com/sexado-de-pollitos-en-avicultura/"
+  - "[Sexing Chicks in the Backyard Flock](https://www.thepoultrysite.com/articles/sexing-chicks-in-the-backyard-flock), Universidad de Arkansas (R. Keith Bramwell)"
+  - "[Determinación del sexo en pollitos BB](https://sedici.unlp.edu.ar/handle/10915/169376), Universidad Nacional de La Plata"
+  - "[Sexado de pollitos: técnicas clave en la avicultura moderna](https://ingenieroagroindustrial.com/sexado-de-pollitos-en-avicultura/)"
 relacionados:
   - criar-pollitos-30-dias
   - errores-pollitos-al-nacer
@@ -21,15 +21,15 @@ relacionados:
 
 ## Por qué no hay un truco infalible
 
-Al nacer, un gallito y una pollita se parecen muchísimo, y por eso el sexado es una de las tareas más difíciles para quien cría en casa. La forma del huevo, el péndulo sobre el pollito o la temperatura de incubación no sirven para saber el sexo: la Universidad de Arkansas lo deja claro en su guía de extensión, y esos métodos no aciertan más que lanzar una moneda al aire.
+Al nacer, un gallito y una pollita se parecen muchísimo, y por eso el sexado es una de las tareas más difíciles para quien cría en casa. La forma del huevo, el péndulo sobre el pollito o la temperatura de incubación no sirven para saber el sexo: la Universidad de Arkansas lo deja claro en su [guía de extensión](https://www.thepoultrysite.com/articles/sexing-chicks-in-the-backyard-flock), y esos métodos no aciertan más que lanzar una moneda al aire.
 
 Sí existen métodos con fundamento, y con el paso de las semanas el propio pollito acaba delatándose. La clave es saber qué método vale en cada edad y en qué razas funciona: ningún método casero es seguro al cien por cien el primer día.
 
 ## Sexado por plumas: rápido, pero solo en algunos casos
 
-El sexado por plumas observa la velocidad a la que crecen las plumas del ala en los primeros días de vida. En determinadas líneas genéticas, seleccionadas para ello, las hembras desarrollan las plumas primarias antes y más largas que los machos. La ventana es muy corta: hay que mirar en los primeros uno a tres días, porque después las diferencias se difuminan.
+El [sexado por plumas](https://ingenieroagroindustrial.com/sexado-de-pollitos-en-avicultura/) observa la velocidad a la que crecen las plumas del ala en los primeros días de vida. En determinadas líneas genéticas, seleccionadas para ello, las hembras desarrollan las plumas primarias antes y más largas que los machos. La ventana es muy corta: hay que mirar en los primeros uno a tres días, porque después las diferencias se difuminan.
 
-Su gran límite es que no funciona en todas las razas. En un cruce o una raza común sin esa selección genética, mirar las alas no dice nada fiable. Un estudio clásico de la Universidad Nacional de La Plata encontró para el emplume de alas una fiabilidad media en torno al 73 %, muy por debajo de los métodos profesionales. Como pista orientativa puede ayudar, pero no como veredicto.
+Su gran límite es que no funciona en todas las razas. En un cruce o una raza común sin esa selección genética, mirar las alas no dice nada fiable. Un [estudio clásico de la Universidad Nacional de La Plata](https://sedici.unlp.edu.ar/handle/10915/169376) encontró para el emplume de alas una fiabilidad media en torno al 73 %, muy por debajo de los métodos profesionales. Como pista orientativa puede ayudar, pero no como veredicto.
 
 Si no ves una diferencia clara, no fuerces una conclusión: la respuesta honesta es "aún no se sabe".
 

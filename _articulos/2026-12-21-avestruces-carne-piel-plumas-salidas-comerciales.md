@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-cercados-altura-materiales-seguridad
   - avestruces-manejo-fisico-seguro-capucha-corral
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): productos comerciales del avestruz (carne roja magra, piel, plumas, huevos), edad habitual de sacrificio (10–14 meses) y rendimiento comercial."
-  - "Merck Veterinary Manual, «Management of Ratites»: manejo de instalaciones sin aristas para evitar daños en la piel y bienestar en el transporte."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: restricciones sanitarias y enfermedades de declaración obligatoria."
 ---
 
 **Antes de comprar un solo trío reproductor de avestruces, necesitas responder una pregunta que ha hundido a muchas granjas mal planificadas: dónde vas a sacrificar tus aves de forma legal y quién va a comprar exactamente la carne, la piel y los subproductos.** El avestruz (*Struthio camelus*) ofrece productos de altísimo valor unitario —carne roja muy magra, cuero de lujo, plumas y huevos para gastronomía o artesanía—, pero solo generan beneficio real si tienes cerrada la cadena de matadero autorizado, curtiduría y comprador antes de empezar el engorde.
@@ -112,7 +108,7 @@ En la mayoría de los mercados, las plumas y los huevos infértiles son ingresos
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — salidas comerciales del avestruz (carne, piel, plumas, huevos), edad habitual de sacrificio (10–14 meses) y calidad de piel.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — salidas comerciales del avestruz (carne, piel, plumas, huevos), edad habitual de sacrificio (10–14 meses) y calidad de piel.
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — cercados seguros sin aristas, bienestar y manejo en granja.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

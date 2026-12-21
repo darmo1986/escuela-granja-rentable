@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-alimentacion-por-fases-proteina-aminoacidos
   - pavos-cama-viruta-humedad-pododermatitis
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: elección de comederos y bebederos fáciles de limpiar que impidan que los pavos se suban encima y defequen dentro, limpieza diaria y manejo en criadora y engorde."
-  - "Merck Veterinary Manual, «Coccidiosis in Poultry»: contaminación fecal del agua y el pienso y proliferación de ooquistes en cama húmeda alrededor de bebederos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Entre el 5 % y el 15 % del pienso de un lote de pavos puede acabar tirado y mezclado con la cama simplemente por colocar los comederos demasiado bajos o llenarlos hasta el borde; al mismo tiempo, un bebedero mal nivelado es la causa número uno de cama mojada, coccidiosis y pododermatitis.** Ajustar semanalmente la altura del equipo y calcular bien el espacio de comedero y bebedero es una de las mejoras más rápidas y baratas para proteger tu margen de beneficio.

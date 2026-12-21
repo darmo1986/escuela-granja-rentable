@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-espacio-por-ave-nave-parque-cercado
   - pavos-cama-viruta-humedad-pododermatitis
-fuentes:
-  - "Merck Veterinary Manual, «Cannibalism in Poultry»: comportamiento agresivo en pollos y pavos (picaje de plumas, cabeza, carúnculas, dedos o cloaca), factores desencadenantes (hacinamiento, intensidad de luz excesiva, desequilibrios nutricionales y genética) y prevención mediante manejo."
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: necesidades de espacio por pavo, dieta específica de alta proteína para pavos, ambiente en criadora y prevención de estrés."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **El picaje de plumas y el canibalismo en pavos es uno de los problemas de manejo más rápidos y costosos: empieza con unas pocas aves picoteándose la espalda, la cabeza o los dedos por aburrimiento, hacinamiento o exceso de luz, y en cuanto aparece la primera gota de sangre el resto del lote imita la conducta y puede herir o matar a varias aves en cuestión de horas.**

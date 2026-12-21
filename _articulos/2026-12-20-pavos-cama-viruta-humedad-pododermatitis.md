@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-espacio-por-ave-nave-parque-cercado
   - pavos-arranque-primera-semana-temperatura-agua
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: recomendación de viruta de madera para cama de pavos, advertencia expresa contra el serrín (riesgo de ingestión y muerte por inanición) y el papel de periódico (patas abiertas en pavipollos), espacio en criadora y limpieza diaria de bebederos."
-  - "Merck Veterinary Manual, «Aspergillosis in Poultry»: proliferación de esporas de Aspergillus fumigatus en cama de viruta que se moja y luego se seca y remueve."
-  - "Merck Veterinary Manual, «Coccidiosis in Poultry»: esporulación de ooquistes de Eimeria en cama húmeda a 21–32 °C en 1 a 2 días."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La cama de una nave de pavos no es un simple suelo blando: es el filtro sanitario que decide si tus aves crecen con patas sanas y pulmones limpios o si sufren pododermatitis, coccidiosis, aspergilosis y ampollas de pechuga.** Un pavo pesado pasa muchas horas apoyado sobre el suelo y produce un volumen de deyecciones mucho mayor que el de un pollo; cuando la cama se moja y se apelmaza, las almohadillas plantares se queman por el contacto con la humedad y el amoniaco en cuestión de días.

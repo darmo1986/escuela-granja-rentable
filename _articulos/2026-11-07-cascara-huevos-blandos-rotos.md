@@ -14,8 +14,8 @@ relacionados:
   - precio-huevo-5-negocios
   - fotoperiodo-gallinas-ponedoras
 fuentes:
-  - "Manual de veterinaria de MSD — Necesidades nutricionales en aves de producción (calcio y vitamina D) — https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n"
-  - "Oregon State University Extension, PNW-477 — Feeding the Laying Hen (conchilla a libre disposición y tamaño de partícula) — https://extension.oregonstate.edu/catalog/pub/pnw477"
+  - "Manual de veterinaria de MSD — [Necesidades nutricionales en aves de producción](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n) (calcio y vitamina D)"
+  - "Oregon State University Extension, PNW-477 — [How to feed your laying hens](https://extension.oregonstate.edu/catalog/pub/pnw477) (conchilla a libre disposición)"
 ---
 
 ## Un huevo blando es un mensaje

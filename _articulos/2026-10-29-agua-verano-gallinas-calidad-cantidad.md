@@ -11,10 +11,10 @@ imagen_og: img/blog/agua-verano-gallinas-calidad-cantidad-og.webp
 imagen_alt: "Gallina bebiendo agua fresca en verano"
 guia: empezar
 fuentes:
-  - "FAO, Egg production: una ponedora puede consumir hasta un cuarto de litro al día. https://www.fao.org/4/Y4628E/y4628e03.htm"
-  - "FAO, Small-scale poultry production, agua y bebederos: https://www.fao.org/4/Y5169e/y5169e05.htm"
-  - "Mississippi State University Extension, Water Quality and Quantity Influence Flock Performance: https://extension.msstate.edu/publications/water-quality-and-quantity-influence-flock-performance"
-  - "Mississippi State University Extension, publicación 2839, Poultry Water Line Sanitation: https://extension.msstate.edu/sites/default/files/publications/p2839.pdf"
+  - "FAO, [Egg production](https://www.fao.org/4/Y4628E/y4628e03.htm): una ponedora puede consumir hasta un cuarto de litro al día."
+  - "FAO, [Small-scale poultry production](https://www.fao.org/4/Y5169e/y5169e05.htm), agua y bebederos"
+  - "Mississippi State University Extension, [Water Quality and Quantity Influence Flock Performance](https://extension.msstate.edu/publications/water-quality-and-quantity-influence-flock-performance)"
+  - "Mississippi State University Extension, publicación 2839, [Poultry Water Line Sanitation](https://extension.msstate.edu/sites/default/files/publications/p2839.pdf)"
 relacionados:
   - agua-gallinas-ponedoras-bebederos
 ---

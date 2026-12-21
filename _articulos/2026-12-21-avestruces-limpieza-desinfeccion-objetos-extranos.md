@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-impactacion-gastrica-causas-prevencion
   - avestruces-cria-polluelos-primeros-90-dias
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): higiene de criadoras, suelos lavables y antideslizantes, retirada de objetos extraños e impactación gástrica."
-  - "Merck Veterinary Manual, «Management of Ratites» y «Chick Management (Ratites)»: saneamiento de recintos, riesgo de ingestión de cuerpos extraños (clavos, alambres, plásticos, piedras grandes) y bioseguridad."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La limpieza en una granja de avestruces tiene dos frentes igual de decisivos: la higiene microbiológica de criadoras, comederos y bebederos, y la retirada obsesiva de cualquier objeto extraño en el suelo de los parques.** Los avestruces (*Struthio camelus*) son aves extraordinariamente curiosas que picotean y tragan objetos brillantes, metálicos o fibrosos con facilidad; un solo trozo de alambre, un clavo olvidado tras reparar una valla o una bolsa de plástico arrastrada por el viento puede causar una **impactación o perforación gástrica fatal**.
@@ -112,7 +108,7 @@ Retirando a diario objetos extraños, recogiendo acumulaciones de estiércol sec
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — diseño e higiene de criadoras, suelos lavables y antideslizantes y prevención de impactación gástrica.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — diseño e higiene de criadoras, suelos lavables y antideslizantes y prevención de impactación gástrica.
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — higiene de recintos, bioseguridad y control de cuerpos extraños.
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) — suelos antideslizantes, limpieza de criadoras y prevención de ingestión de sustratos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.

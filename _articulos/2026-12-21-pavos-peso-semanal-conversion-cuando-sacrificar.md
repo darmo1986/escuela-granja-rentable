@@ -22,9 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-hibridos-pecho-ancho-vs-razas-patrimoniales
   - pavos-alimentacion-por-fases-proteina-aminoacidos
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: edades habituales de mercado y diferencias de crecimiento entre pavos comerciales de pecho ancho y razas patrimoniales."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: vigilancia sanitaria y enfermedades de declaración obligatoria."
 ---
 
 **Saber exactamente en qué semana sacrificar tu lote de pavos es lo que separa un lote rentable de uno que se come su propio beneficio en las últimas dos o tres semanas.** A medida que el pavo se acerca a su madurez comercial, cada kilo nuevo de peso vivo cuesta más kilos de pienso que el anterior: si los mantienes más tiempo del necesario sin un cliente que pague ese sobrepeso, el índice de conversión se dispara y tu margen se encoge día tras día.

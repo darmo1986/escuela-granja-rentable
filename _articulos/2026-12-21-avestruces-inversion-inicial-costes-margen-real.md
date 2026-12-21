@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-cercados-altura-materiales-seguridad
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): estructura de costes en granjas de avestruces, ciclo de madurez reproductiva (2–3 años), engorde hasta 10–14 meses y necesidad de liquidez inicial."
-  - "Merck Veterinary Manual, «Management of Ratites»: instalaciones de cercado, criadoras y manejo sanitario."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Criar avestruces no es un negocio de retorno rápido en tres meses como el pollo de engorde: exige una inversión inicial elevada en cercados seguros, instalaciones de cría y reproductores, y un colchón real de tesorería para sostener entre 12 y 24 meses de pienso y gastos antes de cobrar las primeras ventas regulares.** Quien entra en avestruces con números optimistas en papel y sin capital circulante suele verse obligado a malvender sus animales justo antes de empezar a generar ingresos.
@@ -114,7 +110,7 @@ Solo si ya tienes confirmado por escrito que el matadero desuella con estándar 
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — ciclo reproductivo (2–3 años), edad comercial de sacrificio (10–14 meses) y estructura económica de la producción de avestruces.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — ciclo reproductivo (2–3 años), edad comercial de sacrificio (10–14 meses) y estructura económica de la producción de avestruces.
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — instalaciones, cercados y manejo sanitario.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

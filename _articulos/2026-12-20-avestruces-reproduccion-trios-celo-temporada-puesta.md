@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-conservacion-higiene-huevos-fertiles
   - avestruces-cercados-altura-materiales-seguridad
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): manejo en parejas (1:1) y tríos (1 macho y 2 hembras), comportamiento de cortejo y territorialidad del macho, fotoperiodo y estacionalidad de la puesta, parques reproductores y descanso estacional."
-  - "Merck Veterinary Manual, «Management of Ratites»: manejo reproductivo y de instalaciones en ratites."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **El rendimiento anual de una granja de avestruces depende directamente de cómo gestiones tus tríos reproductores (1 macho y 2 hembras): compatibilidad entre aves, pasillos tampón entre parques vecinos, dieta específica de puesta, seguridad frente al macho en celo y respeto del descanso invernal.** Un macho estresado por pelear contra el vecino a través de una valla compartida fecunda mal y se lesiona, arruinando toda la campaña de huevos fértiles.
@@ -121,7 +117,7 @@ Muestra enrojecimiento llamativo en el pico y en la parte frontal de las patas, 
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — parejas y tríos, cortejo, territorialidad, fotoperiodo, manejo reproductor y descanso estacional.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — parejas y tríos, cortejo, territorialidad, fotoperiodo, manejo reproductor y descanso estacional.
 - **Merck Veterinary Manual:** [Management of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/management-of-ratites) — manejo general y de instalaciones en ratites.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

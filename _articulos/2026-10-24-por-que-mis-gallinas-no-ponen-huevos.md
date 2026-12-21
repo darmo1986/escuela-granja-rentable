@@ -19,9 +19,9 @@ relacionados:
   - muda-gallinas-otono
   - alimentacion-gallinas-ponedoras
 fuentes:
-  - "University of Arizona Cooperative Extension — Nine Common Reasons Your Hens Aren't Laying — https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying"
-  - "Manual de veterinaria de MSD — Laying and Reproduction in Backyard Poultry — https://www.msdvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/laying-and-reproduction-in-backyard-poultry"
-  - "Hy-Line, Brown Commercial Layers, programa de luz hasta 16 h y pico con 14–15 h, resumido en el artículo de fotoperiodo de esta web: https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20ENG.pdf"
+  - "University of Arizona Cooperative Extension — [Nine Common Reasons Your Hens Aren't Laying](https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying)"
+  - "Manual de veterinaria de MSD — [Laying and Reproduction in Backyard Poultry](https://www.msdvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/laying-and-reproduction-in-backyard-poultry)"
+  - "Hy-Line, [Brown Commercial Layers](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20ENG.pdf), página 12. Programa de luz hasta 16 h y pico con 14–15 h."
 ---
 
 ## La respuesta corta
@@ -43,7 +43,7 @@ La [Universidad de Arizona, en su repaso de las razones habituales por las que l
 
 ## 1. La luz
 
-En ponedoras comerciales marrones, Hy-Line describe un programa que sube de 30 en 30 minutos hasta 16 horas y sitúa el pico de puesta con 14–15 horas de luz. Esa ficha no es una regla de todas las razas ni de un corral sin el mismo manejo. Sirve para no inventar otra cifra: si el día es corto, lee el [fotoperiodo](fotoperiodo-gallinas-ponedoras.html) y no enciendas la luz de golpe.
+En ponedoras comerciales marrones, [Hy-Line](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/Brown/BRN%20STD%20ENG.pdf) describe un programa que sube de 30 en 30 minutos hasta 16 horas y sitúa el pico de puesta con 14–15 horas de luz. Esa ficha no es una regla de todas las razas ni de un corral sin el mismo manejo. Sirve para no inventar otra cifra: si el día es corto, lee el [fotoperiodo](fotoperiodo-gallinas-ponedoras.html) y no enciendas la luz de golpe.
 
 ## 2. La muda
 

@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - pavos-arranque-primera-semana-temperatura-agua
   - pavos-reproduccion-natural-proporcion-machos-nidales
-fuentes:
-  - "Texas A&M AgriLife Extension, «Incubating and Hatching Eggs»: periodo de incubación del pavo (28 días), temperatura en incubadora de aire forzado (37,5 °C / 99,5 °F), humedad relativa, volteo regular y cese del volteo en los últimos 3 días (día 25)."
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: preparación de la criadora y manejo de pavipollos recién nacidos."
-  - "Merck Veterinary Manual, «Aspergillosis in Poultry»: importancia de la higiene de incubadoras y nacedoras para evitar neumonía de la criadora en pavipollos recién nacidos."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Incubar huevos de pavo dura 28 días —una semana más que el huevo de gallina— y exige temperatura muy estable en torno a 37,5 °C, humedad bien regulada, volteo constante hasta el día 25 y una higiene escrupulosa de la nacedora.** La mayoría de los fracasos al incubar pavos no ocurren por culpa de los reproductores, sino por huevos almacenados demasiado tiempo, fluctuaciones térmicas, falta de ventilación en la última semana o contaminación en la bandeja de nacimiento.

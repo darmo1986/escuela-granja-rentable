@@ -10,8 +10,8 @@ imagen_og: "img/blog/corral-anti-depredadores-og.webp"
 imagen_alt: "Gallina marrón en primer plano a la derecha dentro de un corral seguro con malla metálica, fondo verde desenfocado"
 actualizado: 2026-12-17
 fuentes:
-  - "University of Maryland Extension: Housing Requirements — https://extension.umd.edu/resource/housing-requirements"
-  - "Meyer Hatchery: Predator Proofing Your Coop and Run — https://meyerhatchery.zendesk.com/hc/en-us/articles/29414283183885-Predator-Proofing-Your-Coop-and-Run"
+  - "University of Maryland Extension — [Housing Requirements](https://extension.umd.edu/resource/housing-requirements)"
+  - "Meyer Hatchery — [Predator Proofing Your Coop and Run](https://meyerhatchery.zendesk.com/hc/en-us/articles/29414283183885-Predator-Proofing-Your-Coop-and-Run)"
 relacionados:
   - empezar-con-10-gallinas-ponedoras
 ---

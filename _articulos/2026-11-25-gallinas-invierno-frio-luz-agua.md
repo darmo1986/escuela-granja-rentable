@@ -10,9 +10,9 @@ imagen_og: "img/blog/gallinas-invierno-frio-luz-agua-og.webp"
 imagen_alt: "Gallinas marrones en un corral con nieve al fondo y un bebedero protegido del frío"
 actualizado: 2026-12-18
 fuentes:
-  - "University of Wisconsin–Madison Extension — Preparing for Winter — https://livestock.extension.wisc.edu/articles/preparing-for-winter/#new_tab"
-  - "Penn State Extension — Successfully Raising a Small Flock of Laying Chickens — https://extension.psu.edu/successfully-raising-a-small-flock-of-laying-chickens"
-  - "University of Minnesota Extension — Caring for chickens in cold weather — https://extension.umn.edu/agriculture/animals-and-livestock/poultry/caring-chickens-cold-weather"
+  - "University of Wisconsin–Madison Extension — [Preparing for Winter](https://livestock.extension.wisc.edu/articles/preparing-for-winter/)"
+  - "Penn State Extension — [Successfully Raising a Small Flock of Laying Chickens](https://extension.psu.edu/successfully-raising-a-small-flock-of-laying-chickens)"
+  - "University of Minnesota Extension — [Caring for chickens in cold weather](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/caring-chickens-cold-weather)"
 relacionados:
   - fotoperiodo-gallinas-ponedoras
   - muda-gallinas-otono

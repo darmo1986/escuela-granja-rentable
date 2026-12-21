@@ -22,11 +22,6 @@ relacionados:
   - bioseguridad-10-puntos-granja
   - leer-etiqueta-pienso-aves
   - ventilacion-amoniaco-gallinero
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management» y «Basic Duck Care»: alojamiento, suelo drenante, cercados para Pekín frente a Muscovy, ventilación y humedad."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Nutrition» y «Domestic Ducks»: programas de alimentación, forrajeo y sistemas de cría."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Health Care» y Merck Veterinary Manual, «Duck Viral Enteritis» (Duck Plague): enteritis viral del pato, bioseguridad frente a aves acuáticas silvestres y prevención sanitaria."
-  - "Merck Veterinary Manual, «Avian Influenza in Poultry and Wild Birds» y «Newcastle Disease in Poultry»: vigilancia de enfermedades de declaración obligatoria."
 ---
 
 **Los patos son más resistentes al frío y a muchas enfermedades comunes de las gallinas, pero exigen un manejo distinto en dos puntos críticos: controlar el agua sin convertir el corral en un barrizal y asegurar suficiente niacina (vitamina B3) y presentación granulada desde el primer día.** Quien aplica las mismas instalaciones y el mismo pienso de pollitos que usa con gallinas suele acabar con camas empapadas, problemas de patas en los patitos y un olor a amoniaco difícil de controlar.

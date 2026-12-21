@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-botulismo-aguas-estancadas-prevencion
   - patos-enteritis-viral-peste-pato-bioseguridad
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Basic Duck Care» y «Duck Housing and Management»: necesidades reales de agua limpia, alimentación equilibrada y control ambiental en patos."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: manejo de patos en exterior, alimentación complementaria, protección contra depredadores y gestión de humedad."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad frente a aves acuáticas silvestres y enfermedades de declaración obligatoria."
 ---
 
 **Integrar patos domésticos en praderas, frutales, huertas tras la cosecha o estanques bien gestionados permite aprovechar su instinto natural de forrajeo para reducir babosas, caracoles e insectos y ahorrar parte del pienso, siempre que respetes dos límites técnicos innegociables: no sobrecargar el terreno ni el agua, y no convertir un estanque estancado en un foco de botulismo o de contacto con aves silvestres.**

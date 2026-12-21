@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-cria-polluelos-primeros-90-dias
   - avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso
-fuentes:
-  - "Merck Veterinary Manual, «Infectious Diseases of Ratites»: la diarrea como signo clínico más frecuente en polluelos de ratites, diarrea transitoria fisiológica entre los días 8 y 12 al absorber el saco vitelino y comenzar a comer bien, enteritis por cambios bruscos de dieta, sobremedicación o exceso de electrolitos en calor, e infección y retención del saco vitelino."
-  - "Merck Veterinary Manual, «Omphalitis in Poultry» (revisión de abril de 2024): infección del ombligo y del saco vitelino en aves recién nacidas, mortalidad en las dos primeras semanas y prevención basada en higiene de huevos e incubadoras."
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): onfalitis y saculitis vitelina, higiene de nacedora y bioseguridad en criadora."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La onfalitis (infección del ombligo y del saco vitelino) y las diarreas o enteritis son las dos alertas sanitarias más frecuentes durante las primeras semanas de vida del polluelo de avestruz, y en la gran mayoría de los casos tienen su origen en fallos de higiene en la incubadora, cambios bruscos de alimentación o errores de manejo en criadora.** Distinguir una diarrea transitoria leve de una infección grave del saco vitelino o una enteritis evita tanto retrasos letales como el grave error de automedicar al lote.
@@ -131,8 +126,8 @@ Recogiendo huevos limpios, manteniendo la incubadora y la nacedora impecables (l
 ## Fuentes y referencias
 
 - **Merck Veterinary Manual:** [Infectious Diseases of Ratites](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/infectious-diseases-of-ratites) — diarreas fisiológicas días 8–12, enteritis por cambios de dieta, sobremedicación o electrolitos, e infección del saco vitelino.
-- **Merck Veterinary Manual:** [Omphalitis in Poultry](https://www.merckvetmanual.com/poultry/omphalitis/omphalitis-in-poultry) — infección umbilical y del saco vitelino, mortalidad temprana y prevención higiénica.
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — onfalitis, saculitis vitelina y bioseguridad en criadora.
+- **Merck Veterinary Manual:** [Omphalitis in Poultry](https://www.merckvetmanual.com/poultry/omphalitis/omphalitis-in-poultry) (revisión de abril de 2024) — infección umbilical y del saco vitelino, mortalidad temprana y prevención higiénica.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — onfalitis, saculitis vitelina y bioseguridad en criadora.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Bernard DUPONT, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostrich_%28Struthio_camelus%29_juvenile_%287011223935%29.jpg), licencia [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).

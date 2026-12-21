@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-pavos
   - bioseguridad-10-puntos-granja
   - acaros-piojos-cama-humeda
-fuentes:
-  - "University of New Hampshire Cooperative Extension, «Raising Turkeys»: temperatura de arranque, descenso semanal, agua antes que pienso, cama y espacio en criadora."
-  - "Poultry Hub Australia (University of New England), «Nutrient requirements of turkeys»: proteína bruta de las fases de iniciación."
-  - "Merck Veterinary Manual, «Histomoniasis in Poultry»: riesgo de la cabeza negra en pavos y separación de gallinas."
-  - "Merck Veterinary Manual, «Avian Influenza in Poultry and Wild Birds» y «Newcastle Disease in Poultry»: enfermedades de declaración obligatoria."
 ---
 
 **Los primeros 14 días deciden gran parte del resultado de un lote de pavos: el pavipollo necesita unos 38 °C (100 °F) a su altura, debe aprender a beber antes de comer y depende por completo de una cama seca y de un manejo tranquilo.** A diferencia del pollito de gallina, el pavipollo tarda más en encontrar el agua y la comida, y un fallo en esa primera semana se traduce en bajas, pavipollos retrasados y un coste por ave vendida más alto.

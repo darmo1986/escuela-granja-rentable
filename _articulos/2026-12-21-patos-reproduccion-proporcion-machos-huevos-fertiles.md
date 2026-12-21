@@ -22,11 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-espacio-refugio-cercados-depredadores
   - patos-limpieza-cama-ventilacion-control-humedad
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: iluminación suplementaria para prolongar la temporada de puesta en patos reproductores, espacio para reproductores en desarrollo y puesta, nidales y manejo de cama limpia."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Basic Duck Care»: cuidados básicos, agua limpia y bienestar del lote."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: manejo de patos domésticos, alojamiento seco, protección nocturna y alimentación equilibrada."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Mantener un lote reproductor de patos productivo y sano gira en torno a tres decisiones técnicas: respetar la proporción macho/hembra adecuada según la raza (evitando el acoso excesivo de los machos), gestionar bien la luz y la alimentación de puesta, y diseñar el refugio y los nidales para recoger huevos fértiles verdaderamente limpios.** Un exceso de patos machos no aumenta la fertilidad: provoca estrés, desplume en la nuca de las hembras, lesiones e incluso ahogamientos durante la monta en el agua.

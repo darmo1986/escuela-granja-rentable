@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-razas-carne-pekin-vs-muscovy-criollo
   - patos-alimentacion-por-fases-niacina-pellet
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management» y «Basic Duck Care»: manejo de patos Pekín de engorde rápido, alimentación en pellet, cama y control ambiental."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: manejo de patos de carne, requerimientos de niacina, humedad y alojamiento."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad y enfermedades de declaración obligatoria."
 ---
 
 **Engordar patos de carne (Pekín o Muscovy) es técnicamente rápido y muy agradecido en conversión alimenticia, pero tiene un cuello de botella que sorprende a casi todos los principiantes al llegar al final del ciclo: el desplumado y la disponibilidad de matadero autorizado para aves acuáticas.** Un pato que sale de la nave en 7–8 semanas (Pekín) o 10–12 semanas (Muscovy) puede convertirse en un negocio muy rentable si aciertas la semana exacta de muda del plumaje y tienes cerrado un matadero con línea de escaldado y encerado adaptada a patos; si no, el procesado puede costarte el doble que en pollo y arruinar el margen.

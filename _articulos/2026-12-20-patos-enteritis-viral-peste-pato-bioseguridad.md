@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-botulismo-aguas-estancadas-prevencion
   - patos-agua-bebederos-sin-encharcar-rejilla-drenaje
-fuentes:
-  - "Merck Veterinary Manual, «Duck Viral Enteritis»: agente causal (herpesvirus Mardivirus anatidalpha1), especies susceptibles (patos, gansos y cisnes), signos clínicos (muerte súbita, decaimiento, diarrea acuosa o sanguinolenta), latencia en aves recuperadas y prevención mediante bioseguridad y separación de aves acuáticas silvestres."
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Health Care»: enfermedades infecciosas de los patos, papel de la bioseguridad, aislamiento y prevención."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La enteritis viral del pato —conocida también como peste del pato— es una enfermedad aguda y muy contagiosa causada por un herpesvirus (*Mardivirus anatidalpha1*) que afecta a patos, gansos y cisnes, y puede provocar muerte súbita y alta mortalidad en granjas domésticas.** Como no existe tratamiento curativo específico y las aves supervivientes pueden quedar como portadoras latentes de por vida, la bioseguridad y la separación total frente a aves acuáticas silvestres son la única defensa real.

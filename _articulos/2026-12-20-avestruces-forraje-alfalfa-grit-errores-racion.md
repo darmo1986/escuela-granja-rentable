@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-alimentacion-por-fases-proteina-fibra-calcio
   - avestruces-cercados-altura-materiales-seguridad
-fuentes:
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): papel de la fibra y la alfalfa, características y tamaño del grit, causas, formas y diagnóstico de la impactación, manejo de polluelos en pastos de alfalfa y alimentación por fases en Oudtshoorn."
-  - "MSD Veterinary Manual, tabla «Selected Nutritional Requirements for Ratite Production» (Doneley, 2006): niveles de fibra por fase."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **La alfalfa y otros forrajes pueden reducir el coste de alimentación de los avestruces, pero mal manejados son una de las causas de impactación, un problema digestivo frecuente durante la cría.** La clave está en adaptar la cantidad y la forma del forraje a la edad del ave, elegir bien el grit y ofrecerlo de forma controlada.
@@ -241,8 +237,8 @@ Debe ser insoluble, no friable, sin bordes cortantes y suficientemente duro para
 
 ## Fuentes y referencias
 
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — fibra, alfalfa, grit, impactación y manejo de polluelos.
-- **MSD Veterinary Manual:** [Selected Nutritional Requirements for Ratite Production](https://www.msdvetmanual.com/multimedia/table/selected-nutritional-requirements-for-ratite-production) — niveles de fibra por fase.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — fibra, alfalfa, grit, impactación y manejo de polluelos.
+- **MSD Veterinary Manual:** [Selected Nutritional Requirements for Ratite Production](https://www.msdvetmanual.com/multimedia/table/selected-nutritional-requirements-for-ratite-production) (Doneley, 2006) — niveles de fibra por fase.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Gunnar Creutz, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Struts_i_G%C3%B6khem_1541.jpg), licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0).

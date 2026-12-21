@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-patos
   - patos-vs-gallinas-ponedoras-comparativa-real
   - patos-razas-ponedoras-khaki-campbell-corredor-indio
-fuentes:
-  - "Cornell University College of Veterinary Medicine (Duck Research Laboratory), «Duck Housing and Management»: iluminación suplementaria para mantener la producción de huevos, manejo de cama seca y nidales limpios."
-  - "University of Wisconsin–Madison Extension, «Care of Ducks»: manejo de patos ponedores, consumo y excreción de agua, alimentación equilibrada y alojamiento."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: bioseguridad y enfermedades de declaración obligatoria."
 ---
 
 **Vender huevos de pato puede dejar un margen por docena muy atractivo frente al huevo de gallina convencional, pero solo si dominas dos factores que deciden el negocio: venderlos a un público dispuesto a pagar precio de nicho y recogerlos limpios desde el nidal para no desperdiciar horas ni huevos descartados.** Si produces huevos de pato a mayor coste de pienso y cama que los de gallina, pero los vendes al mismo precio que un huevo corriente, perderás dinero en cada cartón.

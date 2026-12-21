@@ -22,10 +22,6 @@ relacionados:
   - guia-completa-cria-avestruces
   - avestruces-espacio-por-etapa-criadora-engorde-reproductores
   - avestruces-alimentacion-por-fases-proteina-fibra-calcio
-fuentes:
-  - "Merck Veterinary Manual, «Chick Management (Ratites)»: anomalías musculoesqueléticas en polluelos de ratites (patas abiertas o spraddle leg, rotación lateral progresiva de tibiotarso y tarsometatarso, dedos doblados o rolled toes), causas (falta de ejercicio, sobrepeso por edema al nacer o sobrealimentación), mal pronóstico y prevención mediante crecimiento controlado, sustrato adecuado y ejercicio."
-  - "FAO (M. M. Shanawany y J. H. Dingle), «Ostrich Production Systems» (Animal Production and Health Paper 144): desarrollo del esqueleto del avestruz (persistencia de cartílago embrionario en el tibiotarso en polluelos jóvenes), suelos antideslizantes, ejercicio diario y nutrición equilibrada en calcio y fósforo."
-  - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
 **Las deformidades de patas en polluelos de avestruz —patas abiertas, rotación lateral del tibiotarso y dedos doblados— son progresivas y tienen un pronóstico muy pobre una vez instauradas: la única estrategia rentable es prevenirlas desde el primer día.** A diferencia de otros problemas de manejo que se corrigen en horas, una pata torcida en un ave corredora que debe soportar más de 90 kg de adulto suele condenar al polluelo desde el primer trimestre de vida.
@@ -141,7 +137,7 @@ No es recomendable. Los piensos de engorde rápido para pollos no están equilib
 ## Fuentes y referencias
 
 - **Merck Veterinary Manual:** [Chick Management (Ratites)](https://www.merckvetmanual.com/exotic-and-laboratory-animals/ratites/chick-management-ratites) — patas abiertas, rotación tibiotarsal, dedos doblados, ejercicio y prevención.
-- **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — anatomía del tibiotarso en polluelos, suelos antideslizantes, ejercicio y nutrición.
+- **FAO (M. M. Shanawany y J. Dingle):** [Ostrich Production Systems (Animal Production and Health Paper 144)](https://www.fao.org/4/x2370e/x2370e.pdf) — anatomía del tibiotarso en polluelos, suelos antideslizantes, ejercicio y nutrición.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Bernard DUPONT, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostrich_Chicks_%28Struthio_camelus%29_%286526127407%29.jpg), licencia [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).
