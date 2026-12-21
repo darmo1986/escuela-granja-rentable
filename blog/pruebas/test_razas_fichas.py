@@ -17,6 +17,17 @@ NOTAS = ["cornish", "delaware", "galina-de-mos", "pita-pinta-asturiana", "utrera
 
 
 class RazasFichas(unittest.TestCase):
+    def test_directorio_de_criaderos(self):
+        pagina = (ROOT / "criaderos.html").read_text(encoding="utf-8")
+        url = "https://granjarentable.com/criaderos.html"
+        self.assertEqual(re.findall(r'<link rel="canonical" href="([^"]+)"', pagina), [url])
+        bloques = re.findall(r'<script type="application/ld\+json">(.*?)</script>', pagina, re.S)
+        datos = [json.loads(b) for b in bloques]
+        directorio, = [d for d in datos if d.get("@type") == "CollectionPage"]
+        self.assertEqual(directorio["url"], url)
+        self.assertIn(f'<h1>{directorio["name"]}</h1>', pagina)
+        self.assertIn(f'<meta name="description" content="{directorio["description"]}">', pagina)
+
     def test_no_hay_src_webp_duplicado(self):
         generator = (ROOT / "_fuentes/razas/construir.py").read_text(encoding="utf-8")
         self.assertIn("if not nombre.lower().endswith(\".webp\")", generator)

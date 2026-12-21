@@ -2553,6 +2553,8 @@ def ld_blog():
 
 
 def ld_articulo(post, canonical):
+    autor = post.get("autor") or AUTOR
+    tipo_autor = "Organization" if autor in (EDITOR, f"Equipo editorial de {EDITOR}") else "Person"
     articulo = {
         "@context": "https://schema.org",
         "@type": "Article",
@@ -2562,7 +2564,7 @@ def ld_articulo(post, canonical):
         "datePublished": post["fecha"].isoformat(),
         "dateModified": post["actualizado"].isoformat(),
         "inLanguage": "es-419",
-        "author": {"@type": "Person", "name": post.get("autor") or AUTOR},
+        "author": {"@type": tipo_autor, "name": autor},
         "publisher": {
             "@type": "Organization",
             "name": EDITOR,
