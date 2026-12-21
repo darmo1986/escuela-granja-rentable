@@ -29,7 +29,7 @@ fuentes:
   - "Merck Veterinary Manual, «Newcastle Disease in Poultry» y «Avian Influenza in Poultry and Wild Birds»: enfermedades de declaración obligatoria."
 ---
 
-**La pododermatitis plantar (*bumblefoot*) y el ala de ángel (*angel wing*) son dos problemas clásicos en patos domésticos que tienen algo muy importante en común: casi siempre se pueden prevenir al 100 % con buen diseño de suelo y una dieta por fases bien ajustada, pero resultan difíciles y costosos de resolver cuando ya están avanzados.**
+**La pododermatitis plantar (*bumblefoot*) y el ala de ángel (*angel wing*) son dos problemas clásicos en patos domésticos que tienen algo muy importante en común: se pueden reducir al mínimo con buen diseño de suelo y una dieta por fases bien ajustada, pero resultan difíciles y costosos de resolver cuando ya están avanzados.**
 
 Esta guía explica por qué las patas de los patos se lesionan tan fácilmente sobre grava, cemento áspero o cama encharcada, qué provoca la rotación hacia fuera de las puntas de las alas en patos jóvenes (ala de ángel) y qué rutina de manejo, suelo y alimentación protege a tu bandada y tu margen de beneficio. Para revisar las tablas nutricionales completas, consulta [alimentación de patos por etapas](patos-alimentacion-por-fases-niacina-pellet.html) y [espacio, refugio y cercados para patos](patos-espacio-refugio-cercados-depredadores.html).
 

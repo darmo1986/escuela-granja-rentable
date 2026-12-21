@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/avestruces-manejo-fisico-seguro-capucha-corral.webp"
 imagen_og: "img/blog/avestruces-manejo-fisico-seguro-capucha-corral-og.webp"
-imagen_alt: "Tres avestruces comunes adultos detrás de una valla de alambre junto a un comedero azul en un criadero"
-imagen_credito: "Foto: Joahay, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruzes_em_criadouro.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Dos avestruces comunes adultos (hembra grisácea en primer plano y macho negro detrás) observando de cerca en un recinto exterior"
+imagen_credito: "Foto: Álvaro de la Paz Franco, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruces_por_la_ventana.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:
@@ -121,4 +121,4 @@ Según la FAO, sujetando el cuerpo con una mano por debajo entre las patas y apl
 - **FAO:** [Ostrich Production Systems](https://www.fao.org/4/x2370e/x2370e.pdf) — manga de manejo (*ostrich crush*), cayado, capucha y sujeción segura de polluelos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
-- **Crédito fotográfico:** Joahay, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruzes_em_criadouro.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Crédito fotográfico:** Álvaro de la Paz Franco, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruces_por_la_ventana.jpg), dominio público ([CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en)).
