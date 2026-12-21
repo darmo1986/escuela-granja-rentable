@@ -130,7 +130,7 @@ class Generador(unittest.TestCase):
         self.assertIn(">Calculadoras y calendario<", menu)
         self.assertIn(f"css/estilo.css?v={generar.VERSION_ESTILO}", indice)
         self.assertIn(f"js/boot.js?v={generar.VERSION_ACTIVOS}", indice)
-        self.assertIn(f"css/blog.css?v={generar.VERSION_ACTIVOS}", indice)
+        self.assertIn(f"css/blog.css?v={generar.VERSION_BLOG_CSS}", indice)
         self.assertIn(f"js/blog.js?v={generar.VERSION_ACTIVOS}", indice)
         self.assertIn(f"js/config.js?v={generar.VERSION_PUBLICIDAD}", indice)
         self.assertEqual(indice.count('<div data-publicidad-discreta></div>'), 1)
@@ -807,6 +807,27 @@ class Generador(unittest.TestCase):
         self.assertNotIn('condiciones-venta.html', limpio)
         self.assertIn("banner-ebook", normal)
         self.assertIn('href="/ebooks/', normal)
+
+    def test_imagen_inline_local_y_sin_promociones(self):
+        webp(self.tmp / "img" / "blog" / "inline.webp", 1200, 675)
+        post(self.tmp, "2026-11-10-imagen-inline.md", borrador="false", leccion="", producto="",
+             sin_promociones=True,
+             _cuerpo=("Texto introductorio para comprobar el renderizado seguro de imágenes.\n\n"
+                      "![Bolsa con granos y minerales separados junto a una báscula](../img/blog/inline.webp)"))
+        self.assertEqual(generar.generar(self.tmp), [])
+        html = (self.tmp / "blog" / "imagen-inline.html").read_text(encoding="utf-8")
+        self.assertIn('<img class="post-inline-image" src="../img/blog/inline.webp"', html)
+        self.assertIn('alt="Bolsa con granos y minerales separados junto a una báscula"', html)
+        self.assertNotIn("!<a href", html)
+        self.assertNotIn("data-banner-ebook", html)
+        self.assertNotIn("data-anuncio-tercio", html)
+
+        post(self.tmp, "2026-11-11-imagen-remota.md", borrador="false", leccion="", producto="",
+             _cuerpo=("Texto introductorio suficientemente largo para la prueba.\n\n"
+                      "![Imagen externa con texto alternativo descriptivo](https://example.org/foto.webp)"))
+        errores = generar.generar(self.tmp)
+        self.assertTrue(any("imágenes inline solo pueden ser WebP locales" in e for e in errores))
+        self.assertFalse((self.tmp / "blog" / "imagen-remota.html").exists())
 
 
     def test_imagen_markdown_local_segura_y_rechazo_remoto(self):

@@ -139,6 +139,7 @@ TITULO_MAX_EXTRA = {
     "por-que-no-nacen-errores-incubacion": 75,
 }
 VERSION_ACTIVOS = "20261218-acceso"
+VERSION_BLOG_CSS = "20261221-imagenes-inline"
 VERSION_ESTILO = "20261220-menu-movil"
 VERSION_PUBLICIDAD = "20261116-discreto"
 VERSION_BANNERS = "20261130-muestras"
@@ -410,15 +411,27 @@ def enlace(texto, url, origen, errores):
 def en_linea(texto, origen, errores):
     partes = []
     pos = 0
-    patron = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*")
+    patron = re.compile(r"!\[([^\]]*)\]\(([^)\s]+)\)|\[([^\]]+)\]\(([^)\s]+)\)|\*\*([^*]+)\*\*|\*([^*]+)\*")
     for coincidencia in patron.finditer(texto):
         partes.append(esc(texto[pos:coincidencia.start()]))
         if coincidencia.group(1) is not None:
-            partes.append(enlace(coincidencia.group(1), coincidencia.group(2), origen, errores))
+            alt, url = coincidencia.group(1).strip(), coincidencia.group(2)
+            if not re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
+                errores.append(f"{origen}: las imágenes inline solo pueden ser WebP locales de ../img/blog/.")
+                partes.append(esc(coincidencia.group(0)))
+            elif len(alt) < 20 or "pendiente" in alt.lower():
+                errores.append(f"{origen}: cada imagen inline necesita un texto alt descriptivo.")
+                partes.append(esc(coincidencia.group(0)))
+            else:
+                partes.append(
+                    f'<img class="post-inline-image" src="{esc(url)}" alt="{esc(alt)}" '
+                    f'loading="lazy" decoding="async" width="{ANCHO_FOTO}" height="{ALTO_FOTO}">')
         elif coincidencia.group(3) is not None:
-            partes.append("<strong>" + esc(coincidencia.group(3)) + "</strong>")
+            partes.append(enlace(coincidencia.group(3), coincidencia.group(4), origen, errores))
+        elif coincidencia.group(5) is not None:
+            partes.append("<strong>" + esc(coincidencia.group(5)) + "</strong>")
         else:
-            partes.append("<em>" + esc(coincidencia.group(4)) + "</em>")
+            partes.append("<em>" + esc(coincidencia.group(6)) + "</em>")
         pos = coincidencia.end()
     partes.append(esc(texto[pos:]))
     return "".join(partes)
@@ -508,9 +521,9 @@ def markdown_a_html(texto, origen, errores):
                     errores.append(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
                 else:
                     html.append(
-                        '<figure class="post-foto post-foto-inline"><img src="' + esc(src)
-                        + '" alt="' + esc(alt.strip())
-                        + f'" width="{ANCHO_FOTO}" height="{ALTO_FOTO}" loading="lazy" decoding="async"></figure>'
+                        '<figure class="post-foto post-foto-inline">'
+                        f'<img class="post-inline-image" src="{esc(src)}" alt="{esc(alt.strip())}" width="{ANCHO_FOTO}" height="{ALTO_FOTO}" loading="lazy" decoding="async">'
+                        '</figure>'
                     )
             i += 1
             continue
@@ -770,6 +783,16 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         borrador = a_bool(datos["borrador"], origen, "borrador")
     else:
         borrador = True
+    sin_promociones = (
+        a_bool(datos["sin_promociones"], origen, "sin_promociones")
+        if "sin_promociones" in datos else False
+    )
+    for alt, url in re.findall(r"!\[([^\]]*)\]\(([^)\s]+)\)", cuerpo):
+        if not re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
+            raise Fallo(f"{origen}: las imágenes inline solo pueden ser WebP locales de ../img/blog/.")
+        if len(alt.strip()) < 20 or "pendiente" in alt.lower():
+            raise Fallo(f"{origen}: cada imagen inline necesita un texto alt descriptivo.")
+        revisar_imagen(raiz, url[3:], ANCHO_FOTO, ALTO_FOTO, origen, "imagen inline")
     guia = campo(datos, "guia") or CATS[cat]["guia"]
     if guia not in GUIAS:
         raise Fallo(f"{origen}: guia tiene que ser empezar, espacio o incubadora.")
@@ -1005,6 +1028,8 @@ def poner_version(html):
             "js/ofertas.js", "js/registro-banners.js",
             "js/blog-buscar.js", "css/blog-buscar.css", "js/fichas-buscar.js", "css/fichas-buscar.css", "js/calculadoras.js", "js/lista.js", "js/guias.js", "js/auth.js"):
         version = VERSION_BANNERS if nombre in {"js/ofertas.js", "js/registro-banners.js"} else VERSION_ACTIVOS
+        if nombre == "css/blog.css":
+            version = VERSION_BLOG_CSS
         if nombre == "css/estilo.css":
             version = VERSION_ESTILO
         if nombre == "js/fichas-buscar.js":
