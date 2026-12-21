@@ -494,39 +494,27 @@ def markdown_a_html(texto, origen, errores):
         if "![" in linea and not marcador_imagen.startswith("!["):
             errores.append(f"{origen}: cada imagen dentro del texto debe ocupar una línea independiente.")
         if marcador_imagen.startswith("!["):
-            imagen_inline = re.fullmatch(r"!\[([^\]\n]+)\]\((\.\./img/blog/[a-z0-9_-]+\.webp)\)", marcador_imagen)
+            imagen_inline = re.fullmatch(r"!\[([^\]\n]+)\]\(([^)\s]+)\)", marcador_imagen)
             if not imagen_inline:
-                errores.append(f"{origen}: las imágenes dentro del texto deben ser archivos WebP locales de img/blog/.")
+                errores.append(f"{origen}: imagen inline inválida; usa texto alternativo y una ruta local /img/.")
             else:
-                alt, url = imagen_inline.groups()
-                if len(alt.strip()) < 20:
+                alt, src = imagen_inline.groups()
+                local = re.fullmatch(
+                    r"(?:\.\./img/blog/[a-z0-9_-]+\.webp|/?img/[a-z0-9/_-]+\.(?:webp|png|jpe?g))",
+                    src, re.I)
+                if not alt.strip() or not local:
+                    errores.append(f"{origen}: imagen inline inválida; usa texto alternativo y una ruta local /img/.")
+                elif src.startswith("../img/blog/") and len(alt.strip()) < 20:
                     errores.append(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
-                html.append(
-                    '<figure class="post-foto post-foto-inline">'
-                    f'<img src="{esc(url)}" alt="{esc(alt.strip())}" width="{ANCHO_FOTO}" height="{ALTO_FOTO}" loading="lazy" decoding="async">'
-                    '</figure>'
-                )
+                else:
+                    html.append(
+                        '<figure class="post-foto post-foto-inline"><img src="' + esc(src)
+                        + '" alt="' + esc(alt.strip())
+                        + f'" width="{ANCHO_FOTO}" height="{ALTO_FOTO}" loading="lazy" decoding="async"></figure>'
+                    )
             i += 1
             continue
         if not linea.strip():
-            i += 1
-            continue
-        marcador_imagen = linea.strip()
-        if "![" in linea and not marcador_imagen.startswith("!["):
-            errores.append(f"{origen}: cada imagen dentro del texto debe ocupar una línea independiente.")
-        if marcador_imagen.startswith("!["):
-            imagen_inline = re.fullmatch(r"!\[([^\]\n]+)\]\((\.\./img/blog/[a-z0-9_-]+\.webp)\)", marcador_imagen)
-            if not imagen_inline:
-                errores.append(f"{origen}: las imágenes dentro del texto deben ser archivos WebP locales de img/blog/.")
-            else:
-                alt, url = imagen_inline.groups()
-                if len(alt.strip()) < 20:
-                    errores.append(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
-                html.append(
-                    '<figure class="post-foto post-foto-inline">'
-                    f'<img src="{esc(url)}" alt="{esc(alt.strip())}" width="{ANCHO_FOTO}" height="{ALTO_FOTO}" loading="lazy" decoding="async">'
-                    '</figure>'
-                )
             i += 1
             continue
         if linea.startswith("# "):
@@ -539,6 +527,19 @@ def markdown_a_html(texto, origen, errores):
             continue
         if linea.startswith("## "):
             html.append("<h2>" + en_linea(linea[3:].strip(), origen, errores) + "</h2>")
+            i += 1
+            continue
+        imagen_inline = re.fullmatch(r"!\[([^\]]+)\]\(([^)\s]+)\)", linea.strip())
+        if imagen_inline:
+            alt, src = imagen_inline.groups()
+            if not alt.strip() or not re.fullmatch(r"/?img/[a-z0-9/_-]+\.(?:webp|png|jpe?g)", src, re.I):
+                errores.append(f"{origen}: imagen inline inválida; usa texto alternativo y una ruta local /img/.")
+            else:
+                html.append(
+                    '<figure class="post-foto post-foto-inline"><img src="' + esc(src)
+                    + '" alt="' + esc(alt.strip())
+                    + '" width="1200" height="675" loading="lazy" decoding="async"></figure>'
+                )
             i += 1
             continue
         if linea.lstrip().startswith(("- ", "* ")):
@@ -835,11 +836,15 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         if len(imagen_alt) < 20 or "pendiente" in imagen_alt.lower():
             raise Fallo(f"{origen}: imagen_alt tiene que describir la foto (más de unas palabras, nunca «pendiente»).")
     for alt, url in re.findall(r"!\[([^\]\n]+)\]\(([^)\s]+)\)", cuerpo):
-        if not re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
-            raise Fallo(f"{origen}: las imágenes dentro del texto deben ser WebP locales en ../img/blog/.")
+        if re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
+            rel = url[3:]
+        elif re.fullmatch(r"/?img/blog/[a-z0-9_-]+\.webp", url):
+            rel = url.lstrip("/")
+        else:
+            raise Fallo(f"{origen}: las imágenes dentro del texto deben ser WebP locales de img/blog/.")
         if len(alt.strip()) < 20:
             raise Fallo(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
-        revisar_imagen(raiz, url[3:], ANCHO_FOTO, ALTO_FOTO, origen, "imagen dentro del texto")
+        revisar_imagen(raiz, rel, ANCHO_FOTO, ALTO_FOTO, origen, "imagen dentro del texto")
     errores_md = []
     html = markdown_a_html(cuerpo, origen, errores_md)
     if errores_md:
@@ -1508,20 +1513,28 @@ def quitar_banners(html):
 
 
 def quitar_promociones_articulo(html):
-    """Quita banners y accesos a ebooks de una página editorial que los rechaza."""
+    """Quita banners, accesos a ebooks y enlaces comerciales de páginas marcadas."""
     html = quitar_banners(html)
     html = re.sub(
         r'<div class="nav-drop">\s*<div class="nav-row">[\s\S]*?data-nav="tienda"[\s\S]*?</div>'
         r'\s*<div class="nav-sub" id="nav-tienda">[\s\S]*?</div>\s*</div>',
         '', html, flags=re.I)
-    html = re.sub(r'<div>\s*<p class="foot-brand">Ebooks y tienda</p>[\s\S]*?</div>', '', html, flags=re.I)
+    html = re.sub(
+        r'<a\b(?=[^>]*\bhref=["\'][^"\']*(?:afiliados|registro|tienda|ebooks|amazon|premium|condiciones-venta))[^>]*>[\s\S]*?</a>',
+        '', html, flags=re.I)
+    html = re.sub(
+        r'<section\b(?=[^>]*aria-labelledby=["\']premium-titulo["\'])[^>]*>[\s\S]*?</section>',
+        '', html, flags=re.I)
+    html = re.sub(r'<div\b[^>]*>\s*<p class="foot-brand">Ebooks y tienda</p>[\s\S]*?</div>', '', html, flags=re.I)
+    html = re.sub(
+        r'<div\b[^>]*>\s*<p class="foot-brand">Guías en PDF</p>\s*<ul>(?:\s*<li>\s*</li>\s*)*</ul>\s*</div>',
+        '', html, flags=re.I)
     html = re.sub(r'<a\b(?=[^>]*\bclass=["\'][^"\']*\bnav-ebooks\b)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
     html = re.sub(r'<a\b(?=[^>]*\bhref=["\'][^"\']*ebooks/)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
     html = re.sub(r'<a\b(?=[^>]*\bhref=["\'][^"\']*condiciones-venta\.html)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
     html = re.sub(r'<p>(?:(?!</p>)[\s\S])*ventas@granjarentable\.com(?:(?!</p>)[\s\S])*</p>', '', html, flags=re.I)
     html = re.sub(r'<li>\s*</li>', '', html, flags=re.I)
     return html
-
 
 def parrafos_utiles(html, desde, hasta):
     utiles = []
