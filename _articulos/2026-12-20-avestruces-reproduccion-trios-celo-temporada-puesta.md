@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-reproduccion-trios-celo-temporada-puesta-og.webp
 imagen_alt: "Trío de avestruces comunes con un macho negro y dos hembras grisáceas detrás de una malla ganadera"
 imagen_credito: "Foto: Padonou Dotou, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Autruches_dans_le_ranch_de_Tagatatatou_%C3%A0_Dassari_%28Tangui%C3%A9ta%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - incubacion
   - manejo

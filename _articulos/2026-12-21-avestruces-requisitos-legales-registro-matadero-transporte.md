@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-requisitos-legales-registro-matadero-transporte-
 imagen_alt: "Bandada de avestruces comunes pastando en una granja de avestruces con montañas al fondo"
 imagen_credito: "Foto: South African Tourism from South Africa, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostriches_on_Ostrich_Farm,_Western_Cape_%286252703751%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - normativa
   - negocio-profesional

@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion-og.
 imagen_alt: "Cinco gansos domésticos blancos nadando en un canal de agua poco profunda junto a tablones de madera y orilla de tierra"
 imagen_credito: "Foto: Annatsach, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Five_white_geese.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - salud
   - manejo

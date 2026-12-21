@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-razas-carne-neozelandes-californiano-hibridos-og.we
 imagen_alt: "Conejo doméstico de raza Californiano con pelaje blanco y orejas y hocico negros"
 imagen_credito: "Foto: Kathy Shea, dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Californian_Rabbit.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - razas-huevos
   - negocio-profesional

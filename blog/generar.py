@@ -84,7 +84,8 @@ CATS = {c[0]: {"nombre": c[1], "slug": c[2], "guia": c[3]} for c in CATEGORIAS}
 SLUGS_CAT = {c[2] for c in CATEGORIAS}
 ESPECIES = {
     "pollos": "Pollos", "gallinas": "Gallinas", "codornices": "Codornices",
-    "patos": "Patos", "pavos": "Pavos", "general": "Avicultura general",
+    "patos": "Patos", "pavos": "Pavos", "gansos": "Gansos",
+    "conejos": "Conejos", "avestruces": "Avestruces", "general": "Avicultura general",
 }
 TEMAS = {
     "empezar": "Primeros pasos", "alimentacion": "Alimentación", "incubacion": "Incubación",
@@ -2866,12 +2867,12 @@ def buscador_blog(posts, recursos=()):
             indice.append(recurso)
             vistos.add(recurso["href"])
     filtros = filtro_blog("categoria", "Sección", sorted({f["categoria"] for f in indice}))
-    for clave, etiqueta, tabla in (("especies", "Ave", ESPECIES), ("temas", "Tema", TEMAS), ("nivel", "Nivel", NIVELES)):
+    for clave, etiqueta, tabla in (("especies", "Especie", ESPECIES), ("temas", "Tema", TEMAS), ("nivel", "Nivel", NIVELES)):
         presentes = {x for f in indice for x in (f[clave] if isinstance(f[clave], list) else [f[clave]])}
         filtros += filtro_blog(clave, etiqueta, [v for v in tabla.values() if v in presentes])
     return ('''<form class="panel blog-buscador" role="search" aria-label="Buscar en Granja Rentable" data-blog-buscar hidden>
 <label for="buscar-articulo">Buscar artículos y recursos</label>
-<p id="buscar-articulo-ayuda">Busca entre artículos, guías y herramientas. Combina los filtros para encontrar una lectura por ave, tema y nivel.</p>
+<p id="buscar-articulo-ayuda">Busca entre artículos, guías y herramientas. Combina los filtros para encontrar una lectura por especie, tema y nivel.</p>
 <div class="blog-buscador-campos"><input id="buscar-articulo" type="search" maxlength="120" autocomplete="off" aria-describedby="buscar-articulo-ayuda" aria-controls="resultados-articulos"><button class="btn sec" type="button" data-blog-limpiar>Limpiar filtros y búsqueda</button></div>
 <div class="blog-filtros">''' + filtros + '''
 <label>Orden<select data-blog-orden aria-controls="resultados-articulos">

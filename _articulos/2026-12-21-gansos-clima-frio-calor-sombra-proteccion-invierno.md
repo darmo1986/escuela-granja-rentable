@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-clima-frio-calor-sombra-proteccion-invierno-og.webp"
 imagen_alt: "Tres gansos domésticos descansando sobre hierba verde bajo la sombra fresca de los árboles junto al agua"
 imagen_credito: "Foto: Fab5669, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Plum%C3%A9liau_-_La_Balade_du_P%C3%A8re_Nicolas_06.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - instalaciones
   - manejo

@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-limpieza-desinfeccion-objetos-extranos-og.webp"
 imagen_alt: "Grupo de avestruces jóvenes en un parque cercado de una granja de avestruces al aire libre"
 imagen_credito: "Foto: mwanasimba from La Réunion, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Les_autruches_de_Vend%C3%A9e_%283205084855%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - salud
   - instalaciones

@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-manejo-fisico-seguro-capucha-corral-og.webp"
 imagen_alt: "Dos avestruces comunes adultos (hembra grisácea en primer plano y macho negro detrás) observando de cerca en un recinto exterior"
 imagen_credito: "Foto: Álvaro de la Paz Franco, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruces_por_la_ventana.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - manejo
   - instalaciones

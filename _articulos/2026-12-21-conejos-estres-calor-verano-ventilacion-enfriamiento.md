@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-estres-calor-verano-ventilacion-enfriamiento-og.web
 imagen_alt: "Conejo doméstico gris claro con orejas grandes y erguidas, descansando sobre paja dentro de un alojamiento de madera"
 imagen_credito: "Foto: Michaelschunke, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schwarzkrannenkaninchen.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - salud
   - instalaciones

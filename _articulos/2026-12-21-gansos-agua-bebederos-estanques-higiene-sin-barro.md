@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-agua-bebederos-estanques-higiene-sin-barro-og.webp"
 imagen_alt: "Gansos blancos de raza Emden junto a un charco en el borde de un camino, algunos con la cabeza baja hacia el agua"
 imagen_credito: "Foto: Acabashi, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abbess_Roding_domestic_Emden_geese_-_Essex_England_04.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - manejo
   - instalaciones

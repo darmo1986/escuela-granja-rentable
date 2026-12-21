@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana-og.webp
 imagen_alt: "Gazapos recién nacidos de conejo californiano, sin pelo y con los ojos cerrados, sostenidos juntos en las manos de una persona"
 imagen_credito: "Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gazapos_conejo_Californiano.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - manejo
   - salud

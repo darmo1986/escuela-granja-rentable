@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores
 imagen_alt: "Avestruz de plumaje oscuro y cuello largo desnudo de pie en un parque de hierba junto a un cercado de malla"
 imagen_credito: "Foto: Stephan van Helden, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strau%C3%9Fengehege_oberhalb_des_Geiersgrunds_zwischen_Priesendorf_und_Trunstadt.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - instalaciones
   - manejo

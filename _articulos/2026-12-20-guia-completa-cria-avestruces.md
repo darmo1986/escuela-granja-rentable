@@ -12,7 +12,7 @@ imagen_og: "img/blog/guia-completa-cria-avestruces-og.webp"
 imagen_alt: "Polluelos de avestruz jóvenes en un corral de cría con suelo drenante y cerramiento de madera"
 imagen_credito: "Foto: Bernard Gagnon, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cape_Point_Ostrich_Farm_02.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - alimentacion
   - salud

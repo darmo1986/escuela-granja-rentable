@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario-og.webp"
 imagen_alt: "Grupo de gansos blancos de tipo Emden junto a un estanque, sobre hierba, con un ganso gris al fondo"
 imagen_credito: "Foto: Tommy9281, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Emden_Flock.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - manejo
   - instalaciones

@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento-
 imagen_alt: "Nido de ganso común entre hierba y plumón, con cuatro huevos de color crema"
 imagen_credito: "Foto: Lämpel, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Graugans_Gelege_mit_vier_Eiern.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - incubacion
   - manejo

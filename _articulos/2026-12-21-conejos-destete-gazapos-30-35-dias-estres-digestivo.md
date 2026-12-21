@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo-og.webp
 imagen_alt: "Dos conejos jóvenes, uno gris y otro de color canela, sobre viruta y heno dentro de un recinto de madera con bebedero de botella"
 imagen_credito: "Foto: Øyvind Holmstad, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Belgiske_kjempekaninunger_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - alimentacion
   - manejo
