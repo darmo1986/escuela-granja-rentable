@@ -477,6 +477,24 @@ def markdown_a_html(texto, origen, errores):
         if not linea.strip():
             i += 1
             continue
+        marcador_imagen = linea.strip()
+        if "![" in linea and not marcador_imagen.startswith("!["):
+            errores.append(f"{origen}: cada imagen dentro del texto debe ocupar una línea independiente.")
+        if marcador_imagen.startswith("!["):
+            imagen_inline = re.fullmatch(r"!\[([^\]\n]+)\]\((\.\./img/blog/[a-z0-9_-]+\.webp)\)", marcador_imagen)
+            if not imagen_inline:
+                errores.append(f"{origen}: las imágenes dentro del texto deben ser archivos WebP locales de img/blog/.")
+            else:
+                alt, url = imagen_inline.groups()
+                if len(alt.strip()) < 20:
+                    errores.append(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
+                html.append(
+                    '<figure class="post-foto post-foto-inline">'
+                    f'<img src="{esc(url)}" alt="{esc(alt.strip())}" width="{ANCHO_FOTO}" height="{ALTO_FOTO}" loading="lazy" decoding="async">'
+                    '</figure>'
+                )
+            i += 1
+            continue
         if linea.startswith("# "):
             errores.append(f"{origen}: el título del artículo va en los datos, no como # en el texto.")
             i += 1
@@ -779,6 +797,12 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         revisar_imagen(raiz, imagen_og, ANCHO_OG, ALTO_OG, origen, "imagen_og")
         if len(imagen_alt) < 20 or "pendiente" in imagen_alt.lower():
             raise Fallo(f"{origen}: imagen_alt tiene que describir la foto (más de unas palabras, nunca «pendiente»).")
+    for alt, url in re.findall(r"!\[([^\]\n]+)\]\(([^)\s]+)\)", cuerpo):
+        if not re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
+            raise Fallo(f"{origen}: las imágenes dentro del texto deben ser WebP locales en ../img/blog/.")
+        if len(alt.strip()) < 20:
+            raise Fallo(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
+        revisar_imagen(raiz, url[3:], ANCHO_FOTO, ALTO_FOTO, origen, "imagen dentro del texto")
     errores_md = []
     html = markdown_a_html(cuerpo, origen, errores_md)
     if errores_md:
