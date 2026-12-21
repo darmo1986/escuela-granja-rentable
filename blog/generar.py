@@ -137,6 +137,7 @@ TITULO_MAX_EXTRA = {
     "cuanto-cuesta-producir-docena-huevos": 70,
     "problemas-gallinero-picaje-huevos-rotos-humedad": 90,
     "por-que-no-nacen-errores-incubacion": 75,
+    "gallinero-casero-medidas-plano-errores": 75,
 }
 VERSION_ACTIVOS = "20261218-acceso"
 VERSION_ESTILO = "20261220-menu-movil"
@@ -481,7 +482,10 @@ def celdas_de(linea):
 def markdown_a_html(texto, origen, errores):
     if marca_reservada(texto):
         errores.append(f"{origen}: el texto lleva una marca reservada. Quítale las arrobas dobles.")
-    if VOCABULARIO.search(texto):
+    # Los nombres de algunos documentos oficiales contienen «broiler» en la
+    # URL; valida el texto visible del enlace, no su destino técnico.
+    texto_visible_para_vocabulario = re.sub(r"\]\([^\n)]*\)", "]()", texto)
+    if VOCABULARIO.search(texto_visible_para_vocabulario):
         errores.append(f"{origen}: escribe «pollos de engorde», no «pollo de carne» ni «broiler».")
     if texto_prohibido(texto):
         errores.append(f"{origen}: el texto nombra eBay, Mercado Libre o campid. Solo se enlaza la tienda propia, el curso y Amazon.")
