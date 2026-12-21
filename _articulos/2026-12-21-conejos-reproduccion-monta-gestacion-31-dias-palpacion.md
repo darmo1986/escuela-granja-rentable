@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.webp"
 imagen_og: "img/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion-og.webp"
-imagen_alt: "Varias crías de conejo de pelo pardo acurrucadas en un nido entre hierba y trébol"
-imagen_credito: "Foto: Stephen Rahn, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rabbit_-_nest_of_rabbit_kits.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Gazapo recién nacido de conejo doméstico (Oryctolagus cuniculus domesticus) sostenido suavemente en la palma de una mano"
+imagen_credito: "Foto: NasserHalaweh, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leporidae_Oryctolagus_cuniculus_domesticus_7.2.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:
@@ -156,4 +156,4 @@ Vuelve a presentar la coneja al macho según tu sistema de manejo, y revisa esta
 - **FAO:** [The Rabbit: Husbandry, Health and Production](https://www.fao.org/4/t1690e/t1690e.pdf) — palpación entre 10 y 14 días, gestación y nidal.
 - **Merck Veterinary Manual:** [Management of Rabbits](https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/management-of-rabbits) — monta, gestación de 31–33 días, palpación y nidal a los 28–29 días.
 - **Merck Veterinary Manual:** [Viral Diseases of Rabbits](https://www.merckvetmanual.com/exotic-and-laboratory-animals/rabbits/viral-diseases-of-rabbits) — enfermedad hemorrágica vírica y mixomatosis.
-- **Crédito fotográfico:** Stephen Rahn, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rabbit_-_nest_of_rabbit_kits.jpg), licencia [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en).
+- **Crédito fotográfico:** NasserHalaweh, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leporidae_Oryctolagus_cuniculus_domesticus_7.2.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).

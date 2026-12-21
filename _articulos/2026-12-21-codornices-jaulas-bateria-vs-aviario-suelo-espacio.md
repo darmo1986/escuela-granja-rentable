@@ -9,8 +9,8 @@ borrador: false
 autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.webp"
 imagen_og: "img/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio-og.webp"
-imagen_alt: "Grupo de codornices sobre suelo de viruta dentro de un recinto de madera y malla, con un cartel verde que dice CORDONIZES"
-imagen_credito: "Foto: Paulo SP / Wikimedia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Recinto_das_codornizes_no_Mega_Pres%C3%A9pio_do_Jardim_da_Serra,_Madeira_-_2023-01-05_-_DSC09928.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_alt: "Codorniz japonesa (Coturnix japonica) de plumaje pardo moteado caminando sobre el suelo"
+imagen_credito: "Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_2.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:
@@ -172,4 +172,4 @@ Depende de materiales, mano de obra y huevos perdidos. Compara tus propios regis
 - **EFSA:** [Welfare of quail on farm](https://www.efsa.europa.eu/en/plain-language-summary/welfare-quail-farm) — espacio, altura, grupo, suelo y enriquecimiento.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
-- **Crédito fotográfico:** Paulo SP / Wikimedia, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Recinto_das_codornizes_no_Mega_Pres%C3%A9pio_do_Jardim_da_Serra,_Madeira_-_2023-01-05_-_DSC09928.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
+- **Crédito fotográfico:** 孫鋒 林 from Taipei, Taiwan, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_2.jpg), licencia [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0).
