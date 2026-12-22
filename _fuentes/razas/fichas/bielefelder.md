@@ -6,6 +6,7 @@ categoria: razas
 fecha: 2026-12-06
 borrador: false
 slug: "bielefelder"
+color_guia: breve
 ---
 
 # Bielefelder
@@ -77,6 +78,6 @@ La puesta del estándar es un número único, no un mínimo y un máximo. No sir
 
 ## Fuentes
 
-1. Bund Deutscher Rassegeflügelzüchter, ficha «Bielefelder Kennhühner». https://rasse-gefluegel-markt.de/site/uploads/rasse_pdfs/huehner/015_Bielefelder_Kennhuehner.pdf : origen en Bielefeld en los años setenta, gallo de 3,0 a 4,0 kg, gallina de 2,5 a 3,25 kg, 230 huevos, cáscara marrón, 60 g.
-2. Sonderverein der Züchter der Bielefelder Kennhühner. https://www.bielefelder-kennhuhn.de/index.html : raza robusta y de carácter amistoso.
-3. Gerd Roth, texto del club sobre el origen de la raza. https://www.bielefelder-kennhuhn.de/wissenswertes-von-g-roth.html : pollitos distinguibles por el plumón.
+1. [Bund Deutscher Rassegeflügelzüchter, ficha «Bielefelder Kennhühner»](https://rasse-gefluegel-markt.de/site/uploads/rasse_pdfs/huehner/015_Bielefelder_Kennhuehner.pdf): origen en Bielefeld en los años setenta, gallo de 3,0 a 4,0 kg, gallina de 2,5 a 3,25 kg, 230 huevos, cáscara marrón, 60 g.
+2. [Sonderverein der Züchter der Bielefelder Kennhühner](https://www.bielefelder-kennhuhn.de/index.html): raza robusta y de carácter amistoso.
+3. [Gerd Roth, texto del club sobre el origen de la raza](https://www.bielefelder-kennhuhn.de/wissenswertes-von-g-roth.html): pollitos distinguibles por el plumón.

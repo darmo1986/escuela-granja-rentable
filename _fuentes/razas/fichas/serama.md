@@ -6,6 +6,7 @@ categoria: razas
 fecha: 2026-12-06
 borrador: false
 slug: "serama"
+color_guia: breve
 ---
 
 # Serama
@@ -73,4 +74,4 @@ El estándar europeo consultado no da una puesta anual. El peso es un máximo, n
 
 ## Fuentes
 
-1. Estándar europeo y francés del Serama, aprobado por la comisión europea de estándares en Pohlheim en marzo de 2009, recogido por France Serama. https://fmiroy.wixsite.com/poule-serama/standard-serama : origen malayo, gallo hasta 500 g, gallina hasta 425 g, huevo de beige a blanco crema, mínimo 23 g, carácter dócil.
+1. [Estándar europeo y francés del Serama, aprobado por la comisión europea de estándares en Pohlheim en marzo de 2009, recogido por France Serama](https://fmiroy.wixsite.com/poule-serama/standard-serama): origen malayo, gallo hasta 500 g, gallina hasta 425 g, huevo de beige a blanco crema, mínimo 23 g, carácter dócil.

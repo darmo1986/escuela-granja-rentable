@@ -1,7 +1,7 @@
 ---
 slug: ancona
 fecha: 2026-11-27
-descripcion: La Ancona es una ponedora mediterránea ligera. Pone huevos blancos y se mueve mucho por el corral; su plumaje negro salpicado de blanco la distingue de la…
+descripcion: "La Ancona es una ponedora italiana de huevos blancos. Conoce su plumaje negro moteado de blanco y cómo se comporta en el corral."
 ---
 
 # Gallina Ancona
@@ -63,5 +63,5 @@ Es activa y aprovecha un parque exterior seguro. Si la eliges por su carácter e
 
 ## Fuentes
 
-- The Livestock Conservancy, ficha de Ancona: https://livestockconservancy.org/ancona-chicken/
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:Ancona_chicken.jpg
+- [The Livestock Conservancy, ficha de Ancona](https://livestockconservancy.org/ancona-chicken/)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:Poule_Anc%C3%B4ne_noir_caillout%C3%A9_blanc_GR.jpg)

@@ -1,7 +1,7 @@
 ---
 slug: polaca
 fecha: 2026-11-27
-descripcion: La Polaca es una gallina ligera conocida por su gran copete. Pone huevos blancos, pero para un corral familiar suele elegirse más por su aspecto que por al…
+descripcion: "La gallina Polaca se reconoce por su gran copete y pone huevos blancos. Conoce su aspecto, su carácter y sus cuidados en un corral familiar."
 ---
 
 # Gallina polaca (Polish)
@@ -63,5 +63,5 @@ Avísale con la voz antes de acercarte si el copete le tapa parte de la visión.
 
 ## Fuentes
 
-- The Livestock Conservancy, ficha de Polaca (Polish): https://livestockconservancy.org/polish-chicken/
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:White-Crested_Black_Polish_hen-20080728.jpg
+- [The Livestock Conservancy, ficha de Polaca (Polish)](https://livestockconservancy.org/polish-chicken/)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:%22Like_my_hairdo%22_-_geograph.org.uk_-_3185450.jpg)

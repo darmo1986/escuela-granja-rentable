@@ -85,8 +85,8 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. Wikipedia, «Ayam Cemani». https://en.wikipedia.org/wiki/Ayam_Cemani : origen en Java y Kedu, fibromelanosis y gen EDN3, pesos de 2–2,5 kg el gallo y 1,5–2 kg la gallina, huevo crema de unos 45 g, mala clueca, llegada a Europa en 1998.
-2. FlockGuide, «Ayam Cemani Breed Guide: The All-Black Chicken (2026)». https://www.flockguide.com/articles/ayam-cemani-complete-breed-guide : Kedu en Temanggung, revisión de la Universidad Diponegoro de 2024, puesta de unos 100–120 huevos al año, sangre roja y huevos crema, tolera bien el calor, rara vez clueca.
-3. Hobby Farms, «Black Chicken: Get To Know Ayam Cemani». https://www.hobbyfarms.com/get-to-know-this-black-chicken-the-ayam-cemani/ : sin estándar de la APA, mansa y fácil de manejar, gallo de 6 lb y gallina de 4 lb, huevo crema con tinte rosado.
+1. [Wikipedia, «Ayam Cemani»](https://en.wikipedia.org/wiki/Ayam_Cemani): origen en Java y Kedu, fibromelanosis y gen EDN3, pesos de 2–2,5 kg el gallo y 1,5–2 kg la gallina, huevo crema de unos 45 g, mala clueca, llegada a Europa en 1998.
+2. [FlockGuide, «Ayam Cemani Breed Guide: The All-Black Chicken (2026)»](https://www.flockguide.com/articles/ayam-cemani-complete-breed-guide): Kedu en Temanggung, revisión de la Universidad Diponegoro de 2024, puesta de unos 100–120 huevos al año, sangre roja y huevos crema, tolera bien el calor, rara vez clueca.
+3. [Hobby Farms, «Black Chicken: Get To Know Ayam Cemani»](https://www.hobbyfarms.com/get-to-know-this-black-chicken-the-ayam-cemani/): sin estándar de la APA, mansa y fácil de manejar, gallo de 6 lb y gallina de 4 lb, huevo crema con tinte rosado.
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados. Las fuentes no coinciden en la puesta (de unos 60 a unos 120 huevos al año) ni en el peso del gallo (de 2 a unos 3 kg); se da el rango.

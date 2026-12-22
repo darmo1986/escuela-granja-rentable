@@ -63,5 +63,5 @@ Es activa, explora el terreno y puede volar. Dale un recinto seguro y espacio pa
 
 ## Fuentes
 
-- The Livestock Conservancy, ficha de Gallina islandesa: https://livestockconservancy.org/icelandic-chicken/
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:Icelandic_Chicken_hen%2C_age_12_months.jpg
+- [The Livestock Conservancy, ficha de Gallina islandesa](https://livestockconservancy.org/icelandic-chicken/)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:Isl%C3%A4ndisches_Landnahmehuhnpaar_auf_der_Wiese.jpg)

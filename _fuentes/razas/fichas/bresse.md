@@ -6,6 +6,7 @@ categoria: razas
 fecha: 2026-12-06
 borrador: false
 slug: "bresse"
+color_guia: breve
 ---
 
 # Bresse
@@ -66,4 +67,4 @@ No hay una puesta anual con rango en la fuente citada, y el nombre comercial Bre
 
 ## Fuentes
 
-1. Open Poultry Standards Australia, «Bresse-Gauloise», que cita el estándar oficial francés Bresse-Gauloise et Gauloise. https://www.openpoultrystandards.com/chicken-breeds/bresse-gauloise : origen en Francia, nombre Gauloise fuera de la zona protegida desde 1904, gallo de 2,5 a 3 kg, gallina de 2 a 2,5 kg, huevo blanco, 60 a 70 g en el texto y 60 g en la línea del estándar francés, rara vez clueca.
+1. [Open Poultry Standards Australia, «Bresse-Gauloise», que cita el estándar oficial francés Bresse-Gauloise et Gauloise](https://www.openpoultrystandards.com/chicken-breeds/bresse-gauloise): origen en Francia, nombre Gauloise fuera de la zona protegida desde 1904, gallo de 2,5 a 3 kg, gallina de 2 a 2,5 kg, huevo blanco, 60 a 70 g en el texto y 60 g en la línea del estándar francés, rara vez clueca.

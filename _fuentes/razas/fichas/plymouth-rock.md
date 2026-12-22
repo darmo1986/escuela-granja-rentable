@@ -85,9 +85,9 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Plymouth Rock Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/plymouth-rock-chicken/ : historia y fechas, aptitud, peso 9,5/7,5 lb, unos 200 huevos al año, huevo marrón grande, temperamento, frío, para quién es.
-2. Oklahoma State University, «Plymouth Rock Chickens». https://breeds.okstate.edu/poultry/chickens/plymouth-rock-chickens : origen y cruces, pesos estándar (9,5/7,5 lb), huevo marrón, docilidad, defectos comunes (aves pequeñas o estrechas).
-3. The Poultry Club of Great Britain, «Plymouth Rock». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/plymouth-rock/ : primera exposición en 1869 y llegada al Reino Unido en 1871.
-4. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 7,5–9,5 lb, resistente al frío, tranquila y dócil.
+1. [The Livestock Conservancy, «Plymouth Rock Chicken»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/plymouth-rock-chicken/): historia y fechas, aptitud, peso 9,5/7,5 lb, unos 200 huevos al año, huevo marrón grande, temperamento, frío, para quién es.
+2. [Oklahoma State University, «Plymouth Rock Chickens»](https://breeds.okstate.edu/poultry/chickens/plymouth-rock-chickens): origen y cruces, pesos estándar (9,5/7,5 lb), huevo marrón, docilidad, defectos comunes (aves pequeñas o estrechas).
+3. [The Poultry Club of Great Britain, «Plymouth Rock»](https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/plymouth-rock/): primera exposición en 1869 y llegada al Reino Unido en 1871.
+4. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): 7,5–9,5 lb, resistente al frío, tranquila y dócil.
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados. El blog actual de Granja Rentable da 200–250 huevos al año; la fuente fiable encontrada solo respalda «unos 200».

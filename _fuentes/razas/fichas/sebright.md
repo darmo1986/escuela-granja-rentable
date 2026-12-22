@@ -1,7 +1,7 @@
 ---
 titulo: "Sebright"
 titulo_seo: "Sebright: la enana de lentejuelas"
-descripcion: "La Sebright es una enana británica. El Sebright Club da 620 g en el gallo y 510 g en la gallina, y huevo blanco o crema."
+descripcion: "La Sebright es una gallina enana británica. Aprende a reconocer su plumaje y compara el dibujo de las plumas del gallo y la gallina."
 categoria: razas
 fecha: 2026-12-06
 borrador: false
@@ -65,4 +65,4 @@ El estándar consultado no da una puesta anual. El peso es una cifra única, no 
 
 ## Fuentes
 
-1. The Sebright Club, «Breed Standard», tomado de British Poultry Standards. https://www.sebrightclub.co.uk/breed-standard.html : origen en Gran Bretaña, enana verdadera, plata y oro, gallo 620 g, gallina 510 g, huevo blanco o crema, cresta en rosa y gallo sin hoces largas.
+1. [The Sebright Club, «Breed Standard», tomado de British Poultry Standards](https://www.sebrightclub.co.uk/breed-standard.html): origen en Gran Bretaña, enana verdadera, plata y oro, gallo 620 g, gallina 510 g, huevo blanco o crema, cresta en rosa y gallo sin hoces largas.

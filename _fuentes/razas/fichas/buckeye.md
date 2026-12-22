@@ -63,5 +63,5 @@ La cresta pequeña y baja es una característica útil en inviernos fríos. Es u
 
 ## Fuentes
 
-- The Livestock Conservancy, ficha de Buckeye: https://livestockconservancy.org/buckeye-chicken/
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:Walter%2C_Buckeye_Rooster.jpg
+- [The Livestock Conservancy, ficha de Buckeye](https://livestockconservancy.org/buckeye-chicken/)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:Walter%2C_Buckeye_Rooster.jpg)

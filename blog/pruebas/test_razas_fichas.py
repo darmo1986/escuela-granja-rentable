@@ -3,6 +3,7 @@ import json
 import re
 import unittest
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[2]
 ROTAS = [
@@ -46,7 +47,11 @@ class RazasFichas(unittest.TestCase):
         for slug in NOTAS:
             html = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
             self.assertNotIn("pendiente", html.lower(), slug)
-        self.assertIn("raza-hueco", (ROOT / "razas/cornish.html").read_text(encoding="utf-8"))
+        cornish = (ROOT / "razas/cornish.html").read_text(encoding="utf-8")
+        self.assertNotIn("raza-hueco", cornish)
+        self.assertNotIn("<h2>Fotos</h2>", cornish)
+        hamburgo = (ROOT / "razas/hamburgo.html").read_text(encoding="utf-8")
+        self.assertRegex(hamburgo, r"<h2>Temperamento</h2>\s*<p>[^<]+\[1\]</p>")
 
     def test_tabla_y_filtro_espanol_usan_las_fichas(self):
         html = (ROOT / "razas.html").read_text(encoding="utf-8")
@@ -179,6 +184,39 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("<h2>Cómo es la gallina New Hampshire</h2>", (ROOT / "razas/new-hampshire.html").read_text(encoding="utf-8"))
         self.assertIn("<h2>Cómo es la gallina islandesa</h2>", (ROOT / "razas/islandesa.html").read_text(encoding="utf-8"))
 
+    def test_cada_fuente_enlaza_su_referencia_por_nombre(self):
+        medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
+        for slug, medio in medios.items():
+            with self.subTest(slug=slug):
+                ficha = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+                self.assertEqual(ficha.count("<h2>Fuentes</h2>"), 1)
+                lista = re.search(r"<h2>Fuentes</h2>\s*<([uo]l)>(.*?)</\1>", ficha, re.S)
+                self.assertIsNotNone(lista)
+                entradas = re.findall(r"<li>(.*?)</li>", lista[2], re.S)
+                self.assertTrue(entradas)
+                for entrada in entradas:
+                    self.assertRegex(entrada, r'<a href="https?://[^"]+"[^>]*>[^<]+')
+                    self.assertNotRegex(re.sub(r"<[^>]*>", "", entrada), r"https?://")
+                    if "Fotografía y licencia" in entrada:
+                        foto = re.search(r'href="([^"]+)"', entrada)[1]
+                        self.assertEqual(unquote(foto), unquote(medio["credito"]["fuente"]))
+
+    def test_guia_de_colores_corresponde_a_las_fichas_que_la_enlazan(self):
+        guia = (ROOT / "razas/huevos-por-color.html").read_text(encoding="utf-8")
+        medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
+        esperadas = {f"{slug}.html" for slug, m in medios.items() if not m.get("sin_color_documentado")}
+        secciones = re.findall(r'<section id="color-[^"]+">(.*?)</section>', guia, re.S)
+        visibles = set(re.findall(r'<li><a href="([a-z0-9-]+\.html)">', "".join(secciones)))
+        self.assertEqual(visibles, esperadas)
+        datos = (json.loads(s) for s in re.findall(
+            r'<script type="application/ld\+json">(.*?)</script>', guia, re.S))
+        lista = next(d for d in datos if d.get("@type") == "ItemList")
+        self.assertEqual(lista["numberOfItems"], len(esperadas))
+        self.assertCountEqual(
+            [item["url"] for item in lista["itemListElement"]],
+            [f"https://granjarentable.com/razas/{nombre}" for nombre in esperadas],
+        )
+
     def test_latam_y_huevos_por_color_solo_usan_lo_publicado(self):
         hub = (ROOT / "razas.html").read_text(encoding="utf-8")
         bloque = hub.split('id="latinoamerica"', 1)[1].split("</section>", 1)[0]
@@ -287,6 +325,9 @@ class RazasFichas(unittest.TestCase):
             desc = re.search(r'<meta name="description" content="(.*?)"', html).group(1)
             self.assertLessEqual(len(titulo), 60, ruta.name)
             self.assertLessEqual(len(desc), 155, ruta.name)
+            self.assertFalse(desc.endswith("…"), ruta.name)
+            self.assertIn(f'property="og:description" content="{desc}"', html, ruta.name)
+            self.assertIn(f'name="twitter:description" content="{desc}"', html, ruta.name)
             self.assertIn(f"https://granjarentable.com/razas/{ruta.name}", html)
             self.assertIn('property="og:image"', html)
             self.assertIn('name="twitter:card" content="summary_large_image"', html)

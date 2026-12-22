@@ -85,11 +85,11 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Wyandotte Chickens». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/wyandotte-chicken/ : origen de la plateada ribeteada, aptitud, gallina 6,5 lb y gallo 8,5 lb, huevo marrón claro a marrón grande, temperamento, frío, buena madre.
-2. Oklahoma State University, «Wyandotte Chickens». https://breeds.okstate.edu/poultry/chickens/wyandotte-chickens : origen y nombre, APA en 1883, pesos estándar (8,5/6,5 lb), huevo marrón, cresta en rosa y frío, para quién es, aviso sobre la cresta sencilla.
-3. The Poultry Club of Great Britain, «Wyandotte». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/wyandotte/ : estandarizada en 1883 y cruces de cada variedad.
-4. Oklahoma County Extension (Oklahoma State University), J. Campbell, «Backyard Poultry Basics». https://www.metrolibrary.org/sites/default/files/2023-03/Backyard%20Poultry%20Basics-2020_Jones%20Library.pdf : 100–200 huevos al año según el color, unos 6,5 lb.
-5. University of Arkansas Cooperative Extension, FSA8012 «Poultry Breeds for the Small Farm». https://uaex.uada.edu/publications/pdf/fsa-8012.pdf : puesta regular, huevo grande y marrón, tranquila.
-6. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 6,5–8,5 lb, resistente al frío, tranquila.
+1. [The Livestock Conservancy, «Wyandotte Chickens»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/wyandotte-chicken/): origen de la plateada ribeteada, aptitud, gallina 6,5 lb y gallo 8,5 lb, huevo marrón claro a marrón grande, temperamento, frío, buena madre.
+2. [Oklahoma State University, «Wyandotte Chickens»](https://breeds.okstate.edu/poultry/chickens/wyandotte-chickens): origen y nombre, APA en 1883, pesos estándar (8,5/6,5 lb), huevo marrón, cresta en rosa y frío, para quién es, aviso sobre la cresta sencilla.
+3. [The Poultry Club of Great Britain, «Wyandotte»](https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/wyandotte/): estandarizada en 1883 y cruces de cada variedad.
+4. [Oklahoma County Extension (Oklahoma State University), J. Campbell, «Backyard Poultry Basics»](https://www.metrolibrary.org/sites/default/files/2023-03/Backyard%20Poultry%20Basics-2020_Jones%20Library.pdf): 100–200 huevos al año según el color, unos 6,5 lb.
+5. [University of Arkansas Cooperative Extension, FSA8012 «Poultry Breeds for the Small Farm»](https://uaex.uada.edu/publications/pdf/fsa-8012.pdf): puesta regular, huevo grande y marrón, tranquila.
+6. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): 6,5–8,5 lb, resistente al frío, tranquila.
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados.

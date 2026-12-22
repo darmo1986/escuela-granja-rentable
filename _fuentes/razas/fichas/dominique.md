@@ -63,5 +63,5 @@ Suele describirse como tranquila y adaptable. Algunas líneas incuban con más f
 
 ## Fuentes
 
-- The Livestock Conservancy, ficha de Dominique: https://livestockconservancy.org/dominique-chicken/
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:Dominique_chicken.JPG
+- [The Livestock Conservancy, ficha de Dominique](https://livestockconservancy.org/dominique-chicken/)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:DominiqueHenSweetie.JPG)

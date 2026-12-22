@@ -85,8 +85,8 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «New Hampshire Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/new-hampshire-chicken/ : origen y A. W. Richardson, aptitud, peso 8,5/6,5 lb, 200–220 huevos al año, huevo crema a marrón grande, temperamento variable, frío y calor, consejos de estirpe y manejo.
-2. Oklahoma State University, «New Hampshire Red Chickens». https://breeds.okstate.edu/poultry/chickens/new-hampshire-red-chickens : estándar de 1935, pesos estándar (8,5/6,5 lb), más carne que huevo, puesta regular, algunas estirpes de huevo marrón oscuro, raza competitiva y agresiva.
-3. The Poultry Club of Great Britain, «New Hampshire Red». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/new-hampshire-red/ : selección solo dentro de la Rhode Island Red, estandarizada en 1935.
+1. [The Livestock Conservancy, «New Hampshire Chicken»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/new-hampshire-chicken/): origen y A. W. Richardson, aptitud, peso 8,5/6,5 lb, 200–220 huevos al año, huevo crema a marrón grande, temperamento variable, frío y calor, consejos de estirpe y manejo.
+2. [Oklahoma State University, «New Hampshire Red Chickens»](https://breeds.okstate.edu/poultry/chickens/new-hampshire-red-chickens): estándar de 1935, pesos estándar (8,5/6,5 lb), más carne que huevo, puesta regular, algunas estirpes de huevo marrón oscuro, raza competitiva y agresiva.
+3. [The Poultry Club of Great Britain, «New Hampshire Red»](https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/new-hampshire-red/): selección solo dentro de la Rhode Island Red, estandarizada en 1935.
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados.

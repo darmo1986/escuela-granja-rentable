@@ -63,5 +63,5 @@ Tiene una cresta de cojín y barbillas reducidas. Aun así, un invierno bien man
 
 ## Fuentes
 
-- The Livestock Conservancy, ficha de Chantecler: https://livestockconservancy.org/chantecler-chicken/
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:Chantecler_hen_1926.jpg
+- [The Livestock Conservancy, ficha de Chantecler](https://livestockconservancy.org/chantecler-chicken/)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:Chantecler_hen_1926.jpg)

@@ -86,10 +86,10 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Rhode Island Red – Non Industrial Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/rhode-island-red-chicken/ : origen, aptitud, peso (más de 8/6 lb), puesta 200–300, huevo marrón grande, temperamento, resistencia, estirpes de tipo antiguo.
-2. Oklahoma State University, «Rhode Island Red Chickens». https://breeds.okstate.edu/poultry/chickens/rhode-island-red-chickens : origen, reconocimiento por la APA, pesos APA (8,5/6,5 lb) y PCGB (3,85/2,95 kg), puesta 150–200, huevo marrón, gallos agresivos, el color se aclara al sol.
-3. The Poultry Club of Great Britain, «Rhode Island Red». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/rhode-island-red/ : origen asiático (Shanghai, Malay, Java) y fechas.
-4. University of Maryland Extension, «What Kind of Chickens?». https://www.extension.umd.edu/resource/what-kind-chickens : unos 200 huevos al año.
-5. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : resistente al frío, 6,5–8,5 lb, tranquila y algo dócil, puede ser agresiva.
+1. [The Livestock Conservancy, «Rhode Island Red – Non Industrial Chicken»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/rhode-island-red-chicken/): origen, aptitud, peso (más de 8/6 lb), puesta 200–300, huevo marrón grande, temperamento, resistencia, estirpes de tipo antiguo.
+2. [Oklahoma State University, «Rhode Island Red Chickens»](https://breeds.okstate.edu/poultry/chickens/rhode-island-red-chickens): origen, reconocimiento por la APA, pesos APA (8,5/6,5 lb) y PCGB (3,85/2,95 kg), puesta 150–200, huevo marrón, gallos agresivos, el color se aclara al sol.
+3. [The Poultry Club of Great Britain, «Rhode Island Red»](https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/rhode-island-red/): origen asiático (Shanghai, Malay, Java) y fechas.
+4. [University of Maryland Extension, «What Kind of Chickens?»](https://www.extension.umd.edu/resource/what-kind-chickens): unos 200 huevos al año.
+5. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): resistente al frío, 6,5–8,5 lb, tranquila y algo dócil, puede ser agresiva.
 
 Nota: los kilos convertidos desde libras son cálculo propio (1 lb = 0,454 kg), redondeados. Las fuentes no coinciden en la fecha de la cresta en rosa: [1] dice 1905 y [2] y [3] dicen 1906.

@@ -63,5 +63,5 @@ Suele describirse como tranquila y con buenas madres. Algunas variedades de cres
 
 ## Fuentes
 
-- The Livestock Conservancy, ficha de Dorking: https://livestockconservancy.org/dorking-chicken/
-- Fotografía y licencia: https://commons.wikimedia.org/wiki/File:Red_dorking_hen.jpg
+- [The Livestock Conservancy, ficha de Dorking](https://livestockconservancy.org/dorking-chicken/)
+- [Fotografía y licencia](https://commons.wikimedia.org/wiki/File:Dorking_Henne.JPG)

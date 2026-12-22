@@ -87,12 +87,12 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. MAPA, Catálogo Oficial de Razas de Ganado de España, «Raza aviar ANDALUZA AZUL» (datos generales y usos). https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/andaluza-azul y https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/andaluza-azul/usos_sistema : origen, distribución, 165 huevos al año de 70–80 g, uso ornamental, poca aptitud para la cloquez.
-2. RFEAGAS, «Andaluza Azul». https://rfeagas.es/razas/avicultura/andaluza-azul/ : raza autóctona amenazada, gallo 3,175 kg, gallina 2,5 kg, 165 huevos al año.
-3. The Poultry Club of Great Britain, «Andalusian». https://www.poultryclub.org/breeds/chickens/rare-soft-feather-light/andalusian/ : importación a Inglaterra en 1846–1847, desarrollo inglés del ribeteado, distinción entre andaluza inglesa y española.
-4. Orozco, F. (1986), artículo en *Selecciones Avícolas*, depósito digital de la UAB. https://ddd.uab.cat/pub/selavi/selavi_a1986v28n5/selavi_a1986v28n5p145.pdf : «Andaluza Azul, variedad británica» y dato de 165 huevos de 70–80 g citado de Dürigen.
-5. The Livestock Conservancy, «Andalusian Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/andalusian-chicken/ : gallo 7 lb y gallina 5,5 lb, 160–200 huevos blancos al año, temperamento, rara vez clueca, clima, espacio y picaje de plumas.
-6. Oklahoma State University, «Andalusian Chickens». https://breeds.okstate.edu/poultry/chickens/andalusian-chickens : pesos estándar (7/5,5 lb), huevo blanco, ruidosa y rara vez clueca, herencia del color azul (1 negro, 2 azules, 1 blanco).
-7. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 5,5–7 lb, no resistente al frío, activa, voladora y ruidosa.
+1. MAPA, Catálogo Oficial de Razas de Ganado de España, «Raza aviar ANDALUZA AZUL» ([datos generales](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/andaluza-azul) y [usos y sistema de explotación](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/andaluza-azul/usos_sistema)): origen, distribución, 165 huevos al año de 70–80 g, uso ornamental, poca aptitud para la cloquez.
+2. [RFEAGAS, «Andaluza Azul»](https://rfeagas.es/razas/avicultura/andaluza-azul/): raza autóctona amenazada, gallo 3,175 kg, gallina 2,5 kg, 165 huevos al año.
+3. [The Poultry Club of Great Britain, «Andalusian»](https://www.poultryclub.org/breeds/chickens/rare-soft-feather-light/andalusian/): importación a Inglaterra en 1846–1847, desarrollo inglés del ribeteado, distinción entre andaluza inglesa y española.
+4. [Orozco, F. (1986), artículo en *Selecciones Avícolas*, depósito digital de la UAB](https://ddd.uab.cat/pub/selavi/selavi_a1986v28n5/selavi_a1986v28n5p145.pdf): «Andaluza Azul, variedad británica» y dato de 165 huevos de 70–80 g citado de Dürigen.
+5. [The Livestock Conservancy, «Andalusian Chicken»](https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/andalusian-chicken/): gallo 7 lb y gallina 5,5 lb, 160–200 huevos blancos al año, temperamento, rara vez clueca, clima, espacio y picaje de plumas.
+6. [Oklahoma State University, «Andalusian Chickens»](https://breeds.okstate.edu/poultry/chickens/andalusian-chickens): pesos estándar (7/5,5 lb), huevo blanco, ruidosa y rara vez clueca, herencia del color azul (1 negro, 2 azules, 1 blanco).
+7. [University of Nebraska–Lincoln Extension, «Chicken Breed Chart»](https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf): 5,5–7 lb, no resistente al frío, activa, voladora y ruidosa.
 
 Nota: las libras pasadas a kilos son cálculo propio (1 lb = 0,454 kg).
