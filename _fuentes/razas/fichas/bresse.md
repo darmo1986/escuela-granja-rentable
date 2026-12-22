@@ -46,7 +46,7 @@ Rara vez se pone clueca. [1]
 
 ### Aspecto físico
 
-El estándar francés citado la sitúa como ave de 2,5 a 3 kg el gallo y de 2 a 2,5 kg la gallina, de cresta sencilla. La foto de esta ficha es una Bresse-Gauloise negra, de orejilla blanca, en una exposición. [1]
+El estándar francés citado la sitúa como ave de 2,5 a 3 kg el gallo y de 2 a 2,5 kg la gallina, de cresta sencilla. La foto de esta ficha muestra un ejemplar Bresse-Gauloise blanco en una exposición avícola. [1]
 
 ### Sensibilidad a enfermedades
 

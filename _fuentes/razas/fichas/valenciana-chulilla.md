@@ -47,9 +47,9 @@ Pregunta a la asociación de criadores por el origen de las aves y cómo se acre
 
 Es una raza para puesta en corral. Al comprar pollitas, pide su edad y los registros de la explotación: conocer el número anual de referencia del catálogo no dice cuándo empezará a poner una pollita concreta. [3][4]
 
-### Qué muestra la ilustración
+### Qué muestra la foto
 
-La imagen de la ficha es una ilustración de un gallo, no una foto ni una muestra de la hembra. Para reconocer machos y hembras, consulta los datos morfológicos oficiales. [2]
+La imagen de la ficha es una fotografía de un gallo en exposición, no una muestra de la hembra. Para reconocer machos y hembras, consulta los datos morfológicos oficiales. [2]
 
 ## Fuentes
 
