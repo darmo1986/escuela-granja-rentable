@@ -57,5 +57,5 @@ La imagen de la ficha es una ilustración de un gallo, no una foto ni una muestr
 2. [MAPA: datos morfológicos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/datos_morfologicos)
 3. [MAPA: usos y sistema de explotación](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/usos_sistema)
 4. [MAPA: datos productivos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/datos_productivos)
-5. [MAPA: Las razas ganaderas españolas, ficha en la página 208](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/publicaciones-de-interes/libros/libro_razas_09052022_es.pdf#page=208)
+5. [MAPA: Razas de ganado del Catálogo Oficial de España, ficha en la página 208](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/publicaciones-de-interes/libros/libro_razas_09052022_es.pdf#page=208)
 6. [ARCA: asociación oficial CHULIVAL](https://servicio.mapa.gob.es/arca2/asociacionesCriadores/102626)

@@ -183,7 +183,7 @@ No necesariamente. Los signos más habituales en pavipollos son diarrea acuosa o
 
 ## Fuentes y referencias
 
-- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis/coccidiosis-in-poultry) — especies de *Eimeria* en pavos, esporulación, periodo prepatente, signos clínicos y transmisión.
+- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis-in-poultry/coccidiosis-in-poultry) — especies de *Eimeria* en pavos, esporulación, periodo prepatente, signos clínicos y transmisión.
 - **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — iniciador de pavos frente a pollitos, incompatibilidad entre vacuna y pienso medicado, higiene de equipos y cama.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

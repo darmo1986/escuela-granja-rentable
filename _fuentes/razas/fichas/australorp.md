@@ -86,7 +86,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Australorp chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/australorp-chicken/ : historia y cruces, reconocimiento en 1929, aptitud, peso 8,5/6,5 lb, puesta de más de 250 al año, récord de 364 en 365 días, huevo crema a marrón claro, temperamento, sombra en verano, engorde si vive encerrada.
+1. The Livestock Conservancy, «Australorp chicken». https://livestockconservancy.org/australorp-chicken/ : historia y cruces, reconocimiento en 1929, aptitud, peso 8,5/6,5 lb, puesta de más de 250 al año, récord de 364 en 365 días, huevo crema a marrón claro, temperamento, sombra en verano, engorde si vive encerrada.
 2. Oklahoma State University, «Australorp Chickens». https://breeds.okstate.edu/poultry/chickens/australorp-chickens : origen en la Orpington negra, pesos estándar (8,5/6,5 lb), récord de 364 huevos en 365 días en control oficial, huevo marrón.
 3. The Poultry Club of Great Britain, «Australorp». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/australorp/ : origen del nombre e importación al Reino Unido hacia 1921.
 4. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 6,5–8,5 lb, resistente al frío, tranquila y dócil.

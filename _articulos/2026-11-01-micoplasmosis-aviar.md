@@ -18,7 +18,7 @@ La micoplasmosis aviar es una de esas enfermedades que se quedan a vivir en el g
 
 ## Qué es y a qué aves afecta
 
-Según el [MAPA](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/micoplasmosis-aviar/micoplasmosis_aviar), la micoplasmosis aviar la causan bacterias del género Mycoplasma. Las principales son:
+Según el [MAPA](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/micoplasmosis-aviar/micoplasmosis_aviar), la micoplasmosis aviar la causan bacterias del género Mycoplasma. Las principales son:
 
 | Agente | Aves | Qué causa sobre todo |
 |---|---|---|
@@ -30,7 +30,7 @@ El MAPA indica que **no es una zoonosis**: no pasa a las personas. Su importanci
 
 ## Signos
 
-El [Manual Merck de Veterinaria](https://merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry) describe estos signos en la infección por MG:
+El [Manual Merck de Veterinaria](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry) describe estos signos en la infección por MG:
 
 - ruidos al respirar (estertores), tos y estornudos;
 - dificultad para respirar;
@@ -40,7 +40,7 @@ El [Manual Merck de Veterinaria](https://merckvetmanual.com/poultry/mycoplasmosi
 
 En gallinas suelen enfermar muchas aves pero morir pocas, salvo que se complique con otras infecciones. En pavos es más grave y es típica la hinchazón de los senos de la cara, bajo los ojos.
 
-Con MS, el [Manual Merck](https://merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-synoviae-infection-in-poultry) describe cojeras, aves que pasan mucho tiempo sentadas, cabeza pálida o azulada, y corvejones y almohadillas de las patas hinchados. A veces aparecen ampollas en la quilla.
+Con MS, el [Manual Merck](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-synoviae-infection-in-poultry) describe cojeras, aves que pasan mucho tiempo sentadas, cabeza pálida o azulada, y corvejones y almohadillas de las patas hinchados. A veces aparecen ampollas en la quilla.
 
 Según el MAPA, la incubación suele ser de 6 a 21 días, pero las aves pueden estar sin síntomas durante meses hasta que un episodio de estrés los desencadena. Ojo: estornudos y ojos hinchados también aparecen en la [coriza infecciosa](https://granjarentable.com/enfermedades/coriza.html), la [bronquitis infecciosa](https://granjarentable.com/blog/bronquitis-infecciosa-gallinas.html) o la [laringotraqueitis](https://granjarentable.com/blog/laringotraqueitis-gallinas.html). Solo el laboratorio lo distingue.
 
@@ -76,7 +76,7 @@ Hay vacunas, pero su uso lo valora el veterinario según el tipo de granja. Si s
 
 ## ¿Es de declaración obligatoria en España?
 
-**Sí.** El MAPA indica que la micoplasmosis aviar es de declaración obligatoria y que está incluida en la lista de la OMSA; en la Unión Europea es de categoría D+E (evitar su propagación y vigilancia). Figura en la [lista de enfermedades de declaración obligatoria del MAPA](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo), que se apoya en el [Real Decreto 779/2023](https://boe.es/eli/es/rd/2023/10/10/779). El MAPA define estas enfermedades como aquellas cuya sospecha o presencia debe comunicarse de forma inmediata.
+**Sí.** El MAPA indica que la micoplasmosis aviar es de declaración obligatoria y que está incluida en la lista de la OMSA; en la Unión Europea es de categoría D+E (evitar su propagación y vigilancia). Figura en la [lista de enfermedades de declaración obligatoria del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo), que se apoya en el [Real Decreto 779/2023](https://boe.es/eli/es/rd/2023/10/10/779). El MAPA define estas enfermedades como aquellas cuya sospecha o presencia debe comunicarse de forma inmediata.
 
 La [Ley 8/2003 de sanidad animal](https://boe.es/buscar/act.php?id=BOE-A-2003-8510) (artículo 5) obliga a cualquier persona a comunicar **de forma inmediata** a la autoridad competente los focos de enfermedades graves o de difusión rápida. También obliga a comunicar cualquier proceso que haga **sospechar** una enfermedad de declaración obligatoria. No hace falta tener un diagnóstico confirmado: basta la sospecha.
 
@@ -101,13 +101,13 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 
 ## Fuentes
 
-- [MAPA: micoplasmosis aviar](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/micoplasmosis-aviar/micoplasmosis_aviar)
+- [MAPA: micoplasmosis aviar](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/micoplasmosis-aviar/micoplasmosis_aviar)
 - [OMSA: micoplasmosis aviar (Mycoplasma gallisepticum)](https://woah.org/es/enfermedad/micoplasmosis-aviar-mycoplasma-gallisepticum/)
-- [Manual Merck de Veterinaria: Mycoplasma gallisepticum Infection in Poultry](https://merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry)
-- [Manual Merck de Veterinaria: Mycoplasma synoviae Infection in Poultry](https://merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-synoviae-infection-in-poultry)
+- [Manual Merck de Veterinaria: Mycoplasma gallisepticum Infection in Poultry](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry)
+- [Manual Merck de Veterinaria: Mycoplasma synoviae Infection in Poultry](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-synoviae-infection-in-poultry)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)
-- [MAPA: lista de enfermedades de declaración obligatoria](https://mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo)
+- [MAPA: lista de enfermedades de declaración obligatoria](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo)
 
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
 

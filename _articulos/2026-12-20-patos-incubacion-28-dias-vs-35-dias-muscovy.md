@@ -130,7 +130,7 @@ Solo si los cargas con 7 días de diferencia (primero los Muscovy y 7 días desp
 
 ## Fuentes y referencias
 
-- **Texas A&M AgriLife Extension:** [Incubating and Hatching Eggs](https://agrilifeextension.tamu.edu/library/agricultural-business/incubating-and-hatching-eggs/) — duración de 28 días en pato común y 35 días en Muscovy, temperatura, humedad y volteo.
+- **Texas A&M AgriLife Extension:** [Incubating and Hatching Eggs](https://agrilifeextension.tamu.edu/asset-external/incubating-and-hatching-eggs/) — duración de 28 días en pato común y 35 días en Muscovy, temperatura, humedad y volteo.
 - **Cornell University Duck Research Laboratory:** [Duck Housing and Management](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-laboratory/duck-housing-and-management) — higiene de nidales y alojamiento de patos.
 - **Merck Veterinary Manual:** [Omphalitis in Poultry](https://www.merckvetmanual.com/poultry/omphalitis/omphalitis-in-poultry) — prevención de infecciones umbilicales mediante higiene de huevos e incubadoras.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.

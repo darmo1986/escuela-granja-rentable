@@ -4,7 +4,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from blog.generar import html_fuentes
+from blog.generar import html_fuentes, render_credito
 
 
 class FuentesEditoriales(unittest.TestCase):
@@ -32,6 +32,25 @@ class FuentesEditoriales(unittest.TestCase):
         self.assertIn('<a href="forraje-hidroponico-gallinas.html">Diez semillas</a>: guía.', html)
         self.assertIn('<li>Nota de la redacción.</li>', html)
         self.assertNotIn("](", html)
+
+    def test_licencias_directas_en_referencias_y_creditos(self):
+        for tipo in ("by", "by-sa"):
+            for version in ("2.0", "3.0", "4.0"):
+                base = f"https://creativecommons.org/licenses/{tipo}/{version}"
+                for url in (base, base + "/"):
+                    with self.subTest(url=url):
+                        marca = f"[Licencia]({url})"
+                        self.assertIn(f'href="{base}/"', html_fuentes([marca]))
+                        credito = render_credito(marca, "prueba")
+                        self.assertIn(f'href="{base}/" rel="license noopener"', credito)
+
+    def test_conserva_licencias_localizadas_y_otros_destinos(self):
+        for url in ("https://creativecommons.org/licenses/by/3.0/es/",
+                    "https://creativecommons.org/licenses/by/4.0/deed.es",
+                    "https://creativecommons.org/licenses/by/4.0#ref",
+                    "https://ejemplo.org/licenses/by/4.0"):
+            with self.subTest(url=url):
+                self.assertIn(f'href="{url}"', html_fuentes([f"[Licencia]({url})"]))
 
     def test_no_interpreta_html_ni_destinos_ambiguos(self):
         html = html_fuentes(["[<em>dato</em>](https://ejemplo.org/) <br>",

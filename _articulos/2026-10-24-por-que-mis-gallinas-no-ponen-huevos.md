@@ -21,8 +21,8 @@ relacionados:
 fuentes:
   - "Oregon State University Extension — Why did my chickens stop laying? — https://extension.oregonstate.edu/catalog/pnw-565-why-did-my-chickens-stop-laying"
   - "University of Arizona Cooperative Extension — Nine Common Reasons Your Hens Aren't Laying — https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying"
-  - "Penn State Extension — Management Requirements for Laying Flocks — https://extension.psu.edu/management-requirements-for-laying-flocks/"
-  - "University of Florida IFAS Extension — Raising Backyard Chickens for Eggs — https://edis.ifas.ufl.edu/publication/PS029"
+  - "Penn State Extension — Management Requirements for Laying Flocks — https://extension.psu.edu/management-requirements-for-laying-flocks"
+  - "University of Florida IFAS Extension — Factors Affecting Egg Production in Backyard Chicken Flocks — https://ask.ifas.ufl.edu/publication/PS029.pdf"
   - "Alabama Cooperative Extension System — Poultry Red Mites: Identification, Prevention and Treatment — https://www.aces.edu/blog/topics/farming/poultry-red-mites-identification-prevention-and-treatment/"
   - "Poultry Extension — Common Signs of Illness in Poultry — https://poultry.extension.org/articles/poultry-health/common-signs-of-illness-in-poultry/"
   - "MSD Veterinary Manual — Laying and Reproduction in Backyard Poultry — https://www.msdvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/laying-and-reproduction-in-backyard-poultry"
@@ -114,7 +114,7 @@ Durante la muda pueden aparecer plumas sueltas y zonas donde el plumaje se renue
 
 No existe una mezcla única que sirva para cualquier edad, raza, clima y sistema. La ración debe corresponder a la etapa productiva y ser nutricionalmente completa. Una dieta basada principalmente en maíz, sobras o mezclas de granos puede desplazar un alimento formulado para ponedoras. También pueden aparecer problemas si el lote no tiene acceso a suficiente alimento o si una parte de las aves monopoliza el comedero.
 
-La proteína participa en el mantenimiento de tejidos y plumas; el calcio se relaciona con la formación de la cáscara, y la energía debe cubrir las necesidades del ave. Pero una cáscara débil o una bajada de puesta no identifica por sí sola qué nutriente falta. No calcules una dosis ni añadas minerales por intuición. Penn State Extension describe la importancia del alimento y el manejo de una bandada de ponedoras en su guía de [requisitos de manejo para lotes de puesta](https://extension.psu.edu/management-requirements-for-laying-flocks/).
+La proteína participa en el mantenimiento de tejidos y plumas; el calcio se relaciona con la formación de la cáscara, y la energía debe cubrir las necesidades del ave. Pero una cáscara débil o una bajada de puesta no identifica por sí sola qué nutriente falta. No calcules una dosis ni añadas minerales por intuición. Penn State Extension describe la importancia del alimento y el manejo de una bandada de ponedoras en su guía de [requisitos de manejo para lotes de puesta](https://extension.psu.edu/management-requirements-for-laying-flocks).
 
 ### Qué revisar, paso a paso
 
@@ -200,7 +200,7 @@ No todas las enfermedades se manifiestan igual, y varias causas pueden parecerse
 
 ## 10. Nidos escondidos, huevos rotos o consumidos
 
-A veces las gallinas sí ponen, pero los huevos no llegan al recipiente donde los buscas. Pueden estar en un nido alternativo, rotos o consumidos por gallinas, o ser retirados por otros animales. La guía de [University of Florida IFAS sobre gallinas de patio y huevos](https://edis.ifas.ufl.edu/publication/PS029) contempla pérdidas de huevos por nidos ocultos, rotura, consumo y depredadores.
+A veces las gallinas sí ponen, pero los huevos no llegan al recipiente donde los buscas. Pueden estar en un nido alternativo, rotos o consumidos por gallinas, o ser retirados por otros animales. La guía de [University of Florida IFAS sobre gallinas de patio y huevos](https://ask.ifas.ufl.edu/publication/PS029.pdf) contempla pérdidas de huevos por nidos ocultos, rotura, consumo y depredadores.
 
 ### Cómo investigar sin culpar a una gallina
 

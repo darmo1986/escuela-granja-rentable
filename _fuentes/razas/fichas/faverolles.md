@@ -87,6 +87,6 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 1. The Livestock Conservancy, «Heritage Chicken Breed Comparison Chart» (2026). https://livestockconservancy.org/wp-content/uploads/2026/03/PickaBreedChickens2026.pdf : Francia, 8/6,5 lb, huevo marrón claro grande, 180–200 huevos al año, dócil pero activa, cualquier clima, no le gusta el encierro, cresta propensa a helarse.
 2. Wikipedia, «Faverolles chicken». https://en.wikipedia.org/wiki/Faverolles_chicken : origen en 1860 en Houdan y Faverolles, cruces con Houdan, Cochinchina y Dorking, llegada al Reino Unido en 1886, barba y cinco dedos, estándar APA de 8/6 lb.
-3. Ohio State University Extension, «Breed Selection of Chickens». https://u.osu.edu/poultry/category/backyard-poultry/page/3/ : variedades salmón y blanca, huevo marrón claro mediano, doble propósito y cinco dedos.
+3. Ohio State University Extension, «Breed Selection of Chickens». https://u.osu.edu/poultry/2016/04/28/breed-selections-of-chickens/ : variedades salmón y blanca, huevo marrón claro mediano, doble propósito y cinco dedos.
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados.

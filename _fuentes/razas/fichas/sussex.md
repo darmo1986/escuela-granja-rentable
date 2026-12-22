@@ -85,7 +85,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Sussex Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/sussex-chicken/ : historia y fechas, aptitud, peso 9/7 lb, puesta 200–250, huevo crema a marrón grande, temperamento, frío y calor, para quién es, engorde y puesta.
+1. The Livestock Conservancy, «Sussex Chicken». https://livestockconservancy.org/sussex-chicken/ : historia y fechas, aptitud, peso 9/7 lb, puesta 200–250, huevo crema a marrón grande, temperamento, frío y calor, para quién es, engorde y puesta.
 2. Oklahoma State University, «Sussex Chickens». https://breeds.okstate.edu/poultry/chickens/sussex-chickens : origen, reconocimiento por la APA, pesos estándar (gallo 9 lb, gallina 7 lb), huevo marrón, doble propósito, buena madre.
 3. The Poultry Club of Great Britain, «Sussex». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/sussex/ : exposición de 1845, variedades y club de 1903.
 4. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : 7–9 lb, resistente al frío, tranquila y mansa.

@@ -87,6 +87,6 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 1. The Livestock Conservancy, «Jersey Giant Chicken». https://livestockconservancy.org/jersey-giant-chicken/ : origen entre 1870 y 1890 con John y Thomas Black, reconocimiento en la APA en 1922, 1947 y 2003, pesos de 13–15 lb el gallo y 10–11 lb la gallina, 150–200 huevos, frío, conversión pienso-carne pobre, 8–9 meses hasta el aprovechamiento.
 2. The Livestock Conservancy, «Heritage Chicken Breed Comparison Chart» (2026). https://livestockconservancy.org/wp-content/uploads/2026/03/PickaBreedChickens2026.pdf : pesos, puesta de 150–200 huevos, huevo marrón, dócil, resistente al frío.
-3. Ohio State University Extension, «Breed Selection of Chickens». https://u.osu.edu/poultry/category/backyard-poultry/page/3/ : variedades negra, azul y blanca, huevo marrón grande, raza grande y pesada de huevo y carne.
+3. Ohio State University Extension, «Breed Selection of Chickens». https://u.osu.edu/poultry/2016/04/28/breed-selections-of-chickens/ : variedades negra, azul y blanca, huevo marrón grande, raza grande y pesada de huevo y carne.
 
 Nota: los kilos y los centímetros son conversión propia de las libras y las pulgadas (1 lb = 0,454 kg; 1 pulgada = 2,54 cm), redondeados.

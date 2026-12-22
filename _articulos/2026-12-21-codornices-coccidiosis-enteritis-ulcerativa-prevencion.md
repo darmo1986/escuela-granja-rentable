@@ -203,7 +203,7 @@ No. El diagnóstico y cualquier tratamiento corresponden al veterinario avícola
 
 ## Fuentes y referencias
 
-- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis/coccidiosis-in-poultry) — agente, transmisión y esporulación.
+- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis-in-poultry/coccidiosis-in-poultry) — agente, transmisión y esporulación.
 - **Merck Veterinary Manual:** [Ulcerative Enteritis in Poultry](https://www.merckvetmanual.com/poultry/ulcerative-enteritis/ulcerative-enteritis-in-poultry) — signos, densidad y persistencia de esporas.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
