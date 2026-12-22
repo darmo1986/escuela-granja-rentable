@@ -1,11 +1,12 @@
 ---
 titulo: "Reposición y descarte de gallinas tras la muda"
 titulo_seo: "Reposición y descarte de gallinas tras la muda"
-descripcion: "Qué hacer con el lote después de la muda: evaluar qué gallinas vuelven a poner, cuáles apartar y cómo reponer con pollitas sin mezclar edades."
+descripcion: "Cómo registrar la muda y revisar la puesta antes de decidir una reposición, sin convertir señales aisladas en diagnósticos ni usar un plazo universal."
 categoria: ponedoras
 fecha: 2026-10-09
-actualizado: 2026-12-18
+actualizado: 2026-12-22
 borrador: false
+sin_promociones: true
 imagen: "img/blog/reposicion-descarte-tras-muda.webp"
 imagen_og: "img/blog/reposicion-descarte-tras-muda-og.webp"
 imagen_alt: "Gallinas marrones con plumaje nuevo tras la muda en un patio de granja, fondo verde desenfocado"
@@ -14,83 +15,29 @@ relacionados:
   - muda-gallinas-otono
   - por-que-mis-gallinas-no-ponen-huevos
 fuentes:
-  - "Mississippi State University Extension — Culling Hens (evaluación individual, muda y estimación de su duración) — https://extension.msstate.edu/agriculture/livestock/poultry/culling-hens"
+  - "Mississippi State University Extension, [«Culling Hens»](https://extension.msstate.edu/agriculture/livestock/poultry/culling-hens): variación de la muda, señales de puesta y cautela al descartar aves durante la muda o la recuperación de una enfermedad."
 ---
 
-## Después de la muda, toca decidir
+La muda renueva el plumaje y puede coincidir con una caída de la puesta. En la guía [«Culling Hens» de Mississippi State University Extension](https://extension.msstate.edu/agriculture/livestock/poultry/culling-hens), la mayoría de las gallinas deja de producir hasta completar la muda, aunque algunas mantienen la puesta. El momento y la duración varían entre aves.
 
-La muda es ese periodo en el que las gallinas pierden pluma, dejan de poner y parecen otras aves: flacas, desaliñadas y sin huevos. Es normal: la gallina renueva el plumaje y descansa el sistema reproductor. La duración varía mucho de un ave a otra; la [guía de evaluación de ponedoras de Mississippi State University Extension](https://extension.msstate.edu/agriculture/livestock/poultry/culling-hens) explica cómo estimarla observando las plumas primarias, y distingue entre gallinas que mudan pronto y terminan rápido y gallinas que mudan tarde y se alargan meses. El problema no es la muda, es lo que viene después: no todas las gallinas vuelven a poner igual, y mantener aves que ya no producen cuesta alimento todos los días.
+Por eso, una caída temporal de huevos durante la renovación del plumaje no basta para decidir que una gallina dejó de ser productiva. Esta página ofrece criterios de registro y observación; no establece un protocolo sanitario ni un calendario de reposición.
 
-Por eso, tras la muda, conviene evaluar el lote con calma, apartar a las que ya no rinden y reponer con pollitas jóvenes. No es una decisión simpática, pero es la que mantiene la granja rentable: cada gallina que come sin poner la pagan las que sí ponen.
+## Registrar el lote antes de decidir
 
-## Qué pasa en la muda
+Anota la producción diaria del lote y cuándo observas cambios de plumaje. Si puedes identificar a las aves, conserva un historial individual. Compara esos registros con el periodo anterior a la muda y con la evolución posterior, en vez de basar la decisión en un único día o en una impresión general.
 
-Durante la muda, la gallina destina su energía y su proteína a fabricar pluma nueva, no a poner huevos. Por eso la puesta cae a cero o casi cero, y por eso en esta etapa conviene un alimento completo que cubra esa fabricación de pluma: revisa la etiqueta y, si dudas entre productos, consúltalo con el nutricionista o el veterinario antes de cambiar la dieta de todo el lote. Una muda bien alimentada termina antes y la gallina vuelve a poner mejor; una muda con dieta pobre se alarga y la vuelta a la puesta es floja.
+Mississippi State Extension describe señales que pueden acompañar a la puesta, como el aspecto de la cresta y las barbillas. También describe la despigmentación en aves de piel amarilla. Estas señales dependen de la raza, la dieta y el estado del ave, así que sirven como indicios y no como prueba aislada de producción.
 
-Cuando el plumaje nuevo está completo, la cresta vuelve a crecer y a ponerse roja, y la gallina recupera peso y actividad, la puesta debería volver en pocas semanas. Si pasa un tiempo prudencial después del final de la muda y una gallina sigue sin poner, con la cresta pequeña y pálida, es señal de que probablemente ya no volverá a rendir como antes. Anota la fecha en que terminó su muda: sin esa fecha, «lleva mucho sin poner» no se puede comprobar.
+## Cuándo aplazar el descarte
 
-## Cómo evaluar a cada gallina
+La extensión de Mississippi State recomienda retrasar el descarte si una parte importante del lote está mudando o se está recuperando de una enfermedad menor. En esas circunstancias se podrían retirar aves que vuelvan a ser buenas ponedoras.
 
-La evaluación se hace con las manos y con el registro, no a ojo desde lejos. La [guía de Mississippi State](https://extension.msstate.edu/agriculture/livestock/poultry/culling-hens) describe esta inspección individual y las señales que distinguen a una ponedora activa de una que no está poniendo. Revisa cada gallina y anota:
+La fuente describe la inspección individual y el historial de producción. No establece un plazo universal que garantice el retorno a la puesta después de la muda. Si la falta de huevos aparece junto a signos de enfermedad o deterioro, consulta a un veterinario local; no uses esta ficha para diagnosticar ni tratar.
 
-- **Cresta y barbillas:** rojas, grandes y brillantes indican puesta activa. Pequeñas, pálidas y secas indican que no está poniendo.
-- **Cloaca:** húmeda, ancha y rosada en gallinas en puesta; seca, estrecha y pálida en gallinas que no ponen.
-- **Abdomen:** blando y amplio en ponedoras; duro, estrecho o con bultos en gallinas con problemas.
-- **Plumaje:** completo y brillante tras la muda. Pluma rota o que no termina de salir puede indicar enfermedad o dieta pobre.
-- **Patas y color:** en razas de patas amarillas, el color se pierde con la puesta: patas pálidas indican buena ponedora, patas muy amarillas indican que lleva tiempo sin poner. La guía de Mississippi State detalla en qué orden se pierde y se recupera ese pigmento.
-- **Registro de puesta:** si llevas registro por lote, la historia manda. Una gallina que ya dio dos ciclos flojos no va a mejorar en el tercero.
+## Planificar la reposición sin una cuota fija
 
-Ninguna señal por sí sola decide. Es el conjunto lo que dice si la gallina está en puesta, descansando aún o terminada. Y ante la duda, dale algo más de tiempo con buena alimentación antes de decidir: algunas gallinas tardan un poco más en arrancar tras la muda.
+La fuente consultada no establece un porcentaje anual de reposición válido para todos los corrales. Calcula la necesidad a partir de tus propios registros, del objetivo del lote y de la capacidad disponible para alojar y alimentar aves de distintas edades.
 
-## Criterios para apartar del lote de puesta
+Antes de incorporar aves, registra su procedencia y la información que entregue el proveedor. Para los requisitos sanitarios y de bioseguridad aplicables, sigue las indicaciones oficiales y veterinarias de tu zona. Esta página no fija un periodo de separación, calendario de vacunas ni pauta clínica.
 
-| Situación | Decisión recomendada |
-| --- | --- |
-| Terminó la muda hace semanas y sigue sin poner, con cresta pálida | Apartar del lote de ponedoras |
-| Enfermedad crónica que se repite o no se resuelve | Apartar, para no contagiar ni gastar tratamiento |
-| Defectos graves: patas, pico o postura que impiden comer bien | Apartar, por bienestar |
-| Huevos siempre deformes, con cáscara imposible de corregir | Apartar, si ya se revisó dieta y salud |
-| Agresividad constante que hiere a otras gallinas | Apartar a un corral separado |
-| Gallina sana pero con dos ciclos de puesta flojos | Apartar al terminar el ciclo, no a mitad |
-
-Apartar del lote de ponedoras no significa abandonarla: significa que ya no forma parte del grupo que produce huevos y que su manejo cambia. Cada granja decide el destino final según su situación, su normativa local y su criterio de bienestar, pero lo que no conviene es dejarla comiendo del mismo comedero que las ponedoras durante meses sin producir. Si una gallina está enferma y no solo improductiva, la decisión ya no es de manejo: consulta al veterinario.
-
-## La reposición: pollitas jóvenes sin mezclar edades
-
-La reposición es la otra mitad del trabajo. La forma más estable de mantener la puesta es reponer cada año una parte del lote, en torno a un tercio, con pollitas jóvenes próximas a la puesta, en lugar de cambiar todo el lote de golpe. Así siempre hay gallinas jóvenes en plena puesta y gallinas adultas con experiencia, y la producción no se cae a cero nunca.
-
-Reglas para una reposición sin problemas:
-
-- **Separación previa de toda pollita nueva**, en un corral aparte, observando salud, pluma y comportamiento antes de mezclarla. La duración y las condiciones de esa separación se acuerdan con el veterinario según los antecedentes de ambos grupos, como explica la guía de [cuarentena de gallinas nuevas](cuarentena-gallinas-nuevas.html).
-- **No mezclar edades sin transición:** las adultas dominan a las jóvenes en comederos y bebederos. Al juntarlas, pon comederos y bebederos extra durante las primeras semanas.
-- **Antecedentes al día:** pide al criadero los comprobantes de vacunación del grupo que recibes, según la zona, igual que guardas los del lote adulto.
-- **Alimentación por etapa:** las pollitas en crecimiento comen alimento de levante, no de ponedoras, hasta que empiezan a poner. Cambiar demasiado pronto a alimento de puesta puede dañar sus riñones por exceso de calcio.
-- **Registro nuevo:** anota fecha de entrada, origen, edad y vacunación de cada reposición. Sin registro, en un año no sabrás qué gallinas son jóvenes y cuáles no.
-
-## Calendario orientativo tras la muda
-
-Los momentos son orientativos: la muda no dura lo mismo en todas las gallinas, así que cada fecha se cuenta desde el final de la muda de cada ave o del grueso del lote, no desde un día fijo del calendario.
-
-| Momento | Acción |
-| --- | --- |
-| Durante la muda | Alimento completo que cubra la fabricación de pluma, agua limpia, tranquilidad |
-| Fin de la muda | Revisión general del lote: pluma, peso, cresta |
-| Unas semanas después | Evaluación individual de cada gallina |
-| Si no volvió a poner | Decisión de apartar a las que no volvieron a poner |
-| Al mismo tiempo | Entrada de pollitas en separación previa |
-| Tras la separación acordada | Mezcla gradual con el lote, con comederos extra |
-| Todo el año | Registro de puesta por lote y de entradas y salidas |
-
-## Qué no hacer tras la muda
-
-- **Cambiar toda la alimentación de golpe:** la gallina que sale de la muda necesita estabilidad. Cambia la dieta de forma gradual, no de un día para otro.
-- **Juzgar el primer huevo:** los primeros huevos tras la muda suelen salir pequeños o con cáscara irregular. Es normal: el sistema tarda unas semanas en regularse. Juzga la puesta al mes, no al primer huevo.
-- **Meter pollitas el mismo día que apartas gallinas:** los movimientos bruscos estresan al lote entero. Primero aparta, deja que el lote se estabilice unos días y luego inicia la separación y la mezcla gradual de las jóvenes.
-- **Guardar el registro «para después»:** si no anotas qué gallina apartaste y por qué, dentro de un año no sabrás qué parte del lote es joven y cuál es vieja. El registro se escribe el mismo día de la decisión.
-- **Olvidar el descanso del gallinero:** si vas a renovar buena parte del lote, aprovecha para limpiar a fondo y dejar descansar el gallinero antes de meter las pollitas, coordinándolo con la guía de [vacío sanitario](vacio-sanitario-gallinero.html). Un lote nuevo en un gallinero viejo y sucio empieza con desventaja.
-
-## El error que más cuesta
-
-El error más caro tras la muda es no decidir: dejar todo el lote como está, alimentando a gallinas que ya no ponen, y no reponer porque «a ver si arrancan». Cada mes de retraso es alimento gastado y huevos que no se ponen. La evaluación tras la muda no se hace por dureza, se hace por respeto al trabajo: las gallinas que ponen merecen un lote sano y bien alimentado, y la granja merece números que salgan.
-
-Si quieres aprender el ciclo completo de la ponedora, de pollita a reposición, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) lo explica etapa por etapa.
+Si buscas contexto sobre una caída de puesta, consulta también la guía [«Por qué mis gallinas no ponen huevos»](por-que-mis-gallinas-no-ponen-huevos.html). Para estudiar el ciclo de la ponedora, está disponible el [curso de avicultura](../curso.html).

@@ -236,11 +236,12 @@ def pagina(slug, cuerpo, medio, piezas, razas):
     titulo = TITULOS_CORTOS.get(slug, titulo)
     desc = razas.meta_desc(razas.intro(cuerpo))
     img_abs = f"{SITIO}/{medio['foto']}"
+    date_modified = medio.get("dateModified", "2026-11-10")
     ld = {
         "@context": "https://schema.org", "@type": "Article",
         "headline": f"{h1}: ficha de pollo de engorde",
         "description": desc, "inLanguage": "es",
-        "image": img_abs, "datePublished": "2026-11-10", "dateModified": "2026-11-10",
+        "image": img_abs, "datePublished": "2026-11-10", "dateModified": date_modified,
         "mainEntityOfPage": url,
         "author": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
         "publisher": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},

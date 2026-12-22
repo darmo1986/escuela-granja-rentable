@@ -35,6 +35,7 @@
     "indian-river": {
       "nombre": "Indian River",
       "h1": "Pollo Indian River",
+      "dateModified": "2026-12-22",
       "perfil": "blanco"
     },
     "hubbard-efficiency-plus": {
@@ -45,6 +46,7 @@
     "hubbard-redbro-ja57": {
       "nombre": "Hubbard Redbro y JA57",
       "h1": "Pollo Hubbard Redbro y JA57 (gama Premium)",
+      "dateModified": "2026-12-22",
       "alt": "Pollos Redbro de plumaje rojizo descansando sobre la hierba",
       "foto": "img/pollos/hubbard-redbro-ja57.webp",
       "w": 1600,

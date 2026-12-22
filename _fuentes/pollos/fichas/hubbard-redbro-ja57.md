@@ -1,6 +1,5 @@
 # Pollo Hubbard Redbro y JA57 (gama Premium)
 
-
 Pollos de color y crecimiento más lento de la gama Premium de Hubbard. El Redbro se usa en programas de bienestar, como el European Chicken Commitment (ECC). La JA57 es una hembra reproductora de esa gama. [1][2][3]
 
 ## Datos rápidos del pollo
@@ -15,14 +14,25 @@ Pollos de color y crecimiento más lento de la gama Premium de Hubbard. El Redbr
 | JA57 (reproductora) | 235,7 huevos por gallina a 65 semanas (objetivo de reproductoras, no dato del pollo) [2] |
 
 ## Cuidados
-- Menos densidad que el broiler convencional: 12,3 aves/m² sin aclareo frente a 20,5 en el estudio. [1]
-- Sin guía de manejo del pollo Redbro revisada: el PDF de objetivos del broiler no se pudo descargar.
+Los objetivos de rendimiento específicos de Redbro no son un manual de manejo. Hubbard dispone de una guía de manejo general para pollos Premium, que no se presenta aquí como pauta exclusiva para Redbro o JA57. Los planes de manejo deben ajustarse a la documentación del proveedor y a las condiciones locales. [5]
+
+## Objetivos oficiales de rendimiento Redbro
+La tabla V-2026-07 de Hubbard presenta objetivos para aves criadas en interior. La columna «as hatched» corresponde al lote mixto; las cifras de peso y conversión son referencias de rendimiento, no garantías. Hubbard indica que los resultados pueden variar con la nutrición, la densidad y el entorno físico o biológico. [4]
+
+| Edad (días) | Peso vivo objetivo, lote mixto (g) | Conversión acumulada |
+|---:|---:|---:|
+| 28 | 1.228 | 1,47 |
+| 35 | 1.705 | 1,58 |
+| 42 | 2.203 | 1,67 |
+| 49 | 2.701 | 1,77 |
+| 56 | 3.170 | 1,91 |
+| 63 | 3.608 | 2,07 |
 
 ## Carácter
 Sin dato fiable.
 
 ## Aspecto físico
-Pollo de plumaje de color (rojizo). La descripción oficial del pollo no se pudo leer. La foto es de pollos Redbro en un parque, según la ficha del archivo en Wikimedia Commons; no es una foto oficial de Hubbard.
+Pollo de plumaje de color rojizo. La foto de esta ficha procede de una página de archivo de Wikimedia Commons y no es una fotografía oficial de Hubbard.
 
 ## Sensibilidad a enfermedades
 En el estudio tuvo menos mortalidad que el Ross 308 (2,7 % frente a 3,5 %). [1] Ante cualquier problema de salud, consulta a un veterinario.
@@ -40,5 +50,5 @@ Tarda unos 6 días más que el Ross 308 en llegar a 2,5 kg, gasta más pienso po
 1. Van Horne y Vissers (Wageningen University & Research), «Economics of slow growing broilers», memo para Eurogroup for Animals, 21 dic 2022, tabla 1. Copia leída en https://www.greenme.it/wp-content/uploads/2023/07/studio_polli.pdf
 2. Hubbard, «PS Performance Objectives – JA57 (ENFRES)», biblioteca https://www.hubbardbreeders.com/library : 235,7 huevos a 65 semanas. El PS de Redbro da 215,9.
 3. Hubbard, «Hubbard Premium: Slow & Intermediate Growth Breeds». https://www.hubbardbreeders.com/hubbard-premium
-
-Falta: los objetivos oficiales del broiler Redbro (el PDF devolvía una página HTML). Una cifra de búsqueda (2,5 kg en unos 40 días, conversión 1,62) no se ha podido verificar y no se usa.
+4. Hubbard, «Performance Objectives – REDBRO – Premium – EN», versión V-2026-07, objetivos de rendimiento y límites de interpretación. https://www.hubbardbreeders.com/library?pdf=13804
+5. Hubbard, «Husbandry Guidelines – Premium Chickens – EN (Metric)», guía general de manejo de la gama Premium; no específica de Redbro/JA57. https://www.hubbardbreeders.com/library?pdf=3665

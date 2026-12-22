@@ -1,6 +1,5 @@
 # Pollo Indian River
 
-
 Broiler blanco de Aviagen con marca Indian River. [1]
 
 ## Datos rápidos del pollo
@@ -12,8 +11,10 @@ Broiler blanco de Aviagen con marca Indian River. [1]
 | Crecimiento | Rápido [1] |
 | Tipo de granja | Nave de engorde intensivo [1] |
 
+Los pesos y conversiones son objetivos de rendimiento de Aviagen bajo buen manejo y condiciones ambientales adecuadas, con los niveles nutricionales recomendados. El propio documento indica que factores locales pueden impedir esos resultados; son referencias del potencial de la línea, no garantías. [1]
+
 ## Cuidados
-Los mismos que los demás broilers de Aviagen. [1][2]
+El documento de objetivos de Indian River incluye puntos de manejo propios de esta línea y señala que debe usarse junto con el manual de manejo Indian River. Entre los puntos que destaca están facilitar el acceso al agua y al alimento desde la llegada, observar el comportamiento para mantener el confort térmico, establecer ventilación mínima, seguir el llenado del buche y el consumo, registrar el peso vivo a los siete días y mantener bioseguridad y limpieza. Son prioridades generales del documento, no un programa completo para cualquier granja. [1]
 
 ## Carácter
 Sin dato fiable.
@@ -31,7 +32,7 @@ Engorde industrial en nave. [1]
 Crecimiento muy parecido al del Ross 308. [1][2]
 
 ## Desventajas
-Exige el mismo manejo intensivo. [1]
+Los objetivos de catálogo pueden quedar por debajo por factores locales, como clima, disponibilidad de materias primas o sistema productivo. [1]
 
 ## Fuentes
 1. Aviagen, «Indian River Broiler Performance Objectives 2022». https://aviagen.com/assets/Tech_Center/LIR_Broiler/IndianRiver-BroilerPerformanceObjectives2022-EN.pdf
