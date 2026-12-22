@@ -1,7 +1,7 @@
 ---
 titulo: "Renovar lotes de ponedoras y engorde: cuándo y cómo"
-titulo_seo: "Cuándo renovar ponedoras y lotes de pollos de engorde"
-descripcion: "Compara ventas, producción y gastos antes de cambiar las ponedoras. Para pollos de engorde, calcula el cierre de la tanda y prepara el alojamiento."
+titulo_seo: "Renovar lotes de ponedoras y pollos de engorde"
+descripcion: "Cómo decidir la renovación de ponedoras y planificar el cierre de ciclos de pollos de engorde con registros y costes."
 categoria: ponedoras
 fecha: 2026-10-29
 borrador: false

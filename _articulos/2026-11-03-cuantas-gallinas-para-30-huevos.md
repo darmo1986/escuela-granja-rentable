@@ -21,6 +21,8 @@ relacionados:
 
 Con una puesta observada de 0,80 huevos por gallina y día, el cálculo da **38 gallinas para promediar 30 huevos diarios**. Si la tasa baja a 0,60, el resultado sube a 50. Ambas tasas son ejemplos de cálculo. Ninguna cantidad de aves garantiza que recojas 30 huevos todos los días.
 
+Si tu duda es cuántas aves harían falta para plantear un objetivo económico, consulta también [la guía sobre cuántas gallinas hacen falta para vivir de los huevos](cuantas-gallinas-necesito-vivir-huevos.html), que usa otro tipo de cálculo.
+
 ## Calcula la puesta a partir de tu registro
 
 Elige un periodo del que tengas datos completos. Anota cada día las ponedoras presentes y los huevos recogidos. Si se te pasó una anotación, distingue ese día de uno en que recogiste cero huevos. Puedes usar la [hoja de puesta diaria para imprimir](../descargas/hoja-puesta-diaria.pdf).

@@ -47,3 +47,5 @@ Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata
 ## Vídeo relacionado
 
 Este mismo tema está en vídeo en el canal: [¡ALERTA! Parásitos en Gallinas: Detecta y Elimina Ácaros y Piojos](https://www.youtube.com/watch?v=VvCb1GtGZDg) (Granja Rentable, YouTube).
+
+Para consultar otras guías de salud aviar, visita la categoría [Salud](salud.html).
