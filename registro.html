@@ -148,9 +148,9 @@
 Entrar con Google</button>
 <p class="fine" style="text-align:center;margin-bottom:1rem">o con tu correo</p>
 </div>
-<form id="form-auth" method="post" action="#">
+<form id="form-auth" aria-label="Registro e inicio de sesión con correo electrónico" method="post" action="#">
 <label>Nombre<input id="auth-nombre" name="nombre" required autocomplete="name" maxlength="80"></label>
-<label>Correo<input id="auth-email" name="email" type="email" required autocomplete="email" maxlength="120"></label>
+<label>Correo electrónico<input id="auth-email" name="email" type="email" required autocomplete="email" maxlength="120"></label>
 <label>Contraseña<input id="auth-pass" type="password" required autocomplete="new-password" minlength="6" maxlength="72"></label>
 <label class="check"><input type="checkbox" name="consentimiento" value="si" required><span>Leí la <a href="privacidad.html">política de privacidad</a> y acepto que traten mis datos para gestionar mi cuenta. Puedo pedir que los borren cuando quiera.</span></label>
 <button class="btn gold" type="submit" id="btn-submit" disabled>Crear mi cuenta</button>

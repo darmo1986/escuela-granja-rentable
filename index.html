@@ -268,13 +268,13 @@
 <div class="form-card">
 <h2 id="hojas-titulo">5 hojas gratis para llevar las cuentas de tu granja</h2>
 <p id="hojas-ayuda">Un PDF listo para imprimir. Apunta la puesta, el coste por docena, los pesajes y bajas, la sanidad y las ventas de tu lote. Deja tu correo y el enlace de descarga aparecerá aquí mismo.</p>
-<form data-gr-form="hojas" aria-describedby="hojas-ayuda" method="post" action="https://script.google.com/macros/s/AKfycbyeSZCE95DI1wdls0MiNoKdh92i8ve0GkkJHy4GAY3p4pWsBCRhs0hb3bmUMTV-Xw0Wzw/exec">
+<form data-gr-form="hojas" aria-labelledby="hojas-titulo" aria-describedby="hojas-ayuda" method="post" action="https://script.google.com/macros/s/AKfycbyeSZCE95DI1wdls0MiNoKdh92i8ve0GkkJHy4GAY3p4pWsBCRhs0hb3bmUMTV-Xw0Wzw/exec">
 <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 <input type="hidden" name="tipo" value="hojas">
 <input type="hidden" name="interes" value="5 hojas de registro">
-<label>Correo<input name="email" type="email" required autocomplete="email" maxlength="120"></label>
+<label>Correo electrónico<input name="email" type="email" required autocomplete="email" maxlength="120"></label>
 <label class="check"><input type="checkbox" name="consentimiento" value="si" required><span>Leí la <a href="privacidad.html">política de privacidad</a> y acepto que usen mi correo para enviarme novedades de Granja Rentable. Puedo pedir que lo borren cuando quiera.</span></label>
-<button class="btn gold" type="submit">Obtener el PDF gratis</button>
+<button class="btn gold" type="submit" aria-label="Obtener el PDF gratis con las 5 hojas de registro">Obtener el PDF gratis</button>
 <p class="form-msg" role="status"></p>
 </form>
 </div>
@@ -431,10 +431,10 @@
 
 <section class="gr-section" id="elige-tu-camino" aria-labelledby="camino-titulo">
 <div class="gr-section-head"><div><p class="gr-kicker">EMPIEZA POR LO QUE NECESITAS</p><h2 id="camino-titulo">Guías para tus aves</h2></div><a href="guias.html">Explorar todas las guías →</a></div>
-<form class="gr-home-search" role="search" action="blog/" method="get" aria-label="Buscar artículos de avicultura">
-<label for="inicio-buscar">¿Qué necesitas saber de tus aves?</label>
-<p id="inicio-buscar-ayuda">Busca entre las guías gratuitas de gallinas, gallos, pollitos y codornices.</p>
-<div class="gr-home-search-fields"><input id="inicio-buscar" name="q" type="search" maxlength="120" required placeholder="¿Por qué mis gallinas no ponen?" aria-describedby="inicio-buscar-ayuda"><button class="btn gold" type="submit">Buscar artículos →</button></div>
+<form class="gr-home-search" role="search" action="blog/" method="get" aria-label="Buscar en Granja Rentable">
+<label for="inicio-buscar">¿Qué tema quieres buscar?</label>
+<p id="inicio-buscar-ayuda">Busca entre artículos, guías, fichas de razas y herramientas.</p>
+<div class="gr-home-search-fields"><input id="inicio-buscar" name="q" type="search" maxlength="120" required placeholder="¿Por qué mis gallinas no ponen?" aria-describedby="inicio-buscar-ayuda"><button class="btn gold" type="submit">Buscar artículos y recursos →</button></div>
 <div class="gr-search-topics"><a href="blog/?q=pollitos">Pollitos</a><a href="blog/?q=puesta">Puesta de huevos</a><a href="blog/?q=codornices">Codornices</a><a href="blog/?q=gallo">Buscar «gallo» en el blog</a><a href="blog/alimentacion.html">Alimentación</a><a href="blog/salud.html">Salud</a><a href="blog/incubacion.html">Incubación</a></div>
 </form>
 <div class="gr-paths">

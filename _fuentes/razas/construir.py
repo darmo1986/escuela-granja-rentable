@@ -668,11 +668,11 @@ def buscador_y_indice(items, ejemplo, etiqueta, recuentos=None):
     recuentos = recuentos or {}
     opciones = [("", "Todas las razas", len(items))] + [(valor, nombre, recuentos.get(valor, 0)) for valor, nombre in FILTRO_RAZAS]
     etiquetas = "".join(f'<option value="{esc(v)}">{esc(n)} ({total})</option>' for v, n, total in opciones)
-    filtros = '<label class="fichas-filtro" for="filtrar-ficha">Filtrar por<select id="filtrar-ficha" data-fichas-filtro aria-controls="lista-fichas" aria-describedby="nota-filtros">' + etiquetas + '</select></label>\n<p class="fine" id="nota-filtros">Las cifras indican el total antes de buscar por palabra. El color del huevo puede variar según la línea.</p>'
+    filtros = '<label class="fichas-filtro" for="filtrar-ficha">Filtrar las fichas de razas<select id="filtrar-ficha" data-fichas-filtro aria-controls="lista-fichas" aria-describedby="nota-filtros">' + etiquetas + '</select></label>\n<p class="fine" id="nota-filtros">Las cifras indican el total antes de buscar por palabra. El color del huevo puede variar según la línea.</p>'
     enlaces = "\n".join(f'<li><a href="{esc(ruta)}">{esc(nombre)}</a></li>' for ruta, nombre in items)
     return f"""<form class="panel fichas-buscador" role="search" aria-label="Buscar fichas por nombre o características" data-fichas-buscar hidden>
 <label for="buscar-ficha">Buscar por nombre o características</label>
-<div class="fichas-buscador-campos"><input id="buscar-ficha" type="search" placeholder="Por ejemplo: {esc(ejemplo)}" autocomplete="off" aria-controls="lista-fichas" aria-describedby="resultado-fichas"><button class="btn sec" type="button" data-fichas-limpiar>Mostrar todas</button></div>
+<div class="fichas-buscador-campos"><input id="buscar-ficha" type="search" placeholder="Por ejemplo: {esc(ejemplo)}" autocomplete="off" aria-controls="lista-fichas" aria-describedby="resultado-fichas"><button class="btn sec" type="button" data-fichas-limpiar aria-label="Mostrar todas las fichas">Mostrar todas</button></div>
 {filtros}
 <p id="resultado-fichas" role="status" aria-live="polite" aria-atomic="true"></p>
 <p data-fichas-vacio hidden>No hay fichas que coincidan. Prueba con menos palabras o pulsa «Mostrar todas».</p>
@@ -715,7 +715,7 @@ def comparador_html(fichas, medios):
 <label for="comparar-primera">Primera raza<select id="comparar-primera" name="raza1" required><option value="">Selecciona una raza</option>{opciones}</select></label>
 <label for="comparar-segunda">Segunda raza<select id="comparar-segunda" name="raza2" required><option value="">Selecciona una raza</option>{opciones}</select></label>
 <label for="comparar-tercera">Tercera raza (opcional)<select id="comparar-tercera" name="raza3"><option value="">Sin tercera raza</option>{opciones}</select></label>
-</div><div class="razas-comparador-acciones"><button class="btn sec" type="submit">Comparar</button>
+</div><div class="razas-comparador-acciones"><button class="btn sec" type="submit">Comparar razas</button>
 <button class="btn sec" type="button" data-comparar-copiar hidden>Copiar enlace</button></div></form>
 <p data-comparar-estado role="status" aria-live="polite"></p>
 <div class="razas-comparador-resultados" data-comparar-resultados></div>
