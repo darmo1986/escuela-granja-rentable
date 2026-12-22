@@ -51,4 +51,4 @@ La muda es normal; esto no lo es:
 - Plumas caídas con **costras en la piel** o bultitos: revisa sarna y ácaros.
 - Gallina que además **no come, adelgaza o tiene diarrea**: eso ya no es la muda; hay que mirarla como enferma, separarla y, si no mejora, consultar al veterinario.
 
-Pasada la muda, el lote vuelve a poner con el plumaje nuevo y brillante, listo para el invierno. Y la muda te deja además una pista de manejo: las que mudaron tarde y rápido suelen ser las ponedoras que más compensa conservar al [renovar el lote](reposicion-descarte-tras-muda.html).
+Pasada la muda, el lote vuelve a poner con el plumaje nuevo y brillante, listo para el invierno. Y la muda te deja además una pista de manejo: las que mudaron tarde y rápido suelen ser las ponedoras que más compensa conservar al [renovar el lote tras la muda](reposicion-descarte-tras-muda.html).

@@ -1,6 +1,6 @@
 ---
 titulo: "Jaulas en batería o suelo para codornices: espacio"
-titulo_seo: "Jaulas en batería o suelo para codornices: espacio"
+titulo_seo: "Codornices en batería o aviario: espacio y manejo"
 descripcion: "Compara jaulas en batería y aviario en suelo para codornices: recogida de huevos, espacio, limpieza, costes y manejo diario del lote."
 categoria: codornices
 fecha: 2026-12-21
@@ -110,7 +110,7 @@ En suelo:
 
 - Mantén la cama seca, sobre todo alrededor del agua.
 - Recoge huevos varias veces al día si se ensucian o se rompen.
-- Busca huevos en rincones y bajo comederos.
+- Busca huevos en rincones y bajo comederos. [Cómo contar los huevos que aparecen en el baño de arena](codornices-alojamiento-seguro.html#apartado-un-caso-real-de-huevos-en-el-bano-de-arena).
 - Cambia la cama mojada; no la tapes con una capa fina.
 
 En ambos sistemas, el agua debe estar disponible y no encharcar. Las codornices jóvenes se ahogan en recipientes poco profundos, así que los bebederos de los adultos también deben ser estables y fáciles de limpiar.
