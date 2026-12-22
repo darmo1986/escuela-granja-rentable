@@ -1,6 +1,6 @@
 ---
 titulo: "Cómo elegir entre jaulas y piso para codornices de postura"
-titulo_seo: "Cómo elegir entre jaulas y piso para codornices de postura"
+titulo_seo: "Alojamiento de codornices de postura: nidos y refugios"
 descripcion: "Compara jaula y corral para codorniz japonesa. Revisa el techo, los nidos y los refugios y aprende a contar los huevos que aparecen en la arena."
 categoria: "codornices"
 fecha: "2026-11-13"
@@ -51,7 +51,7 @@ Para comparar instalaciones, sigue primero el recorrido de un huevo. En una bate
 - **Al descansar o poner**, ¿pueden buscar cobertura sobre material seco y suelto?
 - **Al explorar**, ¿pueden escarbar y usar un baño de polvo sin tener que hacerlo junto a una fuga de agua?
 
-[Poultry Extension](https://poultry.extension.org/articles/poultry-management/raising-japanese-quail-in-small-and-backyard-flocks/) explica por qué las jaulas facilitan la recogida. La [evaluación de EFSA](https://www.efsa.europa.eu/en/plain-language-summary/welfare-quail-farm) considera además la libertad de movimiento y la posibilidad de realizar esas conductas. Para una instalación nueva, prioriza un recinto con piso sólido, cama y cobertura. Si ya tienes una batería, identifica qué necesidades siguen sin resolverse y solicita una evaluación de las alternativas. Puedes comparar el trabajo de limpieza y recogida en la [ficha de baterías y aviarios](codornices-jaulas-bateria-vs-aviario-suelo-espacio.html).
+[Poultry Extension](https://poultry.extension.org/articles/poultry-management/raising-japanese-quail-in-small-and-backyard-flocks/) explica por qué las jaulas facilitan la recogida. La [evaluación de EFSA](https://www.efsa.europa.eu/en/plain-language-summary/welfare-quail-farm) considera además la libertad de movimiento y la posibilidad de realizar esas conductas. Para una instalación nueva, prioriza un recinto con piso sólido, cama y cobertura. Si ya tienes una batería, identifica qué necesidades siguen sin resolverse y solicita una evaluación de las alternativas. Puedes comparar el trabajo de limpieza y recogida en la [comparación de baterías y aviarios](codornices-jaulas-bateria-vs-aviario-suelo-espacio.html).
 
 ### Un caso real de huevos en el baño de arena
 
