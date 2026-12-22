@@ -1847,18 +1847,23 @@ def render_credito(texto, origen):
     return "".join(partes)
 
 
-def attrs_srcset(raiz, post):
+SIZES_ARTICULO = "(max-width: 720px) 100vw, 672px"
+# Las tarjetas diferidas de categorías siguen las columnas de .pgrid en estilo.css.
+SIZES_CATEGORIA = "auto, (min-width: 980px) 364px, (min-width: 640px) 50vw, 100vw"
+
+
+def attrs_srcset(raiz, post, *, sizes=SIZES_ARTICULO):
     chica = post.get("imagen_800") or ""
     if not chica:
         return ""
     return (f' srcset="{esc(raiz + chica)} 800w, {esc(raiz + post["imagen"])} 1200w"'
-            ' sizes="(max-width: 720px) 100vw, 672px"')
+            f' sizes="{esc(sizes)}"')
 
 
-def tarjeta(post, raiz):
+def tarjeta(post, raiz, *, sizes=SIZES_ARTICULO):
     href = url_post(post["slug"])
     return f'''<article class="pcard">
-<a class="pcard-media post-media" href="{esc(href)}"><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt"])}"{attrs_srcset(raiz, post)} width="1200" height="675" loading="lazy" decoding="async"></a>
+<a class="pcard-media post-media" href="{esc(href)}"><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt"])}"{attrs_srcset(raiz, post, sizes=sizes)} width="1200" height="675" loading="lazy" decoding="async"></a>
 <div class="pcard-body">
 <p class="pcard-cat">{esc(CATS[post["categoria"]]["nombre"])}</p>
 <h3><a href="{esc(href)}">{esc(post["titulo"])}</a></h3>
@@ -2900,7 +2905,7 @@ def secciones_nivel(grupo):
         ident = "lecturas-" + (nivel or "otras")
         enlaces.append(f'<a href="#{ident}">{esc(nombre)} ({len(bloque)})</a>')
         partes.append(f'<section class="blog-nivel" aria-labelledby="{ident}"><h2 id="{ident}">{esc(nombre)}</h2>\n'
-                      '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../") for p in bloque) + "\n</div></section>")
+                      '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../", sizes=SIZES_CATEGORIA) for p in bloque) + "\n</div></section>")
     if len(enlaces) > 1:
         partes.insert(0, '<nav class="blog-atajos" aria-label="Ir a un nivel">' + "\n".join(enlaces) + "</nav>")
     return "\n".join(partes)
