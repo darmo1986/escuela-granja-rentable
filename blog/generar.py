@@ -1872,16 +1872,19 @@ def attrs_srcset(raiz, post, *, sizes=SIZES_ARTICULO):
             f' sizes="{esc(sizes)}"')
 
 
-def tarjeta(post, raiz, *, sizes=SIZES_ARTICULO):
+def tarjeta(post, raiz, *, sizes=SIZES_ARTICULO, en_categoria=False):
     href = url_post(post["slug"])
+    titulo = esc(post["titulo"])
+    etiqueta = f' aria-label="{titulo}"' if en_categoria else ""
+    detalle = f'<span class="sr"> «{titulo}»</span>' if en_categoria else ""
     return f'''<article class="pcard">
-<a class="pcard-media post-media" href="{esc(href)}"><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt"])}"{attrs_srcset(raiz, post, sizes=sizes)} width="1200" height="675" loading="lazy" decoding="async"></a>
+<a class="pcard-media post-media" href="{esc(href)}"{etiqueta}><img src="{esc(raiz + post["imagen"])}" alt="{esc(post["imagen_alt"])}"{attrs_srcset(raiz, post, sizes=sizes)} width="1200" height="675" loading="lazy" decoding="async"></a>
 <div class="pcard-body">
 <p class="pcard-cat">{esc(CATS[post["categoria"]]["nombre"])}</p>
-<h3><a href="{esc(href)}">{esc(post["titulo"])}</a></h3>
+<h3><a href="{esc(href)}">{titulo}</a></h3>
 <p class="post-meta">{("Basado en la lección " + esc(post["leccion"].upper()) + " · ") if post["leccion"] else ""}Lectura aprox. {minutos_lectura(post["html"])} min</p>
 <p>{esc(post["descripcion"])}</p>
-<a class="post-more" href="{esc(href)}">Leer artículo →</a>
+<a class="post-more" href="{esc(href)}">Leer artículo{detalle} →</a>
 </div>
 </article>'''
 
@@ -2344,15 +2347,16 @@ def url_noticia(slug):
     return "/noticias/" + slug + ".html"
 
 
-def tarjeta_noticia(noticia, raiz):
+def tarjeta_noticia(noticia, raiz, *, sizes=SIZES_ARTICULO):
     href = url_noticia(noticia["slug"])
+    titulo = esc(noticia["titulo"])
     return f'''<article class="pcard">
-<a class="pcard-media post-media" href="{esc(href)}"><img src="{esc(raiz + noticia["imagen"])}" alt="{esc(noticia["imagen_alt"])}"{attrs_srcset(raiz, noticia)} width="1200" height="675" loading="lazy" decoding="async"></a>
+<a class="pcard-media post-media" href="{esc(href)}" aria-label="{titulo}"><img src="{esc(raiz + noticia["imagen"])}" alt="{esc(noticia["imagen_alt"])}"{attrs_srcset(raiz, noticia, sizes=sizes)} width="1200" height="675" loading="lazy" decoding="async"></a>
 <div class="pcard-body">
 <p class="pcard-cat">{esc(fecha_larga(noticia["fecha"]))}</p>
-<h3><a href="{esc(href)}">{esc(noticia["titulo"])}</a></h3>
+<h3><a href="{esc(href)}">{titulo}</a></h3>
 <p>{esc(noticia["descripcion"])}</p>
-<a class="post-more" href="{esc(href)}">Leer la noticia →</a>
+<a class="post-more" href="{esc(href)}">Leer la noticia<span class="sr"> «{titulo}»</span> →</a>
 </div>
 </article>'''
 
@@ -2917,7 +2921,7 @@ def secciones_nivel(grupo):
         ident = "lecturas-" + (nivel or "otras")
         enlaces.append(f'<a href="#{ident}">{esc(nombre)} ({len(bloque)})</a>')
         partes.append(f'<section class="blog-nivel" aria-labelledby="{ident}"><h2 id="{ident}">{esc(nombre)}</h2>\n'
-                      '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../", sizes=SIZES_CATEGORIA) for p in bloque) + "\n</div></section>")
+                      '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../", sizes=SIZES_CATEGORIA, en_categoria=True) for p in bloque) + "\n</div></section>")
     if len(enlaces) > 1:
         partes.insert(0, '<nav class="blog-atajos" aria-label="Ir a un nivel">' + "\n".join(enlaces) + "</nav>")
     return "\n".join(partes)

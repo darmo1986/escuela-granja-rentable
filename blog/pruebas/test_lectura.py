@@ -29,6 +29,18 @@ class Lectura(unittest.TestCase):
         self.assertEqual(g.indice_articulo('<p>Texto</p>'), ('<p>Texto</p>', ''))
         self.assertEqual(g.indice_articulo('<h2>Único apartado</h2>')[1], '')
 
+    def test_enlaces_de_categoria_distinguen_destinos_con_la_misma_foto(self):
+        aves = self.entrada("aves", titulo='Aves "de patio" & agua', leccion="", imagen_800="img/blog/aves-800.webp")
+        casa = self.entrada("casa", titulo="Gallinero", leccion="")
+        pagina = g.secciones_nivel([aves, casa])
+        for slug, titulo in [("aves", "Aves &quot;de patio&quot; &amp; agua"), ("casa", "Gallinero")]:
+            self.assertIn(f'href="/blog/{slug}.html" aria-label="{titulo}"><img', pagina)
+            self.assertIn(f'href="/blog/{slug}.html">Leer artículo<span class="sr"> «{titulo}»</span>', pagina)
+        self.assertEqual(pagina.count(f'sizes="{g.SIZES_CATEGORIA}"'), 1)
+        self.assertEqual(pagina.count('alt="Gallo doméstico de perfil"'), 2)
+        for bloque in (g.tarjeta(aves, "../"), g.listado([aves], 1, [(0, 1)])):
+            self.assertIn('href="/blog/aves.html">Leer artículo →</a>', bloque)
+
     def test_tiempo_estimado_usa_texto_y_minimo(self):
         self.assertEqual(g.minutos_lectura(''), 1)
         self.assertEqual(g.minutos_lectura('<p>' + 'palabra ' * 201 + '</p>'), 2)

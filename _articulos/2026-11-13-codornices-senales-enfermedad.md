@@ -67,7 +67,7 @@ Informa de todo lo administrado, incluso si lo considerabas un suplemento. Esa i
 
 Tras la consulta, conserva indicaciones, fechas y evolución. Anota cuándo se resolvió la avería o el problema de manejo y qué seguimiento se acordó. No reutilices automáticamente el tratamiento de un caso anterior porque dos aves parezcan tener el mismo signo.
 
-Revisa también la [cuarentena](codornices-cuarentena-bioseguridad.html), el [agua](codornices-agua-bebederos.html) y la [alimentación](codornices-alimentacion-por-etapas.html) como parte de la información del lote.
+Revisa también la [cuarentena de codornices nuevas](codornices-cuarentena-bioseguridad.html), el [acceso al agua en los bebederos](codornices-agua-bebederos.html) y la [alimentación de codornices por etapas](codornices-alimentacion-por-etapas.html) como parte de la información del lote.
 
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario. Comprueba dimensiones, seguridad y adecuación a la especie antes de usarlo.
 

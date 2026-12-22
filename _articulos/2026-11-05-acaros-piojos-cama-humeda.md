@@ -25,7 +25,7 @@ Dibuja el gallinero en una hoja y marca los bebederos, las perchas y los nidos. 
 - **Una zona bajo un bebedero.** Observa si sigue goteando cuando las aves se alejan. Si tienes una línea de tetinas, consulta las instrucciones de tu modelo para revisar altura y presión. La [Universidad de Georgia, en su guía de crianza de pollos](https://site.extension.uga.edu/poultrytips/2017/01/five-common-issues-during-brooding/), explica por qué el ajuste depende del equipo y del tamaño de las aves.
 - **Varias zonas alejadas de los bebederos.** Anota si coinciden con una entrada de lluvia o si la humedad está repartida por el piso. La [Universidad de Georgia, en el apartado sobre ponedoras sin jaula](https://site.extension.uga.edu/poultrytips/2022/06/manure-drying-methods-in-layer-houses/), describe cómo se apelmaza la cama húmeda y qué papel tiene la ventilación para secarla.
 
-Si reparaste una fuga, comprueba que las aves siguen teniendo acceso al agua. En el siguiente recorrido vuelve a marcar el contorno de la zona húmeda. Si crece, la primera explicación quedó incompleta. Puedes consultar la [guía de bebederos](agua-gallinas-ponedoras-bebederos.html) y la de [ventilación y amoníaco](ventilacion-amoniaco-gallinero.html).
+Si reparaste una fuga, comprueba que las aves siguen teniendo acceso al agua. En el siguiente recorrido vuelve a marcar el contorno de la zona húmeda. Si crece, la primera explicación quedó incompleta. Puedes consultar la [guía de bebederos para gallinas](agua-gallinas-ponedoras-bebederos.html) y la de [ventilación y amoníaco](ventilacion-amoniaco-gallinero.html).
 
 ## Qué viste en las perchas o las plumas
 

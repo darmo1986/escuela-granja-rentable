@@ -24,7 +24,7 @@ imagen_credito: "Foto: Miguelito tbk, [CC BY-SA 3.0](https://creativecommons.org
 
 La foto de arriba es solo ilustrativa: los números que se leen en el aparato no son la referencia de esta página. Para huevo de gallina, la lección L03 de este sitio cita a la MSU y no usa una sola cifra para todas las máquinas. En incubadora de aire forzado, la temperatura que recoge es **37,8 °C**. En aire quieto, unos **38,9 °C (102 °F) medidos arriba del huevo**. La humedad de los días 1 a 18 es **58–60 %**, y en los últimos 3 días **65 % o más**. No son una regla universal para otra especie ni para una sonda sin calibrar.
 
-La lección publicada es [L03](../lecciones/l03.html). El día a día de la tanda está en [incubación día a día](incubacion-dia-a-dia.html).
+La lección publicada es [L03 sobre cómo elegir una incubadora](../lecciones/l03.html). El día a día de la tanda está en [incubación día a día](incubacion-dia-a-dia.html).
 
 ## Tabla de la gallina, según L03
 

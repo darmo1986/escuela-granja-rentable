@@ -58,7 +58,7 @@ Lleva una lista corta de productos utilizados y conserva sus etiquetas. Anota fe
 
 Revisa cierres, agua y alimento tras el montaje. Observa que todas las aves acceden a los recursos y que ningún refugio se ha colocado bloqueando un paso. Un cambio de distribución después de limpiar merece una revisión, aunque cada pieza esté individualmente limpia.
 
-Continúa con [cuarentena y bioseguridad](codornices-cuarentena-bioseguridad.html) para coordinar la limpieza con las entradas de aves y con la [guía de bebederos](codornices-agua-bebederos.html) para corregir humedad recurrente.
+Continúa con [cuarentena y bioseguridad](codornices-cuarentena-bioseguridad.html) para coordinar la limpieza con las entradas de aves y con la [guía de bebederos para codornices](codornices-agua-bebederos.html) para corregir humedad recurrente.
 
 Prepara utensilios y consumibles para retirar residuos y mantener una cama adecuada. Comprueba dimensiones, seguridad y adecuación a la especie antes de usarlo.
 
