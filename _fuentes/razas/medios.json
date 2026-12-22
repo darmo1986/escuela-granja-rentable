@@ -973,14 +973,13 @@
  "valenciana-chulilla": {
   "nombre": "Valenciana de Chulilla",
   "titulo": "Gallina Valenciana de Chulilla: puesta y huevo | Granja Rentable",
-  "alt": "Ilustración de un gallo de Chulilla conservada por L’ETNO",
+  "alt": "Primer plano de un gallo de la raza Valenciana de Chulilla en una exposición avícola",
   "credito": {
-   "autor": "Andres Marin Jarque (L’ETNO)",
-   "licencia": "CC0 1.0",
-   "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Gallo_serrano_o_gallo_de_chulilla.jpg",
-   "nota": "convertida a WebP, sin recorte",
-   "ilustracion": true
+   "autor": "Enric",
+   "licencia": "CC BY-SA 4.0",
+   "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "fuente": "https://commons.wikimedia.org/wiki/File:07_Fira_del_Gall_(Vilafranca_del_Penedès),_gall_de_la_raça_valenciana_de_Chulilla.jpg",
+   "nota": "File:07 Fira del Gall (Vilafranca del Penedès), gall de la raça valenciana de Chulilla.jpg. Redimensionada y convertida a WebP a 1467×1600 px, sin recorte"
   },
   "comparar": true,
   "youtube": {
@@ -1064,13 +1063,13 @@
  "bresse": {
   "nombre": "Bresse",
   "titulo": "Gallina de Bresse: carne y huevo blanco",
-  "alt": "Gallo Bresse-Gauloise negro, de cresta sencilla y orejilla blanca, en una exposición",
+  "alt": "Gallo Bresse-Gauloise blanco, con cresta roja, fotografiado en una exposición avícola",
   "credito": {
    "autor": "Uikitireza",
    "licencia": "CC BY-SA 4.0",
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-   "fuente": "https://commons.wikimedia.org/wiki/File:Bresse-Gauloise_noire.jpg",
-   "nota": "reducida a 1600 × 1200 px, sin recorte"
+   "fuente": "https://commons.wikimedia.org/wiki/File:Poule_Bresse-Gauloise_blanche_(1.1).jpg",
+   "nota": "primer fotograma del MPO de Commons, redimensionado y convertido a WebP a 1600×1402 px, sin recorte"
   },
   "comparar": true,
   "youtube": {
