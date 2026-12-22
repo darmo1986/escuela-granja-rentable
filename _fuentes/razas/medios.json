@@ -1,6 +1,7 @@
 {
  "andaluza-azul": {
   "nombre": "Andaluza azul",
+  "extracto": "La Andaluza azul es una raza autóctona española de tipo mediterráneo y plumaje azul.",
   "alt": "Gallina Andaluza azul de plumaje gris azulado ribeteado, de pie sobre tierra",
   "credito": {
    "autor": "Костюшко",
@@ -189,6 +190,7 @@
  },
  "cubalaya": {
   "nombre": "Cubalaya",
+  "extracto": "La Cubalaya es una gallina autóctona de Cuba, fruto del cruce de aves asiáticas con gallinas locales.",
   "alt": "Grupo de Cubalaya en un prado: gallo rojo y negro en el centro y gallinas de varios colores",
   "credito": {
    "autor": "Kruppert",
@@ -247,6 +249,7 @@
  },
  "delaware": {
   "nombre": "Delaware",
+  "extracto": "La Delaware es una gallina de doble aptitud y huevos marrones. Su plumaje blanco tiene barras negras en el cuello y la cola.",
   "alt": "Gallina Delaware adulta blanca, de cuerpo completo en un corral, con la esclavina barrada bien visible",
   "credito": {
    "autor": "Linda N.",
@@ -471,6 +474,7 @@
  },
  "marans": {
   "nombre": "Marans",
+  "extracto": "La Marans es una gallina francesa conocida por sus huevos de color marrón muy oscuro.",
   "alt": "Gallina Marans negra con tinte cobrizo en el cuello, sobre la hierba",
   "credito": {
    "envato": true
@@ -698,6 +702,7 @@
  },
  "utrerana": {
   "nombre": "Utrerana",
+  "extracto": "La Utrerana es una ponedora de huevo blanco originaria de Utrera, en Sevilla.",
   "alt": "Gallina Utrerana de variedad perdiz, con cresta roja inclinada",
   "credito": {
    "autor": "France01100",
@@ -765,6 +770,7 @@
  },
  "ancona": {
   "nombre": "Ancona",
+  "extracto": "La Ancona es una ponedora mediterránea de huevos blancos y plumaje negro salpicado de blanco.",
   "h1": "Gallina Ancona",
   "titulo": "Gallina Ancona: origen, puesta y cuidados | Granja Rentable",
   "alt": "Gallinas y gallo Ancona negros moteados de blanco, en una jaula de exposición",
@@ -878,6 +884,7 @@
  },
  "polaca": {
   "nombre": "Polaca (Polish)",
+  "extracto": "La Polaca es una gallina ligera de gran copete. Pone huevos blancos y suele elegirse por su aspecto ornamental.",
   "h1": "Gallina polaca (Polish)",
   "titulo": "Gallina polaca (Polish): origen, puesta y cuidados | Granja Rentable",
   "alt": "Gallo Polaca de moño blanco y negro, barba y plumaje negro",
@@ -917,6 +924,7 @@
  },
  "ameraucana": {
   "nombre": "Ameraucana",
+  "extracto": "La Ameraucana es una gallina estadounidense de huevos azules. Se reconoce por la cola, la barba y las patillas.",
   "h1": "Gallina Ameraucana",
   "titulo": "Gallina Ameraucana: huevos azules y cómo distinguirla | Granja Rentable",
   "alt": "Gallo Ameraucana negro con barba, patillas y cresta de guisante",
@@ -991,6 +999,7 @@
  },
  "canela-preta": {
   "nombre": "Canela-Preta",
+  "extracto": "La Canela-Preta es una gallina de doble propósito de Piauí, Brasil. El plumaje suele ser negro y el color del huevo varía.",
   "titulo": "Gallina Canela-Preta: origen y huevos de color",
   "alt": "Lote Canela-Preta identificado con las letras CP en la figura del estudio",
   "comparar": true,
@@ -1030,6 +1039,7 @@
  },
  "peloco": {
   "nombre": "Peloco",
+  "extracto": "La Peloco se cría en Bahía, Brasil, por sus huevos y su carne. Los pollos tardan en emplumar y la cáscara puede variar de color.",
   "titulo": "Gallina Peloco: origen, plumaje y color del huevo",
   "alt": "Lote Peloco con aves de varios colores, identificado como Pel en la figura del estudio",
   "comparar": true,
@@ -1119,6 +1129,7 @@
  },
  "serama": {
   "nombre": "Serama",
+  "extracto": "La Serama es una gallina enana de origen malayo, de cuerpo corto y cresta grande.",
   "titulo": "Serama: la enana del estándar europeo",
   "alt": "Primer plano de un gallo identificado en Wikimedia Commons como Serama",
   "comparar": true,
@@ -1139,6 +1150,7 @@
  },
  "indio-gigante": {
   "nombre": "Índio Gigante",
+  "extracto": "El Índio Gigante es una gallina alta de Brasil, de patas largas y pluma ceñida.",
   "titulo": "Índio Gigante: altura y peso mínimos",
   "alt": "Gallo alto de patas largas y cresta baja, identificado en Wikimedia como Índio Gigante",
   "comparar": true,
@@ -1158,6 +1170,7 @@
  },
  "combatiente-espanol": {
   "nombre": "Combatiente español",
+  "extracto": "El Combatiente español es una raza autóctona de España. La ficha describe su forma, su peso y el color blanco de sus huevos.",
   "titulo": "Combatiente español: peso y huevo",
   "alt": "Gallo de plumaje colorado y cola larga en una exposición, identificado en Wikimedia como combatiente español",
   "comparar": true,
@@ -1178,6 +1191,7 @@
  },
  "sebright": {
   "nombre": "Sebright",
+  "extracto": "La Sebright es una gallina enana británica. El gallo y la gallina comparten el dibujo lentejuelado del plumaje.",
   "titulo": "Sebright: la enana de lentejuelas",
   "alt": "Gallo Sebright plateado, de pluma lentejuelada y cresta en rosa, fotografiado por Amélie Tsaag Valren",
   "comparar": true,

@@ -807,6 +807,13 @@ def tabla_catalogo(fichas, medios):
     )
 
 
+def extracto_tarjeta(texto, medio, limite):
+    corto = meta_desc(texto, limite)
+    if corto.endswith("…") and medio.get("extracto"):
+        return medio["extracto"]
+    return corto
+
+
 def perfil_test(slug, medio, cuerpo, etiquetas):
     clima = seccion(cuerpo, ["Clima"]).lower()
     temper = seccion(cuerpo, ["Temperamento", "Carácter"]).lower()
@@ -825,7 +832,7 @@ def perfil_test(slug, medio, cuerpo, etiquetas):
         "id": slug,
         "n": medio["nombre"],
         "u": f"razas/{slug}.html",
-        "d": meta_desc(sin_marcado(intro(cuerpo)), 160),
+        "d": extracto_tarjeta(sin_marcado(intro(cuerpo)), medio, 160),
         "tags": etiquetas,
         "calor": calor,
         "frio": frio,
@@ -1060,7 +1067,7 @@ def bloque_hub(fichas, medios, dims):
         tarjetas.append(
             f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media">{media}</div>\n'
             f'<div class="raza-body">\n<h3><a href="razas/{slug}.html">{esc(m["nombre"])}</a></h3>\n{marca}'
-            f'<p>{en_linea(meta_desc(intro(cuerpo), 140))}</p>\n'
+            f'<p>{en_linea(extracto_tarjeta(intro(cuerpo), m, 140))}</p>\n'
             f'<p class="fine"><a href="razas/{slug}.html" aria-label="Ver la ficha{extra} de {esc(m["nombre"])}">Ver la ficha{extra}</a></p>\n</div>\n</article>')
     return ('<!-- razas:inicio -->\n<section id="razas-gallinas">\n\n\n\n\n\n<div class="anuncio-tercio" data-anuncio-tercio></div>'
             f'<h2>Razas de gallinas: {len(fichas)} fichas</h2>\n'

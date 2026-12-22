@@ -1,7 +1,7 @@
 ---
 titulo: "Huevos fértiles antes de incubar: cómo guardarlos"
 titulo_seo: "Huevos fértiles antes de incubar: cómo guardarlos"
-descripcion: "Temperatura, posición y días máximos de guarda: cómo conservar los huevos fértiles sin perder fertilidad."
+descripcion: "Cómo guardar huevos fértiles antes de incubarlos y qué revisar sobre temperatura, humedad, posición, volteo y tiempo de espera."
 categoria: incubacion
 fecha: 2026-11-25
 borrador: false
