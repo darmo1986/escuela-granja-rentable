@@ -160,7 +160,7 @@ Cuando saques los ansarones el día 31, según la FAO, deben estar secos. Lléva
 
 No dejes a los recién nacidos en la nacedora más tiempo del necesario si ya están secos y la criadora está lista.
 
-## Errores frecuentes
+## Errores de enfriamiento, humedad y manejo de la nacedora
 
 - Omitir el enfriamiento diario que la FAO describe para el huevo de ganso.
 - Rociar o enfriar durante la fase de nacedora.

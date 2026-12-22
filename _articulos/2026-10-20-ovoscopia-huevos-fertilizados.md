@@ -15,7 +15,7 @@ relacionados:
   - como-elegir-incubadora
 ---
 
-## Ovoscopia: cómo saber si un huevo está fertilizado
+## Materiales y pasos para revisar los huevos al trasluz
 
 La ovoscopia es mirar el interior del huevo al trasluz para ver si hay un embrión vivo. Es la forma más rápida de separar los huevos fértiles de los que no van a nacer, y te ahorra espacio en la incubadora.
 
