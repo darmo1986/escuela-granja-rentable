@@ -420,7 +420,7 @@ def en_linea(texto, origen, errores):
             if not re.fullmatch(r"(?:\.\./|/)?img/blog/[a-z0-9_-]+\.webp", url):
                 errores.append(f"{origen}: las imágenes inline solo pueden ser WebP locales de img/blog/.")
                 partes.append(esc(coincidencia.group(0)))
-            elif len(alt) < 20 or "pendiente" in alt.lower():
+            elif len(alt) < 20 or re.search(r"\bpendiente\b", alt.lower()):
                 errores.append(f"{origen}: cada imagen inline necesita un texto alt descriptivo.")
                 partes.append(esc(coincidencia.group(0)))
             else:
@@ -519,7 +519,7 @@ def markdown_a_html(texto, origen, errores):
                 ruta_blog = re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", src)
                 ruta_local = re.fullmatch(r"/?img/blog/[a-z0-9_-]+\.webp", src, re.I)
                 if (not (ruta_blog or ruta_local) or len(alt.strip()) < 20
-                        or "pendiente" in alt.lower()):
+                        or re.search(r"\bpendiente\b", alt.lower())):
                     errores.append(f"{origen}: imagen inline inválida; usa texto alternativo descriptivo y una ruta local de img/blog/.")
                 else:
                     html.append(
@@ -796,7 +796,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
             rel = url.lstrip("/")
         else:
             raise Fallo(f"{origen}: las imágenes inline solo pueden ser WebP locales de img/blog/.")
-        if len(alt.strip()) < 20 or "pendiente" in alt.lower():
+        if len(alt.strip()) < 20 or re.search(r"\bpendiente\b", alt.lower()):
             raise Fallo(f"{origen}: cada imagen inline necesita un texto alt descriptivo.")
         revisar_imagen(raiz, rel, ANCHO_FOTO, ALTO_FOTO, origen, "imagen inline")
     guia = campo(datos, "guia") or CATS[cat]["guia"]
@@ -862,7 +862,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         if not imagen_og:
             raise Fallo(f"{origen}: falta imagen_og, el webp de {ANCHO_OG}×{ALTO_OG} para redes.")
         revisar_imagen(raiz, imagen_og, ANCHO_OG, ALTO_OG, origen, "imagen_og")
-        if len(imagen_alt) < 20 or "pendiente" in imagen_alt.lower():
+        if len(imagen_alt) < 20 or re.search(r"\bpendiente\b", imagen_alt.lower()):
             raise Fallo(f"{origen}: imagen_alt tiene que describir la foto (más de unas palabras, nunca «pendiente»).")
     for alt, url in re.findall(r"!\[([^\]\n]+)\]\(([^)\s]+)\)", cuerpo):
         if re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
@@ -871,7 +871,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
             rel = url.lstrip("/")
         else:
             raise Fallo(f"{origen}: las imágenes dentro del texto deben ser WebP locales de img/blog/.")
-        if len(alt.strip()) < 20 or "pendiente" in alt.lower():
+        if len(alt.strip()) < 20 or re.search(r"\bpendiente\b", alt.lower()):
             raise Fallo(f"{origen}: cada imagen dentro del texto necesita un texto alt descriptivo de al menos 20 caracteres.")
         revisar_imagen(raiz, rel, ANCHO_FOTO, ALTO_FOTO, origen, "imagen dentro del texto")
     errores_md = []
@@ -2264,7 +2264,7 @@ def normalizar_noticia(raiz, ruta, datos, cuerpo, origen, incluir_borradores):
         if not imagen_og:
             raise Fallo(f"{origen}: falta imagen_og, el webp de {ANCHO_OG}×{ALTO_OG} para redes.")
         revisar_imagen(raiz, imagen_og, ANCHO_OG, ALTO_OG, origen, "imagen_og")
-        if len(imagen_alt) < 20 or "pendiente" in imagen_alt.lower():
+        if len(imagen_alt) < 20 or re.search(r"\bpendiente\b", imagen_alt.lower()):
             raise Fallo(f"{origen}: imagen_alt tiene que describir la foto (más de unas palabras, nunca «pendiente»).")
     errores_md = []
     html = markdown_a_html(cuerpo, origen, errores_md)
