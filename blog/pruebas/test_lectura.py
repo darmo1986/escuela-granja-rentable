@@ -40,6 +40,16 @@ class Lectura(unittest.TestCase):
         p.update(extra)
         return p
 
+    def test_solo_las_tarjetas_de_categoria_usan_el_ancho_de_la_rejilla(self):
+        post = self.entrada("foto", leccion="", imagen_800="img/blog/foto-800.webp")
+        categoria = g.secciones_nivel([post])
+        self.assertIn('srcset="../img/blog/foto-800.webp 800w, ../img/blog/foto.webp 1200w"', categoria)
+        self.assertIn('sizes="auto, (min-width: 980px) 364px, (min-width: 640px) 50vw, 100vw"', categoria)
+        self.assertIn('loading="lazy"', categoria)
+        self.assertNotIn('srcset=', g.secciones_nivel([self.entrada("sin-variante", leccion="")]))
+        for html in (g.listado([post], 1, [(0, 1)]), g.attrs_srcset("../", post)):
+            self.assertIn('sizes="(max-width: 720px) 100vw, 672px"', html)
+
     def test_portada_excluye_borradores_noindex_y_limita_tarjetas(self):
         pagina = '<main><!-- inicio-articulos:inicio -->Viejo<!-- inicio-articulos:fin --></main>'
         posts = [self.entrada('borrador', publicar=False), self.entrada('retirado', noindex=True)]
