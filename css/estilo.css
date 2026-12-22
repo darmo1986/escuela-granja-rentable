@@ -149,6 +149,21 @@ main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 18px 0 28
 }
 .nav a.nav-wa { background: #fff; color: #075E54 !important; }
 .nav-extra { background: transparent; border: 2px solid rgba(255,255,255,.75); }
+/* El enlace de Spotify se superpone al de Noticias. Solo la imagen visible
+   debe recibir el clic. Las seis rutas reservadas mantienen su menú actual. */
+html:not(:has(head > link[rel="canonical"]:is(
+  [href$="/contacto.html"], [href$="/lecciones/l05a.html"], [href$="/lecciones/l05b.html"],
+  [href$="/tsr/tsr-bebederos-gallinas.html"], [href$="/tsr/tsr-comederos-antirratas.html"],
+  [href$="/tsr/tsr-incubacion-calor-pollitos.html"]
+))) :is(.gr-tira-banners-menu, .gr-tira-banners) {
+  & .tb2 { animation-name: gr-enlace-podcast; }
+  & .tb1:focus-visible { z-index: 1; }
+  & .tb2:focus-visible { animation: none; }
+}
+@keyframes gr-enlace-podcast {
+  0%, 44%, 100% { opacity: 0; pointer-events: none; }
+  52%, 94% { opacity: 1; pointer-events: auto; }
+}
 @media (min-width: 720px) and (max-width: 1039px) {
   .js-comprar { display: inline-flex; }
 }
