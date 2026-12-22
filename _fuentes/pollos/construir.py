@@ -240,7 +240,8 @@ def pagina(slug, cuerpo, medio, piezas, razas):
         "@context": "https://schema.org", "@type": "Article",
         "headline": f"{h1}: ficha de pollo de engorde",
         "description": desc, "inLanguage": "es",
-        "image": img_abs, "datePublished": "2026-11-10", "dateModified": "2026-11-10",
+        "image": img_abs, "datePublished": "2026-11-10",
+        "dateModified": medio.get("dateModified", "2026-11-10"),
         "mainEntityOfPage": url,
         "author": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
         "publisher": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
@@ -428,7 +429,9 @@ def comprobar(medios, fichas):
             errores.append(f"{slug}: falta la segunda foto")
         if slug in BLANCOS:
             for fig in re.findall(r"<figure class=\"enf-fig raza-foto\">.*?</figure>", main, flags=re.S):
-                if MARCAS_PIE.search(fig):
+                caption = re.search(r"<figcaption[^>]*>(.*?)</figcaption>", fig, flags=re.S)
+                caption_text = re.sub(r"<[^>]+>", " ", caption.group(1)) if caption else ""
+                if MARCAS_PIE.search(caption_text):
                     errores.append(f"{slug}: el pie de la foto nombra la línea")
                 if "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)" not in fig:
                     errores.append(f"{slug}: falta el pie de la foto")
