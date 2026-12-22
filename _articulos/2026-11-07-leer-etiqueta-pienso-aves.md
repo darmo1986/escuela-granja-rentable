@@ -63,3 +63,5 @@ Antes de tirar el envase, comprueba que en la foto se puedan leer el producto, e
 Si falta un dato, haz una pregunta concreta al proveedor. «Mis pollitas aún no han empezado la postura. ¿En qué parte de la ficha indica que este producto sirve como alimento completo para esa etapa?» La respuesta te permitirá decidir si vale la pena seguir comparando.
 
 Si dos sacos adecuados parecen durar tiempos muy distintos, comprueba los derrames con la [calculadora de desperdicio de pienso](../medir/desperdicio-pienso.html) antes de atribuir la diferencia a la fórmula.
+
+Para recorrer más recursos de este tema, visita la categoría [Alimentación](alimentacion.html).
