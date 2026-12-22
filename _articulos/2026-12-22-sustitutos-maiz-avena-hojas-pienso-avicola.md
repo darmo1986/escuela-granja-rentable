@@ -117,10 +117,6 @@ Para melaza se encontraron inclusiones experimentales distintas por fase, pero n
 
 ## ¿Con qué reemplazar la avena?
 
-![Granos y panoja de sorgo como ejemplo de cereal alternativo, no equivalente automático de avena](../img/blog/sustitutos-sorgo.webp)
-
-*La foto de sorgo se repite para ilustrar la comparación de cereales; autoría y licencia indicadas arriba. No representa un ensayo de sustitución de avena.*
-
 La avena común con cáscara promedia más fibra cruda y menos AMEn para pollos de engorde que maíz o trigo en la base de Feedipedia. Pero “avena” puede ser grano con cáscara, avena desnuda, avena descascarillada o cascarilla: son ingredientes distintos.
 
 La revisión específica de estudios de avena no encontró un reemplazo aislado con nivel comparable que permita decir “cambia X % de avena por Y % de otro grano” como regla. En ponedoras, un estudio retiró conjuntamente trigo y avena al incorporar cebada y no comunicó la fórmula detallada. En otro periodo, gallinas recibieron 240 g de avena por kg de dieta entre las semanas 21 y 56; al pasar a la etapa de 56 a 80 semanas, el estudio describe reemplazo por sorgo pero no informa su nivel. El cambio coincide con edad/fase, así que no identifica un efecto causal limpio.
@@ -166,7 +162,7 @@ Un cálculo que sí sirve como estructura es:
 
 > **Ahorro porcentual = (coste de la ración de referencia − coste de la ración ajustada) ÷ coste de la ración de referencia × 100.**
 
-No se puede rellenar la ecuación con solo el precio del maíz y el sustituto. Hace falta la fórmula completa, análisis de los lotes y costes de preparación; además, el ensayo productivo debe corresponder a la especie y fase. El coste por tonelada tampoco cuenta por sí solo los huevos o kilos producidos: un pienso más barato que empeora conversión puede elevar el coste por unidad de producción.
+No se puede rellenar la ecuación con solo el precio del maíz y el sustituto. Hace falta la fórmula completa, análisis de los lotes y costes de preparación; además, el ensayo productivo debe corresponder a la especie y fase. El coste por tonelada tampoco cuenta por sí solo los huevos o kilos producidos: un pienso más barato que empeora conversión puede elevar el coste por unidad de producción. Para ampliar la formulación de ponedoras, consulta la [guía para hacer pienso casero para gallinas ponedoras](pienso-casero-gallinas-ponedoras.html).
 
 ### Qué permiten afirmar los datos de seis países
 
