@@ -4,6 +4,7 @@ titulo_seo: "Murciana: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona de Murcia en peligro de extinción, con unos 400 ejemplares censados en 2022. Es ligera, rústica y de doble aptitud."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "murciana"
 ---

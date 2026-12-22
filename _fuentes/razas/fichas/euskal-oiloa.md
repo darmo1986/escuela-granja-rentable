@@ -4,6 +4,7 @@ titulo_seo: Euskal Oiloa: la gallina autóctona vasca | Granja Rentable
 descripcion: La Euskal Oiloa es la gallina autóctona del País Vasco: rústica, con cinco variedades (gorria, zilarra, beltza, marraduna y lepasoila) y huevos de cáscara morena.
 categoria: razas
 fecha: 2026-11-27
+actualizado: 2026-12-14
 borrador: false
 slug: "euskal-oiloa"
 ---

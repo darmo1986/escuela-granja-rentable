@@ -3,6 +3,7 @@ import json
 import re
 import unittest
 from pathlib import Path
+from xml.etree import ElementTree
 
 ROOT = Path(__file__).resolve().parents[2]
 ROTAS = [
@@ -344,9 +345,25 @@ class RazasFichas(unittest.TestCase):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
         self.assertIn("https://granjarentable.com/razas/leghorn.html", sitemap)
         self.assertIn("https://granjarentable.com/razas/huevos-por-color.html", sitemap)
-        self.assertIn("<lastmod>2026-11-29</lastmod>", sitemap)
         robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Sitemap: https://granjarentable.com/sitemap.xml", robots)
+
+    def test_fechas_de_cada_ficha_en_json_ld_y_sitemap(self):
+        mapa = ElementTree.parse(ROOT / "sitemap.xml")
+        fechas = {url.findtext("{*}loc"): url.findtext("{*}lastmod")
+                  for url in mapa.findall("{*}url")}
+        for ruta in (ROOT / "_fuentes/razas/fichas").glob("*.md"):
+            with self.subTest(ficha=ruta.stem):
+                cabecera = ruta.read_text(encoding="utf-8").split("---", 2)[1]
+                datos = dict(re.findall(r"^(fecha|actualizado): (\d{4}-\d{2}-\d{2})$", cabecera, re.M))
+                modificada = datos.get("actualizado", datos["fecha"])
+                ficha = (ROOT / "razas" / f"{ruta.stem}.html").read_text(encoding="utf-8")
+                bloques = re.findall(r'<script type="application/ld\+json">(.*?)</script>', ficha, re.S)
+                articulo, = [b for b in map(json.loads, bloques) if b.get("@type") == "Article"]
+                self.assertEqual(articulo["datePublished"], datos["fecha"])
+                self.assertEqual(articulo["dateModified"], modificada)
+                self.assertLessEqual(datos["fecha"], modificada)
+                self.assertEqual(fechas[f"https://granjarentable.com/razas/{ruta.stem}.html"], modificada)
 
     def test_brasil_fotos_con_credito_y_color_no_inventado(self):
         hub = (ROOT / "razas.html").read_text(encoding="utf-8")

@@ -1,6 +1,7 @@
 ---
 slug: islandesa
 fecha: 2026-11-27
+actualizado: 2026-12-14
 descripcion: La gallina islandesa es una población local tradicional, no una raza uniforme de exposición. Su variedad de plumajes forma parte de su historia; se conserv…
 ---
 

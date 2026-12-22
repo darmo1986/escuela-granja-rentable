@@ -1172,13 +1172,18 @@ def main(argv=None):
     fechas_existentes = dict(re.findall(
         rf"<loc>{re.escape(SITIO)}/razas/([^<]+)\.html</loc><lastmod>([^<]+)</lastmod>", s))
     s = re.sub(r"\s*<url><loc>https://granjarentable.com/razas/[^<]*</loc>.*?</url>", "", s)
-    nuevas = "\n".join(
-        f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{max(fechas_existentes.get(slug, ''), (datos.get('actualizado') or datos.get('fecha') or FECHA_DEFECTO)) if not medios[slug].get('comparar') else FECHA_HUB}</lastmod></url>"
-        for slug, datos, _ in fichas)
-    nuevas = f"<url><loc>{SITIO}/razas/huevos-por-color.html</loc><lastmod>{FECHA_HUB}</lastmod></url>\n" + nuevas
+    # La fecha del comparador no sustituye la modificación de cada ficha.
+    entradas = []
+    for slug, datos, _ in fichas:
+        modificada = datos.get("actualizado") or datos.get("fecha") or FECHA_DEFECTO
+        lastmod = max(fechas_existentes.get(slug, ""), modificada)
+        entradas.append(f"<url><loc>{SITIO}/razas/{slug}.html</loc><lastmod>{lastmod}</lastmod></url>")
+    nuevas = "\n".join(entradas)
+    fecha_colores = fechas_existentes.get("huevos-por-color", FECHA_HUB)
+    nuevas = f"<url><loc>{SITIO}/razas/huevos-por-color.html</loc><lastmod>{fecha_colores}</lastmod></url>\n" + nuevas
     nuevas = "".join(f"<url><loc>{SITIO}/razas/mejores-razas-{x}.html</loc><lastmod>2026-12-15</lastmod></url>\n" for x in ("clima-calido", "doble-proposito", "patio-pequeno")) + nuevas
-    s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc><lastmod>)[^<]*(</lastmod></url>)",
-               rf"\g<1>{FECHA_HUB}\g<2>", s, count=1)
+    s = re.sub(r"(<url><loc>https://granjarentable\.com/razas\.html</loc><lastmod>)([^<]*)(</lastmod></url>)",
+               lambda m: m[1] + max(m[2], FECHA_HUB) + m[3], s, count=1)
     s = re.sub(r"(<url><loc>https://granjarentable.com/razas.html</loc>.*?</url>)", lambda m: m.group(1) + "\n" + nuevas, s, count=1)
     sm.write_text(s, encoding="utf-8")
     print(f"{len(fichas)} fichas")

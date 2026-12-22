@@ -4,6 +4,7 @@ titulo_seo: "Faverolles: ficha de raza | Granja Rentable"
 descripcion: "Gallina francesa de doble propósito, con barba, patillas y cinco dedos en cada pata. La variedad salmón es la más conocida."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "faverolles"
 ---

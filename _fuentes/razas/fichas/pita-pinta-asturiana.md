@@ -4,6 +4,7 @@ titulo_seo: Pita Pinta Asturiana: la moteada de Asturias | Granja Rentable
 descripcion: Gallina autóctona de Asturias, de doble aptitud y con huevos de cáscara crema tostado. El MAPA indica 160 huevos al año con manejo semiintensivo.
 categoria: razas
 fecha: 2026-11-27
+actualizado: 2026-12-14
 borrador: false
 slug: "pita-pinta-asturiana"
 ---

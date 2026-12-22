@@ -1,6 +1,7 @@
 ---
 slug: polaca
 fecha: 2026-11-27
+actualizado: 2026-12-14
 descripcion: La Polaca es una gallina ligera conocida por su gran copete. Pone huevos blancos, pero para un corral familiar suele elegirse más por su aspecto que por al…
 ---
 

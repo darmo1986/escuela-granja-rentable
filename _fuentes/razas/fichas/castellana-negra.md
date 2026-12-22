@@ -4,6 +4,7 @@ titulo_seo: "Castellana negra: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona española, ligera y negra con reflejos verdeazulados. Pone huevo blanco. Está en el Catálogo Oficial de Razas de Ganado de España…"
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "castellana-negra"
 ---

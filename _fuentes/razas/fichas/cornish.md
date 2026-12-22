@@ -4,6 +4,7 @@ titulo_seo: Cornish: la raza inglesa de carne (Dark Cornish) | Granja Rentable
 descripcion: La Cornish, o Indian Game, es la raza inglesa de carne: cuerpo ancho y musculoso en forma de corazón, cresta de guisante y variedad Dark. No es una raza especializada en puesta.
 categoria: razas
 fecha: 2026-11-27
+actualizado: 2026-12-14
 borrador: false
 slug: "cornish"
 ---

@@ -4,6 +4,7 @@ titulo_seo: "Wyandotte: ficha de raza | Granja Rentable"
 descripcion: "Gallina estadounidense de doble propósito, de forma redondeada, con cresta en rosa y muchas variedades de color. La primera fue la plateada…"
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "wyandotte"
 ---

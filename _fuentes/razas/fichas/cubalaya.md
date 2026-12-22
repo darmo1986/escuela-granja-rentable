@@ -4,6 +4,7 @@ titulo_seo: Cubalaya: la raza cubana de cola descendente | Granja Rentable
 descripcion: La Cubalaya es la gallina autóctona de Cuba: porte erguido, cola larga y baja, y muchos colores. Pone huevos pequeños o medianos y es una de las razas más vistosas del corral.
 categoria: razas
 fecha: 2026-11-27
+actualizado: 2026-12-14
 borrador: false
 slug: "cubalaya"
 ---

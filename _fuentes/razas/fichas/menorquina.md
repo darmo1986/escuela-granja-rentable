@@ -4,6 +4,7 @@ titulo_seo: "Menorquina: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona balear de tipo mediterráneo, negra con brillo verdoso, de orejillas blancas muy grandes. Pone huevo blanco grande. Está en el…"
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "menorquina"
 ---

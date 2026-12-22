@@ -1,6 +1,7 @@
 ---
 slug: ameraucana
 fecha: 2026-11-28
+actualizado: 2026-12-18
 descripcion: Ameraucana, ponedora estadounidense de huevos azules con cola, barba y patillas. Aprende a distinguirla de la Araucana y de los cruces Easter Egger.
 ---
 

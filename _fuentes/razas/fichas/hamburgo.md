@@ -4,6 +4,7 @@ titulo_seo: "Hamburgo: ficha de raza | Granja Rentable"
 descripcion: "Ponedora ligera y muy activa, de plumaje moteado o listado. Pone unos 200 huevos blancos al año y es una buscadora incansable."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "hamburgo"
 ---

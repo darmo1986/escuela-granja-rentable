@@ -4,6 +4,7 @@ titulo_seo: "Andaluza azul: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona española de tipo mediterráneo y plumaje azul. Está en el Catálogo Oficial de Razas de Ganado de España como raza autóctona amenazada."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "andaluza-azul"
 ---

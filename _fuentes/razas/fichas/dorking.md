@@ -1,6 +1,7 @@
 ---
 slug: dorking
 fecha: 2026-11-27
+actualizado: 2026-12-14
 descripcion: La Dorking es una raza inglesa de doble propósito conocida por su aptitud de mesa y por sus cinco dedos. Sus huevos pueden ser blancos o crema.
 ---
 

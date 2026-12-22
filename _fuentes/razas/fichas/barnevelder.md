@@ -4,6 +4,7 @@ titulo_seo: "Barnevelder: ficha de raza | Granja Rentable"
 descripcion: "Gallina holandesa de huevo marrón muy oscuro. La variedad más común es la de doble ribete (marrón rojizo con doble borde negro)."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "barnevelder"
 ---

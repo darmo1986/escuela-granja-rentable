@@ -4,6 +4,7 @@ titulo_seo: "Cochinchina: ficha de raza | Granja Rentable"
 descripcion: "Gallina gigante y mansa, con las patas emplumadas hasta los dedos. Es la mejor clueca que hay: incuba huevos de otras aves."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "cochinchina"
 ---

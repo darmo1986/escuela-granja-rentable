@@ -1,6 +1,7 @@
 ---
 slug: dominique
 fecha: 2026-11-27
+actualizado: 2026-12-14
 descripcion: La Dominique es una gallina barrada de doble propósito, criada desde hace siglos en Norteamérica. La forma baja de la cresta rosa ayuda a distinguirla de u…
 ---
 

@@ -4,6 +4,7 @@ titulo_seo: "Australorp: ficha de raza | Granja Rentable"
 descripcion: "Gallina negra con brillo verde, criada en Australia para poner. Tiene el récord de puesta: 364 huevos en 365 días."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "australorp"
 ---

@@ -4,6 +4,7 @@ titulo_seo: "Gallina del Sobrarbe: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona del Pirineo de Huesca, ligera y de tipo mediterráneo. Pone unos 170 huevos al año y aguanta el frío de montaña."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "gallina-del-sobrarbe"
 ---
