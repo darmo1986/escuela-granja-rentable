@@ -876,6 +876,31 @@ class Generador(unittest.TestCase):
         self.assertTrue(any("imágenes inline solo pueden ser WebP locales" in e for e in errores))
         self.assertFalse((self.tmp / "blog" / "imagen-remota.html").exists())
 
+    def test_imagen_inline_desde_raiz_valida_archivo_y_alt(self):
+        def generar_con_imagen(alt, ruta):
+            post(self.tmp, "2026-11-10-imagen-local.md", leccion="", producto="",
+                 _cuerpo=f"Texto introductorio de la prueba de imagen local.\n\n![{alt}]({ruta})")
+            return generar.generar(self.tmp)
+
+        alt = "Dos termómetros independientes con sondas a la altura de los huevos"
+        ruta = "/img/blog/prueba.webp"
+        self.assertEqual(generar_con_imagen(alt, ruta), [])
+        html = (self.tmp / "blog" / "imagen-local.html").read_text(encoding="utf-8")
+        self.assertIn(f'src="{ruta}" alt="{alt}"', html)
+
+        for texto, url, motivo in [
+            ("Descripción PENDIENTE de revisión", ruta, "texto alt descriptivo"),
+            ("Datos pendientes de revisión", ruta, "texto alt descriptivo"),
+            ("Texto corto", ruta, "texto alt descriptivo"),
+            (alt, "/img/blog/ausente.webp", "no está el archivo"),
+            (alt, "/img/blog/prueba-og.webp", "tiene que medir"),
+            (alt, "/img/blog/../prueba.webp", "WebP locales"),
+            (alt, "//img/blog/prueba.webp", "WebP locales"),
+            (alt, "/img/blog/prueba.png", "WebP locales"),
+        ]:
+            with self.subTest(texto=texto, url=url):
+                errores = generar_con_imagen(texto, url)
+                self.assertTrue(any(motivo in e for e in errores), errores)
 
     def test_imagen_markdown_local_segura_y_rechazo_remoto(self):
         errores = []
