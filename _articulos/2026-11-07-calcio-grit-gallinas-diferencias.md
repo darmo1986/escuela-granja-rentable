@@ -37,7 +37,7 @@ Si hay pollitos o aves en crecimiento, organiza su acceso a un alimento apropiad
 
 ## Cuándo preguntar por grit insoluble
 
-La necesidad depende de qué comen las aves y de su acceso a partículas adecuadas. No equipares una dieta completa procesada con otra que incluye grano entero: el grit insoluble trabaja en la molleja triturando ese grano, y un ave que sale a picotear a un suelo con piedrecillas puede estar cubriéndose sola. Pregunta por un producto de tamaño apropiado a la edad del ave y sigue sus instrucciones.
+La guía PNW-477 de [Oregon State University recomienda ofrecer grit insoluble cuando se ofrecen granos tipo *scratch*](https://extension.oregonstate.edu/catalog/pub/pnw477), para ayudar a las aves a triturarlos y digerirlos. Si tienen acceso al suelo, la guía indica que suelen encontrar pequeñas piedras o guijarros. La conchilla de ostra no sustituye al grit insoluble: es demasiado blanda para esa función.
 
 Una ficha sencilla evita confusiones: escribe nombre del producto, composición, grupo que lo necesita, lugar donde se ofrece y consumo observado. Conserva la etiqueta para poder consultar dudas con datos concretos.
 
