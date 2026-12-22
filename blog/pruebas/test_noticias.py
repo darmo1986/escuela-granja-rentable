@@ -111,6 +111,19 @@ class Noticias(unittest.TestCase):
         sitemap = (self.tmp / "sitemap.xml").read_text(encoding="utf-8")
         self.assertEqual(sitemap.count("https://granjarentable.com/noticias/"), 1)
 
+    def test_tarjeta_con_variante_conserva_tamano_y_titulo_accesible(self):
+        noticia(self.tmp, "2026-12-19-pienso-sube.md")
+        noticias, errores = generar.cargar_noticias(self.tmp, incluir_borradores=False)
+        self.assertEqual(errores, [])
+        ficha, = noticias
+        ficha["imagen_800"] = "img/blog/noticia-pienso-sube-800.webp"
+        tarjeta = generar.tarjeta_noticia(ficha, "../", sizes=generar.SIZES_CATEGORIA)
+        self.assertIn(f'sizes="{generar.SIZES_CATEGORIA}"', tarjeta)
+        self.assertIn('srcset="../img/blog/noticia-pienso-sube-800.webp 800w, ', tarjeta)
+        self.assertIn(f'aria-label="{ficha["titulo"]}"><img', tarjeta)
+        self.assertIn(f'Leer la noticia<span class="sr"> «{ficha["titulo"]}»</span>', tarjeta)
+        self.assertIn(f'sizes="{generar.SIZES_ARTICULO}"', generar.tarjeta_noticia(ficha, "../"))
+
     def test_publicada_sale_en_indice_portada_y_sitemap_y_el_borrador_no(self):
         noticia(self.tmp, "2026-12-19-pienso-sube.md")
         noticia(self.tmp, "2026-12-19-borrador-oculto.md", borrador="true",
@@ -126,7 +139,10 @@ class Noticias(unittest.TestCase):
         self.assertIn("Boletín de precios de prueba", html)
         self.assertFalse((self.tmp / "noticias" / "borrador-oculto.html").exists())
         indice = (self.tmp / "noticias" / "index.html").read_text(encoding="utf-8")
-        self.assertIn('href="/noticias/pienso-sube.html"', indice)
+        destino = 'href="/noticias/pienso-sube.html"'
+        titulo = "El pienso de ponedoras sube esta semana"
+        self.assertIn(f'{destino} aria-label="{titulo}"><img', indice)
+        self.assertIn(f'{destino}>Leer la noticia<span class="sr"> «{titulo}»</span>', indice)
         self.assertIn("19 de diciembre de 2026", indice)
         self.assertNotIn("borrador-oculto", indice)
         portada = (self.tmp / "index.html").read_text(encoding="utf-8")

@@ -166,7 +166,7 @@ Al comprar pienso para avestruces, revisa:
 - Fibra bruta.
 - Fecha de fabricación y condiciones de conservación.
 
-La guía [cómo leer la etiqueta del pienso](leer-etiqueta-pienso-aves.html) explica estos apartados con más detalle.
+La guía [cómo leer la etiqueta del pienso para aves](leer-etiqueta-pienso-aves.html) explica estos apartados con más detalle.
 
 ## Alimentación y salud: señales de alerta
 

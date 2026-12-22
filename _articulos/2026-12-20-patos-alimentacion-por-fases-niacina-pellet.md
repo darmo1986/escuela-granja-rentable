@@ -159,7 +159,7 @@ Antes de comprar, comprueba:
 - La fecha de fabricación.
 - Si lleva algún aditivo regulado (NC State advierte de que los piensos para pollos de engorde pueden llevar aditivos no aprobados para patos).
 
-Para repasar cada campo de la etiqueta, consulta [cómo leer la etiqueta del pienso](leer-etiqueta-pienso-aves.html).
+Para repasar cada campo de la etiqueta, consulta [cómo leer la etiqueta del pienso para aves](leer-etiqueta-pienso-aves.html).
 
 ## Alimentación y margen de beneficio
 
