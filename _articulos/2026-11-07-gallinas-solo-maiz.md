@@ -46,6 +46,12 @@ Durante una semana, apunta por separado alimento completo, grano añadido y sobr
 
 Parte de un alimento completo apropiado a la fase. Antes de sustituir una fracción importante por cereal, pide una formulación que contemple el conjunto. Compara el coste de alimentar correctamente, no solamente el precio del ingrediente más barato.
 
+## El problema puede estar en el reparto, no en la etiqueta
+
+Imagina que las adultas comen junto a la puerta al abrir, pero el pienso completo está al fondo. Si echas grano en la puerta todas las mañanas, observar un saco que dura mucho no demuestra ahorro: puede revelar que el cereal está desplazando el pienso. Antes de decidir, separa en tu hoja cuánto ofreciste de cada uno, cuánto quedó accesible y cuánto terminó en la cama. Lee la etiqueta del pienso y comprueba para qué aves y fase fue formulado.
+
+Mira también si todas las gallinas tienen acceso. Si las dominantes comen el extra y otras quedan relegadas, dividir el consumo total del corral entre el número de aves oculta quién come qué. Evita echar dos ingredientes nuevos a la vez: si luego cambia la puesta o ves más desperdicio, no podrás distinguir las causas. La [guía de desperdicio de pienso](/blog/reducir-desperdicio-pienso.html) propone pesar lo que sale del saco y lo que se pierde. Usa ese registro para tomar una decisión, no para calcular una receta a partir de un nutriente aislado.
+
 ## Preguntas frecuentes
 
 ### ¿El maíz hace que pongan más huevos?

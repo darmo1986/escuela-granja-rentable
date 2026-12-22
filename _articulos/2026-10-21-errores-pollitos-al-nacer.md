@@ -14,57 +14,36 @@ relacionados:
   - codornices-primeros-siete-dias
 ---
 
-## 7 errores frecuentes al nacer los pollitos (y cómo evitarlos)
+El nacimiento no termina cuando el pollito sale del cascarón. Antes de trasladarlo necesita una criadora preparada, con calor seguro, alimento adecuado y agua accesible. Los siete errores de abajo son de manejo; evitarlos no garantiza que todos los animales sobrevivan.
 
-La mayoría de los pollitos no mueren por mala suerte: mueren por estos siete errores. Todos se pueden evitar.
+## 1. Preparar agua que el pollito no puede alcanzar
 
-### Error 1: Darles agua fría
+Usa un bebedero para pollitos: debe ser estable, accesible y no permitir que se metan enteros. Llénalo con agua limpia y comprueba que funciona desde la altura del ave. Vuelve a mirar después de colocar la cama: una viruta en el canal o un bebedero inclinado pueden cortar el acceso o mojar el suelo.
 
-El pollito nace mojado y con frío. Si le das agua fría, gasta su poca energía en calentarse por dentro y se apaga. **Dales agua tibia a unos 30 °C durante las primeras 24 horas.** Después ya puede ser a temperatura ambiente.
+## 2. Usar un suelo liso o húmedo
 
-### Error 2: Ponerlos en el suelo pelado
+Comprueba la tracción con la mano y cambia las zonas mojadas. El problema no se resuelve cubriendo la humedad con más cama si el bebedero pierde. Sécalo, corrige el origen y observa si la zona vuelve a mojarse. La [guía de crianza de pollitos](/blog/criar-pollitos-30-dias.html) de nuestro sitio reúne las comprobaciones cotidianas del recinto.
 
-El cemento, la tierra o el cartón les roban el calor por las patas. Se enfrían por abajo y les da diarrea. Pon siempre una **cama seca de viruta de unos 5 cm** y una lámpara de calor que mantenga la zona a **35 °C** la primera semana.
+## 3. Pasar por alto el amontonamiento
 
-### Error 3: Tenerlos todos amontonados
+Un montón junto a la fuente de calor puede indicar frío; si aparece en una esquina concreta, revisa además si hay corriente o un obstáculo. No atribuyas el agrupamiento a una sola causa. Mantén libres los recorridos al agua y al alimento y observa si los pollitos se dispersan cuando corriges la causa aparente.
 
-Si ves a los pollitos amontonados unos sobre otros, no es que tengan frío: **se están aplastando**. Los de abajo mueren asfixiados. Dales espacio desde el primer día: **máximo 50 pollitos por metro cuadrado** la primera semana, y amplía después.
+## 4. Medir el calor solo donde está la mano
 
-### Error 4: Temperatura incorrecta
+Monta la criadora antes de necesitarla y comprueba el calor a la altura de los pollitos, no a la altura a la que tú estás de pie. Deja una zona más fresca a la que puedan apartarse. La [guía de Penn State Extension para la crianza de aves](https://extension.psu.edu/brooding-of-domestic-fowl) distingue preparación, elección de la fuente y medición. Sigue también el manual de tu equipo: una placa no se ajusta igual que una lámpara.
 
-- **Primera semana:** 35 °C bajo la lámpara.
-- **Segunda semana:** baja a 32 °C.
-- **Después:** baja 3 °C cada semana hasta llegar a temperatura ambiente.
+## 5. Poner cualquier grano a modo de iniciación
 
-Si están pegados a la lámpara, tienen frío. Si huyen a las esquinas jadeando, tienen calor. Repartidos por toda la zona: perfecto.
+Comprueba que la etiqueta indica alimento para pollitos en crecimiento y una presentación que puedan picar. El consumo no se comprueba solo mirando la tolva: su interior puede parecer lleno mientras el plato se atasca. Comprueba el acceso de los más pequeños y revisa nuestra [guía de pienso de iniciación](/blog/pienso-iniciador-pollitos.html).
 
-### Error 5: Comida inadecuada
+## 6. Tapar la ventilación para detener una corriente
 
-Los pollitos necesitan **pienso de iniciación** (20-22 % de proteína) las primeras 3-4 semanas. El maíz molido solo o las sobras no les dan lo que necesitan y crecen débiles.
+Distingue intercambio de aire de un chorro directo a la altura de las aves. Protege la criadora del chorro, pero no la selles. Si vuelve a aparecer humedad debajo del bebedero, empieza por resolver ese derrame antes de atribuir el problema al conjunto de la ventilación.
 
-### Error 6: Corrientes de aire
+## 7. Mirar el equipo sin mirar a los pollitos
 
-Una corriente fría mata más rápido que el frío constante. La criadora debe estar en un lugar **cerrado, sin corrientes**, pero ventilado. Cubre los laterales si hace falta.
+Al llegar, comprueba el conjunto: dónde se distribuyen, si caminan hasta el agua y qué aves quedan apartadas. Anota cualquier cambio del equipo y su hora. Si hay pollitos decaídos, que no beben o un aumento de bajas, consulta a un veterinario; no uses remedios de casa para intentar sustituir la evaluación de la causa.
 
-### Error 7: No observarlos
+## Un caso para practicar antes de que nazcan
 
-Los pollitos avisan antes de morir: dejan de comer, se apartan del grupo, cierran los ojos, tienen las plumas erizadas. **Revisa la criadora 3-4 veces al día** los primeros días. Un pollito decaído apartado a tiempo muchas veces se salva con calor y agua con azúcar.
-
-### Resumen rápido
-
-| Qué hacer | Cómo |
-|-----------|------|
-| Agua | Tibia (30 °C) el primer día |
-| Cama | Viruta seca, 5 cm |
-| Temperatura | 35 °C semana 1, bajando 3 °C/semana |
-| Espacio | Máx. 50 pollitos/m² |
-| Comida | Pienso de iniciación |
-| Revisión | 3-4 veces al día |
-
-Haz esto bien y no se te muere ni uno.
-
-Prepara el calor y el equipo de crianza antes del nacimiento.
-
-- Placa de calor Brinsea EcoGlow 600 para hasta 20 pollitos — fuente de calor para la criadora, según su manual.
-- Kit de criadora para pollitos con placa calefactora — conjunto para preparar el espacio de crianza.
-- Sav-A-Chick, electrolitos con vitaminas y probiótico (18 sobres) — complemento nutricional de apoyo, siguiendo la etiqueta y sin sustituir la atención veterinaria.
+En una criadora de prueba el bebedero parece estable, pero al apretar la cama de un borde se inclina. Afirma la base, rellena y vuelve a comprobar si gotea. Después mide el calor en la zona de descanso y en el espacio de retirada; deja ambos accesos libres. Así separas un problema de agua de otro de temperatura antes de tener pollitos dentro. Si quieres planificar el paso desde la incubadora, consulta la [guía de incubación día a día](/blog/incubacion-dia-a-dia.html) y las recomendaciones de [Utah State University Extension para criar pollitos](https://extension.usu.edu/poultry/research/basics-for-raising-backyard-chickens).

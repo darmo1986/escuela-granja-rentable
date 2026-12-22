@@ -15,34 +15,33 @@ relacionados:
   - por-que-no-nacen-errores-incubacion
 ---
 
-Si los huevos pasan 21 días quietos en la misma posición, el embrión puede pegarse a la cáscara y no nacer. La gallina clueca los mueve sola decenas de veces al día; en incubadora ese trabajo lo haces tú o el volteo automático.
+El volteo cambia la posición de los huevos de forma controlada mientras se desarrollan. La frecuencia y el mecanismo dependen de la incubadora; la fecha de parada depende además de la especie. No copies el calendario de gallina en una incubación de codorniz, pato o ganso.
 
-## Cada cuánto hay que voltearlos
+## Frecuencia: separa lo manual de lo automático
 
-La referencia más usada es girarlos al menos 3 a 5 veces al día, repartidas de forma pareja (por ejemplo, mañana, mediodía, tarde y noche). Las incubadoras automáticas suelen girar cada 1 o 2 horas, y eso también está bien: más volteos suaves no hacen daño, lo que perjudica es dejarlos quietos muchas horas seguidas.
+Para huevos de gallina en un sistema manual, la [guía de Mississippi State University Extension](https://extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors) recomienda voltearlos al menos de cuatro a seis veces por día durante la fase correspondiente y no hacerlo los últimos tres días. Úsalo como referencia de esa guía, no para reprogramar una incubadora automática cuyo manual indique un ciclo distinto. Cuando el procedimiento sea manual, registra la hora y la cara que dejaste a la vista. Una marca diferente en cada lado ayuda a no repetir la misma posición por error.
 
-Marca una cara de cada huevo con una X suave de lápiz para comprobar de un vistazo que todos se movieron. Si alguno amaneció en la misma posición, el volteo no se hizo.
+En una bandeja basculante lo que suele cambiar es la inclinación, no que todos los huevos den una vuelta completa. Sigue la posición indicada en el manual y no fuerces el movimiento a mano. Mantén el giro suave y evita sacudidas. No asumas un ángulo solo porque lo muestra el manual de otro modelo.
 
-## El ángulo importa más que la fuerza
+## Comprueba que se muevan, no solo que se oiga el motor
 
-No se trata de sacudirlos: basta inclinarlos unos 45 grados a cada lado de la vertical, o girarlos media vuelta si están tumbados. Los movimientos bruscos rompen vasos sanguíneos del embrión, sobre todo en la primera semana. Si tu incubadora es manual, lava y seca tus manos antes de tocar los huevos: la grasa y la humedad de los dedos tapan los poros de la cáscara.
+1. Antes de la primera carga, prueba un recorrido siguiendo el manual y comprueba que nada golpea la carcasa.
+2. Con la carga colocada como corresponde, observa la posición inicial desde fuera si hay ventana. Vuelve a mirar en otro punto del ciclo; una bandeja en la misma posición al abrir por la mañana no demuestra que haya estado inmóvil toda la noche.
+3. Si no logras ver movimiento, revisa que la bandeja esté encajada y que el equipo esté en la fase con volteo habilitado. No desmontes el motor con la incubadora cargada.
+4. Si ocurrió una interrupción, anota el momento y lo que sabes con certeza. No intentes compensar varias horas con giros bruscos o seguidos.
 
-Los valores de temperatura y humedad que deben acompañar al volteo están en la guía de [temperatura y humedad para incubar](temperatura-humedad-incubar.html).
+### Un fallo que parece de incubación y es de montaje
 
-## Cuándo parar: los últimos 3 días quietos
+Imagina una bandeja que se mueve, pero solo en la parte que queda lejos de una pieza mal asentada. Comparar dos posiciones de los huevos de esa misma esquina ayuda más que escuchar el motor. Si detectas el problema en la prueba previa, corrige el asiento y observa un recorrido completo antes de cargar.
 
-A partir del día 18 (en gallina) se deja de voltear: los huevos pasan a la nacedora o se colocan tumbados y quietos, y se sube un poco la humedad para que el pollito pueda romper la cáscara. Seguir moviéndolos en esos días lo desorienta justo cuando necesita colocarse para picar. El calendario completo día por día está en [incubación día a día](incubacion-dia-a-dia.html).
+## Cuándo parar
 
-## Los errores que más nacimientos cuestan
+En gallina, la tabla de Mississippi State indica no voltear después del día 18, al entrar en la fase final de incubación. Comprueba cómo cuenta los días el manual y registra la fecha en que cargaste la tanda para evitar confundir los días del calendario con la edad del embrión. Si no es gallina, busca la fila de la especie o una guía específica. Después de parar, no reanudes de rutina para estrenar otro ajuste.
 
-1. Olvidar el volteo nocturno varios días seguidos: el embrión pasa demasiadas horas pegado al mismo lado.
-2. Abrir la incubadora a cada rato para girar a mano: cada apertura tira la temperatura y la humedad abajo. Si volteas a mano, hazlo rápido y revisa después que los parámetros volvieron a su punto.
-3. No comprobar que el volteador automático funciona: un motor atascado o una bandeja mal encajada dejan media tanda quieta. Compruébalo el primer día con las marcas de lápiz.
+## Qué anotar si el dispositivo deja de voltear
 
-Si aun volteando bien nacen pocos, el problema suele estar en otro lado: huevos viejos, mala ventilación o picos de temperatura. La lista de causas está en [por qué no nacen](por-que-no-nacen-errores-incubacion.html), y si vas a comprar equipo, revisa [cómo elegir incubadora](como-elegir-incubadora.html) antes de decidir entre volteo manual o automático.
----
+Distingue la hora del último giro observado de la hora a la que detectaste la parada. No es lo mismo un recorrido confirmado que el momento en que crees que empezó el problema. Registra el lado o la inclinación, si afectó toda la bandeja y si hubo a la vez un corte de energía. Anota también si ese día ya tocaba pasar a la fase de nacimiento.
 
-El material facilita la rutina, pero el calendario y la parada del volteo deben ajustarse a la especie y al manual.
+No uses el resultado de una sola tanda para fijar una duración «segura» sin giro: también intervienen ventilación, temperatura y estado de los huevos. En una tanda posterior mantén el mismo modo de registrar y cambia solo lo que puedas comprobar. La comparación sirve para revisar el equipo y tus registros; no da una garantía de eclosión.
 
-- Incubadora Nurture Right 360 de Harris Farms (22 huevos) — para consultar un equipo con volteo automático.
-- Diario Essential Chicken Keeper Journal, 3 años, 8x10" — para anotar horas, incidencias y fecha de parada del volteo.
+Consulta el [calendario de incubación día a día](/blog/incubacion-dia-a-dia.html) y la [guía de temperatura y humedad](/blog/temperatura-humedad-incubar.html) para interpretar el volteo junto a los demás parámetros.

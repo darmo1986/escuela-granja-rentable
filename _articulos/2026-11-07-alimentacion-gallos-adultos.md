@@ -48,6 +48,12 @@ Observa al gallo mientras come, no únicamente cuando llenas el depósito. Puede
 
 Como registro propio, puedes reservar una línea semanal para fecha, peso obtenido con el mismo procedimiento, apetito y cambios de manejo. No necesitas inventar un peso ideal para todas las razas: interesa comparar al mismo animal y valorar el contexto.
 
+## Caso práctico: hay dos comederos, pero el gallo entra en los dos
+
+Haz primero una lista de quién debería comer en cada sitio y de quién entra realmente. En el momento en que comen juntos, observa al gallo y a alguna ponedora que no suela abrirse paso. Si el gallo alcanza la ración que querías reservar para la puesta, añadir otro comedero no garantiza la separación: importa el acceso, no el número de tolvas.
+
+Antes de cambiar de saco, confirma con el fabricante para qué fase está indicado cada producto. Prueba un acceso físicamente separado si puedes hacerlo sin encerrar o desplazar a las aves más tímidas y revisa que ambas zonas tengan agua. Después, anota si el gallo sigue tomando el alimento previsto y cómo se comparan su peso y apetito con sus registros anteriores. La [guía para leer etiquetas de pienso](/blog/leer-etiqueta-pienso-aves.html) te ayuda a hacer preguntas concretas al proveedor. Si el gallo deja de comer o pierde peso sin explicación, pide revisión veterinaria en lugar de compensar de entrada con grano o suplementos.
+
 ## Preguntas frecuentes
 
 ### ¿Necesita maíz para estar fuerte?

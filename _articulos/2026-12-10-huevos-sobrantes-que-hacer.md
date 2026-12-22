@@ -37,6 +37,12 @@ Recoge con frecuencia y separa los huevos limpios e intactos. **Descarta los hue
 
 Protege los huevos aptos de golpes, sol y calor, anota la fecha de recogida y sigue las recomendaciones locales de conservación. Si los vendes legalmente, aplica además las condiciones de higiene y trazabilidad que correspondan.
 
+## Un registro que evita prometer el mismo huevo dos veces
+
+Separa tres columnas: aptos que aún no tienen destino, reservados para casa o para un pedido ya aceptado y descartados. Una reserva no es una entrega. Si cambia un pedido, vuelve a contar únicamente los huevos aptos disponibles y actualiza la reserva antes de aceptar otro compromiso. No sumes como stock los huevos que ya asignaste al menú o que no cumplen los criterios de conservación.
+
+Ejemplo de uso: dos semanas tienen una recogida parecida, pero una coincide con una visita a casa y la otra con una recogida menos regular. Si anotas solo el total, ambas parecen idénticas. Si registras aptos, descartes y destino por separado, puedes identificar cuál fue un excedente puntual y en cuál falló la recogida. Ante un problema repetido de suciedad, usa la [guía de manejo de nidos](/blog/nidos-gallinas-ponedoras.html) para revisar las causas. Para ordenar también gastos y entradas, puedes consultar el [Libro de seguimiento de la granja](/ebooks/#libro-seguimiento-granja).
+
 ## Anótalo aunque sea poco
 
 Registra la fecha, los huevos aptos disponibles y su destino. Con varias semanas de datos podrás decidir si ajustar el consumo de casa, mantener el lote como está o, si puedes vender, aceptar más pedidos. La [guía de registros de granja](/blog/registros-granja-avicola.html) te ayuda a organizarlo.
