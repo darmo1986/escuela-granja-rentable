@@ -112,7 +112,7 @@ Este procedimiento sigue el perfil de 99,5 °F (37,5 °C) de [UMD](https://exten
 4. **Lleva una bitácora.** Anota hora, temperatura del controlador, temperatura independiente, humedad, agua añadida, volteo y cualquier corte de corriente. No promedies lecturas que oscilan ampliamente para esconder los picos.
 5. **No cargues si sigue inestable.** [Texas A&M](https://poultry.tamu.edu/wp-content/uploads/sites/14/2023/07/E-635-Hatching-Eggs-in-the-Classroom-A-Teachers-Guide.pdf) advierte que, para su referencia de 99,5 °F, una fluctuación de más de 0,5 °F hacia cualquiera de los dos lados probablemente conduce a una mala eclosión. Ese margen describe su recomendación de incubación, no es una especificación universal de precisión para todos los sensores.
 
-![Dos termómetros independientes con sondas a la altura de los huevos durante la prueba vacía de una incubadora](../img/blog/incubadora-casera-calibracion.webp)
+![Dos termómetros separados con sondas a la altura de los huevos durante la prueba vacía de una incubadora](../img/blog/incubadora-casera-calibracion.webp)
 
 ## Verificar y calibrar el termómetro y el higrómetro
 

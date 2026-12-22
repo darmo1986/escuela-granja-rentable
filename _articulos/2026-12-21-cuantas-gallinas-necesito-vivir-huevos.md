@@ -83,7 +83,7 @@ La «diferencia aproximada» se obtiene restando los costes totales de los ingre
 
 El caso 2K-CYL empleó mano de obra propia y registró una tasa de huevos fallidos no comercializables del 1,6 % y mortalidad del 10,9 % en el ciclo analizado. El modelo 15K-GAL registró 0,4 % de huevos fallidos y 8,5 % de mortalidad, pero se analiza desde la perspectiva de la empresa integradora. No traslades ese resultado como si fuera la rentabilidad de un productor independiente integrado.
 
-![Registro de huevos, bandejas y alimento en una granja pequeña](/img/blog/cuantas-gallinas-vivir-huevos-02.webp)
+![Registro de huevos, bandejas y alimento en una granja pequeña](../img/blog/cuantas-gallinas-vivir-huevos-02.webp)
 
 *Las anotaciones del artículo son ejemplos visuales; cada explotación debe sustituir los supuestos por sus registros.*
 
@@ -128,7 +128,7 @@ Antes de calcular el número de aves, prepara tu propio presupuesto con partidas
 
 No hay un precio único y vigente para construir una explotación: terreno, obra, equipos, permisos, centro de embalaje y canal de venta hacen que dos proyectos no sean comparables. Pide presupuestos locales y aclara qué incluyen. El coste por docena del informe MAPA es un resultado de modelos de 2025, no una cotización para instalar una granja hoy.
 
-![Línea de clasificación y bandejas de huevos en un centro de embalaje](/img/blog/cuantas-gallinas-vivir-huevos-03.webp)
+![Línea de clasificación y bandejas de huevos en un centro de embalaje](../img/blog/cuantas-gallinas-vivir-huevos-03.webp)
 
 *El precio de salida del centro de embalaje y el precio que paga el consumidor son dos referencias distintas.*
 
@@ -166,7 +166,7 @@ Para tus propios datos, utiliza esta fórmula anual:
 
 El excedente por docena debe calcularse con tus ingresos y todos los costes pertinentes. Si todavía no conoces esos datos, empieza por registrar huevos, descartes, alimento, gastos y ventas en una hoja propia. Si el excedente por docena es cero o negativo, aumentar el lote no resuelve el problema: primero hay que revisar el precio cobrado, los costes, las pérdidas o el canal.
 
-![Huevos vendibles separados de huevos rotos durante una inspección](/img/blog/cuantas-gallinas-vivir-huevos-04.webp)
+![Huevos vendibles separados de huevos rotos durante una inspección](../img/blog/cuantas-gallinas-vivir-huevos-04.webp)
 
 *Separar unidades comercializables de descartes evita inflar la producción que genera ingresos.*
 

@@ -67,7 +67,7 @@ Las escalas de la tabla son **casos de cálculo**, no categorías legales. La pa
 
 Este es un **ejercicio para completar con cotizaciones propias**, no una tarifa. Supone seis gallinas adultas y calcula treinta días de alimento usando el intervalo técnico de la [guía Hy-Line para sistemas alternativos](https://www.hyline.co.uk/uploadedfiles/1518531830-brown_alt_guide_uk.pdf) para ponedoras Brown de semanas 45–50, bajo condiciones de manejo indicadas en esa publicación. La misma guía señala que el consumo varía con la temperatura, el sistema y otros factores; por eso no conviene extrapolarlo a cualquier raza, edad o estación.
 
-![Gallinas ponedoras en un gallinero pequeño con cercado de jardín; imagen editorial ilustrativa generada para esta guía](/img/blog/coste-granja-gallinas-02.webp)
+![Gallinas ponedoras en un gallinero pequeño con cercado de jardín; imagen editorial ilustrativa generada para esta guía](../img/blog/coste-granja-gallinas-02.webp)
 
 1. **Define qué ya existe.** Anota si ya tienes una parcela y un cobertizo aprovechable. Si no vas a comprar terreno, no pongas su coste como cero sin más: registra cualquier alquiler, reparación, vallado o adecuación pendiente.
 2. **Pide precio para las aves y el alojamiento.** Registra seis aves por el precio unitario que te ofrezca un proveedor de tu zona y añade transporte si se cobra. Pide un presupuesto del gallinero y el cercado ajustados a tu sitio; las fuentes consultadas no permiten afirmar un precio estándar para ambos.
@@ -92,7 +92,7 @@ El resultado final es una hoja rellenable, no una cifra ficticia. Si ya existe u
 
 La suma se puede comprobar: 9.500 + 7.550 + 12.450 + 4.500 + 6.000 = **40.000 €**. La línea de 6.000 € agrupa «otros/transporte/redondeo» según la fuente; no la renombramos como imprevistos. El presupuesto **no separa aves ni pienso inicial** y no incluye la parcela. Además, es de 2022: antes de usarlo hoy, pide ofertas nuevas con alcance comparable.
 
-![Gallinas camperas en un parque exterior con refugio móvil; imagen editorial ilustrativa, no fotografía del presupuesto citado](/img/blog/coste-granja-gallinas-03.webp)
+![Gallinas camperas en un parque exterior con refugio móvil; imagen editorial ilustrativa, no fotografía del presupuesto citado](../img/blog/coste-granja-gallinas-03.webp)
 
 ### Parque exterior y referencia de terreno
 
@@ -114,7 +114,7 @@ El [informe MAPA de precios de pienso](https://www.mapa.gob.es/dam/mapa/contenid
 
 El proyecto académico de la [Universidad Politécnica de Madrid para Sangarcía](https://oa.upm.es/69150/1/TFG_ANDREA_LAXALDE_DOMINGUEZ.pdf) (2021) documenta 10.000 gallinas camperas en dos naves de 5.000, con 945 m² útiles de nave y 4,16 ha de parques. Es un diseño de proyecto, no una oferta de construcción: el documento consultado no proporciona un total de inversión actual que podamos citar con rigor.
 
-![Interior de una nave con ponedoras y líneas de alimentación; escena generada para ilustrar la escala, no tomada del proyecto UPM](/img/blog/coste-granja-gallinas-04.webp)
+![Interior de una nave con ponedoras y líneas de alimentación; escena generada para ilustrar la escala, no tomada del proyecto UPM](../img/blog/coste-granja-gallinas-04.webp)
 
 Para mostrar el peso del pienso, mantenemos el mismo supuesto técnico —107–118 g/ave/día, semanas 45–50— únicamente como ejercicio aritmético:
 

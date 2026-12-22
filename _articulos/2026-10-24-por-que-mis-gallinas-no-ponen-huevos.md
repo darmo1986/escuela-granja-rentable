@@ -74,7 +74,7 @@ La duración del día influye en la actividad reproductiva de las ponedoras. Las
 
 Para ampliar esta parte, consulta la [guía de invierno: frío, luz y agua](gallinas-invierno-frio-luz-agua.html) y el vídeo largo de Granja Rentable sobre invierno y puesta: [ver el vídeo en YouTube](https://www.youtube.com/watch?v=OD3PKpKD4RI).
 
-![Gallinas en el exterior con luz natural baja, escena ilustrativa para explicar el fotoperiodo](/img/blog/gallinas-no-ponen-pilar-fotoperiodo.webp)
+![Gallinas en el exterior con luz natural baja, escena ilustrativa para explicar el fotoperiodo](../img/blog/gallinas-no-ponen-pilar-fotoperiodo.webp)
 
 ## 2. Edad, inicio de puesta y fin de ciclo
 
@@ -106,7 +106,7 @@ Durante la muda pueden aparecer plumas sueltas y zonas donde el plumaje se renue
 4. No intentes acelerar la puesta con productos, mezclas caseras ni cambios bruscos de luz.
 5. Si junto a la pérdida de plumas ves heridas, parásitos, pérdida marcada de condición o decaimiento, consulta a un veterinario. Sigue la guía de [muda de otoño](muda-gallinas-otono.html) para diferenciar la muda estacional de otros problemas de plumaje.
 
-![Gallina durante la renovación del plumaje, con plumas sueltas en el suelo; imagen editorial ilustrativa](/img/blog/gallinas-no-ponen-pilar-muda.webp)
+![Gallina durante la renovación del plumaje, con plumas sueltas en el suelo; imagen editorial ilustrativa](../img/blog/gallinas-no-ponen-pilar-muda.webp)
 
 ## 4. Alimentación: proteína, calcio y energía
 
@@ -180,7 +180,7 @@ La [Alabama Cooperative Extension System explica dónde buscar y cómo identific
 4. Si encuentras insectos o signos compatibles, solicita identificación y orientación profesional antes de tratar. Sigue las instrucciones oficiales y del producto que correspondan a tu jurisdicción.
 5. Si las aves están pálidas, débiles o empeoran, contacta con un veterinario con rapidez.
 
-![Inspección del gallinero con linterna para buscar ácaro rojo en las uniones de una percha; escena ilustrativa](/img/blog/gallinas-no-ponen-pilar-acaro.webp)
+![Inspección del gallinero con linterna para buscar ácaro rojo en las uniones de una percha; escena ilustrativa](../img/blog/gallinas-no-ponen-pilar-acaro.webp)
 
 Consulta también la guía sobre [ácaros, piojillos y cama húmeda](acaros-piojos-cama-humeda.html). Este artículo no indica dosis, productos ni protocolos de tratamiento.
 
@@ -210,7 +210,7 @@ A veces las gallinas sí ponen, pero los huevos no llegan al recipiente donde lo
 4. Busca indicios de acceso de roedores, serpientes u otros animales donde sea relevante en tu zona; no dejes alimento que atraiga fauna y mejora el cierre del gallinero de forma segura.
 5. Lleva un registro separado de huevos encontrados, rotos y desaparecidos. Si aparecen cáscaras o rastros, anótalos y revisa la seguridad del recinto.
 
-![Gallina junto a huevos en un nido natural bajo un seto, ejemplo ilustrativo de puesta fuera del ponedero](/img/blog/gallinas-no-ponen-pilar-nido.webp)
+![Gallina junto a huevos en un nido natural bajo un seto, ejemplo ilustrativo de puesta fuera del ponedero](../img/blog/gallinas-no-ponen-pilar-nido.webp)
 
 La guía de [nidos para gallinas ponedoras](nidos-gallinas-ponedoras.html) ayuda a revisar su ubicación y uso. No tomes una cáscara encontrada como prueba suficiente de quién rompió o se comió un huevo.
 

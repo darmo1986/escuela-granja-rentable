@@ -87,7 +87,7 @@ En una hoja a escala, dibuja el rectángulo de 1,8 × 1,5 m y marca una puerta d
 
 En un gallinero compacto puede ser más práctico acceder a los nidales desde el exterior que sacrificar el pasillo de limpieza. Dibuja también la apertura de cada tapa, trampilla y puerta: si se estorban, corrige el croquis antes del montaje.
 
-![Interior de un gallinero pequeño con percha desmontable, dos nidales apartados y espacio para limpiar](/img/blog/gallinero-casero-medidas-interior-seis.webp)
+![Interior de un gallinero pequeño con percha desmontable, dos nidales apartados y espacio para limpiar](../img/blog/gallinero-casero-medidas-interior-seis.webp)
 
 ### 3. Resuelve suelo, agua y cubierta
 
@@ -115,7 +115,7 @@ Una forma segura de decidirlo sin inventar garantías:
 4. Cierra las cavidades que no puedas inspeccionar o limpiar y deja ventilaciones altas protegidas. No cubras con malla débil las zonas que deban resistir depredadores.
 5. Mantén la misma cuenta de espacio que el caso de seis gallinas: **2,7 m² interiores y 6 m² de corral en este ejemplo**. Si el material disponible no permite alcanzar el área útil o una limpieza sencilla, reduce el lote o cambia el diseño; no introduzcas aves para “probar”.
 
-![Gallinero de patio construido parcialmente con madera reutilizada inspeccionada, tejado impermeable y corral seguro](/img/blog/gallinero-casero-medidas-palets.webp)
+![Gallinero de patio construido parcialmente con madera reutilizada inspeccionada, tejado impermeable y corral seguro](../img/blog/gallinero-casero-medidas-palets.webp)
 
 ## Saltar a 50 o 100 gallinas: escala, materiales y registros
 
@@ -152,7 +152,7 @@ El [documento oficial de preguntas y respuestas del MAPA sobre el RD 637/2021](h
 
 En un libro de explotación aplicable, el Anexo X del RD contempla información como código y clasificación, capacidad máxima, inspecciones y entradas/salidas de lotes. Las obligaciones exactas dependen de la clasificación y de la norma vigente; no asumas que el registro de una explotación reducida es idéntico al de autoconsumo. Esta guía no calcula ni promete que una venta sea legal por tener 50 o 100 aves. Para ampliar este punto, consulta la guía de [gastos del gallinero y registro](gastos-gallinero-registro-simple.html).
 
-![Perímetro de un corral con malla electrosoldada fijada a la estructura y faldón enterrado contra excavaciones](/img/blog/gallinero-casero-medidas-malla-depredadores.webp)
+![Perímetro de un corral con malla electrosoldada fijada a la estructura y faldón enterrado contra excavaciones](../img/blog/gallinero-casero-medidas-malla-depredadores.webp)
 
 ## Ponedoras, pollos de engorde y codornices no comparten el mismo plano
 
@@ -194,7 +194,7 @@ Las equivalencias legales también difieren: el Anexo I del RD 637/2021 asigna *
 
 **Corrección:** ofrece el número calculado para la bandada; dimensiona el hueco con la recomendación de la fuente elegida; ubícalo en un sitio oscuro, tranquilo y separado de las perchas; instala cama seca que se pueda cambiar y deja acceso para inspeccionar y recoger. Como referencia de Penn State, sitúalo al menos a 61 cm del suelo y a 1,22 m de las perchas; Utah State propone al menos 46 cm. Revisa la aceptación de las aves antes de construir más cajas.
 
-![Gallinero pequeño con ventilación alta, corral seco y una parte sombreada durante un día soleado](/img/blog/gallinero-casero-medidas-ventilacion-sombra.webp)
+![Gallinero pequeño con ventilación alta, corral seco y una parte sombreada durante un día soleado](../img/blog/gallinero-casero-medidas-ventilacion-sombra.webp)
 
 ## Lista de comprobación antes de meter las aves
 
