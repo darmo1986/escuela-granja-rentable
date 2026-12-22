@@ -16,7 +16,7 @@ relacionados:
   - pienso-iniciador-pollitos
 ---
 
-## Grandpa's Feeders: guía del comedero de pedal
+## Cómo funciona el pedal y en qué se diferencian Standard y Large
 
 *Equipo editorial de Granja Rentable. Juan Pablo González García es creador de contenido educativo de avicultura. Revisión documental: 5 de noviembre de 2026. Método: análisis de documentación del fabricante; no se han probado el comedero ni su eficacia frente a plagas.*
 
