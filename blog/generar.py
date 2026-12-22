@@ -417,8 +417,8 @@ def en_linea(texto, origen, errores):
         partes.append(esc(texto[pos:coincidencia.start()]))
         if coincidencia.group(1) is not None:
             alt, url = coincidencia.group(1).strip(), coincidencia.group(2)
-            if not re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
-                errores.append(f"{origen}: las imágenes inline solo pueden ser WebP locales de ../img/blog/.")
+            if not re.fullmatch(r"(?:\.\./|/)?img/blog/[a-z0-9_-]+\.webp", url):
+                errores.append(f"{origen}: las imágenes inline solo pueden ser WebP locales de img/blog/.")
                 partes.append(esc(coincidencia.group(0)))
             elif len(alt) < 20 or "pendiente" in alt.lower():
                 errores.append(f"{origen}: cada imagen inline necesita un texto alt descriptivo.")
@@ -790,11 +790,15 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         if "sin_promociones" in datos else False
     )
     for alt, url in re.findall(r"!\[([^\]]*)\]\(([^)\s]+)\)", cuerpo):
-        if not re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
-            raise Fallo(f"{origen}: las imágenes inline solo pueden ser WebP locales de ../img/blog/.")
+        if re.fullmatch(r"\.\./img/blog/[a-z0-9_-]+\.webp", url):
+            rel = url[3:]
+        elif re.fullmatch(r"/?img/blog/[a-z0-9_-]+\.webp", url):
+            rel = url.lstrip("/")
+        else:
+            raise Fallo(f"{origen}: las imágenes inline solo pueden ser WebP locales de img/blog/.")
         if len(alt.strip()) < 20 or "pendiente" in alt.lower():
             raise Fallo(f"{origen}: cada imagen inline necesita un texto alt descriptivo.")
-        revisar_imagen(raiz, url[3:], ANCHO_FOTO, ALTO_FOTO, origen, "imagen inline")
+        revisar_imagen(raiz, rel, ANCHO_FOTO, ALTO_FOTO, origen, "imagen inline")
     guia = campo(datos, "guia") or CATS[cat]["guia"]
     if guia not in GUIAS:
         raise Fallo(f"{origen}: guia tiene que ser empezar, espacio o incubadora.")
