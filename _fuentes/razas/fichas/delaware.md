@@ -4,6 +4,7 @@ titulo_seo: Delaware: la blanca americana de doble propósito | Granja Rentable
 descripcion: La Delaware es la raza americana de doble aptitud: blanca con el cuello y la cola barrados en negro. Pone huevos marrones grandes y tiene fama de dócil.
 categoria: razas
 fecha: 2026-11-27
+actualizado: 2026-12-14
 borrador: false
 slug: "delaware"
 ---

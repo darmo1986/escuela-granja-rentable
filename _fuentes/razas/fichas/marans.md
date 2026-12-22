@@ -4,6 +4,7 @@ titulo_seo: "Marans: ficha de raza | Granja Rentable"
 descripcion: "Gallina francesa famosa por su huevo marrón muy oscuro, «color chocolate». La variedad negra cobriza y la cuco plateada son las de huevo más oscuro."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "marans"
 ---

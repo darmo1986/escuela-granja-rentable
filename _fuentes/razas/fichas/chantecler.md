@@ -1,6 +1,7 @@
 ---
 slug: chantecler
 fecha: 2026-11-27
+actualizado: 2026-12-14
 descripcion: La Chantecler se desarrolló en Canadá para producir huevos y carne en inviernos fríos. Su cresta baja es una de las señas de identidad de esta raza.
 ---
 

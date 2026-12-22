@@ -4,6 +4,7 @@ titulo_seo: "Plymouth Rock: ficha de raza | Granja Rentable"
 descripcion: "Gallina estadounidense clásica de doble propósito. La más conocida es la barrada («Barred Rock»). Es tranquila y aguanta bien el frío."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "plymouth-rock"
 ---

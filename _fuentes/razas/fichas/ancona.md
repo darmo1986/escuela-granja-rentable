@@ -1,6 +1,7 @@
 ---
 slug: ancona
 fecha: 2026-11-27
+actualizado: 2026-12-14
 descripcion: La Ancona es una ponedora mediterránea ligera. Pone huevos blancos y se mueve mucho por el corral; su plumaje negro salpicado de blanco la distingue de la…
 ---
 

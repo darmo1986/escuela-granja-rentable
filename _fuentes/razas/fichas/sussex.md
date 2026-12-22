@@ -4,6 +4,7 @@ titulo_seo: "Sussex: ficha de raza | Granja Rentable"
 descripcion: "Raza inglesa antigua de doble propósito, famosa por su carne. Es dócil y fácil de manejar."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "sussex"
 ---

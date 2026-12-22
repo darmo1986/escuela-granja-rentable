@@ -4,6 +4,7 @@ titulo_seo: "Welsummer: ficha de raza | Granja Rentable"
 descripcion: "Gallina holandesa de color perdiz rojo que pone huevos grandes de color marrón rojizo, a menudo con motas."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "welsummer"
 ---

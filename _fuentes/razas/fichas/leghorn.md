@@ -4,6 +4,7 @@ titulo_seo: "Leghorn: ficha de raza | Granja Rentable"
 descripcion: "Ponedora ligera de huevo blanco. Es la base de la mayoría de las gallinas blancas de granja comercial. Esta ficha habla de la Leghorn de raza, no…"
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "leghorn"
 ---

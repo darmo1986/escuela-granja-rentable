@@ -4,6 +4,7 @@ titulo_seo: Gallina Penedesenca: huevos morenos y cresta en clavel | Granja Rent
 descripcion: La Penedesenca es la gallina autóctona del Penedès: pone huevos de cáscara marrón rojizo oscuro, tiene la cresta en clavel y es la protagonista de la Fira del Gall de Vilafranca.
 categoria: razas
 fecha: 2026-11-27
+actualizado: 2026-12-14
 borrador: false
 slug: "penedesenca"
 ---

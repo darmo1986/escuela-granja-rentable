@@ -4,6 +4,7 @@ titulo_seo: "Eivissenca: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona de Ibiza y Formentera, rústica y vigorosa, de postura erguida. Es de aptitud mixta: carne y huevos."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "eivissenca"
 ---

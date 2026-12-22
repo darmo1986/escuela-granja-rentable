@@ -4,6 +4,7 @@ titulo_seo: "Pedresa: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona de Cantabria en peligro de extinción, de plumaje barrado irregular. Pone unos 209 huevos al año y está hecha para el clima húmedo del norte."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "pedresa"
 ---

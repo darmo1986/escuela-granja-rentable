@@ -4,6 +4,7 @@ titulo_seo: "Rhode Island Red: ficha de raza | Granja Rentable"
 descripcion: "Gallina roja de doble propósito, muy conocida en todo el mundo. Pone bien y es resistente."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "rhode-island-red"
 ---

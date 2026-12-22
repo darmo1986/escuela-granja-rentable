@@ -4,6 +4,7 @@ titulo_seo: "Cream Legbar: ficha de raza | Granja Rentable"
 descripcion: "Gallina británica con moño que pone huevo azul. Es **autosexable**: se distingue el macho de la hembra al nacer por el plumón."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "cream-legbar"
 ---

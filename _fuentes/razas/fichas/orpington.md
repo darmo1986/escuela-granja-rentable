@@ -4,6 +4,7 @@ titulo_seo: "Orpington: ficha de raza | Granja Rentable"
 descripcion: "Gallina inglesa grande y de pluma abundante. Es muy mansa y de doble propósito. La más conocida es la leonada («Buff»)."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "orpington"
 ---

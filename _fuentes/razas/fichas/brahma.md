@@ -4,6 +4,7 @@ titulo_seo: "Brahma: ficha de raza | Granja Rentable"
 descripcion: "Una de las gallinas más grandes, con patas emplumadas. Es muy mansa, pone bien en invierno y resiste mucho el frío."
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "brahma"
 ---

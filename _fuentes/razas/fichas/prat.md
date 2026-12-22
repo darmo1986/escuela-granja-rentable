@@ -4,6 +4,7 @@ titulo_seo: "Gallina del Prat: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona catalana de tipo mediterráneo, con dos variedades: leonada y blanca. Es la raza del «Pollastre i capó del Prat», la única…"
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "prat"
 ---

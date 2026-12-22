@@ -4,6 +4,7 @@ titulo_seo: "Jersey Giant: ficha de raza | Granja Rentable"
 descripcion: "La gallina más grande que hay: el gallo llega a 6,8 kg. Es de doble propósito, mansa y resistente al frío."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "jersey-giant"
 ---

@@ -4,6 +4,7 @@ titulo_seo: Galiña de Mos: la rubia gallega de Fontefiz | Granja Rentable
 descripcion: La Galiña de Mos es la gallina autóctona de Galicia: robusta, de plumaje pardo rojizo, con el gallo rojo dorado. Pone huevos de cáscara marrón claro.
 categoria: razas
 fecha: 2026-11-27
+actualizado: 2026-12-14
 borrador: false
 slug: "galina-de-mos"
 ---

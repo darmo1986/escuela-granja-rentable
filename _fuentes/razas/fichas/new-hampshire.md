@@ -4,6 +4,7 @@ titulo_seo: "New Hampshire: ficha de raza | Granja Rentable"
 descripcion: "Gallina roja de doble propósito salida de la Rhode Island Red. Se seleccionó para crecer y emplumar rápido. Es de color más claro que la Rhode…"
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "new-hampshire"
 ---

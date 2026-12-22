@@ -1,6 +1,7 @@
 ---
 slug: houdan
 fecha: 2026-11-27
+actualizado: 2026-12-14
 descripcion: La Houdan es una raza francesa de doble propósito con copete, barba y cinco dedos. Combina huevos blancos con una tradición como ave de mesa.
 ---
 

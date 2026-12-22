@@ -4,6 +4,7 @@ titulo_seo: "Sedosa (Silkie): ficha de raza | Granja Rentable"
 descripcion: "Gallina ornamental de pluma suave como pelo, piel negra azulada y cinco dedos en cada pata. Es muy mansa y se pone clueca muy a menudo, por eso se…"
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "sedosa-silkie"
 ---

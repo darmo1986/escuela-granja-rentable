@@ -4,6 +4,7 @@ titulo_seo: "Cuello desnudo: ficha de raza | Granja Rentable"
 descripcion: "Gallina sin plumas en el cuello por un gen dominante, el gen *Na*. Por tener menos plumas, aguanta mejor el calor. Hay una raza de exposición, la…"
 categoria: razas
 fecha: 2026-11-09
+actualizado: 2026-12-14
 borrador: false
 slug: "cuello-desnudo"
 ---

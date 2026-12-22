@@ -4,6 +4,7 @@ titulo_seo: "Ayam Cemani: ficha de raza | Granja Rentable"
 descripcion: "Gallina negra por dentro y por fuera: plumas, piel, cresta, carne y huesos son negros. Pone huevo crema y es más ornamental que ponedora."
 categoria: razas
 fecha: 2026-11-25
+actualizado: 2026-12-14
 borrador: false
 slug: "ayam-cemani"
 ---

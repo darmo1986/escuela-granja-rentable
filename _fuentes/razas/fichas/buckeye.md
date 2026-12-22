@@ -1,6 +1,7 @@
 ---
 slug: buckeye
 fecha: 2026-11-27
+actualizado: 2026-12-14
 descripcion: La Buckeye es una gallina estadounidense de doble propósito, con plumaje caoba y cresta de guisante. Es una opción para quien busca huevos marrones y un av…
 ---
 
