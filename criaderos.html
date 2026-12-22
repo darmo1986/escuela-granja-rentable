@@ -504,7 +504,7 @@ function renderDirectory(hash = location.hash) {
     else link.removeAttribute("aria-current");
   }
   const scope = selected ? " en " + selected.textContent : " en todos los países";
-  document.getElementById("resultados").textContent = count ? count + (count === 1 ? " ficha" : " fichas") + scope : "Sin resultados" + scope + ". Prueba con otra raza, especie o país.";
+  document.getElementById("resultados").textContent = count ? count + (count === 1 ? " ficha" : " fichas") + scope : "Sin resultados" + scope + ". Prueba con otra palabra o pulsa «Limpiar búsqueda» para quitar el filtro de texto.";
 }
 for (const link of [...links, allCountries]) link.addEventListener("click", () => {
   renderDirectory(link.hash);
