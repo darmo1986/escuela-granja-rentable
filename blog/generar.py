@@ -1030,6 +1030,11 @@ def limpiar_whatsapp(html):
 
 
 def poner_version(html):
+    # Actualiza los enlaces directos que no forman parte del pie compartido.
+    html = html.replace(
+        'href="https://www.facebook.com/GranjaRentable"',
+        'href="https://www.facebook.com/profile.php?id=61593911055211"',
+    )
     # Los pies antiguos aún tienen el marcador; el enlace debe funcionar sin JavaScript.
     html = html.replace(
         'data-social="tiktok" href="#tiktok-pendiente"',

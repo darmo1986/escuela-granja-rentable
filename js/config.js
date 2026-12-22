@@ -9,7 +9,7 @@ window.GR = {
   siteUrl: "https://granjarentable.com",
   youtubeUrl: "https://www.youtube.com/@GranjaRentable",
   /* Confirma la URL exacta de la página de Facebook. */
-  facebookUrl: "https://www.facebook.com/GranjaRentable",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61593911055211",
   instagramUrl: "https://www.instagram.com/granjarentable",
   xUrl: "https://x.com/juanpab10242455",
   /* Perfil oficial de Granja Rentable, comprobado en la cuenta conectada. */

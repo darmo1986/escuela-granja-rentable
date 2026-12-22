@@ -88,7 +88,7 @@ La ficha ya está en `data/curso-web.json`, la fila ya está en `curso.html` y l
 - `window.GR.formEndpoint` en `js/config.js` apunta a la aplicación web de Apps Script. Regístrate, la prueba de la app y Afiliados envían ahí.
 - Los videos de las lecciones siguen en `videos/` (unos 250 MB). No hay identificadores de YouTube en el repo ni en `data/curso-web.json`, así que no se cambiaron a un embed. Cuando existan, se pueden poner como `youtube` en cada lección y cargar el reproductor al hacer clic.
 - `window.GR.appUrl` vacío: el botón de Android dice «próximamente».
-- Facebook: confirma `window.GR.facebookUrl` (`https://www.facebook.com/GranjaRentable`).
+- Facebook: confirma `window.GR.facebookUrl` (`https://www.facebook.com/profile.php?id=61593911055211`).
 - 14 testers con Gmail: el cupo se cuenta en la hoja, no hay un número en vivo.
 - Opiniones reales, cuando haya permiso por escrito.
 - El código `?ref=` ya se guarda 30 días y se añade al enlace de la tienda. La tienda todavía tiene que copiar ese `ref` al pedido. El pago del 10 % se hace a mano por PayPal desde la hoja (mínimo US$ 20, después de los 14 días). No hay n8n ni una herramienta de pago de afiliados.
