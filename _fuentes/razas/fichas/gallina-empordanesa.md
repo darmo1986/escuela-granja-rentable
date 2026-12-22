@@ -1,6 +1,6 @@
 ---
 titulo: "Empordanesa"
-titulo_seo: "Gallina Empordanesa: puesta y cuidados | Granja Rentable"
+titulo_seo: "Gallina Empordanesa: origen, peso y puesta | Granja Rentable"
 descripcion: "La Empordanesa es una gallina autóctona del Ampurdán, con aptitud cárnica y huevo de tono rojizo. Interesa para quien busca una raza catalana de doble uso."
 categoria: razas
 fecha: 2026-12-03
