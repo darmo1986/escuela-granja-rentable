@@ -54,7 +54,7 @@ Registra hora, consigna, lectura de comprobación y actuación realizada. Si las
 
 El volteo automático puede facilitar la rutina, pero el manual también es un método descrito por Mississippi State. No es correcto afirmar que automatizarlo sea obligatorio para todo criador.
 
-Compara el trabajo que puedes realizar con el que exige el manual: acceso para girar huevos, horarios, parada del volteo y vigilancia del mecanismo. Un motor instalado no demuestra que las bandejas se estén moviendo. Para el calendario posterior consulta la [lección de incubación](../l03/index.html) y la [guía de ovoscopia](ovoscopia-huevos-fertilizados.html).
+Compara el trabajo que puedes realizar con el que exige el manual: acceso para girar huevos, horarios, parada del volteo y vigilancia del mecanismo. Un motor instalado no demuestra que las bandejas se estén moviendo. Para el calendario posterior consulta la [lección de incubación](../lecciones/l03.html) y la [guía de ovoscopia](ovoscopia-huevos-fertilizados.html).
 
 ## Compara el coste del conjunto
 
