@@ -42,6 +42,6 @@ Para productos comerciales, la [guía de la FDA sobre incidencias con alimento p
 
 ## Qué mantener en el comedero y en el agua
 
-Mantén disponible [agua limpia y fresca, como recomienda la Universidad de Minnesota](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs). Para revisar el alimento habitual, identifica la especie y la etapa que figuran en el saco. La [Facultad de Veterinaria de Texas A&M](https://experts.tamu.edu/news/2023/03/10/backyard-chickens-part-2-maintaining-healthy-birds/) explica por qué cambian los alimentos formulados para pollitos, ponedoras y aves de engorde.
+Mantén disponible [agua limpia y fresca, como recomienda la Universidad de Minnesota](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs). Para revisar el alimento habitual, identifica la especie y la etapa que figuran en el saco. La [Facultad de Veterinaria de Texas A&M](https://stories.tamu.edu/news/2023/03/10/backyard-chickens-part-2-maintaining-healthy-birds/) explica por qué cambian los alimentos formulados para pollitos, ponedoras y aves de engorde.
 
 Si la duda empezó por un plato que sobró en casa, revisa también la [guía sobre sobras de cocina](sobras-cocina-gallinas.html). El origen del alimento cambia la decisión incluso cuando reconoces todos sus ingredientes.

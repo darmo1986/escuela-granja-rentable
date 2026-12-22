@@ -148,7 +148,7 @@ Las causas más habituales son humedad inadecuada (demasiado alta durante los d�
 
 ## Fuentes y referencias
 
-- **Texas A&M AgriLife Extension:** [Incubating and Hatching Eggs](https://agrilifeextension.tamu.edu/library/agricultural-business/incubating-and-hatching-eggs/) — duración de 28 días en pavos, temperatura, humedad, volteo y manejo de nacedora.
+- **Texas A&M AgriLife Extension:** [Incubating and Hatching Eggs](https://agrilifeextension.tamu.edu/asset-external/incubating-and-hatching-eggs/) — duración de 28 días en pavos, temperatura, humedad, volteo y manejo de nacedora.
 - **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — manejo de pavipollos recién nacidos y criadora.
 - **Merck Veterinary Manual:** [Aspergillosis in Poultry](https://www.merckvetmanual.com/poultry/aspergillosis/aspergillosis-in-poultry) — higiene de incubadoras y prevención de neumonía de la criadora.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.

@@ -94,5 +94,5 @@ Es una raza grande y rústica, hecha para el clima húmedo y fresco de Asturias:
 
 1. Datos raciales contrastados con el catálogo oficial de razas del Ministerio de Agricultura, Pesca y Alimentación: [Pita Pinta — datos morfológicos (MAPA)](https://www.mapa.gob.es/eu/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/pita-pinta/datos_morfologicos).
 2. La raza la mantiene la Asociación de Criadores de Pita Pinta Asturiana (ACPPA), que gestiona el estándar y organiza concursos.
-3. [Programa oficial de cría de la Pita Pinta Asturiana](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/bopapitapinta__tcm30-693174.pdf#page=6), apartados 3.2 y 4.
+3. [Programa oficial de cría de la Pita Pinta Asturiana](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/catalogo/raza-autoctona-en-peligro-de-extincion/aviar/pita-pinta/documentacion/bopapitapinta_.pdf#page=6), apartados 3.2 y 4.
 4. [Pita Pinta: datos productivos del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/pita-pinta/datos_productivos).

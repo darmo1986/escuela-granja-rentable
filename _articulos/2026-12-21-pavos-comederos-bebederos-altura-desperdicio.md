@@ -122,7 +122,7 @@ Aumenta la competencia, los pavos más débiles comen menos y crecen desiguales,
 ## Fuentes y referencias
 
 - **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — diseño de comederos y bebederos que impidan defecar dentro, limpieza diaria y manejo de pavos.
-- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis/coccidiosis-in-poultry) — transmisión a través de agua y pienso contaminados y cama húmeda.
+- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis-in-poultry/coccidiosis-in-poultry) — transmisión a través de agua y pienso contaminados y cama húmeda.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** James Emery, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bourbon_Red_turkeys.jpg), licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).

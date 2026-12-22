@@ -34,7 +34,7 @@ Esta guía se centra en huevos de gallina. Resume fuentes universitarias y de ex
 | Nacimientos muy adelantados, retrasados o dispersos | Temperatura irregular, zonas calientes o frías, almacenamiento u otras diferencias entre huevos | Lecturas independientes, uniformidad de la máquina y fecha de recogida de cada grupo |
 | Huevo con mal olor o fuga | Contaminación o deterioro | Separarlo con higiene y revisar cómo se seleccionaron y manejaron los huevos |
 
-Las señales orientan la investigación, pero una observación aislada no demuestra la causa. [UF/IFAS Extension](https://ask.ifas.ufl.edu/publication/VM101) advierte que al revisar los restos de incubación puede ser difícil distinguir infertilidad de muerte embrionaria muy temprana. Por eso conviene mirar varios huevos, guardar los registros y clasificar lo dudoso como indeterminado.
+Las señales orientan la investigación, pero una observación aislada no demuestra la causa. [UF/IFAS Extension](https://ask.ifas.ufl.edu/publication/VM101.pdf) advierte que al revisar los restos de incubación puede ser difícil distinguir infertilidad de muerte embrionaria muy temprana. Por eso conviene mirar varios huevos, guardar los registros y clasificar lo dudoso como indeterminado.
 
 ## El método para diagnosticar un lote paso a paso
 
@@ -201,9 +201,9 @@ Si también te interesa el calendario completo de desarrollo, consulta la guía 
 
 Abre solo huevos que ya no puedan contener un embrión vivo y espera a que termine la ventana de eclosión aplicable. [Texas A&M AgriLife](https://poultry.tamu.edu/wp-content/uploads/sites/14/2023/07/E-635-Hatching-Eggs-in-the-Classroom-A-Teachers-Guide.pdf) propone el final del día 22 para el material de aula que publica. [University of Maryland Extension](https://extension.umd.edu/resource/hatching-eggs-home-fs-1114) describe el periodo de gallina como cercano a 21 días, con variaciones de tiempo. El manual del equipo y el perfil usado deben guiar la decisión en cada caso.
 
-[UF/IFAS Extension](https://ask.ifas.ufl.edu/publication/VM101) describe abrir con cuidado por el extremo ancho, retirar la cáscara y las membranas y observar el contenido. Hazlo sobre una superficie lavable, con guantes y utensilios limpios. Etiqueta cada huevo antes de abrirlo y anota primero lo que observas. No mezcles residuos de varios huevos: perderías la relación entre etapa, lote y resultado.
+[UF/IFAS Extension](https://ask.ifas.ufl.edu/publication/VM101.pdf) describe abrir con cuidado por el extremo ancho, retirar la cáscara y las membranas y observar el contenido. Hazlo sobre una superficie lavable, con guantes y utensilios limpios. Etiqueta cada huevo antes de abrirlo y anota primero lo que observas. No mezcles residuos de varios huevos: perderías la relación entre etapa, lote y resultado.
 
-Clasifica cada huevo en una categoría sencilla: claro o no concluyente, mortalidad temprana, media o tardía, picado sin salida, contaminación u otra observación. [UF/IFAS Extension](https://ask.ifas.ufl.edu/publication/VM101) explica que el embrión muy pequeño puede quedar cerca de la membrana de la cámara de aire y que infertilidad y muerte muy temprana pueden confundirse. Si no sabes distinguirlas, anota “no concluyente” en vez de forzar una respuesta.
+Clasifica cada huevo en una categoría sencilla: claro o no concluyente, mortalidad temprana, media o tardía, picado sin salida, contaminación u otra observación. [UF/IFAS Extension](https://ask.ifas.ufl.edu/publication/VM101.pdf) explica que el embrión muy pequeño puede quedar cerca de la membrana de la cámara de aire y que infertilidad y muerte muy temprana pueden confundirse. Si no sabes distinguirlas, anota “no concluyente” en vez de forzar una respuesta.
 
 ## Lista de comprobación antes del siguiente lote
 
@@ -227,6 +227,6 @@ El [vídeo largo de Granja Rentable sobre incubación](https://www.youtube.com/w
 - [Mississippi State University Extension: Testing incubated eggs for embryo development](https://extension.msstate.edu/agriculture/livestock/poultry/testing-incubated-eggs-for-embryo-development).
 - [Mississippi State University Extension: Trouble Shooting Failures with Egg Incubation](https://extension.msstate.edu/agriculture/livestock/poultry/trouble-shooting-failures-egg-incubation).
 - [Texas A&M AgriLife Extension: Hatching Eggs in the Classroom, E-635](https://poultry.tamu.edu/wp-content/uploads/sites/14/2023/07/E-635-Hatching-Eggs-in-the-Classroom-A-Teachers-Guide.pdf).
-- [UF/IFAS Extension: A Systematic Approach to Solving Hatchability and Chick Quality Problems, VM101](https://ask.ifas.ufl.edu/publication/VM101).
+- [UF/IFAS Extension: A Systematic Approach to Solving Hatchability and Chick Quality Problems, VM101](https://ask.ifas.ufl.edu/publication/VM101.pdf).
 - [University of Maryland Extension: Hatching Eggs at Home, FS-1114](https://extension.umd.edu/resource/hatching-eggs-home-fs-1114).
 - [Utah State University Extension: Hatching and Caring for Chicks](https://extension.usu.edu/utah4h/research/hatching-and-caring-for-chicks).

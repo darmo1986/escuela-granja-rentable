@@ -86,7 +86,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 ## Fuentes
 
 1. The Livestock Conservancy, «Heritage Chicken Breed Comparison Chart» (2026). https://livestockconservancy.org/wp-content/uploads/2026/03/PickaBreedChickens2026.pdf : origen en China, 11/8,5 lb, huevo marrón grande, puesta «hasta 140», dócil, clueca, mejor en climas fríos, necesita suelos bien drenados.
-2. Ohio State University Extension, «Breed Selection of Chickens». https://u.osu.edu/poultry/category/backyard-poultry/page/3/ : variedades, huevo marrón, pluma esponjosa, raza clueca y una de las más grandes.
+2. Ohio State University Extension, «Breed Selection of Chickens». https://u.osu.edu/poultry/2016/04/28/breed-selections-of-chickens/ : variedades, huevo marrón, pluma esponjosa, raza clueca y una de las más grandes.
 3. American Brahma Club, «Brahma vs Jersey Giant, Cochin and Langshan: Giant Chicken Breeds Compared». https://americanbrahmaclub.org/brahma-vs-other-giant-breeds/ : datos de la Livestock Conservancy, origen en Shantung, admisión en la APA en 1874, 150–200 huevos cuando no está clueca, «no tiene igual» como clueca.
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados. Las fuentes no coinciden en la puesta (de «hasta 140» a 150–200 huevos al año); la diferencia es la cloquez: la cifra alta es sin contar los periodos clueca.

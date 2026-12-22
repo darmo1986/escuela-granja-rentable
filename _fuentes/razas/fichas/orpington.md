@@ -86,7 +86,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Orpington Chickens». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/orpington-chicken/ : aptitud, gallo 10 lb y gallina 8 lb, huevo marrón claro a oscuro y grande, temperamento.
+1. The Livestock Conservancy, «Orpington Chickens». https://livestockconservancy.org/about-us/conservation-successes/orpington-chicken/ : aptitud, gallo 10 lb y gallina 8 lb, huevo marrón claro a oscuro y grande, temperamento.
 2. Oklahoma State University, «Orpington Chickens». https://breeds.okstate.edu/poultry/chickens/orpington-chickens : origen y cruces, pesos APA (10/8 lb) y PCGB (4,5/3,6 kg), temperamento y acoso, frío, clueca.
 3. The Poultry Club of Great Britain, «Orpington». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/orpington/ : William Cook, fechas de las variedades (1886, 1889, 1894), deriva a ave de exposición.
 4. Oklahoma County Extension (Oklahoma State University), J. Campbell, «Backyard Poultry Basics». https://www.metrolibrary.org/sites/default/files/2023-03/Backyard%20Poultry%20Basics-2020_Jones%20Library.pdf : 100–150 huevos al año según el color, con 160 en la blanca.

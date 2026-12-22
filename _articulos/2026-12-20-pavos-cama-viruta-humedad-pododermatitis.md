@@ -164,7 +164,7 @@ No. Retirar toda la cama usada, lavar a fondo, secar y respetar un vacío sanita
 
 - **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — elección de viruta de madera, riesgos de serrín y papel de periódico, espacio y limpieza de bebederos.
 - **Merck Veterinary Manual:** [Aspergillosis in Poultry](https://www.merckvetmanual.com/poultry/aspergillosis/aspergillosis-in-poultry) — proliferación de esporas de *Aspergillus* en cama húmeda que se seca y remueve.
-- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis/coccidiosis-in-poultry) — esporulación de ooquistes en cama húmeda.
+- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis-in-poultry/coccidiosis-in-poultry) — esporulación de ooquistes en cama húmeda.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Helmut Kienzle, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2004-Kienzle-Dia_%28291%29.jpg), licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0).

@@ -133,7 +133,7 @@ No. Cerrar la sala por completo acumula humedad y amoniaco, que dañan más las 
 
 ## Fuentes y referencias
 
-- **Merck Veterinary Manual:** [Infectious Coryza](https://www.merckvetmanual.com/poultry/infectious-coryza/infectious-coryza-in-chickens) — signos respiratorios y diferencias entre gallinas y codornices.
+- **Merck Veterinary Manual:** [Infectious Coryza](https://www.merckvetmanual.com/poultry/infectious-coryza/infectious-coryza) — signos respiratorios y diferencias entre gallinas y codornices.
 - **Merck Veterinary Manual:** [Mycoplasma gallisepticum Infection in Poultry](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry) — especies susceptibles, incluidas codornices.
 - **Merck Veterinary Manual:** [Aspergillosis in Poultry](https://www.merckvetmanual.com/poultry/aspergillosis/aspergillosis-in-poultry) — esporas fúngicas, cama húmeda y ventilación.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — signos respiratorios y sinusitis en codornices.

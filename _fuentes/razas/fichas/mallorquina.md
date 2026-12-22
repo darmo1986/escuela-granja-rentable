@@ -86,7 +86,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 ## Fuentes
 
 1. MAPA, Catálogo Oficial de Razas, «Raza aviar MALLORQUINA: datos morfológicos». https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/mallorquina/datos_morfologicos : descripción, cuatro variedades, pesos de 2,8 kg el gallo y 2 kg la gallina, tarsos blanco-rosado, tendencia a incubar y buen comportamiento materno.
-2. MAPA, Catálogo Oficial de Razas, «Raza aviar MALLORQUINA: datos productivos». https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/mallorquina/datos_productivos.aspx : aptitud mixta puesta-carne, 84 huevos al año, huevo de 53 g, primera puesta a los 5–6 meses, vida productiva de 5 años.
+2. MAPA, Catálogo Oficial de Razas, «Raza aviar MALLORQUINA: datos productivos». https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/mallorquina/datos_productivos : aptitud mixta puesta-carne, 84 huevos al año, huevo de 53 g, primera puesta a los 5–6 meses, vida productiva de 5 años.
 3. Govern de les Illes Balears, «Razas autóctonas de las Illes Balears — Gallina de Mallorca». https://www.caib.es/sites/racesautoctones/es/gallina_de_mallorca-4055/ : gallo de 3,43 kg y gallina de 2,95 kg, huevo blanco de más de 60 g, cresta sencilla y grande, orejillas blancas en forma de almendra.
 
 Nota: el MAPA y el Govern balear no coinciden en los pesos ni en el peso del huevo; se dan las dos cifras y se sigue el MAPA como referencia principal.

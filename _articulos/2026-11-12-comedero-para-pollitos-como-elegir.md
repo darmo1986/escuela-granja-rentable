@@ -20,7 +20,7 @@ Un comedero para pollitos debe permitirles alcanzar el alimento desde el primer 
 
 ## Los primeros días no usan el mismo comedero que la tercera semana
 
-Durante el primer día o dos, los pollitos todavía están aprendiendo dónde está la comida. La [guía de crianza de pollitos de eXtension, de la Universidad de Kentucky](https://poultry.extension.org/articles/poultry-management/brooding/), recomienda ofrecer esos días el alimento en una bandeja poco profunda o en un cartón de huevos sin tapa, para que lo encuentren sin esfuerzo. A medida que crecen, se pasa a comederos más grandes y adecuados a su tamaño.
+Durante el primer día o dos, los pollitos todavía están aprendiendo dónde está la comida. La [guía de crianza de pollitos de eXtension, de la Universidad de Kentucky](https://poultry.extension.org/articles/poultry-management/brooding-poultry-hatchlings/), recomienda ofrecer esos días el alimento en una bandeja poco profunda o en un cartón de huevos sin tapa, para que lo encuentren sin esfuerzo. A medida que crecen, se pasa a comederos más grandes y adecuados a su tamaño.
 
 La misma guía advierte con los bebederos algo que vale también para el comedero: el tamaño del recipiente debe corresponder al tamaño del ave. Un modelo pensado para aves adultas puede dejar a un pollito pequeño sin alcanzar bien el alimento, y uno demasiado pequeño se queda corto en pocos días.
 

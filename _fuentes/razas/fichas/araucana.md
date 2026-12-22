@@ -95,10 +95,10 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Araucana Chickens». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/araucana-chicken/ : Castelló (1914, 1921), importación en 1924, APA en 1976, gallo 5 lb y gallina 4 lb, 150–200 huevos al año, huevo azul, temperamento, estado crítico, problema de los cruces.
+1. The Livestock Conservancy, «Araucana Chickens». https://livestockconservancy.org/araucana-chicken/ : Castelló (1914, 1921), importación en 1924, APA en 1976, gallo 5 lb y gallina 4 lb, 150–200 huevos al año, huevo azul, temperamento, estado crítico, problema de los cruces.
 2. The Poultry Club of Great Britain, «Araucana». https://www.poultryclub.org/breeds/chickens/soft-feather-light/araucana/ : origen en Arauco y su escaso cruce con aves europeas, George Malcolm, huevo azul o verde con el color en toda la cáscara.
 3. University of Nebraska–Lincoln Extension, «Chicken Breed Chart». https://cms.unl.edu/ianr/extension/sites/unl.edu.ianr.extension/files/media/file/Chicken_Breed_Chart_to_Help_Choose_Your_Chicken.pdf : resistente al frío, tranquila, se pone clueca, huevo azul.
 4. [Universidad Austral de Chile: puesta en valor y conservación de la gallina mapuche](https://diario.uach.cl/investigacion-uach-puesta-en-valor-y-conservacion-de-la-gallina-mapuche-a-traves-del-genotipado-para-el-huevo-azul/)
-5. [Rojas y colaboradores: caracterización de gallinas mapuches en Diguillín, Ñuble](https://publicaciones.unach.cl/index.php/rcci/article/view/e7)
+5. [Rojas y colaboradores: caracterización de gallinas mapuches en Diguillín, Ñuble](https://publicaciones.unach.cl/index.php/rcci/es/article/view/e7)
 
 Nota: los kilos son conversión propia de las libras (1 lb = 0,454 kg), redondeados.

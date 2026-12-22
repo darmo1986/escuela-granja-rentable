@@ -98,7 +98,7 @@ Este mismo tema está en vídeo en el canal: [Gallina clueca: cómo quitar la cl
 
 ## Fuentes
 
-- University of Kentucky Cooperative Extension, [Broodiness in Chickens, ASC-247, 2021](https://publications.ca.uky.edu/sites/publications.ca.uky.edu/files/ASC247.pdf).
+- University of Kentucky Cooperative Extension, [Broodiness in Chickens, ASC-247, 2021](https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ASC247.pdf).
 - MSD Veterinary Manual, [Laying and Reproduction in Backyard Poultry](https://www.msdvetmanual.com/exotic-and-laboratory-animals/backyard-poultry/laying-and-reproduction-in-backyard-poultry).
 - University of Arizona Cooperative Extension, [Nine Common Reasons Your Hens Aren't Laying, 2026](https://extension.arizona.edu/publication/nine-common-reasons-your-hens-arent-laying).
 - FAO, [Small-scale poultry production, capítulo 5: Incubation and Hatching](https://www.fao.org/4/Y5169E/y5169e06.htm).

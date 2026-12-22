@@ -92,7 +92,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 ## Fuentes
 
-1. The Livestock Conservancy, «Brahma Chicken». https://livestockconservancy.org/heritage-breeds/heritage-breeds-list/brahma-chicken/ : origen (Shanghái, Chittagong), reina Victoria en 1852, gallo 12 lb y gallina 10 lb, hasta 200 huevos marrón medio, puesta de octubre a mayo, temperamento, clueca, clima frío y calor, suelos secos, mucho consumo de pienso, riesgo de pisar a los pollitos.
+1. The Livestock Conservancy, «Brahma Chicken». https://livestockconservancy.org/brahma-chicken/ : origen (Shanghái, Chittagong), reina Victoria en 1852, gallo 12 lb y gallina 10 lb, hasta 200 huevos marrón medio, puesta de octubre a mayo, temperamento, clueca, clima frío y calor, suelos secos, mucho consumo de pienso, riesgo de pisar a los pollitos.
 2. Oklahoma State University, «Brahma Chickens». https://breeds.okstate.edu/poultry/chickens/brahma-chickens : origen chino y desarrollo en EE. UU. (1850–1890), nombre, pesos estándar por variedad, huevo marrón, carne y capón, cresta en guisante y frío, clueca.
 3. The Poultry Club of Great Britain, «Brahma». https://www.poultryclub.org/breeds/chickens/soft-feather-heavy/brahma/ : Shanghái y Chittagong, nombre de 1852, envío a la reina Victoria.
 4. Oklahoma County Extension (Oklahoma State University), J. Campbell, «Backyard Poultry Basics». https://www.metrolibrary.org/sites/default/files/2023-03/Backyard%20Poultry%20Basics-2020_Jones%20Library.pdf : 150–180 huevos al año según el color.

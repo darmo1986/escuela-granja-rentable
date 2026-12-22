@@ -128,7 +128,7 @@ Si antes hubo gallinas, extremar la limpieza profunda del hormigón es imprescin
 ## Fuentes y referencias
 
 - **University of New Hampshire Cooperative Extension:** [Raising Turkeys](https://extension.unh.edu/resource/raising-turkeys) — manejo sanitario, higiene de instalaciones y preparación de criadoras en pavos.
-- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis/coccidiosis-in-poultry) — resistencia ambiental de ooquistes e importancia de la limpieza mecánica y cama seca.
+- **Merck Veterinary Manual:** [Coccidiosis in Poultry](https://www.merckvetmanual.com/poultry/coccidiosis-in-poultry/coccidiosis-in-poultry) — resistencia ambiental de ooquistes e importancia de la limpieza mecánica y cama seca.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — bioseguridad y notificación obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — bioseguridad y notificación obligatoria.
 - **Crédito fotográfico:** Zeynel Cebeci, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hindi_-_Turkey_01.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).

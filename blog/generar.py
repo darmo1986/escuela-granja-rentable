@@ -393,8 +393,15 @@ def marcar_enfasis(texto):
     return "".join(partes)
 
 
+def url_licencia_directa(url):
+    # Solo las rutas genéricas de estas licencias redirigen a la misma URL con barra.
+    if re.fullmatch(r"https://creativecommons\.org/licenses/by(?:-sa)?/[234]\.0", url):
+        return url + "/"
+    return url
+
+
 def enlace(texto, url, origen, errores):
-    url = url.strip()
+    url = url_licencia_directa(url.strip())
     if texto_prohibido(url) or texto_prohibido(texto):
         errores.append(f"{origen}: no enlaces eBay, Mercado Libre ni campid. Solo la tienda propia, el curso y Amazon.")
         return esc(texto)
@@ -1823,7 +1830,7 @@ def render_credito(texto, origen):
                     j += 1
                 if depth == 0:
                     visible = texto[i + 1:fin_txt]
-                    url = texto[fin_txt + 2:j - 1].strip()
+                    url = url_licencia_directa(texto[fin_txt + 2:j - 1].strip())
                     if (not visible.strip() or any(c.isspace() for c in url)
                             or enlace_rechazado(url) or not url.startswith("https://")):
                         raise Fallo(f"{origen}: imagen_credito tiene un enlace que no vale.")

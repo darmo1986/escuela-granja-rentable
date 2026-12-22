@@ -24,7 +24,7 @@ Si cada vez que cambias las virutas aparece una mancha en el mismo sitio, ubíca
 - **Junto a una pared.** Si la humedad aparece después de llover, revisa por dónde escurre el agua en el exterior y si entra por el borde del piso.
 - **En varias zonas a la vez.** Busca condensación y comprueba si la ventilación permite sacar la humedad del alojamiento.
 
-La [Universidad de Georgia](https://extension.uga.edu/publications/detail.html?number=B1267) identifica estas posibles fuentes de humedad. Ante una fuga o un derrame, recomienda retirar cuanto antes el material mojado y reponerlo con cama limpia y seca. Corrige también la entrada de agua y vuelve a revisar el mismo punto.
+La [Universidad de Georgia](https://fieldreport.caes.uga.edu/publications/B1267/litter-quality-and-broiler-performance/) identifica estas posibles fuentes de humedad. Ante una fuga o un derrame, recomienda retirar cuanto antes el material mojado y reponerlo con cama limpia y seca. Corrige también la entrada de agua y vuelve a revisar el mismo punto.
 
 ## Cómo preparar la cama de virutas
 

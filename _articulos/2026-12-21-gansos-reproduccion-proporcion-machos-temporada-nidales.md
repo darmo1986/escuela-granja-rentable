@@ -190,7 +190,7 @@ La FAO recomienda recogerlos al menos cada dos horas para que no se rompan ni se
 ## Fuentes y referencias
 
 - **FAO:** [Goose Production, capítulo 6, Breeder flock management](https://www.fao.org/4/y4359e/y4359e08.htm) — selección, proporción de machos, formación del grupo, peso, temporada y nidales.
-- **FAO:** [Goose Production, capítulo 4, Geese identification](https://www.fao.org/4/y4359e/y4359e07.htm) — sexaje de ansarones y adultos.
+- **FAO:** [Goose Production, capítulo 4, Geese identification](https://www.fao.org/4/y4359e/y4359e06.htm#bm06) — sexaje de ansarones y adultos.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Meg Zimbeck, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foie_Gras_Geese_%28Normandie%29.jpg), licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).
