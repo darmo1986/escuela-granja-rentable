@@ -29,6 +29,16 @@ relacionados:
 
 También hay ácaros que permanecen sobre las aves. La [tabla de la Universidad de Arizona, página 9 del PDF](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1878-2021.pdf#page=9) compara los lugares de puesta y los horarios de actividad de varios parásitos. Encontrar algo en una pluma no basta para identificarlo como piojo. Tampoco una mancha rojiza en una percha confirma la presencia del ácaro rojo.
 
+## Una observación breve que puedas repetir
+
+1. **De día**, anota qué notas en las aves y en qué punto del gallinero apareció: percha, unión o nido. Distingue lo que viste moverse de lo que solo parece suciedad. Evita levantar o manipular aves que estén débiles.
+2. **Al anochecer**, vuelve a mirar la misma unión desde fuera, con luz suficiente y sin alterar el descanso del lote. Anota si el hallazgo se repite y a qué hora. No lo clasifiques solo por su aspecto.
+3. **Registra el alcance.** Separa las aves observadas de las que tienen cambios. «Vi plumas alteradas en dos de las seis aves que pude observar» es más útil que «hay un problema en el corral». Si hay varios corrales, identifica el lugar y no traslades herramientas o camas entre ellos sin seguir las medidas habituales de higiene.
+
+### En qué te puede engañar la revisión
+
+No ver nada en la percha de día no descarta ácaro rojo, y ver algo sobre una gallina no excluye otros ácaros. Esa distinción importa más que intentar elegir un nombre con una sola foto. Para separar el manejo diario de la identificación, consulta la [guía general de higiene y bioseguridad del gallinero](bioseguridad-10-puntos-granja.html). Si el hallazgo se repite o hay cambios en el estado del lote, enseña la ficha de observación al veterinario; no esperes a completar varios días si hay aves decaídas o con palidez marcada.
+
 ## Qué mostrar al veterinario
 
 Si ya tienes una foto, acompáñala con la fecha, la hora, el lugar exacto y el número de aves en las que notaste cambios. Una anotación como «vi puntos que se movían bajo la percha al levantar la tapa del nido» conserva detalles que se pierden al escribir solo «hay ácaros».

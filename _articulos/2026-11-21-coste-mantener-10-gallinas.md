@@ -55,3 +55,9 @@ Compara estos gastos de equipo y consumibles con el presupuesto real de tus diez
 - Pienso Purina Layena en pellets para ponedoras (25 lb) — pienso de puesta en pellets para ponedoras, según su etapa y etiqueta.
 - Hueveras de cartón Pecking Order para docena (50 uds.) — envases para organizar las docenas recogidas.
 - Contenedor hermético Vittles Vault para 40 lb de pienso — recipiente hermético para guardar el pienso protegido de la humedad.
+
+## Usa dos columnas: dinero pagado y coste del mes
+
+Para cada partida, anota el importe pagado, el importe que corresponde a este mes y la regla que usaste para repartirlo. El saco comprado figura entero en «pagado» y solo en parte en «coste del mes» si quedó pienso. Para un equipo compartido, registra la parte que asignaste a estas aves; no le cargues el 100 % a cada lote. Mantén el mismo criterio al comparar meses. Así sabes si la diferencia se debe al precio, al consumo o a cómo repartiste un gasto.
+
+Si quieres evaluar una venta, separa huevos útiles, autoconsumo y huevos vendidos. Con los 228 útiles del ejemplo, consumir 48 en casa deja 180 para una eventual venta: 15 docenas, si logras venderlas todas. Eso no reduce las 19 docenas útiles del cálculo de producción y tampoco convierte las 15 docenas en ingresos cobrados. Anota lo que efectivamente vendiste y cobraste. El [registro semanal de puesta y pienso](../hoja-registro-puesta.html) te da los datos de partida. Para comparar meses con distinto número de aves, registra también las altas y bajas en lugar de suponer que las diez estuvieron todo el periodo. Si quieres llevar juntos los registros de producción y gastos durante varios meses, en Ebooks está el [Libro de seguimiento de la granja](../ebooks/#libro-seguimiento-granja).
