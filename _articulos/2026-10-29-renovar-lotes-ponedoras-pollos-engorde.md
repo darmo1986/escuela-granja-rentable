@@ -64,7 +64,7 @@ Repite la segunda columna suponiendo que las primeras ventas se retrasan. ¿En q
 
 Separa sus cuentas de las ponedoras. La [Universidad de Misuri presenta un presupuesto de engorde por tanda en la tabla 3](https://extension.missouri.edu/media/wysiwyg/Extensiondata/Pub/pdf/agguides/agecon/g00742.pdf#page=3). Allí se vende el pollo procesado. Si tu comprador paga por peso vivo, usa los kilos vivos aceptados y los gastos de ese canal.
 
-Imagina una entrega ficticia. Salen 80 pollos con 184 kg de peso vivo total. El promedio es 184 ÷ 80 = 2,3 kg por ave. Si el comprador pide un intervalo de peso individual, ese promedio no indica cuántos cumplen. Revisa la [distribución de los pesos](peso-pollos-engorde-seguimiento.html) y acuerda qué ocurrirá con las aves que queden fuera. Si alguna permanece en la nave, la fecha de entrega y la de desocupación serán distintas.
+Imagina una entrega ficticia. Salen 80 pollos con 184 kg de peso vivo total. El promedio es 184 kg ÷ 80 aves = 2,3 kg por ave. Si el comprador pide un intervalo de peso individual, ese promedio no indica cuántos cumplen. Revisa la [distribución de los pesos](peso-pollos-engorde-seguimiento.html) y acuerda qué ocurrirá con las aves que queden fuera. Si alguna permanece en la nave, la fecha de entrega y la de desocupación serán distintas.
 
 Al cerrar la tanda, registra los kilos efectivamente aceptados, los gastos de entrega y el alimento utilizado. Compara la [conversión alimenticia](conversion-alimenticia-pollos-engorde.html) entre tandas calculadas con el mismo criterio. Comprueba aparte si los ingresos cubrieron todos los gastos.
 
