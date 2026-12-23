@@ -35,7 +35,7 @@
         cats[card.getAttribute("data-categoria")] = true;
       }
     });
-    caja.hidden = !activo;
+    caja.hidden = false;
     document.querySelectorAll(".enf-cat").forEach(function (card) {
       card.classList.toggle("enf-cat-activa", !!(activo && cats[card.getAttribute("data-cat")]));
     });
@@ -45,7 +45,7 @@
       oficial.hidden = !(btn && btn.getAttribute("data-oficial") === "1");
     }
     var cuenta = document.getElementById("enf-cuenta");
-    if (cuenta) cuenta.textContent = activo ? (n === 1 ? "1 ficha" : n + " fichas") : "";
+    if (cuenta) cuenta.textContent = n === 1 ? "1 ficha" : n + " fichas";
     marca("[data-sintoma]", "data-sintoma", sintoma);
     marca("[data-etiqueta]", "data-etiqueta", etiqueta);
   }
