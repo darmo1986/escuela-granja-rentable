@@ -74,7 +74,7 @@ No es un insecto. El Reglamento (UE) 2017/893 no la incluye ni la autoriza como 
 
 ### ¿Con 26 % de proteína ya no compro pienso?
 
-No. Esos 23 % y 26,4 % son dos análisis de hoja, en seco, citados por una revisión. No describen tu árbol ni cubren la ración.
+No. La revisión cita dos análisis de hoja seca con un 23 % y un 26,4 % de proteína bruta. No describen tu árbol ni cubren la ración.
 
 ### ¿Cada cuántos días cosecho?
 
