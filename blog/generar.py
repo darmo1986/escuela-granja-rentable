@@ -998,6 +998,17 @@ def pie_segun_posts(pie, hay_posts):
     return re.sub(r'\n?<li><a href="(?:@@RAIZ@@|/)blog/">Artículos</a></li>', "", pie, count=1)
 
 
+def rotular_politica_cookies(plantilla, rel):
+    """Distingue la política del control de preferencias en los dos pies."""
+    if (rel in {"contacto.html", "lecciones/l05a.html", "lecciones/l05b.html", "videos.html"}
+            or rel.startswith(("tsr/", "youtube/", "blog/pagina-"))):
+        return plantilla
+    for base in ("/", "@@RAIZ@@"):
+        enlace = f'<a href="{base}cookies.html">'
+        plantilla = plantilla.replace(enlace + "Cookies</a>", enlace + "Política de cookies</a>")
+    return plantilla
+
+
 def pagina_sin_whatsapp(rel):
     return rel.replace("\\", "/") in SIN_WHATSAPP
 
@@ -1089,7 +1100,7 @@ def aplicar_menu(html, rel, menu_html, pie_html, hay_posts):
         menu = conservar_messenger(quitar_whatsapp_nav(menu), html)
     elif rel.replace("\\", "/") == "premium.html":
         menu = conservar_messenger(menu, html)
-    pie = pie_html.replace("@@RAIZ@@", raiz).rstrip("\n")
+    pie = rotular_politica_cookies(pie_html, rel).replace("@@RAIZ@@", raiz).rstrip("\n")
     menu = menu.rstrip("\n")
     if "<!-- menu:inicio -->" in html and "<!-- menu:fin -->" in html:
         html = re.sub(r"<!-- menu:inicio -->.*?<!-- menu:fin -->", lambda _: menu, html, count=1, flags=re.S)
@@ -2533,8 +2544,8 @@ def listado(posts, pagina, cortes):
 def envolver(shell, rel, titulo, descripcion, canonical, robots, og_type, og_image, og_alt, extra, contenido, menu_html, pie_html):
     raiz = raiz_de(rel)
     menu = menu_listo(menu_html, raiz, clave_nav(rel))
-    pie = pie_html.replace("@@RAIZ@@", raiz)
-    pagina = MARCA_PAGINA + "\n" + shell
+    pie = rotular_politica_cookies(pie_html, rel).replace("@@RAIZ@@", raiz)
+    pagina = MARCA_PAGINA + "\n" + rotular_politica_cookies(shell, rel)
     cambios = {
         "@@MENU@@": menu,
         "@@PIE@@": pie,
