@@ -64,6 +64,7 @@
       var price = document.createElement('strong'); price.textContent = oferta.precio;
       var cta = document.createElement('span'); cta.className = 'promo-cta';
       cta.textContent = oferta.tipo === 'amazon' ? 'Consultar en Amazon.com →' : 'Ver la guía →';
+      if (oferta.id === 'ebook-pack') cta.textContent = 'Ver los ebooks →';
       copy.append(label, title, desc, price, cta);
       if (oferta.tipo === 'amazon') {
         var notice = document.createElement('small');
