@@ -603,7 +603,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
 </head>
 {cabecera}<main id="contenido">
 <nav class="enf-migas" aria-label="Ruta"><ol>
-<li><a href="../index.html">Inicio</a></li>
+<li><a href="/">Inicio</a></li>
 <li><a href="../razas.html">Razas</a></li>
 <li aria-current="page">{esc(nombre)}</li>
 </ol></nav>
@@ -1030,7 +1030,7 @@ def pagina_colores(fichas, medios, dims, piezas):
 </head>
 {cabecera}<main id="contenido" class="huevo-color">
 <nav class="enf-migas" aria-label="Ruta"><ol>
-<li><a href="../index.html">Inicio</a></li>
+<li><a href="/">Inicio</a></li>
 <li><a href="../razas.html">Razas</a></li>
 <li aria-current="page">Huevos por color</li>
 </ol></nav>

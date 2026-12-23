@@ -274,7 +274,7 @@ function ficha(art) {
       (art.declaracion ? avisoOficial(art) : "") +
       "<p>Esta ficha todavía no está publicada.</p>\n";
     var mainCorto = migas([
-      { href: root + "index.html", texto: "Inicio" },
+      { href: "/", texto: "Inicio" },
       { href: root + "enfermedades.html", texto: "Enfermedades" },
       deCategoria(cat.id).some(function (a) { return a.estado === "completo"; })
         ? { href: "categoria/" + cat.id + ".html", texto: menuDe(cat) }
@@ -317,7 +317,7 @@ function ficha(art) {
   cuerpo += '<p class="enf-aviso">' + esc(data.aviso) + "</p>\n";
   cuerpo += "</article>\n";
   var main = migas([
-    { href: root + "index.html", texto: "Inicio" },
+    { href: "/", texto: "Inicio" },
     { href: root + "enfermedades.html", texto: "Enfermedades" },
     deCategoria(cat.id).some(function (a) { return a.estado === "completo"; })
         ? { href: "categoria/" + cat.id + ".html", texto: menuDe(cat) }
@@ -391,7 +391,7 @@ function indice() {
   cuerpo += "<h2>Categorías con fichas</h2>\n<p class=\"fine\">Elige una categoría para ver sus fichas. El apartado sobre piojos está en la ficha de ácaro rojo.</p>\n";
   cuerpo += '<div class="enf-cats">\n' + cats + "\n</div>\n";
   var main = migas([
-    { href: "index.html", texto: "Inicio" },
+    { href: "/", texto: "Inicio" },
     { texto: "Enfermedades" }
   ]);
   main += '<header class="page-hero">\n<p class="kicker">Zona de enfermedades</p>\n<h1>Enfermedades de gallinas y pollos</h1>\n<p>Empieza por el signo que ves y, si prefieres, entra por una categoría. Ante un ave enferma, llama al veterinario.</p>\n<p class="enf-aviso">' + esc(data.aviso) + "</p>\n</header>\n";
@@ -420,7 +420,7 @@ function paginaCategoria(cat) {
     return tarjeta(art, "../" + art.id + ".html", "h2");
   }).join("") + "</div>\n";
   var main = migas([
-    { href: "../../index.html", texto: "Inicio" },
+    { href: "/", texto: "Inicio" },
     { href: "../../enfermedades.html", texto: "Enfermedades" },
     { texto: menuDe(cat) }
   ]) + zona(cat.id, "", cuerpo);

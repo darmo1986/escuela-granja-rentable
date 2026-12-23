@@ -248,7 +248,7 @@ def pagina(slug, cuerpo, medio, piezas, razas):
     }
     migas = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Inicio", "item": SITIO + "/"},
-        {"@type": "ListItem", "position": 2, "name": "Razas de gallinas", "item": SITIO + "/razas.html"},
+        {"@type": "ListItem", "position": 2, "name": "Razas", "item": SITIO + "/razas.html"},
         {"@type": "ListItem", "position": 3, "name": "Pollos de engorde", "item": SITIO + "/pollos-engorde.html"},
         {"@type": "ListItem", "position": 4, "name": nombre, "item": url},
     ]}
@@ -296,7 +296,7 @@ def pagina(slug, cuerpo, medio, piezas, razas):
 </head>
 {cabecera}<main id="contenido">
 <nav class="enf-migas" aria-label="Ruta"><ol>
-<li><a href="../index.html">Inicio</a></li>
+<li><a href="/">Inicio</a></li>
 <li><a href="../razas.html">Razas</a></li>
 <li><a href="../pollos-engorde.html">Pollos de engorde</a></li>
 <li aria-current="page">{esc(nombre)}</li>
