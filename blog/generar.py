@@ -20,7 +20,7 @@ from datetime import date
 from html import unescape
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 try:
     from sin_tienda import limpiar as limpiar_tienda, retirada
@@ -2639,6 +2639,40 @@ def ld_categoria(meta):
     return '<script type="application/ld+json">' + json_seguro(migas) + "</script>"
 
 
+def completar_ld_migas(html, url):
+    """Deriva el esquema de la ruta visible y conserva los esquemas ya publicados."""
+    if 'BreadcrumbList' in html:
+        return html
+    # Hay rutas en listas, en nav y en párrafos antiguos con el último nivel como texto.
+    ruta = re.search(
+        r'<(nav|p)\b[^>]*(?:class="(?:crumbs?|enf-migas)"|aria-label="Ruta(?: de navegación)?")'
+        r'[^>]*>(.*?)</\1>', html, re.S)
+    if not ruta:
+        return html
+    niveles = []
+    fin = 0
+    for enlace in re.finditer(r'<a\b[^>]*\bhref="([^"]+)"[^>]*>(.*?)</a>', ruta[2], re.S):
+        destino = urljoin(url, unescape(enlace[1]))
+        if destino == SITIO + "/index.html":
+            destino = SITIO + "/"
+        niveles.append((" ".join(texto_visible(enlace[2]).split()), destino))
+        fin = enlace.end()
+    actual = " ".join(texto_visible(ruta[2][fin:]).split()).lstrip("›· ")
+    if not niveles or not actual:
+        return html
+    niveles.append((actual, url))
+    migas = {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": i, "name": nombre, "item": destino}
+            for i, (nombre, destino) in enumerate(niveles, 1)
+        ],
+    }
+    script = '<script type="application/ld+json">' + json_seguro(migas) + "</script>\n"
+    return html.replace("</head>", script + "</head>", 1)
+
+
 def paginas_html(raiz):
     for ruta in raiz.rglob("*.html"):
         rel = ruta.relative_to(raiz).as_posix()
@@ -3000,7 +3034,12 @@ def planificar(raiz, incluir_borradores=False):
                                   "gallinas, pollos, incubación, salud, alimentación, negocios y codornices.")
             h1 = f"Artículos de avicultura, página {numero}"
             lead = "Las publicaciones siguen el orden de fecha. En cada categoría puedes elegir el nivel de lectura."
-        hero = ('<section class="page-hero">\n<p class="kicker">Artículos</p>\n'
+        actual = "Artículos" if numero == 1 else f"Página {numero}"
+        padre = '<a href="/blog/">Artículos</a> › ' if numero > 1 else ''
+        hero = ('<section class="page-hero">\n'
+                '<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › '
+                f'{padre}<span aria-current="page">{actual}</span></nav>\n'
+                '<p class="kicker">Artículos</p>\n'
                 f"<h1>{esc(h1)}</h1>\n<p>{esc(lead)}</p>\n</section>")
         contenido = "\n".join(parte for parte in [
             hero,
@@ -3136,9 +3175,17 @@ def planificar(raiz, incluir_borradores=False):
     if errores:
         return errores, {}, []
     por_rel = {f"blog/{p['slug']}.html": p for p in publicados}
+    # El sitemap distingue las URL de directorio de las que publican index.html explícito.
+    urls_publicas = {}
+    for url in re.findall(r"<loc>([^<]+)</loc>", archivos["sitemap.xml"]):
+        if url.startswith(SITIO + "/") and url != SITIO + "/":
+            rel = url[len(SITIO) + 1:]
+            urls_publicas[rel + "index.html" if rel.endswith("/") else rel] = url
     for rel, html in list(archivos.items()):
         if not rel.endswith(".html"):
             continue
+        if rel in urls_publicas:
+            html = completar_ld_migas(html, urls_publicas[rel])
         html = ajustar_cta_raza(rel, html)
         html = colocar_banners(rel, html, raiz, por_rel.get(rel))
         archivos[rel] = aplicar_pwa(rel, limpiar_tienda(rel, html))

@@ -6,6 +6,7 @@ import re
 import shutil
 import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
 
 from PIL import Image
@@ -107,6 +108,48 @@ class Generador(unittest.TestCase):
 
     def tearDown(self):
         shutil.rmtree(self.tmp)
+
+    def test_migas_del_archivo(self):
+        for dia in range(1, 4):
+            post(self.tmp, f"2026-11-0{dia}-tema-{dia}.md", leccion="", producto="")
+        with unittest.mock.patch.object(generar, "POR_PAGINA", 1):
+            self.assertEqual(generar.generar(self.tmp), [])
+        for pagina in (1, 2, 3):
+            rel = "index.html" if pagina == 1 else f"pagina-{pagina}.html"
+            html = (self.tmp / "blog" / rel).read_text(encoding="utf-8")
+            self.assertEqual(html.count('"BreadcrumbList"'), 1)
+            nombre = "Artículos" if pagina == 1 else f"Página {pagina}"
+            self.assertIn(f'<span aria-current="page">{nombre}</span>', html)
+            items = self.migas_de(html)
+            blog = generar.SITIO + "/blog/"
+            urls = [generar.SITIO + "/", blog] + ([blog + rel] if pagina > 1 else [])
+            self.assertEqual([x["item"] for x in items], urls)
+            self.assertEqual(items[-1]["name"], nombre)
+            self.assertEqual([x["position"] for x in items], list(range(1, len(urls) + 1)))
+
+    def migas_de(self, html):
+        bloques = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html, re.S)
+        return next(json.loads(b)["itemListElement"] for b in bloques if '"BreadcrumbList"' in b)
+
+    def test_migas_de_plantillas_estaticas(self):
+        for rel, ruta, nombres in (
+            ("app-gallinas/index.html", "/app-gallinas/", ["Inicio", "Aplicaciones", "Gestión de Gallinas"]),
+            ("normativa-avicola/index.html", "/normativa-avicola/index.html", ["Inicio", "Guías", "Normativa avícola por país y escala"]),
+            ("ebooks/index.html", "/ebooks/", ["Inicio", "Ebooks"]),
+            ("lecciones/l01.html", "/lecciones/l01.html", ["Inicio", "Curso", "L01"]),
+            ("enfermedades/coriza.html", "/enfermedades/coriza.html", ["Inicio", "Enfermedades", "Respiratorias", "Coriza infecciosa"]),
+        ):
+            with self.subTest(rel=rel):
+                url = generar.SITIO + ruta
+                base = (RAIZ / rel).read_text(encoding="utf-8")
+                html = generar.completar_ld_migas(base, url)
+                items = self.migas_de(html)
+                self.assertEqual([x["name"] for x in items], nombres)
+                self.assertEqual(items[0]["item"], generar.SITIO + "/")
+                self.assertEqual(items[-1]["item"], url)
+                self.assertEqual(generar.completar_ld_migas(html, url), html)
+        ajeno = '<head></head><nav class="ruta" aria-label="En esta guía"><a href="#a">Uno</a> Dos</nav>'
+        self.assertEqual(generar.completar_ld_migas(ajeno, generar.SITIO + "/"), ajeno)
 
     def test_borrador_no_sale_y_el_menu_si(self):
         post(self.tmp, "2026-11-02-ovoscopia.md", borrador="true")

@@ -107,7 +107,12 @@ class Documento(HTMLParser):
 
     def salida(self):
         if self.rel == 'comparativas.html' and self.razas:
-            self.cortes = [(m.start(1), m.end(1), '\n<h1>Comparativas de razas de gallinas</h1>\n' + self.razas + '\n')
+            cabecera = (
+                '\n<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> '
+                '<span aria-hidden="true">›</span> <span aria-current="page">Comparativas de razas de gallinas</span></nav>'
+                '\n<h1>Comparativas de razas de gallinas</h1>\n'
+            )
+            self.cortes = [(m.start(1), m.end(1), cabecera + self.razas + '\n')
                            for m in re.finditer(r'<main\b[^>]*>([\s\S]*?)</main>', self.html)]
             # Mantener una sola denominación editorial y el ancla histórica.
             self.cortes += [(m.start(1), m.end(1), 'Comparativas de razas de gallinas | Granja Rentable')

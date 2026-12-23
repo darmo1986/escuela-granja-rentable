@@ -47,6 +47,8 @@ class TestRetiradaTienda(unittest.TestCase):
         hub = '<main><p>Tienda</p><section id="comparativas-razas"><a href="/razas.html">Razas</a></section></main>'
         s = limpiar('comparativas.html', hub)
         self.assertIn('id="comparativas-razas"', s)
+        self.assertEqual(s.count('aria-label="Ruta de navegación"'), 1)
+        self.assertIn('aria-current="page">Comparativas de razas de gallinas</span>', s)
         self.assertNotIn('Tienda', s)
         self.assertEqual(limpiar('comparativas.html', s), s)
 
