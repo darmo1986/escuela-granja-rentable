@@ -73,13 +73,13 @@ La mejor forma de mejorar un lote criollo es seleccionar, no comprar aves distin
 
 ## Los huevos de criolla: qué esperar
 
-Los huevos de criolla suelen ser algo más pequeños que los de una línea comercial, con cáscara firme si la dieta lleva calcio suficiente y con una yema de color intenso cuando pastorean. El color de la cáscara varía según el ave: marrones, blancos, cremas y, en algunas líneas, verdosos o azulados. Esa variedad no es un defecto, es la señal de un lote diverso.
+Los huevos de criolla suelen ser algo más pequeños que los de una línea comercial, con cáscara firme si la dieta lleva calcio suficiente y con una yema de color intenso cuando pastorean. El color de la cáscara varía según el ave: marrones, blancos, cremas y, en algunas líneas, verdosos o azulados. Esa variedad no es un defecto, es la señal de un lote diverso. Un ejemplo de la diversidad en el tamaño del huevo es la [Caneluda do Catolé](../razas/caneluda-do-catole.html), una criolla de Bahía, Brasil.
 
 La puesta no es uniforme: una criolla puede poner 5 huevos una semana y 2 la siguiente, y parar del todo si se enclueca o si el pastoreo escasea. Para una familia, esa irregularidad se compensa con más gallinas y con huevos de mejor sabor y yema; para una venta diaria en cantidad, ya sabes que la línea comercial es más predecible. Conocer esta diferencia antes de elegir evita la decepción más frecuente con las criollas: esperar de ellas lo que no son.
 
 ## Para quién es ideal la gallina criolla
 
-La criolla es ideal para la granja familiar que busca huevos para casa con bajo coste, para quien tiene patio y pastoreo, para quien quiere aves longevas y tranquilas, y para quien disfruta de la diversidad del lote. Es menos adecuada para quien necesita una producción uniforme y predecible para vender todos los días en cantidad, donde una línea comercial da más seguridad.
+La criolla es ideal para la granja familiar que busca huevos para casa con bajo coste, para quien tiene patio y pastoreo, para quien quiere aves longevas y tranquilas, y para quien disfruta de la diversidad del lote. Es menos adecuada para quien necesita una producción uniforme y predecible para vender todos los días en cantidad, donde una línea comercial da más seguridad. Si te interesa el doble propósito, la [ficha del Kuroiler](../pollos/kuroiler.html) explica qué se estudió en hogares rurales de Uganda.
 
 Ninguna de las dos opciones es mejor en absoluto: depende de tu objetivo. Y muchos granjeros combinan ambas: un lote criollo para casa y pastoreo, y un lote comercial para la venta. Lo importante es decidir con números y con honestidad, no con mitos en ningún sentido.
 

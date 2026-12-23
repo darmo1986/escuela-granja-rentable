@@ -27,7 +27,7 @@ Conviene separar animales de compañía, candidatos a reproducción y ejemplares
 
 Empieza por pocas variedades y aprende a identificar sus características. Compara las [fichas de razas](../razas.html) y confirma el estándar utilizado por la asociación o el certamen al que se dirige el comprador. La fotografía que ilustra este artículo muestra una gallina [Sedosa](../razas/sedosa-silkie.html); no acredita calidad de exposición ni representa un animal anunciado para la venta.
 
-La [American Poultry Association](https://www.amerpoultryassn.com/2022/04/breeding-poultry-where-to-start/) distingue criar hacia un estándar de simplemente obtener descendencia. Como orientación de negocio, evita anunciar «calidad de exposición» sin indicar con qué criterio has evaluado el ave.
+La [American Poultry Association](https://www.amerpoultryassn.com/2022/04/breeding-poultry-where-to-start/) distingue criar hacia un estándar de simplemente obtener descendencia. Como orientación de negocio, evita anunciar «calidad de exposición» sin indicar con qué criterio has evaluado el ave. La ficha de la [Española cara blanca](../razas/espanola-cara-blanca.html) muestra cómo difieren los estándares de una misma raza.
 
 ## Diseña una ficha individual de venta
 
