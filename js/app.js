@@ -287,9 +287,9 @@ function paintProgress(){
   let n=0,next=null;
   lis.forEach((li,i)=>{const id=li.dataset.id,st=li.querySelector('.st'),a=li.querySelector('a');
     li.classList.remove('done','locked');
-    if(a){if(a.getAttribute('href'))a.dataset.lessonHref=a.getAttribute('href');if(a.dataset.lessonHref)a.setAttribute('href',a.dataset.lessonHref);a.removeAttribute('aria-disabled');if(a.title==='Aprueba antes la lección anterior')a.removeAttribute('title');}
+    if(a){if(a.getAttribute('href'))a.dataset.lessonHref=a.getAttribute('href');if(a.dataset.lessonHref)a.setAttribute('href',a.dataset.lessonHref);a.removeAttribute('aria-disabled');if(a.title==='Aprueba los tests pendientes de las lecciones anteriores')a.removeAttribute('title');}
     if(passed(id)){n++;li.classList.add('done');st.textContent='✔ '+prog()[id].mejor+' pts';}
-    else if(lis.slice(0,i).some(prev=>!passed(prev.dataset.id))){li.classList.add('locked');st.textContent='🔒';if(a){a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.title='Aprueba antes la lección anterior';}}
+    else if(lis.slice(0,i).some(prev=>!passed(prev.dataset.id))){li.classList.add('locked');st.textContent='🔒';if(a){a.removeAttribute('href');a.setAttribute('aria-disabled','true');a.title='Aprueba los tests pendientes de las lecciones anteriores';}}
     else {st.textContent='';if(!next)next=li;}
   });
   const tot=lis.length;
