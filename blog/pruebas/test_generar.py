@@ -834,27 +834,6 @@ class Generador(unittest.TestCase):
         self.assertEqual(otra.count("data-banner="), html.count("data-banner="))
         self.assertEqual(otra.count("data-banner="), 1)
 
-    def test_sin_promociones_es_local_al_articulo(self):
-        post(self.tmp, "2026-11-10-sin-promociones.md", sin_promociones=True, leccion="", producto="")
-        post(self.tmp, "2026-11-11-con-promociones.md", leccion="", producto="")
-        self.assertEqual(generar.generar(self.tmp), [])
-        limpio = (self.tmp / "blog" / "sin-promociones.html").read_text(encoding="utf-8")
-        normal = (self.tmp / "blog" / "con-promociones.html").read_text(encoding="utf-8")
-        self.assertNotIn("banner-ebook", limpio)
-        self.assertNotIn("promo-carousel", limpio)
-        self.assertNotIn("data-anuncios-arriba", limpio)
-        self.assertNotIn('href="/ebooks/', limpio)
-        self.assertNotIn('href="../ebooks/', limpio)
-        self.assertNotIn(">Ebooks<", limpio)
-        self.assertNotIn("Ebooks y tienda", limpio)
-        self.assertNotIn('aria-label="Abrir Tienda"', limpio)
-        self.assertNotIn('href="/tienda/', limpio)
-        self.assertNotIn('href="/afiliados.html"', limpio)
-        self.assertNotIn('ventas@granjarentable.com', limpio)
-        self.assertNotIn('condiciones-venta.html', limpio)
-        self.assertIn("banner-ebook", normal)
-        self.assertIn('href="/ebooks/', normal)
-
     def test_imagen_inline_local_y_sin_promociones(self):
         webp(self.tmp / "img" / "blog" / "inline.webp", 1200, 675)
         post(self.tmp, "2026-11-10-imagen-inline.md", borrador="false", leccion="", producto="",
@@ -899,16 +878,26 @@ class Generador(unittest.TestCase):
         self.assertNotIn("banner-ebook", limpio)
         self.assertNotIn("promo-carousel", limpio)
         self.assertNotIn("data-anuncios-arriba", limpio)
-        self.assertNotIn('href="/ebooks/', limpio)
+        menu = limpio.split("<!-- menu:inicio -->", 1)[1].split("<!-- menu:fin -->", 1)[0]
+        self.assertIn('data-nav="ebooks" href="/ebooks/"', menu)
+        self.assertEqual(limpio.count('href="/ebooks/'), 1)
         self.assertNotIn('href="../ebooks/', limpio)
-        self.assertNotIn(">Ebooks<", limpio)
+        self.assertIn(">Ebooks<", menu)
         self.assertNotIn("Ebooks y tienda", limpio)
+        self.assertNotIn('aria-label="Abrir Tienda"', limpio)
+        self.assertNotIn('href="/tienda/', limpio)
+        self.assertNotIn('href="/afiliados.html"', limpio)
+        self.assertNotIn('ventas@granjarentable.com', limpio)
+        self.assertNotIn('condiciones-venta.html', limpio)
+        self.assertIn("banner-ebook", normal)
+        self.assertIn('href="/ebooks/', normal)
         self.assertNotIn('href="tienda.html"', limpio)
         self.assertNotIn("Guías en PDF", limpio)
         self.assertIn("data-banner-ebook", normal)
         muestra = (
             '<a href="/afiliados.html">Afiliados</a><a href="/registro.html">Regístrate</a>'
             '<a href="/tienda/">Tienda</a><a href="https://amazon.example/item">Amazon</a>'
+            '<a data-nav="ebooks" href="/ebooks/">Ebooks fuera del menú</a>'
             '<a href="/calculadora.html">Calculadora</a>'
             '<section aria-labelledby="premium-titulo"><h2>Asesoramiento Premium</h2></section>'
             '<div class="foot-group"><p class="foot-brand">Guías en PDF</p><ul></ul></div>'
@@ -917,6 +906,7 @@ class Generador(unittest.TestCase):
         for comercial in ("afiliados.html", "registro.html", "/tienda/", "amazon.example",
                           "premium-titulo", "Guías en PDF"):
             self.assertNotIn(comercial, muestra_limpia)
+        self.assertNotIn('/ebooks/', muestra_limpia)
         self.assertIn('/calculadora.html', muestra_limpia)
 
 

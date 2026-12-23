@@ -1556,15 +1556,25 @@ def quitar_banners(html):
 
 
 def quitar_promociones_articulo(html):
-    """Quita banners, accesos a ebooks y enlaces comerciales de páginas marcadas."""
+    """Quita promociones de las páginas marcadas y conserva Ebooks en el menú."""
     html = quitar_banners(html)
     html = re.sub(
         r'<div class="nav-drop">\s*<div class="nav-row">[\s\S]*?data-nav="tienda"[\s\S]*?</div>'
         r'\s*<div class="nav-sub" id="nav-tienda">[\s\S]*?</div>\s*</div>',
         '', html, flags=re.I)
+    menu = re.search(r'<!-- menu:inicio -->.*?<!-- menu:fin -->', html, re.S)
+
+    def filtrar_enlace(m):
+        # Ebooks en el menú general es navegación, no una promoción del artículo.
+        if menu and menu.start() <= m.start() < menu.end():
+            etiqueta = m[0].split('>', 1)[0]
+            if 'data-nav="ebooks"' in etiqueta and 'href="/ebooks/"' in etiqueta:
+                return m[0]
+        return ''
+
     html = re.sub(
         r'<a\b(?=[^>]*\bhref=["\'][^"\']*(?:afiliados|registro|tienda|ebooks|amazon|premium|condiciones-venta))[^>]*>[\s\S]*?</a>',
-        '', html, flags=re.I)
+        filtrar_enlace, html, flags=re.I)
     html = re.sub(
         r'<section\b(?=[^>]*aria-labelledby=["\']premium-titulo["\'])[^>]*>[\s\S]*?</section>',
         '', html, flags=re.I)
@@ -1572,9 +1582,6 @@ def quitar_promociones_articulo(html):
     html = re.sub(
         r'<div\b[^>]*>\s*<p class="foot-brand">Guías en PDF</p>\s*<ul>(?:\s*<li>\s*</li>\s*)*</ul>\s*</div>',
         '', html, flags=re.I)
-    html = re.sub(r'<a\b(?=[^>]*\bclass=["\'][^"\']*\bnav-ebooks\b)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
-    html = re.sub(r'<a\b(?=[^>]*\bhref=["\'][^"\']*ebooks/)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
-    html = re.sub(r'<a\b(?=[^>]*\bhref=["\'][^"\']*condiciones-venta\.html)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
     html = re.sub(r'<p>(?:(?!</p>)[\s\S])*ventas@granjarentable\.com(?:(?!</p>)[\s\S])*</p>', '', html, flags=re.I)
     html = re.sub(r'<li>\s*</li>', '', html, flags=re.I)
     return html
