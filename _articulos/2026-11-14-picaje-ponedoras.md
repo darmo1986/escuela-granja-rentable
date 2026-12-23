@@ -4,8 +4,9 @@ titulo_seo: "Picaje en ponedoras: señales y manejo del gallinero"
 descripcion: "Qué hacer si una gallina arranca plumas a otras. Distingue las conductas, protege a las aves afectadas y revisa comederos, luz, cama y alimentación."
 categoria: salud
 fecha: 2026-10-14
-actualizado: 2026-12-17
+actualizado: 2026-12-23
 borrador: false
+sin_promociones: true
 imagen: "img/blog/picaje-ponedoras.webp"
 imagen_og: "img/blog/picaje-ponedoras-og.webp"
 imagen_alt: "Gallina marrón en primer plano a la derecha picoteando forraje en el suelo de un corral, fondo verde desenfocado"
@@ -17,7 +18,7 @@ relacionados:
 
 Si ves a una gallina arrancarle plumas a otra, fíjate en qué pasa justo después. ¿La segunda se aleja del comedero? ¿La siguen hasta la percha? ¿Otras aves se acercan a picar la misma zona? La respuesta te ayuda a decidir dónde hace falta protegerla y qué parte del gallinero conviene revisar.
 
-**Si hay una herida o las aves siguen atacando a una compañera, impide que continúen picándola y pide ayuda veterinaria de inmediato.** Procura que la afectada tenga un espacio protegido con acceso al agua y al alimento. La [guía de Hy-Line sobre picoteo de plumas](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=31) contempla el resguardo de las aves heridas o perseguidas. Ante una hemorragia aguda o debilidad marcada, busca [atención veterinaria de urgencia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
+**Si hay una herida o picaje lesivo, evita que continúe la agresión y contacta al veterinario que atiende al lote para valorar la situación.** Las recomendaciones británicas indican que las aves heridas deben recibir atención sin demora y, cuando sea necesario, separarse en alojamiento adecuado; es una referencia de bienestar del Reino Unido, no una norma universal ([GOV.UK, apartado 46](https://www.gov.uk/government/publications/poultry-on-farm-welfare/poultry-welfare-recommendations)). Ante una hemorragia aguda o debilidad marcada, busca [atención veterinaria de urgencia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
 
 ## Observa el movimiento del pico y la reacción de la otra gallina
 
