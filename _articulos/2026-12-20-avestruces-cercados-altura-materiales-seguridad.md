@@ -48,7 +48,7 @@ Un fallo en cualquiera de estas funciones tiene consecuencias económicas: aves 
 
 Según la [FAO, en *Ostrich Production Systems*](https://www.fao.org/4/x2370e/x2370e.pdf):
 
-| Edad de las aves | Altura mínima indicada por la FAO |
+| Edad de las aves o tipo de parque | Altura mínima indicada por la FAO |
 | --- | --- |
 | Hasta 12 meses | Al menos 150 cm |
 | Aves mayores | 165–170 cm |

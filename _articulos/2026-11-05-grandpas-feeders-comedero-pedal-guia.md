@@ -22,7 +22,7 @@ relacionados:
 
 Un comedero de pedal abre el acceso al pienso cuando el ave pisa una plataforma. Ese mecanismo puede ayudar a controlar quién llega al alimento, pero no demuestra por sí solo que elimine roedores, aves silvestres o desperdicio. Grandpa's Feeders vende, al menos, dos tamaños. La variante de referencia en esta guía es la Standard; las especificaciones de esta tabla describen la familia de productos según el fabricante.
 
-| Variante según Grandpa's Feeders | Capacidad declarada | Medidas aproximadas publicadas | Estimación del fabricante |
+| Modelo o alternativa | Capacidad declarada | Medidas aproximadas publicadas | Estimación del fabricante |
 |---|---|---|---|
 | Standard | 20 lb / 9 kg | 11,5 × 17 × 20 pulgadas | 6 gallinas durante 10 días |
 | Large | 40 lb / 18 kg | 16,5 × 21,75 × 24,75 pulgadas | 12 gallinas durante 10 días |

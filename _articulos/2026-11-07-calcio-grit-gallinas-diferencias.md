@@ -24,7 +24,7 @@ La conchilla de ostra y las pequeñas piedras para la molleja pueden parecer pro
 
 | Producto | Función principal | Qué no sustituye |
 | --- | --- | --- |
-| Fuente de calcio, como conchilla apta para aves | Aportar un mineral necesario, entre otras funciones, para formar la cáscara |
+| Fuente de calcio, como conchilla apta para aves | Aportar un mineral necesario, entre otras funciones, para formar la cáscara | El trabajo mecánico del grit insoluble |
 | Grit insoluble adecuado al ave | Ayudar a la trituración mecánica de alimentos que lo requieren | Una fuente nutricional de calcio |
 
 El nombre «grit» se utiliza de formas diferentes en comercios. Lee la composición: no compres únicamente por la fotografía o por una traducción del envase. Hay también un «grit soluble», que es la propia conchilla o piedra caliza que se disuelve y aporta calcio: ese sí es fuente de calcio, pero no hace el trabajo mecánico del grit insoluble. Por eso dos bolsas con la misma palabra pueden ser productos opuestos.

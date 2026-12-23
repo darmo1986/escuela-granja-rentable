@@ -41,7 +41,7 @@ En [un estudio con ponedoras, apartados 2.2 y 2.3](https://www.mdpi.com/2077-047
 
 Imagina un lote de 20 gallinas durante dos días completos. Los datos son ficticios y sirven para practicar la cuenta. Todos los pesos están en kilogramos.
 
-| Pesaje | Día 1 | Día 2 |
+| Pesaje | Día 1 (kg) | Día 2 (kg) |
 | --- | --- | --- |
 | Saldo inicial | 0,40 | 0,30 |
 | Recargas nuevas | 2,00 | 2,60 |
