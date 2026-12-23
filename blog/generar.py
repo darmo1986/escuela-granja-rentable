@@ -2780,7 +2780,8 @@ def ruta_profesional(recursos, categoria=""):
         return ""
     por_ruta = {f["href"]: f for f in recursos}
     enlaces = []
-    for rel, (_, especies, _, _) in PROFESIONALES.items():
+    secciones = []
+    for rel, (seccion, especies, _, _) in PROFESIONALES.items():
         if categoria and aves[categoria] not in especies:
             continue
         ruta = "/" + rel
@@ -2788,11 +2789,13 @@ def ruta_profesional(recursos, categoria=""):
         if ficha is None and ruta.endswith("/index.html"):
             ficha = por_ruta.get(ruta[:-10])
         if ficha:
+            if seccion not in secciones:
+                secciones.append(seccion)
             enlaces.append(f'<li><a href="{esc(ficha["href"])}">{esc(ficha["titulo"])}</a></li>')
     if not enlaces:
         return ""
     return ('<nav class="panel blog-rutas" aria-labelledby="rutas-profesionales">'
-            '<h2 id="rutas-profesionales">Equipos y datos del lote</h2><ul>'
+            f'<h2 id="rutas-profesionales">{esc(" · ".join(secciones))}</h2><ul>'
             + "".join(enlaces) + "</ul></nav>")
 
 
