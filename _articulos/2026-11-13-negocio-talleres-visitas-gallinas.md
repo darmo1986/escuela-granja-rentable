@@ -64,7 +64,7 @@ Pregunta qué han aprendido, qué quedó confuso y qué necesitarían después. 
 
 Puedes enlazar la sesión con el [curso gratuito](../curso.html) como material de preparación. Para comparar otras ideas, vuelve a la [sección de negocios con gallinas](negocios-con-gallinas.html).
 
-*La tienda no vende botas, por lo que no se incluye calzado de visita.*
+*Esta lista no incluye calzado de visita.*
 
 - Desinfectante concentrado REScue, 1 galón — higiene del recorrido y de las zonas de visita, antes y después de cada sesión.
 - Pulverizador de presión CHAPIN, 2 galones — para aplicar la limpieza y desinfección del recorrido y la recepción.

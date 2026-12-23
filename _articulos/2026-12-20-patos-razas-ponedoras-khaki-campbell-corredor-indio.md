@@ -169,7 +169,7 @@ Registra la puesta diaria: una caída brusca puede indicar un problema de alimen
 
 ## Enfermedades en patas ponedoras
 
-> **Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante signos de enfermedad, consulta a un **veterinario avícola**.
+**Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante signos de enfermedad, consulta a un **veterinario avícola**.
 
 ### Señales de alerta
 
