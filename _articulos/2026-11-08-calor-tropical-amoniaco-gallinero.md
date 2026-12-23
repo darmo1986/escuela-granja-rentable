@@ -4,8 +4,9 @@ titulo_seo: "Calor tropical y amoníaco en el gallinero"
 descripcion: "Revisa el agua, la sombra y el movimiento del aire en días de calor húmedo. Aprende qué anotar y por qué el amoníaco se mide con instrumentos."
 categoria: salud
 fecha: 2026-10-08
-actualizado: 2026-12-17
+actualizado: 2026-12-23
 borrador: false
+sin_promociones: true
 imagen: "img/blog/calor-tropical-amoniaco-gallinero-foto.webp"
 imagen_og: "img/blog/calor-tropical-amoniaco-gallinero-foto-og.webp"
 imagen_alt: "Pollos blancos apiñados a la sombra de un túnel de lona, junto a un bebedero de campana rojo"
