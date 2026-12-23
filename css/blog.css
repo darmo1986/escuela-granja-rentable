@@ -25,7 +25,7 @@ ol.steps li { margin: .45em 0; }
 }
 .post-cta { display: grid; gap: 12px; margin: 16px 0; }
 @media (min-width: 800px) { .post-cta { grid-template-columns: 1fr 1fr; max-width: 52rem; } }
-.post-cta .panel h3 { margin-top: 0; }
+.post-cta .panel h2 { font-size: 1.16rem; margin: 0 0 .35em; letter-spacing: -.015em; }
 .post-cta .media-mini { display: flex; gap: 12px; align-items: center; }
 .post-cta .media-mini img { width: 84px; height: 84px; object-fit: contain; background: #f4f1e8; border-radius: 12px; flex: none; }
 .fuentes { font-size: .92rem; color: var(--muted); }
