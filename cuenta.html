@@ -154,7 +154,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   var sb;
   try { sb = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY); }
   catch (e) { return sinAcceso(); }
-  cuerpo.textContent = "Cargando…";
+  cuerpo.textContent = "Comprobando tu sesión…";
   sb.auth.getSession().then(function(r){
     if (!r || r.error || !r.data) return sinAcceso();
     var session = r.data.session;

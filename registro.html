@@ -194,7 +194,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   }
   document.getElementById("btn-google").addEventListener("click", function(){
     if (!sb || opcionGoogle.hidden) return;
-    decir("Abriendo Google…");
+    decir("Iniciando el acceso con Google…");
     sb.auth.signInWithOAuth({ provider: "google", options: { redirectTo: location.origin + "/cuenta.html" } })
       .then(function(r){ if (r.error) falloGoogle(); }).catch(falloGoogle);
   });
@@ -218,7 +218,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     var email = document.getElementById("auth-email").value.trim();
     var pass = document.getElementById("auth-pass").value;
     var nombre = document.getElementById("auth-nombre").value.trim();
-    decir("Un momento…");
+    decir("Enviando los datos de tu cuenta…");
     btnSubmit.disabled = true;
     var promesa;
     if (modo === "signup") {

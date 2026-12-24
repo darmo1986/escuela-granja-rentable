@@ -675,7 +675,7 @@
       data.origen = "test" === new URLSearchParams(location.search).get("origen") ? "test" : location.href;
       data.consentimiento = "si";
       if (!data._gotcha) data._gotcha = "";
-      say("Enviando…");
+      say("Enviando tu solicitud de descarga…");
       var btn = form.querySelector("[type=submit]");
       form.dataset.sending = "1";
       if (btn) btn.disabled = true;
