@@ -123,8 +123,8 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <div id="fichaArbol"></div></div>
 <div class="card"><h3>Añadir parientes al árbol</h3>
 <p style="font-size:14px">Apunta quiénes son el padre y la madre, o añade un hijo nuevo de esta ave.</p>
-<div class="row"><div><label for="a-padre">Padre (gallo)</label><select id="a-padre"><option value="">—</option></select></div>
-<div><label for="a-madre">Madre (gallina)</label><select id="a-madre"><option value="">—</option></select></div></div>
+<div class="row"><div><label for="a-padre">Padre (gallo)</label><select id="a-padre"><option value="">Sin asignar</option></select></div>
+<div><label for="a-madre">Madre (gallina)</label><select id="a-madre"><option value="">Sin asignar</option></select></div></div>
 <button class="btn sec" onclick="asignarPadres()">Guardar padres</button>
 <button class="btn sec" onclick="hijoDe()">🐣 Añadir un hijo de esta ave</button></div>
 <div class="card"><h3>📝 Notas del árbol genealógico</h3><div id="notasArbol"></div>
@@ -147,7 +147,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <label for="p-nota">Nota</label><input id="p-nota" placeholder="Ej: saco de 20 kg mezcla ponedoras">
 <button class="btn sec" onclick="guardarPienso()">Guardar pienso</button></div>
 <div class="card"><h3>Apuntar gasto o ingreso</h3>
-<div class="row"><div><label for="m-tipo">Tipo</label><select id="m-tipo"><option value="gasto">Gasto</option><option value="ingreso">Ingreso</option></select></div>
+<div class="row"><div><label for="m-tipo">Tipo de movimiento</label><select id="m-tipo"><option value="gasto">Gasto</option><option value="ingreso">Ingreso</option></select></div>
 <div><label for="m-fecha">Fecha</label><input id="m-fecha" type="date"></div><div><label for="m-eur">Euros (€)</label><input id="m-eur" type="number" min="0" step="0.01"></div></div>
 <label for="m-con">Concepto</label><input id="m-con" placeholder="Ej: venta de 2 docenas / vacuna">
 <label for="m-nota">Nota</label><input id="m-nota" placeholder="Detalle si quieres">
@@ -157,7 +157,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 
 <section id="s-avisos" class="sec"><h2>⏰ Avisos</h2>
 <div class="card"><h3>Vacunas y desparasitación</h3>
-<div class="row"><div><label for="v-ave">Ave</label><select id="v-ave"></select></div><div><label for="v-tipo">Tipo</label><select id="v-tipo"><option>Vacuna</option><option>Desparasitación</option></select></div></div>
+<div class="row"><div><label for="v-ave">Ave del aviso</label><select id="v-ave"></select></div><div><label for="v-tipo">Tipo de aviso</label><select id="v-tipo"><option>Vacuna</option><option>Desparasitación</option></select></div></div>
 <div class="row"><div><label for="v-nom">Nombre (ej: Newcastle)</label><input id="v-nom"></div><div><label for="v-fecha">Fecha hecha</label><input id="v-fecha" type="date"></div><div><label for="v-prox">Próxima fecha</label><input id="v-prox" type="date"></div></div>
 <button class="btn sec" onclick="guardarVac()">Guardar aviso</button></div>
 <div id="listaAvisos"></div></section>

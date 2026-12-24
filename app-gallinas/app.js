@@ -35,12 +35,12 @@ function rellenarSelects(){
   const H=DB.aves.filter(a=>a.sexo==="gallina").map(a=>'<option value="'+a.id+'">Nº '+esc(a.numero)+"</option>").join("");
   $("f-padre").innerHTML='<option value="">— No sé / no está —</option>'+G;
   $("f-madre").innerHTML='<option value="">— No sé / no está —</option>'+H;
-  $("a-padre").innerHTML='<option value="">—</option>'+G; $("a-madre").innerHTML='<option value="">—</option>'+H;
+  $("a-padre").innerHTML='<option value="">Sin asignar</option>'+G; $("a-madre").innerHTML='<option value="">Sin asignar</option>'+H;
   const T=DB.aves.map(a=>'<option value="'+a.id+'">Nº '+esc(a.numero)+" ("+esc(a.raza)+")</option>").join("");
   $("arb-sel").innerHTML=T||'<option value="">(aún no hay aves)</option>';
   $("c-gallo").innerHTML=G||'<option value="">(no hay gallos)</option>';
   $("c-gallina").innerHTML=H||'<option value="">(no hay gallinas)</option>';
-  $("v-ave").innerHTML=T||'<option value="">—</option>';
+  $("v-ave").innerHTML=T||'<option value="">(aún no hay aves)</option>';
 }
 function fotoReducida(file,cb){const img=new Image();const rd=new FileReader();
   rd.onload=e=>{img.onload=()=>{const M=640;let w=img.width,h=img.height;const k=Math.min(1,M/Math.max(w,h));w=Math.round(w*k);h=Math.round(h*k);
