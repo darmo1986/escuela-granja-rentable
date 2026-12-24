@@ -390,7 +390,7 @@
     var meses = Math.max(0, num(state.meses));
     var pl = plan(state);
     if (!(aves > 0) || !(meses > 0)) {
-      return { ok: false, error: "Escribe el número de aves y los meses del ciclo.", luz: "" };
+      return { ok: false, error: "Indica al menos un ave y una duración del ciclo mayor que cero en meses.", luz: "" };
     }
     var importes = leerImportes(state, pl);
     if (!importes.ok) return importes;
@@ -1119,7 +1119,7 @@
           if (!confirm("Recuperar la copia reemplazará los datos guardados de la calculadora en este navegador. ¿Continuar?")) return;
           try { localStorage.setItem(STORE, JSON.stringify(data)); } catch (e) { throw new Error("guardar"); }
           location.reload();
-        } catch (e) { if (nota) nota.textContent = "El archivo no es una copia válida de esta calculadora. Tus datos siguen igual."; }
+        } catch (e) { if (nota) nota.textContent = "No se pudo recuperar la copia. Revisa que sea un archivo JSON de esta calculadora y que el navegador permita guardar datos."; }
       });
     });
     $("btn-print").addEventListener("click", function () { window.print(); });
