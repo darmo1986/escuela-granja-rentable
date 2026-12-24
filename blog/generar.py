@@ -2523,9 +2523,9 @@ def listado(posts, pagina, cortes):
         enlaces = []
         if pagina > 1:
             anterior = "/blog/" if pagina == 2 else f"/blog/pagina-{pagina - 1}.html"
-            enlaces.append(f'<a class="btn sec" href="{anterior}">Más recientes</a>')
+            enlaces.append(f'<a class="btn sec" href="{anterior}">Anterior · Página {pagina - 1} del blog</a>')
         if pagina < total_paginas:
-            enlaces.append(f'<a class="btn sec" href="/blog/pagina-{pagina + 1}.html">Más antiguos</a>')
+            enlaces.append(f'<a class="btn sec" href="/blog/pagina-{pagina + 1}.html">Siguiente · Página {pagina + 1} del blog</a>')
         html += '\n<p class="split">' + " ".join(enlaces) + "</p>"
     return html
 
