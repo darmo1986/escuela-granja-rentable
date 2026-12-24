@@ -4,7 +4,8 @@ titulo_seo: "Buche agrio o impactado en gallinas: qué observar"
 descripcion: "Qué cambia después de comer, qué significan los términos agrio e impactado y cómo describir al veterinario un abultamiento en la base del cuello."
 categoria: salud
 fecha: 2026-12-14
-actualizado: 2026-12-17
+actualizado: 2026-12-24
+sin_promociones: true
 borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
