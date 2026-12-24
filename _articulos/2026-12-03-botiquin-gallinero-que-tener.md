@@ -4,8 +4,9 @@ titulo_seo: "Botiquín del gallinero para la consulta veterinaria"
 descripcion: "Prepara teléfonos, antecedentes del lote y una ficha para explicar al veterinario qué cambió en tus gallinas, incluso si otra persona las cuida."
 categoria: salud
 fecha: 2026-12-03
-actualizado: 2026-12-17
+actualizado: 2026-12-24
 borrador: false
+sin_promociones: true
 imagen: "img/blog/cuarentena-gallinas-nuevas.webp"
 imagen_og: "img/blog/cuarentena-gallinas-nuevas-og.webp"
 imagen_alt: "Gallina marrón en primer plano a la derecha en un corral limpio y separado de granja, fondo verde desenfocado"
@@ -19,9 +20,9 @@ Si hoy otra persona se encargara de tus gallinas, ¿sabría a quién llamar y c�
 
 ## Cuando la llamada va primero
 
-Si observas sangrado abundante, debilidad marcada, convulsiones o gran dificultad para respirar, llama de inmediato a urgencias veterinarias. El [Manual de veterinaria de MSD enumera estas señales de emergencia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio). No esperes a completar la ficha ni manipules al ave para conseguir una foto.
+Si observas sangrado abundante, debilidad marcada, convulsiones o gran dificultad para respirar, llama de inmediato a urgencias veterinarias. El [Manual de veterinaria de MSD enumera estas señales de emergencia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio). No esperes a terminar la ficha para llamar.
 
-Ante muertes repentinas o sospecha de una enfermedad de notificación obligatoria, evita el contacto con las aves y avisa de inmediato a la autoridad de sanidad animal de tu zona. El [SENASA de Argentina detalla las señales de alerta en aves de traspatio](https://www.argentina.gob.ar/node/503333). Guarda los canales oficiales que correspondan a tu localidad.
+Ante muertes repentinas o sospecha de una enfermedad de notificación obligatoria, contacta a la autoridad de sanidad animal de tu zona y sigue su orientación. El [SENASA de Argentina detalla señales de alerta para aves de traspatio](https://www.argentina.gob.ar/node/503333); consulta siempre los canales oficiales de tu localidad.
 
 ## Qué guardar junto a la libreta
 
@@ -29,6 +30,12 @@ Ante muertes repentinas o sospecha de una enfermedad de notificación obligatori
 - **Indicaciones para llegar.** Dirección o ubicación de la granja, un punto de referencia, el nombre del corral y el teléfono de quien puede atender la llamada de vuelta.
 - **Una carpeta por grupo.** Procedencia, edad conocida o estimada, cantidad de aves, tipo de alimento y comprobantes del criadero. Para ordenar las constancias puedes usar el [calendario de vacunación por lote](calendario-vacunacion-gallinas.html).
 - **Hojas en blanco y lápiz.** Deja una copia de la ficha donde se anotan las tareas del día. Guarda los papeles protegidos de la humedad.
+
+## Material de higiene y bioseguridad
+
+Este botiquín es para preparar la consulta, no para curar ni medicar aves. Junto a la libreta puedes dejar un par de zapatos de uso exclusivo para el gallinero, guantes reservados para las tareas de limpieza, agua y jabón para lavarte las manos y un cepillo destinado a limpiar el equipo del corral. Mantén los elementos de trabajo fuera de la casa y evita compartir el equipo entre espacios.
+
+Los [CDC recomiendan calzado dedicado, lavado de manos después del contacto con aves o sus equipos y guantes al limpiar](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html). La [Agencia Canadiense de Inspección de Alimentos también aconseja limpiar las herramientas y no compartir equipo](https://inspection.canada.ca/en/animal-health/terrestrial-animals/diseases/backyard-flocks-pet-birds). Son recomendaciones oficiales de higiene de Estados Unidos y Canadá, no requisitos legales universales. No añadas medicamentos ni productos para aplicar a las aves por tu cuenta; consulta al veterinario.
 
 ## Ficha para leer por teléfono
 
