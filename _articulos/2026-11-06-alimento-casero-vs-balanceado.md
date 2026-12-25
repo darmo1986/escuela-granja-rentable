@@ -4,8 +4,9 @@ titulo_seo: "Alimento casero o balanceado para gallinas ponedoras"
 descripcion: "Cómo comparar un alimento completo con una mezcla de granja, revisar qué aportan el pastoreo y las sobras y calcular el costo sin prometer huevos."
 categoria: alimentacion
 fecha: 2026-10-06
-actualizado: 2026-12-17
+actualizado: 2026-12-23
 borrador: false
+sin_promociones: true
 imagen: "img/blog/alimento-casero-vs-balanceado-foto.webp"
 imagen_og: "img/blog/alimento-casero-vs-balanceado-foto-og.webp"
 imagen_alt: "Gallinas de varios colores picando maíz y grano suelto en el suelo del corral"
@@ -30,9 +31,9 @@ La [Universidad de Kentucky, en su guía de nutrición avícola](https://afs.mgc
 | Fórmula preparada en la granja | Tienes la fórmula revisada, los ingredientes que especifica y los medios para pesarlos y mezclarlos. |
 | Granos y sobras variables | Conoces lo que echaste hoy al balde. Queda por saber cuánto aporta y qué parte come cada ave. |
 
-**Si compras el alimento**, busca a qué aves va dirigido y cómo se usa. La [guía de la Universidad Estatal de Oregón sobre alimentación de ponedoras](https://extension.oregonstate.edu/catalog/pub/pnw477?reference=catalog) distingue las fórmulas de crecimiento de las de puesta, que tienen un aporte de calcio diferente. Si crías pollitas y gallinas adultas juntas, cuéntaselo al proveedor antes de elegir el saco. Confirma cómo vas a evitar que un grupo consuma la ración del otro.
+**Si compras el alimento**, busca a qué aves va dirigido y cómo se usa. La [guía de la Universidad Estatal de Oregón sobre alimentación de ponedoras](https://extension.oregonstate.edu/catalog/pnw-477-how-feed-your-laying-hens) distingue las fórmulas de crecimiento de las de puesta, que tienen un aporte de calcio diferente. Si crías pollitas y gallinas adultas juntas, cuéntaselo al proveedor antes de elegir el saco. Confirma cómo vas a evitar que un grupo consuma la ración del otro.
 
-**Si preparas la mezcla**, pide a un especialista en nutrición avícola que revise la fórmula con los ingredientes disponibles en tu zona. La [guía de Alabama sobre preparación de alimento en la granja](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/) señala que debes conocer los nutrientes de los ingredientes y las necesidades de las aves según su edad. También advierte que puede hacer falta equipo adicional.
+**Si preparas la mezcla**, pide a un especialista en nutrición avícola que revise la fórmula con los ingredientes disponibles en tu zona. La [guía de Alabama sobre alimentación de ponedoras](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/) explica que preparar una dieta casera exige conocer las necesidades de las aves y los nutrientes de los ingredientes, y advierte de la dificultad de mantener el equilibrio. La [Universidad de Maryland](https://extension.umd.edu/resource/feeding-flock) también describe la formulación y mezcla como un proceso complejo porque debe cubrir los nutrientes requeridos por aves de distintas edades y funciones; recomienda una ración preparada de buena calidad para quien no formule con esos datos.
 
 ## Qué harías si te falta un ingrediente
 

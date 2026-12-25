@@ -4,8 +4,9 @@ titulo_seo: "¿Se puede mezclar el pienso de ponedoras con maíz?"
 descripcion: "Aprende a distinguir el alimento completo de un producto para mezclar y a calcular cómo cambia la proteína al agregar maíz, sin improvisar una ración."
 categoria: alimentacion
 fecha: 2026-12-16
-actualizado: 2026-12-17
+actualizado: 2026-12-23
 borrador: false
+sin_promociones: true
 imagen: "img/blog/gallinas-solo-maiz.webp"
 imagen_og: "img/blog/gallinas-solo-maiz-og.webp"
 imagen_alt: "Gallinas ponedoras comiendo grano en el comedero del gallinero"
@@ -15,7 +16,7 @@ relacionados:
   - reducir-desperdicio-pienso
 ---
 
-**Si el saco indica que es alimento completo para ponedoras y se usa como única ración, ofrécelo tal como indica la etiqueta.** Agregar maíz por tu cuenta cambia la composición de lo que sirves. La [extensión de Alabama explica por qué desaconseja mezclar granos con el alimento completo](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/) en su apartado sobre granos y sobras.
+**Si el saco indica que es alimento completo para ponedoras y se usa como única ración, ofrécelo tal como indica la etiqueta.** Agregar maíz por tu cuenta cambia la composición de lo que sirves. La [extensión de Alabama explica que mezclar granos con una ración completa diluye los nutrientes formulados](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/) en su apartado sobre granos y sobras; [Oregon State Extension](https://extension.oregonstate.edu/catalog/pnw-477-how-feed-your-laying-hens) también advierte que los granos suplementarios diluyen los nutrientes de los alimentos preparados.
 
 Quizá encuentres maíz en la propia lista de ingredientes. Entonces, ¿por qué importa añadir un poco más? Porque el maíz de la fórmula ya se tuvo en cuenta al elegir cuánto aportar de los demás ingredientes. El que agregas después modifica ese equilibrio.
 
@@ -33,18 +34,13 @@ En la guía para [leer la etiqueta del pienso](leer-etiqueta-pienso-aves.html) t
 
 El maíz también aporta proteína. Al agregarlo, el peso total de proteína puede aumentar mientras disminuye la cantidad que hay en cada kilo. La [Universidad Estatal de Oregón explica este efecto del maíz añadido](https://smallfarms.oregonstate.edu/supplemental-feed-poultry) y advierte que también puede cambiar el aporte de vitaminas y minerales.
 
-**Ejemplo de cálculo, no de alimentación.** Imagina que encuentras un registro de una mezcla que ya se hizo. Quieres interpretar el dato antes de hablar con quien preparó el alimento. Para este ejercicio supondremos que ambos ingredientes están expresados sobre el peso del producto tal como se ofrece.
+**Cálculo de la concentración, no una receta.** Para interpretar una mezcla ya hecha, expresa los ingredientes en la misma base de peso y usa los datos de sus etiquetas o análisis. La concentración final de proteína cruda es: (masa del pienso × proteína declarada + masa del maíz × proteína analizada) ÷ masa total. El resultado describe solo la proteína y no evalúa aminoácidos, calcio, fósforo, vitaminas ni otros nutrientes.
 
-- En la hoja figuran 8 kg de alimento con un 16 % de proteína cruda. Tomamos esa concentración como supuesto a partir de la [referencia de Oregón para alimentos de puesta](https://extension.oregonstate.edu/catalog/pub/pnw477?reference=catalog). Son 160 g por kilo. En esos 8 kg hay 1280 g de proteína.
-- También figuran 3 kg de maíz. Usamos el 7,5 % de proteína cruda que recoge como promedio la [ficha de composición del maíz para aves de corral](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feed-ingredients-for-poultry/cereals-in-poultry-diets/corn-in-poultry-diets/). Son 75 g por kilo. Esos 3 kg aportan 225 g.
-
-En total hay 1505 g de proteína en 11 kg de mezcla. Al dividir 1505 entre 11, salen unos 137 g por kilo, equivalentes a un **13,7 % de proteína cruda**. El peso de la proteína subió de 1280 a 1505 g, pero su concentración bajó del 16 % al 13,7 %.
-
-Para comprobar una cuenta así, suma primero los gramos de proteína que aporta cada ingrediente y divide entre los kilos totales. Sacar el promedio simple de los porcentajes daría el mismo peso al ingrediente que aportó 8 kg y al que aportó 3 kg.
+La [guía de Oregon State Extension para ponedoras](https://extension.oregonstate.edu/catalog/pnw-477-how-feed-your-laying-hens) describe el alimento de puesta como una dieta completa formulada; la ficha de [maíz para aves de University of Kentucky Extension](https://poultry.extension.org/articles/feeds-and-feeding-of-poultry/feed-ingredients-for-poultry/cereals-in-poultry-diets/corn-in-poultry-diets/) advierte que la composición del grano cambia según variedad, lugar y año. Por eso, para una mezcla real, usa el dato del saco y un análisis representativo del lote de maíz. Si no tienes esa información, no calcules una sustitución numérica ni repitas una mezcla a ojo.
 
 ## Hasta dónde llega esa cuenta
 
-El valor de la ficha del maíz es un promedio. La variedad y el origen del grano pueden cambiarlo. Además, si la etiqueta del otro ingrediente dice «proteína mínima», desconoces su contenido exacto. El resultado del ejercicio describe los supuestos de la hoja y no certifica tu mezcla. Tampoco aclara si hay suficiente calcio o si se cubren los aminoácidos que necesitan las aves.
+La etiqueta del pienso puede declarar un mínimo de proteína, no el contenido exacto de cada saco. La fuente de [Kentucky Extension sobre etiquetas avícolas](https://publications.mgcafe.uky.edu/sites/publications.ca.uky.edu/files/ASC216.pdf) explica esa distinción. Un cálculo de proteína tampoco certifica que la mezcla cubra calcio o aminoácidos. La [extensión de Alabama desaconseja mezclar granos con una ración completa](https://www.aces.edu/blog/topics/farming/backyard-small-poultry-flock-management-series-feeding-the-laying-hen/). Pide a un especialista en nutrición avícola que revise la etiqueta y los datos reales antes de cambiar la ración.
 
 Hay otra diferencia entre la hoja y el comedero. En un [estudio de preferencias de ponedoras con dietas de maíz o cebada](https://pubmed.ncbi.nlm.nih.gov/29361179/), las gallinas mostraron preferencia por las partículas más gruesas durante la prueba. Si quedan partículas finas al fondo, anota lo que observas. No des por hecho que cada gallina comió la mezcla en la misma proporción en que se sirvió.
 
