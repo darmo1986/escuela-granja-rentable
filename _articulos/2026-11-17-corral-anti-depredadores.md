@@ -1,17 +1,20 @@
 ---
 titulo: "Corral anti-depredadores para gallinas"
 titulo_seo: "Corral anti-depredadores para gallinas"
-descripcion: "Revisa puerta, malla, suelo y techo del gallinero antes de comprar material. Lista de cierre y criterios para elegir malla o puerta automática."
+descripcion: "Revisa puerta, malla, suelo y techo del gallinero; usa una lista de cierre y compara barreras sin asumir protección garantizada."
 categoria: ponedoras
 fecha: 2026-10-17
 borrador: false
 imagen: "img/blog/corral-anti-depredadores.webp"
 imagen_og: "img/blog/corral-anti-depredadores-og.webp"
 imagen_alt: "Gallina marrón en primer plano a la derecha dentro de un corral seguro con malla metálica, fondo verde desenfocado"
-actualizado: 2026-12-17
+actualizado: 2026-12-23
+sin_promociones: true
 fuentes:
   - "University of Maryland Extension: Housing Requirements — https://extension.umd.edu/resource/housing-requirements"
   - "Meyer Hatchery: Predator Proofing Your Coop and Run — https://meyerhatchery.zendesk.com/hc/en-us/articles/29414283183885-Predator-Proofing-Your-Coop-and-Run"
+  - "Penn State Extension: Small Scale Poultry Housing — https://extension.psu.edu/small-scale-poultry-housing/"
+  - "Oregon State University Extension: Backyard Chicken Coop Design, Part 1 — https://extension.oregonstate.edu/es/node/226506/printable/print"
 relacionados:
   - empezar-con-10-gallinas-ponedoras
 ---
@@ -34,13 +37,15 @@ Esta guía propone un orden de revisión, no una clasificación estadística de 
 
 La [guía de alojamiento de la University of Maryland Extension](https://extension.umd.edu/resource/housing-requirements) recomienda cubrir las ventanas con malla metálica de abertura de media pulgada, aproximadamente 12,7 mm, y mantener una ventilación adecuada. Es una referencia de alojamiento: no demuestra que esa abertura impida el paso de todo animal. El diámetro del alambre, la fijación y las juntas también deben entrar en tu elección.
 
+La guía [Small Scale Poultry Housing de Penn State Extension](https://extension.psu.edu/small-scale-poultry-housing/) describe, para un corral exterior, enterrar el alambre al menos 12 pulgadas y doblarlo hacia fuera unas 6 pulgadas como una barrera frente a la mayoría de los animales que excavan. La guía lo presenta como una opción de diseño, no como garantía universal: el terreno, las uniones y el montaje cambian el resultado.
+
 ## Elegir malla según la función
 
 No compares solo los metros del rollo. Distingue la malla metálica de una red de cubierta y revisa qué declara el fabricante para cada uso. La [guía de protección frente a depredadores de Meyer Hatchery](https://meyerhatchery.zendesk.com/hc/en-us/articles/29414283183885-Predator-Proofing-Your-Coop-and-Run) diferencia la tela gallinera de la malla metálica de abertura pequeña y recomienda asegurar esta última con tornillos y arandelas.
 
-La barrera contra excavación y la protección superior resuelven entradas distintas. El diseño debe adaptarse al terreno y a la instalación. No conviertas una medida de enterrado o de faldón en una garantía universal.
+La barrera contra excavación y la protección superior resuelven entradas distintas. Penn State Extension recomienda considerar una cubierta de malla o red sobre el corral frente a halcones y búhos; si el recinto no es seguro frente a depredadores, aconseja encerrar las aves antes de oscurecer. [Oregon State University Extension](https://extension.oregonstate.edu/es/node/226506/printable/print) también aconseja poder cerrar y asegurar el gallinero de noche y describe una barrera enterrada frente a excavadores. Son recomendaciones atribuidas a esas guías, no una medida universal ni una promesa de impedir ataques.
 
-Si necesitas material, lleva anotados el ancho, el largo, las aberturas y el tipo de soporte. Comprueba en la ficha del fabricante la función del producto antes de comprar.
+Antes de comparar opciones, anota el ancho, el largo, las aberturas y el tipo de soporte disponibles. Contrasta que la barrera elegida corresponda a la función y al montaje previstos.
 
 ## Puerta manual o automática: qué comprobar
 
@@ -58,10 +63,10 @@ No hace falta comprar una puerta automática para seguir una rutina de cierre ma
 
 ## Una revisión al cerrar
 
-Cuenta las aves y comprueba la puerta, el acceso al nidal y cualquier reparación pendiente. Retira derrames de alimento y revisa su almacenamiento: el pienso accesible fuera del gallinero atrae de noche a los mismos animales que luego fuerzan la malla.
+Cuenta las aves y comprueba la puerta, el acceso al nidal y cualquier reparación pendiente. Retira derrames y evita dejar alimento accesible fuera del gallinero; esto forma parte de la rutina, pero no sustituye el cierre ni la revisión de barreras.
 
 Anota las tareas en la [lista y calendario de la granja](https://granjarentable.com/lista.html). Una revisión programada te ayuda a recordar el trabajo, pero una rotura observada requiere atención sin esperar a la siguiente fecha.
 
 ## Continúa con la instalación completa
 
-Para valorar el alojamiento en conjunto, consulta [cómo preparar un gallinero](https://granjarentable.com/blog/construir-gallinero-casero.html). No hemos ensayado físicamente todos los equipos ni atribuido un porcentaje de reducción de ataques: la protección real sale de cerrar cada hueco de tu instalación, no de una sola compra.
+Para valorar el alojamiento en conjunto, consulta [cómo preparar un gallinero](https://granjarentable.com/blog/construir-gallinero-casero.html). No hemos ensayado físicamente todos los equipos ni atribuido un porcentaje de reducción de ataques: la protección depende del conjunto, del mantenimiento y de las condiciones locales, no de una sola barrera.
