@@ -454,7 +454,7 @@ $("registro").addEventListener("submit",async e=>{
 $("borrar").addEventListener("click",()=>{
  const date=$("registro").elements.date.value, current=lot();
  if(!current?.rows.some(r=>r.date===date)){announce("Ese día no tiene registro.");return;}
- if(!confirm("¿Eliminar el registro del "+date+"?"))return;
+ if(!confirm("¿Eliminar la anotación del "+date+" en el lote activo?"))return;
  const next=copy(state), l=next.lots.find(x=>x.id===next.active);
  l.rows=l.rows.filter(r=>r.date!==date);save(next,"Registro eliminado.");
 });
