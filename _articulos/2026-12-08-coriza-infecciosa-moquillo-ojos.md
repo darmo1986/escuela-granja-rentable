@@ -1,51 +1,70 @@
 ---
-titulo: "Coriza infecciosa: moquillo y ojos hinchados"
-titulo_seo: "Coriza infecciosa: moquillo y ojos hinchados"
-descripcion: "Qué signos hacen sospechar coriza infecciosa en gallinas, por qué los síntomas solos no confirman el diagnóstico y qué hacer para frenar el contagio."
+titulo: "Coriza infecciosa en gallinas: signos y consulta veterinaria"
+titulo_seo: "Coriza infecciosa en gallinas: signos y consulta veterinaria"
+descripcion: "Signos que pueden acompañar a la coriza en gallinas, por qué no confirman un diagnóstico y qué información compartir con el veterinario."
 categoria: salud
 fecha: 2026-12-08
 borrador: false
-imagen: "img/blog/codornices-senales-enfermedad.webp"
-imagen_og: "img/blog/codornices-senales-enfermedad-og.webp"
-imagen_alt: "Gallina observada de cerca para detectar moquillo, ojos hinchados y otros signos de enfermedad respiratoria"
-actualizado: 2026-12-17
+imagen: "img/blog/calor-tropical-amoniaco-gallinero.webp"
+imagen_og: "img/blog/calor-tropical-amoniaco-gallinero-og.webp"
+imagen_alt: "Gallinas marrones junto a un bebedero en un gallinero; fotografía contextual, no diagnóstica"
+actualizado: 2026-12-25
 autor: "Equipo editorial de Granja Rentable"
+sin_promociones: true
 fuentes:
-  - "Manual de veterinaria de MSD, «Coriza infecciosa» (aves de corral): etiología, transmisión, diagnóstico por cultivo o PCR y control."
+  - "Manual de veterinaria de MSD, «Coriza infecciosa»: agente, signos, transmisión, diagnóstico diferencial y confirmación."
+  - "Manual de veterinaria de MSD, «Exploración física de las aves de traspatio»: observación a distancia y señales de urgencia."
+  - "Texas A&M Veterinary Medical Diagnostic Laboratory, «Infectious coryza in chickens»: signos, portadores y diagnósticos diferenciales."
 relacionados:
   - micoplasmosis-aviar
   - bronquitis-infecciosa-gallinas
-  - cuarentena-gallinas-nuevas
+  - enfermedades-comunes-gallinas
 ---
 
-Si una gallina amanece con la cara hinchada, los ojos llorosos y secreción nasal, una de las sospechas es la coriza infecciosa. Es una enfermedad respiratoria bacteriana muy contagiosa que rara vez mata por sí sola, pero deja a las aves tocadas durante semanas y puede quedarse en el gallinero si no se actúa con orden. Este artículo es información general para saber qué observar y qué contar al veterinario: no es un diagnóstico.
+La coriza infecciosa es una enfermedad respiratoria de los pollos causada por la bacteria *Avibacterium paragallinarum*, según el [Manual de veterinaria de MSD](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa). Algunas señales que pueden aparecer son menor actividad, secreción nasal, estornudos e hinchazón de la cara. En gallinas ponedoras también puede disminuir el consumo de alimento o agua y reducirse la producción de huevos.
 
-## Qué es y cómo se comporta
+Esos signos no bastan para saber qué enfermedad tiene un ave. La información siguiente sirve para observar y explicar lo que ocurre, no para diagnosticar ni indicar tratamientos. Juan es creador de contenido educativo, no veterinario; para valorar un caso concreto, consulta a un profesional de sanidad aviar de tu zona.
 
-Según el [Manual de veterinaria de MSD, apartado de coriza infecciosa](https://www.msdvetmanual.com/es/aves-de-corral/coriza-infecciosa/coriza-infecciosa), la causa es la bacteria *Avibacterium paragallinarum*. El periodo de incubación es corto, de 1 a 3 días, y el curso típico de la enfermedad dura de 2 a 3 semanas. Las aves portadoras sanas o enfermas crónicas son el reservorio de la infección: una gallina recuperada en apariencia puede seguir siendo la fuente del siguiente brote.
+## Signos que pueden aparecer, pero no confirman la causa
 
-## Signos que hacen sospecharla
+El MSD describe variaciones en los signos: algunos pollos muestran menor actividad, secreción nasal y una hinchazón facial leve; en otros puede ser más marcada. También pueden reducirse el consumo de alimento y agua, y la puesta. No todas las aves presentan el mismo conjunto de señales, y su intensidad no permite confirmar coriza por observación casera.
 
-En la forma leve puede haber solo apatía, secreción nasal serosa y una ligera hinchazón facial. En los casos más claros aparecen estornudos, secreción que se espesa, hinchazón bajo los ojos que puede impedir que el ave abra el ojo por completo y caída del consumo de alimento y agua; en ponedoras, la producción de huevos puede reducirse considerablemente. En los machos adultos el edema puede extenderse a las barbillas.
+No uses el olor de una secreción como criterio para confirmar coriza. El [Manual de MSD](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa) enumera diagnósticos diferenciales como micoplasmosis, cólera aviar, laringotraqueítis, Newcastle y bronquitis infecciosa, entre otros. La [micoplasmosis aviar](micoplasmosis-aviar.html) y la [bronquitis infecciosa en gallinas](bronquitis-infecciosa-gallinas.html) tienen sus propias explicaciones; comparar síntomas en una página web no sustituye una evaluación profesional.
 
-Ninguno de estos signos, ni siquiera juntos, confirma la coriza. El mismo manual señala que el diagnóstico se hace por cultivo bacteriano o por PCR, y que hay enfermedades parecidas que entran en el diagnóstico diferencial, como la micoplasmosis, el cólera aviar, la bronquitis infecciosa o la falta de vitamina A. Por eso la [micoplasmosis aviar](micoplasmosis-aviar.html) y la coriza pueden confundirse en el corral: distinguirlas es trabajo del veterinario con muestras, no del ojo.
+El MSD indica que la confirmación se realiza mediante pruebas de laboratorio, como PCR o cultivo bacteriano. El veterinario decide si hacen falta y cómo orientar la evaluación. No recolectes muestras ni manipules secreciones para intentar confirmar la enfermedad por tu cuenta.
 
-## Cómo se contagia
+## Alcance por especie
 
-El MSD describe la transmisión por contacto directo o indirecto, por gotitas en el aire y por el agua de bebida contaminada. Una ave enferma que bebe contamina el bebedero para todas las demás, y la bacteria también se mueve en las manos, la ropa y los utensilios que pasan de un corral a otro sin lavar.
+El Manual de MSD describe la coriza infecciosa como una enfermedad de pollos. Señala que algunos reportes en codornices probablemente corresponden a cuadros parecidos causados por otra bacteria. Por eso, no conviene aplicar automáticamente el nombre de coriza infecciosa a signos respiratorios de codornices; consulta a un veterinario con experiencia en aves.
 
-El detonante clásico es meter aves nuevas sin cuarentena: llegan sanas en apariencia, incuban la enfermedad y a los pocos días estornuda medio gallinero. Por eso la [cuarentena para gallinas nuevas](cuarentena-gallinas-nuevas.html) no es un trámite, sino la barrera que evita la mayoría de estos brotes. El frío, la humedad y la ventilación pobre no causan la coriza, pero hacen que pegue más fuerte y dure más.
+## Qué observar sin manipular las aves
 
-## Qué hacer ante un brote
+Observa a las aves a cierta distancia, en su comportamiento habitual. La guía del [MSD sobre exploración física de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio) recomienda empezar por observar la conducta y el aspecto desde lejos. Para conversar con el veterinario, anota lo que puedas ver sin perseguirlas ni sujetarlas:
 
-Separa a las aves con síntomas a un corral aparte, con su propio bebedero y comedero, y anota cuántas son, desde cuándo y cómo evolucionan: ese registro es lo que el veterinario te pedirá. Cambia el agua a diario y limpia los bebederos: el agua contaminada es la vía de contagio más rápida dentro del grupo.
+- Cuándo notaste el primer cambio y cómo ha variado desde entonces.
+- Cuántas aves parecen afectadas y si los signos aparecieron en más de una.
+- Qué señales observas a distancia: menor actividad, estornudos, secreción nasal o hinchazón facial.
+- Si notas cambios en el consumo de agua o alimento, o en la puesta del lote.
+- Si hubo incorporaciones o movimientos recientes de aves, o cambios en el grupo y su entorno.
 
-Atiende primero a las sanas y después a las enfermas, lavándote las manos y cambiando el calzado entre un grupo y otro. Estos gestos de [bioseguridad básica](bioseguridad-10-puntos-granja.html) son los que cortan la cadena de contagios mientras se confirma qué es.
+El MSD describe transmisión por contacto directo o indirecto, gotitas transportadas por el aire y agua de bebida contaminada; también indica que puede haber aves portadoras sin signos evidentes. Texas A&M Veterinary Medical Diagnostic Laboratory también documenta portadores después de la recuperación. Estos datos explican por qué conviene contar al veterinario el contexto del lote; no permiten identificar quién contagió a quién ni diagnosticar el caso.
 
-Consulta al veterinario para confirmar el diagnóstico y decidir el tratamiento: el manual indica que el tratamiento antimicrobiano inmediato con cuidados de apoyo puede reducir los signos, pero el medicamento y su pauta los elige el profesional, entre otras cosas porque hay cepas resistentes. No mediques por tu cuenta con restos de otros tratamientos, y no mezcles aves en recuperación con el grupo sano hasta que el veterinario lo autorice, porque pueden quedar como portadoras.
+## Cuándo pedir ayuda
 
-## Prevenir la próxima vez
+Si observas signos respiratorios o hinchazón facial, consulta a un veterinario en vez de esperar a que aparezca un signo que parezca “típico”. Indica si afecta a una o varias aves y si cambió la puesta o el consumo. Si notas dificultad respiratoria extrema o debilidad marcada, busca atención veterinaria urgente; el MSD enumera estas señales entre las urgencias en aves de traspatio.
 
-La prevención es el control real de esta enfermedad: el MSD la resume en buenas prácticas de manejo, bioseguridad y, en zonas donde la coriza es habitual, vacunación. Compra aves solo de orígenes con buen estado sanitario, respeta siempre la cuarentena de las nuevas y mantén separados por edades los grupos cuando sea posible, sin compartir utensilios entre corrales sin desinfectar.
+Un ejemplo: una gallina presenta secreción nasal y la cara hinchada. La descripción puede ser compatible con distintas enfermedades, así que no la etiquetes como coriza por su aspecto. Anota lo que ves sin acercarte ni sujetarla y contacta al profesional. Si además otras aves muestran cambios o baja el consumo del lote, comunícalo como parte del mismo contexto, no como prueba de un diagnóstico.
 
-Si el brote se repite cada temporada, habla con el veterinario sobre la vacunación: las vacunas de coriza protegen frente a las serovariedades que incluyen, y elegir la adecuada también es decisión profesional. Registrar qué aves enfermaron y cuándo te ayuda a decidir si compensa vacunar o renovar el lote.
+## Qué evitar
+
+Esta guía no prescribe medicamentos, remedios caseros ni vacunas. No ofrece dosis, calendarios, tratamientos, periodos de aislamiento ni rutinas de limpieza; las decisiones sanitarias dependen de la valoración veterinaria del caso.
+
+Para ampliar el contexto general, revisa la página de [enfermedades comunes de las gallinas](../enfermedades.html). Sus fichas ayudan a organizar preguntas, pero tampoco sustituyen al veterinario ni confirman por sí solas una enfermedad.
+
+**Alcance de la imagen:** la fotografía muestra un grupo de gallinas en un gallinero; es una imagen contextual, no un registro de un caso diagnosticado de coriza.
+
+## Fuentes consultadas
+
+- [Manual de veterinaria de MSD: Coriza infecciosa](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa), revisión completa y actualización de septiembre de 2024.
+- [Manual de veterinaria de MSD: Exploración física de las aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
+- [Texas A&M Veterinary Medical Diagnostic Laboratory: Infectious coryza in chickens](https://tvmdl.tamu.edu/case-studies/infectious-coryza-in-chickens/), 12 de agosto de 2024.
