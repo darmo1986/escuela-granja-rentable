@@ -161,7 +161,7 @@
     },
     {
       "id": 14,
-      "pregunta": "¿Cuánto dura la cuarentena recomendada para aves nuevas compradas?",
+      "pregunta": "Según los CDC de Estados Unidos, ¿cuál es el tiempo mínimo recomendado para mantener a las aves nuevas separadas del lote?",
       "opciones": [
         "30 días",
         "2 días",
@@ -169,79 +169,79 @@
         "6 meses"
       ],
       "correcta": 0,
-      "explicacion": "El Departamento de Agricultura de EE. UU. recomienda 30 días con revisión diaria."
+      "explicacion": "Los CDC recomiendan al menos 30 días de separación. Es una recomendación de bioseguridad. Comprueba los requisitos de tu localidad."
     },
     {
       "id": 15,
-      "pregunta": "¿En qué orden debes atender a las aves cada día?",
+      "pregunta": "¿Cómo organizas el cuidado del lote habitual y del grupo recién llegado?",
       "opciones": [
-        "Enfermería, cuarentena y luego las sanas",
-        "Da igual el orden",
-        "Primero la cuarentena, luego la enfermería",
-        "Primero las sanas, después la cuarentena y por último la enfermería"
+        "Usas los mismos bebederos para ambos grupos",
+        "Alternas entre grupos para comparar cuánto comen",
+        "Juntas los dos grupos durante el reparto del alimento",
+        "Atiendes primero al lote habitual y usas equipo exclusivo para la cuarentena"
       ],
       "correcta": 3,
-      "explicacion": "Así no llevas gérmenes de las aves enfermas o nuevas al lote sano."
+      "explicacion": "La Universidad de California en Davis recomienda visitar al grupo en cuarentena al final y reservarle equipo propio. Las aves pueden parecer sanas y transmitir enfermedades."
     },
     {
       "id": 16,
-      "pregunta": "¿Cuál de estas es una causa típica de picaje y canibalismo?",
+      "pregunta": "Aparece picaje después de un cambio de manejo. ¿Qué conviene revisar?",
       "opciones": [
-        "Tener espacio de sobra",
-        "Hacinamiento, luz demasiado intensa y alimento pobre en proteína o sal",
-        "Dar agua fresca",
-        "Poner perchas"
+        "Solo el color de las plumas",
+        "Los cambios recientes, el espacio y el acceso al agua y al alimento",
+        "Únicamente la edad del gallo",
+        "Solo la cantidad de huevos de ese día"
       ],
       "correcta": 1,
-      "explicacion": "También el aburrimiento, el calor, la falta de comederos y cualquier herida que sangre."
+      "explicacion": "La guía británica de bienestar de ponedoras recomienda investigar los cambios del entorno y del manejo. La coincidencia en el tiempo no prueba una causa."
     },
     {
       "id": 17,
-      "pregunta": "Ves una gallina con una herida que sangra. ¿Qué haces primero?",
+      "pregunta": "Una gallina sangra y las demás la picotean. ¿Qué haces primero?",
       "opciones": [
-        "La dejas en el lote para que se cure sola",
-        "Subes la luz para verla mejor",
-        "La sacas a la enfermería, le cubres la herida y limpias la sangre",
-        "Le das más grano"
+        "Esperar al recuento del día siguiente",
+        "Contar los huevos antes de intervenir",
+        "Protegerla de nuevas agresiones y pedir atención veterinaria inmediata",
+        "Completar el registro semanal de consumo"
       ],
       "correcta": 2,
-      "explicacion": "La sangre atrae a todo el lote; hay que aislarla y tapar el rojo."
+      "explicacion": "El Real Decreto 348/2000 de España contempla la atención inmediata y la separación cuando sea necesaria. Ante sangrado y nuevas agresiones, pide ayuda veterinaria sin demora."
     },
     {
       "id": 18,
-      "pregunta": "Durante un brote de picaje, ¿qué nivel de luz recomiendan los expertos?",
+      "pregunta": "¿Qué información le sirve al veterinario para investigar un episodio de picaje?",
       "opciones": [
-        "Luz suave, de unos 5 a 10 lux",
-        "Luz muy intensa todo el día",
-        "Oscuridad total las 24 horas",
-        "Luz blanca de más de 100 W"
+        "Cuándo empezó, cuántas aves están afectadas y qué cambios hubo en el gallinero",
+        "Solo el promedio anual de puesta",
+        "El color de los huevos de la última semana",
+        "Solo el número de aves que se compraron al inicio"
       ],
       "correcta": 0,
-      "explicacion": "Lo justo para leer un periódico; si hay lámparas de calor, que sean rojas."
+      "explicacion": "La guía británica de bienestar de ponedoras aconseja registrar e investigar los episodios. El momento de aparición, las aves afectadas y los cambios recientes ayudan a describir el caso."
     },
     {
       "id": 19,
-      "pregunta": "¿Por qué el hacinamiento favorece la coccidiosis y las lesiones de patas?",
+      "pregunta": "¿Qué observación señala un problema de acceso al agua?",
       "opciones": [
-        "Porque las aves comen menos alimento",
-        "Porque baja la temperatura",
-        "No tiene relación",
-        "Porque moja la cama y sube el amoníaco"
+        "Todas las aves pueden acercarse a beber",
+        "Hay cama seca alrededor del bebedero",
+        "Se renovó el agua y los bebederos funcionan",
+        "Varias aves intentan beber y otras les impiden llegar al bebedero"
       ],
       "correcta": 3,
-      "explicacion": "Más excremento y agua derramada: cama húmeda, amoníaco, coccidios y dermatitis plantar."
+      "explicacion": "La guía británica de bienestar de ponedoras indica que todas deben poder acceder al agua y al alimento. Observa si alguna se queda sin acceso."
     },
     {
       "id": 20,
-      "pregunta": "¿Cuál de estas señales indica que tu gallinero está por encima de su capacidad?",
+      "pregunta": "Notas plumas rotas y olor a amoníaco. ¿Qué puedes concluir?",
       "opciones": [
-        "Todas comen a la vez sin problema",
-        "Olor a amoníaco, plumas rotas en la espalda y huevos en el suelo",
-        "La cama está seca y suelta",
-        "Las bajas han bajado"
+        "Se conoce la causa exacta de la pérdida de plumas",
+        "Hay que revisar el ambiente, el espacio y el comportamiento del grupo",
+        "El alimento es la única causa posible",
+        "Es posible calcular cuántas aves sobran con esas dos señales"
       ],
       "correcta": 1,
-      "explicacion": "Con dos o más señales de sobrecarga, quita aves o amplía."
+      "explicacion": "La guía británica de bienestar de ponedoras trata el picaje y la calidad del aire como aspectos que deben investigarse. No hay un número de señales que determine por sí solo cuántas aves caben."
     }
   ]
 }
