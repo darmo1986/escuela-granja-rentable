@@ -374,7 +374,7 @@ def indice(html, fichas, medios, razas):
 def enlazar_razas(texto):
     parrafo = ('<p><a href="pollos-engorde.html">Pollos de engorde</a>: ocho fichas '
                "(Ross 708, Cobb 500, Arbor Acres Plus, Indian River, Hubbard Efficiency Plus, "
-               "Hubbard Redbro, Sasso y Kuroiler).</p>\n")
+               "Hubbard Redbro y JA57, Sasso y Kuroiler).</p>\n")
     ancla = '<p><a href="#razas-gallinas">Ir a las 20 fichas de razas de gallinas</a>.</p>\n'
     if parrafo not in texto:
         if ancla not in texto:

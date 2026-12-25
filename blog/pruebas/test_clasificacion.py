@@ -86,8 +86,11 @@ class Etiquetas(unittest.TestCase):
         ]
         nav = g.ruta_profesional(datos)
         self.assertEqual(nav.count("<li>"), 3)
+        self.assertIn('<h2 id="rutas-profesionales">Material y equipos · Datos del lote · Zona académica</h2>', nav)
+        solo_zona = g.ruta_profesional(datos[:1])
+        self.assertIn('<h2 id="rutas-profesionales">Zona académica</h2>', solo_zona)
         self.assertLess(nav.index("Alimentación"), nav.index("A &lt; B"))
-        self.assertLess(nav.index("A &lt; B"), nav.index("Zona"))
+        self.assertLess(nav.index("A &lt; B"), nav.index(">Zona</a>"))
         self.assertNotIn("Clima", nav)
         self.assertEqual(g.ruta_profesional(datos, "codornices").count("<li>"), 3)
         self.assertFalse(g.ruta_profesional(datos, "gallos"))
