@@ -11,9 +11,10 @@
       "poster": "img/pollos/broiler-blanco-comercial.webp",
       "vw": 1280,
       "vh": 720,
-      "video_alt": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa, no corresponde a la línea concreta)",
-      "video_titulo": "Vídeo ilustrativo",
-      "video_credito": {"envato": true}
+      "video_alt": "Clip de pollos de engorde blancos",
+      "video_titulo": "Vídeo de pollos de engorde blancos",
+      "video_credito": {"envato": true},
+      "video_credit_label": "Crédito del vídeo"
     }
   },
   "fichas": {
@@ -22,11 +23,11 @@
       "h1": "Pollo Ross 708",
       "perfil": "blanco",
       "foto": "img/pollos/ross-708.webp",
-      "alt": "Retrato cercano de un pollo de engorde blanco (foto ilustrativa; no identifica una línea genética concreta)",
-      "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
+      "alt": "Retrato cercano de un pollo de engorde blanco",
+      "pie": "Ross 708: línea de pollo de engorde blanco; retrato cercano del ave",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "credito": {"autor": "Alexas Fotos", "licencia": "Licencia Pexels", "licencia_url": "https://www.pexels.com/license/", "fuente": "https://www.pexels.com/photo/close-up-shot-of-a-broiler-chicken-7269131/", "nota": "Foto ilustrativa; recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "cobb-500": {
@@ -34,11 +35,11 @@
       "h1": "Pollo Cobb 500",
       "perfil": "blanco",
       "foto": "img/pollos/cobb-500.webp",
-      "alt": "Lote de pollos de engorde blancos en una nave avícola (foto ilustrativa; no identifica una línea genética concreta)",
-      "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
+      "alt": "Lote de pollos blancos de engorde en una nave avícola",
+      "pie": "Cobb 500: lote de pollos de engorde blancos en nave",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "credito": {"autor": "Tanvir Khondokar", "licencia": "Licencia Pexels", "licencia_url": "https://www.pexels.com/license/", "fuente": "https://www.pexels.com/photo/chickens-on-a-poultry-farm-26625882/", "nota": "Foto ilustrativa; recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "arbor-acres-plus": {
@@ -46,11 +47,11 @@
       "h1": "Pollo Arbor Acres Plus",
       "perfil": "blanco",
       "foto": "img/pollos/arbor-acres-plus.webp",
-      "alt": "Pollitos de engorde blancos en una criadora (foto ilustrativa; no identifica una línea genética concreta)",
-      "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
+      "alt": "Pollitos de engorde blancos en una criadora",
+      "pie": "Arbor Acres Plus: pollitos de broiler blanco en criadora",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "credito": {"autor": "Earthdirt", "licencia": "CC BY 3.0", "licencia_url": "https://creativecommons.org/licenses/by/3.0/deed.en", "fuente": "https://commons.wikimedia.org/wiki/File:Cornish_Rock_broiler_chicks.JPG", "nota": "Adaptación: recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "indian-river": {
@@ -58,11 +59,11 @@
       "h1": "Pollo Indian River",
       "perfil": "blanco",
       "foto": "img/pollos/indian-river.webp",
-      "alt": "Pollos blancos de engorde en una estructura exterior de malla (foto ilustrativa; no identifica una línea genética concreta)",
-      "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
+      "alt": "Pollos de engorde blancos en un recinto exterior de malla",
+      "pie": "Indian River: pollos de engorde blancos en un recinto exterior",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "credito": {"autor": "Amrithraj", "licencia": "CC BY-SA 3.0", "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en", "fuente": "https://commons.wikimedia.org/wiki/File:Broiler_Chicken_kept_outside_of_a_Chicken_Shop_in_India.jpg", "nota": "Adaptación compartida bajo CC BY-SA 3.0: recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "hubbard-efficiency-plus": {
@@ -70,11 +71,11 @@
       "h1": "Pollo Hubbard Efficiency Plus",
       "perfil": "blanco",
       "foto": "img/pollos/hubbard-efficiency-plus.webp",
-      "alt": "Pollos de engorde blancos junto a un comedero circular rojo (foto ilustrativa; no identifica una línea genética concreta)",
-      "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
+      "alt": "Pollos blancos de engorde junto a un comedero circular rojo",
+      "pie": "Hubbard Efficiency Plus: genética de reproductoras; broilers blancos junto al comedero",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-23",
       "credito": {"autor": "raja j", "licencia": "Licencia Pexels", "licencia_url": "https://www.pexels.com/license/", "fuente": "https://www.pexels.com/photo/food-bird-dinner-animal-17064389/", "nota": "Foto ilustrativa; recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "hubbard-redbro-ja57": {

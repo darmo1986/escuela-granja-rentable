@@ -212,7 +212,8 @@ def bloque_video(medio, credito_html, esc):
         f'poster="../{medio["poster"]}" aria-label="{esc(medio["video_alt"])}" '
         f'style="width:100%;height:auto;border-radius:12px;background:#000">\n'
         f'<source src="../{medio["video"]}" type="video/mp4">\n</video>\n'
-        f'<figcaption>{esc(medio["video_alt"])}. {credito_html(medio["video_credito"], "Vídeo")}</figcaption>\n'
+        f'<figcaption>{esc(medio["video_alt"])}. '
+        f'{credito_html(medio["video_credito"], medio.get("video_credit_label", "Vídeo"))}</figcaption>\n'
         f"</figure>"
     )
 
@@ -431,15 +432,17 @@ def comprobar(medios, fichas):
             for fig in re.findall(r"<figure class=\"enf-fig raza-foto\">.*?</figure>", main, flags=re.S):
                 caption = re.search(r"<figcaption[^>]*>(.*?)</figcaption>", fig, flags=re.S)
                 caption_text = re.sub(r"<[^>]+>", " ", caption.group(1)) if caption else ""
-                if MARCAS_PIE.search(caption_text):
-                    errores.append(f"{slug}: el pie de la foto nombra la línea")
-                if "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)" not in fig:
-                    errores.append(f"{slug}: falta el pie de la foto")
+                if m["nombre"] not in caption_text:
+                    errores.append(f"{slug}: el pie de la foto no identifica la ficha")
+                if "Foto:" not in caption_text or m["credito"]["fuente"] not in fig:
+                    errores.append(f"{slug}: falta la fuente de la foto")
+                if m["credito"]["licencia_url"] not in fig:
+                    errores.append(f"{slug}: falta la licencia de la foto")
             video = re.search(r"<figure class=\"enf-fig raza-video\">.*?</figure>", main, flags=re.S)
             if not video or MARCAS_PIE.search(video.group(0)):
                 errores.append(f"{slug}: el vídeo nombra la línea o no está")
-            if video and "no corresponde a la línea concreta" not in video.group(0):
-                errores.append(f"{slug}: falta el pie del vídeo")
+            if video and "Crédito del vídeo" not in video.group(0):
+                errores.append(f"{slug}: el crédito del vídeo no está separado del crédito de la foto")
         if m.get("video"):
             if not re.search(r"<video controls muted playsinline preload=\"none\"", main):
                 errores.append(f"{slug}: el vídeo no lleva los atributos de las razas")
