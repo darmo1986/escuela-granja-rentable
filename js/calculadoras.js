@@ -45,7 +45,7 @@
       lines.push("Por docena (12 huevos): " + money((total / huevos) * 12) + ". Es el coste del pienso que escribiste, no el beneficio ni el resto de gastos.");
     }
     if (carne > 0) lines.push("Por kilo producido: " + money(total / carne) + ".");
-    if (!(huevos > 0) && !(carne > 0)) return { error: "Escribe huevos o kilos producidos." };
+    if (!(huevos > 0) && !(carne > 0)) return { error: "Indica una cantidad mayor que cero en Huevos enteros o en Kilos producidos." };
     lines.push("Si ese alimento es el 60 % del coste de insumos, el total de insumos ronda " + money(total / 0.6) + ". Si es el 80 %, ronda " + money(total / 0.8) + ". Es la cuenta de la cita de la FAO en L01, no un precio de tu granja.");
     return { text: lines.join(" ") };
   }
@@ -76,7 +76,7 @@
   }
   function reserva(disponible, diario, plazo) {
     if (!Number.isFinite(disponible) || disponible < 0 || !Number.isFinite(diario) || diario <= 0 || !Number.isSafeInteger(plazo) || plazo < 1) {
-      return { error: "Revisa los kilos disponibles, el gasto diario (mayor que cero) y los días de margen (al menos uno)." };
+      return { error: "Indica el pienso disponible en kg (puede ser cero), un gasto diario mayor que cero y un número entero de días a partir de uno." };
     }
     var dias = disponible / diario;
     var umbral = diario * plazo;
@@ -89,9 +89,9 @@
     var dias = { gallina: 21, codorniz: 17, pato: 28, pavo: 28 };
     var d = dias[especie];
     if (!d) return { error: "Elige la especie." };
-    if (!window.GR_lista) return { error: "No se pudo calcular la fecha." };
+    if (!window.GR_lista) return { error: "No se cargó la herramienta para calcular la fecha de nacimiento. Vuelve a cargar la página." };
     var fin = window.GR_lista.addDays(iso, d);
-    if (!fin) return { error: "Elige el día en que pones los huevos." };
+    if (!fin) return { error: "Revisa el día de inicio de la incubación. Con esa fecha no se pudo calcular el nacimiento." };
     var nombres = { gallina: "Gallina", codorniz: "Codorniz", pato: "Pato", pavo: "Pavo" };
     var larga = window.GR_lista.fechaLarga || function (s) { return s; };
     return { text: nombres[especie] + ": " + d + " días. Si empiezas el " + larga(iso) + ", la fecha orientativa es " + larga(fin) + "." };

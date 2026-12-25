@@ -99,9 +99,9 @@ function validate(raw, mode) {
     clean[key] = n;
    }
    if (mode === "huevos" && clean.noAptos != null && (clean.huevos == null || clean.noAptos > clean.huevos))
-    throw Error("Los huevos no aptos no pueden superar los recogidos.");
+    throw Error("Si anotas huevos no aptos, indica también los huevos recogidos. Los no aptos no pueden superar el total recogido.");
    if (Boolean(clean.muestra) !== Boolean(clean.peso))
-    throw Error("Para registrar un pesaje, indica cuántas aves pesaste y su peso medio.");
+    throw Error("Para registrar el pesaje de la muestra, indica cuántas aves pesaste y su peso medio en gramos. Ambos valores deben ser mayores que cero.");
    return clean;
   }).sort((a,b)=>a.date.localeCompare(b.date));
   if (mode === "carne") {
