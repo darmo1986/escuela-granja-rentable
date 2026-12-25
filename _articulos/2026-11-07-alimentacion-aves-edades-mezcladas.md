@@ -13,12 +13,27 @@ relacionados:
   - alimentacion-gallos-adultos
   - reducir-desperdicio-pienso
   - pienso-iniciador-pollitos
-actualizado: 2026-12-17
+actualizado: 2026-12-22
 fuentes:
-  - "University of Georgia, UGA Extension: nutrición de la bandada de traspatio; por qué la edad y la finalidad determinan el alimento."
+  - "University of Georgia Cooperative Extension, Nutrition for the Backyard Flock: categorías de alimento por tipo y etapa de las aves."
+  - "University of Minnesota Extension, Raising layer chicks and pullets: ejemplos de transición entre iniciador, crecimiento y puesta."
+  - "University of Maryland Extension, Feeding the Flock: diferencias entre raciones y límites de los programas orientativos."
 ---
 
 Cuando conviven pollitos, pollitas y gallinas en puesta, un único comedero resulta cómodo para quien cuida el gallinero. Sin embargo, no garantiza que cada grupo reciba la formulación que necesita. La [guía de nutrición de bandadas de traspatio de la University of Georgia](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/) lo explica por la base: la edad y la finalidad del ave determinan el alimento, y el ejemplo clásico del choque es el calcio, porque el pienso de puesta lo lleva alto para la cáscara y ese exceso daña a pollitos y pollitas que aún no ponen. La solución empieza por identificar grupos y controlar quién llega a cada alimento.
+
+## Elige la ración por etapa y finalidad
+
+Empieza por identificar si cada grupo está creciendo, produce carne o ya está poniendo huevos. La tabla de UGA Extension distingue raciones de iniciación, crecimiento y acabado para pollos de engorde; iniciación y crecimiento para pollitas de reemplazo; y alimento para gallinas en producción. Minnesota Extension ofrece un ejemplo de iniciador durante las primeras 6–8 semanas, alimento de crecimiento después y ración de puesta cuando empieza la producción. Esos calendarios describen programas concretos, no una edad universal para todas las estirpes y marcas.
+
+| Grupo | Qué mirar en la etiqueta | Por qué importa |
+| --- | --- | --- |
+| Pollitos y pollitas que aún crecen | Que el producto indique la etapa y el tipo de ave a los que va dirigido. | Las guías de UGA y Maryland advierten que el alimento de puesta no corresponde a aves jóvenes; su nivel de calcio puede perjudicar el desarrollo óseo. |
+| Pollos de engorde | Que la ración corresponda a ese tipo de ave y a la fase indicada. | UGA separa iniciación, crecimiento y acabado para este tipo de ave. No es el mismo programa que el de las pollitas de reemplazo. |
+| Gallinas que ya ponen | Que el alimento esté formulado para ponedoras en producción. | Maryland señala que usar una ración de iniciación o crecimiento en gallinas ponedoras puede afectar la calidad de la cáscara. |
+| Grupos de varias etapas | Que cada ave llegue al alimento previsto, o que el fabricante indique expresamente que un producto sirve para todos los grupos presentes. | Minnesota recomienda separar y cuidar las aves por edad tanto como sea posible. Un acceso compartido puede hacer que un grupo consuma la ración de otro. |
+
+Si las edades se solapan, no mezcles sacos para improvisar una fórmula común. Revisa las instrucciones del fabricante para cada producto. Si no queda claro qué aves cubre, consulta al proveedor técnico o a un servicio universitario de extensión avícola antes de usarlo como única ración.
 
 ## Haz un mapa del gallinero
 
@@ -59,5 +74,4 @@ No. El crecimiento y el mantenimiento adulto son situaciones distintas. Tienes u
 
 ## Fuentes
 
-La [guía de Georgia sobre nutrición de pequeñas bandadas](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/) explica por qué edad y finalidad importan. Para las fases iniciales, consulta [cómo elegir pienso de inicio](pienso-iniciador-pollitos.html). El mapa y las comprobaciones anteriores son una propuesta de organización, no una formulación nutricional.
-
+La [guía de Georgia sobre nutrición de pequeñas bandadas](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/) separa los alimentos por tipo y etapa. [Minnesota Extension](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets) describe un ejemplo de transición de pollita hasta la puesta. [Maryland Extension](https://extension.umd.edu/resource/feeding-flock) explica por qué no conviene intercambiar raciones destinadas a etapas distintas y aclara que sus programas son orientativos. Para las fases iniciales, consulta [cómo elegir pienso de inicio](pienso-iniciador-pollitos.html). El mapa y las comprobaciones anteriores son una propuesta de organización, no una formulación nutricional.
