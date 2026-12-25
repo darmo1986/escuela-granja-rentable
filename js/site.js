@@ -691,10 +691,10 @@
           entregarLista(msg, iso);
         } else if (tipo === "hojas") {
           if (msg) {
-            msg.textContent = "Listo. Aquí tienes tus 5 hojas de registro: ";
+            msg.textContent = "Listo. ";
             var enlaceHojas = document.createElement("a");
             enlaceHojas.href = "hojas/1-granja-rentable-5-hojas-de-registro.pdf";
-            enlaceHojas.textContent = "descargar el PDF";
+            enlaceHojas.textContent = "Descargar las 5 hojas de registro (PDF)";
             enlaceHojas.setAttribute("download", "");
             msg.appendChild(enlaceHojas);
             msg.appendChild(document.createTextNode(". Imprímelas y empieza hoy."));
@@ -740,7 +740,7 @@
     var txt = document.createElement("a");
     txt.href = URL.createObjectURL(new Blob([window.GR_lista.texto(iso)], { type: "text/plain;charset=utf-8" }));
     txt.download = "lista-granja-rentable.txt";
-    txt.textContent = "Descargar lista";
+    txt.textContent = "Descargar la lista de tareas del curso (TXT)";
     msg.appendChild(txt);
     var cal = window.GR_lista.ics(iso);
     if (cal) {
@@ -748,7 +748,7 @@
       var a = document.createElement("a");
       a.href = URL.createObjectURL(new Blob([cal], { type: "text/calendar;charset=utf-8" }));
       a.download = "incubacion-gallina.ics";
-      a.textContent = "Descargar calendario";
+      a.textContent = "Descargar el calendario de incubación de gallina (ICS)";
       msg.appendChild(a);
     }
   }
