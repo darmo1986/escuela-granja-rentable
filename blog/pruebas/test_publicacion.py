@@ -38,6 +38,7 @@ class Publicacion(unittest.TestCase):
             ruta = self.raiz / rel
             ruta.parent.mkdir(parents=True, exist_ok=True)
             ruta.write_text('<link rel="manifest" href="manifest.webmanifest">')
+        v.construir_sitemap(self.raiz)
 
     def tearDown(self):
         self.tmp.cleanup()
@@ -51,6 +52,7 @@ class Publicacion(unittest.TestCase):
     def test_detecta_exclusion_por_prefijo_de_alias_y_razas(self):
         for ruta in ('tienda.html', 'comparativas.html'):
             (self.raiz / ruta).unlink()
+        v.construir_sitemap(self.raiz)
         self.assertEqual(self.errores(), [
             'Falta una ruta que debe conservarse: tienda.html',
             'Falta una ruta que debe conservarse: comparativas.html',
@@ -65,6 +67,7 @@ class Publicacion(unittest.TestCase):
     def test_rechaza_articulo_o_categoria_ausente(self):
         (self.raiz / 'blog/tema.html').unlink()
         (self.raiz / 'blog/gallos.html').unlink()
+        v.construir_sitemap(self.raiz)
         self.assertEqual(len(self.errores()), 2)
 
     def test_rechaza_fuentes_internas_publicadas(self):

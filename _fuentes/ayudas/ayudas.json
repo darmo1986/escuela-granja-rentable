@@ -1,0 +1,2064 @@
+[
+  {
+    "id": "AY-ES-001",
+    "title": "Plan 2026 de seguros agrarios, líneas avícolas 406 y 407 (ES-MAPA-ENESA-47-2026-406/407)",
+    "country": "España",
+    "country_code": "ES",
+    "country_slug": "espana",
+    "territory": "España — cobertura nacional",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio y cobertura",
+        "value": "España, cobertura nacional del Plan, sujeta a requisitos técnicos de cada línea y a limitaciones territoriales que establezca su normativa. Comprende los territorios indicados en las notas de investigación; es una ayuda estatal, no municipal."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Cuadragésimo Séptimo Plan de Seguros Agrarios Combinados (Plan 2026)*, líneas 406 (seguro de explotación de ganado aviar de carne) y 407 (seguro de explotación de ganado aviar de puesta)."
+      },
+      {
+        "label": "Organismo",
+        "value": "Ministerio de Agricultura, Pesca y Alimentación, por medio de ENESA."
+      },
+      {
+        "label": "Elegibilidad y requisitos",
+        "value": "asegurados subvencionables en CIAS al entrar en vigor la póliza. Línea 406: explotaciones de engorde de pollos, pavos o codornices con código REGA y cumplimiento de normas aplicables; excluye autoconsumo, mataderos, operadores comerciales y explotaciones incumplidoras del programa nacional de control de Salmonella. Condición especial para pequeño productor: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "documentación adicional a póliza y datos de elegibilidad en CIAS: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "subvención aplicada a la prima del seguro, no crédito ni subvención libre en efectivo. Base del 17% para ambas líneas; máximo indicado de hasta 69% para línea 406, sujeto a características y reglas de cálculo, incluida deducción de 60 euros por beneficiario."
+      },
+      {
+        "label": "Estado al corte",
+        "value": "Plan 2026 vigente. Línea 406: suscripción abierta 01-06-2026–31-05-2027. Línea 407: inicio 01-06-2026; fecha final **no especificado en la convocatoria** consultada."
+      },
+      {
+        "label": "Ejecución",
+        "value": "línea 406, garantías desde la entrada en vigor de la póliza tras carencia hasta un año o baja del animal del SITRAN; plazo distinto de vigencia: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Recurrencia",
+        "value": "el archivo lo identifica como 47.º Plan; no se contabiliza recurrencia avícola adicional a partir de ese ordinal."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«las explotaciones ubicadas en el territorio nacional»; subvención base del 17% a seguros de ganado aviar de carne y de puesta; línea 406 para explotaciones destinadas «al cebo de pollos, pavos o codornices»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2025-27098",
+        "title": "Resolución del 47.º Plan, BOE-A-2025-27098"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/enesa/lineas_de_seguros/seguros_ganaderos/406_aviar_carne",
+        "title": "ENESA, línea 406"
+      },
+      {
+        "url": "https://www.mapa.gob.es/es/enesa/lineas_de_seguros/seguros_ganaderos/407_aviar_puesta",
+        "title": "ENESA, línea 407"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/enesa/030_lineas-de-seguros/030_seguros-ganaderos/406_aviar_carne/documentos/subvencion-de-enesa/2026/mayo/26_subv_aviar-carne.pdf",
+        "title": "subvención ENESA línea 406, 2026"
+      },
+      {
+        "url": "https://www.mapa.gob.es/dam/mapa/contenido/enesa/030_lineas-de-seguros/030_seguros-ganaderos/406_aviar_carne/documentos/orden_ministerial/2026/enero/boe-a-2025-8717.pdf",
+        "title": "Orden APA/416/2025"
+      }
+    ],
+    "source_note": ""
+  },
+  {
+    "id": "AY-ES-002",
+    "title": "Asesoramiento veterinario de ADSG, Intervención 7202.02 (Andalucía)",
+    "country": "España",
+    "country_code": "ES",
+    "country_slug": "espana",
+    "territory": "Andalucía",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "España, comunidad autónoma de Andalucía; incluye aves de corral."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Ayudas dirigidas al apoyo a la prestación de servicios de asesoramiento (Intervención 7202.02. Asesoramiento específico en sanidad y bienestar animal), ejercicio 2026*."
+      },
+      {
+        "label": "Organismo",
+        "value": "Dirección General de la Producción Agrícola y Ganadera, Consejería de Agricultura, Pesca, Agua y Desarrollo Rural de la Junta de Andalucía."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "ADSG oficialmente reconocidas e inscritas, con Programa de Asesoramiento y formación y veterinarios habilitados. El beneficio a productores avícolas es asesoramiento sobre sanidad y bienestar; incluye titulares de explotaciones de aves de corral."
+      },
+      {
+        "label": "Documentación",
+        "value": "Anexo I, declaraciones, NIF/estatutos/representación, acuerdo del órgano de gobierno, relación de ganaderos y códigos de explotación, programa, veterinarios y explotaciones asignadas, certificado de curso y criterios de valoración. Para el pago: solicitud, relación de titulares asesorados, acta de visita, informe y confirmación firmada."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "subvención del 100% del coste elegible; coste unitario 307,69 euros por asesoramiento y presupuesto máximo 3.200.000 euros. Cada asesoramiento incluye al menos una visita. La ayuda se financia a través de ADSG beneficiaria."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; solicitudes 27-06-2026–27-07-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "gastos subvencionables desde el día siguiente a publicación en BOJA hasta 31-12-2026."
+      },
+      {
+        "label": "Recurrencia",
+        "value": "no especificado en la convocatoria."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«especies […] aves de corral»; coste unitario «307,69 euros»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.juntadeandalucia.es/boja/2026/122/2.html",
+        "title": "Resolución BOJA 2026/122/2"
+      },
+      {
+        "url": "https://www.juntadeandalucia.es/servicios/procedimientos/detalle/25552.html",
+        "title": "procedimiento 25552"
+      }
+    ],
+    "source_note": "título documentado: «Resolución de 16 de junio de 2026, BOJA número 122»; , «Procedimiento 25552, asesoramiento específico en sanidad y bienestar animal»"
+  },
+  {
+    "id": "AY-ES-003",
+    "title": "Acción III.11 POSEI, huevos de gallina, campaña 2025 (Canarias)",
+    "country": "España",
+    "country_code": "ES",
+    "country_slug": "espana",
+    "territory": "Canarias",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "comunidad autónoma de Canarias."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Ayuda a la producción local de huevos de gallina, Acción III.11 del Programa Comunitario de Apoyo a las Producciones Agrarias de Canarias (POSEI), campaña 2025*."
+      },
+      {
+        "label": "Organismo",
+        "value": "Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria del Gobierno de Canarias."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "ganaderos individuales o agrupados que produzcan y comercialicen huevos de gallina en Canarias y cumplan admisibilidad. La ficha de la línea exige explotación de avicultura de puesta inscrita, condiciones sanitarias, bienestar, identificación y ambientales, venta acreditada y condición de agricultor activo."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria** consultada. La ficha de campaña 2026 no se atribuye a la convocatoria 2025."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "0,08 euros por docena producida y comercializada; complemento del 10% para jóvenes agricultores que cumplan la condición prevista; presupuesto BDNS 320.477 euros. Subvención, no crédito."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; recepción 15-01-2026–31-01-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "campaña productiva 2025; plazo individual distinto: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Recurrencia",
+        "value": "la ficha de campaña 2026 no concuerda en estado y fechas; no se cuenta como convocatoria recurrente verificada."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«fomentar la avicultura de puesta»; «0,08 euros por docena»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gobiernodecanarias.org/boc/2025/239/4139.html",
+        "title": "Extracto BOC-A-2025-239-4139"
+      },
+      {
+        "url": "https://www.infosubvenciones.es/bdnstrans/GE/es/convocatoria/870621",
+        "title": "BDNS 870621"
+      },
+      {
+        "url": "https://sede.gobiernodecanarias.org/sede/tramites/2480",
+        "title": "ficha de trámite"
+      }
+    ],
+    "source_note": "«Extracto de Orden de 21 de noviembre de 2025, BOC número 239»; , «Convocatoria BDNS 870621, POSEI huevos de gallina 2025»; , «Ayuda a la producción local de huevos de gallina, ficha de trámite»"
+  },
+  {
+    "id": "AY-ES-004",
+    "title": "Extensificación de explotaciones avícolas de puesta, convocatoria 2024 (Castilla-La Mancha)",
+    "country": "España",
+    "country_code": "ES",
+    "country_slug": "espana",
+    "territory": "Castilla-La Mancha",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "comunidad autónoma de Castilla-La Mancha."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Ayudas a inversiones destinadas a la extensificación de las explotaciones avícolas, apoyando la conversión del sistema de cría en jaulas a sistemas de cría ecológica, campera o en suelo; convocatoria 2024*."
+      },
+      {
+        "label": "Organismo",
+        "value": "Consejería de Agricultura, Ganadería y Desarrollo Rural de Castilla-La Mancha."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "personas físicas o jurídicas y explotaciones compartidas de CLM, inscritas en REGA antes del 01-01-2023 como gallinas de puesta en jaula; condiciones de actividad, programa sanitario, plan de inversiones y evaluación/ autorización ambiental según corresponda. Mantener actividad e inversión al menos cinco años."
+      },
+      {
+        "label": "Documentación",
+        "value": "solicitud normalizada Anexo I, plan de inversiones, evaluación o autorización ambiental y manifestación sobre Red Natura 2000 cuando corresponda. Relación completa: **no especificado en la convocatoria** consultada."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "intensidad base 50%; costes unitarios 19,60 euros por ave de puesta y 11,10 euros por recría; máximos de 800.000 euros por solicitud y 350.000 euros por unidad productiva. Subvención a inversión."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; solicitudes 02-07-2024–31-07-2024. No se comprobó convocatoria 2025–2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "hasta nueve meses desde notificación; no más allá del 31-07-2025; mantenimiento cinco años."
+      },
+      {
+        "label": "Recurrencia demostrada",
+        "value": "la orden declara que la línea se convocó en 2023 y vuelve a convocarse en 2024; esto no acredita vigencia en 2026."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«Convocar […] para el año 2024»; «se convocó en el año 2023 esta ayuda»; «19,6 euros/animal de puesta»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://docm.jccm.es/docm/verArchivoHtml.do?ruta=2024/07/01/html/2024_5294.html&tipo=rutaDocm",
+        "title": "Orden 109/2024, DOCM"
+      }
+    ],
+    "source_note": "título documentado: «Orden 109/2024, ayudas a inversiones de extensificación de explotaciones avícolas»"
+  },
+  {
+    "id": "AY-ES-005",
+    "title": "Vacunación frente a salmonela en avicultura de puesta, 2026 (Castilla y León)",
+    "country": "España",
+    "country_code": "ES",
+    "country_slug": "espana",
+    "territory": "Castilla y León",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "comunidad autónoma de Castilla y León."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Ayudas a la vacunación frente a salmonela en avicultura de puesta (2026)*."
+      },
+      {
+        "label": "Organismo",
+        "value": "Dirección General de Producción Agrícola y Ganadera, Consejería de Agricultura, Ganadería y Desarrollo Rural de Castilla y León."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "titulares de explotaciones de gallinas ponedoras *Gallus gallus* o ADSG avícolas; inscripción regional, censo comunicado y cumplimiento del programa nacional. Titulares PYME, obligaciones tributarias y de Seguridad Social al corriente y sin exclusiones de la orden."
+      },
+      {
+        "label": "Documentación",
+        "value": "solicitud Anexo I, documentos indicados en este, acreditación PYME y justificación de gasto con solicitud."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "a ADSG, 100% del gasto elegible justificado; a titular no integrado, 50%. Límite 0,04 euros/dosis/ave para vacuna monovalente y 0,08 para bivalente o monovalente efectiva frente a ambas. Gastos pagados antes de 31-12-2025."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; solicitudes 05-03-2026–24-03-2026; convocatoria cubre costes elegibles de 2025."
+      },
+      {
+        "label": "Ejecución",
+        "value": "período de costes 2025; compra y aplicación pagadas antes del 31-12-2025. Plazo posterior a concesión: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«manadas de gallinas ponedoras»; «Desde el 5 de marzo de 2026 hasta el 24 de marzo de 2026»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tramitacastillayleon.jcyl.es/web/jcyl/AdministracionElectronica/es/Plantilla100Detalle/1251181050732/Ayuda012/1285613951798/Propuesta",
+        "title": "Ficha oficial de trámite"
+      }
+    ],
+    "source_note": "«Ayudas a la vacunación frente a salmonela en avicultura de puesta, 2026»"
+  },
+  {
+    "id": "AY-ES-006",
+    "title": "Infraestructuras de bioseguridad avícola frente a aves silvestres, 2026 (Cataluña)",
+    "country": "España",
+    "country_code": "ES",
+    "country_slug": "espana",
+    "territory": "Cataluña",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Cataluña."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Ajuts de minimis destinats a la instal·lació d’infraestructures per a la millora de la bioseguretat de les aus de corral enfront de les aus salvatges, adreçades a la prevenció del contagi amb el virus de la grip aviària, per al 2026*."
+      },
+      {
+        "label": "Organismo",
+        "value": "Departament d’Agricultura, Ramaderia, Pesca i Alimentació de la Generalitat de Catalunya; Servei de Sanitat Animal."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "personas físicas, jurídicas o entidades titulares de explotaciones avícolas al aire libre, o explotaciones de repoblación cinegética con aves en voladeros o jaulas no protegidas, que instalen infraestructura; registro ganadero y demás requisitos sanitarios, bienestar y bioseguridad. Autoconsumo exceptuado de condición de empresa en crisis."
+      },
+      {
+        "label": "Documentación",
+        "value": "acreditación de representación cuando corresponda, escritura/estatutos cuando no consultables, representación legal cuando no conste y marca oficial; declaración responsable o acreditación."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "crédito máximo de 60.000 euros; máximo de 5.000 euros por beneficiario; subvención máxima del 80% de gasto elegible."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; solicitudes 01-09-2026–15-09-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«explotacions avícoles que crien les aus a l’aire lliure»; «quantia màxima […] 5.000 euros»; «80% de la despesa subvencionable»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://web.gencat.cat/ca/seu-electronica/tramitacio/24383-ajuts-a-la-instal-lacio-dinfraestructures-per-millorar-la-bioseg/mod/1",
+        "title": "Ficha de trámite Generalitat"
+      },
+      {
+        "url": "https://dogc.gencat.cat/ca/pdogc_canals_interns/pdogc_resultats_fitxa/?action=fitxa&documentId=1052556",
+        "title": "Resolución ARP/2897/2026, DOGC"
+      }
+    ],
+    "source_note": "título «Ajuts a la instal·lació d’infraestructures per millorar la bioseguretat en explotacions d’aviram»"
+  },
+  {
+    "id": "AY-ES-007",
+    "title": "Costes de prevención y erradicación de salmonelosis avícola, 2026 (Comunitat Valenciana)",
+    "country": "España",
+    "country_code": "ES",
+    "country_slug": "espana",
+    "territory": "Comunitat Valenciana",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Comunitat Valenciana; explotaciones destinatarias finales inscritas en REGA en la comunidad."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Solicitud de ayudas compensatorias por los costes de prevención y erradicación de salmonelosis en avicultura, ejercicio 2026*; código GVA 3268, SIA 211245."
+      },
+      {
+        "label": "Organismo",
+        "value": "Conselleria de Agricultura, Agua, Ganadería y Pesca de la Generalitat Valenciana; servicio competente en sanidad animal."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "asociaciones o agrupaciones de productores del sector avícola valenciano con servicios sanitarios, prevención, sacrificio o destrucción. Granjas finales PYME, activas, inscritas en REGA y cumplidoras de programas de Salmonella, bienestar y sanidad. Pago a asociación/agrupación para trasladar a explotaciones los servicios subvencionados."
+      },
+      {
+        "label": "Documentación",
+        "value": "solicitud, identidad de persona jurídica y representante cuando no se autorice consulta, acreditación tributaria/Seguridad Social cuando corresponda, relación de granjas, titular, REGA y censo, memoria y valoración del plan de servicios, datos bancarios."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "apoyo en especie mediante autocontrol, muestras/pruebas, bioseguridad, limpieza y desinfección, sacrificio/destrucción en casos previstos, compra y administración de vacunas. Hasta 80% de gastos aprobados; máximos 1 euro por gallina ponedora o reproductora y 0,10 euros por pollo o pavo de engorde."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada a nuevas solicitudes; fase de alegaciones/aportación documental habilitada en sede. Solicitudes 06-07-2026–24-07-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "servicios 16-10-2025–15-10-2026; justificación venció 15-10-2026."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«máximo del 80 % de los gastos subvencionables aprobados»; «1 euro por gallina ponedora o reproductora y 0,10 euros por pollo o pavo de engorde»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sede.gva.es/es/detall-tramit?id_proc=3268",
+        "title": "Ficha y solicitud GVA 3268"
+      },
+      {
+        "url": "https://dogv.gva.es/es/resultat-dogv?signatura=2026/22945",
+        "title": "Resolución DOGV"
+      },
+      {
+        "url": "https://dogv.gva.es/es/resultat-dogv?signatura=2026/22963",
+        "title": "extracto DOGV"
+      }
+    ],
+    "source_note": "«Solicitud de ayudas compensatorias por costes de prevención y erradicación de salmonelosis en avicultura»"
+  },
+  {
+    "id": "AY-ES-008",
+    "title": "Inversiones en explotaciones agrarias, medida PEPAC 6841.2 (Navarra)",
+    "country": "España",
+    "country_code": "ES",
+    "country_slug": "espana",
+    "territory": "Navarra",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Comunidad Foral de Navarra; inversiones ubicadas en Navarra."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Ayuda a inversiones en explotaciones agrarias 2026*, medida 6841.2 del PEPAC; Resolución 313E/2026."
+      },
+      {
+        "label": "Organismo",
+        "value": "Dirección General de Desarrollo Rural del Departamento de Desarrollo Rural y Medio Ambiente del Gobierno de Navarra."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "personas físicas o jurídicas titulares de explotaciones agrarias con inversiones en Navarra; la resolución menciona expresamente avicultura de carne, puesta y cinegética. Para construcciones/equipamiento avícola convencional no concede determinados incrementos; exceptúa producción ecológica y campera."
+      },
+      {
+        "label": "Documentación",
+        "value": "NIF entidad; memoria/proyecto; autorización o informe ambiental/licencia según proceda; proformas/presupuestos; certificado de discapacidad cuando proceda. Para pago: facturas, justificantes y autorizaciones/registros aplicables."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "subvención directa de capital; inversión mínima auxiliable 7.500 euros y máximo 300.000 euros por expediente. Porcentaje: **no especificado en la convocatoria** consultada."
+      },
+      {
+        "label": "Estado",
+        "value": "abierta/en plazo al 20-12-2026; solicitudes 10-10-2026–22-12-2026, ampliado por Resolución 423E/2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "pago único previsto en 2028, tras finalizar plan; solicitudes de pago 01-01-2028–02-05-2028; con prórroga, inversiones y pago hasta 15-09-2028."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«Gallinas de puesta/m² de nave», «Avícola de carne/m² de nave»; inversiones orientadas a «la avicultura de carne, avicultura de puesta, y avicultura cinegética»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/201/24",
+        "title": "Resolución 313E/2026, BON"
+      },
+      {
+        "url": "https://www.navarra.es/es/tramites/on/-/line/ayudas-a-inversiones-en-explotaciones-agrarias-2026",
+        "title": "ficha Navarra"
+      },
+      {
+        "url": "https://www.navarra.es/documents/48192/63539978/Resoluci%C3%B3n_Ampliaci%C3%B3n+plazo_423E-2026.pdf/30f9f638-9f1c-0df7-497d-4f70311ea84b?t=1794302568102",
+        "title": "ampliación 423E/2026"
+      }
+    ],
+    "source_note": "«Resolución 313E/2026, de 8 de septiembre, convocatoria y bases de ayuda a inversiones en explotaciones agrarias»"
+  },
+  {
+    "id": "AY-MX-001",
+    "title": "Cuenta Conmigo en el Campo C01, alimento balanceado para aves de postura (Chihuahua; MX-CHIH-CCC-C01-AVES-2026)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Chihuahua",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "México, Estado de Chihuahua, cobertura estatal; trámite en SDR y presidencias municipales, sin limitarse a municipio concreto."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Convocatoria “Cuenta Conmigo en el Campo”, Componente C01, apoyos para insumos productivos, modalidad de insumos pecuarios, esquema de apoyo/subsidio “Alimento Balanceado para Aves de Postura”*."
+      },
+      {
+        "label": "Organismo/elegibilidad",
+        "value": "Secretaría de Desarrollo Rural estatal. Personas productoras avicultoras de Chihuahua; personas físicas y morales; documentos, prelación, suficiencia presupuestaria y obligaciones previas SDR al corriente."
+      },
+      {
+        "label": "Documentación",
+        "value": "Anexos A y B, UPP no mayor a 24 meses, identificación, CURP cuando no conste, domicilio hasta seis meses; documentación de persona moral y representación cuando aplique."
+      },
+      {
+        "label": "Beneficio",
+        "value": "apoyo/subsidio en especie de hasta una tonelada de alimento por productor; máximo $6.000 MXN."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; hasta 31-07-2026 o agotamiento presupuestario. Apertura desde publicación; el comunicado de apertura es 16-04-2026."
+      },
+      {
+        "label": "Ejecución/publicación",
+        "value": "plazo de ejecución **no especificado en la convocatoria**; fecha impresa de publicación **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“personas productoras (Avicultores) del Estado de Chihuahua”; “Hasta 1 (una tonelada)” y “Monto máximo de $6,000.00”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sdr.chihuahua.gob.mx/Archivos_portal/Programas_SDR/2026/Cuenta%20Conmigo%20en%20el%20Campo/CONVOCATORIA%20CCC%20C01%20ALIMENTO%20BALANCEADO%20PARA%20AVES%20DE%20POSTURA.pdf",
+        "title": "Convocatoria PDF"
+      },
+      {
+        "url": "https://chihuahua.gob.mx/prensa/abre-sdr-apoyo-para-alimento-balanceado-de-aves-de-postura",
+        "title": "comunicado estatal"
+      },
+      {
+        "url": "https://www.chihuahua.gob.mx/info/programas-de-la-secretaria-de-desarrollo-rural-2026",
+        "title": "programas SDR 2026"
+      }
+    ],
+    "source_note": "«Convocatoria CCC C01 Alimento Balanceado para Aves de Postura»"
+  },
+  {
+    "id": "AY-MX-002",
+    "title": "Granjas Familiares 2025, entrega reportada (Baja California; MX-BC-GRANJAS-FAMILIARES-2025)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Baja California",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Estado de Baja California; municipios **no especificado en la convocatoria** consultada."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "Programa Desarrollo de Granjas Familiares 2025, identificado por Gobierno del Estado como “Granjas Familiares”; unidad ejecutora específica **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Elegibilidad/documentación",
+        "value": "beneficiarios y criterios **no especificado en la convocatoria**; el informe describe entrega de gallinas a familias en contexto de población vulnerable. Documentación **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "informe estatal atribuye $15 millones MXN al programa y reporta 12.000 gallinas ponedoras entregadas; monto por persona **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "ciclo 2025 ejecutado y reportado; no se encontró evidencia directa de convocatoria abierta en 2026. No se acredita recurrencia por una sola evidencia anual."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“Granjas Familiares”; “15 millones de pesos” y “12 mil gallinas ponedoras”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bajacalifornia.gob.mx/Documentos/cuarto_informe/P7%20Desarrollo%20Econ%C3%B3mico%20y%20Sostenible.pdf",
+        "title": "Cuarto Informe de Gobierno de Baja California, Desarrollo Económico y Sostenible"
+      }
+    ],
+    "source_note": "No se localizó convocatoria, bases o solicitud directa"
+  },
+  {
+    "id": "AY-MX-003",
+    "title": "Rescatando tu Corral 2026 (Alcaldía Milpa Alta, Ciudad de México; MX-CDMX-MILPA-RESCATANDO-CORRAL-2026)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Ciudad de México — Alcaldía Milpa Alta",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Ciudad de México, Alcaldía Milpa Alta; residentes de los 12 pueblos indicados. No es una convocatoria de otra alcaldía."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "Acción Social “Rescatando tu Corral”, ejercicio fiscal 2026; Alcaldía Milpa Alta, Jefatura de Unidad Departamental de Fomento Agropecuario."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "mujeres u hombres mayores de 18 años que desarrollen actividad pecuaria y residan en los 12 pueblos; solo mujeres pueden pedir paquetes de animales de corral. No ser personal de áreas ejecutoras ni beneficiario en 2026 de apoyo igual de la Alcaldía; cantidad sujeta a metas y disponibilidad."
+      },
+      {
+        "label": "Documentación",
+        "value": "identificación oficial vigente, copia ampliada al 150% y original para cotejo. Otros documentos según situación: **no especificado en la convocatoria** consultada."
+      },
+      {
+        "label": "Beneficio y modalidad",
+        "value": "paquete en especie: cinco gallinas de postura (cuatro hembras y un macho), vacunadas, 4–6 semanas, y saco de alimento de 5 kg; valor unitario presupuestado $624 MXN; meta 1.000 paquetes, total $624.000 MXN."
+      },
+      {
+        "label": "Estado",
+        "value": "en ejecución dentro de temporalidad noviembre–diciembre de 2026; se realiza por única ocasión. Fecha concreta de inscripción/cierre **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Ejecución",
+        "value": "noviembre–diciembre 2026, una sola ocasión."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“5 gallinas de postura (4 hembras y 1 macho)”; “La Acción Social […] será por única ocasión”; $624 por paquete y 1.000 paquetes."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://data.consejeria.cdmx.gob.mx/portal_old/uploads/gacetas/df9a9a95659558029f8640a8e275cdc1.pdf",
+        "title": "Aviso modificatorio en Gaceta CDMX No. 1989"
+      },
+      {
+        "url": "https://tubienestar.cdmx.gob.mx/detalle_publico/resumen/accion/2004/2026_AS_006_02CD12",
+        "title": "ficha SIBIS Rescatando tu Corral 2026"
+      }
+    ],
+    "source_note": ""
+  },
+  {
+    "id": "AY-MX-004",
+    "title": "Fomento ganadero y acuícola para el bienestar, segunda edición 2026 (Morelos; MX-MOR-2026-FGAB-2E)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Morelos",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Estado de Morelos; convocatoria estatal, no municipal."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Fomento ganadero y acuícola para el bienestar para el ejercicio fiscal 2026 Segunda edición*; Gobierno estatal, Secretaría de Desarrollo Agropecuario."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "44 mujeres, preferentemente de Zonas de Atención Prioritaria, interesadas en establecer o fortalecer unidad de producción de gallinas para autoconsumo y que cumplan las Reglas de Operación. Otros requisitos personales/territoriales **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "la página remite a Reglas de Operación sin enumerar requisitos: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "apoyo en especie: 10 gallinas de postura y cinco bultos de alimento balanceado de 5 kg cada uno por beneficiaria."
+      },
+      {
+        "label": "Estado/fechas/ejecución",
+        "value": "estado de convocatoria **no especificado en la convocatoria**; apertura/cierre **no especificado en la convocatoria**; plazo de ejecución **no especificado en la convocatoria**. La página no muestra ventanilla, cierre ni resultados."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«Apoyo en especie dirigido a 44 mujeres, para la adquisición de 10 gallinas de postura y 5 bultos de alimento balanceado de 5 kg c/u»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.morelos.gob.mx/convocatorias-secretarias/fomento-ganadero-y-acuicola-para-el-bienestar-para-el-ejercicio-fiscal-2026-segunda-edicion",
+        "title": "página estatal de convocatoria"
+      }
+    ],
+    "source_note": "«Fomento ganadero y acuícola para el bienestar para el ejercicio fiscal 2026 Segunda edición»"
+  },
+  {
+    "id": "AY-MX-005",
+    "title": "Huertos familiares y ganadería de traspatio 2026 (Puebla; MX-PUE-2026-TC-HFGT)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Puebla",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Puebla, localidades rurales de los 217 municipios; convocatoria estatal."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Convocatoria del Componente Transformación del Campo - Huertos Familiares y Ganadería de Traspatio del Programa Desarrollo Rural, Productividad de los Pequeños Productores*; Secretaría de Agricultura y Desarrollo Rural estatal."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "personas físicas de localidades rurales de los 217 municipios, en condiciones de rezago social, marginación y carencia de acceso a alimentación; bienes excluyentes, cada solicitante elige uno."
+      },
+      {
+        "label": "Documentación",
+        "value": "CURP reciente cuando no aparezca en identificación, mínimo cuatro fotografías panorámicas del espacio, elegir bien y firmar/huellar Anexo B; requisitos generales adicionales de Reglas de Operación no enumerados en este texto: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "apoyo en especie de un paquete de gallinas ponedoras; número, composición y valor **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; solicitudes 15-07-2026–14-08-2026, días hábiles, 09:00–18:00."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«Un paquete de gallinas ponedoras»; ventanillas «del 15 de julio al 14 de agosto de 2026»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sadr.puebla.gob.mx/images/site/documentos/convocatorias/2026/2026_CONVOCATORIA_HUERTOS.pdf",
+        "title": "Convocatoria PDF 2026"
+      }
+    ],
+    "source_note": "título documentado: «Convocatoria del Componente Transformación del Campo - Huertos Familiares y Ganadería de Traspatio»"
+  },
+  {
+    "id": "AY-MX-006",
+    "title": "Fomento Ganadero, apoyo a gallinas ponedoras (Quintana Roo; MX-ROO-2026-FG-ESPM-10)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Quintana Roo",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Quintana Roo, los 11 municipios; convocatoria estatal."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Convocatoria del Programa Fomento Ganadero, Tipo de apoyo 3 de la Modalidad II: Apoyos económicos para la adquisición de material genético otorgados a personas productoras de especies menores* (Anexo 10)."
+      },
+      {
+        "label": "Organismo/elegibilidad",
+        "value": "SEDARPE estatal. Personas físicas con UPP en Quintana Roo dedicadas a especies menores; criterios indicados para mujeres residentes, jóvenes 18–29, personas vulnerables económica o alimentariamente y prelación. Gallinas ponedoras de 12 semanas; los requisitos específicos de UPP citados se refieren a otras especies y no establecen requisito avícola diferenciado."
+      },
+      {
+        "label": "Documentación",
+        "value": "cédula SUAPQROO, solicitud Anexo 11, identificación, CURP reciente, comprobante de domicilio/constancia municipal, estudio socioeconómico Anexo 17; tras dictamen CFDI/XML y CLABE en hasta 10 días hábiles. Permisos sanitarios listados para especies señaladas."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "apoyo económico por única ocasión en 2026, hasta $5.000 MXN para adquirir gallinas ponedoras de 12 semanas, por transferencia interbancaria."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; solicitudes 23-03-2026–17-04-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "plazo distinto de la única ocasión fiscal 2026: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«$5,000.00 [...] para la adquisición de gallinas ponedoras de 12 semanas de vida»; «Cobertura [...] en los 11 municipios del Estado de Quintana Roo»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sedarpe.qroo.gob.mx/wp-content/uploads/2026/03/ANEXO-10-FOMENTO-GANADERO.pdf",
+        "title": "Convocatoria SEDARPE, Anexo 10"
+      }
+    ],
+    "source_note": "«Convocatoria del Programa Fomento Ganadero, Anexo 10»"
+  },
+  {
+    "id": "AY-MX-007",
+    "title": "Traspatio Productivo, Programa Campo Integral Productivo 2026 (Durango; MX-DGO-TRASPATIO-2026)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Durango",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Estado de Durango; municipio **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Organismo/nombre",
+        "value": "SAGDR, Subsecretaría de Desarrollo Rural; *Programa Campo Integral Productivo del Ejercicio Fiscal 2026, componente Traspatio Productivo*."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "productores agropecuarios; especies menores enumeradas incluyen aves de corral. Solicitud personal en ventanilla; no recibir incentivos de otros programas para igual concepto."
+      },
+      {
+        "label": "Documentación",
+        "value": "identificación, CURP si no aparece en identificación, acreditación de propiedad/posesión legal, comprobante de domicilio de hasta tres meses y solicitud con integrantes de unidad familiar cuando corresponda."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "apoyo de hasta 100% del costo del proyecto de traspatio pecuario; hasta $25.000 para infraestructura. Tope monetario para producción/adquisición de aves: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; 17-08-2026–16-10-2026 o agotamiento presupuestario."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«Producción de especies pecuarias menores. (aves de corral, cerdos, ovinos, caprinos, especies acuícolas)»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://desarrollorural.durango.gob.mx/u/paginas/e5964bc54e281ca7da85258b.pdf",
+        "title": "Convocatoria y bases PDF"
+      }
+    ],
+    "source_note": "«Convocatoria del Programa Campo Integral Productivo 2026, componente Traspatio Productivo»"
+  },
+  {
+    "id": "AY-MX-008",
+    "title": "Produce lo que te Comes 2026 (Michoacán; MX-MICH-PTC-2026)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Michoacán",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Estado de Michoacán; municipios específicos **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Nombre oficial",
+        "value": "*Programa de Agricultura y Desarrollo Rural 2026, componente “Produce lo que te Comes”*; SADER Michoacán, Dirección de Formación Social Agropecuaria."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "el componente promueve producción de alimentos para familias campesinas y zonas marginadas; incluye huertos, aves de corral de doble propósito y hongo seta."
+      },
+      {
+        "label": "Documentación",
+        "value": "persona física: Solicitud Única de Participación (Formato 1), identificación vigente y comprobante de domicilio; otros requisitos avícolas específicos **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "módulos de aves de corral de doble propósito; cantidad de aves, paquete, valor individual y aportación **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; 13-04-2026–17-05-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "ejercicio fiscal 2026; plazo individual **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«aves de corral de doble propósito»; periodo «del 13 de abril al 17 de mayo de 2026»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sader.michoacan.gob.mx/sader-michoacan-abre-cuatro-convocatorias-para-fortalecer-el-sector-rural/",
+        "title": "aviso de apertura"
+      },
+      {
+        "url": "https://sader.michoacan.gob.mx/wp-content/uploads/2026/04/PROGRAMA-DE-AGRICULTURA-Y-DESARROLLO-RURAL-Y-SUS-REGLAS-DE-OPERACIO%CC%81N-_-DIARIO-OFICIAL-DEL-ESTADO-190226.pdf",
+        "title": "Reglas de Operación, Periódico Oficial"
+      }
+    ],
+    "source_note": "«Sader Michoacán abre cuatro convocatorias para fortalecer el sector rural»; , «Programa de Agricultura y Desarrollo Rural y sus Reglas de Operación»"
+  },
+  {
+    "id": "AY-MX-009",
+    "title": "Programa Productivo para la Mujer Rural 2025 (Hidalgo; MX-HGO-MUJER-RURAL-2025)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Hidalgo",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Hidalgo; municipio **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Organismo/nombre",
+        "value": "SADERH; *Programa Productivo para la Mujer Rural 2025*."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "mujeres mayores de edad con domicilio en Hidalgo, actividad agropecuaria pequeña/mediana y propiedad o posesión legal del predio."
+      },
+      {
+        "label": "Documentación",
+        "value": "identificación, CURP 2025 cuando no conste, domicilio 2025 salvo excepción, documento de propiedad/posesión y solicitud oficial indicando apoyo."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "formato ofrece «Fomento a la producción con aves de doble propósito» y «Equipamiento para aves»; cantidad, valor y porcentaje **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrado como ejercicio 2025; posible extensión condicionada, sin evidencia consultada de extensión vigente en 2026. Fechas de ventanilla **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Ejecución",
+        "value": "vigencia fiscal 2025; plazo de proyecto **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Recurrencia",
+        "value": "posible extensión condicionada en las reglas; no hay evidencia de extensión vigente en 2026."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«Fomento a la producción con aves de doble propósito»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://transparenciadocs.hidalgo.gob.mx/dependencias/agricultura/dir1/SADERH/2025/Convocatorias/ReglasOperacion2025.pdf",
+        "title": "Reglas de Operación 2025"
+      },
+      {
+        "url": "https://transparenciadocs.hidalgo.gob.mx/dependencias/agricultura/dir1/SADERH/2025/Convocatorias/Anexos2025/Anexo1MujerRural2025.pdf",
+        "title": "Anexo 1, solicitud"
+      }
+    ],
+    "source_note": "«Reglas de Operación del Programa Productivo para la Mujer Rural 2025»; , «Anexo 1: Solicitud del Programa Productivo para la Mujer Rural 2025»"
+  },
+  {
+    "id": "AY-MX-010",
+    "title": "Programa de Sanidad e Inocuidad Agroalimentaria 2026, influenza aviar (MX-FED-PSIA-AV-2026)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "México — cobertura nacional (PSIA)",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "México, cobertura nacional; registro único, no duplicado por los ocho estados: Colima, Durango, Guanajuato, Guerrero, Hidalgo, Jalisco, Estado de México y Michoacán. Municipio **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Programa de Sanidad e Inocuidad Agroalimentaria 2026*, subcomponente de prevención/control/erradicación de plagas y enfermedades zoosanitarias; programa zoosanitario en aves: Influenza Aviar. SADER federal, SENASICA e instancias ejecutoras designadas."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "unidades de producción de aves en riesgo; área de enfoque es el patrimonio zoosanitario nacional. Registro en Padrón de Productores y Beneficiarios para personas beneficiarias; para información/participación, coordinación estatal de campaña u organismo auxiliar."
+      },
+      {
+        "label": "Documentación",
+        "value": "acuse del Padrón; otros documentos para recibir el servicio **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "servicio público zoosanitario, no subvención monetaria individual: vigilancia, atención a sospechas, prevención/control, regulación de vacunación, movilización y establecimientos avícolas."
+      },
+      {
+        "label": "Estado",
+        "value": "vigente para ejercicio fiscal 2026; no es ventanilla individual."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "reglas desde 01-01-2026; fechas de inscripción individual y plazo por unidad **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "«Programas zoosanitarios en aves: Influenza aviar»; «aplicación nacional»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://dof.gob.mx/nota_detalle_popup.php?codigo=5777723",
+        "title": "Reglas PSIA 2026, DOF"
+      },
+      {
+        "url": "https://www.gob.mx/senasica/acciones-y-programas/campana-nacional-para-la-prevencion-control-y-erradicacion-de-la-influenza-aviar-notificable",
+        "title": "Campaña Nacional contra la Influenza Aviar Notificable, SENASICA"
+      }
+    ],
+    "source_note": "«Acuerdo por el que se dan a conocer las Reglas de Operación del Programa de Sanidad e Inocuidad Agroalimentaria para el ejercicio fiscal 2026»"
+  },
+  {
+    "id": "AY-MX-011",
+    "title": "Proyectos productivos para familias desplazadas 2026, cría de aves de traspatio (Sinaloa; MX-SIN-01)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Sinaloa",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Estado de Sinaloa, registro estatal; oficinas receptoras en Los Mochis, Culiacán y Mazatlán."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Convocatoria para proyectos productivos en beneficio de familias desplazadas*; Secretaría de Bienestar y Desarrollo Sustentable del Gobierno de Sinaloa (SEBIDES)."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "mujeres y hombres inscritos en el Registro Estatal de Personas en Situación de Desplazamiento Forzado Interno; entre los proyectos elegibles cría de aves de traspatio."
+      },
+      {
+        "label": "Documentación",
+        "value": "solicitud, identificación vigente, carta bajo protesta, dos cotizaciones, acreditación de registro estatal."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "apoyo en especie de $10.000–$25.000 MXN por proyecto para herramientas, equipamiento e insumos; no crédito."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; recepción 13-07-2026–31-07-2026; entregas anunciadas a partir del 07-09-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“Entre los proyectos que podrán ser apoyados […] cría de aves y cerdos de traspatio”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sinaloa.gob.mx/sebides-lanza-convocatoria-para-proyectos-productivos-en-beneficio-de-familias-desplazadas/",
+        "title": "Publicación oficial SEBIDES"
+      }
+    ],
+    "source_note": "«SEBIDES lanza convocatoria para proyectos productivos en beneficio de familias desplazadas». La nota remite a reglas publicadas en el periódico oficial el 08-05-2026, sin PDF separado recuperado"
+  },
+  {
+    "id": "AY-MX-012",
+    "title": "Impulso a las mujeres para producción de pollitas ponedoras (Centro, Tabasco; MX-TAB-01)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Tabasco — municipio de Centro",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "municipio de Centro, Tabasco; autoridad concedente municipal."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Programa de Impulso a las mujeres para la producción de pollitas ponedoras*; Dirección de Desarrollo del H. Ayuntamiento de Centro."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "mujeres adultas que se dediquen o quieran dedicarse a producción de traspatio para autoconsumo o economía familiar, en localidades de Centro; expediente sujeto a revisión/aprobación, apoyo único y disponibilidad."
+      },
+      {
+        "label": "Documentación",
+        "value": "tras aprobación, solicitud sellada por Atención Ciudadana e INE con domicilio en Centro, original y copia. Convocatoria y lista íntegra no localizadas: **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "paquete de pollitas ponedoras e insumos; especies/cantidades/valor/aportación **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "reglas aprobadas para ejercicio 2026; estado de ventanilla **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "apertura/cierre y plazo **no especificado en la convocatoria**; entrega por única ocasión."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“Se entregará a cada persona beneficiaria: Un Paquete de Pollitas Ponedoras e Insumos”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://publicacionperiodico.tabasco.gob.mx/documento/8050/firmado_qr.pdf",
+        "title": "Periódico Oficial de Tabasco, suplemento 8590, reglas municipales"
+      }
+    ],
+    "source_note": "«Periódico Oficial de Tabasco, Época 7A, Suplemento C, edición 8590, reglas municipales del programa de pollitas ponedoras»"
+  },
+  {
+    "id": "AY-MX-013",
+    "title": "Impulso para la Producción de Especies Menores 2026 (Tlaxcala; MX-TLX-01)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Tlaxcala",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Tlaxcala, cobertura declarada de 60 municipios."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Programa de Impulso para la Producción de Especies Menores*, ejercicio fiscal 2026; Secretaría de Impulso Agropecuario, Dirección de Ganadería."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "población del estado; esquema general y esquema a menor precio para población prioritaria; hasta un paquete por especie/persona en 2026; alojamiento, agua y alimento apropiados; sujeto a demanda y disponibilidad."
+      },
+      {
+        "label": "Documentación",
+        "value": "solicitud SIA, INE, CURP, comprobante reciente o constancia de radicación, pago y recibo; para esquema prioritario, acreditación de esa condición."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "paquetes subsidiados: 20 aves de postura ($200 general/$100 prioritario); 20 pollos de engorda ($200); cuatro guajolotes ($200); cuatro patos ($80); 50 gallinas ligeras ($1.500). Valor total y subsidio unitario **no especificado en la convocatoria**. Capacitación de manejo subsidiada al 100% según reglas."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada al 30-11-2026 o agotamiento previo. Recepción publicada 19-01-2026–30-11-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Recurrencia demostrada",
+        "value": "las notas documentan convocatoria oficial 2025 y 2026; esto acredita dos ciclos consecutivos, no recurrencia futura."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "las reglas incluyen “aves de engorda, postura”; convocatoria hasta “30 de Noviembre del 2026”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://siatlaxcala.gob.mx/convocatoria/2026/PIPEM_EXTENSA.pdf",
+        "title": "Convocatoria SIA 2026"
+      },
+      {
+        "url": "https://siatlaxcala.gob.mx/transparencia/PNT/2026/FRACCION_I/RO_GANADERIA.PDF",
+        "title": "Reglas de Operación 2026"
+      }
+    ],
+    "source_note": "«Programa de Impulso para la Producción de Especies Menores, convocatoria 2026»; , título «Reglas de Operación de Ganadería, ejercicio 2026, Tlaxcala»"
+  },
+  {
+    "id": "AY-MX-014",
+    "title": "Módulos avícolas para mujeres 2026 (Veracruz; MX-VER-01)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Veracruz",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Veracruz, cobertura declarada de 212 municipios; convocatoria estatal. Las sedes municipales enumeradas son recepción, no convocatorias municipales."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Mejoramiento e Impulso a la Producción de Huevo con Gallinas Ponedoras para Mujeres*, del programa *Fomento a la Ganadería Sustentable con Integración de Cadenas de Valor*, 2026; SEDARPA, Dirección General de Ganadería."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "mujeres productoras veracruzanas; un módulo por beneficiaria, sin duplicación familiar/domiciliaria salvo excepción técnica; prioridad a zonas prioritarias, rurales marginadas, indígenas y afrodescendientes; sujeta a presupuesto y dictamen."
+      },
+      {
+        "label": "Documentación",
+        "value": "Solicitud Única (Anexo I), domicilio hasta tres meses, Carta de Aceptación de Visita (Anexo II), Carta Bajo Protesta (Anexo IV); trámite personal; para recibir apoyo INE y Acta de Entrega-Recepción."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "módulo en especie con 20 pollas de 6–8 semanas, comedero, bebedero, 22,5 m de malla y cinco láminas de zinc de 3,05 m. Valor monetario **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; recepción 12-05-2026–15-05-2026 hasta 15:00; resultados previstos 18-05-2026. Reapertura eventual permitida, sin evidencia de reapertura."
+      },
+      {
+        "label": "Ejecución",
+        "value": "supervisión hasta dos años tras entrega; plazo total del proyecto **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“se dotará de un Módulo Avícola Integral por mujer beneficiaria”; “20 pollas de 6 a 8 semanas”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.veracruz.gob.mx/agropecuario/wp-content/uploads/sites/11/2026/05/CONVOCATORIA-POLLAS.pdf",
+        "title": "Convocatoria SEDARPA 2026"
+      }
+    ],
+    "source_note": "«Convocatoria Mejoramiento e Impulso a la Producción de Huevo con Gallinas Ponedoras para Mujeres, Veracruz 2026»"
+  },
+  {
+    "id": "AY-MX-015",
+    "title": "Producción de Traspatio para el Bienestar, componente avícola (Yucatán; MX-YUC-01)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Yucatán",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Yucatán, cobertura de 106 municipios."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Programa Producción de Traspatio para el Bienestar*, convocatoria 2026; Secretaría de Desarrollo Rural estatal."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "personas físicas y grupos de trabajo con carencias de alimentación/ingresos, preferencia por localidades de alta/muy alta marginación; mínimo 12 m² para aves. Componente avícola complementario, solo para participantes que cumplieron Programa de Huertos de Traspatio del año anterior."
+      },
+      {
+        "label": "Documentación",
+        "value": "solicitudes e identificaciones/CURP, domicilio cuando corresponda, documento de posesión o carta declaratoria; para grupo, acta/designación, documentos de integrantes y representante y posesión del predio."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "subsidio económico que financia al 100% aves, alimento y materiales de gallinero, hasta $8.320 MXN; no crédito."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; solicitudes 11-05-2026–31-07-2026 o hasta suficiencia presupuestaria."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Recurrencia demostrada",
+        "value": "Reglas de Operación 2025 citadas dicen que la Secretaría publicará al menos una convocatoria anual; la convocatoria documentada aquí es la edición 2026."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“Producción avícola […] compra de aves de corral, alimento balanceado y material para la construcción de gallineros”; hasta “$8,320.00 M.N.”"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://desarrollorural.yucatan.gob.mx/files-content/general/8553c2ebd0816f6b2c1e8d9d99c61e75.pdf",
+        "title": "Convocatoria SEDER 2026"
+      },
+      {
+        "url": "https://www.yucatan.gob.mx/docs/diario_oficial/diarios/2025/2025-03-03_2.pdf",
+        "title": "Reglas de Operación 2025"
+      }
+    ],
+    "source_note": "«Convocatoria Programa Producción de Traspatio para el Bienestar, Yucatán 2026»; , «Reglas de Operación del Programa Producción de Traspatio para el Bienestar»"
+  },
+  {
+    "id": "AY-MX-016",
+    "title": "Atención a Grupos Prioritarios del Medio Rural 2026, paquetes de aves reportados (Zacatecas; MX-ZAC-01)",
+    "country": "México",
+    "country_code": "MX",
+    "country_slug": "mexico",
+    "territory": "Zacatecas",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "familias rurales de Fresnillo, Río Grande, Mazapil, Valparaíso y Villa de Cos, Zacatecas."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Programa de Atención a Grupos Prioritarios del Medio Rural para el Ejercicio Fiscal 2026*; Secretaría del Campo del Gobierno de Zacatecas."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "noticia informa 276 familias y prioridad a mujeres rurales, jóvenes y personas con discapacidad. Requisitos/criterios **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "entrega reportada de 142 paquetes de aves productoras de huevo. Nota consigna $2.782.500 MXN para 276 familias; valor por paquete avícola **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "entrega informada por nota estatal del 19-02-2026; convocatoria, apertura y cierre **no especificado en la convocatoria**. No se recuperó texto de las reglas para solicitud."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“142 paquetes de aves productoras de huevo”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.zacatecas.gob.mx/entrega-gobernador-david-monreal-avila-maquinaria-y-apoyos-para-el-fortalecimiento-del-campo-zacatecano/",
+        "title": "Nota de entrega Gobierno de Zacatecas"
+      },
+      {
+        "url": "https://periodico.zacatecas.gob.mx/publicaciones/222/ver",
+        "title": "registro de Reglas 2026 en Periódico Oficial"
+      }
+    ],
+    "source_note": "«Entrega Gobernador David Monreal Ávila maquinaria y apoyos para el fortalecimiento del campo zacatecano»; , «Reglas de Operación del Programa de Atención a Grupos Prioritarios del Medio Rural para el Ejercicio Fiscal 2026»"
+  },
+  {
+    "id": "AY-CO-001",
+    "title": "Gallinas ponedoras, convocatoria de Atlántico 2026 (CO-ATL-001)",
+    "country": "Colombia",
+    "country_code": "CO",
+    "country_slug": "colombia",
+    "territory": "Atlántico — seis municipios",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "departamento del Atlántico; Piojó, Galapa, Candelaria, Manatí, Sabanalarga y Puerto Colombia."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Convocatoria Unidades Productivas de Gallinas Ponedoras en los municipios de Piojó, Galapa, Candelaria, Manatí, Sabanalarga y Puerto Colombia*; Departamento del Atlántico, Secretaría de Desarrollo Económico. Convenio de Asociación 202602601 con Fundación Bienestar Social Sin Fronteras."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "hogares con vulnerabilidad socioeconómica y pobreza multidimensional en seis municipios. Selección por UMATA/enlaces coordinados por Secretaría. En Manatí y Candelaria se priorizan hogares con prevalencia de desnutrición; otros municipios con enfoque diferencial. Infraestructura mínima: dos bebederos, dos comederos y 14 m lineales de malla."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**; postulaciones por municipio a Secretaría vía correo institucional."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "apoyo en especie y acompañamiento: estudios previos describen 5.940 gallinas, 80 kg de alimento por unidad, comederos/bebederos, transporte, talleres y jornadas psicosociales. Aporte departamental COP 500.000.000; total del convenio COP 714.285.714, incluido aporte asociado de COP 214.285.714. Son montos de convenio, no por hogar."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; publicada/habilitada 28-07-2026; límite 29-07-2026 a las 15:00."
+      },
+      {
+        "label": "Ejecución",
+        "value": "tres meses desde inicio del convenio y cumplimiento de requisitos."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“establecimiento de unidades productivas de gallinas ponedoras”; “5.940 gallinas a entregar en total”; plazo máximo «29 de julio de 2026, a las 03:00 p.m.»."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.atlantico.gov.co/index.php/avisos-generales-65952/28203-convocatoria-2026-1-unidades-productivas-de-gallinas-ponedoras-en-los-municipios-de-piojo-galapa-candelaria-manati-sabanalarga-y-puerto-colombia",
+        "title": "Página oficial con adjuntos/estudios previos"
+      },
+      {
+        "url": "https://www.atlantico.gov.co/images/stories/adjuntos/desarrollo/CONVOCATORIA%20GALLINAS%20PONEDORAS%202026.pdf",
+        "title": "Convocatoria PDF"
+      },
+      {
+        "url": "https://www.atlantico.gov.co/images/stories/adjuntos/desarrollo/Estudios%20Previos%20Avicultura%202026.pdf",
+        "title": "Estudios Previos"
+      }
+    ],
+    "source_note": "«Convocatoria Gallinas Ponedoras 2026»; , «Estudios Previos Avicultura 2026»"
+  },
+  {
+    "id": "AY-CO-002",
+    "title": "Proyecto productivo Gallinas Ponedoras (Mesetas, Meta; CO-MES-001)",
+    "country": "Colombia",
+    "country_code": "CO",
+    "country_slug": "colombia",
+    "territory": "Mesetas, Meta",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Colombia, Meta, municipio de Mesetas; veredas Fronteras, Santa Helena, Guacamayas, Nuevo Porvenir, San Isidro, Puerto Nariño, Brisas del Duda, El Cairo, El Turpial, San Miguel, Manantial, Palmeras y Oriente."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Convocatoria Ordinaria No. 001 de 2025 para preseleccionar posibles beneficiarios del proyecto productivo “Gallinas Ponedoras”*; Alcaldía de Mesetas, Secretaría de Planeación e Infraestructura."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "familias pobres y vulnerables residentes en veredas focalizadas; residencia por tres años, propiedad/posesión/tenencia en vereda, SISBÉN, formulario/soportes e identificación; excluye beneficiarios de subsidio público durante cinco años previos; selección con puntaje social y SISBÉN."
+      },
+      {
+        "label": "Documentación",
+        "value": "formulario, certificado SISBÉN, identidad, acreditación de residencia y de propiedad/posesión/tenencia; certificación de JAC para posesión."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "subsidio en especie para adquirir elementos de implementación/puesta en marcha de proyecto de gallinas ponedoras. Composición, valor unitario y número final: **no especificado en la convocatoria**; sujetos a aprobación y recursos municipales."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada 25-02-2025; lista de potenciales beneficiarios prevista 07-03-2025; ejecución/entrega efectiva no documentada."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“la adquisición de elementos para la implementación y puesta en marcha de proyecto productivo gallinas ponedoras”; “las familias pobres y vulnerables”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mesetasmeta.micolombiadigital.gov.co/sites/mesetasmeta/content/files/001070/53472_resolucion-n-044-del-2025-adquisicion-de-elementos-para-implementacion_0002_0001.pdf",
+        "title": "Resolución Administrativa 044 de 2025"
+      },
+      {
+        "url": "https://www.mesetas-meta.gov.co/noticias/convocaria-proyecto-de-gallinas-ponedoras",
+        "title": "página municipal"
+      },
+      {
+        "url": "https://mesetasmeta.micolombiadigital.gov.co/sites/mesetasmeta/content/files/001060/52988_formulario_0001.pdf",
+        "title": "formulario"
+      }
+    ],
+    "source_note": "título documentado «Resolución Administrativa No. 044 de 2025, Convocatoria Ordinaria No. 001 de 2025»"
+  },
+  {
+    "id": "AY-CO-003",
+    "title": "Kits de proyectos productivos agropecuarios, línea gallinas ponedoras (Lejanías, Meta; CO-LEJ-001)",
+    "country": "Colombia",
+    "country_code": "CO",
+    "country_slug": "colombia",
+    "territory": "Lejanías, Meta",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Colombia, Meta, municipio de Lejanías."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Convocatoria pública para seleccionar beneficiarios de kits de apoyo a proyectos productivos agropecuarios, línea de gallinas ponedoras*; Alcaldía de Lejanías, Oficina de Agropecuaria."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "mayores de 18 años, residencia en Lejanías por al menos dos años, predio/espacio apto y condiciones para sostener 20 gallinas. Línea de víctimas exige RUV; una línea por persona y una persona por núcleo familiar."
+      },
+      {
+        "label": "Documentación",
+        "value": "formulario, identificación cuando necesaria, residencia, declaración juramentada, tenencia/posesión/disponibilidad del espacio, dos fotografías, compromiso de sostenibilidad/uso, autorización de datos; RUV para línea víctimas."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "entrega gratuita en especie de 39 kits: 19 línea residentes (incluidos cinco cupos diferenciales para víctimas) y 20 para víctimas RUV. Requiere condiciones para 20 aves por unidad; composición contractual del kit remite a Anexo 1 no enlazado. Valor por kit y asignación específica: **no especificado en la convocatoria**. COP 289.726.295 corresponde al programa de cinco líneas."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada 10-12-2026, 18:00; lista definitiva programada 18-12-2026; selección/entrega efectiva no consta en resolución."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "entrega “en especie, de manera gratuita y sin intermediarios”; 19 kits a línea ordinaria y 20 a víctimas."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lejaniasmeta.micolombiadigital.gov.co/sites/lejaniasmeta/content/files/002122/106064_resolucion-1527.pdf",
+        "title": "Resolución 1527 de 2026"
+      }
+    ],
+    "source_note": "título documentado «Resolución No. 1527 de 2026»"
+  },
+  {
+    "id": "AY-EC-001",
+    "title": "Programa avícola de gallinas ponedoras (Prefectura de Los Ríos; EC-LOSRIOS-2026-01)",
+    "country": "Ecuador",
+    "country_code": "EC",
+    "country_slug": "ecuador",
+    "territory": "Los Ríos",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "provincia de Los Ríos; entrega en parroquia La Unión de Clementina, cantón Babahoyo; noticia previa menciona Mocache, Quevedo, Ventanas, Palenque y Urdaneta."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "la Prefectura denomina la iniciativa “programa avícola”; Gobierno Autónomo Descentralizado Provincial de Los Ríos."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "noticia de mayo refiere 500 familias asociadas en varios cantones; corte de septiembre acredita entrega a 252 familias de 10 asociaciones en La Unión de Clementina. Otros criterios **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "apoyo en especie y asistencia técnica: 15 gallinas/familia, balanceado, vitaminas/insumos veterinarios y capacitación/seguimiento. 3.780 aves entregadas a 252 familias; fase prevé 7.500 aves para 500 familias."
+      },
+      {
+        "label": "Estado",
+        "value": "entrega acreditada en 2026; último corte 01-09-2026 registró 252 de 500 familias; estado posterior **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“Cada familia […] recibió 15 aves junto con un quintal de balanceado e insumos veterinarios”; “7.500 aves para 500 familias”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://losrios.gob.ec/noticia/1438",
+        "title": "noticia de mayo"
+      },
+      {
+        "url": "https://www.losrios.gob.ec/noticia/1558",
+        "title": "noticia de septiembre"
+      }
+    ],
+    "source_note": "«Prefectura fortalece emprendimientos avícolas rurales»; , «Más de 3.700 gallinas ponedoras fueron entregadas para apoyo de las familias de La Unión de Clementina»"
+  },
+  {
+    "id": "AY-EC-002",
+    "title": "Fortalecimiento de 20 familias avícolas de Andrade Marín (Antonio Ante; EC-ANTONIOANTE-2026-01)",
+    "country": "Ecuador",
+    "country_code": "EC",
+    "country_slug": "ecuador",
+    "territory": "Andrade Marín, Antonio Ante (Imbabura)",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "provincia de Imbabura, cantón Antonio Ante, parroquia Andrade Marín."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "proyecto *Fortalecimiento de las capacidades productivas de 20 familias de la parroquia de Andrade Marín del cantón Antonio Ante*; GAD Municipal de Antonio Ante, convenio con Asociación de Desarrollo Social Santa Bernardita; acta refiere apoyo técnico del MAG."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "20 familias productoras avícolas integrantes de la asociación; se verificaron requisitos técnicos, administrativos, legales y financieros. Documentos concretos **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "mejora de 20 granjas familiares de gallinas ponedoras y gallos, capacitación, asistencia técnica y comercialización. Presupuesto USD 50.608,60: aporte municipal USD 32.293, contraparte USD 17.524 y apoyo técnico MAG valorizado USD 650; no se desglosa por familia."
+      },
+      {
+        "label": "Estado",
+        "value": "acta de 25-06-2026 registra aprobación del Concejo y autorización para suscribir convenio; avance posterior **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Fechas de convocatoria",
+        "value": "**no especificado en la convocatoria**. Ejecución: seis meses productivos y tres meses de evaluación/seguimiento/cierre."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“implementar la mejora de 20 granjas familiares con gallinas ponedoras, gallos y buenas prácticas de manejo”; Concejo resuelve “aprobar el convenio”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.antonioante.gob.ec/AntonioAnte/wp-content/documentos/actas/2026/acta_nro_078_25062026.pdf",
+        "title": "Acta ordinaria 078, Concejo Municipal, 25-06-2026"
+      }
+    ],
+    "source_note": ""
+  },
+  {
+    "id": "AY-EC-003",
+    "title": "Proyecto productivo y avícola del GADPR Bomboiza (EC-BOMBOIZA-2026-01)",
+    "country": "Ecuador",
+    "country_code": "EC",
+    "country_slug": "ecuador",
+    "territory": "Bomboiza, Gualaquiza (Morona Santiago)",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "provincia de Morona Santiago, cantón Gualaquiza, parroquia Bomboiza."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Proyecto de fortalecimiento al cultivo de plátano, café, cítricos y avicultura, orientado al desarrollo económico local, economía popular y solidaria de la parroquia Bomboiza*; GAD Municipal de Gualaquiza aporta USD 33.000; GAD Parroquial Rural Bomboiza aporta USD 36.078 y ejecuta."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "cuadro avícola asigna 160 familias, 50 aves por familia; proyecto integral refiere 831 familias. Participación en selección/socialización, mano de obra, preparación de espacios, cuidado y capacitación. Requisitos/documentos de postulación **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "proyecto planificado de 8.000 polluelos hembra Sussex, capacitación y asistencia; USD 10.000 para aves; proyecto total USD 69.078."
+      },
+      {
+        "label": "Estado",
+        "value": "documento oficial acredita planificación/presupuesto, no ejecución o entrega; estado posterior **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "fechas de convocatoria y plazo inequívoco del componente avícola **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“Entregar polluelos de gallinas ponedoras (Sussex) a los productores”; cuadro indica 160 familias y 50 aves/familia."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://laamerica.gob.ec/media/bomboiza/actividad_archivos_delegacion/PROYECTO_BOMBOIZA_CONVENIO-signed.pdf",
+        "title": "Proyecto Bomboiza 2026, firmado"
+      }
+    ],
+    "source_note": ""
+  },
+  {
+    "id": "AY-EC-004",
+    "title": "Entrega de pollitas ponedoras a 50 familias (Pedro Pablo Gómez; EC-PPG-2026-01)",
+    "country": "Ecuador",
+    "country_code": "EC",
+    "country_slug": "ecuador",
+    "territory": "Pedro Pablo Gómez (Manabí)",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "provincia de Manabí, cantón Jipijapa, parroquia rural Pedro Pablo Gómez."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Entrega de pollitas ponedoras a 50 familias beneficiarias de la parroquia*; GAD Parroquial Rural de Pedro Pablo Gómez."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "50 familias de la parroquia y recintos; requisitos de selección **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "entrega de pollitas y capacitación sobre manejo, alimentación, sanidad y cuidados; aves por familia y valor **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "noticia oficial acredita entrega el 26-05-2026; no se publica convocatoria abierta."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“realizó la entrega de pollitas ponedoras a 50 familias beneficiarias”; portal ubica parroquia en Jipijapa, Manabí."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pedropablogomez.gob.ec/noticias/entrega-de-pollitas-ponedoras-a-50-familias-beneficiarias-de-la-parroquia/",
+        "title": "Noticia de entrega"
+      },
+      {
+        "url": "https://pedropablogomez.gob.ec/page/historia-actual/",
+        "title": "jurisdicción del GAD"
+      }
+    ],
+    "source_note": "«Entrega de pollitas ponedoras a 50 familias beneficiarias de la parroquia»; , «Historia actual del GAD Parroquial Pedro Pablo Gómez»"
+  },
+  {
+    "id": "AY-EC-005",
+    "title": "Publicación “Entrega de pollos” del GADPR Cañi (EC-CANI-2026-01)",
+    "country": "Ecuador",
+    "country_code": "EC",
+    "country_slug": "ecuador",
+    "territory": "Cañi (Chimborazo)",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "provincia de Chimborazo, cantón Colta, parroquia Cañi."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Entrega de pollos para el fomento de la soberanía alimentaria y la reactivación productiva de las familias agricultoras de la parroquia Cañi, cantón Colta, provincia de Chimborazo*; GAD Parroquial Rural de Cañi."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "familias agricultoras parroquiales, según título/descripción general; cantidad, selección y requisitos **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "publicación titulada como entrega de pollos; cantidad, valor, insumos y asistencia **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "publicación oficial de 23-10-2026 bajo título de entrega; el texto recuperado no describe fecha efectiva/acta, estado de ejecución **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "título oficial identifica “entrega de pollos”; cuerpo refiere proyectos “para fortalecer la soberanía alimentaria y la autonomía económica territorial”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://gadprcani.gob.ec/noticias/entrega-de-pollos-para-el-fomento-de-la-soberania-alimentaria-y-la-reactivacion-productiva-de-las-familias-agricultoras-de-la-parroquia-cani-canton-colta-provincia-de-chimborazo/",
+        "title": "Noticia GADPR Cañi"
+      }
+    ],
+    "source_note": "título igual al nombre oficial indicado"
+  },
+  {
+    "id": "AY-EC-006",
+    "title": "Proyecto de crianza de pollos finqueros (El Porvenir del Carmen; EC-PORVENIR-2025-01)",
+    "country": "Ecuador",
+    "country_code": "EC",
+    "country_slug": "ecuador",
+    "territory": "El Porvenir del Carmen (Zamora Chinchipe)",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "provincia de Zamora Chinchipe, cantón Palanda, parroquia El Porvenir del Carmen."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Fortalecimiento a la seguridad alimentaria mediante la crianza de pollos finqueros en familias de atención prioritaria y en situación de vulnerabilidad de la parroquia El Porvenir del Carmen, cantón Palanda, provincia de Zamora Chinchipe, 2025*; GAD Parroquial Rural El Porvenir del Carmen."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "94 familias vulnerables o de atención prioritaria; documento plantea 25 pollos/familia. Acreditación de vulnerabilidad **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "proyecto con USD 4.500 para pollos y total USD 5.412 en cuadro que incluye elaboración/ejecución. Cantidades discordantes: 25 por familia para 94 familias, 3.000 en especificación y 2.368 en línea presupuestaria; no consolidar total de aves."
+      },
+      {
+        "label": "Estado",
+        "value": "proyecto 2025, ejecución prevista; no se encontró acta de selección, entrega o liquidación; ejecución efectiva no especificado en la convocatoria."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "fechas de convocatoria **no especificado en la convocatoria**; proyecto indica dos meses, septiembre–octubre 2025 (60 días). Fecha de publicación en portal **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“Cada familia beneficiaria recibe la dotación de 25 pollos finqueros”; meta 94 familias."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://gadelporvenirdelcarmen.gob.ec/gad_prpc/transparencia/docs/2026/proyectos/POLLOS%20FINQUEROS.pdf",
+        "title": "Proyecto GADPR El Porvenir del Carmen"
+      }
+    ],
+    "source_note": "título documentado «Fortalecimiento a la seguridad alimentaria mediante la crianza de pollos finqueros en familias vulnerables de El Porvenir del Carmen, 2025»"
+  },
+  {
+    "id": "AY-PE-001",
+    "title": "Estrategia de Emprendimiento de la Mujer Rural e Indígena 2026 (EEMRI; PE-NAC-AGROIDEAS-EEMRI-2026)",
+    "country": "Perú",
+    "country_code": "PE",
+    "country_slug": "peru",
+    "territory": "Perú — cobertura nacional",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Perú nacional; organizaciones agrarias de mujeres rurales e indígenas con territorialidad rural."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Estrategia de Emprendimiento de la Mujer Rural e Indígena para el Año 2026*; MIDAGRI, implementada por AGROIDEAS, subvenciones a OAM."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "OAM con personería jurídica SUNARP, RUC activo/habido, sin deuda coactiva SUNAT, calificación normal o CPP; al menos 70% integrantes mujeres, 50% directiva mujeres incluyendo presidencia/tesorería; ocho productoras mínimo, Padrón de Productores Agrarios, negocio en marcha y acreditación predial. Exclusiones de subvenciones EEMRI 2022–2025 y otros apoyos AGROIDEAS especificados en instructivo. Elegibilidad avícola: cadena “aves de corral” en anuncio y “aves de postura” en instructivo; no para personas individuales sin organización."
+      },
+      {
+        "label": "Documentación",
+        "value": "SEL v2, solicitud de acreditación, formatos EEMRI 01–03, acta legalizada, declaración de no apoyo similar, certificado SUNARP/estatuto, predios y mapa/coordenadas; en etapa posterior, solicitud, plan, cálculos, cronograma, cotizaciones, términos de referencia y expediente técnico cuando corresponda."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "recursos monetarios no reembolsables hasta 25 UIT/S/137.500 por OAM; hasta 90% del plan, contraparte 10%; presupuesto estrategia S/10 millones. Gastos elegibles incluyen aves de postura, equipos, materiales, infraestructura, asistencia y capacitación."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; nota posterior indica cierre efectivo 13-03-2026; ficha enlaza resultados. No comprobada adjudicación avícola específica."
+      },
+      {
+        "label": "Fechas",
+        "value": "anuncio informó 23-02 a 09-03; nota posterior informa cierre 13-03-2026, aquí se conserva como cierre efectivo reportado. Ejecución hasta 12 meses desde día posterior a firma; posible prórroga justificada/validada."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "“Aves de postura”; subvención “hasta 25 UIT (S/137,500.00) por OAM”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gob.pe/institucion/agroideas/noticias/1360135-midagri-inicia-convocatoria-para-acceder-a-la-estrategia-de-emprendimiento-de-la-mujer-rural-e-indigena",
+        "title": "nota de inicio AGROIDEAS"
+      },
+      {
+        "url": "https://www.gob.pe/institucion/midagri/noticias/1368078-midagri-mas-de-4-mil-mujeres-emprendedoras-participan-de-convocatoria-eemri-2026",
+        "title": "nota de cierre MIDAGRI"
+      },
+      {
+        "url": "https://www.gob.pe/institucion/agroideas/normas-legales/7731155-d000044-2026-midagri-agroideas-de",
+        "title": "instructivo y normas"
+      },
+      {
+        "url": "https://www.gob.pe/83894-acceder-a-la-subvencion-economica-estrategia-de-emprendimiento-de-la-mujer-rural-e-indigena-eemri",
+        "title": "servicio EEMRI"
+      },
+      {
+        "url": "https://aesip.agroideas.gob.pe/sel/login",
+        "title": "SEL v2"
+      }
+    ],
+    "source_note": "«MIDAGRI inicia convocatoria para acceder a la Estrategia de Emprendimiento de la Mujer Rural e Indígena»; , «MIDAGRI: más de 4 mil mujeres emprendedoras participan de convocatoria EEMRI 2026»; , «Resolución Directoral Ejecutiva N.° D000044-2026-MIDAGRI-AGROIDEAS-DE e instructivos EEMRI 2026»"
+  },
+  {
+    "id": "AY-PE-002",
+    "title": "Procompite Región Tacna 2025 (PE-REG-TACNA-PROCOMPITE-2025)",
+    "country": "Perú",
+    "country_code": "PE",
+    "country_slug": "peru",
+    "territory": "Tacna",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "departamento de Tacna."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Fondo Concursable Procompite Región Tacna 2025*; Gobierno Regional de Tacna."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "agentes económicos organizados (AEO) con planes de negocio de cadenas priorizadas; avicultura figura entre priorizadas en 2025. Condiciones individuales adicionales **no especificado en la convocatoria** resumida."
+      },
+      {
+        "label": "Documentación",
+        "value": "bases, solicitud de participación, Ficha 10.1, contenidos de plan, manual y anexos publicados; relación completa de documentos obligatorios **no especificado en la convocatoria** consultada."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "cofinanciamiento de planes de negocio; fondo regional S/15,5 millones; máximo por AEO/plan **no especificado en la convocatoria** consultada. Puede incluir equipos, maquinaria, infraestructura, insumos, materiales y servicios."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; página contiene acta de resultados y documentos de evaluación publicados en 2026."
+      },
+      {
+        "label": "Fechas",
+        "value": "apertura y cierre **no especificado en la convocatoria** resumida; lanzamiento 28-11-2025, bases publicadas 03-12-2025."
+      },
+      {
+        "label": "Ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "GORE priorizó “42 cadenas productivas” e incluyó “avicultura”; bases definen “cofinanciar planes de negocio”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gob.pe/institucion/regiontacna/noticias/1299902-gore-tacna-lanza-procompite-2025-con-inversion-historica-de-s-15-5-millones",
+        "title": "nota de lanzamiento GORE"
+      },
+      {
+        "url": "https://www.gob.pe/institucion/regiontacna/informes-publicaciones/7471927-bases-del-fondo-concursable-procompite-2025",
+        "title": "bases"
+      },
+      {
+        "url": "https://www.gob.pe/institucion/regiontacna/campa%C3%B1as/129091-procompite-2025",
+        "title": "página del proceso"
+      }
+    ],
+    "source_note": "«GORE Tacna lanza Procompite 2025 con inversión histórica de S/ 15.5 millones»; , «Bases del Fondo Concursable Procompite 2025»; , «Procompite 2025»"
+  },
+  {
+    "id": "AY-PE-003",
+    "title": "Proyecto avícola CUI 2545395, transferencia de materiales (Megantoni; PE-LOC-MEGANTONI-CUI2545395-2026)",
+    "country": "Perú",
+    "country_code": "PE",
+    "country_slug": "peru",
+    "territory": "Megantoni, Cusco",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "comunidades nativas Puerto Huallana, Camana y Mayapo; distrito Megantoni, provincia La Convención, departamento Cusco."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Mejoramiento del servicio de apoyo al desarrollo productivo, de los productores de aves de corral, en las CC.NN. de Puerto Huallana, Camana y Mayapo del distrito de Megantoni*; CUI 2545395; Municipalidad Distrital de Megantoni."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "productores de aves de corral de las tres comunidades; requisitos **no especificado en la convocatoria**. Fuente es resolución presupuestaria, no bases de postulación."
+      },
+      {
+        "label": "Documentación",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "transferencia de saldos de materiales de almacén por S/2.969 al proyecto; beneficio individual y entrega final **no especificado en la convocatoria**."
+      },
+      {
+        "label": "Estado",
+        "value": "resolución del 03-12-2026 aprobó y dispuso tramitar transferencia; no se verificó constancia de entrega a productores. No es convocatoria de postulación."
+      },
+      {
+        "label": "Fechas/ejecución",
+        "value": "**no especificado en la convocatoria**."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "transferencia “a favor del Proyecto de Inversión” por “S/ 2,969.00”."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gob.pe/institucion/munimegantoni/normas-legales/8899984-000563-2026-oga-mdm",
+        "title": "Resolución municipal"
+      },
+      {
+        "url": "https://cdn.www.gob.pe/uploads/document/file/11077092/8899984-resolucion-de-oficina-general-de-administracion-000563-2026-oga.pdf?v=1796392832",
+        "title": "PDF resolución"
+      }
+    ],
+    "source_note": "«Resolución de Gerencia de Administración N.° 000563-2026-OGA/MDM»"
+  },
+  {
+    "id": "AY-AR-001",
+    "title": "Agricultura Familiar en Marcha, fortalecimiento productivo 2026 (Provincia de Buenos Aires; AR-PBA-AFM-2026)",
+    "country": "Argentina",
+    "country_code": "AR",
+    "country_slug": "argentina",
+    "territory": "Provincia de Buenos Aires",
+    "checked": "20-12-2026",
+    "fields": [
+      {
+        "label": "Territorio",
+        "value": "Provincia de Buenos Aires, sin asignación a municipio específico."
+      },
+      {
+        "label": "Nombre/organismo",
+        "value": "*Concurso de Proyectos de Fortalecimiento Productivo de la Agricultura Familiar Bonaerense V (2026)*, dentro de *Agricultura Familiar en Marcha*; Ministerio de Desarrollo Agrario bonaerense."
+      },
+      {
+        "label": "Elegibilidad",
+        "value": "agricultores familiares bonaerenses; personas productoras, organizaciones e instituciones locales. Colectivos: mínimo seis familias; individual: una familia. Línea individual avícola: ponedoras y pollos en sistemas pastoriles. Línea colectiva de planta de balanceado especifica producción animal avícola, entre otras. Beneficiarios anteriores con rendiciones/informes adeudados excluidos. Contraparte del 5% como donación de producción a institución local."
+      },
+      {
+        "label": "Documentación",
+        "value": "formulario firmado, DNI, RENAF, referencias de precios, CBU y aval institucional; individual: ARCA activa, DNI y AgroRegistro PyMEs; organizaciones: constitución/autoridades, ARCA, matrícula, REPOC, DNI y AgroRegistro; certificado libre deuda alimentaria; reglamento de uso para inversión colectiva; tenencia legal para inversiones fijas."
+      },
+      {
+        "label": "Beneficio/modalidad",
+        "value": "subsidio no reembolsable hasta ARS 2.500.000 individual; colectivo hasta ARS 25.000.000 y máximo ARS 2.500.000 por familia. Equipamiento, herramientas, maquinaria o mejoras de infraestructura para líneas avícolas. Contraparte no monetaria del 5%, donación dentro de un año."
+      },
+      {
+        "label": "Estado",
+        "value": "cerrada; página informa cierre 22-08-2026. Apertura exacta **no especificado en la convocatoria**; manual vincula inicio a publicación de resolución aprobatoria. Cierre 22-08-2026."
+      },
+      {
+        "label": "Ejecución",
+        "value": "hasta 120 días desde transferencia para ejecutar/rendir; acompañamiento ministerial ocho meses; informe final y contraparte al cumplirse un año."
+      },
+      {
+        "label": "Recurrencia demostrada",
+        "value": "página provincial informa convocatorias 2022, 2023, 2024, 2025 y 2026; nota 2025 identifica edición cuarta y líneas de producción animal avícola. Evidencia documental de repetición."
+      },
+      {
+        "label": "Respaldo literal",
+        "value": "línea individual “producción animal (avícola, porcina, ovina, caprina y bovina)”; “Producción de ponedoras y pollos en sistemas pastoriles”; subsidio hasta ARS 2.500.000 individual."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gba.gob.ar/desarrollo_agrario/agricultura_familiar_en_marcha",
+        "title": "Página oficial del programa"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1AT262QKxz12Sh6vvRmjEPsh-tKWVhiOw/view",
+        "title": "Manual Operativo 2026"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1p6ZG5HYS5_pHlEcpA59qaZPkOmm1ANkY/view",
+        "title": "formulario individual"
+      },
+      {
+        "url": "https://drive.google.com/file/d/1n5xcW2nFs0wgQP9RQIHOB37LhdFWZiV-/view",
+        "title": "formulario colectivo"
+      },
+      {
+        "url": "https://www.gba.gob.ar/desarrollo_agrario/Noticias/javier_rodr%C3%ADguez_anunci%C3%B3_una_nueva_edici%C3%B3n_de_agricultura_familiar_en",
+        "title": "nota de edición 2025"
+      }
+    ],
+    "source_note": "título «Agricultura Familiar en Marcha — Proyectos de Fortalecimiento Productivo de la Agricultura Familiar Bonaerense / Convocatoria 2026»"
+  }
+]

@@ -126,6 +126,8 @@ class Noticias(unittest.TestCase):
 
     def test_publicada_sale_en_indice_portada_y_sitemap_y_el_borrador_no(self):
         noticia(self.tmp, "2026-12-19-pienso-sube.md")
+        noticia(self.tmp, "2026-12-18-precio-huevo.md", fecha="2026-12-18",
+                titulo="Precio del huevo actualizado en otra ciudad")
         noticia(self.tmp, "2026-12-19-borrador-oculto.md", borrador="true",
                 titulo="Una noticia todavía en borrador",
                 imagen="img/blog/noticia-borrador.webp", imagen_og="img/blog/noticia-borrador-og.webp")
@@ -150,7 +152,11 @@ class Noticias(unittest.TestCase):
         self.assertIn('href="noticias/pienso-sube.html"', portada)
         self.assertIn("El pienso de ponedoras sube esta semana", portada)
         sitemap = (self.tmp / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn("https://granjarentable.com/noticias/pienso-sube.html", sitemap)
+        for url in (
+            "https://granjarentable.com/noticias/pienso-sube.html",
+            "https://granjarentable.com/noticias/precio-huevo.html",
+        ):
+            self.assertEqual(sitemap.count(f"<loc>{url}</loc>"), 1)
         self.assertNotIn("borrador-oculto", sitemap)
 
     def test_al_borrar_el_markdown_la_pagina_desaparece(self):

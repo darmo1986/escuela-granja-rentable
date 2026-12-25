@@ -39,6 +39,18 @@ jobs:
           python3 blog/pruebas/test_sin_tienda.py
           node blog/pruebas/test_alias_tienda.cjs
 
+      - name: Validar sitemap de todas las noticias publicadas
+        run: python3 blog/pruebas/test_sitemap_noticias.py
+
+      - name: Probar generación automática del sitemap completo
+        run: python3 blog/pruebas/test_sitemap_publicado.py
+
+      - name: Generar y validar el mapa estático de ayudas avícolas
+        run: |
+          python3 blog/generar_ayudas.py
+          python3 blog/generar_ayudas.py --check
+          python3 blog/pruebas/test_ayudas_avicultura.py
+
       - name: Preparar Pages
         uses: actions/configure-pages@v5
 
@@ -47,6 +59,9 @@ jobs:
         with:
           source: ./
           destination: ./_site
+
+      - name: Generar sitemap de todas las páginas publicadas
+        run: python3 blog/construir_sitemap_publicado.py _site
 
       - name: Verificar la salida construida
         run: python3 blog/verificar_publicacion.py _site
