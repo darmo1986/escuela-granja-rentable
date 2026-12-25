@@ -110,7 +110,7 @@ La higiene en pavos no es estética: es el único escudo real frente a parásito
 
 ## Enfermedades más comunes en pavos
 
-> **Aviso sanitario:** en esta guía no se indican dosis ni pautas de medicamentos o antibióticos. Ante cualquier signo de enfermedad o aumento de bajas, consulta siempre con un **veterinario avícola** para confirmar el diagnóstico y definir el plan adecuado.
+**Aviso sanitario:** en esta guía no se indican dosis ni pautas de medicamentos o antibióticos. Ante cualquier signo de enfermedad o aumento de bajas, consulta siempre con un **veterinario avícola** para confirmar el diagnóstico y definir el plan adecuado.
 
 ### 1. Histomoniasis (enfermedad de la cabeza negra o *blackhead*)
 

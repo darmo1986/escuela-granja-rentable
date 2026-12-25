@@ -165,7 +165,7 @@ Los movimientos bruscos, los ruidos fuertes y la presencia de animales extraños
 
 ## Enfermedades y problemas frecuentes en los primeros 14 días
 
-> **Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante cualquier signo de enfermedad, consulta a un **veterinario avícola**.
+**Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante cualquier signo de enfermedad, consulta a un **veterinario avícola**.
 
 ### Pavipollos que no arrancan
 

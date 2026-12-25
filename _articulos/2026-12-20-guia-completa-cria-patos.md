@@ -118,7 +118,7 @@ La limpieza en patos se gana en el diseño del suelo y la ventilación:
 
 ## Enfermedades más comunes en patos
 
-> **Aviso sanitario:** en esta guía no se indican dosis ni pautas de medicamentos o antibióticos. Ante cualquier pato decaído, con dificultad para caminar, diarrea o bajas repentinas, consulta siempre a un **veterinario avícola**.
+**Aviso sanitario:** en esta guía no se indican dosis ni pautas de medicamentos o antibióticos. Ante cualquier pato decaído, con dificultad para caminar, diarrea o bajas repentinas, consulta siempre a un **veterinario avícola**.
 
 ### 1. Enteritis viral del pato (peste del pato o DVE)
 

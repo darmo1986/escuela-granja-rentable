@@ -119,7 +119,7 @@ La mayoría de los problemas en polluelos de avestruz menores de 6 meses nacen d
 
 ## Enfermedades más comunes en avestruces
 
-> **Aviso sanitario:** en esta guía no se indican dosis ni pautas de medicamentos o antibióticos. Ante cualquier polluelo apático, diarrea persistente o problema locomotor, acude siempre a un **veterinario avícola** con experiencia en ratites.
+**Aviso sanitario:** en esta guía no se indican dosis ni pautas de medicamentos o antibióticos. Ante cualquier polluelo apático, diarrea persistente o problema locomotor, acude siempre a un **veterinario avícola** con experiencia en ratites.
 
 ### 1. Impactación gástrica (obstrucción de proventrículo y molleja)
 
