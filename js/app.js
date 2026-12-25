@@ -165,7 +165,7 @@ function banner(){
   if(!adsConfigured())return;
   if(document.getElementById('cookie-banner'))return;
   const b=document.createElement('div');b.id='cookie-banner';b.setAttribute('role','dialog');b.setAttribute('aria-labelledby','cookie-title');
-  b.innerHTML='<p id="cookie-title">Si aceptas, cargamos un anuncio de Adsterra. <a href="'+root+'cookies.html">Política de cookies</a>.</p><div class="row"><button type="button" class="btn" data-c="si">Aceptar</button><button type="button" class="btn" data-c="no">Rechazar</button></div>';
+  b.innerHTML='<p id="cookie-title">¿Aceptas que te mostremos una promoción adicional de nuestros ebooks? <a href="'+root+'cookies.html">Política de cookies</a>.</p><div class="row"><button type="button" class="btn" data-c="si" aria-label="Aceptar la promoción de ebooks">Aceptar</button><button type="button" class="btn" data-c="no" aria-label="Rechazar la promoción de ebooks">Rechazar</button></div>';
   b.addEventListener('click',e=>{const c=e.target.dataset.c;if(!c)return;localStorage.setItem(CK,c);cerrarPregunta();b.remove();if(!adsOn()){ocultarHuecos();return;}if(c==='si'){document.documentElement.classList.add('ad-ok');loadAds();}else{document.documentElement.classList.remove('ad-ok');if(window.__adsLoaded)location.reload();}});
   document.body.appendChild(b);
 }
@@ -175,7 +175,7 @@ function notaLibre(){
   const n=document.createElement('aside');
   n.id='cookie-note';
   n.setAttribute('role','note');
-  n.innerHTML='<span>Este sitio no carga redes de anuncios de terceros.</span> <a href="'+root+'cookies.html">Política de cookies</a> <button type="button" class="btn sec" data-c="no">Cerrar</button>';
+  n.innerHTML='<span>Este sitio no carga redes de anuncios de terceros.</span> <a href="'+root+'cookies.html">Política de cookies</a> <button type="button" class="btn sec" data-c="no">Rechazar la promoción de ebooks</button>';
   n.addEventListener('click',e=>{
     if(e.target.dataset.c!=='no')return;
     localStorage.setItem(CK,'no');
