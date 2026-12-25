@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Comprueba el sitio construido antes de subir el artefacto a Pages."""
+import hashlib
 import re
 import sys
 from html.parser import HTMLParser
@@ -11,6 +12,11 @@ try:
     from sin_tienda import documento, retirada
 except ModuleNotFoundError:
     from blog.sin_tienda import documento, retirada
+
+try:
+    from decodificar_iconos import SHA256_ASSETS_MARCA_PUBLICADOS
+except ModuleNotFoundError:
+    from blog.decodificar_iconos import SHA256_ASSETS_MARCA_PUBLICADOS
 
 
 class Destacados(HTMLParser):
@@ -84,6 +90,16 @@ def verificar_salida(destino, version, posts, categorias):
         errores.extend('Destino retirado en sitemap: ' + u for u in urls if retirada(urlsplit(u).path))
     else:
         errores.append('Falta el sitemap en el sitio construido.')
+    for ruta, esperado in SHA256_ASSETS_MARCA_PUBLICADOS.items():
+        archivo = destino / ruta
+        if not archivo.is_file():
+            errores.append('Falta un archivo de marca publicado: ' + ruta)
+            continue
+        obtenido = hashlib.sha256(archivo.read_bytes()).hexdigest()
+        if obtenido != esperado:
+            errores.append(
+                f'Contenido de marca inesperado en {ruta}: SHA-256 {obtenido}; esperado {esperado}'
+            )
     for ruta in ('manifest.webmanifest', 'sw.js', 'js/pwa.js',
                  'img/icon-192.png', 'img/icon-512.png',
                  'img/icon-maskable-512.png', 'img/apple-touch-icon.png',
@@ -113,7 +129,7 @@ def main():
     if errores:
         print('\n'.join(errores), file=sys.stderr)
         return 1
-    print('Sitio construido verificado: artículos, categorías, novedades, curso principal, versiones y exclusión de fuentes.')
+    print('Sitio construido verificado: artículos, categorías, novedades, curso principal, hashes de marca, versiones y exclusión de fuentes.')
     return 0
 
 
