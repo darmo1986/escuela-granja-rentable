@@ -4,6 +4,7 @@ titulo_seo: "Últimos días de incubación: preparar la eclosión"
 descripcion: "Cómo preparar los últimos tres días de incubación: detener el volteo, subir la humedad y qué hacer (y no hacer) durante la eclosión."
 categoria: incubacion
 fecha: 2026-12-04
+actualizado: 2026-12-25
 borrador: false
 imagen: "img/blog/por-que-no-nacen-errores-incubacion.webp"
 imagen_og: "img/blog/por-que-no-nacen-errores-incubacion-og.webp"
@@ -24,7 +25,7 @@ Coloca los huevos que siguen en posición de eclosión: tumbados de lado sobre l
 
 ## Subir la humedad y estabilizar
 
-Con el volteo detenido, sube la humedad al rango de eclosión que indique tu incubadora (normalmente claramente por encima del de los primeros 18 días) llenando los canales de agua o ajustando el sistema que uses. La temperatura se mantiene igual de estable que siempre: ni la subas "para ayudar" ni la bajes. Repasa los valores en la [guía de temperatura y humedad](temperatura-humedad-incubar.html) antes de tocar nada.
+Como referencia para huevos de gallina, Mississippi State University Extension recomienda 58–60 % de humedad relativa desde la puesta hasta tres días antes de la eclosión y 65 % o más durante la fase de nacimiento. La misma guía también expresa algunos valores como temperatura de bulbo húmedo: no son porcentajes intercambiables sin considerar la temperatura de bulbo seco. Utah State University Extension advierte que los modelos varían y remite al manual del equipo. Por eso, usa esas cifras como referencia documentada, no como ajuste universal; comprueba cómo se mide y regula la humedad en tu incubadora. La temperatura debe mantenerse estable; no la subas "para ayudar" ni la bajes. Para revisar la fase previa, consulta la [guía de temperatura y humedad](temperatura-humedad-incubar.html).
 
 A partir de este punto, la regla de oro es no abrir la incubadora salvo que sea imprescindible. Cada apertura desploma la humedad justo cuando el pollito la necesita para girar y romper la membrana sin pegarse. Si tienes que añadir agua, hazlo rápido por el conducto externo o con un gesto mínimo, y vuelve a cerrar. Programa estos tres días para molestar lo menos posible.
 
@@ -39,6 +40,11 @@ Verás cáscaras a medio romper, pausas largas y pollitos mojados y agotados al 
 Deja a los recién nacidos dentro de la incubadora hasta que estén secos y esponjosos, normalmente unas horas, antes de pasarlos a la criadora caliente ya preparada. Saca los secos con gestos rápidos para no enfriar a los que aún están naciendo, y no vacíes la máquina de golpe si quedan huevos picados. Una vez fuera, agua y alimento de iniciación a su alcance desde el primer día.
 
 Preparar la eclosión es, en el fondo, preparar tu paciencia: volteo detenido a tiempo, humedad alta y estable, y manos quietas. Con eso, la mayoría de los huevos viables hacen solos el resto del trabajo.
+
+## Fuentes técnicas consultadas
+
+- **Mississippi State University Extension:** [Important incubation factors](https://extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors) — humedad relativa recomendada antes y durante la eclosión, y distinción entre humedad relativa y bulbo húmedo. Consulta: 25 de diciembre de 2026.
+- **Utah State University Extension:** [Hatching and Caring for Chicks](https://extension.usu.edu/utah4h/research/hatching-and-caring-for-chicks) — elevación de la humedad en los últimos tres días y variación entre modelos; recomienda seguir las instrucciones del incubador. Consulta: 25 de diciembre de 2026.
 
 Comprueba el manual y evita manipular huevos o abrir la incubadora sin necesidad durante la eclosión.
 
