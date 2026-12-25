@@ -58,6 +58,8 @@ Reúne identificación, fecha de inicio, censo, entradas recientes, alimento y p
 
 Después de resolver la incidencia, registra qué seguimiento se acordó y qué cambios se hicieron en las instalaciones. La información de hoy ayudará a interpretar el siguiente problema sin depender de recuerdos incompletos.
 
+Para recorrer otras guías sobre este tema, consulta la categoría de [salud aviar](salud.html).
+
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
 
 - Guantes de serraje Wells Lamont HydraHyde 1019XL — para proteger las manos durante tareas habituales, sin sustituir barreras ni manejo seguro.
