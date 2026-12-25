@@ -339,7 +339,7 @@ def tarjetas(fichas, medios, razas):
             f'loading="lazy" alt="{razas.esc(m["alt"])}"></a>\n'
             f"<figcaption>{pie}</figcaption>\n</figure></div>\n"
             f'<div class="raza-body">\n<h2><a href="pollos/{slug}.html">{razas.esc(m["nombre"])}</a></h2>\n'
-            f"<p>{razas.esc(extracto(razas.intro(fichas[slug]), razas.meta_desc))}</p>\n"
+            f"<p>{razas.esc(m.get('extracto') or extracto(razas.intro(fichas[slug]), razas.meta_desc))}</p>\n"
             f'<p class="fine"><a href="pollos/{slug}.html" aria-label="Ver la ficha{extra} de {razas.esc(m["nombre"])}">Ver la ficha{extra}</a></p>\n</div>\n</article>'
         )
     return "\n".join(html)

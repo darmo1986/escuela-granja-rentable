@@ -1,7 +1,7 @@
 ---
 titulo: "Pastoreo y forraje en pavos: ahorro, grit y rotación"
 titulo_seo: "Pastoreo y forraje en pavos: ahorro, grit y rotación"
-descripcion: "Cómo usar pastoreo, forraje verde y grit en pavos: cuánto pienso ahorra de verdad, rotación de parques, cercados y control sanitario."
+descripcion: "Qué aporta el pastoreo a los pavos, cuándo usar grit y cómo rotar las parcelas sin dejar de cubrir las necesidades de alimentación del lote."
 categoria: alimentacion
 fecha: 2026-12-20
 actualizado: 2026-12-20

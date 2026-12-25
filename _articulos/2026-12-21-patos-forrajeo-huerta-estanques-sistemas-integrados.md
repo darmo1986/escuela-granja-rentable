@@ -1,7 +1,7 @@
 ---
 titulo: "Patos en pastoreo y estanques: forrajeo y límites"
 titulo_seo: "Patos en pastoreo y estanques: forrajeo y límites"
-descripcion: "Cómo integrar patos en pastoreo, huerta y estanques: control de babosas y caracoles, ahorro real de pienso, carga máxima y prevención de botulismo."
+descripcion: "Qué aportan los patos en la huerta, cuándo rotar las zonas de pastoreo y qué señales de sobrecarga buscar en las orillas del estanque."
 categoria: alimentacion
 fecha: 2026-12-21
 actualizado: 2026-12-21

@@ -1,7 +1,7 @@
 ---
 titulo: "Razas de conejos de carne: Neozelandés y Californiano"
 titulo_seo: "Razas de conejos de carne: Neozelandés y Californiano"
-descripcion: "Comparativa práctica de las razas de conejos de carne más rentables: Neozelandés Blanco, Californiano, Mariposa e híbridos comerciales."
+descripcion: "Compara el Neozelandés Blanco, el Californiano, su cruce y los híbridos comerciales según el tamaño de la granja y el objetivo de producción."
 categoria: engorde
 fecha: 2026-12-21
 actualizado: 2026-12-21
