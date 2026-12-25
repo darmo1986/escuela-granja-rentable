@@ -284,6 +284,17 @@ const ID_RE=/^[a-z0-9]+$/;
 function paintProgress(){
   const lis=[...document.querySelectorAll('.lesson.ok')];
   if(!lis.length)return;
+  const cierre=document.getElementById('l05c');
+  if(cierre){
+    const modulo=['l05a','l05b','l05c'];
+    const contador=document.querySelector('[data-avance~="l05a"]');
+    if(contador)contador.dataset.avance=modulo.join(' ');
+    const pendientes=lis.map(li=>li.dataset.id).concat(modulo.slice(0,2)).filter(id=>!passed(id));
+    const estado=cierre.querySelector('.st');
+    cierre.classList.toggle('done',passed('l05c'));
+    estado.textContent=passed('l05c')?'Aprobado · '+prog().l05c.mejor+'/15':
+      pendientes.length?'Pendiente de aprobar '+pendientes[0].toUpperCase():'Abrir lectura →';
+  }
   let n=0,next=null;
   lis.forEach((li,i)=>{const id=li.dataset.id,st=li.querySelector('.st'),a=li.querySelector('a');
     li.classList.remove('done','locked');
@@ -459,6 +470,10 @@ async function renderDynamicLesson(){
   const host=document.getElementById('leccion-dyn');
   if(!host)return;
   const id=new URLSearchParams(location.search).get('id')||'';
+  if(id==='l05c'){
+    location.replace(root+'lecciones/l05c.html'+location.hash);
+    return;
+  }
   const data=await cursoWeb();
   if(!data||!ID_RE.test(id)){host.innerHTML='<p>No encontramos esa lección. <a href="'+root+'curso.html">Volver al curso</a>.</p>';return;}
   const lessons=data.lecciones||[];
@@ -481,6 +496,9 @@ async function renderDynamicLesson(){
   if(L.descripcion)html+='<section class="texto lockable"><h2>De qué trata</h2><p>'+esc(L.descripcion)+'</p></section>';
   if(withExam){
     html+='<section class="quiz lockable" data-exam="'+esc(root+'data/examenes/'+L.examen)+'" data-pass="10" data-key="'+esc(L.id)+'"><h2>Test de la lección</h2><p>Apruebas con 10 aciertos.</p><div class="qwrap">Cargando test…</div></section>';
+  }
+  if(id==='l05b' && withExam){
+    html+='<p class="lockable">Cuando apruebes L05B, sigue con <a href="'+esc(root)+'lecciones/l05c.html">L05C · Salud, equipo y cuentas de las ponedoras</a>.</p>';
   }
   host.innerHTML=html;
   const t=document.querySelector('title');
