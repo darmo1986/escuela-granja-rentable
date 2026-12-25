@@ -68,7 +68,7 @@ El avestruz es un herbívoro omnívoro con fermentación microbiana en el intest
 
 La tabla siguiente reproduce los requerimientos nutricionales por fase publicados en el [Manual Veterinario de MSD / Merck (*Selected Nutritional Requirements for Ratite Production*, Doneley)](https://www.msdvetmanual.com/multimedia/table/selected-nutritional-requirements-for-ratite-production):
 
-| Dieta / Fase | Edad (meses) | Peso vivo estimado (kg) | Proteína bruta (%) | Calcio (%) | Fibra bruta (%) |
+| Dieta / Fase | Edad (meses) o etapa | Peso vivo estimado (kg) | Proteína bruta (%) | Calcio (%) | Fibra bruta (porcentaje o nivel) |
 | --- | --- | --- | --- | --- | --- |
 | Preiniciador (Pre-starter) | 0–2 | 0,8–10,5 | 25,0 | 1,2–1,5 | Baja (pienso específico) |
 | Iniciador (Starter) | 2–4 | 11–28 | 21,5 | 1,2–1,5 | > 4 |

@@ -44,7 +44,7 @@ Separa reproductoras, machos y engorde. La FAO explica que en la producción eur
 
 La FAO recoge medidas de jaulas para reproductores usadas en Francia, en centímetros:
 
-| Tipo de jaula | Frente | Fondo | Altura |
+| Tipo de jaula | Frente (cm) | Fondo (cm) | Altura (cm) |
 | --- | --- | --- | --- |
 | Coneja con nidal interior | 65–70 | 50 | 30 |
 | Coneja con nidal exterior | 50–60 | 50 | 30 |

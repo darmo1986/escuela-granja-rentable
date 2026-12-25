@@ -48,7 +48,7 @@ Como se explica en el artículo de alimentación por etapas, el polluelo digiere
 
 La tabla del MSD Veterinary Manual recoge estos niveles de fibra:
 
-| Fase | Edad (meses) | Fibra (%) |
+| Fase | Edad (meses) o etapa | Fibra (%) |
 | --- | --- | --- |
 | Preiniciador | 0–2 | — |
 | Iniciador | 2–4 | > 4 |

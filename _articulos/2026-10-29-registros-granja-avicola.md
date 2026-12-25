@@ -49,7 +49,7 @@ Acuerda una hora para contar las aves y otra para cerrar el registro diario. Si 
 
 Este ejemplo es ficticio. El miércoles, después de la última recogida y antes de empezar el registro del jueves, salió una gallina por venta. Por eso se cuentan diez gallinas hasta el miércoles y nueve desde el jueves. El martes se rompió un huevo de los ocho recogidos. Ese huevo ya está incluido en el total del día.
 
-| Día | Gallinas | Huevos totales | Rotos | Servido en kg |
+| Día | Gallinas | Huevos totales | Rotos | Alimento servido (kg) |
 | --- | --- | --- | --- | --- |
 | Lun | 10 | 6 | 0 | 1,2 |
 | Mar | 10 | 8 | 1 | 1,2 |
