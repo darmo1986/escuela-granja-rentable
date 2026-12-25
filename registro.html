@@ -202,7 +202,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   linkLogin.addEventListener("click", function(e){
     e.preventDefault();
     modo = (modo === "signup") ? "login" : "signup";
-    btnSubmit.textContent = (modo === "signup") ? "Crear mi cuenta" : "Entrar";
+    btnSubmit.textContent = (modo === "signup") ? "Crear mi cuenta" : "Entrar con correo y contraseña";
     var nombre = document.getElementById("auth-nombre");
     nombre.required = modo === "signup";
     nombre.closest("label").hidden = !nombre.required;

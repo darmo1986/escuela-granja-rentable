@@ -800,9 +800,9 @@ def tabla_catalogo(fichas, medios):
         "<tbody>\n" + "\n".join(filas) + "\n</tbody>\n</table>\n</div>\n"
         '<aside class="gr-oferta-texto" aria-label="Guías y Premium">\n'
         '<p><strong>Guías en PDF, 3 USD cada una.</strong> Pienso propio, ponedoras y cómo empezar.</p>\n'
-        '<p><a class="btn gold" href="/ebooks/">Ver las guías</a></p>\n'
+        '<p><a class="btn gold" href="/ebooks/">Ver el catálogo de ebooks</a></p>\n'
         '<p><strong>Asesoramiento Premium, 29 €.</strong> Un mes y 10 consultas por escrito. No sustituye al veterinario.</p>\n'
-        '<p><a class="btn sec" href="/ebooks/#asesoramiento">Ver el Premium</a></p>\n'
+        '<p><a class="btn sec" href="/ebooks/#asesoramiento">Ver el resumen del asesoramiento Premium</a></p>\n'
         "</aside>\n"
     )
 

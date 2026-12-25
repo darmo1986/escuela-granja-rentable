@@ -303,7 +303,7 @@ function paintProgress(){
   if(!b.dataset.label){b.dataset.label=b.textContent;b.dataset.href=b.getAttribute('href')||'lecciones/l01.html';}
   b.textContent=b.dataset.label;b.href=b.dataset.href;
   if(n&&next){const a=next.querySelector('a');b.textContent='Continuar: '+next.querySelector('.code').textContent;if(a)b.href=a.getAttribute('href');}
-  else if(n===tot){b.textContent=passed('final')?'¡Curso completado! 🎓':'Ir al examen final';b.href='examen-final.html';}
+  else if(n===tot){b.textContent=passed('final')?'¡Curso completado! 🎓 Volver al examen final':'Ir al examen final';b.href='examen-final.html';}
 }
 function paintLocks(){
   const req=document.querySelector('[data-requires]');
