@@ -115,11 +115,9 @@ class EbooksVenta(unittest.TestCase):
         self.assertNotIn("portadas-envato/libro-seguimiento", self.html)
         self.assertNotIn("portadas-envato/enfermedades", self.html)
 
-    def test_ebooks_entra_en_el_menu_visible(self):
-        enlace = re.search(r'<a[^>]*data-nav="ebooks"[^>]*>', self.menu)
-        self.assertIsNotNone(enlace)
-        self.assertNotIn("nav-extra", enlace.group(0))
-        self.assertIn('href="/ebooks/"', enlace.group(0))
+    def test_menu_comun_no_anuncia_ebooks_ni_tienda(self):
+        self.assertNotRegex(self.menu, r"(?i)href=[\"'][^\"']*(?:afiliados|ebooks|tienda|comparativas)")
+        self.assertNotRegex(self.menu, r"(?i)data-nav=[\"'](?:ebooks|tienda)[\"']")
 
     def test_proteina_cuatro_fichas_ocultas_sin_venta(self):
         # 18-dic-2026: los manuales de proteína existen, pero su pago no está

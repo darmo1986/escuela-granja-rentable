@@ -32,6 +32,26 @@ class Destacados(HTMLParser):
             self.primero = datos
 
 
+def auditar_componentes_comunes(html):
+    """Devuelve restos comerciales hallados solo en cabecera, menú o pie."""
+    componentes = []
+    for patron in (
+        r'<header\b[\s\S]*?</header>',
+        r'<nav\b[^>]*id="site-nav"[^>]*>[\s\S]*?</nav>',
+        r'<footer\b[\s\S]*?</footer>',
+    ):
+        componentes.extend(m.group(0) for m in re.finditer(patron, html, re.I))
+    errores = []
+    for bloque in componentes:
+        if re.search(r'href=["\'][^"\']*(?:afiliados|ebooks|tienda|comparativas|condiciones-(?:venta|afiliados)|amazon|amzn)', bloque, re.I):
+            errores.append('enlace a afiliados, ebooks o tienda')
+        if re.search(r'\b(?:Afiliados|Ebooks|Tienda|Guías en PDF|Condiciones de venta|Condiciones de afiliados|Amazon|Comparativas con vídeo|Ropa y regalos)\b', bloque, re.I):
+            errores.append('texto de promoción comercial en componente común')
+    if re.search(r'<footer\b[\s\S]*?mailto:ventas@granjarentable\.com[\s\S]*?</footer>', html, re.I):
+        errores.append('correo de ventas en pie común')
+    return sorted(set(errores))
+
+
 def verificar_salida(destino, version, posts, categorias):
     destino = Path(destino)
     errores = []
@@ -74,7 +94,10 @@ def verificar_salida(destino, version, posts, categorias):
             errores.append('Escaparate aún incluido: ' + ruta)
     for pagina in destino.rglob('*.html'):
         rel = pagina.relative_to(destino).as_posix()
-        for tipo, url in documento(rel, pagina.read_text(encoding='utf-8')).enlaces:
+        texto = pagina.read_text(encoding='utf-8')
+        errores.extend(f'{rel}: componente común no limpio ({problema})'
+                       for problema in auditar_componentes_comunes(texto))
+        for tipo, url in documento(rel, texto).enlaces:
             errores.append(f'{rel}: destino retirado ({tipo}): {url}')
     sitemap = destino / 'sitemap.xml'
     if sitemap.is_file():
