@@ -716,7 +716,7 @@ def comparador_html(fichas, medios):
 <label for="comparar-segunda">Segunda raza<select id="comparar-segunda" name="raza2" required><option value="">Selecciona una raza</option>{opciones}</select></label>
 <label for="comparar-tercera">Tercera raza (opcional)<select id="comparar-tercera" name="raza3"><option value="">Sin tercera raza</option>{opciones}</select></label>
 </div><div class="razas-comparador-acciones"><button class="btn sec" type="submit">Comparar</button>
-<button class="btn sec" type="button" data-comparar-copiar hidden>Copiar enlace</button></div></form>
+<button class="btn sec" type="button" data-comparar-copiar hidden>Copiar enlace de la comparación</button></div></form>
 <p data-comparar-estado role="status" aria-live="polite"></p>
 <div class="razas-comparador-resultados" data-comparar-resultados></div>
 <p class="fine"><a href="#comparar-catalogo">Ver la tabla de todo el catálogo</a>.</p>

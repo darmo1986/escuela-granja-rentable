@@ -2181,7 +2181,7 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
     cierre = html_cierre(post["slug"], raiz)
     cuerpo, indice = indice_articulo(post["html"], abierto=not respuesta)
     controles = ('<div class="post-acciones" data-post-acciones hidden>'
-                 '<button class="btn sec" type="button" data-post-copiar>Copiar enlace</button>'
+                 '<button class="btn sec" type="button" data-post-copiar>Copiar enlace del artículo</button>'
                  '<button class="btn sec" type="button" data-post-imprimir>Imprimir artículo</button>'
                  '<span role="status" aria-live="polite" data-post-estado></span></div>')
     return (cabeza + "\n" + anuncio("banner", activo) + "\n" + foto + "\n"
