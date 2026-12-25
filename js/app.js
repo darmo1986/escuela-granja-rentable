@@ -398,7 +398,7 @@ function lessonMedia(enlace){
   if(/\.mp4$/i.test(u.pathname))return {kind:'file',src:s};
   return null;
 }
-function paintLessonSlot(slot,enlace){
+function paintLessonSlot(slot,enlace,label){
   const media=lessonMedia(enlace);
   if(!media){
     slot.textContent='';
@@ -426,6 +426,7 @@ function paintLessonSlot(slot,enlace){
     return;
   }
   const v=document.createElement('video');
+  if(label)v.setAttribute('aria-label',label);
   v.controls=true;
   v.playsInline=true;
   v.preload='none';
@@ -452,7 +453,8 @@ async function mountLessonVideos(){
   ((data&&data.lecciones)||[]).forEach(function(L){if(L&&L.id)by[L.id]=L;});
   slots.forEach(function(slot){
     const L=by[slot.getAttribute('data-lesson-video')]||null;
-    paintLessonSlot(slot,L&&L.enlace);
+    const label=L&&slot.hasAttribute('data-label-from-lesson')?[L.codigo,L.titulo].filter(Boolean).join(' '):'';
+    paintLessonSlot(slot,L&&L.enlace,label);
   });
 }
 async function renderDynamicLesson(){

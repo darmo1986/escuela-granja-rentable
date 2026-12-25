@@ -209,7 +209,7 @@ def bloque_video(medio, credito_html, esc):
         f'<h2>{esc(medio["video_titulo"])}</h2>\n'
         f'<figure class="enf-fig raza-video">\n'
         f'<video controls muted playsinline preload="none" width="{medio["vw"]}" height="{medio["vh"]}" '
-        f'poster="../{medio["poster"]}" aria-label="{esc(medio["video_alt"])}" '
+        f'poster="../{medio["poster"]}" aria-label="{esc(medio.get("video_aria", medio["video_alt"]))}" '
         f'style="width:100%;height:auto;border-radius:12px;background:#000">\n'
         f'<source src="../{medio["video"]}" type="video/mp4">\n</video>\n'
         f'<figcaption>{esc(medio["video_alt"])}. {credito_html(medio["video_credito"], "Vídeo")}</figcaption>\n'
