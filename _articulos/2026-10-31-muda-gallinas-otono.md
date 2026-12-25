@@ -12,7 +12,7 @@ guia: empezar
 actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"
 fuentes:
-  - "Mississippi State University Extension, «Culling Hens»: la muda de las ponedoras, su orden de caída de plumas y su duración."
+  - "[Mississippi State University Extension, «Culling Hens», apartados «Molt» y «Estimating Duration of Molt»](https://extension.msstate.edu/agriculture/livestock/poultry/culling-hens)"
 relacionados:
   - reposicion-descarte-tras-muda
   - cuantas-gallinas-para-30-huevos
