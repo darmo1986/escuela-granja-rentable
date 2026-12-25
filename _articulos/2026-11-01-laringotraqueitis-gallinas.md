@@ -5,9 +5,10 @@ descripcion: "Laringotraqueitis infecciosa aviar: tos violenta, boqueo y moco co
 categoria: salud
 fecha: 2026-11-01
 borrador: false
-imagen: "img/blog/fotoperiodo-ponedoras.webp"
-imagen_og: "img/blog/fotoperiodo-ponedoras-og.webp"
-imagen_alt: "Gallinas ponedoras dentro de un gallinero de madera iluminado por la luz de una ventana"
+imagen: "img/blog/laringotraqueitis-transmision.webp"
+imagen_og: "img/blog/laringotraqueitis-transmision-og.webp"
+imagen_alt: "Esquema de transmisión de laringotraqueítis aviar entre aves infectadas, material contaminado, portadoras y aves susceptibles"
+imagen_credito: 'Esquema propio en español, basado en la figura 3 de Gowthaman et al. (2020), «Infectious laryngotracheitis: Etiology, epidemiology, pathobiology, and advances in diagnosis and control», Veterinary Quarterly; [artículo (CC BY 4.0)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7241549/) y [licencia CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).'
 relacionados:
   - bronquitis-infecciosa-gallinas
   - gripe-aviar-gallinas
