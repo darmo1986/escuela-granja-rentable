@@ -2517,8 +2517,10 @@ def listado(posts, pagina, cortes):
     total_paginas = len(cortes)
     if not corte:
         return '<p class="blog-vacio">Todavía no hay artículos publicados. Cada texto se revisa antes de salir aquí.</p>'
-    html = (f'<h2>Artículos por fecha · Página {pagina} de {total_paginas}</h2>\n'
-            '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../") for p in corte) + "\n</div>")
+    html = f'<h2>Artículos por fecha · Página {pagina} de {total_paginas}</h2>\n'
+    if pagina == 1 and total_paginas > 2:
+        html += f'<p><a href="/blog/pagina-{total_paginas}.html">Ir a los artículos más antiguos del blog</a></p>\n'
+    html += '<div class="pgrid">\n' + "\n".join(tarjeta(p, "../") for p in corte) + "\n</div>"
     if total_paginas > 1:
         enlaces = []
         if pagina > 1:

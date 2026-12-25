@@ -44,6 +44,8 @@ El Ross 308 es la otra gran línea de referencia. Sus objetivos oficiales de 202
 
 Los datos son objetivos publicados por cada empresa para lotes mixtos en 2022. Cada empresa mide en sus propias condiciones, así que la comparación hay que leerla como una referencia, no como el resultado de criar las dos líneas en la misma granja.
 
+Si buscas una línea para pollo pesado destinado al despiece, consulta la ficha del [Ross 708](../pollos/ross-708.html).
+
 ## Camperos: más tiempo, más campo y otra lógica
 
 Los camperos juegan en otra liga. No se trata de llegar a 3 kg en seis semanas, sino de criar aves de crecimiento lento con salida al exterior y más edad. La norma europea regula las menciones que pueden aparecer en la etiqueta:
