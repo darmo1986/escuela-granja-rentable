@@ -2863,16 +2863,16 @@ def recursos_busqueda(raiz, archivos):
     return recursos
 
 
-def filtro_blog(clave, etiqueta, opciones):
+def filtro_blog(clave, etiqueta, opciones, inicial="Sin filtro"):
     if not opciones:
         return ""
     return (f'<label>{esc(etiqueta)}<select data-blog-filtro="{clave}" aria-controls="resultados-articulos">'
-            '<option value="">Sin filtro</option>'
+            f'<option value="">{esc(inicial)}</option>'
             + "".join(f'<option value="{esc(op)}">{esc(op)}</option>' for op in opciones)
             + '</select></label>')
 
 
-def buscador_blog(posts, recursos=()):
+def buscador_blog(posts, recursos=(), *, archivo=False):
     """Un único índice local. Los selectores se forman con lo que sí está publicado."""
     indice = [
         {"titulo": p["titulo"], "descripcion": p["descripcion"],
@@ -2890,17 +2890,30 @@ def buscador_blog(posts, recursos=()):
         if recurso["href"] not in vistos:
             indice.append(recurso)
             vistos.add(recurso["href"])
-    filtros = filtro_blog("categoria", "Sección", sorted({f["categoria"] for f in indice}))
+    # Las páginas numeradas del archivo mantienen sus rótulos.
+    iniciales = {} if archivo else {
+        "categoria": "Todas las secciones", "especies": "Todas las aves",
+        "temas": "Todos los temas", "nivel": "Todos los niveles",
+    }
+    filtros = filtro_blog("categoria", "Sección", sorted({f["categoria"] for f in indice}),
+                          iniciales.get("categoria", "Sin filtro"))
     for clave, etiqueta, tabla in (("especies", "Ave", ESPECIES), ("temas", "Tema", TEMAS), ("nivel", "Nivel", NIVELES)):
         presentes = {x for f in indice for x in (f[clave] if isinstance(f[clave], list) else [f[clave]])}
-        filtros += filtro_blog(clave, etiqueta, [v for v in tabla.values() if v in presentes])
-    return ('''<form class="panel blog-buscador" role="search" aria-label="Buscar en Granja Rentable" data-blog-buscar hidden>
+        filtros += filtro_blog(clave, etiqueta, [v for v in tabla.values() if v in presentes],
+                              iniciales.get(clave, "Sin filtro"))
+    ayuda = ("Busca entre artículos, guías y herramientas. Combina los filtros para encontrar una lectura por ave, tema y nivel."
+             if archivo else "Busca artículos, guías y herramientas por sección, ave, tema y nivel. "
+             "El orden predeterminado usa la relevancia solo si escribes una búsqueda.")
+    limpiar = "Limpiar filtros y búsqueda" if archivo else "Limpiar búsqueda, filtros y orden"
+    orden = "Orden" if archivo else "Orden de resultados"
+    inicial = "Relevancia" if archivo else "Predeterminado"
+    return (f'''<form class="panel blog-buscador" role="search" aria-label="Buscar en Granja Rentable" data-blog-buscar hidden>
 <label for="buscar-articulo">Buscar artículos y recursos</label>
-<p id="buscar-articulo-ayuda">Busca entre artículos, guías y herramientas. Combina los filtros para encontrar una lectura por ave, tema y nivel.</p>
-<div class="blog-buscador-campos"><input id="buscar-articulo" type="search" maxlength="120" autocomplete="off" aria-describedby="buscar-articulo-ayuda" aria-controls="resultados-articulos"><button class="btn sec" type="button" data-blog-limpiar>Limpiar filtros y búsqueda</button></div>
-<div class="blog-filtros">''' + filtros + '''
-<label>Orden<select data-blog-orden aria-controls="resultados-articulos">
-<option value="">Relevancia</option><option value="titulo">Título A–Z</option><option value="nivel">Por nivel</option>
+<p id="buscar-articulo-ayuda">{esc(ayuda)}</p>
+<div class="blog-buscador-campos"><input id="buscar-articulo" type="search" maxlength="120" autocomplete="off" aria-describedby="buscar-articulo-ayuda" aria-controls="resultados-articulos"><button class="btn sec" type="button" data-blog-limpiar>{esc(limpiar)}</button></div>
+<div class="blog-filtros">{filtros}
+<label>{esc(orden)}<select data-blog-orden aria-controls="resultados-articulos">
+<option value="">{esc(inicial)}</option><option value="titulo">Título A–Z</option><option value="nivel">Por nivel</option>
 </select></label></div>
 <p role="status" aria-live="polite" aria-atomic="true" data-blog-estado></p>
 </form>
@@ -2981,6 +2994,7 @@ def planificar(raiz, incluir_borradores=False):
     catalogo = cargar_catalogo(raiz)
     recursos = recursos_busqueda(raiz, archivos)
     busqueda = buscador_blog(visibles, recursos)
+    busqueda_archivo = buscador_blog(visibles, recursos, archivo=True)
     titulo_blog = "Artículos de avicultura para tu granja | Granja Rentable"
     descripcion_blog = "Artículos de avicultura por especie, tema y nivel. Encuentra guías, calculadoras y lecturas para pollos de engorde, gallinas y codornices."
     og_portada = OG_PREDETERMINADA
@@ -3006,7 +3020,7 @@ def planificar(raiz, incluir_borradores=False):
             hero,
             anuncio("banner", activo),
             categorias_nav("", visibles),
-            busqueda,
+            busqueda if numero == 1 else busqueda_archivo,
             '<div data-blog-listado>\n' + listado(visibles, numero, cortes) + (ruta_profesional(recursos) if numero == 1 else "") + "\n</div>",
             bloque_guias("../"),
             '<div data-publicidad-discreta></div>' if numero == 1 else '',
