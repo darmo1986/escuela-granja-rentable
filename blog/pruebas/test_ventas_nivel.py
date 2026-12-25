@@ -1,8 +1,7 @@
 """Ronda de ventas: textos, barra, prueba social real y schema, sin tocar precios.
 
-Actualizado el 15 de diciembre de 2026 para reflejar la web publicada: once ebooks
-a 3,00 USD (siete a la venta y cuatro de proteína en «Próximamente»), el texto
-actual del hero de la portada y el orden actual de la cabecera del curso.
+Siete ebooks activos a 3,00 USD; cuatro borradores de proteína no públicos.
+También cubre los textos y el orden de la portada y la cabecera del curso.
 """
 import json
 import re
@@ -55,10 +54,8 @@ class VentasNivel(unittest.TestCase):
 
     def test_ebooks_siguen_a_tres_dolares(self):
         html = (ROOT / "ebooks/index.html").read_text(encoding="utf-8")
-        # Once ebooks visibles a 3,00 USD: siete a la venta y cuatro de proteína
-        # en «Próximamente». La ficha «Gallinas» está comentada y no cuenta.
         visible = sin_comentarios(html)
-        self.assertEqual(len(re.findall(r'<p class="precio">3,00 USD</p>', visible)), 11)
+        self.assertEqual(len(re.findall(r'<p class="precio">3,00 USD</p>', visible)), 7)
         secciones = {
             re.search(r'id="([^"]+)"', cabecera).group(1): cuerpo
             for cabecera, cuerpo in re.findall(
@@ -68,9 +65,8 @@ class VentasNivel(unittest.TestCase):
             self.assertIn(f'data-stripe-ebook="{slug}"', secciones[slug])
             self.assertIn('<p class="precio">3,00 USD</p>', secciones[slug])
         for slug in PROXIMOS:
-            self.assertIn("Próximamente", secciones[slug])
-            self.assertNotIn("data-stripe-ebook", secciones[slug])
-            self.assertIn('<p class="precio">3,00 USD</p>', secciones[slug])
+            self.assertNotIn(slug, secciones)
+            self.assertNotIn(f'data-stripe-ebook="{slug}"', visible)
         self.assertNotIn("gallinas", secciones)
         self.assertIn('<p class="precio">29 €</p>', secciones["asesoramiento"])
         self.assertIn("sin renovación automática", secciones["asesoramiento"])
@@ -82,17 +78,17 @@ class VentasNivel(unittest.TestCase):
             html,
         )
         self.assertIn("La tarjeta sigue cobrando 3,00 USD.", html)
-        bloque = re.search(r'<script type="application/ld\+json">(\{"@context":"https://schema.org","@graph":\[\{"@type":"Product".*?})</script>', html)
-        self.assertIsNotNone(bloque)
-        datos = json.loads(bloque.group(1))
-        ofertas = [n for n in datos["@graph"] if n["@type"] == "Product"]
-        self.assertEqual(len(ofertas), 11)
-        self.assertTrue(all(o["offers"]["price"] == "3.00" and o["offers"]["priceCurrency"] == "USD" for o in ofertas))
-        disponibilidad = {o["url"].rsplit("#", 1)[1]: o["offers"]["availability"] for o in ofertas}
+        bloques = re.findall(r'<script type="application/ld[+]json">(.*?)</script>', visible, re.S)
+        self.assertEqual(len(bloques), 1)
+        datos = json.loads(bloques[0])
+        self.assertEqual(datos["@type"], "CollectionPage")
+        lista = datos["mainEntity"]
+        self.assertEqual(lista["@type"], "ItemList")
+        self.assertEqual(lista["numberOfItems"], len(ACTIVOS))
         self.assertEqual(
-            sorted(k for k, v in disponibilidad.items() if v == "https://schema.org/InStock"), sorted(ACTIVOS))
-        self.assertEqual(
-            sorted(k for k, v in disponibilidad.items() if v == "https://schema.org/PreOrder"), sorted(PROXIMOS))
+            [o["url"] for o in lista["itemListElement"]],
+            [f"https://granjarentable.com/ebooks/#{slug}" for slug in ACTIVOS],
+        )
 
     def test_curso_abre_el_boton_antes_del_banner(self):
         html = (ROOT / "curso.html").read_text(encoding="utf-8")
