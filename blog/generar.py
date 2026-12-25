@@ -2162,7 +2162,7 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
     cajas = []
     if post["leccion"]:
         nombre = titulo_leccion(raiz_sitio, post["leccion"]) or post["leccion"].upper()
-        cajas.append('<section class="panel">\n<h3>Aprende la lección completa</h3>\n'
+        cajas.append('<section class="panel">\n<h2>Aprende la lección completa</h2>\n'
                      f'<p>{esc(nombre if nombre.endswith(".") else nombre + ".")} Es gratis.</p>\n'
                      f'<a class="btn gold" href="{raiz}lecciones/{esc(post["leccion"])}.html">Ver la lección {esc(post["leccion"].upper())}</a>\n'
                      '</section>')
