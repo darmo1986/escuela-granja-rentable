@@ -22,6 +22,8 @@ Empezar con diez gallinas ponedoras puede ser una forma de aprender a manejar un
 
 La producción depende de la edad, la genética, la alimentación, el ambiente, la salud y el manejo. Además, producir huevos y conseguir venderlos son dos tareas diferentes.
 
+Si la puesta se vuelve irregular o se detiene, consulta la guía sobre [por qué las gallinas dejan de poner](por-que-mis-gallinas-no-ponen-huevos.html); no uses una variación aislada como diagnóstico.
+
 En esta guía aprenderás a preparar las instalaciones, elegir las aves, alimentarlas correctamente, prevenir problemas y calcular tus costes utilizando datos propios.
 
 ## 1. ¿Por qué empezar con diez gallinas ponedoras?
@@ -31,7 +33,7 @@ Un lote pequeño permite conocer el comportamiento de las aves y adquirir experi
 Con diez gallinas puedes practicar tareas fundamentales:
 
 - Controlar diariamente el agua y el alimento.
-- Recoger, clasificar y registrar los huevos.
+- Recoger y clasificar los huevos; la [hoja de registro de puesta](../hoja-registro-puesta.html) permite anotar la producción y sus incidencias.
 - Detectar cambios de comportamiento o salud.
 - Aprender a mantener el gallinero limpio y ventilado.
 - Registrar gastos, pérdidas y producción.
