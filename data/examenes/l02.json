@@ -101,15 +101,15 @@
     },
     {
       "id": 9,
-      "pregunta": "¿Cuál es la regla de oro para calcular comederos y bebederos?",
+      "pregunta": "Al revisar los comederos y bebederos de las ponedoras, ¿qué indica si están bien distribuidos?",
       "opciones": [
-        "Que todas las aves puedan comer y beber a la vez",
-        "Un comedero por gallinero basta",
-        "Que sobren pocas aves",
-        "Poner el comedero solo por la mañana"
+        "Que todas tengan acceso al agua y al alimento con poca competencia",
+        "Que el primer comedero esté lleno cuando se abre el gallinero",
+        "Que se haya instalado el mismo número de comederos que de bebederos",
+        "Que se pueda ver el depósito desde la entrada"
       ],
       "correcta": 0,
-      "explicacion": "Si todas pueden comer y beber a la vez, las débiles no se quedan atrás."
+      "explicacion": "La guía de bienestar de ponedoras de Inglaterra, apartados 87, 89 y 94, distingue el acceso de todas las aves de la necesidad de comer al mismo tiempo cuando el alimento se ofrece por turnos."
     },
     {
       "id": 10,
