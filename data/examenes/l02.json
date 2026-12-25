@@ -5,7 +5,7 @@
   "preguntas": [
     {
       "id": 1,
-      "pregunta": "En España, ¿cuántas gallinas ponedoras como máximo puede tener una explotación de autoconsumo según el Real Decreto 637/2021?",
+      "pregunta": "Una instalación en España solo tiene plazas de ponedoras y no comercializa aves ni productos. ¿A cuántas plazas equivale el límite del autoconsumo?",
       "opciones": [
         "10",
         "30",
@@ -13,23 +13,23 @@
         "300"
       ],
       "correcta": 1,
-      "explicacion": "El límite es 0,15 UGM, que equivale a 30 gallinas ponedoras, y sin vender nada."
+      "explicacion": "El Real Decreto 637/2021 fija 0,15 UGM de capacidad máxima. Al dividir entre 0,005 UGM por ponedora se obtienen 30 plazas."
     },
     {
       "id": 2,
-      "pregunta": "Si tienes 20 gallinas de autoconsumo, ¿qué debes hacer igualmente?",
+      "pregunta": "En España, ¿qué trámite corresponde al titular de una explotación de autoconsumo con 20 ponedoras?",
       "opciones": [
         "Nada, el autoconsumo no tiene ninguna obligación",
         "Pedir licencia de nave industrial",
         "Venderlo todo como huevo campero",
-        "Inscribirlo en el registro de explotaciones ganaderas (REGA) de tu comunidad autónoma"
+        "Hacer la comunicación previa para que se incluya la explotación en el REGA"
       ],
       "correcta": 3,
-      "explicacion": "El autoconsumo está exento de muchas obligaciones, pero no del registro."
+      "explicacion": "El artículo 16.5 del Real Decreto 637/2021 exige la comunicación previa también en autoconsumo."
     },
     {
       "id": 3,
-      "pregunta": "¿Cuánto espacio exterior mínimo por gallina exige el huevo campero (código 1)?",
+      "pregunta": "En la UE, sin acogerte a la excepción por rotación, ¿qué superficie exterior por gallina exige la regla general para huevos camperos?",
       "opciones": [
         "4 m²",
         "1 m²",
@@ -37,11 +37,11 @@
         "10 m²"
       ],
       "correcta": 0,
-      "explicacion": "Como mínimo 4 m² por gallina, es decir, 2.500 gallinas por hectárea."
+      "explicacion": "El anexo II del Reglamento Delegado (UE) 2023/2465 fija 4 m² por gallina como regla general. La rotación tiene condiciones específicas."
     },
     {
       "id": 4,
-      "pregunta": "¿Cuántas gallinas por metro cuadrado se permiten como máximo dentro del gallinero ecológico (código 0)?",
+      "pregunta": "En la UE, ¿cuál es el máximo de ponedoras ecológicas por m² de superficie interior utilizable?",
       "opciones": [
         "9",
         "12",
@@ -49,11 +49,11 @@
         "20"
       ],
       "correcta": 2,
-      "explicacion": "Ecológico: máximo 6 gallinas por m² dentro y 4 m² fuera."
+      "explicacion": "El Reglamento de Ejecución (UE) 2020/464 establece un máximo de 6 ponedoras por m² útil dentro y un mínimo de 4 m² por ave fuera."
     },
     {
       "id": 5,
-      "pregunta": "¿Qué espacio mínimo por gallina pide la jaula acondicionada (código 3) en la Unión Europea?",
+      "pregunta": "En España, para una explotación sujeta al Real Decreto 3/2002, ¿qué superficie mínima exige la jaula acondicionada por gallina?",
       "opciones": [
         "550 cm²",
         "1 m²",
@@ -61,11 +61,11 @@
         "No hay mínimo"
       ],
       "correcta": 2,
-      "explicacion": "750 cm² por gallina, 600 utilizables; las jaulas no acondicionadas están prohibidas desde 2012."
+      "explicacion": "El anexo III establece 750 cm² de superficie por gallina, incluidos al menos 600 cm² de superficie utilizable."
     },
     {
       "id": 6,
-      "pregunta": "¿Cuál es la densidad máxima general para pollos de engorde en la Unión Europea?",
+      "pregunta": "En las explotaciones españolas sujetas al Real Decreto 692/2010, ¿cuál es el límite general de peso vivo por m² útil para pollos de engorde?",
       "opciones": [
         "33 kg/m²",
         "11 kg/m²",
@@ -73,7 +73,7 @@
         "50 kg/m²"
       ],
       "correcta": 0,
-      "explicacion": "33 kg/m² de forma general; 39 y hasta 42 solo con requisitos extra."
+      "explicacion": "El límite general es de 33 kg/m². Para superarlo se requiere autorización y cumplir las condiciones correspondientes del artículo 5 y sus anexos."
     },
     {
       "id": 7,

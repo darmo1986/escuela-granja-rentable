@@ -8,25 +8,25 @@
       "id": 1,
       "pregunta": "Un vecino quiere empezar el mismo año con pollos de engorde, gallinas ponedoras y cría de gallos de raza. ¿Qué le recomienda la L01?",
       "opciones": [
-        "Elegir un solo camino, sostenerlo unos tres meses y combinar más adelante",
+        "Empezar con una sola actividad y revisar los resultados del primer lote antes de ampliar",
         "Empezar los tres a la vez para repartir el riesgo",
         "Empezar por la genética, porque es el camino que antes da dinero",
         "Comprar las aves primero y decidir el camino cuando ya estén en la nave"
       ],
       "correcta": 0,
-      "explicacion": "La regla de oro de la L01: al empezar, una sola cosa bien hecha. Combinar, después."
+      "explicacion": "La L01 propone contrastar los gastos y las fechas previstas con los resultados antes de sumar otra actividad."
     },
     {
       "id": 2,
-      "pregunta": "El precio del alimento sube mucho. ¿Por qué te afecta tanto, según la FAO citada en la L01?",
+      "pregunta": "¿A qué se refiere el 60–80 % que cita la FAO para la avicultura comercial intensiva?",
       "opciones": [
-        "Porque el alimento ronda el 5 % del coste de insumos",
-        "Porque el alimento suele ser entre el 60 y el 80 % del coste de insumos",
-        "Porque el alimento solo pesa en el camino de la genética",
-        "Porque a partir del segundo mes el alimento deja de ser un coste"
+        "A la proporción de las ventas que queda como beneficio",
+        "Al peso del alimento dentro del costo de los insumos",
+        "Al porcentaje de huevos que se venden durante el primer mes",
+        "Al costo de la mano de obra respecto de los ingresos"
       ],
       "correcta": 1,
-      "explicacion": "En avicultura el alimento es el mayor gasto de insumos (FAO)."
+      "explicacion": "La FAO se refiere al costo del alimento sobre el costo de los insumos en producción comercial intensiva. Calcula el porcentaje de tu lote con gastos del mismo período."
     },
     {
       "id": 3,
@@ -38,31 +38,31 @@
         "Sacos de alimento compuesto"
       ],
       "correcta": 2,
-      "explicacion": "El producto son animales, huevos fértiles o pollitos. La proporción orientativa es de 7 a 10 gallos por cada 100 gallinas, y el ingreso llega más tarde."
+      "explicacion": "En reproducción puedes ofrecer aves reproductoras, huevos fértiles o pollitos. Acuerda con el comprador la presentación y la fecha de entrega."
     },
     {
       "id": 4,
-      "pregunta": "¿Qué ritmo asigna la L01 a cada camino?",
+      "pregunta": "En un ejemplo de la L01, el alimento costó 60 y todos los insumos, incluido el alimento, costaron 100 en el mismo período. ¿Qué porcentaje correspondió al alimento?",
       "opciones": [
-        "Los tres dan el primer ingreso en la primera semana",
-        "La genética es un sprint de 5 a 8 semanas y el engorde tarda temporadas",
-        "La puesta se cierra en 5 a 8 semanas y el engorde dura muchos meses",
-        "El engorde es un sprint de 5 a 8 semanas, la puesta dura muchos meses y la genética es un proyecto de temporadas"
+        "40 %",
+        "37,5 %",
+        "100 %",
+        "60 %"
       ],
       "correcta": 3,
-      "explicacion": "Cada camino pide un ritmo distinto. Por eso no conviene mezclarlos al empezar."
+      "explicacion": "El total de 100 ya incluye el alimento. Divide 60 entre 100 y multiplica por 100. No vuelvas a sumar los 60 al total."
     },
     {
       "id": 5,
-      "pregunta": "Si necesitas dinero en pocas semanas, ¿qué camino señala la guía de decisión de la L01?",
+      "pregunta": "Los pollos alcanzan el peso acordado el jueves, los entregas el viernes y el cliente te paga el lunes. ¿Hasta cuándo necesitas cubrir los gastos con fondos disponibles?",
       "opciones": [
-        "El engorde",
-        "Solo la genética, porque el primer pollito se vende al día siguiente",
-        "Esperar tres años sin aves hasta tener la nave perfecta",
-        "Las ponedoras, porque el primer huevo llega en la primera semana"
+        "Hasta recibir el pago el lunes",
+        "Hasta alcanzar el peso acordado el jueves",
+        "Hasta el momento de la entrega el viernes",
+        "Hasta que el comprador confirme el pedido"
       ],
       "correcta": 0,
-      "explicacion": "Ingreso rápido: engorde. Las ponedoras tardan meses en dar el primer ingreso y la genética, temporadas."
+      "explicacion": "Para planificar los fondos disponibles importa el día en que entra el dinero. El peso, la entrega y el cobro pueden corresponder a tres fechas distintas."
     },
     {
       "id": 6,
@@ -102,15 +102,15 @@
     },
     {
       "id": 9,
-      "pregunta": "Tienes 35 gallinas y quieres vender huevos a los vecinos. ¿Qué dice la L02 del autoconsumo?",
+      "pregunta": "En España, dispones de 20 plazas para ponedoras y quieres vender huevos a tus vecinos. ¿Encajas en la categoría de autoconsumo?",
       "opciones": [
-        "Ya no encajas en autoconsumo: el tope es 30 ponedoras y sin vender nada, así que necesitas otra clasificación en el REGA",
-        "Puedes vender sin registrarte si el lote es pequeño",
-        "Con 35 gallinas el autoconsumo permite la venta",
-        "Basta con avisar al ayuntamiento y seguir como autoconsumo"
+        "No. Aunque 20 plazas equivalgan a 0,10 UGM, el autoconsumo excluye la venta",
+        "Sí, porque tienes menos de 30 plazas",
+        "Sí, siempre que vendas solo a vecinos",
+        "Sí, si vendes los huevos por docena"
       ],
       "correcta": 0,
-      "explicacion": "Autoconsumo: hasta 0,15 UGM (30 ponedoras o unos 50 pollos) y sin vender nada (RD 637/2021). Aun así hay que inscribirlo en el REGA."
+      "explicacion": "El artículo 2.h del Real Decreto 637/2021 exige cumplir las dos condiciones. Importan la capacidad máxima y la ausencia de comercialización."
     },
     {
       "id": 10,
@@ -150,19 +150,19 @@
     },
     {
       "id": 13,
-      "pregunta": "Según la ficha de ISA Brown citada en la L01, ¿cuántos huevos por gallina alojada se orientan entre las semanas 18 y 100?",
+      "pregunta": "Una ficha de ponedoras termina en la semana 72 y otra en la 100. ¿Qué debes igualar para comparar la producción de dos líneas?",
       "opciones": [
-        "Unos 476",
-        "Unos 50",
-        "Unos 150",
-        "Unos 900"
+        "El intervalo de edad, el sistema de alojamiento y el indicador de producción",
+        "El número de páginas de las dos fichas",
+        "Solo la edad final, aunque una ficha mida huevos por año y la otra el acumulado",
+        "Solo la cantidad inicial de aves, aunque cambie la duración del período"
       ],
       "correcta": 0,
-      "explicacion": "ISA Brown: unos 476 huevos HH en ese periodo. Es un objetivo de ficha, no una garantía de patio."
+      "explicacion": "La producción por ave alojada es acumulada durante el período indicado. Para comparar, busca el mismo tramo, tipo de alojamiento y unidad de medida."
     },
     {
       "id": 14,
-      "pregunta": "¿Cuántos huevos al año estima la FAO para una gallina de patio tradicional en sistemas muy básicos?",
+      "pregunta": "En el ejemplo histórico de producción tradicional en Asia de la tabla 10.1 de la FAO, ¿cuántos huevos por gallina y año se registraron con acceso irregular al agua y al alimento?",
       "opciones": [
         "De 200 a 250",
         "De 20 a 30",
@@ -170,19 +170,19 @@
         "Más de 600"
       ],
       "correcta": 1,
-      "explicacion": "En sistemas muy básicos la FAO orienta 20–30 huevos al año, lejos de las fichas comerciales."
+      "explicacion": "Los 20 a 30 huevos anuales corresponden a las condiciones de ese ejemplo de la FAO. Consulta los registros de tu lote para estimar tu producción."
     },
     {
       "id": 15,
-      "pregunta": "Según la ficha que cita la L01, ¿cuántos huevos orienta Lohmann Brown hasta las 72 semanas?",
+      "pregunta": "¿Qué registra la ficha de ISA Brown en alojamiento alternativo para las semanas 18 a 100?",
       "opciones": [
-        "Unos 50",
-        "Unos 900",
-        "Unos 324",
-        "Unos 476, la misma cifra que la L01 da para Lohmann"
+        "470 huevos por ave alojada y 112 g de alimento por ave y día",
+        "476 huevos por ave alojada y 112 g de alimento por ave y día",
+        "460 huevos por ave alojada y 121 g de alimento por ave y día",
+        "460 huevos por año y 121 g de alimento por semana"
       ],
       "correcta": 2,
-      "explicacion": "Lohmann: unos 324 huevos a las 72 semanas. Hy-Line Brown, en la misma lección, orienta unos 315–333 entre las semanas 18 y 75. Los 476 son de la ISA, no de Lohmann."
+      "explicacion": "La ficha de alojamiento alternativo indica 460 huevos acumulados y un consumo diario medio de 121 g. Los otros dos totales de 470 y 476 proceden de las fichas de jaula en español e inglés."
     },
     {
       "id": 16,
@@ -194,7 +194,7 @@
         "Unos 0,28 a 0,37 m² por ave"
       ],
       "correcta": 3,
-      "explicacion": "Virginia Tech: 0,28–0,37 m² dentro. La L02 añade unos 0,93 m² fuera en el patio."
+      "explicacion": "Virginia Tech orienta de 0,28 a 0,37 m² de espacio interior por ponedora para este tipo de gallinero."
     },
     {
       "id": 17,
@@ -218,11 +218,11 @@
         "24 horas, sin ninguna oscuridad"
       ],
       "correcta": 1,
-      "explicacion": "Unas 14 horas. Por debajo de 12 la puesta baja y a menudo se para. La L01 señala la luz y el calcio como claves, y el primer ingreso de este camino llega en meses."
+      "explicacion": "La L02 menciona unas 14 horas como referencia para la puesta."
     },
     {
       "id": 19,
-      "pregunta": "En el huevo ecológico (código 0), ¿cuál es el máximo de gallinas por metro cuadrado dentro del gallinero?",
+      "pregunta": "¿Cuál es el máximo de ponedoras ecológicas por m² de superficie interior utilizable en la Unión Europea?",
       "opciones": [
         "9",
         "12",
@@ -230,35 +230,35 @@
         "20"
       ],
       "correcta": 2,
-      "explicacion": "Ecológico: máximo 6 gallinas/m² dentro, 4 m² de parque, 18 cm de aseladero y un nido cada 7. El tope de 9/m² es el del suelo (código 2), no el ecológico."
+      "explicacion": "El Reglamento de Ejecución (UE) 2020/464 establece un máximo de 6 ponedoras por m² útil en el interior. El mínimo de 4 m² por ave corresponde al parque exterior."
     },
     {
       "id": 20,
-      "pregunta": "¿Cuánto parque exterior mínimo por gallina pide el huevo campero (código 1)?",
+      "pregunta": "En la Unión Europea, si aplicas la regla general para huevos camperos sin rotación de cercados, ¿cuánto parque exterior se requiere para 30 gallinas?",
       "opciones": [
-        "1 m²",
-        "10 m²",
-        "Ninguno: basta con el interior",
-        "4 m²"
+        "30 m²",
+        "75 m²",
+        "300 m²",
+        "120 m²"
       ],
       "correcta": 3,
-      "explicacion": "Huevo campero: como el suelo por dentro y al menos 4 m² de parque por gallina. El metro cuadrado de parque es la cifra del pollo campero, no la del huevo."
+      "explicacion": "Multiplica 30 por 4 m². El anexo II del Reglamento Delegado (UE) 2023/2465 contempla condiciones específicas para acogerse a la excepción por rotación."
     },
     {
       "id": 21,
-      "pregunta": "¿Cuánto aseladero orienta la L02 en un patio y cuánto pide como mínimo la norma UE de suelo?",
+      "pregunta": "En un sistema de suelo sujeto al Real Decreto 3/2002 de España, ¿cuánto aseladero se exige como mínimo para 100 ponedoras de un mismo grupo?",
       "opciones": [
-        "Patio: 20–25 cm por ave. Norma UE de suelo: 15 cm",
-        "Patio: 5 cm. Norma UE: 50 cm",
-        "Patio: 15 cm. Norma UE: 20–25 cm",
-        "No hace falta aseladero en ninguno de los dos sistemas"
+        "15 m",
+        "10 m",
+        "1,5 m",
+        "150 m"
       ],
       "correcta": 0,
-      "explicacion": "En patio se orientan 20–25 cm. En la norma de suelo el mínimo es 15 cm, con comedero de 10 cm y una tetina cada 10 gallinas."
+      "explicacion": "Cada gallina necesita un mínimo de 15 cm de aseladero en ese sistema. Para un grupo de 100 dentro de una explotación sujeta a la norma, 100 × 15 cm son 1.500 cm, equivalentes a 15 m."
     },
     {
       "id": 22,
-      "pregunta": "¿Qué superficie mínima por gallina pide la jaula acondicionada (huevo código 3)?",
+      "pregunta": "¿Qué superficie mínima por gallina se exige en una jaula acondicionada sujeta al Real Decreto 3/2002 de España?",
       "opciones": [
         "550 cm²",
         "750 cm², de ellos 600 utilizables",
@@ -266,11 +266,11 @@
         "No hay mínimo legal"
       ],
       "correcta": 1,
-      "explicacion": "750 cm² por gallina, 600 utilizables. Es el sistema de escala industrial que cita la L02."
+      "explicacion": "El anexo III establece 750 cm² por gallina, incluidos al menos 600 cm² de superficie utilizable."
     },
     {
       "id": 23,
-      "pregunta": "En el sistema de suelo (huevo código 2), ¿cuál es el máximo de gallinas por metro cuadrado utilizable?",
+      "pregunta": "En España, en un sistema de suelo sujeto al Real Decreto 3/2002, ¿cuál es el máximo de ponedoras por m² de superficie utilizable?",
       "opciones": [
         "6",
         "15",
@@ -278,7 +278,7 @@
         "30"
       ],
       "correcta": 2,
-      "explicacion": "Suelo: máximo 9 gallinas/m² utilizable y un nido cada 7. El máximo de 6/m² es el del ecológico."
+      "explicacion": "El anexo IV fija un máximo de 9 ponedoras por m² útil para este sistema."
     },
     {
       "id": 24,
@@ -306,15 +306,15 @@
     },
     {
       "id": 26,
-      "pregunta": "Haces dos tandas de 20 huevos al año para casa. ¿Qué incubadora encaja mejor según la L03?",
+      "pregunta": "Harás dos tandas de 20 huevos de gallina y la segunda entrará después de terminar la primera. ¿Qué capacidad mínima necesitas para incubar cada tanda completa?",
       "opciones": [
-        "Una profesional de más de 1.000 huevos",
-        "Una doméstica de 6 a 30 huevos, comprada por la tanda que harás de verdad",
-        "Una multietapa con nacedora aparte",
-        "Ninguna: para casa solo sirve la clueca"
+        "10 huevos de gallina",
+        "20 huevos de gallina",
+        "40 huevos de gallina",
+        "60 huevos de gallina"
       ],
       "correcta": 1,
-      "explicacion": "Se compra por la tanda real, no por el sueño de llenarla. La estimación de la lección para 6–30 huevos es de unos 40–150 €."
+      "explicacion": "La mayor cantidad simultánea es de 20 huevos. Comprueba además la bandeja y el sistema de volteo para la especie elegida."
     },
     {
       "id": 27,
@@ -366,15 +366,15 @@
     },
     {
       "id": 31,
-      "pregunta": "Según MSU, ¿cuántos días incuban aproximadamente la codorniz, el pato y el pavo?",
+      "pregunta": "Según las tablas de Mississippi State, ¿por qué necesitas saber si incubas huevos de pato común o de pato criollo (Muscovy)?",
       "opciones": [
-        "Codorniz 21, pato 21 y pavo 21",
-        "Codorniz 28, pato 17 y pavo 21",
-        "Codorniz 17, pato 28 y pavo 28",
-        "Codorniz 10, pato 14 y pavo 16"
+        "Ambos tardan siempre 21 días",
+        "El criollo tarda unos 17 días y el común 23–24",
+        "El común tarda unos 28 días y el criollo 35–37",
+        "El común tarda 35–37 días y el criollo 28"
       ],
       "correcta": 2,
-      "explicacion": "Son fechas orientativas de MSU, no una garantía de que nazcan: codorniz 17, pato 28 y pavo 28."
+      "explicacion": "Las tablas separan el pato común del criollo o de Berbería. Usa el período de la especie como orientación para tu calendario."
     },
     {
       "id": 32,
@@ -558,15 +558,15 @@
     },
     {
       "id": 47,
-      "pregunta": "¿Cuál es la densidad máxima general de pollos de engorde en la UE, según la L02 y la L04A?",
+      "pregunta": "¿Qué límite general se aplica en España en una nave de engorde sujeta al Real Decreto 692/2010, sin autorización para una densidad superior?",
       "opciones": [
-        "11 kg/m²",
-        "50 kg/m² en cualquier nave",
-        "33 kg/m²; 39 o 42 solo si se cumplen condiciones adicionales",
-        "No hay límite legal de kilos por metro"
+        "33 pollos por m² de nave",
+        "42 kg de peso vivo por m² en todas las instalaciones",
+        "33 kg de peso vivo por m² de superficie útil",
+        "30 kg por ave alojada"
       ],
       "correcta": 2,
-      "explicacion": "Directiva 2007/43/CE y RD 692/2010: base de 33 kg/m². En nave abierta, Cobb orienta unos 30 kg/m². Un pollo de 2,5 kg a 30 kg/m² son unos 12 por m²."
+      "explicacion": "El artículo 5 establece el límite general en peso vivo por superficie útil. Las densidades superiores requieren autorización y condiciones adicionales. Comprueba el ámbito del artículo 2."
     },
     {
       "id": 48,
@@ -678,15 +678,15 @@
     },
     {
       "id": 57,
-      "pregunta": "Los objetivos de catálogo del engorde que cita la L01, y que no son una garantía de patio, son aproximadamente…",
+      "pregunta": "Según los objetivos de Cobb 500 de 2022 para lotes mixtos citados en L01, ¿qué pareja de datos corresponde al día 42?",
       "opciones": [
-        "2,2 kg al día 35 con conversión cercana a 1,5, y 2,9 kg al día 42 con conversión cercana a 1,7",
-        "1 kg al día 35 con conversión 3,5, y el mismo peso al día 42",
-        "5 kg al día 35 con conversión 1,0",
-        "2,2 kg tanto el día 35 como el día 42, con la misma conversión"
+        "3,278 kg y conversión acumulada de 1,555",
+        "2,521 kg y conversión acumulada de 1,441",
+        "3,278 kg y conversión acumulada de 1,441",
+        "2,521 kg y conversión acumulada de 1,555"
       ],
       "correcta": 0,
-      "explicacion": "Son cifras orientativas de catálogo de las líneas de carne. En un patio el resultado puede ser otro. La L01 señala como riesgos la mortalidad temprana, la cama húmeda y el precio de venta."
+      "explicacion": "Los valores de 3,278 kg y 1,555 son objetivos del día 42 en esa tabla. Los de 2,521 kg y 1,441 corresponden al día 35. Comprueba el peso real del lote antes de acordar una entrega."
     },
     {
       "id": 58,

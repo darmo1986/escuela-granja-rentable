@@ -483,6 +483,8 @@ async function renderDynamicLesson(){
     html+='<section class="quiz lockable" data-exam="'+esc(root+'data/examenes/'+L.examen)+'" data-pass="10" data-key="'+esc(L.id)+'"><h2>Test de la lección</h2><p>Apruebas con 10 aciertos.</p><div class="qwrap">Cargando test…</div></section>';
   }
   host.innerHTML=html;
+  const practice=document.getElementById('practica-'+L.id);
+  if(practice && practice.content) host.insertBefore(practice.content.cloneNode(true),host.querySelector('.quiz'));
   const t=document.querySelector('title');
   if(t)t.textContent=(L.codigo?L.codigo+': ':'')+(L.titulo||'Lección')+' | Curso Granja Rentable';
 }
