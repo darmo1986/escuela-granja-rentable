@@ -485,6 +485,8 @@ async function renderDynamicLesson(){
   host.innerHTML=html;
   const t=document.querySelector('title');
   if(t)t.textContent=(L.codigo?L.codigo+': ':'')+(L.titulo||'Lección')+' | Curso Granja Rentable';
+  const caso=document.getElementById('caso-'+L.id);
+  if(withExam && caso && caso.content) host.insertBefore(caso.content.cloneNode(true),host.querySelector('.quiz'));
 }
 async function mountFinalVideos(){
   const box=document.getElementById('videos-finales');
