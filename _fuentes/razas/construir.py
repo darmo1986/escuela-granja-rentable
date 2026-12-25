@@ -564,11 +564,12 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
         items = "".join(f'<li><a href="{esc(otro)}.html">{esc(nombre)}</a></li>' for otro, nombre in parecidas)
         relacionadas += f'<h2>Razas parecidas</h2>\n<p>Comparten aptitud o color de huevo con esta ficha. El dato sale de sus propias fichas.</p>\n<ul>\n{items}\n</ul>'
     criaderos_href = esc(medio.get("criaderos_href", "../criaderos.html"))
-    botones = f'<a class="btn sec" href="{criaderos_href}">Dónde conseguirla</a> <a class="btn sec" href="../razas.html">Ver todas las razas</a>'
+    criaderos_texto = "Consultar criaderos de Chile" if criaderos_href.endswith("#chile") else "Consultar criaderos por país"
+    botones = f'<a class="btn sec" href="{criaderos_href}">{criaderos_texto}</a> <a class="btn sec" href="../razas.html">Ver todas las razas</a>'
     if medio.get("comparar"):
         botones += f' <a class="btn sec" href="../razas.html?raza1={esc(slug)}#comparar-razas">Comparar esta raza</a>'
     if medio.get("test"):
-        botones += ' <a class="btn sec" href="../test-razas.html">Hacer el test</a>'
+        botones += ' <a class="btn sec" href="../test-razas.html">Hacer el test de razas</a>'
     botones += ' <a class="btn gold" href="../curso.html">Ir al curso gratis</a>'
     pagina_html = f"""<!doctype html>
 <html lang="es">
