@@ -1,24 +1,26 @@
-# Auditoría #940 — ejecución del lote 37
+# Auditoría #940 — lote 37
 
-**Estado:** listo para revisión; rama nueva basada en `origin/main` (`2d17c313b8c26595336a3429781a904d63fe20a6`). No se fusionó ni se modificó ninguna PR anterior.
+**PR #1055:** abierta para revisión, sin fusionar. La rama `audit/lote37-eclosion-con-fuentes-20261225` parte de `main` en `2d17c313b8c26595336a3429781a904d63fe20a6`. El commit del lote es `82577ede`.
 
 ## Hallazgo aplicado
 
-Se atendió la fila 176 del inventario: [Últimos días de incubación: preparar la eclosión](https://granjarentable.com/blog/ultimos-dias-incubacion-eclosion.html), severidad media. El informe señalaba que la recomendación central de humedad quedaba en «por encima», sin rango, condiciones ni fuente visible.
+Se atendió la fila 176 del inventario, severidad media: [Últimos días de incubación: preparar la eclosión](https://granjarentable.com/blog/ultimos-dias-incubacion-eclosion.html). La auditoría señalaba una recomendación de humedad sin rango, condiciones ni fuente visible.
 
-Se actualizó el manuscrito `_articulos/2026-12-04-ultimos-dias-incubacion-eclosion.md` y su HTML publicado `blog/ultimos-dias-incubacion-eclosion.html`. El párrafo ahora presenta como referencia —no como ajuste universal— 58–60 % de humedad relativa desde la puesta hasta tres días antes de la eclosión y 65 % o más durante el nacimiento, según Mississippi State University Extension. También aclara que los valores expresados como bulbo húmedo no se convierten directamente a humedad relativa sin considerar la temperatura de bulbo seco. Se incorporó la advertencia de Utah State University Extension de que los modelos varían y debe seguirse el manual del equipo. Se añadieron las fuentes con fecha de consulta y se sincronizaron la fecha de revisión visible y `dateModified`.
+Se actualizaron el manuscrito `_articulos/2026-12-04-ultimos-dias-incubacion-eclosion.md` y su HTML publicado `blog/ultimos-dias-incubacion-eclosion.html`. Para huevos de gallina, Mississippi State University Extension recomienda 58–60 % de humedad relativa desde la puesta hasta tres días antes de eclosionar, y 65 % o más durante el nacimiento [1]. La fuente también presenta valores de bulbo húmedo, que requieren la temperatura de bulbo seco para convertirlos a humedad relativa [1]. Utah State University Extension señala que los incubadores varían y recomienda seguir el manual del modelo [2].
 
-## Verificación de no duplicación
+El texto identifica las cifras como referencia y no como ajuste universal. Se añadieron las dos fuentes, consultadas el 25 de diciembre de 2026. También se sincronizaron `actualizado`, la fecha de revisión visible y `dateModified`.
 
-La página de eclosión estaba presente en el `origin/main` utilizado como base. Se cotejaron los archivos modificados por las PR de auditoría de los lotes 1–36; la ruta de la fila 176 no aparece en ellas. Se descartaron las filas 169 (`blog/reposicion-descarte-tras-muda.html`) y 173 (`blog/sobras-cocina-gallinas.html`) porque ambas rutas ya habían sido tocadas en el lote 8, PR #964. También se excluyeron asuntos atendidos en otros lotes, incluidos coriza (#1054), lectura de etiqueta del pienso (#1008), picaje (#985) y mezcla de pienso con maíz (#984). La fusión editorial de los dos artículos sobre ácaros sigue diferida y no se ejecutó.
+## No duplicación
 
-## Fuentes consultadas
+La ruta de la fila 176 estaba publicada en el `main` usado como base y no aparece entre los archivos modificados por los lotes 1–36. Las filas 169 y 173 se excluyeron porque sus rutas ya fueron tocadas en el lote 8, PR #964. La fusión editorial de los dos artículos de ácaros sigue diferida.
 
-- [Mississippi State University Extension — Important incubation factors](https://extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors). La página diferencia el periodo previo a los tres días de eclosión y la fase de nacimiento, con valores de humedad relativa y referencias de bulbo húmedo. Consulta: 25 de diciembre de 2026.
-- [Utah State University Extension — Hatching and Caring for Chicks](https://extension.usu.edu/utah4h/research/hatching-and-caring-for-chicks). Indica elevar la humedad en los últimos tres días y seguir las instrucciones del incubador porque los modelos varían. Consulta: 25 de diciembre de 2026.
+## Validación y alcance
 
-## Validaciones y límites
+`git diff --check` pasó. Las anclas del índice HTML existen y el enlace interno a la guía de temperatura y humedad resuelve localmente. `blog.generar.planificar()` terminó sin errores y se ejecutó solo en memoria, sin escribir páginas adicionales. No se ejecutó la compilación integral del sitio porque regeneraría artículos fuera del alcance del lote.
 
-`git diff --check` pasó. La comprobación HTML confirmó que las anclas internas del índice existen, que el enlace a la guía de temperatura y humedad resuelve localmente y que ambas fuentes aparecen una sola vez. `blog.generar.planificar()` terminó sin errores y se usó solo en memoria para comprobar el artículo; no se escribieron páginas adicionales. No se ejecutó la compilación integral del sitio, que volvería a generar el conjunto completo de artículos fuera del alcance de este lote.
+No se añadieron imágenes ni elementos comerciales. Este lote no cierra la auditoría #940; quedan otras filas por revisar. No se fusionó ninguna PR ni se envió solicitud a AdSense.
 
-No se añadieron imágenes ni contenido comercial. Esta entrega no cierra la ejecución de #940: quedan otras acciones del inventario por revisar y aplicar cuando correspondan y haya fuentes suficientes. No se realizó la fusión editorial diferida ni se envió ninguna solicitud a AdSense.
+## References
+
+[1]: https://extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors "Important incubation factors"
+[2]: https://extension.usu.edu/utah4h/research/hatching-and-caring-for-chicks "Hatching and Caring for Chicks"
