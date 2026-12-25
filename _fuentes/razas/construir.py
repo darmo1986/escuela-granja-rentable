@@ -899,7 +899,7 @@ def bloque_latam(fichas, medios):
     cuerpos = {slug: cuerpo for slug, _, cuerpo in fichas}
     entradas = (
         ("araucana", ("Chile.", "Kollonca", "Ketro"), "Chile: conoce la Kollonca, la Ketro y la Araucana de estándar internacional.", ("criaderos.html#chile", "Criaderos publicados en Chile")),
-        ("cubalaya", ("autóctona de Cuba",), "La ficha la describe como la gallina autóctona de Cuba.", None),
+        ("cubalaya", ("autóctona de Cuba",), "La ficha la describe como la gallina autóctona de Cuba.", ("criaderos.html#cuba", "Criaderos publicados en Cuba")),
         ("cuello-desnudo", ("América Latina", "México"), "La ficha habla de gallinas criollas de cuello desnudo en México y de su interés en América Latina.", ("criaderos.html#mexico", "Criaderos publicados en México")),
     )
     items = []
@@ -909,11 +909,7 @@ def bloque_latam(fichas, medios):
             if exigencia not in cuerpo:
                 raise SystemExit(f"latam: {slug} ya no contiene «{exigencia}»")
         nombre = medios[slug]["nombre"]
-        extra = (
-            f' <a href="{enlace[0]}">{esc(enlace[1])}</a>.'
-            if enlace else
-            " El directorio de criaderos no tiene una sección de Cuba." if slug == "cubalaya" else ""
-        )
+        extra = f' <a href="{enlace[0]}">{esc(enlace[1])}</a>.'
         items.append(f'<li><a href="razas/{slug}.html">{esc(nombre)}</a>. {esc(frase)}{extra}</li>')
     brasil = (
         ("canela-preta", "Brasil, estado de Piauí", "Piauí: de doble propósito, con cáscaras de varios colores."),
