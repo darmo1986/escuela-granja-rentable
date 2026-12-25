@@ -154,7 +154,7 @@
 <h1>Panel privado</h1>
 <p class="fine">Tráfico de la web e intenciones de compra. Solo entra el administrador con su cuenta. Sin cookies de terceros: el registro es propio (Supabase) y no guarda IP ni datos personales de los visitantes.</p>
 
-<div id="panel-cuerpo"><p>Cargando…</p></div>
+<div id="panel-cuerpo"><p>Comprobando la sesión para acceder al panel privado…</p></div>
 
 </article>
 </main>
@@ -276,7 +276,7 @@
 
   var sb = null;
   function cargar() {
-    cuerpo.innerHTML = "<p>Cargando…</p>";
+    cuerpo.innerHTML = "<p>Cargando el resumen del panel privado…</p>";
     sb.rpc("panel_resumen").then(function (r) {
       if (r.error) {
         var msg = (r.error.message || "") + " " + (r.error.code || "");
