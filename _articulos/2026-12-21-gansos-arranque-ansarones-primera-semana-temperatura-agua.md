@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua-o
 imagen_alt: "Dos gansas blancas de raza Emden echadas en nidos de paja dentro de un refugio de madera, con un ansarón amarillo detrás"
 imagen_credito: "Foto: Jörg Schulz, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Br%C3%BCtende_Emdener_G%C3%A4nse.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - manejo
   - empezar

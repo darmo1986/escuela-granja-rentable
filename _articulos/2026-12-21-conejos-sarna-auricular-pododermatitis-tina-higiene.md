@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-sarna-auricular-pododermatitis-tina-higiene-og.webp
 imagen_alt: "Conejo doméstico moteado blanco y negro con orejas limpias sobre cama de paja seca"
 imagen_credito: "Foto: Ben23, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lapin_papillon.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - salud
   - manejo

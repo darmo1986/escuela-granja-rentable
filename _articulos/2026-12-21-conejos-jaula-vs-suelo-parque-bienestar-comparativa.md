@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa-og.webp
 imagen_alt: "Conejo doméstico blanco descansando dentro de un refugio sobre hierba en un parque exterior"
 imagen_credito: "Foto: Pierre André, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Houplin-Ancoisne_lapin_du_le_parc_Mosa%C3%AFc_en_2020.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - instalaciones
   - manejo

@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-parasitos-internos-libyostrongylus-rotacion-og.w
 imagen_alt: "Grupo de avestruces comunes adultos en corrales de madera al aire libre durante una inspección de manejo en granja"
 imagen_credito: "Foto: Marusya kul, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KulikovL_003.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - salud
   - manejo

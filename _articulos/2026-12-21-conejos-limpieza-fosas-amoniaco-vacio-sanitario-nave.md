@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave-og.web
 imagen_alt: "Conejo doméstico blanco de raza Californiana, con la nariz y las orejas oscuras, descansando sobre paja dentro de una conejera de madera"
 imagen_credito: "Foto: Dezidor, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Samec_kr%C3%A1l%C3%ADka.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - salud
   - instalaciones

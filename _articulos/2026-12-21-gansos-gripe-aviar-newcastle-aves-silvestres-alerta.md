@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta-og.webp
 imagen_alt: "Grupo de gansos domésticos blancos pastando en una pradera verde cercada con malla metálica frente a una línea de árboles"
 imagen_credito: "Foto: Pedalito, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Schar_Deutscher_Legeg%C3%A4nse_auf_einer_Wiese_%286%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - salud
   - normativa

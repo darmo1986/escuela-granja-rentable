@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-carne-piel-plumas-salidas-comerciales-og.webp"
 imagen_alt: "Grupo de avestruces adultos en un parque exterior con suelo de arena y cercado de madera"
 imagen_credito: "Foto: Laima Gūtmane, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nomnieki_Sn%C4%93peles_pagasts_-_panoramio.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - negocio-profesional
   - normativa

@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-razas-toulouse-embden-chino-romano-comparativa-og.we
 imagen_alt: "Cinco gansos domésticos grises de raza Toulouse caminando sobre césped verde frente a su refugio"
 imagen_credito: "Foto: Martin Backert, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Toulouser_2013_01.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - razas-huevos
   - negocio-profesional

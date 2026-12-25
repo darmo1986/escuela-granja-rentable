@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio-og
 imagen_alt: "Tres gansos domésticos grises y blancos con plumaje maduro pastando en una pradera verde"
 imagen_credito: "Foto: Simplicius, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gooses_2005.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - manejo
   - negocio-profesional

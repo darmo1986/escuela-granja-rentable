@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-10-errores-principiantes-primer-lote-og.webp"
 imagen_alt: "Grupo de gansos domésticos adultos guiando a sus ansarones jóvenes en un terreno rural"
 imagen_credito: "Foto: Горбунова М.С., [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Domestic_geese_in_Dagestan.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - empezar
   - manejo

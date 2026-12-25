@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-impactacion-gastrica-causas-prevencion-og.webp"
 imagen_alt: "Varios avestruces comunes adultos sobre hierba verde en un parque exterior"
 imagen_credito: "Foto: Jojo, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Struthio_camelus_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - salud
   - manejo

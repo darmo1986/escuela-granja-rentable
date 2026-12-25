@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-guardianes-desbroce-herbicida-natural-limites-og.web
 imagen_alt: "Dos ocas grises de raza Toulouse acicalándose sobre la hierba, con una valla de malla y árboles al fondo"
 imagen_credito: "Foto: Dr ramses, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ocas_de_Toulouse_acical%C3%A1ndose..JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - manejo
   - alimentacion

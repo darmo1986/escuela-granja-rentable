@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta-og.webp"
 imagen_alt: "Grupo numeroso de avestruces comunes reunidos en una granja histórica de avestruces"
 imagen_credito: "Foto: State Government Photographer, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Group_of_Ostriches_-_Ostrich_Farm_at_Port_Augusta%28GN04253%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - salud
   - normativa
