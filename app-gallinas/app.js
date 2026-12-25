@@ -167,10 +167,10 @@ function puestaStats(){
   $("tablaPuesta").innerHTML=gs.length?"<table><tr><th>Gallina</th><th>Mes</th><th>Año</th><th>Raza: huevos/año</th></tr>"+gs.map(a=>"<tr><td><b>Nº "+esc(a.numero)+"</b></td><td>"+huevosAve(a.id,iniM,null)+"</td><td>"+huevosAve(a.id,iniA,null)+"</td><td>"+esc(a.raza)+"</td></tr>").join("")+"</table>":"(sin gallinas)";
   const porEt={};gs.forEach(a=>{const e=edad(a).sem<20?"pollita":(edad(a).dias<=365?"ponedora joven":"adulta");(porEt[e]=porEt[e]||[]).push({a,h:huevosAve(a.id,iniM,null)});});
   $("rankEtapas").innerHTML=Object.keys(porEt).length?Object.keys(porEt).map(e=>{const l=porEt[e].sort((x,y)=>y.h-x.h).slice(0,3);
-    return "<b>"+e+":</b> "+l.map((x,i)=>["🥇","🥈","🥉"][i]+" Nº "+esc(x.a.numero)+" ("+x.h+")").join(" · ");}).join("<br>"):"(apunta huevos para ver el ranking)";
+    return "<b>"+e+":</b> "+l.map((x,i)=>["🥇","🥈","🥉"][i]+" Nº "+esc(x.a.numero)+" ("+x.h+")").join(" · ");}).join("<br>"):"Agrega una gallina en «Aves» para ver la clasificación por etapa.";
   const porR=Object.create(null);gs.forEach(a=>{(porR[a.raza]=porR[a.raza]||[]).push({a,h:huevosAve(a.id,iniA,null)});});
   $("rankRazas").innerHTML=Object.keys(porR).length?Object.keys(porR).map(r=>{const l=porR[r].sort((x,y)=>y.h-x.h).slice(0,3);
-    return "<b>"+esc(r)+":</b> "+l.map((x,i)=>["🥇","🥈","🥉"][i]+" Nº "+esc(x.a.numero)+" ("+x.h+" huevos este año)").join(" · ");}).join("<br>"):"(sin datos)";
+    return "<b>"+esc(r)+":</b> "+l.map((x,i)=>["🥇","🥈","🥉"][i]+" Nº "+esc(x.a.numero)+" ("+x.h+" huevos este año)").join(" · ");}).join("<br>"):"Aún no hay gallinas registradas para comparar por raza.";
   $("vsRaza").innerHTML=gs.length?gs.map(a=>{const esp=Math.round(mediaRaza(a.raza)/12),real=huevosAve(a.id,iniM,null),d=real-esp;
     const pc=esp?Math.round(real/esp*100):0;
     return '<div>Nº '+esc(a.numero)+" ("+esc(a.raza)+"): este mes <b>"+real+"</b> · media de su raza este mes: "+esp+" → "+(d>=0?'<b style="color:var(--v)">▲ por encima (+'+d+", "+pc+'%)</b>':'<b style="color:var(--rojo)">▼ por debajo ('+d+", "+pc+"%)</b>")+'<div class="bar"><i style="width:'+Math.min(100,pc)+'"></i></div></div>';}).join(""):"(sin gallinas)";
@@ -258,7 +258,7 @@ function criaRankings(){
   const ini=new Date();ini.setDate(ini.getDate()-90);const iniS=fechaLocal(ini);
   const gs=DB.aves.filter(a=>a.sexo==="gallina").map(a=>{const h=huevosAve(a.id,iniS,null);const esp=mediaRaza(a.raza)*90/365;
     return {a,h,pc:esp?Math.round(h/esp*100):0,enf:tieneEnfermedad(a)};}).sort((x,y)=>y.h-x.h);
-  $("topGallinas").innerHTML=gs.length?gs.slice(0,5).map((x,i)=>"<div>"+["🥇","🥈","🥉","4º","5º"][i]+" <b>Nº "+esc(x.a.numero)+"</b> ("+esc(x.a.raza)+"): "+x.h+" huevos en 90 días ("+x.pc+"% de su raza)"+(x.enf?' · ⚠️ con notas de enfermedad (mírala antes de criar)':" · ✅ sana")+"</div>").join(""):"(apunta puesta para verlo)";
+  $("topGallinas").innerHTML=gs.length?gs.slice(0,5).map((x,i)=>"<div>"+["🥇","🥈","🥉","4º","5º"][i]+" <b>Nº "+esc(x.a.numero)+"</b> ("+esc(x.a.raza)+"): "+x.h+" huevos en 90 días ("+x.pc+"% de su raza)"+(x.enf?' · ⚠️ con notas de enfermedad (mírala antes de criar)':" · ✅ sana")+"</div>").join(""):"Agrega una gallina en «Aves» para ver esta clasificación.";
   const ms=DB.aves.filter(a=>a.sexo==="gallo").map(g=>{const hem=DB.aves.filter(x=>x.sexo==="gallina"&&(x.linea===g.linea||x.padre===g.id||hijosDe(g.id).some(h=>h.madre===x.id)));
     const hs=hem.map(x=>huevosAve(x.id,iniS,null));const md=hs.length?Math.round(hs.reduce((s,v)=>s+v,0)/hs.length):null;
     return {g,md,n:hem.length};}).sort((x,y)=>(y.md||-1)-(x.md||-1));

@@ -148,7 +148,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
   var cuerpo = document.getElementById("cuenta-cuerpo");
   function html(s){ var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
   function sinAcceso() {
-    cuerpo.innerHTML = "<p role='status'>No se pudo cargar el acceso. Inténtalo más tarde.</p><p><a class='btn sec' href='registro.html'>Ir al registro</a></p>";
+    cuerpo.innerHTML = "<p role='status'>No se pudo cargar tu cuenta. Inténtalo más tarde.</p><p><a class='btn sec' href='registro.html'>Crear cuenta o iniciar sesión</a></p>";
   }
   if (SUPABASE_URL.indexOf("PEGAR_AQUI") === 0 || !window.supabase) return sinAcceso();
   var sb;

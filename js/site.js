@@ -657,7 +657,7 @@
       if (tipo === "lead") {
         var fecha = form.querySelector("[name=fecha_inicio]");
         if (!fecha || !/^\d{4}-\d{2}-\d{2}$/.test(fecha.value)) {
-          say("Elige el día en que pones los huevos.");
+          say("Elige la fecha de inicio de la incubación de huevos de gallina.");
           if (fecha) fecha.focus();
           return;
         }
@@ -706,7 +706,7 @@
         form.reset();
         if (metodo && paypal) paypal.hidden = metodo.value !== "paypal";
       }).catch(function (err) {
-        say(FORM_ERR[err && err.code] || "No se pudo enviar. Revisa tu conexión o escríbenos por WhatsApp.");
+        say(FORM_ERR[err && err.code] || "No se pudo completar la solicitud. Revisa tu conexión o escríbenos por WhatsApp.");
         form.dataset.sending = "";
         if (btn) btn.disabled = false;
       });
@@ -732,11 +732,11 @@
 
   function entregarLista(msg, iso) {
     if (!msg || !window.GR_lista) {
-      if (msg) msg.textContent = "Listo. Guardamos tu correo.";
+      if (msg) msg.textContent = "Recibimos tu solicitud, pero no se pudieron preparar la lista ni el calendario en este navegador.";
       return;
     }
     msg.textContent = "";
-    msg.appendChild(document.createTextNode("Listo. Tu lista y tu calendario: "));
+    msg.appendChild(document.createTextNode("Descargas disponibles: "));
     var txt = document.createElement("a");
     txt.href = URL.createObjectURL(new Blob([window.GR_lista.texto(iso)], { type: "text/plain;charset=utf-8" }));
     txt.download = "lista-granja-rentable.txt";

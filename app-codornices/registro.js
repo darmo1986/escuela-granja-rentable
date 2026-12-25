@@ -86,9 +86,9 @@ function validate(raw, mode) {
     if (!b || !profileIds.has(b.id) ||
         typeof health !== "string" || health.length > 300 ||
         (b.weight !== null && (typeof b.weight !== "number" || !Number.isFinite(b.weight) || b.weight < 0.1 || b.weight > MAX)) ||
-        (b.weight === null && !health.trim())) throw Error("Para cada ave, indica su nombre o anilla y un peso o una observación de salud.");
+        (b.weight === null && !health.trim())) throw Error("Revisa la ficha seleccionada para cada ave e indica su peso o una observación de salud.");
     const key = b.id;
-    if (seen.has(key)) throw Error("No repitas el nombre o anilla de un ave el mismo día.");
+    if (seen.has(key)) throw Error("La misma ficha aparece más de una vez en esta fecha. Deja una sola anotación por ave y día.");
     seen.add(key);
     return {id:b.id,weight:b.weight,health:health.trim()};
    });
@@ -309,7 +309,7 @@ function renderFinder() {
   button.addEventListener("click",()=>goToBird(l,b));item.append(button);return item;
  });
  $("buscar-resultado").replaceChildren(...buttons);
- $("buscar-estado").textContent=results.length>30?"Se muestran 30. Escribe un nombre, color o código para acotar.":results.length?"":all.length?term?"No hay coincidencias en los lotes de esta app.":"No hay fichas en este lote. Puedes buscar en los demás.":"Todavía no hay fichas de aves.";
+ $("buscar-estado").textContent=results.length>30?"Se muestran 30. Escribe un nombre, color o código para acotar.":results.length?"":all.length?term?"No hay coincidencias en los lotes de esta app. Prueba con otro nombre, color o código.":"No hay fichas en este lote. Puedes buscar en los demás.":"Todavía no hay fichas de aves. Pulsa «Nueva ficha» para crear la primera.";
 }
 $("buscar-ave").addEventListener("input",renderFinder);
 $("buscar-form").addEventListener("submit",e=>{
