@@ -1,5 +1,6 @@
 """Protege la migración de botones y su origen, sin llamadas a Amazon."""
 import importlib.util
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -70,6 +71,32 @@ class DestinosTienda(unittest.TestCase):
         self.assertEqual(destinos, [p['url'] + '&th=1&psc=1', t.MODELOS_CONTRASTADOS[p['asin']][1]])
         self.assertEqual(m.limpiar(html), (html, 0))
         self.assertNotIn('product-reviews', html)
+
+
+    def test_presentacion_durvet_pausada_sin_ocultar_la_ficha(self):
+        asin = "B06XXWZGSV"
+        slug = "probioticos-durvet-healthy-flock-para-aves"
+        datos = {"asin": asin, "url": f"https://www.amazon.com/dp/{asin}?tag=granjarentabl-20"}
+        for fragmento in (t.boton_amazon(datos), t.botones_amazon(datos)):
+            self.assertIn("data-amazon-pausado", fragmento)
+            self.assertNotIn(datos["url"], fragmento)
+        rutas = ["tienda/index.html", "tienda/c/vitaminas-electrolitos-y-probioticos/index.html",
+                 f"tienda/p/{slug}/index.html"]
+        for ruta in rutas:
+            with self.subTest(ruta=ruta):
+                html = (RAIZ / ruta).read_text(encoding="utf-8")
+                enlaces = m.Enlaces(html).enlaces
+                self.assertIn("data-amazon-pausado", html)
+                self.assertFalse(any(f"/{asin}" in e.get("href", "") for e in enlaces))
+                if ruta == rutas[-1]:
+                    self.assertTrue(any("durvet.com/product/probiotics-daily/" in e.get("href", "") for e in enlaces))
+                else:
+                    self.assertTrue(any(f"/{slug}/" in e.get("href", "") for e in enlaces))
+                    self.assertTrue(any("amazon.com/dp/" in e.get("href", "") for e in enlaces))
+        catalogo = json.loads((RAIZ / "tienda/catalogo.json").read_text(encoding="utf-8"))
+        ficha = next(x for x in catalogo if x["asin"] == asin)
+        self.assertEqual(ficha["slug"], slug)
+        self.assertEqual(ficha["url_afiliado"], "")
 
 
 if __name__ == '__main__':
