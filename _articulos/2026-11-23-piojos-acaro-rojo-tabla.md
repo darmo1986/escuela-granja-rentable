@@ -29,6 +29,8 @@ relacionados:
 
 También hay ácaros que permanecen sobre las aves. La [tabla de la Universidad de Arizona, página 9 del PDF](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1878-2021.pdf#page=9) compara los lugares de puesta y los horarios de actividad de varios parásitos. Encontrar algo en una pluma no basta para identificarlo como piojo. Tampoco una mancha rojiza en una percha confirma la presencia del ácaro rojo.
 
+La [ficha del ácaro rojo](https://granjarentable.com/enfermedades/acaro-rojo.html) reúne las señales de este parásito y las medidas de higiene y prevención en el gallinero.
+
 ## Qué mostrar al veterinario
 
 Si ya tienes una foto, acompáñala con la fecha, la hora, el lugar exacto y el número de aves en las que notaste cambios. Una anotación como «vi puntos que se movían bajo la percha al levantar la tapa del nido» conserva detalles que se pierden al escribir solo «hay ácaros».
