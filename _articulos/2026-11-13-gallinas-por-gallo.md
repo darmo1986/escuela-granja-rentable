@@ -52,6 +52,8 @@ No añadas gallinas automáticamente para ajustar una proporción. Primero compr
 
 Un corral tranquilo no demuestra que todos sus huevos estén fecundados. Del mismo modo, conseguir nacimientos no justifica mantener un grupo con lesiones. Conserva por separado las observaciones de convivencia y los resultados de cada tanda reproductiva.
 
+Para separar el objetivo de la puesta para consumo del de la reproducción, revisa también la guía [¿Hace falta un gallo para que las gallinas pongan huevos?](gallo-necesario-huevos.html), que distingue puesta, fecundación e incubación.
+
 Si quieres mantener más de un macho, revisa antes la guía de [dos gallos en el gallinero](dos-gallos-gallinero.html). La proporción de hembras no elimina por sí sola el riesgo de conflicto entre machos.
 
 Prepara los recursos de descanso y puesta y revisa el acceso de cada ave.
