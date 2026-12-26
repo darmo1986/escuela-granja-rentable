@@ -1,6 +1,6 @@
 ---
 titulo: "Levante de pollitas de 0 a 18 semanas: peso, luz y alimento"
-titulo_seo: "Levante 0-18 semanas: peso, luz y alimento"
+titulo_seo: "Levante de pollitas de 0 a 18 semanas: peso, luz y alimento"
 descripcion: "Levante de pollitas semana a semana: peso objetivo, uniformidad, luz y alimento de 0 a 18 semanas, y los errores de las 2 primeras semanas."
 categoria: ponedoras
 fecha: 2026-10-24

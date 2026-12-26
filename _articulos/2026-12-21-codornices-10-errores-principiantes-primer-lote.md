@@ -1,7 +1,7 @@
 ---
 titulo: "10 errores caros al criar codornices por primera vez"
 titulo_seo: "10 errores caros al criar codornices por primera vez"
-descripcion: "Los diez fallos más frecuentes que arruinan el primer lote de codornices japonesas —temperatura, agua, ventilación, pienso y ventas— y cómo evitarlos."
+descripcion: "¿Vas a criar codornices japonesas? Revisa la profundidad de los bebederos, el piso de la criadora y la ventilación antes de recibir tu primer lote."
 categoria: codornices
 fecha: 2026-12-21
 actualizado: 2026-12-21
