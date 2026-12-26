@@ -54,7 +54,7 @@ Calcula por separado lo que realmente conoces. El porcentaje de nacimiento sobre
 
 Revisa el movimiento, el acceso a recursos y la convivencia con las hembras. Un resultado reproductivo no compensa un manejo que produce lesiones. La [proporción de gallinas por gallo](gallinas-por-gallo.html) es una referencia de organización que debes contrastar con el grupo real.
 
-Antes de cambiar de reproductor, escribe qué problema has confirmado y qué evidencia falta. Puedes necesitar una revisión sanitaria, del alimento o del proceso de incubación en lugar de comprar otro macho. Todo nuevo ejemplar deberá seguir su propio [plan de entrada](introducir-gallo-nuevo.html).
+Antes de [cambiar de reproductor](gallo-viejo-relevo-reproductor.html), escribe qué problema has confirmado y qué evidencia falta. Puedes necesitar una revisión sanitaria, del alimento o del proceso de incubación en lugar de comprar otro macho. Todo nuevo ejemplar deberá seguir su propio [plan de entrada y presentación al grupo](introducir-gallo-nuevo.html).
 
 Vídeo de Granja Rentable: [Líneas de sangre en gallos: cómo mantenerlas sin perder calidad](https://www.youtube.com/watch?v=QH8iwUVtl6s)
 

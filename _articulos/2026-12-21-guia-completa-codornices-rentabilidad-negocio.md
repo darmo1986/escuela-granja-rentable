@@ -100,7 +100,7 @@ Para comprobar si tu proyecto de codornices deja beneficio real antes de escalar
 4. **Normativa y sanidad:** registro ganadero, centro de embalaje/etiquetado según tu país y seguimiento veterinario.
 5. **Tu mano de obra real:** horas de recogida, envasado, limpieza de bandejas y reparto.
 
-Calcula siempre tu **coste real por estuche (de 12, 18 o 24 huevos)** dividiendo todos los gastos mensuales entre los estuches efectivamente vendidos (descontando roturas), y vende a un precio que deje margen neto real después de pagar tu tiempo.
+Calcula siempre tu **coste real por estuche (de 12, 18 o 24 huevos)** dividiendo todos los gastos mensuales entre los [estuches efectivamente vendidos](codornices-costes-reales-margen-huevos-estuche.html) (descontando roturas), y vende a un precio que deje margen neto real después de pagar tu tiempo.
 
 ## Lista de comprobación para empezar con codornices rentables
 
