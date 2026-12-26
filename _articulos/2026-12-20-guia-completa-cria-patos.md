@@ -114,7 +114,7 @@ La limpieza en patos se gana en el diseño del suelo y la ventilación:
 - **Cama absorbente:** usa viruta gruesa de pino o paja limpia y seca en la zona de descanso, añadiendo cama fresca en cuanto se note húmeda al pisar. Retira las zonas mojadas a diario.
 - **Ventilación reforzada:** como subraya Cornell, la elevada carga de humedad de las deyecciones exige buena extracción de aire sin corrientes rasantes para impedir que se dispare el amoniaco; revisa las pautas de [ventilación y amoniaco en la nave](ventilacion-amoniaco-gallinero.html).
 - **Bebederos limpios a diario:** friega y renueva los bebederos todos los días (los patos ensucian el agua con pienso y barro en cuestión de horas).
-- **Separación de aves acuáticas silvestres:** una medida de bioseguridad crítica es **impedir que patos o gansos silvestres entren en contacto con tu lote, tus comederos o tus estanques**, ya que son el principal reservorio natural de enteritis viral del pato y gripe aviar. Aplica siempre el sistema «todo dentro, todo fuera», vacío sanitario completo con lavado y desinfección entre lotes y las normas generales de [bioseguridad en granja](bioseguridad-10-puntos-granja.html).
+- **Separación de aves acuáticas silvestres:** una medida de bioseguridad crítica es **impedir que patos o gansos silvestres entren en contacto con tu lote, tus comederos o tus estanques**, ya que son el principal reservorio natural de enteritis viral del pato y [gripe aviar](patos-gripe-aviar-aves-silvestres-bioseguridad.html). Aplica siempre el sistema «todo dentro, todo fuera», vacío sanitario completo con lavado y desinfección entre lotes y las normas generales de [bioseguridad en granja](bioseguridad-10-puntos-granja.html).
 
 ## Enfermedades más comunes en patos
 

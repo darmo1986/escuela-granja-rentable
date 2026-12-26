@@ -31,7 +31,7 @@ fuentes:
 
 **Criar pavos con buenos resultados exige respetar tres reglas desde el primer día: un arranque térmico preciso (37,5–38 °C a nivel del pavipollo), un pienso específico de pavos con 26–28 % de proteína en las primeras semanas y separación estricta respecto a las gallinas para evitar la histomoniasis.** Quien trata al pavo como si fuera una gallina grande suele perder el lote antes del tercer mes o disparar el coste del pienso sin entender por qué.
 
-Esta guía técnica reúne todo lo que necesitas para planificar un lote de pavos de principio a fin: elección de líneas, espacio real por etapa, programa de alimentación por fases, cuidados diarios y temperatura, limpieza y vacío sanitario, enfermedades más comunes y método exacto para calcular tu margen de beneficio sin engañarte con las cuentas.
+Esta guía técnica reúne todo lo que necesitas para planificar un lote de pavos de principio a fin: elección de líneas, espacio real por etapa, programa de alimentación por fases, cuidados diarios y temperatura, [limpieza y vacío sanitario](pavos-limpieza-vacio-sanitario-desinfeccion-nave.html), enfermedades más comunes y método exacto para calcular tu margen de beneficio sin engañarte con las cuentas.
 
 ## Razas y líneas de pavos: qué elegir según tu objetivo
 
@@ -79,7 +79,7 @@ La tabla siguiente recoge el programa de referencia de seis fases publicado por 
 - **En pequeños lotes:** si tu distribuidor solo vende 3 fases comerciales de pavo (iniciación 26–28 %, crecimiento 20–22 % y acabado 16–18 %), respeta al menos las 6 primeras semanas con iniciador de pavos. Como referencia práctica de la UNH Extension, unos 45 kg (100 lb) de iniciador cubren aproximadamente 10 pavipollos durante las primeras 6 semanas antes de pasar a crecimiento.
 - **Primeras horas tras la llegada:** al nacer, el pavipollo absorbe el saco vitelino, que le da energía unas 24 horas. Si llega tras un transporte largo y come pienso antes de hidratarse, puede sufrir empastamiento cloacal. Pon **solo agua limpia durante las primeras horas** (vigila 4–5 horas que todos aprendan a beber; puedes mojarles suavemente la punta del pico o poner canicas limpias de vidrio en el plato para atraer su atención) y ofrece el pienso en cuanto beban, **sin retrasar la comida más de 12 horas**.
 - **Agua:** siempre fresca, limpia y a libre disposición. Un pavo adulto en verano consume fácilmente el doble de peso en agua que en pienso.
-- **Forraje y grit:** a partir de las 6–8 semanas, si acceden a pasto tierno o verdura picada, ofrece **grit insoluble** (piedrecilla de granito del calibre adecuado a la edad) en tolva aparte para que la molleja triture la fibra sin obstrucciones. No sustituyas el pienso balanceado por grano suelto en fase de crecimiento: diluirías la proteína y retrasarías todo el lote.
+- **Forraje y grit:** a partir de las 6–8 semanas, si acceden a pasto tierno o verdura picada, ofrece [**grit insoluble**](pavos-forraje-pasto-grit-alimentacion-mixta.html) (piedrecilla de granito del calibre adecuado a la edad) en tolva aparte para que la molleja triture la fibra sin obstrucciones. No sustituyas el pienso balanceado por grano suelto en fase de crecimiento: diluirías la proteína y retrasarías todo el lote.
 - **Reproductoras en puesta:** las pavas adultas en temporada de postura requieren una ración específica de reproductoras con aporte reforzado de calcio (alrededor de 2,25–2,50 %) y aminoácidos equilibrados; consulta siempre la [etiqueta del pienso](leer-etiqueta-pienso-aves.html) antes de cambiar de saco.
 
 ## Cuidados diarios, temperatura, luz y reproducción
@@ -96,7 +96,7 @@ Los pavipollos son más sensibles al frío y menos intuitivos para encontrar agu
 ### Luz, manejo del estrés y reproducción
 
 - **Fotoperiodo:** durante las dos primeras semanas, buena iluminación sobre comederos y bebederos (22–23 horas de luz suave las primeras 48 horas para asegurar que todos coman y beban, bajando luego a 16–18 horas). Una vez emplumados y sin calefacción, la luz natural diurna es suficiente para el engorde.
-- **Estrés y picaje:** los cambios bruscos de luz, la falta de comedero o el exceso de calor disparan el picaje de plumas y el canibalismo. Mantén rutinas estables, densidad holgada y acceso continuo a agua y alimento.
+- **Estrés y picaje:** los cambios bruscos de luz, la falta de comedero o el exceso de calor disparan el [picaje de plumas y el canibalismo](pavos-picaje-canibalismo-causas-prevencion.html). Mantén rutinas estables, densidad holgada y acceso continuo a agua y alimento.
 - **Reproducción e incubación (razas patrimoniales):** una relación habitual en cría natural es **1 macho por cada 8–10 hembras**. Los huevos de pavo tardan **28 días** en incubarse (temperatura de referencia en incubadora de aire forzado: 37,5 °C y humedad relativa en torno al 55 % durante los primeros 25 días, subiendo al 65–70 % en la fase de eclosión los últimos 3 días). Recoge los huevos a diario para mantenerlos limpios y evitar que se enfríen o se rompan.
 
 ## Limpieza, cama y bioseguridad

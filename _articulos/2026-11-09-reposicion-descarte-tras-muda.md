@@ -57,7 +57,7 @@ Apartar del lote de ponedoras no significa abandonarla: significa que ya no form
 
 ## La reposición: pollitas jóvenes sin mezclar edades
 
-La reposición es la otra mitad del trabajo. La forma más estable de mantener la puesta es reponer cada año una parte del lote, en torno a un tercio, con pollitas jóvenes próximas a la puesta, en lugar de cambiar todo el lote de golpe. Así siempre hay gallinas jóvenes en plena puesta y gallinas adultas con experiencia, y la producción no se cae a cero nunca.
+La reposición es la otra mitad del trabajo. La forma más estable de mantener la puesta es reponer cada año una parte del lote, en torno a un tercio, con pollitas jóvenes próximas a la puesta, en lugar de cambiar todo el lote de golpe. Así siempre hay gallinas jóvenes en plena puesta y gallinas adultas con experiencia, y la producción no se cae a cero nunca. [Pollitas de puesta y reposición en España (datos de noviembre de 2026)](/noticias/pollitas-record-minimo.html).
 
 Reglas para una reposición sin problemas:
 
@@ -78,7 +78,7 @@ Los momentos son orientativos: la muda no dura lo mismo en todas las gallinas, a
 | Unas semanas después | Evaluación individual de cada gallina |
 | Si no volvió a poner | Decisión de apartar a las que no volvieron a poner |
 | Al mismo tiempo | Entrada de pollitas en separación previa |
-| Tras la separación acordada | Mezcla gradual con el lote, con comederos extra |
+| Tras la separación acordada | [Mezcla gradual con el lote](juntar-pollitas-gallinas-adultas.html), con comederos extra |
 | Todo el año | Registro de puesta por lote y de entradas y salidas |
 
 ## Qué no hacer tras la muda

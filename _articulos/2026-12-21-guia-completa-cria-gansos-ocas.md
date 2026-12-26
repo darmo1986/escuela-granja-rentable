@@ -46,7 +46,7 @@ Según la **FAO** (*Goose Production*), el ganso destaca por cuatro característ
 
 Un ganso adulto necesita **pradera real**, no un patio minúsculo de tierra pelada. Encerrar gansos sin hierba elimina su principal ventaja económica (el ahorro de pienso) y genera estrés, barro y peleas.
 
-- **Pradera rotacional:** divide el pasto en varias parcelas con malla móvil o cercado fijo para rotar al grupo antes de que arrasen la hierba y el suelo se embarre. La rotación también corta el ciclo de parásitos internos de pastoreo.
+- **Pradera rotacional:** divide el pasto en varias parcelas con malla móvil o cercado fijo para rotar al grupo antes de que arrasen la hierba y el suelo se embarre. La rotación también corta el ciclo de [parásitos internos de pastoreo](gansos-parasitos-internos-amidostomum-rotacion-pastos.html).
 - **Refugio nocturno seco y ventilado:** aunque los gansos son grandes y ruidosos, siguen siendo vulnerables de noche frente a zorros, perros sueltos y otros depredadores (especialmente ansarones y juveniles). Cierra al grupo cada noche en un refugio seco con cama limpia y buena ventilación.
 - **Sombra obligatoria en verano:** los gansos toleran muy bien el frío, pero sufren con olas de calor si no tienen sombra amplia y agua fresca abundante.
 
@@ -82,7 +82,7 @@ Los gansos adultos bien alimentados en pasto limpio son muy rústicos, pero hay 
 - **Higiene en ansarones:** protegerlos frente a frío húmedo, hongos en la cama (aspergilosis) y enfermedades víricas específicas de ansarones (como la enfermedad de Derzsy), comprando siempre en criaderos con control sanitario y consultando a tu **veterinario avícola**.
 - **Rotación de pastos y control parasitario** supervisado por el veterinario avícola.
 - **Prevención de botulismo** cerrando charcas estancadas calientes en verano.
-- **Enfermedades de declaración obligatoria:** separa comederos y bebederos de aves acuáticas silvestres (ánades, gansos migratorios). Ante mortalidad súbita o signos compatibles con **gripe aviar** o **enfermedad de Newcastle**, **aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario avícola** de inmediato.
+- **Enfermedades de declaración obligatoria:** separa comederos y bebederos de aves acuáticas silvestres (ánades, gansos migratorios). Ante mortalidad súbita o signos compatibles con [**gripe aviar** o **enfermedad de Newcastle**](gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html), **aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario avícola** de inmediato.
 
 ## Pilar 6: Salidas comerciales y margen real
 
