@@ -238,6 +238,23 @@ class RazasFichas(unittest.TestCase):
             else:
                 self.assertIn('href="huevos-por-color.html"', ficha, ruta.name)
 
+    def test_lista_de_colores_sigue_la_primera_aparicion_de_cada_raza(self):
+        guia = (ROOT / "razas/huevos-por-color.html").read_text(encoding="utf-8")
+        bloques = re.findall(r'<script type="application/ld\+json">(.*?)</script>', guia, re.S)
+        lista, = [dato for dato in map(json.loads, bloques) if dato.get("@type") == "ItemList"]
+        self.assertEqual(lista["name"], re.search(r"<h1>(.*?)</h1>", guia).group(1))
+
+        visibles = {}
+        for grupo in re.findall(r'<section id="color-[^"]+">(.*?)</section>', guia, re.S):
+            for ruta, nombre in re.findall(r'<li><a href="([^"]+)">([^<]+)</a>', grupo):
+                visibles.setdefault(f"https://granjarentable.com/razas/{ruta}", nombre)
+        self.assertTrue(visibles)
+        self.assertEqual(lista["numberOfItems"], len(visibles))
+        self.assertEqual(
+            [(fila["position"], fila["url"], fila["name"]) for fila in lista["itemListElement"]],
+            [(pos, url, nombre) for pos, (url, nombre) in enumerate(visibles.items(), 1)],
+        )
+
     def test_galerias_solo_con_una_segunda_foto_verificada(self):
         medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
         con_galeria = {"araucana", "cubalaya", "delaware", "euskal-oiloa", "galina-de-mos", "penedesenca", "utrerana"}

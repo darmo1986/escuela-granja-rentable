@@ -941,7 +941,6 @@ def pagina_colores(fichas, medios, dims, piezas):
     titulo = "Huevos por color: razas de gallina | Granja Rentable"
     desc = "Razas según el color de huevo de su ficha: azul o verde, marrón oscuro, marrón, crema y blanco. El tono varía."
     clasificadas = {clave: [] for clave, _, _ in GRUPOS_COLOR}
-    orden = []
     for slug, _, cuerpo in fichas:
         color = seccion(cuerpo, ["Color del huevo"])
         if medios[slug].get("sin_color_documentado"):
@@ -956,11 +955,14 @@ def pagina_colores(fichas, medios, dims, piezas):
         frase = frase_color(color)
         for grupo in grupos:
             clasificadas[grupo].append((slug, frase))
-        orden.append((medios[slug]["nombre"].lower(), slug, medios[slug]["nombre"]))
     secciones = []
     fotos_usadas = set()
+    razas_visibles = {}
     for clave, nombre, nota in GRUPOS_COLOR:
         filas = sorted(clasificadas[clave], key=lambda x: medios[x[0]]["nombre"].lower())
+        # Una raza puede figurar en varios colores. Conservar su primera posición visible.
+        for slug, _ in filas:
+            razas_visibles.setdefault(slug, medios[slug]["nombre"])
         items = "\n".join(
             f'<li><a href="{esc(slug)}.html">{esc(medios[slug]["nombre"])}</a>. {esc(frase)}</li>'
             for slug, frase in filas
@@ -986,12 +988,11 @@ def pagina_colores(fichas, medios, dims, piezas):
         )
     elementos = [
         {"@type": "ListItem", "position": i, "name": nombre, "url": f"{SITIO}/razas/{slug}.html"}
-        for i, (_, slug, nombre) in enumerate(sorted(orden), start=1)
+        for i, (slug, nombre) in enumerate(razas_visibles.items(), start=1)
     ]
     ld = {
         "@context": "https://schema.org", "@type": "ItemList",
-        "name": "Razas según el color del huevo que dice su ficha",
-        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+        "name": "Huevos por color",
         "numberOfItems": len(elementos),
         "itemListElement": elementos,
     }
