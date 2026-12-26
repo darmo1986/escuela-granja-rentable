@@ -19,7 +19,7 @@ fuentes:
   - "Fuentes primarias enlazadas en el texto, consultadas el 13 de noviembre de 2026. Tablas y organización de registros: elaboración editorial de Granja Rentable."
 ---
 
-No necesitas un gallo para recoger huevos de tus gallinas. La [Universidad de Minnesota](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets) aclara que los machos se necesitan si buscas huevos fecundados para incubar, no para que exista puesta. Antes de comprar uno, decide qué actividad quieres desarrollar.
+No necesitas un gallo para recoger huevos de tus gallinas. La [Universidad de Minnesota](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-layer-chicks-and-pullets) aclara que los machos se necesitan si buscas huevos fecundados para incubar, no para que exista puesta. Antes de comprar uno, decide qué actividad quieres desarrollar. Si tu objetivo es mantener ponedoras para consumo, continúa con el [hub de gallinas ponedoras](gallinas-ponedoras.html) y sus guías prácticas.
 
 Puesta, fecundación e incubación son procesos distintos. Tener un gallo tampoco convierte automáticamente cada huevo en un pollito: necesitas un programa de reproducción y condiciones de incubación apropiadas. No anuncies huevos como fértiles únicamente porque has visto un macho en el corral.
 
