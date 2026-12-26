@@ -24,8 +24,8 @@
 <link rel="icon" href="../favicon.ico">
 <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../img/favicon.png" sizes="64x64" type="image/png">
-<link rel="stylesheet" href="../css/estilo.css?v=20261214-menu">
-<script src="../js/boot.js?v=20261214-nav"></script>
+<link rel="stylesheet" href="../css/estilo.css?v=20261220-menu-movil">
+<script src="../js/boot.js?v=20261218-acceso"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -52,6 +52,11 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://granjarentable.com/"}, {"@type": "ListItem", "position": 2, "name": "Razas de gallinas", "item": "https://granjarentable.com/razas.html"}, {"@type": "ListItem", "position": 3, "name": "Pollos de engorde", "item": "https://granjarentable.com/pollos-engorde.html"}, {"@type": "ListItem", "position": 4, "name": "Sasso", "item": "https://granjarentable.com/pollos/sasso.html"}]}
 </script>
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Granja Rentable">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 </head>
 <body data-root="../">
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -59,7 +64,7 @@
 <div class="bar wrap">
 <a class="brand" href="../index.html"><span class="brand-mark"><img class="logo-for-dark" src="../img/logo-claro.svg" alt="" width="44" height="44"><img class="logo-for-light" src="../img/logo-oscuro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
 <div class="top-actions">
-<a class="btn head-link" href="../afiliados.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M11 14.2a3.4 3.4 0 1 0 0-6.8 3.4 3.4 0 0 0 0 6.8zm10.2.4a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6zM4.8 25.2c.4-3.6 3.2-5.6 6.2-5.6s5.8 2 6.2 5.6H4.8zm10.2-.2c-.2-2.2.4-4.2 1.8-5.4 1.2-.4 2.6-.6 4-.2 2.4.6 3.8 2.4 4.2 5.6h-10z"/></svg></span><span>Afiliados</span></a>
+
 <a class="btn head-link" href="../registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span>Regístrate</span></a>
 <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
 </div>
@@ -120,6 +125,7 @@
 <a data-nav="recursos-video" href="/youtube/">Recursos de los vídeos</a>
 </div>
 </div>
+<a data-nav="noticias" href="/noticias/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M5 5a1.6 1.6 0 0 1 1.6-1.6h17.8A1.6 1.6 0 0 1 26 5v19.4a1.6 1.6 0 0 1-1.6 1.6H6.6A1.6 1.6 0 0 1 5 24.4V5zm4 3.4v4.4h8.6V8.4H9zm0 7.4v2.4h14v-2.4H9zm0 5v2.4h14V20.8H9zM27.5 9.6h.9a1.6 1.6 0 0 1 1.6 1.6v11.6a3.2 3.2 0 0 1-3.2 3.2h-.8v-2.6h.8a.6.6 0 0 0 .6-.6V9.6z"/></svg></span><span class="nav-label">Noticias</span></a>
 <a class="nav-ebooks" data-nav="ebooks" href="/ebooks/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Ebooks</span></a>
 <div class="nav-drop">
 <div class="nav-row">
@@ -136,23 +142,25 @@
 </div>
 <div class="nav-drop">
 <div class="nav-row">
-<a data-nav="tienda" href="/tienda/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M4.5 13.2 16 4.2l11.5 9v14.2h-23V13.2zm2.6 1.4V25h17.8V14.6L16 7.4 7.1 14.6zM12.2 25v-6.4h7.6V25h-7.6z"/></svg></span><span class="nav-label">Tienda</span></a>
-<button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-tienda" aria-haspopup="true" aria-label="Abrir Tienda"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
-</div>
-<div class="nav-sub" id="nav-tienda">
-<a href="/tienda/">Material avícola en Amazon</a>
-<a data-nav="comparativas" href="/comparativas.html">Comparativas con vídeo</a>
-<a data-nav="merchandising" href="/tienda/merchandising/">Ropa y regalos</a>
-</div>
-</div>
-<div class="nav-drop">
-<div class="nav-row">
 <a data-nav="contacto" href="/contacto.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="8" cy="16" r="3.3" fill="currentColor"/><circle cx="23" cy="7.5" r="3.3" fill="currentColor"/><circle cx="23" cy="24.5" r="3.3" fill="currentColor"/><path d="M11.1 14.6 20 8.8M11.1 17.4 20 23.2" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></span><span class="nav-label">Contacto</span></a>
 <button class="nav-more" type="button" aria-expanded="false" aria-controls="nav-contacto" aria-haspopup="true" aria-label="Abrir Contacto"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
 </div>
 <div class="nav-sub" id="nav-contacto">
 <a href="/faq.html">Preguntas frecuentes</a>
 <a href="/contacto.html#whatsapp">Redes y WhatsApp</a>
+</div>
+</div>
+<div class="gr-tira-banners-menu" style="flex:0 0 100%;width:100%;order:99">
+<style>
+.gr-tira-banners-menu{position:relative;max-width:1100px;margin:10px auto 0;padding:0 12px;aspect-ratio:21/9;max-height:300px}
+.gr-tira-banners-menu a{position:absolute;inset:0 12px auto;height:100%}
+.gr-tira-banners-menu img{display:block;width:100%;height:100%;object-fit:cover;border-radius:12px}
+.gr-tira-banners-menu .tb2{animation:grtiram 12s infinite}
+@keyframes grtiram{0%,44%{opacity:0}52%,94%{opacity:1}100%{opacity:0}}
+</style>
+<div style="position:relative;aspect-ratio:21/9;max-height:300px">
+<a class="tb1" href="/noticias/" style="position:absolute;inset:0;height:100%"><img src="/img/banners/banner-noticias.webp" alt="Noticias de avicultura: cada día en granjarentable.com" width="3061" height="1312" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:12px"></a>
+<a class="tb2" href="https://open.spotify.com/show/112Jk9WOeXE4dAzo2fkMgo" target="_blank" rel="noopener" style="position:absolute;inset:0;height:100%"><img src="/img/banners/banner-podcast.webp" alt="Escucha el podcast: Granja Rentable en Spotify" width="3061" height="1312" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:12px"></a>
 </div>
 </div>
 <!-- menu:fin -->
@@ -177,7 +185,23 @@
 <img src="../img/pollos/sasso-2.webp" width="1600" height="1200" alt="Grupo de pollos Sasso de plumaje marrón en un corral de tierra" style="width:100%;height:auto;border-radius:12px">
 <figcaption>Foto: Judgefloro, dominio público, vía <a href="https://commons.wikimedia.org/wiki/File:04529jfBonga_Menor_Mayor_Farms_Roads_Bustos_Bulacanfvf_22.JPG" rel="noopener">Wikimedia Commons</a>.</figcaption>
 </figure>
-<p>Genética francesa de pollos de color y crecimiento lento para Label Rouge, ecológico y campero. Los machos Gris Cendré y T44NI se cruzan con la hembra SA51A. [1][2]</p>
+<p>Sasso es una línea de genética francesa desarrollada por Hendrix Genetics dentro de su división Sasso Poultry. Se diseñó expresamente para responder a la demanda de pollos de color de crecimiento lento, destinados a sistemas de producción con acceso al exterior: Label Rouge, producción ecológica y sistemas camperos o «fermier». Lejos del broiler blanco de crecimiento ultrarrápido que domina la producción industrial, Sasso apuesta por ciclos prolongados que permiten desarrollar una carne con mayor firmeza, sabor y estructura, muy apreciada en los mercados gourmet y de calidad diferenciada.</p>
+<p>El cruce base de la línea es el macho Gris Cendré con la hembra SA51A, si bien también existen variantes como el T44NI cruzado con SA51A y la opción estándar que emplea la hembra SA31A. Este cruce de líneas pesadas produce un pollo de plumaje coloreado, rusticidad contrastada y rendimientos ajustados a sistemas de explotación extensivos o semiextensivos, donde el bienestar animal y la calidad final del producto priman sobre la velocidad de crecimiento.</p>
+
+<h2>Características</h2>
+<p>Sasso se distingue claramente de los pollos de engorde industriales por su morfología, su plumaje y su ritmo de crecimiento. Los machos Gris Cendré presentan plumaje gris ceniza con reflejos metálicos, piel blanca y patas blancas. Las hembras SA51A transmiten al cruce un esquema de color más terroso y uniforme. Por su parte, el macho T44NI aporta cuello desnudo, pluma roja en pecho y alas, piel amarilla y patas amarillas, generando una variedad visual muy diferente dentro de la misma línea. La variedad estándar con hembra SA31A suele presentar plumaje de tonalidad más rojiza y uniforme.</p>
+<p>El crecimiento de Sasso es deliberadamente lento. Los ciclos de engorde se extienden entre 56 y 84 días, muy por encima de las 35 a 42 días habituales en los broilers blancos. Esta lentitud permite que el tejido muscular se desarrolle con mayor firmeza, que el sabor se concentre y que la textura final de la carne sea superior a la del pollo industrial. Es, en esencia, lo opuesto a la lógica del broiler rápido: más días, más bienestar y, como resultado, un producto gastronómico de mayor categoría.</p>
+<p>La rusticidad es una de las bazas principales de la línea. Los animales soportan bien la cría al aire libre, se adaptan a climas variados y presentan buena viabilidad en sistemas extensivos. Aunque Sasso no publica cifras oficiales de mortalidad, la propia casa matriz describe la línea como robusta y de poco manejo, adecuada para productores que priorizan la estabilidad del lote frente a la máxima productividad unitaria.</p>
+
+<h2>Alimentación y manejo</h2>
+<p>La alimentación del Sasso se adapta a su ciclo prolongado. Dado que el ave permanece en las instalaciones el doble de tiempo que un broiler blanco, el programa de piensos debe ajustarse en duración y composición proteica. Se recomienda dividir el engorde en tres fases principales con porcentajes de proteína orientativos —siempre como referencia, no como valores fijos—:</p>
+<ul>
+<li><strong>Arranque (días 1 a 14):</strong> pienso con 21-22 % de proteína. Esta fase sienta las bases del esqueleto y del aparato digestivo del pollo, especialmente importante en un animal de crecimiento lento que no compensará errores de arranque con un crecimiento posterior acelerado.</li>
+<li><strong>Crecimiento (días 15 a 42):</strong> pienso con 19-20 % de proteína. El ritmo de crecimiento se acelera moderadamente y la ingesta proteica debe acompañar la formación muscular sin excederse, ya que un exceso de proteína en esta fase podría generar problemas renales en un ave de ciclo largo.</li>
+<li><strong>Acabado (días 43 a sacrificio):</strong> pienso con 17-18 % de proteína. En las semanas finales, el objetivo es la conformación de la canal y la deposición de grasa intramuscular que aporta jugosidad. Reducir la proteína en esta fase ayuda a mejorar la calidad organoléptica de la carne.</li>
+</ul>
+<p>El manejo en sistemas Label Rouge y ecológicos exige respetar densidades bajas y garantizar acceso a un parque exterior. El espacio mínimo por animal y la superficie de parque son obligatorios en estas denominaciones, y repercuten directamente en el bienestar y en la calificación final del producto. Las perchas —o estructuras de reposo elevadas— mejoran la comodidad del lote, reducen el hacinamiento en suelo y previenen dermatitis de contacto. Una densidad reducida, normalmente muy por debajo de los 25 kg/m² del broiler industrial, es condición indispensable para obtener la calidad de carne y el aspecto exterior que exige el consumidor de Label Rouge.</p>
+
 <h2>Datos rápidos (Gris Cendré × SA51A, pienso label)</h2>
 <div class="tabla">
 <table>
@@ -194,18 +218,56 @@
 </table>
 </div>
 <p>Con pienso estándar y la hembra SA31A crece más: 2.154 g a 70 d (conversión 2,60). [1]</p>
+
 <h2>Cuidados</h2>
 <p>Sasso lo presenta como ave de poco manejo. Los datos dependen del pienso (label o estándar). [1]</p>
+
 <h2>Aspecto físico</h2>
 <p>Gris Cendré: pluma gris ceniza, piel y patas blancas. T44NI: cuello desnudo, pluma roja, piel y patas amarillas. [1][2]</p>
+
+<h2>Ventajas</h2>
+<ul>
+<li>Carne sabrosa y firme, con buena aceptación en mercados gourmet y de calidad diferenciada.</li>
+<li>Buena rusticidad y adaptación a sistemas al aire libre, con viabilidad aceptable en producción extensiva.</li>
+<li>Doble propósito: vale tanto para producción de carne Label Rouge como para ecológico.</li>
+<li>Acceso al parque exterior sin problemas de salud, ideal para bienestar animal.</li>
+<li>Producto reconocible por el consumidor final gracias al plumaje coloreado.</li>
+</ul>
+
+<h2>Inconvenientes</h2>
+<ul>
+<li>Ciclos muy largos: de 56 a 84 días de engorde, con la inversión en alojamiento y pienso que eso supone.</li>
+<li>Conversión alimenticia alta: llega a 2,90 a 84 días, lo que encarece notablemente el coste de producción por kilogramo de carne.</li>
+<li>Menor productividad por metro cuadrado de nave en comparación con los broilers blancos.</li>
+<li>Precio de mercado más sensible a fluctuaciones del pienso, al tratarse de un animal con mayor consumo acumulado.</li>
+</ul>
+
+<h2>¿Para quién encaja?</h2>
+<p>Sasso está pensado para el productor que apuesta por la calidad y el bienestar, no por la velocidad. Para entender su posición en el mercado, conviene compararlo con los dos referentes de engorde industrial más extendidos:</p>
+<p>El <strong>Cobb 500</strong> es el broiler blanco de crecimiento ultrarrápido por excelencia. En apenas 35 a 42 días alcanza 2,4-2,8 kg con una conversión alrededor de 1,50-1,60. Está diseñado para explotaciones intensivas en nave cerrada, densidades altas y producción de carne blanca a bajo coste. Es el polo opuesto a Sasso en casi todos los parámetros: ciclo corto, carne menos firme, sin acceso a exterior y orientado al precio, no a la calidad premium. Si buscas máxima rentabilidad por metro cuadrado y rápido retorno de inversión, Cobb 500 es tu referencia: <a href="../pollos/cobb-500.html">ficha del Cobb 500</a>.</p>
+<p>El <strong>Indian River</strong> de Aviagen pertenece a la misma familia de broilers blancos. Su crecimiento también es rápido —ciclos de 35 a 49 días según el peso objetivo— y está orientado a producción industrial intensiva. Indian River compite en rendimiento con Cobb 500 dentro del segmento blanco, y al igual que él, no está concebido para sistemas camperos ni para mercados de calidad diferenciada. Ambos priorizan la eficiencia alimenticia por encima del sabor o la firmeza de la carne. Consulta la <a href="../pollos/indian-river.html">ficha del Indian River</a> para comparar cifras.</p>
+<p>En resumen: <strong>Sasso frente a Cobb 500 e Indian River</strong> no es una comparación de quién es mejor, sino de qué modelo de negocio y qué consumidor objetivo tienes. Sasso rinde en calidad, bienestar y precio final del producto; Cobb e Indian River rinden en velocidad, eficiencia y volumen. Si tu mercado valora el origen, el sabor y la producción al aire libre, Sasso es la elección coherente. Si tu prioridad es producir lo máximo posible al mínimo coste por pollo, los broilers blancos dominan ese espacio.</p>
+
+<h2>Preguntas frecuentes</h2>
+<dl>
+<dt>¿Cuánto tarda un pollo Sasso en estar listo para el sacrificio?</dt>
+<dd>Entre 56 y 84 días, según el peso objetivo y el tipo de pienso. Con pienso label, el macho Gris Cendré alcanza 2.000 g alrededor del día 77; con pienso estándar y hembra SA31A, se registran 2.154 g a los 70 días. [1] Los ciclos más largos son la clave de su carne más firme y sabrosa.</dd>
+
+<dt>¿Es rentable comparado con un broiler blanco?</dt>
+<dd>La rentabilidad depende del modelo de negocio. Sasso tiene una conversión alimenticia más alta (2,11 a 56 d hasta 2,90 a 84 d) y ciclos que duplican o triplican los del broiler blanco, lo que encarece el coste por pollo. Sin embargo, el precio de venta por kilogramo en mercados Label Rouge, ecológico o campero es sensiblemente superior. La rentabilidad de Sasso está en el valor diferencial del producto, no en el volumen ni en la eficiencia alimenticia.</dd>
+
+<dt>¿Puede criarse Sasso en nave cerrada sin parque exterior?</dt>
+<dd>Técnicamente sí, pero pierde parte de su razón de ser. Sasso está concebido para sistemas con salida al exterior —Label Rouge, ecológico y campero— donde el consumidor valora explícitamente el bienestar y el acceso a exterior. Criarlo en nave cerrada sin parque reduciría la calidad de la carne y no permitiría acceder a las denominaciones de calidad que justifican su precio superior. Además, la falta de ejercicio afectaría al desarrollo muscular y a la firmeza de la canal.</dd>
+</dl>
+
+<p>El pollo Sasso representa una opción diferenciada dentro del catálogo de pollos de engorde: genética francesa de Hendrix Genetics, crecimiento lento, plumaje coloreado y una orientación clara hacia mercados de calidad. Si te interesa conocer más opciones dentro de los pollos de engorde, visita la <a href="../pollos-engorde.html">guía general de pollos de engorde</a>.</p>
+
 <h2>Sensibilidad a enfermedades</h2>
 <p>Sasso habla de buena viabilidad y rusticidad, sin cifras. [2] Ante cualquier problema de salud, consulta a un veterinario.</p>
+
 <h2>Para qué tipo de granjas se usa más</h2>
 <p>Pollo de corral, Label Rouge y ecológico. [1]</p>
-<h2>Ventajas</h2>
-<p>Carne muy sabrosa según Sasso, y vale para doble propósito. [1]</p>
-<h2>Desventajas</h2>
-<p>Conversión alta (2,9 a 84 días) y ciclos largos. [1]</p>
+
 <h2>Fuentes</h2>
 <ol>
 <li>Sasso Poultry (Hendrix Genetics), «Gris Cendré». <a href="https://europe.sasso-poultry.com/en/europe-products/colored-chickens/light-male-breeders/gris-cendre/" rel="nofollow noopener">https://europe.sasso-poultry.com/en/europe-products/colored-chickens/light-male-breeders/gris-cendre/</a> : tablas de peso y conversión.</li>
@@ -230,7 +292,7 @@
 <div>
 <p class="foot-brand">Granja Rentable</p>
 <p>Juan Pablo González García<br>NIF 78701119H<br>Calle Juan Rumeu García 6 bajo<br>38008 Santa Cruz de Tenerife, España</p>
-<p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
+<p><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a></p>
 </div>
 <div>
 <!-- pie-sitio:inicio -->
@@ -250,6 +312,7 @@
 <p class="foot-brand">Guías</p>
 <ul>
 <li><a href="/guias.html">Guías prácticas</a></li>
+<li><a href="/noticias/">Noticias</a></li>
 <li><a href="/blog/">Artículos</a></li>
 <li><a href="/blog/proteina.html">Proteína y forraje</a></li>
 <li><a href="/enfermedades.html">Enfermedades</a></li>
@@ -258,12 +321,9 @@
 </ul>
 </div>
 <div>
-<p class="foot-brand">Ebooks y tienda</p>
+<p class="foot-brand">Guías en PDF</p>
 <ul>
 <li><a href="/ebooks/">Ebooks</a></li>
-<li><a href="/tienda/">Material avícola en Amazon</a></li>
-<li><a href="/comparativas.html">Comparativas con vídeo</a></li>
-<li><a href="/tienda/merchandising/">Ropa y regalos</a></li>
 </ul>
 </div>
 <div>
@@ -285,13 +345,11 @@
 <li><a href="/contacto.html">Contacto</a></li>
 <li><a href="/faq.html">Preguntas frecuentes</a></li>
 <li><a href="/cuenta.html">Mi cuenta</a></li>
-<li><a href="/afiliados.html">Afiliados</a></li>
 <li><a href="/registro.html">Regístrate</a></li>
 <li><a href="/aviso-legal.html">Aviso legal</a></li>
 <li><a href="/privacidad.html">Privacidad</a></li>
 <li><a href="/cookies.html">Cookies</a></li>
 <li><a href="/condiciones-venta.html">Condiciones de venta</a></li>
-<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>
 <li><a href="#" data-cookie-config>Configurar cookies</a></li>
 <li><a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp +34 656 267 726</a></li>
 <li><a data-social="youtube" href="https://www.youtube.com/@GranjaRentable">YouTube</a></li>
@@ -299,6 +357,7 @@
 <li><a data-social="instagram" href="https://www.instagram.com/granjarentable">Instagram</a></li>
 <li><a data-social="x" href="https://x.com/juanpab10242455">X</a></li>
 <li><a data-social="tiktok" href="https://www.tiktok.com/@granjarentable">TikTok</a></li>
+<li><a data-social="spotify" href="https://open.spotify.com/show/112Jk9WOeXE4dAzo2fkMgo">Spotify</a></li>
 </ul>
 </div>
 </div>
@@ -308,9 +367,10 @@
 <p class="copy wrap">© 2026 Granja Rentable.</p>
 </footer>
 <a class="wa-float" data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable" aria-label="Ayuda por WhatsApp"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm7.6 15.2c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2l-.9 1.1c-.2.2-.3.2-.6.1a8.6 8.6 0 0 1-4.2-3.7c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4a3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3c.2.2 2.1 3.3 5.2 4.6 1.9.8 2.6.9 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.5-.3z"/></svg></a>
-<script src="../js/config.js?v=20261214-nav"></script>
-<script src="../js/app.js?v=20261214-nav"></script>
+<script src="../js/config.js?v=20261218-acceso"></script>
+<script src="../js/app.js?v=20261218-acceso"></script>
 <script src="../js/catalogo.js"></script>
-<script src="../js/site.js?v=20261214-nav"></script>
+<script src="../js/site.js?v=20261218-acceso"></script>
+<script defer src="../js/pwa.js?v=20261218-pwa"></script>
 </body>
 </html>
