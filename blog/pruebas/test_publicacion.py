@@ -1,11 +1,10 @@
-import importlib.util
+import sys
 import tempfile
 import unittest
 from pathlib import Path
 
-spec = importlib.util.spec_from_file_location('verificador', Path(__file__).resolve().parents[1] / 'verificar_publicacion.py')
-v = importlib.util.module_from_spec(spec)
-spec.loader.exec_module(v)
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import verificar_publicacion as v
 
 
 class Publicacion(unittest.TestCase):
@@ -47,6 +46,32 @@ class Publicacion(unittest.TestCase):
 
     def test_salida_valida(self):
         self.assertEqual(self.errores(), [])
+
+    def test_sitemap_con_indice_de_directorio_y_pagina_ausente(self):
+        mapa = self.raiz / 'sitemap.xml'
+        mapa.write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+                        '<url><loc>https://granjarentable.com/blog/</loc></url></urlset>')
+        self.assertEqual(self.errores(), ['Falta el HTML del sitemap: https://granjarentable.com/blog/'])
+        (self.raiz / 'blog/index.html').write_text('<link rel="canonical" href="/blog/">')
+        self.assertEqual(self.errores(), [])
+
+    def test_sitemap_no_exige_incluir_otras_paginas(self):
+        (self.raiz / '404.html').write_text('<meta name="robots" content="noindex">')
+        (self.raiz / 'guias.html').write_text('<meta name="robots" content="index,follow">')
+        self.assertEqual(self.errores(), [])
+
+    def test_sitemap_con_senales_contradictorias(self):
+        url = 'https://granjarentable.com/blog/tema.html'
+        (self.raiz / 'sitemap.xml').write_text(f'<urlset><url><loc>{url}</loc></url></urlset>')
+        for marcado, error in (
+            ('<meta name="robots" content="noindex,follow">', 'Página noindex en sitemap'),
+            ('<meta name="ROBOTS" content="index"><meta name="Googlebot" content="NONE">',
+             'Página noindex en sitemap'),
+            ('<link rel="canonical" href="/blog/">', 'Canónica distinta en sitemap'),
+        ):
+            with self.subTest(marcado=marcado):
+                (self.raiz / 'blog/tema.html').write_text(marcado + self.activos)
+                self.assertEqual(self.errores(), [f'{error}: {url}'])
 
     def test_detecta_exclusion_por_prefijo_de_alias_y_razas(self):
         for ruta in ('tienda.html', 'comparativas.html'):

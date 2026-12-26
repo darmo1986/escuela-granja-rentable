@@ -4,12 +4,14 @@ import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
 try:
+    from generar import MetadatosSitemap, SITIO
     from sin_tienda import documento, retirada
 except ModuleNotFoundError:
+    from blog.generar import MetadatosSitemap, SITIO
     from blog.sin_tienda import documento, retirada
 
 
@@ -30,6 +32,28 @@ class Destacados(HTMLParser):
             self.rotativo = True
         if self.primero is None and tag == 'a' and 'data-inicio-curso' in datos:
             self.primero = datos
+
+
+def errores_html_sitemap(urls, paginas):
+    """Comprobar solo el HTML local que el sitemap ya incluye."""
+    for url in urls:
+        if not url.startswith(SITIO + '/'):
+            continue
+        ruta = unquote(urlsplit(url).path[1:])
+        if not ruta or ruta.endswith('/'):
+            ruta += 'index.html'
+        if not ruta.endswith('.html'):
+            continue
+        if ruta not in paginas:
+            yield f'Falta el HTML del sitemap: {url}'
+            continue
+        meta = MetadatosSitemap()
+        meta.feed(paginas[ruta].read_text(encoding='utf-8'))
+        meta.close()
+        if meta.noindex:
+            yield f'Página noindex en sitemap: {url}'
+        if any(urljoin(url, href) != url for href in meta.canonicals):
+            yield f'Canónica distinta en sitemap: {url}'
 
 
 def verificar_salida(destino, version, posts, categorias):
@@ -72,8 +96,10 @@ def verificar_salida(destino, version, posts, categorias):
     for ruta in ('tienda', 'comparativas', 'recomendados.html'):
         if (destino / ruta).exists():
             errores.append('Escaparate aún incluido: ' + ruta)
+    html_publicados = {}
     for pagina in destino.rglob('*.html'):
         rel = pagina.relative_to(destino).as_posix()
+        html_publicados[rel] = pagina
         for tipo, url in documento(rel, pagina.read_text(encoding='utf-8')).enlaces:
             errores.append(f'{rel}: destino retirado ({tipo}): {url}')
     sitemap = destino / 'sitemap.xml'
@@ -82,6 +108,7 @@ def verificar_salida(destino, version, posts, categorias):
         if len(urls) != len(set(urls)):
             errores.append('El sitemap contiene URL duplicadas.')
         errores.extend('Destino retirado en sitemap: ' + u for u in urls if retirada(urlsplit(u).path))
+        errores.extend(errores_html_sitemap(urls, html_publicados))
     else:
         errores.append('Falta el sitemap en el sitio construido.')
     for ruta in ('manifest.webmanifest', 'sw.js', 'js/pwa.js',
