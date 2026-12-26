@@ -112,7 +112,7 @@ No descartes un lote solo porque haya bajado durante una muda si luego recupera 
 
 En lugar de sustituir todas las ponedoras el mismo día, algunas granjas mantienen grupos de distinta edad. Así, cuando un grupo baja, otro está en producción.
 
-Para hacerlo necesitas espacio separado o jaulas identificadas, y un registro por grupo. Si todo el lote está mezclado, no puedes saber qué edad produce qué.
+Para hacerlo necesitas espacio separado o jaulas identificadas, y un [registro por grupo](/app-codornices/huevos/). Si todo el lote está mezclado, no puedes saber qué edad produce qué.
 
 ## Qué hacer con las aves retiradas
 
