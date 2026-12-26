@@ -20,7 +20,7 @@ class Publicacion(unittest.TestCase):
         (self.raiz / 'blog/gallos.html').write_text('Categoría')
         self.posts = [{'slug':'tema','publicar':True}]
         (self.raiz / 'ebooks').mkdir()
-        for rel in ('tienda.html', 'comparativas.html', 'ebooks/index.html', 'guias.html', '404.html'):
+        for rel in ('tienda.html', 'comparativas.html', 'ebooks/index.html', 'guias.html', '404.html', 'curso.html'):
             (self.raiz / rel).write_text('Conservar')
         (self.raiz / 'sitemap.xml').write_text('<urlset><url><loc>https://granjarentable.com/</loc></url></urlset>')
         for rel in ('manifest.webmanifest', 'sw.js', 'js/pwa.js',
@@ -70,6 +70,35 @@ class Publicacion(unittest.TestCase):
     def test_rechaza_fuentes_internas_publicadas(self):
         (self.raiz / '_fuentes').mkdir()
         self.assertTrue(any('fuente interna' in e for e in self.errores()))
+
+    def test_enlaces_locales_desde_una_subcarpeta(self):
+        pagina = self.raiz / 'blog/tema.html'
+        enlaces = ('<a href="../ebooks/?origen=blog#guia">PDF</a>'
+                   '<a href="https://otro.example/externo.html">Fuente</a>'
+                   '<a href="#contenido">Saltar</a>')
+        pagina.write_text(self.activos + enlaces)
+        self.assertEqual(self.errores(), [])
+        pagina.write_text(self.activos + enlaces + '<a href="../ausente.html#tema">Guía</a>')
+        self.assertEqual(self.errores(), ['blog/tema.html: destino interno ausente: ../ausente.html#tema'])
+
+    def test_redirecciones_internas(self):
+        def salto(origen, destino):
+            (self.raiz / origen).write_text(f'<meta content="0; URL={destino}" http-equiv="refresh">')
+
+        salto('antes.html', 'https://granjarentable.com/curso.html')
+        self.assertEqual(self.errores(), [])
+        salto('curso.html', '/guias.html')
+        self.assertEqual(self.errores(), ['antes.html: redirección encadenada a curso.html'])
+        salto('curso.html', '/antes.html')
+        self.assertCountEqual(self.errores(), [
+            'antes.html: redirección encadenada a curso.html',
+            'curso.html: redirección encadenada a antes.html',
+        ])
+        salto('curso.html', '/ausente.html')
+        self.assertIn('curso.html: destino interno ausente: /ausente.html', self.errores())
+        salto('antes.html', '/antes.html#inicio')
+        salto('curso.html', 'https://otro.example/')
+        self.assertEqual(self.errores(), ['antes.html: redirección a sí misma'])
 
     def test_rechaza_tienda_y_enlaces_heredados_incluida_404(self):
         tienda = self.raiz / 'tienda'

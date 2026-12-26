@@ -4,7 +4,7 @@ import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 from xml.etree import ElementTree
 
 try:
@@ -101,7 +101,65 @@ def verificar_salida(destino, version, posts, categorias):
     for privado in ['_articulos', '_fuentes', 'blog/plantillas', 'blog/pruebas', 'blog/generar.py', 'blog/sin_tienda.py', 'blog/verificar_publicacion.py', 'blog/iconos_pwa.py', 'blog/aplicar_pwa.py']:
         if (destino / privado).exists():
             errores.append('El sitio construido contiene una fuente interna: ' + privado)
+    errores.extend(errores_enlaces(destino))
     return errores
+
+
+class Enlaces(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.base = None
+        self.hrefs = set()
+        self.salto = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag not in ('base', 'a', 'area', 'meta'):
+            return
+        datos = dict(attrs)
+        if tag == 'base' and self.base is None:
+            self.base = datos.get('href')
+        elif tag in ('a', 'area') and datos.get('href'):
+            self.hrefs.add(datos['href'])
+        elif tag == 'meta' and (datos.get('http-equiv') or '').lower() == 'refresh':
+            salto = re.fullmatch(r'\s*0\s*;\s*url\s*=\s*(.+)', datos.get('content') or '', re.I)
+            if salto:
+                self.salto = salto[1].strip().strip('"\'')
+                self.hrefs.add(self.salto)
+
+
+def errores_enlaces(destino):
+    """Comprobar el artefacto local sin abrir enlaces ni depender del sitemap."""
+    try:
+        from sin_tienda import HOSTS, SITIO
+    except ModuleNotFoundError:
+        from blog.sin_tienda import HOSTS, SITIO
+
+    archivos = {p.relative_to(destino).as_posix() for p in destino.rglob('*') if p.is_file()}
+    saltos = {}
+    for rel in sorted(r for r in archivos if r.endswith('.html')):
+        lector = Enlaces()
+        lector.feed((destino / rel).read_text(encoding='utf-8'))
+        lector.close()
+        base = urljoin(f'{SITIO}/{rel}', lector.base or '')
+        for href in sorted(lector.hrefs):
+            url = urlsplit(urljoin(base, href))
+            if url.scheme not in ('http', 'https') or url.hostname not in HOSTS:
+                continue
+            ruta = unquote(url.path).lstrip('/')
+            if not ruta or ruta.endswith('/'):
+                ruta += 'index.html'
+            elif ruta + '/index.html' in archivos:
+                ruta += '/index.html'
+            if ruta not in archivos:
+                yield f'{rel}: destino interno ausente: {href}'
+            elif href == lector.salto:
+                saltos[rel] = ruta
+    # Basta examinar el salto siguiente para detectar cadenas sin recorrer un ciclo.
+    for origen, ruta in saltos.items():
+        if origen == ruta:
+            yield f'{origen}: redirección a sí misma'
+        elif ruta in saltos:
+            yield f'{origen}: redirección encadenada a {ruta}'
 
 
 def main():
