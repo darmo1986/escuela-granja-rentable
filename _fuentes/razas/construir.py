@@ -25,7 +25,7 @@ PROHIBIDO = re.compile(r"\b(dosis|mg/kg|ml/l|antibi[oó]tico|inyect)", re.I)
 FECHA_DEFECTO = "2026-11-10"  # fecha de publicación de las 20 fichas originales
 FECHA_HUB = "2026-12-06"  # catálogo y comparador
 ALT_EBOOK = "Guías de Granja Rentable: pienso propio, ponedoras y cómo empezar, a 3 USD cada una"
-ALT_YOUTUBE = "Mira el vídeo de esta raza en el canal de YouTube de Granja Rentable"
+ALT_YOUTUBE = "Ver en YouTube el vídeo de Granja Rentable sobre {tema}"
 ALT_PREMIUM = "Asesoramiento Premium de Granja Rentable: 29 euros, 10 consultas por escrito en un mes"
 ALT_RAZA = "Elige tu raza: compara las fichas de gallinas de Granja Rentable"
 
@@ -552,7 +552,9 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     segundo = ""
     if medio.get("youtube") and not medio["youtube"].get("externo"):
         y = medio["youtube"]
-        segundo = banner_foto("banner-youtube-1200x300.webp", ALT_YOUTUBE, f'https://www.youtube.com/watch?v={y["id"]}')
+        tema = y.get("tema") or f"la gallina {nombre}"
+        segundo = banner_foto("banner-youtube-1200x300.webp", ALT_YOUTUBE.format(tema=tema),
+                              f'https://www.youtube.com/watch?v={y["id"]}')
     else:
         segundo = banner_foto("banner-premium-1200x300.webp", ALT_PREMIUM, "../premium.html")
     texto = insertar_cta(texto, etiquetas)

@@ -76,6 +76,23 @@ class RazasFichas(unittest.TestCase):
         self.assertIn("banner-raza-1200x300.webp", hub)
         self.assertIn('href="razas.html"', hub)
 
+    def test_el_enlace_del_banner_identifica_la_raza_y_el_video(self):
+        medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
+        nombres = {}
+        for slug, medio in medios.items():
+            video = medio.get("youtube")
+            if not video or video.get("externo"):
+                continue
+            ficha = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            enlace = re.search(
+                r'<a href="https://www\.youtube\.com/watch\?v=([\w-]+)"><img '
+                r'src="[^"]*/banner-youtube-1200x300\.webp" alt="([^"]+)"', ficha)
+            self.assertIsNotNone(enlace, slug)
+            vid, alt = enlace.groups()
+            self.assertEqual(vid, video["id"], slug)
+            self.assertIn(medio["nombre"], alt, slug)
+            self.assertEqual(alt, nombres.setdefault(vid, alt), slug)
+
     def test_doce_fotos_reales_con_atribucion(self):
         esperadas = {
             "araucana": "Uikitireza",
