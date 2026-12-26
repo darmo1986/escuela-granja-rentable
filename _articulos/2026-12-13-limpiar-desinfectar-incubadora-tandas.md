@@ -6,6 +6,7 @@ categoria: incubacion
 fecha: 2026-12-13
 borrador: false
 imagen: "img/blog/como-elegir-incubadora.webp"
+imagen_credito: "Foto: Alex Ford, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Small_Chicken_Egg_Incubator.jpg). Imagen adaptada de tamaño y encuadre."
 imagen_og: "img/blog/como-elegir-incubadora-og.webp"
 imagen_alt: "Incubadora de huevos abierta y limpia lista para empezar una nueva tanda de incubación"
 relacionados:

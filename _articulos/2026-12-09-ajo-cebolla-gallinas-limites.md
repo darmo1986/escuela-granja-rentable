@@ -7,6 +7,7 @@ fecha: 2026-12-09
 actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras.webp"
+imagen_credito: "Foto: Smoobs, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strange_drinking_position.jpg). Imagen adaptada de tamaño y encuadre."
 imagen_og: "img/blog/agua-gallinas-ponedoras-og.webp"
 imagen_alt: "Gallinas ponedoras en un corral junto a un bebedero de plato rojo con agua limpia"
 relacionados:
