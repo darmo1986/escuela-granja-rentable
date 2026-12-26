@@ -36,7 +36,7 @@ Esta guía explica por qué las aves silvestres son un factor de riesgo, cómo s
 
 El Merck Veterinary Manual señala que las aves acuáticas silvestres y limícolas son con frecuencia **portadoras subclínicas** del virus de la gripe aviar: pueden eliminar el virus en secreciones y heces sin parecer enfermas. En el caso de la enfermedad de Newcastle, el mismo manual indica que las aves acuáticas son menos susceptibles que las gallinas, pero que las aves acuáticas migratorias pueden eliminar el virus sin mostrar signos clínicos.
 
-Cuando patos, gansos silvestres, gaviotas o garzas bajan a beber al mismo estanque o a picotear en los comederos de tus gansos domésticos, dejan el virus en el agua, en el barro y en el pienso.
+Cuando patos, gansos silvestres, gaviotas o garzas bajan a beber al mismo estanque o a picotear en los comederos de tus gansos domésticos, dejan el virus en el agua, en el barro y en el pienso. [Caso de gripe aviar en una barnacla de Santoña (Cantabria, diciembre de 2026)](/noticias/gripe-aviar-santona.html).
 
 ## Signos de sospecha en gansos
 

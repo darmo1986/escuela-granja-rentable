@@ -93,7 +93,7 @@ La [Ley 8/2003 de sanidad animal](https://boe.es/buscar/act.php?id=BOE-A-2003-85
 
 En la práctica: llama a tu veterinario y a los servicios veterinarios oficiales de tu comunidad autónoma (la oficina comarcal agraria o la sección de sanidad animal) y sigue sus instrucciones. No muevas, vendas ni regales aves ni huevos mientras tanto.
 
-**En Latinoamérica**, consulta a tu autoridad sanitaria oficial: SENASA (Argentina y Perú), SENASICA (México), ICA (Colombia), AGROCALIDAD (Ecuador) o el servicio veterinario oficial de tu país. Cada país tiene su propia lista de enfermedades de aviso obligatorio y su propio canal para avisar.
+**En Latinoamérica**, consulta a tu autoridad sanitaria oficial: SENASA (Argentina y Perú), SENASICA (México), ICA (Colombia), AGROCALIDAD (Ecuador) o el servicio veterinario oficial de tu país. Cada país tiene su propia lista de enfermedades de aviso obligatorio y su propio canal para avisar. [Fin de la cuarentena por gripe aviar en Yucatán (México, diciembre de 2026)](/noticias/yucatan-fin-cuarentena-gripe-aviar.html).
 
 ## Otras enfermedades que conviene conocer
 

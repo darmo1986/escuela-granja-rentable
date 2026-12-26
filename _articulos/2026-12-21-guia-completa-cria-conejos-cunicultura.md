@@ -65,7 +65,7 @@ El aparato digestivo del conejo nunca puede detenerse:
 La rentabilidad de la cunicultura se juega en tres momentos del ciclo de cada coneja:
 
 1. **Monta y calendario:** lleva siempre a la **hembra a la jaula del macho** (nunca al revés, porque las conejas son muy territoriales y pueden agredir al macho). Anota la fecha exacta en la ficha individual de la madre.
-2. **Nidal y parto (~31 días):** coloca el nidal limpio con viruta seca o paja limpia **3–4 días antes del parto** para que la coneja prepare el nido con su propio pelo. Revisa la camada discretamente tras el parto (retirando cualquier gazapo muerto) y comprueba que están calientes y con el abdomen redondeado tras la toma diaria (la coneja amamanta solo una o dos veces al día, normalmente de madrugada).
+2. **Nidal y parto (~31 días):** coloca el nidal limpio con viruta seca o paja limpia **3–4 días antes del parto** para que la coneja prepare el nido con su propio pelo. [Revisa la camada discretamente tras el parto](conejos-parto-nidal-cuidados-gazapos-primera-semana.html) (retirando cualquier gazapo muerto) y comprueba que están calientes y con el abdomen redondeado tras la toma diaria (la coneja amamanta solo una o dos veces al día, normalmente de madrugada).
 3. **Destete seguro (~30–35 días):** es la semana de mayor estrés digestivo. Reduce el estrés manteniendo a los gazapos en un ambiente seco, bien ventilado, con agua limpia y ración rica en fibra sin cambios bruscos.
 
 ## Pilar 4: Limpieza, control de amoniaco y vacío sanitario

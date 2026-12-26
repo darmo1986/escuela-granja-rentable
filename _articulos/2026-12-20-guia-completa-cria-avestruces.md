@@ -59,7 +59,7 @@ El avestruz es un ave corredora que necesita ejercicio continuo desde polluelo p
 
 - **Altura y material:** el vallado para adultos debe tener al menos **1,80 m de altura** (hasta 2,0 m en reproductores), fabricado con malla ganadera lisa de luz pequeña o madera/cable liso de alta visibilidad. **Nunca uses alambre de espino ni mallas con puntas sueltas**, porque rasgan la piel (arruinando su valor) y provocan accidentes mortales cuando el ave corre asustada.
 - **Sin esquinas cerradas en 90°:** redondea o achaflana las esquinas de los parques para que ningún avestruz quede acorralado en carreras o peleas territoriales.
-- **Suelo drenado:** los terrenos encharcados y embarrados dañan las patas, enfrían a los juveniles y disparan los problemas sanitarios. Prioriza suelos arenosos o con ligera pendiente y buen drenaje, con zonas de sombra y refugio contra lluvia y viento.
+- **Suelo drenado:** los terrenos encharcados y embarrados dañan las patas, enfrían a los juveniles y disparan los problemas sanitarios. Prioriza suelos arenosos o con ligera pendiente y buen drenaje, con zonas de sombra y [refugio contra lluvia y viento](avestruces-clima-lluvia-barro-frio-refugios.html).
 - **Comederos y bebederos:** robustos, fijados al suelo o a la valla para que no los vuelquen, sin bordes cortantes y colocados a la altura del pecho del ave (unos 60–80 cm en adultos), accesibles desde el pasillo de manejo para rellenar sin entrar innecesariamente al parque de reproductores.
 
 ## Qué comen los avestruces según la etapa
