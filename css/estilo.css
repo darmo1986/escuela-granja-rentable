@@ -1124,7 +1124,8 @@ html[data-tema="claro"] .top .nav-more:is(:hover, [aria-expanded="true"]) { back
   .brand-name { font-size: .85rem; white-space: normal; overflow: visible; }
   .brand-mark, .brand-mark img { width: 34px; height: 34px; }
   .pais-bar { max-width: 5.2rem; }
-  .pais-bar select { font-size: .78rem; padding-inline: 6px 2px; }
+  .pais-bar select { font-size: .78rem; }
+  .top .bar .pais-bar select { padding: 6px 2px 6px 5px; }
   .nav-toggle { padding: 8px 10px; }
 }
 @media (max-width: 374px) {
