@@ -4,7 +4,7 @@ descripcion: "Noviembre dejó 1,62 millones de pollitas de un día para puesta e
 fecha: 2026-12-24
 borrador: false
 imagen: img/blog/noticia-pollitas-record.webp
-imagen_alt: "Pollitas de un día, amarillas y recién nacidas, juntas dentro de la criadora"
+imagen_alt: "Pollitos amarillos sobre una rejilla dentro de una criadora, uno de ellos en primer plano"
 imagen_og: img/blog/noticia-pollitas-record-og.webp
 fuentes:
   - "Ministerio de Agricultura, Pesca y Alimentación · [Encuesta Mensual de Salas de Incubación](https://www.mapa.gob.es/va/estadistica/temas/estadisticas-agrarias/ganaderia/encuestas-mensuales-anual-salas-incubacion/), resultados de noviembre de 2026 publicados el 23 de diciembre de 2026: 1.617.366 pollitas de un día para puesta frente a 3.160.880 en noviembre de 2025"

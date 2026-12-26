@@ -6,7 +6,7 @@ actualizado: 2026-12-21
 borrador: false
 titulo_seo: "Ayudas avícolas en Andalucía para controlar la salmonela"
 imagen: img/blog/noticia-ayudas-salmonela-andalucia.webp
-imagen_alt: "Gallinas ponedoras camperas en un corral andaluz mientras una veterinaria revisa el lote con una carpeta"
+imagen_alt: "Una mujer sostiene una carpeta en un corral con gallinas marrones junto a un gallinero blanco"
 imagen_og: img/blog/noticia-ayudas-salmonela-andalucia-og.webp
 fuentes:
   - "BOJA núm. 243. [Extracto de la convocatoria de 2027 (BDNS 944685)](https://www.juntadeandalucia.es/boja/2026/243/4). El apartado primero fija un máximo inicial de 7.850.000 € para el conjunto de programas. El segundo identifica a las entidades beneficiarias."
