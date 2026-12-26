@@ -60,7 +60,7 @@ Un ejemplo: una gallina presenta secreción nasal y la cara hinchada. La descrip
 
 Esta guía no prescribe medicamentos, remedios caseros ni vacunas. No ofrece dosis, calendarios, tratamientos, periodos de aislamiento ni rutinas de limpieza; las decisiones sanitarias dependen de la valoración veterinaria del caso.
 
-Para ampliar el contexto general, revisa la página de [enfermedades comunes de las gallinas](../enfermedades.html). Sus fichas ayudan a organizar preguntas, pero tampoco sustituyen al veterinario ni confirman por sí solas una enfermedad.
+Para ampliar el contexto general, revisa la página de [enfermedades comunes de las gallinas](../enfermedades.html) y la [ficha de coriza infecciosa](https://granjarentable.com/enfermedades/coriza.html) de esa misma guía. Sus fichas ayudan a organizar preguntas, pero tampoco sustituyen al veterinario ni confirman por sí solas una enfermedad.
 
 **Sobre la imagen:** la fotografía muestra una gallina ponedora con inflamación alrededor del ojo, el ojo cerrado y exudado; es la imagen con la que Wikimedia Commons y Wikipedia ilustran la coriza infecciosa. Aun así, los signos visibles no bastan por sí solos para diagnosticar un caso concreto.
 
