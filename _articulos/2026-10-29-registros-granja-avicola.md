@@ -6,9 +6,10 @@ categoria: ponedoras
 fecha: 2026-10-29
 actualizado: 2026-12-19
 borrador: false
-imagen: img/blog/registros-granja-avicola.webp
+imagen: img/blog/cuantas-gallinas-vivir-huevos-02.webp
 imagen_og: img/blog/registros-granja-avicola-og.webp
-imagen_alt: "Cuaderno de registros de granja avícola con anotaciones"
+imagen_alt: "Una persona escribe en un cuaderno junto a los huevos y las gallinas"
+imagen_credito: "Ilustración del registro de huevos generada con IA."
 guia: empezar
 relacionados:
   - renovar-lotes-ponedoras-pollos-engorde
