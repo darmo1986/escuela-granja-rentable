@@ -1,0 +1,518 @@
+```doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Centro de ayuda de Granja Rentable | Granja Rentable</title>
+<meta name="description" content="Centro de ayuda de Granja Rentable: cómo usar el sitio, enlaces directos a cada sección y respuestas a las preguntas más frecuentes.">
+<link rel="canonical" href="https://granjarentable.com/ayudas/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Centro de ayuda de Granja Rentable">
+<meta property="og:description" content="Cómo usar el sitio, enlaces directos y preguntas frecuentes sobre Granja Rentable.">
+<meta property="og:url" content="https://granjarentable.com/ayudas/">
+<meta property="og:image" content="https://granjarentable.com/img/og-default.jpg">
+<meta property="og:locale" content="es_419">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/estilo.css?v=20261220-menu-movil">
+<script src="../js/boot.js?v=20261214-nav"></script>
+<style>
+/* Misma tipografía y paleta que la portada. */
+:root{color-scheme:light}
+#contenido,.cabecera-norma{overflow-wrap:anywhere}
+#contenido a{text-underline-offset:.2em}
+#contenido a:hover{text-decoration-thickness:2px}
+/* La barra global tiene dos filas en pantalla ancha. Los destinos quedan debajo. */
+#contenido,#contenido [id]{scroll-margin-top:10rem}
+@media (max-width:1039px){
+  #contenido,#contenido [id]{scroll-margin-top:5rem}
+  html:not(.js) .top{position:static}
+}
+@media (max-width:719px){
+  .top .pais-bar select{padding:6px 2px 6px 6px}
+}
+html:not(.js) .top .nav-more,html:not(.js) .top .nav-toggle,html:not(.js) .top .pais-bar{display:none}
+html:not(.js) .skip{position:static;display:inline-flex;align-items:center;min-height:44px}
+.marco{width:min(1120px,calc(100% - 32px));margin-left:auto;margin-right:auto}
+.cabecera-norma{background:linear-gradient(112deg,var(--gd),#103e27 68%,var(--g));color:white;border-bottom:3px solid var(--gold);position:relative;isolation:isolate}
+.surcos{position:absolute;right:0;bottom:0;width:min(36rem,60%);opacity:.22;z-index:-1;pointer-events:none}
+.cabecera-norma .marco{padding:clamp(1.25rem,3vw,2.4rem) 0}
+.cabecera-norma .regreso{display:inline-flex;align-items:center;min-height:44px;color:white;font-size:.95rem;font-weight:650;text-underline-offset:.2em;margin-bottom:.3rem}
+.cabecera-norma .regreso:focus-visible{outline-color:white;box-shadow:none}
+.cabecera-norma p{color:#f4d988;font-size:.83rem;font-weight:750;letter-spacing:.065em;text-transform:uppercase;margin:0 0 .45rem}
+.cabecera-norma h1{color:white;font:700 clamp(1.95rem,3.8vw,3rem)/1.12 var(--font-serif);margin:0;max-width:36ch;letter-spacing:-.02em}
+#contenido{display:grid;grid-template-columns:minmax(0,1fr);gap:1.35rem;align-items:start}
+#paises,.bloque,.panel,article{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);margin:0;padding:clamp(1rem,3vw,1.9rem)}
+#paises{padding:1.15rem}
+#paises h2{display:flex;align-items:center;gap:.55rem;font-size:1.32rem;margin:0 0 1rem}
+#paises h2 svg{margin-right:.3rem;color:var(--g);flex:none}
+#paises form{margin:0 0 .8rem}
+#paises label{font-size:.875rem;font-weight:650}
+.busqueda{position:relative;margin:.25rem 0 0}
+.busqueda svg{position:absolute;top:50%;left:.8rem;transform:translateY(-50%);pointer-events:none;color:var(--g)}
+#buscar-pais{display:block;box-sizing:border-box;width:100%;min-height:48px;background:white;color:var(--ink);font:inherit;font-size:1rem;border:1px solid #799280;border-radius:.7rem;padding:.65rem .6rem .65rem 2.45rem}
+#buscar-pais::placeholder{color:#516459;opacity:1}
+#resultado{margin:.45rem 0 0;color:var(--muted);font-size:.88rem}
+#resultado:empty{margin:0}
+#lista-paises{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.6rem),1fr));gap:.38rem;margin:0;padding:0;list-style:none}
+#lista-paises a{display:flex;align-items:center;justify-content:space-between;gap:.22rem;min-height:44px;height:100%;border-radius:.55rem;text-decoration:none;background:var(--gl);color:var(--gd);padding:.54rem .68rem;font-size:.94rem;line-height:1.35;font-weight:650}
+#lista-paises a::after{content:"";flex:none;width:.4rem;height:.4rem;border:solid currentColor;border-width:2px 2px 0 0;transform:rotate(45deg);margin-right:.2rem}
+#lista-paises a[data-parcial]{background:#faf0d0;color:var(--gold-ink)}
+#lista-paises a[data-parcial]:hover{background:#f6e1a1}
+.parcial h3{margin:1rem 0 .4rem}
+.parcial h3+p{padding-inline-start:.85rem}
+.parcial a[href^="https"]{font-weight:600}
+#capacidad caption,#ecuador caption{text-align:left;font-weight:700;color:var(--gd);padding-bottom:.55rem}
+#lista-paises a:hover{background:#d4ead8;text-decoration:underline}
+#lista-paises a[aria-current]{background:var(--g);color:white}
+.otras-rutas{border-top:1px solid var(--line);margin-top:.9rem;padding-top:.45rem;font-size:.9rem;display:flex;flex-wrap:wrap;gap:0 .25rem}
+.otras-rutas a{margin-right:.9rem}.otras-rutas a,.volver{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+.fichas{display:grid;grid-template-columns:minmax(0,1fr);gap:1.35rem}
+.fichas h2{font-family:var(--font-serif);font-size:clamp(1.55rem,3.5vw,2rem);line-height:1.2;letter-spacing:-.015em;border-left:5px solid var(--gold);padding-left:.7rem;margin:0 0 1rem}
+.fichas p{line-height:1.7;margin-bottom:1.05rem}
+.fichas p:last-child{margin-bottom:0}
+.fichas .note,.fichas .mut{font-size:.96rem;color:var(--muted);padding:1rem 1.15rem;border-radius:.8rem}
+.fichas .note{background:var(--gl);color:var(--gd)}
+.fichas .mut{background:var(--cream)}
+.fichas strong{color:var(--gd);font-weight:700}
+.fichas :target{border-color:var(--g);box-shadow:0 0 0 2px var(--g),var(--shadow)}
+article ul,#especies ul{padding-inline-start:1.4rem;margin:1.2rem 0}
+article ul{font-size:.97rem;border-top:1px solid var(--line);padding-top:.8rem}
+.fichas li+li{margin-top:.65rem}
+.fichas li::marker{color:var(--gm)}
+article a[href^="https"]{font-weight:600}
+.volver{font-size:.91rem;gap:.45rem;text-decoration:none}
+.volver:hover{text-decoration:underline}
+.volver span{margin-right:.35rem;background:var(--gl);border-radius:50%;width:1.8rem;line-height:1.8rem;text-align:center}
+table{width:100%;border-collapse:collapse;font-size:.95rem;line-height:1.5;margin:1.2rem 0}
+th,td{text-align:left;padding:.8rem;vertical-align:top;border:1px solid #c6d6cc}
+th{background:var(--g);color:white}
+td:first-child{font-weight:650;color:var(--gd)}
+tbody tr:nth-child(even){background:var(--gl)}
+@media screen and (min-width:60rem){
+  #contenido{grid-template-columns:17rem minmax(0,1fr)}
+  #lista-paises{grid-template-columns:1fr}
+  .fichas article>p:not(.mut),#especies>p{padding-inline-start:.85rem}
+}
+@media screen and (min-width:60rem) and (min-height:71rem){
+  #paises{position:sticky;top:10rem;max-height:calc(100vh - 11rem);overflow:auto}
+}
+@media screen and (max-width:46rem){
+  .cabecera-norma p{font-size:.73rem}
+  .surcos{width:90%}
+  #contenido{padding-top:1rem}
+  #paises{padding:1rem}
+  .fichas .note,.fichas .mut{padding:.8rem}
+  table,caption,tbody,tr,th,td{display:block}
+  thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  tr{border:1px solid #c6d6cc;border-radius:.65rem;margin-bottom:.75rem}
+  td{border:0;padding:.6rem .8rem}
+  td+td{border-top:1px solid #c6d6cc}
+  td::before{display:block;content:attr(data-campo);font-size:.84rem;font-weight:700;color:var(--g);margin-bottom:.18rem}
+}
+@media screen and (max-width:27rem){
+  #lista-paises{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #lista-paises a{padding:.55rem;font-size:.86rem}
+}
+@media print{
+  #contenido,.fichas{display:block}
+  .cabecera-norma,.fichas article,.panel,.bloque,.fichas :target{background:white;border:0;box-shadow:none;padding:.25rem 0}
+  .cabecera-norma h1,.cabecera-norma p,th{color:black;background:white}
+  .cabecera-norma .marco{padding:0 0 1rem}
+  .surcos,.cabecera-norma .regreso,#paises,.volver,.skip{display:none!important}
+  .fichas h2{break-after:avoid}
+  tr,li{break-inside:avoid}
+}
+</style>
+</head>
+<body data-root="../">
+<a href="#contenido" class="skip">Saltar al contenido</a>
+<header class="top">
+<div class="bar wrap">
+<a class="brand" href="../index.html"><span class="brand-mark"><img class="logo-for-dark" src="../img/logo-claro.svg" alt="" width="44" height="44"><img class="logo-for-light" src="../img/logo-oscuro.svg" alt="" width="44" height="44"></span><span class="brand-name">Granja Rentable</span></a>
+<div class="top-actions">
+<form id="buscador-cabecera" class="header-search" role="search">
+<input type="search" name="q" placeholder="Buscar en granjarentable" aria-label="Buscar en granjarentable">
+<button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12zm0 2a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm8 12-3.5-3.5L13.2 16l1.3 1.3-3.5 3.5H2v-2h3.5L8 14.8 11.5 11.3z"/></svg></button>
+</form>
+<a class="btn head-link" href="../registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span>Regístrate</span></a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menú</button>
+</div>
+<label class="pais-bar"><span class="sr">País</span>
+<select class="js-pais" aria-label="Tu país">
+<optgroup label="Donde más nos ven">
+<option value="MX">México</option>
+<option value="US">Estados Unidos</option>
+<option value="CO">Colombia</option>
+<option value="PE">Perú</option>
+<option value="ES" selected>España</option>
+<option value="AR">Argentina</option>
+<option value="VE">Venezuela</option>
+<option value="EC">Ecuador</option>
+<option value="DO">República Dominicana</option>
+<option value="CL">Chile</option>
+</optgroup>
+<optgroup label="También">
+<option value="PY">Paraguay</option>
+<option value="UY">Uruguay</option>
+<option value="BO">Bolivia</option>
+<option value="GT">Guatemala</option>
+<option value="HN">Honduras</option>
+<option value="SV">El Salvador</option>
+<option value="NI">Nicaragua</option>
+<option value="CR">Costa Rica</option>
+<option value="PA">Panamá</option>
+</optgroup>
+</select></label>
+<nav id="site-nav" class="nav" aria-label="Principal">
+<!-- menu:inicio -->
+<a data-nav="inicio" href="/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 14.5 16 6l10 8.5V26h-6.2v-7.2h-7.6V26H6V14.5z"/></svg></span><span class="nav-label">Inicio</span></a>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="aprender" aria-expanded="false" aria-controls="nav-aprender" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M6 5h16v4h4v16a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V5zm2.4 2.4V25c0 .4.3.6.6.6h11.4a3 3 0 0 1-.2-1V7.4H8.4zm14 4v13.2a.6.6 0 0 0 1.2 0V11.4h-1.2zM10.4 10h7.2v2.2h-7.2zm0 4.4h7.2v2.2h-7.2zm0 4.4h5v2.2h-5z"/></svg></span><span class="nav-label">Aprender</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-aprender">
+<a data-nav="razas" href="/razas.html">Razas</a>
+<a data-nav="guias" href="/guias.html">Guías prácticas</a>
+<a data-nav="enfermedades" href="/enfermedades.html">Enfermedades</a>
+<a data-nav="curso" class="nav-curso" href="/curso.html">Curso gratis</a>
+<a data-nav="articulos" href="/blog/">Artículos</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="herramientas" aria-expanded="false" aria-controls="nav-herramientas" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M6 8h8v8H6zm12 0h8v8h-8zM6 20h8v6H6zm12 0h8v6h-8z"/></svg></span><span class="nav-label">Herramientas</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-herramientas">
+<a data-nav="calculadora" href="/calculadora.html">Calculadora de raciones</a>
+<a data-nav="calculadoras" href="/calculadoras.html">Calendario</a>
+<a data-nav="calculadoras-extra" href="/calculadoras.html">Calculadoras extra</a>
+</div>
+</div>
+<div class="nav-drop">
+<div class="nav-row">
+<button class="nav-solo" type="button" data-nav="recursos" aria-expanded="false" aria-controls="nav-recursos" aria-haspopup="true"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M8 4h11l5 5v19H8V4zm10 1.6V10h4.2L18 5.6zM10.2 14h11.6v2H10.2zm0 4h11.6v2H10.2zm0 4h8v2h-8z"/></svg></span><span class="nav-label">Recursos</span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M6 8.5 12 15l6-6.5H6z"/></svg></button>
+</div>
+<div class="nav-sub" id="nav-recursos">
+<a data-nav="ebooks" href="/ebooks/">Ebooks</a>
+<a data-nav="recursos-video" href="/youtube/">Vídeos</a>
+<a href="/zona-academica/">Zona académica</a>
+</div>
+</div>
+<a data-nav="noticias" href="/noticias/"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M5 5a1.6 1.6 0 0 1 1.6-1.6h17.8A1.6 1.6 0 0 1 26 5v19.4a1.6 1.6 0 0 1-1.6 1.6H6.6A1.6 1.6 0 0 1 5 24.4V5zm4 3.4v4.4h8.6V8.4H9zm0 7.4v2.4h14v-2.4H9zm0 5v2.4h14V20.8H9zM27.5 9.6h.9a1.6 1.6 0 0 1 1.6 1.6v11.6a3.2 3.2 0 0 1-3.2 3.2h-.8v-2.6h.8a.6.6 0 0 0 .6-.6V9.6z"/></svg></span><span class="nav-label">Noticias</span></a>
+<a class="nav-ebooks" data-nav="registro" href="../registro.html"><span class="nav-ico"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 15.2a4.2 4.2 0 1 0 0-8.4 4.2 4.2 0 0 0 0 8.4zM7.2 25.4c.6-4.2 4-6.6 8.8-6.6s8.2 2.4 8.8 6.6H7.2z"/></svg></span><span class="nav-label">Regístrate</span></a>
+<div class="gr-tira-banners-menu" style="flex:0 0 100%;width:100%;order:99">
+<style>
+.gr-tira-banners-menu{position:relative;max-width:1100px;margin:10px auto 0;padding:0 12px;aspect-ratio:21/9;max-height:300px}
+.gr-tira-banners-menu a{position:absolute;inset:0 12px auto;height:100%}
+.gr-tira-banners-menu img{display:block;width:100%;height:100%;object-fit:cover;border-radius:12px}
+.gr-tira-banners-menu .tb2{animation:grtiram 12s infinite}
+@keyframes grtiram{0%,44%{opacity:0}52%,94%{opacity:1}100%{opacity:0}}
+</style>
+<div style="position:relative;aspect-ratio:21/9;max-height:300px">
+<a class="tb1" href="/noticias/" style="position:absolute;inset:0;height:100%"><img src="/img/banners/banner-noticias.webp" alt="Noticias de avicultura: cada día en granjarentable.com" width="3061" height="1312" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:12px"></a>
+<a class="tb2" href="https://open.spotify.com/show/112Jk9WOeXE4dAzo2fkMgo" target="_blank" rel="noopener" style="position:absolute;inset:0;height:100%"><img src="/img/banners/banner-podcast.webp" alt="Escucha el podcast: Granja Rentable en Spotify" width="3061" height="1312" loading="lazy" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;border-radius:12px"></a>
+</div>
+</div>
+<!-- menu:fin -->
+</nav>
+<style>
+.gr-tira-banners{position:relative;max-width:1100px;margin:10px auto 0;padding:0 12px;aspect-ratio:21/9;max-height:300px}
+.gr-tira-banners a{position:absolute;inset:0 12px auto;height:100%}
+.gr-tira-banners img{display:block;width:100%;height:100%;object-fit:cover;border-radius:12px}
+.gr-tira-banners .tb2{animation:grtira 12s infinite}
+@keyframes grtira{0%,44%{opacity:0}52%,94%{opacity:1}100%{opacity:0}}
+.header-search{display:flex;align-items:center;gap:4px;max-width:100%}
+.header-search input{min-width:0;width:140px;padding:6px 8px;border:1px solid #cbd5e1;border-radius:8px;font-size:13px}
+.header-search button{padding:6px}
+</style>
+<div class="gr-tira-banners" aria-label="Destacados: noticias y podcast de Granja Rentable">
+<a class="tb1" href="../noticias/"><img src="../img/banners/banner-noticias.webp" alt="Noticias de avicultura: cada día en granjarentable.com" width="3061" height="1312" loading="lazy" decoding="async"></a>
+<a class="tb2" href="https://open.spotify.com/show/112Jk9WOeXE4dAzo2fkMgo" target="_blank" rel="noopener"><img src="../img/banners/banner-podcast.webp" alt="Escucha el podcast: Granja Rentable en Spotify" width="3061" height="1312" loading="lazy" decoding="async"></a>
+</div>
+
+</div>
+</header>
+<p id="ref-note" class="ref-note" hidden></p>
+<div class="cabecera-norma">
+  <svg class="surcos" aria-hidden="true" focusable="false" viewBox="0 0 520 126" fill="none" stroke="#f4d988" stroke-width="1.5">
+    <path d="M0 126Q145 21 395 126M50 126Q177 43 370 126M102 126Q202 63 343 126M158 126Q227 85 310 126"/>
+    <path d="M317 98Q403 42 520 51M340 106Q420 58 520 67M362 114Q436 75 520 84M384 123Q455 91 520 101M416 126Q467 108 520 117"/>
+    <path d="M356 76a43 43 0 0 1 77-20"/>
+  </svg>
+  <div class="marco">
+    <a class="regreso" href="/guias.html"><span aria-hidden="true">←&nbsp;</span>Volver a Guías</a>
+    <p>Centro de ayuda · Uso del sitio y preguntas frecuentes</p>
+    <h1>Centro de ayuda de Granja Rentable</h1>
+  </div>
+</div>
+<main id="contenido">
+  <nav id="paises" aria-labelledby="elegir" tabindex="-1">
+    <h2 id="elegir">
+      <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 22S4 14 4 9a8 8 0 0 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.8"/>
+      </svg>
+      Centro de ayuda
+    </h2>
+    <form id="buscador" role="search" aria-label="Secciones de ayuda" hidden>
+      <label for="buscar-pais">Buscar en la ayuda</label>
+      <div class="busqueda">
+        <svg aria-hidden="true" focusable="false" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/>
+        </svg>
+        <input id="buscar-pais" type="search" maxlength="60" placeholder="Ej. normativa" aria-controls="lista-paises" autocomplete="off" enterkeyhint="go">
+      </div>
+      <p id="resultado" role="status" aria-live="polite"></p>
+    </form>
+    <ul id="lista-paises">
+      <li><a href="#introduccion">Introducción</a></li>
+      <li><a href="#razas">Fichas de razas</a></li>
+      <li><a href="#salud">Guías de salud</a></li>
+      <li><a href="#normativa">Normativa avícola</a></li>
+      <li><a href="#curso">Curso gratuito</a></li>
+      <li><a href="#videos">Vídeos</a></li>
+      <li><a href="#comparativas">Comparativas</a></li>
+      <li><a href="#faq">Preguntas frecuentes</a></li>
+    </ul>
+    <div class="otras-rutas">
+      <a href="/guias.html">Guías</a>
+      <a href="../contacto.html">Contacto</a>
+      <a href="../index.html">Inicio</a>
+    </div>
+  </nav>
+
+<div class="fichas">
+
+<section class="bloque" id="introduccion" tabindex="-1">
+<h2>Bienvenido al centro de ayuda</h2>
+<p>Este centro de ayuda te orienta sobre cómo usar cada sección de Granja Rentable y responde las preguntas más frecuentes sobre el sitio. Si ya sabes qué necesitas, salta directamente a la sección usando el índice lateral o busca con <kbd>Ctrl+F</kbd> en la página. Si no lo encuentras, escríbenos desde <a href="../contacto.html">Contacto</a> y te ayudaremos.</p>
+<p>Toda la información sobre salud animal publicada en Granja Rentable tiene carácter orientativo: no sustituye la visita, el diagnóstico ni el tratamiento de un veterinario colegiado. Las guías de normativa recogen fuentes oficiales, pero cada trámite depende de la autoridad competente de tu país y de las características de tu caso.</p>
+<p>Granja Rentable es contenido educativo creado por Juan Pablo González García. El sitio reúne guías prácticas, fichas documentadas, un curso gratuito, comparativas en texto y vídeo, calculadoras y recursos descargables para quienes crían gallinas, codornices o pollos de engorde, desde aficionados hasta productores comerciales.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+<section class="bloque" id="razas" tabindex="-1">
+<h2>Fichas de razas y líneas</h2>
+<p>Cada ficha de raza reúne en un solo lugar los datos que necesitas antes de elegir: origen e historia, características físicas y peso, producción de huevos o carne por año, temperamento, rusticidad, resistencia a enfermedades y aspectos del manejo que marcan la diferencia. Incluimos también fichas de líneas comerciales de engorde como Sasso o Ross, con sus curvas de crecimiento y rendimiento en canal.</p>
+<p>Las fichas de pollos de engorde van más allá de la tabla de pesos: detentan la velocidad de crecimiento, la conversión alimenticia, el porcentaje de canal y el sistema de cría recomendado. Las fichas de gallinas ponedoras especifican la producción esperada, la puesta media por semana, el peso del huevo y la rusticidad según la región.</p>
+<p class="note"><strong>Empieza por aquí si estás eligiendo raza.</strong> El índice general de razas de gallinas agrupa más de cuarenta fichas por tipo: ponedoras, doble propósito, ornamentales, enanas y nodrizas. Las fichas de pollos de engorde están en su propio índice para comparar líneas directamente.</p>
+<p><a href="../razas/leghorn.html">Ficha de la raza Leghorn →</a> &nbsp;·&nbsp; <a href="../pollos/sasso.html">Línea Sasso →</a> &nbsp;·&nbsp; <a href="../razas.html">Índice de razas de gallinas →</a></p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+<section class="bloque" id="salud" tabindex="-1">
+<h2>Guías de salud y enfermedades</h2>
+<p>Las guías de salud describen síntomas, prevención y manejo orientativo de las principales enfermedades de las aves: respiratorias, digestivas, nerviosas y parasitarias. Cada guía indica los signos clínicos que puedes observar en el galpón, las medidas de aislamiento recomendadas y los productos de uso común —pero solo el veterinario que atienda tu granja puede recetar el tratamiento adecuado.</p>
+<p class="note"><strong>Importante:</strong> ninguna guía publicada en Granja Rentable reemplaza la consulta con un profesional. Las vacunas, los antibióticos, los antiparasitarios y cualquier decisión sobre sacrificio o tratamiento deben ser indicados y supervisados por un veterinario colegiado. Granja Rentable es contenido educativo, no asesoramiento clínico.</p>
+<p><a href="../enfermedades/index.html">Guías de salud →</a></p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+<section class="bloque" id="normativa" tabindex="-1">
+<h2>Normativa avícola por país</h2>
+<p>La guía de normativa recopila requisitos oficiales de registro de predios, capacidad máxima por escala y condiciones de venta en nueve países, con enlaces directos a las fuentes originales: normas legales, instructivos oficiales, portales de trámite y documentos de organismos sanitarios. Incluye fichas parciales de Costa Rica, El Salvador, Guatemala y Nicaragua cuando los datos disponibles no cubren todos los aspectos de la venta.</p>
+<p>La guía se centra en <strong>huevo de gallina para consumo</strong> y especifica en cada país qué gestiones corresponden a cada categoría de explotación. Cada enlace lleva a la norma o documento oficial que respalda el dato, y cada ficha indica qué información está pendiente de verificar. No deduzcas automáticamente una regla de huevo a carne, huevos fértiles o producción ecológica.</p>
+<p><a href="../normativa-avicola/index.html">Normativa avícola →</a></p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+<section class="bloque" id="curso" tabindex="-1">
+<h2>Curso gratuito de avicultura</h2>
+<p>El curso gratuito empieza desde cero en la lección L01 y avanza paso a paso por los temas que todo productor necesita: elección de raza, diseño del galpón, alimentación por etapa, salud preventiva, manejo de la puesta y comercialización. Las lecciones son consecutivas y se complementan entre sí, así que recomendamos seguir el orden si empiezas sin experiencia.</p>
+<p>Cada lección incluye un resumen descargable y enlaces a las fichas, guías o herramientas relacionadas. Si ya tienes conocimientos, puedes entrar directamente en el tema que te interese.</p>
+<p><a href="../lecciones/l01.html">Lección 01 →</a> &nbsp;·&nbsp; <a href="../curso.html">Índice del curso →</a></p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+<section class="bloque" id="videos" tabindex="-1">
+<h2>Vídeos del canal</h2>
+<p>En el canal de YouTube de Granja Rentable encontrarás vídeos de producción real: visitas a granjas de distintas escalas, análisis de razas en campo, comparativas de líneas de engorde, montaje de equipos y respuestas a preguntas enviadas por la comunidad. Algunos vídeos incluyen recursos descargables complementarios o enlaces a la guía escrita del tema tratado.</p>
+<p>Los vídeos de comparativas muestran datos prácticos que no siempre aparecen en las fichas: el comportamiento de las aves en el galpón, el aspecto de la canal, la facilidad de manejo y detalles del crecimiento día a día.</p>
+<p><a href="../videos.html">Vídeos →</a> &nbsp;·&nbsp; <a href="https://www.youtube.com/@GranjaRentable" target="_blank" rel="noopener">YouTube ↗</a></p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+<section class="bloque" id="comparativas" tabindex="-1">
+<h2>Comparativas</h2>
+<p>Las comparativas enfrentan dos o más opciones en un mismo documento: razas de gallinas, líneas de pollos de engorde, marcas de alimento o equipos para el galpón. Cada comparativa incluye los datos técnicos que influyen en la decisión —producción, rusticidad, coste, velocidad de crecimiento—, una sección de ventajas e inconvenientes y un vídeo asociado con la prueba en condiciones reales.</p>
+<p>Están diseñadas para ahorrarte la consulta de diez fuentes distintas. Si estás eligiendo entre dos razas o dos líneas de engorde, empieza por la comparativa: tendrás los datos, el vídeo y la conclusión en una sola página.</p>
+<p><a href="../comparativas.html">Comparativas →</a></p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+<section class="bloque" id="faq" tabindex="-1">
+<h2>Preguntas frecuentes sobre el sitio</h2>
+
+<h3>¿Cómo busco un tema concreto en el sitio?</h3>
+<p>Usa el buscador de la cabecera para buscar en todo el sitio por palabra clave. Si no aparece el resultado, prueba con <kbd>Ctrl+F</kbd> dentro de la página actual o explora el menú principal: Razas, Guías, Herramientas y Tienda agrupan el contenido por tema. También puedes escribirnos desde <a href="../contacto.html">Contacto</a> si no das con lo que necesitas.</p>
+
+<h3>¿El contenido de salud animal sustituye al veterinario?</h3>
+<p>No, en ningún caso. Toda la información sobre enfermedades publicada en Granja Rentable es de carácter orientativo. El diagnóstico, las vacunas, los tratamientos, las decisiones de sacrificio y el manejo sanitario de la granja corresponden exclusivamente a un veterinario colegiado que visite tus instalaciones. Granja Rentable es contenido educativo, no asesoramiento clínico ni sustituto de atención profesional.</p>
+
+<h3>¿Cómo puedo contactar con Granja Rentable?</h3>
+<p>Escríbenos desde <a href="../contacto.html">Contacto</a>. Ahí encontrarás el formulario, el correo electrónico, WhatsApp y los enlaces a las redes sociales. Respondemos en horario laboral de lunes a viernes.</p>
+
+<h3>¿Cómo puedo proponer un tema o reportar un error?</h3>
+<p>Usa el formulario de <a href="../contacto.html">Contacto</a> y selecciona la opción correspondiente. Aceptamos sugerencias de guías nuevas, fichas de razas pendientes, comparativas, lecciones del curso y respuestas para la sección de preguntas frecuentes. También puedes reportar enlaces rotos, datos obsoletos o cualquier error de redacción para que lo corrijamos lo antes posible.</p>
+
+<h3>¿Hace falta registrarse para leer el contenido?</h3>
+<p>No. Todo el contenido público de Granja Rentable —guías, fichas, artículos, comparativas, vídeos y el curso— es accesible sin cuenta ni suscripción. El registro solo es necesario si quieres dejar comentarios, participar en el foro o usar herramientas que guardan tus datos personalizados. Puedes crear una cuenta gratuita desde <a href="../registro.html">Registro</a> cuando lo necesites.</p>
+
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+<section class="bloque" id="cierre" tabindex="-1">
+<h2>¿No encuentras lo que buscas?</h2>
+<p>Escríbenos desde <a href="../contacto.html">Contacto</a>. Cuéntanos qué necesitas —una guía sobre un tema concreto, una ficha de raza o aclaración sobre normativa— y trataremos de ayudarte o de preparar la publicación que falta en el sitio.</p>
+<a href="#paises" class="volver"><span aria-hidden="true">↑</span>Volver al índice</a>
+</section>
+
+</div>
+</main>
+<script>
+(() => {
+  const menu = document.getElementById('paises');
+  const form = document.getElementById('buscador');
+  const input = document.getElementById('buscar-pais');
+  const status = document.getElementById('resultado');
+  const links = Array.from(document.querySelectorAll('#lista-paises a'));
+
+  // La búsqueda solo afecta al índice. Todas las secciones permanecen visibles.
+  function normalizar(texto) {
+    return texto.toLowerCase().normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '').replace(/[.\s-]/g, '');
+  }
+  function filtrar() {
+    const consulta = normalizar(input.value);
+    const resultados = links.filter(enlace => {
+      const nombre = enlace.textContent;
+      const coincide = normalizar(nombre).includes(consulta);
+      enlace.parentElement.hidden = !coincide;
+      return coincide;
+    });
+    let estado = '';
+    if (consulta && resultados.length === 0) {
+      estado = 'Sin coincidencias. Explora las secciones de la página.';
+    } else if (consulta && resultados.length === 1) {
+      estado = 'Pulsa Intro para ir a ' + resultados[0].textContent + '.';
+    } else if (consulta) {
+      estado = resultados.length + ' secciones coinciden.';
+    }
+    status.textContent = estado;
+    return resultados;
+  }
+  function limpiar() {
+    input.value = '';
+    filtrar();
+  }
+  function actualizarIndice() {
+    for (const enlace of links) {
+      if (enlace.hash === location.hash) enlace.setAttribute('aria-current', 'location');
+      else enlace.removeAttribute('aria-current');
+    }
+  }
+  menu.addEventListener('click', evento => {
+    if (evento.target.closest('a[href^="#"]')) limpiar();
+  });
+  form.addEventListener('submit', evento => {
+    evento.preventDefault();
+    const resultados = filtrar();
+    if (resultados.length === 1) resultados[0].click();
+    else if (resultados.length > 1) resultados[0].focus();
+    else input.focus();
+  });
+  input.addEventListener('input', filtrar);
+  window.addEventListener('hashchange', actualizarIndice);
+  limpiar();
+  actualizarIndice();
+  form.hidden = false;
+})();
+</script>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div>
+<p class="foot-brand">Granja Rentable</p>
+<p>Juan Pablo González García<br>NIF 78701119H<br>Calle Juan Rumeu García 6 bajo<br>38008 Santa Cruz de Tenerife, España</p>
+<p><!--email_off--><a href="mailto:ventas@granjarentable.com">ventas@granjarentable.com</a><!--/email_off--></p>
+</div>
+<div>
+<!-- pie-sitio:inicio -->
+<div class="foot-grupos">
+<div>
+<p class="foot-brand">Razas</p>
+<ul>
+<li><a href="/razas.html">Razas de gallinas</a></li>
+<li><a href="/pollos-engorde.html">Pollos de engorde</a></li>
+<li><a href="/razas.html#gallos">Gallos</a></li>
+<li><a href="/razas.html#comparar-razas">Comparar razas</a></li>
+<li><a href="/test-razas.html">¿Qué raza me conviene?</a></li>
+<li><a href="/criaderos.html">Criaderos por país</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Guías</p>
+<ul>
+<li><a href="/guias.html">Guías prácticas</a></li>
+<li><a href="/blog/">Artículos</a></li>
+<li><a href="/blog/proteina.html">Proteína y forraje</a></li>
+<li><a href="/enfermedades.html">Enfermedades</a></li>
+<li><a href="/curso.html">Curso gratis</a></li>
+<li><a href="/youtube/">Recursos de los vídeos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Ebooks y tienda</p>
+<ul>
+<li><a href="/ebooks/">Ebooks</a></li>
+<li><a href="/tienda/">Material avícola en Amazon</a></li>
+<li><a href="/comparativas.html">Comparativas con vídeo</a></li>
+<li><a href="/tienda/merchandising/">Ropa y regalos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Herramientas</p>
+<ul>
+<li><a href="/calculadora.html">Calculadora de rentabilidad</a></li>
+<li><a href="/calculadoras.html">Calculadoras y calendario</a></li>
+<li><a href="/hoja-registro-puesta.html">Hoja semanal de puesta</a></li>
+<li><a href="/lista.html">Lista y calendario</a></li>
+<li><a href="/app.html">Aplicaciones</a></li>
+<li><a href="/descargas/">Descargas gratis</a></li>
+<li><a href="/juegos.html">Juegos</a></li>
+</ul>
+</div>
+<div>
+<p class="foot-brand">Sobre y legal</p>
+<ul>
+<li><a href="/quienes-somos.html">Quiénes somos</a></li>
+<li><a href="/contacto.html">Contacto</a></li>
+<li><a href="/faq.html">Preguntas frecuentes</a></li>
+<li><a href="/cuenta.html">Mi cuenta</a></li>
+<li><a href="/afiliados.html">Afiliados</a></li>
+<li><a href="/registro.html">Regístrate</a></li>
+<li><a href="/aviso-legal.html">Aviso legal</a></li>
+<li><a href="/privacidad.html">Privacidad</a></li>
+<li><a href="/cookies.html">Cookies</a></li>
+<li><a href="/condiciones-venta.html">Condiciones de venta</a></li>
+<li><a href="/afiliados-condiciones.html">Condiciones de afiliados</a></li>
+<li><a href="#" data-cookie-config>Configurar cookies</a></li>
+<li><a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp +34 656 267 726</a></li>
+<li><a data-social="youtube" href="https://www.youtube.com/@GranjaRentable">YouTube</a></li>
+<li><a data-social="facebook" href="https://www.facebook.com/profile.php?id=61593911055211">Facebook</a></li>
+<li><a data-social="instagram" href="https://www.instagram.com/granjarentable">Instagram</a></li>
+<li><a data-social="x" href="https://x.com/juanpab10242455">X</a></li>
+<li><a data-social="tiktok" href="https://www.tiktok.com/@granjarentable">TikTok</a></li>
+</ul>
+</div>
+</div>
+<!-- pie-sitio:fin -->
+</div>
+</div>
+<p class="copy wrap">© 2026 Granja Rentable.</p>
+</footer>
+<script src="../js/config.js?v=20261214-nav"></script>
+<script src="../js/app.js?v=20261214-nav"></script>
+<script src="../js/site.js?v=20261214-nav"></script>
+</body>
+</html>
