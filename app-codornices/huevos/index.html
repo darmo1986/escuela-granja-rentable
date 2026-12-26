@@ -22,7 +22,7 @@
 <li>En <strong>Historial</strong> puedes volver a abrir la fecha para corregirla. Si comprobaste que no hubo huevos descartados, pon 0 en «Huevos no aptos». Deja vacío lo que no mediste.</li></ol>
 <details><summary>Código, QR y copia de seguridad</summary><ol>
 <li>En <strong>Fichas de aves</strong>, pulsa <strong>Nueva ficha</strong>. Puedes poner nombre, sexo, color de anilla o código. Al abrir la ficha, usa <strong>Anotar peso o salud</strong> para un seguimiento individual.</li>
-<li>Busca por nombre, color o código. Para una etiqueta, entra en la ficha y pulsa <strong>Ver QR</strong> y <strong>Descargar etiqueta QR para imprimir</strong>. Al escanearla, la ficha solo se abre en un navegador que tenga ese registro guardado.</li>
+<li>Busca por nombre, color o código. Para una etiqueta, entra en la ficha y pulsa <strong>Ver QR</strong> y <strong>Descargar etiqueta QR para imprimir (SVG)</strong>. Al escanearla, la ficha solo se abre en un navegador que tenga ese registro guardado.</li>
 <li>En <strong>Copias del registro</strong>, descarga el JSON antes de cambiar de dispositivo o borrar datos. <strong>Recuperar una copia JSON</strong> reemplaza los datos de esta app.</li>
 </ol></details>
 </section>
@@ -66,7 +66,7 @@
 <button id="ficha-mostrar-qr" type="button" class="secondary">Ver QR</button></div>
 <div id="ficha-qr" hidden><img id="ficha-qr-img" width="180" height="200" alt="Código QR de esta ficha">
 <p class="fine">Escanéalo con la cámara y abre el enlace. Solo podrás ver la ficha si el registro está guardado en ese navegador.</p>
-<button id="ficha-bajar-qr" type="button">Descargar etiqueta QR para imprimir</button></div>
+<button id="ficha-bajar-qr" type="button">Descargar etiqueta QR para imprimir (SVG)</button></div>
 <h4 class="wide">Historial de pesajes y salud</h4><ul id="historial-aves"></ul></div></section>
 <section><h2>Anotación diaria</h2><p class="fine">Deja en blanco lo que no hayas medido. Usa 0 cuando hayas comprobado que no hubo ninguno. Para corregir un día, abre su fecha y vuelve a guardar.</p>
 <form id="registro"><label>Fecha<input name="date" type="date" required></label><div class="grid wide" id="campos"></div>
