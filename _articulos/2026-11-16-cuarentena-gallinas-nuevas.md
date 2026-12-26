@@ -6,6 +6,7 @@ categoria: salud
 fecha: 2026-10-16
 actualizado: 2026-12-17
 borrador: false
+sin_promociones: true
 imagen: "img/blog/cuarentena-gallinas-nuevas.webp"
 imagen_og: "img/blog/cuarentena-gallinas-nuevas-og.webp"
 imagen_alt: "Gallina marrón en primer plano a la derecha en un corral limpio y separado de granja, fondo verde desenfocado"
