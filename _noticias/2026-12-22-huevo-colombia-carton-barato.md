@@ -4,7 +4,7 @@ descripcion: "El cartón de 30 huevos tipo A y B más barato de Colombia pasó d
 fecha: 2026-12-22
 borrador: false
 imagen: img/blog/noticia-huevo-colombia-carton.webp
-imagen_alt: "Cubetas de cartón con huevos apiladas en un puesto de mercado"
+imagen_alt: "Huevos en envases transparentes dentro de una caja azul"
 imagen_og: img/blog/noticia-huevo-colombia-carton-og.webp
 fuentes:
   - "AhorryGo · [El huevo en 2026: el cartón más barato subió casi 30 % en cuatro meses](https://comunidad.ahorrygo.com/blog/precio-del-huevo-2026), publicado el 21 de diciembre de 2026 y actualizado el 22 de diciembre: 259.000 precios de 29 cadenas, con datos del 1 al 20 de diciembre"
