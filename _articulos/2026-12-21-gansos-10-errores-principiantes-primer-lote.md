@@ -1,7 +1,7 @@
 ---
 titulo: "10 errores frecuentes al criar gansos por primera vez"
 titulo_seo: "10 errores frecuentes al criar gansos por primera vez"
-descripcion: "Los diez fallos más habituales al empezar con gansos domésticos —agua, barro, niacina, depredadores, ruido y pastoreo— y cómo evitarlos."
+descripcion: "¿Dónde colocar los bebederos de los gansos para evitar el barro? Revisa también cómo rotar las parcelas y proteger al lote de los depredadores."
 categoria: engorde
 fecha: 2026-12-21
 actualizado: 2026-12-21

@@ -1,6 +1,6 @@
 ---
 titulo: "Conversión alimenticia: calcularla sin errores"
-titulo_seo: "Conversión alimenticia: calcularla sin errores"
+titulo_seo: "Cómo calcular la conversión alimenticia en pollos de engorde"
 descripcion: "Calcula alimento dividido entre ganancia de peso y distingue ingesta, inventario y pérdidas antes de comparar lotes de pollos de engorde."
 categoria: "alimentacion"
 fecha: "2026-11-07"

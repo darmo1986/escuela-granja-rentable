@@ -1,7 +1,7 @@
 ---
 titulo: "10 errores caros al montar tu primera granja de conejos"
 titulo_seo: "10 errores caros al montar tu primera granja de conejos"
-descripcion: "Los diez fallos más frecuentes que arruinan una primera granja de conejos —ventilación, destete, agua, jaulas, sanidad y matadero— y cómo evitarlos."
+descripcion: "Cómo evitar errores al montar una granja de conejos, desde la ventilación y el diseño de las jaulas hasta el destete y el registro de cada coneja."
 categoria: negocios
 fecha: 2026-12-21
 actualizado: 2026-12-21

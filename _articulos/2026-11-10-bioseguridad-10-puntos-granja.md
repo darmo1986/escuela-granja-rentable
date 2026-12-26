@@ -1,6 +1,6 @@
 ---
 titulo: "Bioseguridad: 10 puntos para tu granja"
-titulo_seo: "Bioseguridad: 10 puntos para tu granja"
+titulo_seo: "Bioseguridad avícola: 10 preguntas para revisar tu granja"
 descripcion: "Revisa tu granja desde la entrada hasta el gallinero. Diez preguntas para cuidar los accesos, separar lotes y saber cuándo avisar."
 categoria: salud
 fecha: 2026-10-10

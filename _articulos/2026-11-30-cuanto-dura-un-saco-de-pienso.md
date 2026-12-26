@@ -1,6 +1,6 @@
 ---
 titulo: "¿Cuánto dura un saco de pienso para tus gallinas?"
-titulo_seo: "Cuánto dura un saco de pienso de 20 o 25 kg"
+titulo_seo: "¿Cuánto dura un saco de 20 o 25 kg de pienso para gallinas?"
 descripcion: "Calcula cuántos días dura un saco de alimento con los kilos que gasta tu lote. Incluye un ejemplo de 20 y 25 kg y cuándo hacer el siguiente pedido."
 categoria: "alimentacion"
 fecha: "2026-11-30"
