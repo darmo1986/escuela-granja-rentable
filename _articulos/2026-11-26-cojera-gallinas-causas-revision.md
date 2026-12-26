@@ -1,46 +1,78 @@
 ---
-titulo: "Cojera en gallinas: causas y qué revisar"
-titulo_seo: "Cojera en gallinas: causas y qué revisar"
-descripcion: "Por qué cojea una gallina: qué mirar en la planta y los dedos, el papel de perchas y cama, y cuándo separarla y consultar al veterinario."
+titulo: "Cojera en gallinas: qué observar y cuándo consultar"
+titulo_seo: "Cojera en gallinas: qué observar y cuándo consultar"
+descripcion: "La cojera es un signo, no un diagnóstico. Aprende qué observar sin sujetar al ave, qué cambios anotar y cuándo buscar atención veterinaria."
 categoria: salud
 fecha: 2026-11-26
 borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
-imagen_alt: "Persona revisando la pata y los dedos de un ave en un gallinero limpio y bien iluminado"
-actualizado: 2026-12-17
+imagen_alt: "Persona observando la pata y los dedos de un ave en un gallinero"
+actualizado: 2026-12-25
 autor: "Equipo editorial de Granja Rentable"
+sin_promociones: true
 fuentes:
-  - "Manual de veterinaria de MSD, «Exploración física de las aves de traspatio»: revisión de patas, dedos y almohadillas plantares."
-  - "Manual de veterinaria de MSD, «Manejo de aves de traspatio»: cama húmeda y pododermatitis plantar."
+  - "Manual de veterinaria de MSD, «Exploración física de las aves de traspatio»: observación del comportamiento y señales de urgencia."
+  - "Manual de veterinaria de MSD, «Manejo de aves de traspatio»: cama húmeda y salud de las patas."
+  - "Ohio State University Extension, «Performing a Physical Exam on a Chicken» (VME-20): cambios de comportamiento observables."
+  - "Virginia Tech Extension, «Leg and Foot Disorders in Domestic Poultry» (APSC-193NP): factores ambientales asociados a trastornos de patas y pies."
 relacionados:
   - cuarentena-gallinas-nuevas
   - enfermedades-comunes-gallinas
-  - calendario-vacunacion-gallinas
 ---
 
-Cuando una gallina empieza a cojear, lo primero es observarla sin prisas: ¿apoya la pata, la encoge, tiene la planta hinchada o una herida visible? Muchas cojeras vienen de golpes, cortes o problemas en la planta del pie y se resuelven con manejo; unas pocas avisan de algo más serio que pide separar al ave y consultar al veterinario. Esta guía es para observar y registrar mejor, no para diagnosticar ni tratar en casa.
+La cojera describe una forma distinta de caminar; por sí sola no indica qué la causa. Un golpe, un problema en la pata o una afección general pueden producir cambios parecidos, y distinguirlos requiere valoración veterinaria. Esta guía no enseña a examinar, sujetar ni tratar al ave: propone observarla sin manipularla, registrar lo que cambia y compartir esa información con un profesional.
 
-## Revisa la pata paso a paso
+## Primero, observa sin sujetar al ave
 
-Sujeta al ave con calma y mira la planta, los dedos y las escamas. La [guía de exploración física de aves de traspatio del Manual de veterinaria de MSD](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio) incluye revisar las patas y los dedos buscando arañazos, hinchazón o úlceras en las almohadillas plantares —la pododermatitis, también llamada clavo— y comprobar las escamas: si están levantadas y con costras, puede haber una infestación por el ácaro de las patas escamosas.
+Mira a la gallina a cierta distancia mientras se mueve por el espacio habitual, sin perseguirla ni forzarla a caminar. Anota lo que realmente puedes ver: si apoya ambas patas, si se mueve menos que las otras, si permanece apartada, y si llega por sí sola al alimento y al agua. Observa también si come y bebe como de costumbre. No intentes comprobar la pata levantándola ni abrir las plumas para buscar una lesión.
 
-Limpia la planta con agua templada para ver bien: con barro seco muchas heridas pasan desapercibidas. Busca cortes, astillas, barro apelmazado entre los dedos, una costra oscura en la planta o hinchazón caliente, y anota lo que encuentres con la fecha.
+El [Manual de veterinaria de MSD recomienda observar el comportamiento de las aves de traspatio desde cierta distancia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio). Ohio State University Extension también señala que apartarse del grupo, mostrarse reacia a moverse o reducir el consumo de alimento o agua son cambios observables que conviene comunicar al veterinario. Son señales para pedir orientación, no una forma de diagnosticar en casa.
 
-Si hay una herida pequeña y superficial, mantenla limpia y seca y vigila unos días. No abras, aprietes ni retires costras en casa: si la planta está muy hinchada, con una costra dura, el ave no apoya del todo o la lesión huele mal, puede tratarse de una infección de la almohadilla plantar que necesita criterio veterinario, a veces con radiografías o cultivo, no remedios caseros.
+## Qué conviene anotar
 
-## Perchas, suelo y cama: las causas más comunes
+Un registro sencillo puede ayudar a describir el problema con precisión. Sin tocar al ave, apunta:
 
-Muchas cojeras nacen en el gallinero, no en el ave. Las perchas demasiado altas, estrechas o con bordes afilados provocan malos aterrizajes; lo ideal son perchas anchas de canto redondeado, a una altura que permita bajar sin golpearse. Los criterios de espacio y altura están en la guía de [espacio por ave](../guia-espacio.html).
+- Cuándo notaste por primera vez que caminaba distinto y si el cambio parece estable o va empeorando.
+- Si afecta a una sola gallina o si observas cambios parecidos en varias.
+- Qué puedes observar de su marcha, actividad y postura, sin provocar movimientos.
+- Si llega por sí sola al agua y al alimento, y si su conducta al comer parece distinta.
+- Si hubo cambios recientes en el gallinero, el suelo, la cama, las perchas o la disposición de los comederos.
+- Si aparecen otros cambios visibles en su estado general, como decaimiento o dificultad para respirar.
 
-El suelo también cuenta: el barro permanente reblandece la piel de las patas, y la cama húmeda o con restos afilados (tornillos, alambres, astillas) produce cortes que luego se infectan. El [apartado de manejo de aves de traspatio del MSD](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio) advierte de que la cama húmeda favorece agentes patógenos y problemas como la pododermatitis plantar, y propone una prueba rápida: un puñado de cama debe aglutinarse un poco y desmoronarse, ni empapado ni polvoriento. Mantén la cama seca y repasa el corral después de cualquier obra o arreglo, como se recomienda en la guía de [cómo empezar](../guia-empezar.html).
+Si tomar una foto o un vídeo es posible sin acercar, perseguir ni estresar al ave, puede servir para mostrarle al profesional lo que observaste. No retrases una consulta para conseguir imágenes.
 
-## Otras causas que no se ven en la planta
+## Revisa el entorno, no la lesión
 
-No todo está en el pie. Una cojera puede venir de un golpe en la articulación, de una pata atrapada en una malla, de artritis en aves mayores o de un problema general que hace que el ave se mueva menos. Si cojean varias aves a la vez, si hay decaimiento, pérdida de peso o signos respiratorios añadidos, piensa en un problema de grupo y no en una herida: en ese caso la revisión es del lote entero y la consulta, cuanto antes.
+Puedes observar el espacio sin manipular a la gallina. Fíjate si la cama está húmeda, si el piso se ve resbaladizo, o si hay objetos sueltos, bordes o alambres expuestos que deban comunicarse a quien cuida el gallinero. No hace falta atribuir la cojera a ninguno de esos elementos: son datos ambientales para evaluar junto con un veterinario.
 
-## Separa, observa y decide
+El [Manual de veterinaria de MSD sobre manejo de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio) indica que la cama húmeda puede favorecer problemas en las almohadillas plantares. Virginia Tech Extension también describe la relación entre algunas condiciones del entorno y trastornos de patas y pies en aves domésticas. Estas referencias ayudan a entender por qué vale la pena anotar las condiciones del alojamiento; no permiten identificar la causa de un caso concreto.
 
-Separa a la que cojea si las demás la pican, si no llega al comedero o si sospechas algo que pueda afectar al grupo. En un apartado tranquilo come mejor, evita que la pisen y puedes observarla de cerca sin manipularla cada día.
+## Cuándo buscar atención veterinaria
 
-Marca una fecha límite: si en 2 o 3 días no mejora, si empeora o si aparecen más aves afectadas, consulta al veterinario con fotos o vídeo de cómo camina y con tu registro de lo observado. La lista de [enfermedades comunes](../enfermedades.html) ayuda a distinguir una cojera aislada de un problema de grupo, y ante cualquier duda con aves nuevas, repasa la [cuarentena](cuarentena-gallinas-nuevas.html) antes de mezclarlas con el resto. Para el registro puedes usar la hoja de salud de la zona de [descargas](../descargas/): está pensada para llevar las observaciones a la consulta, no para anotar tratamientos por tu cuenta.
+Contacta a un veterinario si la cojera persiste, empeora, la gallina se mueve muy poco, no logra llegar por sí sola al agua o al alimento, o notas cambios similares en más aves. Explica lo observado y cuándo comenzó; no esperes a reunir una lista completa si el estado del animal te preocupa.
+
+El MSD enumera señales que requieren atención urgente, entre ellas hemorragia aguda, fractura abierta, convulsiones u otros signos neurológicos, dificultad respiratoria extrema y debilidad marcada. Ante cualquiera de ellas, busca atención veterinaria de inmediato. No intentes corregir la pata, vendarla, limpiar una lesión, retirar costras ni administrar remedios o medicamentos por tu cuenta.
+
+## Tres situaciones como ejemplo
+
+**Una gallina camina distinto y las demás parecen normales.** Obsérvala sin perseguirla, registra el cambio y comprueba desde fuera si puede acceder a comida y agua. Consulta al veterinario y comparte tus notas; no concluyas que se trata de una herida solo porque no ves una lesión.
+
+**Varias aves empiezan a moverse menos.** Anota cuántas parecen afectadas y qué cambios recientes hubo en el alojamiento. Esa coincidencia es información útil para el profesional, pero no identifica por sí misma una enfermedad ni demuestra que todas tengan la misma causa. Pide orientación veterinaria.
+
+**Ves sangrado, una fractura abierta o dificultad respiratoria extrema.** No manipules al ave para comprobarlo mejor: contacta de inmediato con un veterinario y sigue sus indicaciones. Estas señales figuran entre las urgencias descritas por el MSD.
+
+## Qué evitar mientras pides orientación
+
+No fuerces a la gallina a caminar para comparar sus pasos, no la sujetes para inspeccionarla y no laves, aprietes o retires nada de la pata. Tampoco uses antibióticos, analgésicos, desinfectantes, vendajes ni remedios caseros sin indicación profesional. La información de internet no puede confirmar qué tiene un ave ni sustituye una evaluación veterinaria.
+
+Si además observas otros cambios en el lote, la página de [enfermedades comunes de las gallinas](../enfermedades.html) puede ayudarte a organizar preguntas, pero no a diagnosticar. Para incorporar aves nuevas, consulta también la guía de [cuarentena de gallinas nuevas](cuarentena-gallinas-nuevas.html) y acuerda con el veterinario cómo proceder en tu contexto.
+
+**Alcance de la imagen:** la fotografía es ilustrativa de una revisión física. Las indicaciones de este artículo se limitan a observar sin sujetar al ave y buscar valoración veterinaria; no es una demostración para repetir en casa.
+
+## Fuentes consultadas
+
+- [Manual de veterinaria de MSD: Exploración física de las aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
+- [Manual de veterinaria de MSD: Manejo de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio).
+- [Ohio State University Extension: Performing a Physical Exam on a Chicken (VME-20)](https://ohioline.osu.edu/factsheet/vme-20).
+- [Virginia Tech Extension: Leg and Foot Disorders in Domestic Poultry (APSC-193NP)](https://pubs.ext.vt.edu/APSC/apsc-193/apsc-193.html).
