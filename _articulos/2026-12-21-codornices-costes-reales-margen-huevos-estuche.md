@@ -1,6 +1,6 @@
 ---
 titulo: "Costes y margen de huevos de codorniz por estuche"
-titulo_seo: "Costes y margen de huevos de codorniz por estuche"
+titulo_seo: "Huevos de codorniz: coste y margen por estuche vendido"
 descripcion: "Calcula el coste y el margen de los huevos de codorniz por estuche con tus propios datos de pienso, puesta, envases, mermas y precio de venta."
 categoria: negocios
 fecha: 2026-12-21
