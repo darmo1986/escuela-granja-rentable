@@ -410,6 +410,7 @@ function indice() {
 function paginaCategoria(cat) {
   var lista = deCategoria(cat.id);
   var listas = lista.filter(function (a) { return a.estado === "completo"; });
+  var descripcion = menuDe(cat) + ": " + (listas.length ? listas.length + (listas.length === 1 ? " ficha redactada" : " fichas redactadas") : "sin fichas publicadas") + ". Información orientativa, sin dosis.";
   var cuerpo = "";
   cuerpo += "<h1>" + esc(cat.nombre) + "</h1>\n";
   if (listas.length) cuerpo += "<p>" + esc(cat.nota) + "</p>\n";
@@ -428,12 +429,12 @@ function paginaCategoria(cat) {
     root: "../../",
     path: "/enfermedades/categoria/" + cat.id + ".html",
     title: menuDe(cat) + " | Enfermedades | Granja Rentable",
-    description: menuDe(cat) + ": " + (listas.length ? listas.length + (listas.length === 1 ? " ficha redactada" : " fichas redactadas") : "sin fichas publicadas") + ". Información orientativa, sin dosis.",
+    description: descripcion,
     schema: JSON.stringify({
       "@context": "https://schema.org",
       "@type": "CollectionPage",
       name: cat.nombre,
-      description: listas.length ? cat.nota : "Consulta las fichas disponibles en la guía de enfermedades.",
+      description: listas.length ? cat.nota : descripcion,
       inLanguage: "es",
       url: SITIO + "/enfermedades/categoria/" + cat.id + ".html",
       isPartOf: { "@type": "WebSite", name: "Granja Rentable", url: SITIO + "/" }
