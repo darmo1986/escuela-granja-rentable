@@ -1056,7 +1056,7 @@ def bloque_hub(fichas, medios, dims):
         clases = " ".join(etiquetas)
         marca = '<p class="raza-etiqueta">Raza española y autóctona</p>\n' if "espanola" in etiquetas else ""
         w, h = dims[slug]
-        media = (f'<figure>\n<a href="razas/{slug}.html"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{esc(m["alt"])}"></a>\n'
+        media = (f'<figure>\n<a href="razas/{slug}.html" aria-label="Ficha de {esc(m["nombre"])}"><img src="img/razas/{archivo_foto(m, slug)}" width="{w}" height="{h}" loading="lazy" decoding="async" alt="{esc(m["alt"])}"></a>\n'
                  f'<figcaption>{credito_html(m["credito"])}</figcaption>\n</figure>\n')
         tarjetas.append(
             f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media">{media}</div>\n'
