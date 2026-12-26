@@ -4,7 +4,7 @@ descripcion: "En Pachuca el kilo de huevo se vende hasta en 50 pesos en las tien
 fecha: 2026-12-20
 borrador: false
 imagen: img/blog/noticia-huevo-mexico-navidad.webp
-imagen_alt: "Puesto de mercado en México con casilleros de huevos blancos y marrones mientras la vendedora pesa un kilo en la báscula"
+imagen_alt: "Una mujer coloca un huevo en una báscula colgante junto a bandejas de huevos blancos y marrones"
 imagen_og: img/blog/noticia-huevo-mexico-navidad-og.webp
 fuentes:
   - "Infomedia Digital · [El kilo de blanquillo llega hasta 50 en Pachuca](https://infomediadigital.mx/el-kilo-de-blanquillo-llega-hasta-50-en-pachuca/) (19 de diciembre de 2026)"
