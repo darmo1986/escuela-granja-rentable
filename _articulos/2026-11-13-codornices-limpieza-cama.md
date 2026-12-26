@@ -56,7 +56,7 @@ Lleva una lista corta de productos utilizados y conserva sus etiquetas. Anota fe
 
 ## Una comprobación después de volver a alojar
 
-Revisa cierres, agua y alimento tras el montaje. Observa que todas las aves acceden a los recursos y que ningún refugio se ha colocado bloqueando un paso. Un cambio de distribución después de limpiar merece una revisión, aunque cada pieza esté individualmente limpia.
+Revisa cierres, agua y alimento tras el montaje. Observa que todas las aves acceden a los recursos y que ningún refugio se ha colocado bloqueando un paso. Un cambio de distribución después de limpiar merece una revisión, aunque cada pieza esté individualmente limpia; consulta también la guía de [alojamiento seguro de codornices](codornices-alojamiento-seguro.html) para revisar refugios y distribución.
 
 Continúa con [cuarentena y bioseguridad](codornices-cuarentena-bioseguridad.html) para coordinar la limpieza con las entradas de aves y con la [guía de bebederos para codornices](codornices-agua-bebederos.html) para corregir humedad recurrente.
 
