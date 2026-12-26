@@ -59,6 +59,15 @@ class RazasFichas(unittest.TestCase):
         datos = json.loads((ROOT / "js/test-razas-datos.js").read_text(encoding="utf-8").split("=", 1)[1].rstrip().rstrip(";"))
         self.assertEqual(len(datos), 61)
 
+    def test_tablas_accesibles_y_anclas_visibles(self):
+        html = (ROOT / "razas.html").read_text(encoding="utf-8")
+        css = (ROOT / "css/fichas-buscar.css").read_text(encoding="utf-8")
+        for selector in ("razas-tabla-wrap", "razas-comparador-resultados"):
+            self.assertRegex(html, rf'<div class="{selector}"[^>]+role="region"[^>]+tabindex="0"')
+        self.assertIn('id="comparar-catalogo-aviso"', html)
+        self.assertIn('aria-describedby="comparar-catalogo-aviso"', html)
+        self.assertRegex(css, r"#comparar-razas,[^{]*#comparar-catalogo\s*\{[^}]*scroll-margin-top")
+
     def test_como_mucho_dos_banners_y_youtube_solo_con_video(self):
         for ruta in (ROOT / "razas").glob("*.html"):
             if ruta.name == "huevos-por-color.html" or ruta.name.startswith("mejores-razas-"):
