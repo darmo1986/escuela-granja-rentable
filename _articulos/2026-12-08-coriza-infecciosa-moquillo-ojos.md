@@ -5,10 +5,11 @@ descripcion: "Signos que pueden acompañar a la coriza en gallinas, por qué no 
 categoria: salud
 fecha: 2026-12-08
 borrador: false
-imagen: "img/blog/calor-tropical-amoniaco-gallinero.webp"
-imagen_og: "img/blog/calor-tropical-amoniaco-gallinero-og.webp"
-imagen_alt: "Gallinas marrones junto a un bebedero en un gallinero; fotografía contextual, no diagnóstica"
-actualizado: 2026-12-25
+imagen: "img/blog/coriza-infecciosa-ojo-hinchado.webp"
+imagen_og: "img/blog/coriza-infecciosa-ojo-hinchado-og.webp"
+imagen_alt: "Gallina ponedora con el ojo cerrado e hinchado y exudado alrededor del ojo, signo que puede acompañar a la coriza infecciosa"
+imagen_credito: "Foto: Mercy For Animals, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DSCF0023a_(4012114905).jpg). Recortada y redimensionada a 1200×675 y a 1200×630 para redes."
+actualizado: 2026-12-26
 autor: "Equipo editorial de Granja Rentable"
 sin_promociones: true
 fuentes:
@@ -23,7 +24,7 @@ relacionados:
 
 La coriza infecciosa es una enfermedad respiratoria de los pollos causada por la bacteria *Avibacterium paragallinarum*, según el [Manual de veterinaria de MSD](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa). Algunas señales que pueden aparecer son menor actividad, secreción nasal, estornudos e hinchazón de la cara. En gallinas ponedoras también puede disminuir el consumo de alimento o agua y reducirse la producción de huevos.
 
-Esos signos no bastan para saber qué enfermedad tiene un ave. La información siguiente sirve para observar y explicar lo que ocurre, no para diagnosticar ni indicar tratamientos. Juan es creador de contenido educativo, no veterinario; para valorar un caso concreto, consulta a un profesional de sanidad aviar de tu zona.
+Esos signos no bastan para saber qué enfermedad tiene un ave. La información siguiente sirve para observar y explicar lo que ocurre, no para diagnosticar ni indicar tratamientos. Pablo es creador de contenido educativo, no veterinario; para valorar un caso concreto, consulta a un profesional de sanidad aviar de tu zona.
 
 ## Signos que pueden aparecer, pero no confirman la causa
 
@@ -61,7 +62,7 @@ Esta guía no prescribe medicamentos, remedios caseros ni vacunas. No ofrece dos
 
 Para ampliar el contexto general, revisa la página de [enfermedades comunes de las gallinas](../enfermedades.html). Sus fichas ayudan a organizar preguntas, pero tampoco sustituyen al veterinario ni confirman por sí solas una enfermedad.
 
-**Alcance de la imagen:** la fotografía muestra un grupo de gallinas en un gallinero; es una imagen contextual, no un registro de un caso diagnosticado de coriza.
+**Sobre la imagen:** la fotografía muestra una gallina ponedora con inflamación alrededor del ojo, el ojo cerrado y exudado; es la imagen con la que Wikimedia Commons y Wikipedia ilustran la coriza infecciosa. Aun así, los signos visibles no bastan por sí solos para diagnosticar un caso concreto.
 
 ## Fuentes consultadas
 
