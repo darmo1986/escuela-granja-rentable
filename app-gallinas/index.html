@@ -112,8 +112,8 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <button class="btn" onclick="guardarPuesta()">💾 Guardar huevos de hoy</button></div>
 <div class="card"><h3>Totales del gallinero</h3><div class="kpi" id="kpiGranja"></div></div>
 <div class="card"><h3>Por gallina (este mes y este año)</h3><div id="tablaPuesta"></div></div>
-<div class="card"><h3>🏆 Las que más ponen, por etapa</h3><div id="rankEtapas"></div></div>
-<div class="card"><h3>🏆 Ranking dentro de cada raza</h3><p style="font-size:13px;color:var(--gris)">Cada raza pone distinto, así que se comparan solo con las de su raza.</p><div id="rankRazas"></div></div>
+<div class="card"><h3>🏆 Las que más ponen este mes, por etapa</h3><div id="rankEtapas"></div></div>
+<div class="card"><h3>🏆 Las que más ponen este año, por raza</h3><p style="font-size:13px;color:var(--gris)">Cada raza pone distinto, así que se comparan solo con las de su raza.</p><div id="rankRazas"></div></div>
 <div class="card"><h3>⚖️ Cada gallina comparada con la media de su raza</h3><div id="vsRaza"></div></div>
 </section>
 
@@ -136,7 +136,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <div class="card"><h3>Probar un cruce: ¿son parientes?</h3>
 <div class="row"><div><label for="c-gallo">Gallo</label><select id="c-gallo" onchange="document.getElementById('resCruce').replaceChildren()"></select></div><div><label for="c-gallina">Gallina</label><select id="c-gallina" onchange="document.getElementById('resCruce').replaceChildren()"></select></div></div>
 <button class="btn" onclick="probarCruce()">🔍 Comprobar cruce</button><div id="resCruce" role="status"></div></div>
-<div class="card"><h3>⭐ Mejores gallinas para criar (por puesta y salud)</h3><div id="topGallinas"></div></div>
+<div class="card"><h3>⭐ Gallinas con más huevos registrados</h3><div id="topGallinas"></div></div>
 <div class="card"><h3>⭐ Mejores gallos (por la puesta de su línea)</h3><div id="topGallos"></div></div>
 </section>
 
