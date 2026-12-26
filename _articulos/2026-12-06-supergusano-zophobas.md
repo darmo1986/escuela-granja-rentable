@@ -19,7 +19,7 @@ fuentes:
   - "[Dragojlović y colaboradores. Composición de larvas de Zophobas y Tenebrio, secciones 2.3 y 3.2](https://www.mdpi.com/2076-2615/12/10/1277)"
   - "[Nebraska Extension. Conversión de nutrientes a materia seca y a producto tal como se ofrece, G2093](https://extensionpubs.unl.edu/publication/g2093/2023/html/view)"
   - "[Benzertiha y colaboradores. Harinas de insectos en pollos de engorde, tabla 4](https://www.mdpi.com/2076-2615/9/12/1128)"
-  - "[EFSA. Factores de riesgo en el uso de insectos en alimentos y piensos](https://www.efsa.europa.eu/en/efsajournal/pub/4257)"
+  - "[EFSA. Factores de riesgo en el uso de insectos en alimentos y piensos](https://www.feedipedia.org/sites/default/files/public/efsa_2015b.pdf)"
 ---
 
 Una bolsa de supergusanos lleva un porcentaje de proteína muy visible. Al darle la vuelta, encuentras las palabras «en materia seca». ¿Cuánta proteína estás comprando en realidad? **Te falta saber cuánta agua hay en esa bolsa.** Y si la cifra procede de un estudio, también necesitas saber si analizaron el mismo producto que tienes delante.
@@ -71,7 +71,7 @@ Por ejemplo, si en una cosecha ficticia pesas 600 g de larvas y reservas 150 g, 
 
 ## Antes de cambiar la alimentación
 
-Pregunta por el origen de las larvas, el material con que se alimentaron y el procesamiento. La [evaluación de riesgos de la EFSA](https://www.efsa.europa.eu/en/efsajournal/pub/4257) explica cómo influyen estos factores en la posible presencia de contaminantes.
+Pregunta por el origen de las larvas, el material con que se alimentaron y el procesamiento. La [evaluación de riesgos de la EFSA](https://www.feedipedia.org/sites/default/files/public/efsa_2015b.pdf) explica cómo influyen estos factores en la posible presencia de contaminantes.
 
 Si el proveedor solo presenta la tabla de un estudio, pide un informe que identifique el lote. Consulta también con la autoridad local si admite esa especie y presentación para aves de producción. Mientras falte esa información, conserva el alimento completo de tu lote. Puedes consultar otras comparaciones en [proteína y forraje](proteina.html).
 

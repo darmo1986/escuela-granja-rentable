@@ -28,7 +28,7 @@ Afecta a la gallina joven en todo el mundo, tanto a pollitas de puesta como a po
 - en algunas razas ligeras de puesta se han visto casos graves hasta las 18 semanas;
 - la mortalidad suele ser mayor en razas de puesta que en pollos de engorde.
 
-Pavos y otras aves pueden infectarse con otro tipo del virus, pero el Manual Merck indica que no les causa enfermedad. La [OMSA](https://woah.org/es/enfermedad/bursitis-infecciosa-enfermedad-de-gumboro/) la incluye en su lista de enfermedades.
+Pavos y otras aves pueden infectarse con otro tipo del virus, pero el Manual Merck indica que no les causa enfermedad. La [OMSA](https://www.woah.org/es/enfermedad/bursitis-infecciosa-enfermedad-de-gumboro/) la incluye en su lista de enfermedades.
 
 ## Signos
 
@@ -102,7 +102,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 ## Fuentes
 
 - [Manual Merck de Veterinaria: Infectious Bursal Disease in Poultry](https://www.merckvetmanual.com/poultry/infectious-bursal-disease/infectious-bursal-disease-in-poultry)
-- [OMSA: bursitis infecciosa (enfermedad de Gumboro)](https://woah.org/es/enfermedad/bursitis-infecciosa-enfermedad-de-gumboro/)
+- [OMSA: bursitis infecciosa (enfermedad de Gumboro)](https://www.woah.org/es/enfermedad/bursitis-infecciosa-enfermedad-de-gumboro/)
 - [OMSA: enfermedades de los animales (lista por especies)](https://www.woah.org/es/que-hacemos/sanidad-y-bienestar-animal/enfermedades-animales/)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)

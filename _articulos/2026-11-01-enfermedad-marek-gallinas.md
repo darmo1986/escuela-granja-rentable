@@ -20,7 +20,7 @@ Una pollita que un día cojea, después se queda sentada con una pata estirada h
 
 El [Manual Merck de Veterinaria](https://www.merckvetmanual.com/poultry/neoplasms-in-poultry/marek-s-disease-in-poultry) la define como una enfermedad causada por un herpesvirus muy contagioso entre las gallinas. Además de parálisis, provoca **tumores** en nervios, órganos internos, piel y músculo. Afecta sobre todo a la gallina (también a pollos de engorde) y, más rara vez, a pavos y codornices.
 
-El Manual Merck indica que puede aparecer en aves desde las 3 semanas de edad. Lo habitual es verla en pollitas en crecimiento y gallinas jóvenes. La [OMSA](https://woah.org/es/enfermedad/enfermedad-de-marek/) tiene una página sobre ella.
+El Manual Merck indica que puede aparecer en aves desde las 3 semanas de edad. Lo habitual es verla en pollitas en crecimiento y gallinas jóvenes. La [OMSA](https://www.woah.org/es/enfermedad/enfermedad-de-marek/) tiene una página sobre ella.
 
 ## Signos
 
@@ -95,7 +95,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 ## Fuentes
 
 - [Manual Merck de Veterinaria: Marek's Disease in Poultry](https://www.merckvetmanual.com/poultry/neoplasms-in-poultry/marek-s-disease-in-poultry)
-- [OMSA: enfermedad de Marek](https://woah.org/es/enfermedad/enfermedad-de-marek/)
+- [OMSA: enfermedad de Marek](https://www.woah.org/es/enfermedad/enfermedad-de-marek/)
 - [OMSA: enfermedades de los animales (lista por especies)](https://www.woah.org/es/que-hacemos/sanidad-y-bienestar-animal/enfermedades-animales/)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)

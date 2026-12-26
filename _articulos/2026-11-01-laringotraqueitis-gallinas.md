@@ -24,7 +24,7 @@ El [Manual Merck de Veterinaria](https://www.merckvetmanual.com/poultry/infectio
 - faisanes y pavos reales;
 - con menos frecuencia, pavos.
 
-Según el Manual Merck, aves silvestres como palomas y aves acuáticas pueden llevar el virus sin mostrar signos. La enfermedad causa pérdidas por muertes y por caída de la puesta. La [OMSA](https://woah.org/es/enfermedad/laringotraqueitis-infecciosa-aviar/) la incluye en su lista de enfermedades de los animales terrestres.
+Según el Manual Merck, aves silvestres como palomas y aves acuáticas pueden llevar el virus sin mostrar signos. La enfermedad causa pérdidas por muertes y por caída de la puesta. La [OMSA](https://www.woah.org/es/enfermedad/laringotraqueitis-infecciosa-aviar/) la incluye en su lista de enfermedades de los animales terrestres.
 
 ## Signos
 
@@ -110,7 +110,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 ## Fuentes
 
 - [Manual Merck de Veterinaria: Infectious Laryngotracheitis in Poultry](https://www.merckvetmanual.com/poultry/infectious-laryngotracheitis/infectious-laryngotracheitis)
-- [OMSA: laringotraqueitis infecciosa aviar](https://woah.org/es/enfermedad/laringotraqueitis-infecciosa-aviar/)
+- [OMSA: laringotraqueitis infecciosa aviar](https://www.woah.org/es/enfermedad/laringotraqueitis-infecciosa-aviar/)
 - [OMSA: enfermedades de los animales (lista por especies)](https://www.woah.org/es/que-hacemos/sanidad-y-bienestar-animal/enfermedades-animales/)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)

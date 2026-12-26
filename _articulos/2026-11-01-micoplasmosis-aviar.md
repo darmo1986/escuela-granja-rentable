@@ -102,7 +102,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 ## Fuentes
 
 - [MAPA: micoplasmosis aviar](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/micoplasmosis-aviar/micoplasmosis_aviar)
-- [OMSA: micoplasmosis aviar (Mycoplasma gallisepticum)](https://woah.org/es/enfermedad/micoplasmosis-aviar-mycoplasma-gallisepticum/)
+- [OMSA: micoplasmosis aviar (Mycoplasma gallisepticum)](https://www.woah.org/es/enfermedad/micoplasmosis-aviar-mycoplasma-gallisepticum/)
 - [Manual Merck de Veterinaria: Mycoplasma gallisepticum Infection in Poultry](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-gallisepticum-infection-in-poultry)
 - [Manual Merck de Veterinaria: Mycoplasma synoviae Infection in Poultry](https://www.merckvetmanual.com/poultry/mycoplasmosis/mycoplasma-synoviae-infection-in-poultry)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)

@@ -18,7 +18,7 @@ La gripe aviar (o influenza aviar) es la enfermedad de las aves que más preocup
 
 ## Qué es la gripe aviar y a qué aves afecta
 
-Según la [Organización Mundial de Sanidad Animal (OMSA)](https://woah.org/es/enfermedad/influenza-aviar/), la influenza aviar es una enfermedad viral muy contagiosa que afecta a aves domésticas y silvestres. Con menos frecuencia también se ha detectado en mamíferos, incluidas las personas. Hay muchos subtipos del virus (por ejemplo H5N1 o H5N8) y cambian con rapidez.
+Según la [Organización Mundial de Sanidad Animal (OMSA)](https://www.woah.org/es/enfermedad/influenza-aviar/), la influenza aviar es una enfermedad viral muy contagiosa que afecta a aves domésticas y silvestres. Con menos frecuencia también se ha detectado en mamíferos, incluidas las personas. Hay muchos subtipos del virus (por ejemplo H5N1 o H5N8) y cambian con rapidez.
 
 La OMSA distingue dos grandes grupos según la gravedad en las aves de corral:
 
@@ -112,7 +112,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 
 ## Fuentes
 
-- [OMSA: influenza aviar](https://woah.org/es/enfermedad/influenza-aviar/)
+- [OMSA: influenza aviar](https://www.woah.org/es/enfermedad/influenza-aviar/)
 - [MAPA: influenza aviar (situación, normativa y confinamientos)](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/influenza-aviar/influenza_aviar)
 - [Orden APA/2442/2006, medidas específicas de protección frente a la influenza aviar (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2006-13654)
 - [Manual Merck de Veterinaria: Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds)
