@@ -21,7 +21,7 @@ Costras oscuras en la cresta, las barbillas o alrededor de los ojos, sobre todo 
 
 El [Manual Merck de Veterinaria](https://www.merckvetmanual.com/poultry/fowlpox/fowlpox-in-chickens-and-turkeys) explica que la causa el virus de la viruela aviar, un poxvirus presente en todo el mundo. Afecta sobre todo a **gallinas y pavos**, y se ha descrito también en patos, gansos, faisanes, codornices, canarios y aves rapaces.
 
-Un dato tranquilizador del Manual Merck: **los mamíferos no se infectan** de forma natural con este virus, así que no pasa a las personas ni a perros o gatos. La [OMSA](https://woah.org/es/enfermedad/viruela-aviar/) tiene una página informativa sobre ella.
+Un dato tranquilizador del Manual Merck: **los mamíferos no se infectan** de forma natural con este virus, así que no pasa a las personas ni a perros o gatos. La [OMSA](https://www.woah.org/es/enfermedad/viruela-aviar/) tiene una página informativa sobre ella.
 
 Según el Manual Merck, la incubación en gallinas y pavos suele ser de 4 a 10 días.
 
@@ -99,7 +99,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 ## Fuentes
 
 - [Manual Merck de Veterinaria: Fowlpox in Chickens and Turkeys](https://www.merckvetmanual.com/poultry/fowlpox/fowlpox-in-chickens-and-turkeys)
-- [OMSA: viruela aviar](https://woah.org/es/enfermedad/viruela-aviar/)
+- [OMSA: viruela aviar](https://www.woah.org/es/enfermedad/viruela-aviar/)
 - [OMSA: enfermedades de los animales (lista por especies)](https://www.woah.org/es/que-hacemos/sanidad-y-bienestar-animal/enfermedades-animales/)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)

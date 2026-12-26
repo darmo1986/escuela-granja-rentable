@@ -65,7 +65,7 @@ Imagina que te ofrecen una harina identificada con su nombre científico, pero e
 - **Destino.** Comprueba a qué especie animal se dirige el producto y para qué uso.
 - **Registro.** Guarda la etiqueta, el lote, las fechas y los datos de contacto de quien lo suministra.
 
-Estos criterios se apoyan en el [Código de prácticas sobre buena alimentación animal del Codex, secciones 4.1 a 4.3](https://www.fao.org/fao-who-codexalimentarius/sh-proxy/es/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXC%2B54-2004%252FCXC_054s.pdf#page=3). Si no puedes comprobar el origen o la seguridad del ingrediente, descarta su uso. Si tienes la documentación, consulta con un especialista en nutrición avícola antes de cambiar la ración.
+Estos criterios se apoyan en el [Código de prácticas sobre buena alimentación animal del Codex, secciones 4.1 a 4.3](https://codex.fao.org/restapi/searchstandard/CXC_054s.pdf?lang=es&id=414#page=3). Si no puedes comprobar el origen o la seguridad del ingrediente, descarta su uso. Si tienes la documentación, consulta con un especialista en nutrición avícola antes de cambiar la ración.
 
 ## Preguntas frecuentes
 

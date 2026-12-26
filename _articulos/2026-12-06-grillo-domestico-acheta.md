@@ -19,7 +19,7 @@ fuentes:
   - "[Lundy y Parrella. Eficiencia de conversión de la proteína en Acheta domesticus](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0118785)"
   - "[Feedipedia. Grillo doméstico fresco, análisis de composición](https://www.feedipedia.org/node/12267)"
   - "[Nieto y colaboradores. Harina de grillo en pollos de crecimiento lento, resumen](https://pubmed.ncbi.nlm.nih.gov/36739802/)"
-  - "[EFSA. Evaluación de riesgos en la producción de insectos para alimentación](https://www.efsa.europa.eu/en/efsajournal/pub/4257)"
+  - "[EFSA. Evaluación de riesgos en la producción de insectos para alimentación](https://www.feedipedia.org/sites/default/files/public/efsa_2015b.pdf)"
 ---
 
 El primer gasto de criar grillos para las gallinas puede estar en el mismo saco de alimento que querías ahorrar. Si de ahí sale comida para los insectos, anota cuánto retiras. Sin ese dato, una caja llena de grillos puede parecer un ahorro aunque sigas comprando la misma cantidad de alimento cada mes.
@@ -65,7 +65,7 @@ La investigación trató de harinas en dietas formuladas para pollos. Queda abie
 
 ## Cuándo dejar la decisión en pausa
 
-Si desconoces qué comieron los grillos o cómo se procesaron, detén la evaluación antes de ofrecerlos. La [EFSA explica por qué el material usado en la cría y el procesamiento influyen en los riesgos](https://www.efsa.europa.eu/en/efsajournal/pub/4257). Consulta con la autoridad local qué usos admite para aves de producción y revisa la alimentación con un profesional de nutrición avícola antes de cambiarla.
+Si desconoces qué comieron los grillos o cómo se procesaron, detén la evaluación antes de ofrecerlos. La [EFSA explica por qué el material usado en la cría y el procesamiento influyen en los riesgos](https://www.feedipedia.org/sites/default/files/public/efsa_2015b.pdf). Consulta con la autoridad local qué usos admite para aves de producción y revisa la alimentación con un profesional de nutrición avícola antes de cambiarla.
 
 Para comparar alternativas, reúne los registros de alimento, trabajo y energía junto con los de producción. Si solo conoces el peso de la cosecha, todavía no puedes atribuirle un ahorro. En [proteína y forraje](proteina.html) encontrarás otras fuentes para comparar.
 
