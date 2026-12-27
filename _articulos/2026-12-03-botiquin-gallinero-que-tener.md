@@ -62,4 +62,4 @@ Al cambiar de turno, anota quién recibió la indicación y quién hará la sigu
 
 ## Vídeo relacionado
 
-Este mismo tema está en vídeo en el canal: [Botiquín casero para el gallinero con lo que ya tienes en casa](https://www.youtube.com/watch?v=lX4GKy914p4) (Granja Rentable, YouTube).
+Esta guía se centra en preparar la consulta veterinaria. El vídeo [Botiquín casero para el gallinero con lo que ya tienes en casa](https://www.youtube.com/watch?v=lX4GKy914p4) (Granja Rentable, YouTube) trata sobre remedios caseros.

@@ -59,7 +59,7 @@ Un pedido recurrente necesita una cantidad y un día acordados. Conserva una lis
 
 Describe únicamente características que puedas demostrar. El color de la cáscara no acredita por sí solo un sistema de cría, y no debes atribuir certificaciones a huevos que no las tienen. Muestra el manejo real y explica el origen sin exagerar ventajas nutricionales.
 
-**Vídeo de Granja Rentable:** [12 ideas para vender tus huevos a mejor precio](https://www.youtube.com/watch?v=akW7OZj-L6U) (9 min).
+Para preparar tu oferta, mira estas [12 ideas para diferenciar tu docena de huevos](https://www.youtube.com/watch?v=akW7OZj-L6U) (Granja Rentable, 9 min 19 s).
 
 ## Una prueba pequeña antes de crecer
 
@@ -78,4 +78,4 @@ Prepara la recogida, presentación y anuncio de tus huevos según las condicione
 
 ## Vídeo relacionado
 
-Este mismo tema está en vídeo en el canal: [12 ideas para vender tus huevos a mejor precio](https://www.youtube.com/watch?v=akW7OZj-L6U) (Granja Rentable, YouTube).
+El vídeo citado en «Construye una oferta que facilite repetir» es [Doce cambios para que te paguen más por la misma docena de huevos](https://www.youtube.com/watch?v=akW7OZj-L6U) (Granja Rentable, YouTube).
