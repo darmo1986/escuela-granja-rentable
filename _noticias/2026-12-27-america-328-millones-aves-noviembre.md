@@ -4,7 +4,7 @@ descripcion: "La OMSA cifra en 3,28 millones las aves perdidas por gripe aviar e
 fecha: 2026-12-27
 borrador: false
 imagen: img/blog/noticia-america-gripe-aviar-noviembre.webp
-imagen_alt: "Gallinas camperas picoteando en un prado verde junto a una valla, en una explotación al aire libre"
+imagen_alt: "Vista general de grupos de aves blancas en un terreno entre campos de cultivo"
 imagen_og: img/blog/noticia-america-gripe-aviar-noviembre-og.webp
 fuentes:
   - "Organización Mundial de Sanidad Animal (OMSA) · [Informe de situación n.º 89 de la gripe aviar de alta patogenicidad](https://www.woah.org/es/documento/high-pathogenicity-avian-influenza-hpai-situation-report-89/) (23 de diciembre de 2026): 3.284.200 aves perdidas en América durante noviembre de 2026 y 83 nuevos brotes en aves de corral en 15 países y territorios del mundo, 39 de ellos en América"
