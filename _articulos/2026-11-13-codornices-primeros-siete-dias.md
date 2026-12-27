@@ -62,7 +62,7 @@ Realiza varias observaciones a lo largo del día, especialmente después de inst
 
 ## Facilita agua y alimento adecuados
 
-Escoge un bebedero indicado para polluelos de codorniz que limite la entrada del cuerpo al agua. Observa que alcanzan la bebida y revisa fugas y zonas mojadas. No sustituyas esa comprobación por un cuenco grande pensado para aves adultas.
+Escoge un bebedero indicado para polluelos de codorniz que limite la entrada del cuerpo al agua. Observa que alcanzan la bebida y revisa fugas y zonas mojadas. No sustituyas esa comprobación por un cuenco grande pensado para aves adultas. Para revisar el acceso, funcionamiento y pérdidas del sistema, consulta la [guía de agua para codornices](codornices-agua-bebederos.html).
 
 Ofrece alimento completo destinado a su especie y etapa, con una presentación que puedan ingerir. Anota el nombre del producto y el lote del saco. Continúa con la [guía de alimentación por etapas](codornices-alimentacion-por-etapas.html) para revisar la etiqueta.
 

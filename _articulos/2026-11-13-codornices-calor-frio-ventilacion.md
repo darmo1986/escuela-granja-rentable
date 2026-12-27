@@ -49,7 +49,7 @@ Distingue una corriente directa sobre las aves de la ventilación necesaria del 
 
 ## En época cálida, revisa también el agua
 
-Comprueba dónde cae el sol a distintas horas y si la sombra que viste por la mañana permanece después. Revisa que el depósito y los puntos de bebida sigan funcionando. No tapes ventilaciones con una tela o cubierta añadida sin evaluar su efecto.
+Comprueba dónde cae el sol a distintas horas y si la sombra que viste por la mañana permanece después. Revisa que el depósito y los puntos de bebida sigan funcionando; la [guía de agua para codornices](codornices-agua-bebederos.html) explica cómo revisar acceso y funcionamiento. No tapes ventilaciones con una tela o cubierta añadida sin evaluar su efecto.
 
 Si observas jadeo o una alteración marcada de actividad, revisa de inmediato las condiciones y busca ayuda veterinaria si el signo es intenso, persiste o afecta a varias aves. No presupongas que toda dificultad respiratoria es únicamente calor. La [guía de señales de enfermedad](codornices-senales-enfermedad.html) ayuda a preparar la consulta.
 
