@@ -1,9 +1,10 @@
 ---
-titulo: "Densidad en engorde: cuántos pollos caben por metro"
-titulo_seo: "Densidad en engorde: cuántos pollos caben por metro"
-descripcion: "Cómo calcular los pollos por metro cuadrado según el peso final, la ventilación y la cama, sin apretar el lote."
+titulo: "Densidad de pollos de engorde: cálculo por peso y superficie"
+titulo_seo: "Densidad de pollos de engorde: cálculo por peso y superficie"
+descripcion: "Relaciona peso final, superficie, ventilación y cama; contrasta la normativa y el bienestar animal antes de planificar un lote."
 categoria: engorde
 fecha: 2026-11-24
+actualizado: 2026-12-20
 borrador: false
 imagen: "img/blog/densidad-pollos-engorde-metro-envato.webp"
 imagen_og: "img/blog/densidad-pollos-engorde-metro-envato-og.webp"
@@ -41,6 +42,8 @@ Contar con que se mueran algunos para que "quepan" al final es planificar mal do
 4. Comprueba tus números con la [calculadora de espacio](../calculadoras.html#espacio) y el resto del ciclo en la [guía de pollos de engorde](../pollos-engorde.html).
 
 El material facilita el manejo, pero no determina por sí solo la densidad admisible ni sustituye la revisión normativa y del bienestar.
+
+Para planificar equipo o una ampliación, consulta el [índice de guías prácticas](../guias.html); ante cambios de salud, revisa la [página de enfermedades avícolas](../enfermedades.html). Las obligaciones dependen del país y de la actividad: el [índice normativo por país](../normativa-avicola/index.html) disponible aquí se centra en huevos de gallina para consumo, así que no uses sus categorías como requisitos de pollos de engorde.
 
 - Comedero galvanizado Double-Tuf para gallinas, 17 lb, colgante — para distribuir puntos de alimentación sin concentrar todo el lote.
 - Bebedero colgante Little Giant de 5 galones, pack de 2 — para organizar puntos de agua.
