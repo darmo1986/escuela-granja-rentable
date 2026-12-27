@@ -1027,10 +1027,12 @@ def pagina_colores(fichas, medios, dims, piezas):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{SITIO}/img/og-default.jpg">
 <meta property="og:locale" content="es_419">
+<meta property="og:image:alt" content="Gallinas picoteando en la hierba al aire libre">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(titulo)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{SITIO}/img/og-default.jpg">
+<meta name="twitter:image:alt" content="Gallinas picoteando en la hierba al aire libre">
 {head_fijo}<script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False)}
 </script>
