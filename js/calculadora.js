@@ -868,7 +868,7 @@
   function bloqueCalcio(flag, r) {
     if (flag === "si") {
       return "<div class=\"calcio\"><p><strong>El pienso completo de puesta ya aporta calcio.</strong> Revisa su etiqueta y el consumo antes de añadir suplementos. Si hace falta calcio aparte, ofrece conchilla de ostra apta para aves en un recipiente separado.</p>" +
-        "<p>El grit insoluble ayuda a triturar el alimento en la molleja y no sustituye al calcio. <a href=\"blog/calcio-grit-gallinas-diferencias.html\">Cómo distinguirlos</a>.</p>" +
+        "<p>El grit insoluble ayuda a triturar el alimento en la molleja y no sustituye al calcio. <a href=\"blog/calcio-grit-gallinas-diferencias.html\">Diferencias entre el calcio y el grit para gallinas</a>.</p>" +
         "<p class=\"hint\">Si compras conchilla aparte, súmala en «Otros costes».</p></div>";
     }
     if (flag === "muda") {

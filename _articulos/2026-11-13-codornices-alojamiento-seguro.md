@@ -60,7 +60,7 @@ En el [gráfico 1 del estudio de Ramankevich y colaboradores](https://pdfs.seman
 1. Si faltan huevos, incluye el baño de polvo en la ronda antes de renovar el material. Cuenta por separado los del baño, los nidos y el resto del recinto.
 2. Revisa si la zona de puesta ofrece cobertura y si la cama todavía está seca y suelta. En el [ensayo suizo de nidos](https://www.agrarforschungschweiz.ch/wp-content/uploads/2019/12/1998_06_334.pdf#page=2) se registraron diferencias según el material y la cubierta.
 3. Conserva el baño de polvo y corrige el obstáculo identificado. Después compara la distribución por zonas y la cantidad total en períodos iguales.
-4. Si encuentras más huevos en el nido y menos en la arena, suma ambos antes de sacar conclusiones. El [registro de postura](codornices-ponedoras-cuidados.html) explica cómo comparar grupos cuyo número de hembras cambia.
+4. Si encuentras más huevos en el nido y menos en la arena, suma ambos antes de sacar conclusiones. El [artículo sobre cómo medir la puesta en codornices](codornices-ponedoras-cuidados.html) explica cómo comparar grupos cuyo número de hembras cambia.
 
 ## La cubierta tiene dos trabajos distintos
 

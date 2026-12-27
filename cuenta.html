@@ -166,7 +166,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
       "<p>Hola, <strong>" + html(nombre || user.email) + "</strong>.</p>" +
       "<p class='fine'>Correo: " + html(user.email) + " · Entraste con: " + html(proveedor) + "</p>" +
       "<p><button class='btn gold' id='btn-salir' type='button'>Cerrar sesión</button></p>" +
-      "<p class='fine'><a href='curso.html'>Ir al curso</a> · <a href='calculadora.html'>Ir a la calculadora</a></p>";
+      "<p class='fine'><a href='curso.html'>Ir al curso</a> · <a href='calculadora.html'>Ir a la calculadora de rentabilidad del lote</a></p>";
     document.getElementById("btn-salir").addEventListener("click", function(){
       sb.auth.signOut().then(function(){ location.href = "registro.html"; });
     });
