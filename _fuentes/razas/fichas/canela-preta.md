@@ -4,6 +4,7 @@ titulo_seo: "Gallina Canela-Preta: origen y huevos de color"
 descripcion: "La Canela-Preta es una gallina criolla de Piauí, Brasil, de doble propósito. El plumaje suele ser negro y el color del huevo varía entre aves."
 categoria: razas
 fecha: 2026-12-03
+actualizado: 2026-12-26
 borrador: false
 slug: "canela-preta"
 ---
