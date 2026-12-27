@@ -25,7 +25,7 @@ Si quieres comparar alternativas, consulta la [guía de forraje hidropónico par
 
 ## Qué revisar en el gallinero
 
-- **Pienso.** Busca la indicación «alimento completo para ponedoras». La fórmula cambia según la etapa.
+- **Pienso.** Busca la indicación «alimento completo para ponedoras». La fórmula cambia según la etapa; consulta la [guía de alimentación por etapas](alimentacion-gallinas-por-etapas.html) para seguir esa diferencia.
 - **Calcio.** Lee el contenido declarado en el saco antes de considerar un suplemento. El alimento de puesta ya aporta calcio.
 - **Agua.** Comprueba cada bebedero. Puede haber una salida bloqueada aunque el depósito esté lleno.
 - **Pasto.** Anota cuándo salen las aves. El pesaje del comedero solo mide el alimento que pasa por él.
