@@ -1,4 +1,5 @@
 {
+  "indice": {"dateModified": "2026-12-26"},
   "perfiles": {
     "blanco": {
       "alt": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
@@ -26,7 +27,7 @@
       "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-26",
       "credito": {"autor": "Alexas Fotos", "licencia": "Licencia Pexels", "licencia_url": "https://www.pexels.com/license/", "fuente": "https://www.pexels.com/photo/close-up-shot-of-a-broiler-chicken-7269131/", "nota": "Foto ilustrativa; recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "cobb-500": {
@@ -38,7 +39,7 @@
       "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-26",
       "credito": {"autor": "Tanvir Khondokar", "licencia": "Licencia Pexels", "licencia_url": "https://www.pexels.com/license/", "fuente": "https://www.pexels.com/photo/chickens-on-a-poultry-farm-26625882/", "nota": "Foto ilustrativa; recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "arbor-acres-plus": {
@@ -50,7 +51,7 @@
       "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-25",
       "credito": {"autor": "Earthdirt", "licencia": "CC BY 3.0", "licencia_url": "https://creativecommons.org/licenses/by/3.0/deed.en", "fuente": "https://commons.wikimedia.org/wiki/File:Cornish_Rock_broiler_chicks.JPG", "nota": "Adaptación: recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "indian-river": {
@@ -62,7 +63,7 @@
       "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-25",
       "credito": {"autor": "Amrithraj", "licencia": "CC BY-SA 3.0", "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/deed.en", "fuente": "https://commons.wikimedia.org/wiki/File:Broiler_Chicken_kept_outside_of_a_Chicken_Shop_in_India.jpg", "nota": "Adaptación compartida bajo CC BY-SA 3.0: recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "hubbard-efficiency-plus": {
@@ -74,10 +75,11 @@
       "pie": "Pollo de engorde blanco de tipo comercial (imagen ilustrativa)",
       "w": 1600,
       "h": 900,
-      "dateModified": "2026-12-22",
+      "dateModified": "2026-12-26",
       "credito": {"autor": "raja j", "licencia": "Licencia Pexels", "licencia_url": "https://www.pexels.com/license/", "fuente": "https://www.pexels.com/photo/food-bird-dinner-animal-17064389/", "nota": "Foto ilustrativa; recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "hubbard-redbro-ja57": {
+      "dateModified": "2026-12-26",
       "nombre": "Hubbard Redbro y JA57",
       "h1": "Pollo Hubbard Redbro y JA57 (gama Premium)",
       "alt": "Pollos Redbro de plumaje rojizo descansando sobre la hierba",
@@ -92,6 +94,7 @@
       }
     },
     "sasso": {
+      "dateModified": "2026-12-25",
       "nombre": "Sasso",
       "h1": "Pollo Sasso (Hendrix Genetics)",
       "alt": "Pollos Sasso de plumaje marrón en un corral, con cañas al fondo",
@@ -114,6 +117,7 @@
       }
     },
     "kuroiler": {
+      "dateModified": "2026-12-26",
       "nombre": "Kuroiler",
       "h1": "Pollo Kuroiler",
       "alt": "Pollos Kuroiler en primer plano sobre la tierra, uno de plumaje claro moteado y otro oscuro",
