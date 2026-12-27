@@ -305,7 +305,22 @@ MODELOS_CONTRASTADOS = {
 }
 
 
+# #507: nombre y peso del envase anunciado no coinciden con la evidencia histórica.
+# Reactivar solo al confirmar la presentación que se vende hoy.
+AMAZON_PAUSADO = {
+    "B06XXWZGSV": (
+        "Presentación de Amazon sin confirmar.",
+        "No hemos podido confirmar qué presentación entrega Amazon. Por eso pausamos el enlace de compra. "
+        "Si buscas Probiotics Daily, compara el nombre y el peso del envase con la ficha del fabricante.",
+        "https://www.durvet.com/product/probiotics-daily/",
+    ),
+}
+
+
 def boton_amazon(p):
+    pausa = AMAZON_PAUSADO.get(p["asin"])
+    if pausa:
+        return f'<p class="t-aviso" data-amazon-pausado>{esc(pausa[0])}</p>'
     modelo = MODELOS_CONTRASTADOS.get(p["asin"])
     url = p["url"]
     etiqueta = "Ver precio en Amazon"
@@ -323,6 +338,11 @@ def boton_amazon(p):
 
 def botones_amazon(p):
     # Un único destino comercial: la ficha de producto, sin prometer una pestaña de reseñas.
+    pausa = AMAZON_PAUSADO.get(p["asin"])
+    if pausa:
+        _, detalle, fabricante = pausa
+        return (f'<p data-amazon-pausado>{esc(detalle)}</p>\n'
+                f'<a class="btn sec" href="{esc(fabricante)}">Consultar la ficha del fabricante</a>')
     acciones = f'<div class="t-acciones">\n{boton_amazon(p)}\n</div>'
     if p["asin"] == "B0DLTMQJ77":
         medidas = (
@@ -887,6 +907,7 @@ def cuerpo_producto(p, vecinos, raiz):
 <ul class="t-relacionados">{relacionados}</ul></section>''' if relacionados else ""
     aviso = f'<p class="t-vet">{esc(AVISO_VET)}</p>' if p.get("aviso_vet") else ""
     titulo_que = "Qué es" if p["vet"] else "Qué es y para qué sirve"
+    titulo_recomendacion = "Qué comprobar" if p["asin"] in AMAZON_PAUSADO else "Por qué lo recomendamos"
     foto = figura_imagen(p, raiz)
     foto = f"{foto}\n" if foto else ""
     return f'''<p class="crumb"><a href="{raiz}index.html">Inicio</a> · <a href="{raiz}tienda/">Tienda</a> · <a href="{cat_href}">{esc(p["categoria"])}</a> · {esc(p["titulo"])}</p>
@@ -896,7 +917,7 @@ def cuerpo_producto(p, vecinos, raiz):
 {foto}<div class="t-marca"><span>{esc(p["categoria"])}</span></div>
 {aviso}
 {seccion_texto("data-explicacion", titulo_que, p["explicacion"])}
-{seccion_texto("data-recomendacion", "Por qué lo recomendamos", p["recomendacion"])}
+{seccion_texto("data-recomendacion", titulo_recomendacion, p["recomendacion"])}
 {html_descripcion_larga(p.get("descripcion_larga"))}
 {guia_bebederos(p, raiz)}
 {guia_comederos(p, raiz)}
@@ -1093,7 +1114,7 @@ def escribir(productos):
             "categoria_slug": p["categoria_slug"],
             "seccion": p["seccion"],
             "descripcion_larga": p.get("descripcion_larga") or "",
-            "url_afiliado": p["url"],
+            "url_afiliado": "" if p["asin"] in AMAZON_PAUSADO else p["url"],
             "explicacion": p["explicacion"],
             "recomendacion": p["recomendacion"],
             "claves": sorted(set(p["claves"].split())),
@@ -1131,7 +1152,7 @@ def comprobar(productos, urls, precios_decimales):
     paginas = [RAIZ / "tienda.html", RAIZ / "tienda" / "index.html"]
     paginas += list((RAIZ / "tienda" / "c").glob("*/index.html"))
     paginas += list((RAIZ / "tienda" / "p").glob("*/index.html"))
-    asins = {p["asin"] for p in productos}
+    asins = {p["asin"] for p in productos if p["asin"] not in AMAZON_PAUSADO}
     vistos = set()
     for archivo in paginas:
         html = archivo.read_text(encoding="utf-8")
@@ -1221,12 +1242,15 @@ def comprobar(productos, urls, precios_decimales):
                 errores.append(f"{rel}: frases {nexp}/{nrec}")
             if "<h1>" not in html or 'rel="canonical"' not in html or "og:title" not in html:
                 errores.append(f"{rel}: falta SEO")
-            if "Ver precio en Amazon" not in html:
-                errores.append(f"{rel}: falta un botón de Amazon")
             if "t-sello" in html or "sello-recomendado-granja-rentable" in html:
                 errores.append(f"{rel}: el sello no puede publicarse en esta rama")
             slug = rel.split("/")[2] if rel.startswith("tienda/p/") else ""
             producto = next((p for p in productos if p["slug"] == slug), None)
+            if producto and producto["asin"] in AMAZON_PAUSADO:
+                if "data-amazon-pausado" not in html or 'class="btn gold t-amazon"' in html:
+                    errores.append(f"{rel}: ficha pausada con estado o botón incorrecto")
+            elif 'class="btn gold t-amazon"' not in html:
+                errores.append(f"{rel}: falta un botón de Amazon")
             tiene = bool(producto and (producto.get("descripcion_larga") or "").strip())
             pintada = "data-descripcion-larga" in html
             if tiene != pintada:
@@ -1234,7 +1258,7 @@ def comprobar(productos, urls, precios_decimales):
             if f'href="{ "../../../ebooks/" }"' not in html and 'href="../../../ebooks/"' not in html:
                 errores.append(f"{rel}: falta el enlace a ebooks")
     if vistos != asins:
-        errores.append(f"ASINs enlazados {len(vistos)} frente a {len(asins)}")
+        errores.append(f"ASINs enlazados: faltan {sorted(asins - vistos)}; sobran {sorted(vistos - asins)}")
     sitemap = (RAIZ / "sitemap.xml").read_text(encoding="utf-8")
     for url in urls:
         if f"<loc>{url}</loc>" not in sitemap:

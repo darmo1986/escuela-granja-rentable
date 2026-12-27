@@ -174,11 +174,11 @@ OVERRIDES = {
     "B06XXWZGSV": {
         "titulo": "Probióticos Durvet Healthy Flock para aves",
         "explicacion": [
-            "Probiótico para aves de la línea Healthy Flock, de Durvet.",
+            "Durvet ofrece Probiotics Daily para aves. Esta ficha no confirma que sea la presentación del anuncio de Amazon.",
             "Es un complemento. Esta página no dice en qué momento del manejo usarlo.",
         ],
         "recomendacion": [
-            "Lo enlazamos como probiótico de esa marca.",
+            "Presentación de Amazon sin confirmar.",
             FRASE_VET,
         ],
         "vet": True,
