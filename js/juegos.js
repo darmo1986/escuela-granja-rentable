@@ -65,7 +65,7 @@
       b.type = "button";
       b.className = "mem-card";
       b.textContent = "?";
-      b.setAttribute("aria-label", "Carta boca abajo");
+      b.setAttribute("aria-label", "Voltear carta " + (deck.indexOf(card) + 1));
       b.addEventListener("click", function () { flip(b, card); });
       grid.appendChild(b);
     });
@@ -94,8 +94,8 @@
         b.btn.classList.remove("is-open");
         a.btn.textContent = "?";
         b.btn.textContent = "?";
-        a.btn.setAttribute("aria-label", "Carta boca abajo");
-        b.btn.setAttribute("aria-label", "Carta boca abajo");
+        a.btn.setAttribute("aria-label", "Voltear carta " + (deck.indexOf(a.card) + 1));
+        b.btn.setAttribute("aria-label", "Voltear carta " + (deck.indexOf(b.card) + 1));
         lock = false;
       }, 700);
     }
