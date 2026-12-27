@@ -174,6 +174,16 @@ def md_a_html(cuerpo):
             out.append(f"</{lista}>"); lista = None
         parrafo.append(s)
     cerrar()
+    # El catálogo y la ficha rápida leen el H2 del Markdown. En la página
+    # basta el H3 de «Cómo es…» si ambos contienen el mismo párrafo simple.
+    if out.count("<h2>Carácter</h2>") == out.count("<h3>Carácter</h3>") == 1:
+        h2 = out.index("<h2>Carácter</h2>")
+        h3 = out.index("<h3>Carácter</h3>")
+        if (h2 + 2 < h3 and h3 + 2 < len(out)
+                and out[h2 + 2].startswith("<h2>") and out[h3 + 2].startswith("<h3>")
+                and re.fullmatch(r"<p>[^<]+</p>", out[h2 + 1])
+                and out[h2 + 1] == out[h3 + 1]):
+            del out[h2:h2 + 2]
     return "\n".join(out)
 
 
