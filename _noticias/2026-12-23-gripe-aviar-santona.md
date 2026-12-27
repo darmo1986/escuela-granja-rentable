@@ -1,6 +1,6 @@
 ---
-titulo: "Gripe aviar H5N1 en Santoña: aviso a los gallineros"
-descripcion: "Cantabria confirma H5N1 en una barnacla de Santoña y pide reforzar la bioseguridad también en las aves de autoconsumo. Qué hacer hoy."
+titulo: "Gripe aviar H5N1 en una barnacla silvestre de Santoña"
+descripcion: "Cantabria pide reforzar la bioseguridad en los gallineros de autoconsumo tras confirmar un caso de H5N1 en un ave silvestre de Santoña."
 fecha: 2026-12-23
 borrador: false
 imagen: img/blog/noticia-gripe-aviar-santona.webp
@@ -15,13 +15,13 @@ fuentes:
 
 El Gobierno de Cantabria confirmó ayer, 22 de diciembre, un caso de gripe aviar de alta patogenicidad en una barnacla recogida por los Agentes del Medio Natural en el municipio de Santoña. El Laboratorio Central de Veterinaria de Algete, en Madrid, ha confirmado el positivo por el virus **H5N1**, y la Consejería de Desarrollo Rural ha hecho un llamamiento expreso a los titulares de explotaciones avícolas y a quienes mantienen aves de corral, **incluidas las de autoconsumo**, para que extremen las medidas de prevención y bioseguridad. El comunicado habla de un positivo en fauna silvestre y no informa de focos en granjas, pero el aviso va dirigido también al gallinero de casa.
 
-## Qué pasó con el ave
+## Qué ocurrió con la barnacla de Santoña
 
 La barnacla —un ganso silvestre propio de los humedales del norte— presentaba síntomas compatibles con la gripe aviar y fue trasladada directamente a cuarentena la tarde del viernes 4 de diciembre. Ante su estado, el veterinario de guardia le practicó la eutanasia y se recogieron las muestras que han dado el positivo. Desde el primer momento, los servicios de la Dirección General de Montes y Biodiversidad aplicaron las medidas de contingencia previstas: equipos de protección individual para el personal que manipuló el ejemplar y desinfección de la sala de cuarentena y de las zonas que pudieron quedar expuestas al virus.
 
 ## Qué pide Cantabria a quien tiene aves
 
-La recomendación es especialmente importante cerca de humedales y espacios naturales frecuentados por aves silvestres, como las propias marismas de Santoña. En concreto, la Consejería pide evitar cualquier contacto directo o indirecto entre las aves domésticas y las silvestres revisando cerramientos, mallas de protección y barreras físicas; cubrir los espacios de cría cuando sea necesario; proteger comederos y bebederos para que las aves silvestres no puedan usarlos ni contaminarlos; almacenar el pienso en lugares protegidos; usar agua de suministro seguro y no dejar que las aves accedan a aguas superficiales que puedan estar contaminadas; reforzar la limpieza y la desinfección; limitar los accesos innecesarios y usar ropa y calzado específicos para manejar las aves. Y vigilar a diario: cualquier mortalidad anormal, bajada brusca de la puesta, alteración del comportamiento o síntoma compatible debe comunicarse de inmediato a los servicios veterinarios oficiales.
+La recomendación es especialmente importante cerca de humedales y espacios naturales frecuentados por aves silvestres, como las propias marismas de Santoña. En concreto, la Consejería pide evitar cualquier contacto directo o indirecto entre las aves domésticas y las silvestres revisando cerramientos, mallas de protección y barreras físicas; cubrir los espacios de cría cuando sea necesario; [proteger comederos y bebederos](/blog/bioseguridad-10-puntos-granja.html#apartado-4-quien-mas-tiene-acceso-al-agua-y-al-alimento) para que las aves silvestres no puedan usarlos ni contaminarlos; almacenar el pienso en lugares protegidos; usar agua de suministro seguro y no dejar que las aves accedan a aguas superficiales que puedan estar contaminadas; reforzar la limpieza y la desinfección; limitar los accesos innecesarios y usar ropa y calzado específicos para manejar las aves. Y vigilar a diario: cualquier mortalidad anormal, bajada brusca de la puesta, alteración del comportamiento o síntoma compatible debe comunicarse de inmediato a los servicios veterinarios oficiales.
 
 ## Si encuentras un ave silvestre enferma o muerta
 
