@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Plan de caja para ponedoras | Granja Rentable</title>
+<style>
+:root{color-scheme:light;--green:#185236;--ink:#172a20;--muted:#41574b;--line:#c6d6cc;--pale:#edf5ee}*{box-sizing:border-box}body{margin:0;background:#f8faf7;color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{max-width:56rem;margin:auto;padding:1.5rem 1rem 3rem}h1{font-size:clamp(2rem,7vw,3rem);line-height:1.1;margin:.35rem 0}h2,h3{line-height:1.2}.eyebrow{letter-spacing:.08em;font-weight:700;color:var(--green)}a{color:var(--green);text-underline-offset:.18em}fieldset,article{margin:1rem 0;min-width:0;border:1px solid var(--line);border-radius:.7rem;padding:1rem;background:white}legend{font-weight:750;padding:0 .4rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem}label{display:block;font-weight:650}input,select{width:100%;margin-top:.25rem;padding:.65rem;min-height:44px;font:inherit;border:1px solid #6f8475;border-radius:.35rem;color:var(--ink);background:#fff}button{min-height:46px;padding:.65rem 1rem;background:var(--green);color:white;border:0;border-radius:.45rem;font:inherit;font-weight:750;cursor:pointer}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #995900;outline-offset:3px}.help{font-size:.92rem;color:var(--muted);margin:.35rem 0}#error{color:#8b2525;font-weight:700}#results{margin-top:1.5rem}article h3{margin-top:0}dl{margin:0}dt{font-weight:650}dd{margin:0 0 .7rem;overflow-wrap:anywhere}summary{min-height:44px;padding:.55rem 0;cursor:pointer}.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:.5rem;list-style:none;padding:0}.months li{padding:.5rem;background:var(--pale);border-radius:.3rem;overflow-wrap:anywhere}
+</style></head>
+<body><main>
+<p class="eyebrow">GRANJA RENTABLE · BORRADOR</p>
+<h1>¿Cuánta caja necesita tu granja de ponedoras?</h1>
+<p>Haz la cuenta antes de comprar aves. Compara tu previsión con un escenario de ventas más flojas y pienso más caro. Usa tus cifras: no hay precios de mercado precargados.</p>
+<p>Si aún no sabes cuánto cuesta producir, empieza por la <a href="https://granjarentable.com/calculadora.html">calculadora de rentabilidad del lote</a>. Esta herramienta calcula <strong>dinero que entra y sale</strong>, no beneficio contable.</p>
+<form id="plan" novalidate>
+<fieldset><legend>Antes de empezar</legend><div class="grid">
+<label>Moneda<select name="currency"><option value="EUR">EUR</option><option value="USD">USD</option><option value="MXN">MXN</option><option value="COP">COP</option><option value="Otra">Otra (sin conversión)</option></select></label>
+<label>Inversión inicial<input name="initial" inputmode="decimal" required aria-describedby="initial-help"><span class="help" id="initial-help">Aves, instalaciones y equipo pagados al inicio. No los repitas en gastos mensuales.</span></label>
+<label>Meses antes del primer cobro<input name="delay" inputmode="numeric" required aria-describedby="delay-help"><span class="help" id="delay-help">0 si empiezas a cobrar el mes 1. Los gastos corren desde el primer mes.</span></label>
+<label>Meses a simular<input name="months" inputmode="numeric" value="12" required aria-describedby="months-help"><span class="help" id="months-help">De 1 a 60. Es un horizonte de cálculo, no una previsión.</span></label>
+</div></fieldset>
+<fieldset><legend>Un mes normal</legend><div class="grid">
+<label>Docenas cobradas al mes<input name="dozens" inputmode="decimal" required aria-describedby="dozens-help"><span class="help" id="dozens-help">Solo las que cobras, no todas las producidas. Puedes incluir fracciones.</span></label>
+<label>Precio cobrado por docena<input name="price" inputmode="decimal" required></label>
+<label>Gasto mensual en pienso<input name="feed" inputmode="decimal" required></label>
+<label>Otros pagos mensuales<input name="fixed" inputmode="decimal" required aria-describedby="fixed-help"><span class="help" id="fixed-help">Mano de obra pagada, luz, envases, reparto y otros gastos de caja.</span></label>
+</div></fieldset>
+<fieldset><legend>Escenario difícil</legend><p class="help">Indica qué quieres poner a prueba. Puedes escribir 0 en cualquiera de los dos.</p><div class="grid">
+<label>Docenas cobradas de menos (%)<input name="less" inputmode="decimal" required></label>
+<label>Subida del gasto en pienso (%)<input name="more" inputmode="decimal" required></label>
+</div></fieldset>
+<button>Comparar caja</button><p class="help">Escribe 0 si no aplica; admite coma o punto decimal, sin separadores de miles. Tus datos no se envían ni se guardan.</p>
+<p id="error" role="alert"></p>
+</form>
+<section id="results" hidden aria-labelledby="out"><h2 id="out" tabindex="-1">Tu previsión de caja</h2><div class="grid" id="scenarios"></div></section>
+<p class="help"><strong>Límites:</strong> repetimos el mismo mes una vez empiezas a cobrar. No simulamos estacionalidad ni financiación, y no añadimos impuestos, reposiciones o gastos puntuales automáticamente. Los impuestos y reposiciones que no sean regulares requieren un presupuesto aparte. Recuperar la inversión en el modelo no garantiza que ocurra en la granja.</p>
+</main>
+<script id="caja-modelo">
+"use strict";
+function importe(text) {
+  const clean = String(text).trim();
+  if (!/^\d+(?:[.,]\d+)?$/.test(clean)) return null;
+  const n = Number(clean.replace(",", "."));
+  return Number.isFinite(n) && n <= 1e8 ? n : null;
+}
+function proyectar(v, dificil = false) {
+  const red = n => Math.round((n + Number.EPSILON) * 100) / 100;
+  const docenas = v.dozens * (dificil ? 1 - v.less / 100 : 1);
+  const ingresos = red(docenas * v.price);
+  const gastos = red(v.feed * (dificil ? 1 + v.more / 100 : 1) + v.fixed);
+  const neto = red(ingresos - gastos);
+  let saldo = -red(v.initial), minimo = saldo, recupera = null;
+  const meses = [];
+  for (let mes = 1; mes <= v.months; mes++) {
+    const flujo = mes <= v.delay ? -gastos : neto;
+    saldo = red(saldo + flujo);
+    minimo = Math.min(minimo, saldo);
+    if (v.initial > 0 && recupera === null && saldo >= 0) recupera = mes;
+    meses.push({mes, flujo, saldo});
+  }
+  return {ingresos, gastos, neto, saldo, reserva: red(Math.max(0, -minimo - red(v.initial))), recupera,
+    equilibrio: docenas > 0 ? Math.ceil(gastos / docenas * 100) / 100 : null, meses};
+}
+</script>
+<script>
+"use strict";
+const form = document.getElementById("plan");
+const resultados = document.getElementById("results");
+const error = document.getElementById("error");
+const nombres = {initial:"la inversión inicial", delay:"los meses sin cobros", months:"el horizonte", dozens:"las docenas", price:"el precio", feed:"el pienso", fixed:"otros pagos", less:"la caída de ventas", more:"la subida del pienso"};
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  error.textContent = "";
+  resultados.hidden = true;
+  const datos = new FormData(form), valores = {};
+  for (const [k, label] of Object.entries(nombres)) {
+    const n = importe(datos.get(k));
+    const invalido = n === null || (k === "months" && (!Number.isInteger(n) || n < 1 || n > 60)) ||
+      (k === "delay" && (!Number.isInteger(n) || n > 60)) || (k === "less" && n > 100) || (k === "more" && n > 1000) || (k === "dozens" && n > 1e7) || (k === "price" && n > 1e4);
+    if (invalido) {
+      error.textContent = "Revisa " + label + ". " + (k === "months" ? "Usa un entero de 1 a 60." : k === "delay" ? "Usa un entero de 0 a 60." : k === "less" ? "Usa un valor entre 0 y 100." : k === "more" ? "Usa un valor entre 0 y 1000." : k === "dozens" ? "Usa un número entre 0 y 10000000." : k === "price" ? "Usa un número entre 0 y 10000." : "Escribe un número igual o mayor que cero.");
+      form.elements[k].focus();
+      return;
+    }
+    valores[k] = n;
+  }
+  const moneda = datos.get("currency");
+  const saldo = x => new Intl.NumberFormat("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2}).format(x) + (moneda === "Otra" ? "" : " " + moneda);
+  const cajas = document.getElementById("scenarios");
+  cajas.replaceChildren();
+  const el = (tag, text, p) => {const a=document.createElement(tag); if(text) a.textContent=text; p.append(a); return a;};
+  for (const dificil of [false,true]) {
+    const v = proyectar(valores,dificil);
+    const card = el("article","",cajas);
+    el("h3",dificil?"Escenario difícil":"Tu previsión",card);
+    const dl=el("dl","",card);
+    const filas = [
+      ["Cobros mensuales tras el inicio",saldo(v.ingresos)],["Pagos al mes",saldo(v.gastos)],["Flujo mensual cuando ya cobras",saldo(v.neto)],
+      ["Reserva adicional sobre la inversión inicial",saldo(v.reserva)],["Saldo acumulado al final",saldo(v.saldo)],
+      ["Precio mínimo por docena para cubrir pagos del mes",v.equilibrio===null?"No calculable sin docenas cobradas":saldo(v.equilibrio)],
+      ["Recuperación estimada",valores.initial===0?"Sin inversión inicial":v.recupera===null?"No se recupera en el periodo":"Mes "+v.recupera]
+    ];
+    for (const [label,valor] of filas){el("dt",label,dl);el("dd",valor,dl);}
+    const detalle=el("details","",card);el("summary","Ver caja mes a mes",detalle);
+    const lista=el("ol","",detalle);lista.className="months";
+    for(const m of v.meses) el("li","Mes "+m.mes+": "+saldo(m.flujo)+" de flujo · "+saldo(m.saldo)+" acumulados",lista);
+  }
+  resultados.hidden=false;
+  document.getElementById("out").focus();
+});
+</script></body></html>
