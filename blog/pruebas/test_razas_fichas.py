@@ -1,6 +1,7 @@
 """Fichas de raza: fotos que existen, guía según la aptitud y catálogo sin datos inventados."""
 import json
 import re
+import runpy
 import unittest
 from pathlib import Path
 from xml.etree import ElementTree
@@ -150,6 +151,25 @@ class RazasFichas(unittest.TestCase):
             for titulo in titulos:
                 self.assertIn(f"<h3>{titulo}</h3>", html, slug)
             self.assertIn("no atribuye a la raza una enfermedad concreta", html)
+
+    def test_caracter_solo_se_omite_si_el_parrafo_se_repite(self):
+        construir = runpy.run_path(str(ROOT / "_fuentes/razas/construir.py"))
+        render = construir["md_a_html"]
+        for slug in SIN_GUIA_EN_MAIN:
+            with self.subTest(slug=slug):
+                fuente = (ROOT / "_fuentes/razas/fichas" / f"{slug}.md").read_text(encoding="utf-8")
+                _, cuerpo = construir["frontmatter"](fuente)
+                texto = construir["seccion"](cuerpo, ["Carácter"])
+                pagina = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+                self.assertIn("<dt>Carácter</dt>", pagina)
+                for html in (render(construir["sin_notas_de_foto"](cuerpo)), pagina):
+                    self.assertNotIn("<h2>Carácter</h2>", html)
+                    self.assertIn(f"<h3>Carácter</h3>\n<p>{texto}</p>", html)
+                    self.assertEqual(html.count(f"<p>{texto}</p>"), 1)
+
+        inicio = "## Carácter\n\nA\n\n## Grupo\n\n### Carácter\n\n"
+        for resto in ("B", "A\n\nB"):
+            self.assertIn("<h2>Carácter</h2>", render(inicio + resto + "\n\n### Otro"))
 
     def test_las_fuentes_son_enlaces_limpios(self):
         rotas = []
