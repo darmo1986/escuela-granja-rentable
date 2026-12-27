@@ -11,7 +11,7 @@ imagen_og: "img/blog/vitaminas-suplementos-gallinas-og.webp"
 imagen_alt: "Gallina comiendo verduras de hoja verde y granos en un comedero del gallinero"
 fuentes:
   - "Deficiencias de vitaminas en aves de producción, Manual de veterinaria de MSD — https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/deficiencias-de-vitaminas-en-aves-de-producci%C3%B3n"
-  - "Lección 51: Alimentación de gallinas y patos, FAO — http://www.fao.org/4/T0690S/t0690s0b.htm"
+  - "Lección 51: Alimentación de gallinas y patos, FAO — https://www.fao.org/4/T0690S/t0690s0b.htm"
 relacionados:
   - calcio-grit-gallinas-diferencias
   - alimentacion-gallinas-ponedoras
