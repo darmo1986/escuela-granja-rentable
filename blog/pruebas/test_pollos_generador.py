@@ -47,17 +47,26 @@ class CatalogoPollosTest(unittest.TestCase):
 
     def test_sitemap_anade_solo_la_url_que_falta(self):
         original = leer(RAIZ / "sitemap.xml")
+        datos = json.loads(leer(P.FUENTE / "medios.json"))
+        rutas = {"pollos-engorde.html": datos["indice"]["dateModified"]}
+        rutas.update({f"pollos/{slug}.html": self.medios[slug]["dateModified"] for slug in P.ORDEN})
         with tempfile.TemporaryDirectory() as ruta, patch.object(P, "RAIZ", Path(ruta)):
             sitemap = P.RAIZ / "sitemap.xml"
-            url = f"<url><loc>{P.SITIO}/pollos/kuroiler.html</loc><lastmod>2026-11-10</lastmod></url>"
-            sin_url = original.replace(url + "\n", "")
-            sitemap.write_text(sin_url, encoding="utf-8")
-            P.actualizar_sitemap()
-            nuevo = leer(sitemap)
-            self.assertEqual(nuevo.count(url), 1)
-            self.assertEqual(nuevo.replace(url + "\n", ""), sin_url)
-            P.actualizar_sitemap()
-            self.assertEqual(leer(sitemap), nuevo)
+            for rel, fecha in rutas.items():
+                with self.subTest(ruta=rel):
+                    url = f"<url><loc>{P.SITIO}/{rel}</loc><lastmod>{fecha}</lastmod></url>"
+                    self.assertEqual(original.count(url), 1)
+                    if rel.startswith("pollos/"):
+                        self.assertIn(f'"dateModified": "{fecha}"', leer(RAIZ / rel))
+                    sin_url = original.replace(url + "\n", "")
+                    self.assertNotEqual(sin_url, original)
+                    sitemap.write_text(sin_url, encoding="utf-8")
+                    P.actualizar_sitemap()
+                    nuevo = leer(sitemap)
+                    self.assertEqual(nuevo.count(url), 1)
+                    self.assertEqual(nuevo.replace(url + "\n", ""), sin_url)
+                    P.actualizar_sitemap()
+                    self.assertEqual(leer(sitemap), nuevo)
 
 
 if __name__ == "__main__":

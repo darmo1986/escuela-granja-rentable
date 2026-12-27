@@ -4,6 +4,7 @@ titulo_seo: "Gallina Caneluda do Catolé: origen y tamaño del huevo"
 descripcion: "La Caneluda do Catolé es una gallina criolla de Bahía, Brasil, de patas largas y doble propósito. Destaca por el tamaño del huevo en una muestra estudiada."
 categoria: razas
 fecha: 2026-12-03
+actualizado: 2026-12-26
 borrador: false
 slug: "caneluda-do-catole"
 ---
