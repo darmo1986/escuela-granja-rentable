@@ -51,3 +51,14 @@ f = fixture(true);assert.equal(f.timers.size,0);assert.equal(f.pause.textContent
 f.pause.onclick();assert.equal(f.timers.size,1);
 f.events['gr-pais']();assert.equal(f.slides[0].inert,false);
 console.log('PASS: first slide, inert slides, offscreen pause/resume, hidden tab, keyboard wrap and focus, manual pause, reduced motion and country reset.');
+
+// El título de portada debe seguir visible cuando la primera diapositiva queda inerte.
+const home = fs.readFileSync(path.join(__dirname, '../../index.html'), 'utf8');
+const heroBlock = home.match(/<section[^>]*\bdata-hero\b[^>]*>[\s\S]*?<\/section>/)[0];
+assert.equal((home.match(/<h1\b/g) || []).length, 1);
+assert.match(heroBlock, /^<section[^>]*>\s*<h1 id="inicio-titulo">/);
+assert.equal((heroBlock.match(/progreso se guarda/gi) || []).length, 1);
+assert.equal((heroBlock.match(/<div class="gr-slide is-active"/g) || []).length, 1);
+const panels = (heroBlock.match(/\bdata-slide\s/g) || []).length;
+assert.ok(panels > 1);
+assert.equal(panels, (heroBlock.match(/\bdata-hero-dot\s/g) || []).length);
