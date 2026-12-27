@@ -2393,6 +2393,20 @@ def ld_noticia(noticia, canonical):
             + '<script type="application/ld+json">' + json_seguro(migas) + "</script>")
 
 
+SECCION_NOTICIAS_GUIA = '''
+<h2>Cómo elegimos y contamos las noticias</h2>
+<p>Cada noticia que publicamos se apoya en la fuente que enlazamos en el propio texto: comunicados de organismos oficiales, de las administraciones y de medios de comunicación. La contamos en corto, con la imagen que la acompaña, pensando en el pequeño criador que necesita entender qué ha pasado sin leer un informe entero. Los temas que seguimos son los precios y el mercado del huevo y de las aves, la sanidad aviar —con especial atención a los brotes como la gripe aviar—, la normativa y las ayudas, y las ferias y concursos de razas, tanto en España como en Latinoamérica.</p>
+<p>Una noticia cuenta lo que ha pasado. El cómo actuar ante esa información se desarrolla aparte, en las guías y los artículos del sitio, que enlazamos desde la propia noticia siempre que existen. Así se separa la actualidad del manejo cotidiano: primero se sabe qué ha ocurrido y, después, se consulta la guía práctica que lo desarrolla paso a paso.</p>
+<h2>Preguntas frecuentes</h2>
+<h3>¿De dónde sale la información de cada noticia?</h3>
+<p>De la fuente que aparece enlazada en la propia noticia: el comunicado, la administración o el medio que publicó el dato. Si quieres comprobar un dato o ampliar algo, ahí tienes el punto de partida.</p>
+<h3>¿Cada cuánto se publican las noticias?</h3>
+<p>A diario. La página se actualiza con la actualidad del día: lo que ha ocurrido y lo que la gente está buscando en ese momento.</p>
+<h3>¿Una noticia sustituye a una guía práctica?</h3>
+<p>No. La noticia informa de lo que ha pasado; la guía desarrolla el manejo paso a paso. Son dos piezas distintas y complementarias: una informa y la otra acompaña.</p>
+'''
+
+
 def ld_noticias():
     migas = {
         "@context": "https://schema.org",
@@ -2444,7 +2458,7 @@ def pagina_noticias(noticias, incluir_borradores=False):
         listado = ('<p class="blog-vacio">La redacción está en marcha y la primera noticia llega enseguida. '
                    'Mientras tanto, tienes los <a href="/blog/">artículos</a> y las '
                    '<a href="/guias.html">guías prácticas</a>.</p>')
-    return hero + "\n" + listado + "\n" + BLOQUE_COMUNIDAD
+    return hero + "\n" + listado + "\n" + SECCION_NOTICIAS_GUIA + "\n" + BLOQUE_COMUNIDAD
 
 
 def actualizar_portada_noticias(html, noticias):
