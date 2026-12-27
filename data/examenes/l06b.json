@@ -127,15 +127,15 @@
     },
     {
       "id": 11,
-      "pregunta": "El número de gallinas vivas cambió durante un período. Para calcular la puesta por gallina y día, ¿entre qué divides los huevos del período antes de multiplicar por cien?",
+      "pregunta": "En el ejemplo de la clase hubo 10 gallinas durante tres días y 9 durante los cuatro siguientes. Se recogieron 47 huevos en total, incluido uno roto. ¿Cuál fue el porcentaje de puesta por gallina y día, redondeado a un decimal?",
       "opciones": [
-        "El número de gallinas que había el último día",
-        "La suma de las gallinas que pusieron huevo cada día",
-        "La suma de las gallinas vivas de cada día del período",
-        "El número inicial de gallinas multiplicado por los días"
+        "69,7 %",
+        "67,1 %",
+        "71,2 %",
+        "74,6 %"
       ],
       "correcta": 2,
-      "explicacion": "Cada día se cuentan todas las gallinas vivas, incluidas las que no pusieron. Usar el número inicial durante todo el período corresponde a otra medida."
+      "explicacion": "Hubo 10 × 3 + 9 × 4 = 66 gallinas-día. El huevo roto también se puso. Al dividir 47 entre 66 y multiplicar por 100 se obtiene 71,2 %. Para contar los huevos enteros se usa otra cifra, 46."
     },
     {
       "id": 12,

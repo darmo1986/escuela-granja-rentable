@@ -1,0 +1,30 @@
+/* El índice y las lecturas comparten las tarjetas y los colores del curso. */
+#gallos, .gallos [id] { scroll-margin-top: 9rem; }
+.avance-extra, #gallos .st { font-size: .94rem; font-weight: 700; }
+#gallos { margin-top: 2rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+#gallos .kicker, .gallos .kicker { margin-bottom: .35rem; }
+#gallos h2, .gallos h1 { margin-top: 0; }
+#gallos .lrow { gap: 0; }
+#gallos .code { margin-right: .65rem; }
+#gallos .lt { min-width: 0; overflow-wrap: anywhere; }
+#gallos .st { display: block; white-space: normal; color: var(--g); margin-top: .35rem; }
+#gallos .locked .lrow { opacity: 1; background: #f4f5f2; color: #48554a; }
+#gallos .locked .st { color: #6d5713; }
+.gallos { overflow-wrap: anywhere; }
+.gallos .atajos, .gallos .pn { display: flex; flex-wrap: wrap; gap: 0; }
+.gallos .atajos a, .gallos .pn a {
+  display: inline-flex; align-items: center; min-height: 44px; margin: 0 .45rem .45rem 0; padding: .5rem .85rem;
+  color: var(--g); background: var(--gl); border: 1px solid var(--line);
+  font-weight: 700; border-radius: .75rem;
+}
+.gallos .texto { padding: .5rem clamp(1rem, 4vw, 2rem) 1.25rem; }
+.gallos .referencias { border-bottom: 1px solid var(--line); padding-bottom: .6rem; }
+.gallos details { font: 1rem/1.55 system-ui, sans-serif; }
+.gallos summary { min-height: 44px; padding: .6rem 0; color: var(--g); cursor: pointer; font-weight: 700; }
+.gallos li { margin-bottom: .6rem; }
+.gallos ol, .gallos ul { padding-left: 1.3rem; }
+.gallos .ejercicio { border-left: 5px solid var(--gold); }
+.gallos .ejercicio details { padding: .3rem .9rem; background: var(--gl); border-radius: .75rem; }
+.gallos a:focus-visible, .gallos summary:focus-visible, #gallos a:focus-visible {
+  outline: 3px solid var(--g); outline-offset: 3px;
+}
