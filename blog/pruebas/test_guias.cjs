@@ -17,6 +17,18 @@ const library=fs.readFileSync(path.join(root,'guias.html'),'utf8');
 const links=[...library.matchAll(/data-guide href="([^"]+)"/g)].map(m=>m[1]);
 assert.equal(links.length,new Set(links).size);
 assert(library.includes(links.length+' guías disponibles'));
+// Maquinaria es accesible desde Guías, pero queda fuera del sitemap y del índice del blog.
+const maquinaria='material-profesional/maquinaria-avicola-profesional.html';
+assert(links.includes(maquinaria));
+assert(!library.includes('Equipos · 1 de 10'));
+const ficha=fs.readFileSync(path.join(root,maquinaria),'utf8');
+assert(ficha.includes('name="robots" content="noindex,follow"'));
+assert(ficha.includes('rel="canonical" href="https://granjarentable.com/'+maquinaria+'"'));
+assert(ficha.includes('href="/guias.html"'));
+for (const file of ['sitemap.xml','blog/index.html']){
+  assert(!fs.readFileSync(path.join(root,file),'utf8').includes(maquinaria),file);
+}
+
 for (const name of ['forraje-hidroponico-gallinas','margen-docena-recogida-reparto','conversion-alimenticia-pollos-engorde']){
   assert(links.includes('blog/'+name+'.html'));
   assert(fs.readdirSync(path.join(root,'_articulos')).some(f=>f.endsWith('-'+name+'.md')));
