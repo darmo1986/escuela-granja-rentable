@@ -342,27 +342,27 @@
     },
     {
       "id": 29,
-      "pregunta": "En los tres últimos días de incubación de la gallina, ¿qué haces con la humedad?",
+      "pregunta": "En el tramo final de la incubación de gallina se abre la máquina repetidamente para ver si nacen los pollitos. ¿Qué efecto sobre la humedad advierte Mississippi State?",
       "opciones": [
-        "La subes al menos al 65 % y evitas abrir la máquina",
-        "La bajas al 30 %",
-        "La dejas en el 58–60 % y abres cada hora",
-        "Quitas toda el agua"
+        "Se pierde humedad al abrir justo cuando conviene conservarla",
+        "La humedad aumenta siempre al entrar aire de la sala",
+        "La humedad se mantiene constante si la temperatura está programada",
+        "La apertura solo afecta a la humedad antes de detener el volteo"
       ],
       "correcta": 0,
-      "explicacion": "Del día 1 al 18 la HR orientativa es 58–60 %. En los tres últimos días sube al menos al 65 % y no conviene abrir."
+      "explicacion": "La apertura deja escapar humedad. La guía Hatching Quality Chicks recomienda evitar las aperturas durante los tres últimos días."
     },
     {
       "id": 30,
-      "pregunta": "¿Cuántos días dura la incubación de la gallina y desde qué día se para el volteo?",
+      "pregunta": "Una incubadora mantiene activo el volteo automático el día 20 de una tanda de gallina. Según la tabla de Mississippi State, ¿qué ajuste se pasó por alto?",
       "opciones": [
-        "28 días, y se voltea hasta el día 25",
-        "21 días, y no se voltea desde el día 18",
-        "17 días, y no se voltea desde el día 10",
-        "14 días, y no se voltea desde el día 7"
+        "Programar el primer volteo al empezar el día 20",
+        "Detener el volteo al terminar el día 18",
+        "Mantener el volteo hasta que nazca el último pollito",
+        "Prolongar el volteo hasta el día 25"
       ],
       "correcta": 1,
-      "explicacion": "Gallina: 21 días. El lockdown es el tramo final: sin volteo desde el día 18, más humedad y mínima apertura."
+      "explicacion": "La tabla para gallina indica unos 21 días de incubación y ningún volteo después del día 18. El día 20 ya corresponde al tramo sin volteo."
     },
     {
       "id": 31,
@@ -426,15 +426,15 @@
     },
     {
       "id": 36,
-      "pregunta": "Antes de meter la primera tanda, ¿qué comprobación recomienda la L03?",
+      "pregunta": "En la prueba en vacío, la temperatura y la humedad son estables, pero la bandeja automática no se mueve. ¿Qué falta antes de dar por buena la incubadora?",
       "opciones": [
-        "Sacarla de la caja y llenarla el mismo día",
-        "Mirar solo el color de la carcasa",
-        "Dejarla al sol para que coja calor",
-        "Una prueba en vacío de unas 48 horas: temperatura, humedad y volteo"
+        "Confirmar únicamente que la pantalla se enciende",
+        "Aceptar la prueba porque la temperatura es estable",
+        "Aumentar la cantidad de huevos de la primera tanda",
+        "Comprobar el mecanismo de volteo y verificar que funciona y se puede detener"
       ],
       "correcta": 3,
-      "explicacion": "Si falla en vacío, fallará con huevos. Al comprar, la lección pide estabilidad de temperatura, sondas, volteo que se pueda parar y un plan por si se va la luz."
+      "explicacion": "La prueba en vacío de L03 incluye el volteo. Una lectura estable de temperatura y humedad no demuestra que la bandeja se mueva ni que el volteo pueda detenerse."
     },
     {
       "id": 37,
@@ -570,15 +570,15 @@
     },
     {
       "id": 48,
-      "pregunta": "¿Cuándo se retira el alimento antes del sacrificio?",
+      "pregunta": "Un registro solo incluye el tiempo sin alimento en la nave antes de la captura. ¿Qué falta para obtener el tiempo total de retirada según Ross?",
       "opciones": [
-        "No se retira en ningún momento",
-        "Tres días antes, y también el agua",
-        "24 horas antes, sin dejar agua",
-        "Entre 8 y 12 horas antes, nunca más de 12, y el agua sigue hasta la carga"
+        "Solo el tiempo de captura",
+        "Solo el trayecto por carretera",
+        "El transporte y la espera, sin contar la captura",
+        "La captura, el transporte y la espera en la planta"
       ],
       "correcta": 3,
-      "explicacion": "Ross cuenta carga y transporte dentro de esas 8–12 horas. La directiva no permite retirarlo más de 12 horas antes. El agua se mantiene."
+      "explicacion": "El esquema de la página 43 del manual Ross de 2025 suma las cuatro etapas. Contar solo el tiempo en la nave deja fuera las otras tres."
     },
     {
       "id": 49,

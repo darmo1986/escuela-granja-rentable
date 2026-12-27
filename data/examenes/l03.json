@@ -53,15 +53,15 @@
     },
     {
       "id": 5,
-      "pregunta": "¿Cuántos días dura la incubación de un huevo de gallina y desde qué día se para el volteo?",
+      "pregunta": "Según la tabla de Mississippi State para gallina, ¿cuánto dura la incubación y cuándo termina el volteo?",
       "opciones": [
         "28 días; volteo hasta el 25",
-        "21 días; sin voltear desde el 18",
+        "Unos 21 días, sin volteo después del día 18",
         "17 días; sin voltear desde el 10",
         "14 días; sin voltear desde el 7"
       ],
       "correcta": 1,
-      "explicacion": "Gallina: 21 días; no voltear desde el día 18 (lockdown)."
+      "explicacion": "En la columna de gallina, el período orientativo es de 21 días. Al completar el día 18 terminan los volteos."
     },
     {
       "id": 6,

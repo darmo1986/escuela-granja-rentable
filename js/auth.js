@@ -749,8 +749,12 @@
     notaFav.textContent = ultimoError || "";
   }
 
-  function leccionesAprobadas(curso) {
-    return Object.keys(curso || {}).filter(function (k) { return curso[k] && curso[k].aprobado; }).length;
+  function resumenCurso(curso) {
+    function aprobada(id) { return curso && curso[id] && curso[id].aprobado; }
+    var principales = ["l01", "l02", "l03", "l04a", "l04b"].filter(aprobada).length;
+    var extras = ["l05a", "l05b", "l05c", "l06a", "l06b", "l06c"].filter(aprobada).length;
+    return "Lecciones principales aprobadas: " + principales + " de 5. Complementarias aprobadas: " + extras +
+      (aprobada("final") ? ". Examen final aprobado." : ". Examen final pendiente.");
   }
 
   function pintarCuenta() {
@@ -777,7 +781,7 @@
       (ultimoError ? '<p class="auth-error">' + esc(ultimoError) + "</p>" : "") +
       '<form id="cuenta-apodo"><label>Apodo de la cuenta<input name="apodo" maxlength="40" value="' + esc(usuarioActual.nombre) + '" autocomplete="nickname"></label><button class="btn sec" type="submit">Guardar apodo</button></form>' +
       '<p><button type="button" class="btn sec" id="cuenta-salir">Salir</button></p>' +
-      "<h2>Curso</h2><p>El curso es gratis. Si entras, tu avance se guarda en tu cuenta. Llevas " + leccionesAprobadas(bloque.curso) + " lecciones aprobadas.</p>" +
+      "<h2>Curso</h2><p>El curso es gratis. Si entras, tu avance se guarda en tu cuenta. " + resumenCurso(bloque.curso) + "</p>" +
       "<h2>Cálculos</h2>" + (calcs ? "<ul>" + calcs + "</ul>" : "<p>Todavía no guardaste ninguno. En la calculadora, el botón «Guardar en mi cuenta».</p>") +
       "<h2>Fichas guardadas</h2>" + (favs ? "<ul>" + favs + "</ul>" : "<p>En una ficha de enfermedades, «Guardar ficha».</p>");
     document.getElementById("cuenta-salir").addEventListener("click", salir);

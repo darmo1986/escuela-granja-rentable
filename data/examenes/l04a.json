@@ -150,15 +150,15 @@
     },
     {
       "id": 13,
-      "pregunta": "¿Cuándo se retira el alimento antes del sacrificio?",
+      "pregunta": "¿Qué intervalo total de retirada del alimento usa como referencia el manual Ross de 2025 antes del procesamiento?",
       "opciones": [
-        "No se retira",
-        "Tres días antes",
-        "24 horas antes, y también el agua",
-        "Entre 8 y 12 horas antes (nunca más de 12 h, según la Directiva), con agua hasta la carga"
+        "Solo el tiempo que dure el transporte",
+        "Tres días completos",
+        "Las 24 horas previas al inicio de la captura",
+        "Entre 8 y 12 horas en total"
       ],
       "correcta": 3,
-      "explicacion": "Ross: 8–12 h contando carga y transporte; la Directiva prohíbe retirarlo más de 12 h antes. El agua se mantiene."
+      "explicacion": "Ross incluye en el cálculo el tiempo en la nave sin alimento, la captura, el viaje y la espera en planta. Es una referencia de manejo sujeta a la normativa local."
     },
     {
       "id": 14,
@@ -174,15 +174,15 @@
     },
     {
       "id": 15,
-      "pregunta": "¿A qué altura debe ir el borde del comedero de plato o de tolva?",
+      "pregunta": "Según la figura 5.8 del manual Ross, ¿cómo ajustas el borde de un comedero de plato a medida que crecen los pollos?",
       "opciones": [
-        "Da igual la altura",
-        "A un metro del suelo",
-        "A la altura del lomo (parte alta de la pechuga) del pollo, ajustándolo según crece",
-        "En el suelo, enterrado en la cama"
+        "Lo mantienes a la misma altura desde el primer día",
+        "Lo sitúas por encima de la cabeza",
+        "Lo ajustas a la altura de la parte superior de la pechuga",
+        "Lo entierras en la cama"
       ],
       "correcta": 2,
-      "explicacion": "Ross: borde a la altura de la parte alta de la pechuga; demasiado bajo derrama y demasiado alto impide comer."
+      "explicacion": "El manual Ross de 2025, páginas 61 y 62, usa la parte superior de la pechuga como referencia para facilitar el acceso y reducir el derrame."
     },
     {
       "id": 16,
