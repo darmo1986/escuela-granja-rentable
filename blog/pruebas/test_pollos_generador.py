@@ -45,18 +45,33 @@ class CatalogoPollosTest(unittest.TestCase):
                 self.assertNotIn("Sin dato fiable", html)
                 self.assertNotIn("Sin datos de conversión", html)
 
+    def test_fechas_de_fichas_y_sitemap(self):
+        piezas = self.razas.piezas_plantilla("pollos")
+        sitemap = leer(RAIZ / "sitemap.xml")
+        for slug in P.ORDEN:
+            with self.subTest(slug=slug):
+                ruta = f"pollos/{slug}.html"
+                fecha = self.medios[slug].get("dateModified", P.FECHA_INICIAL)
+                self.assertIn(f"<loc>{P.SITIO}/{ruta}</loc><lastmod>{fecha}</lastmod>", sitemap)
+                generado = P.pagina(slug, self.fichas[slug], self.medios[slug], piezas, self.razas)
+                for html in (leer(RAIZ / ruta), generado):
+                    self.assertIn(f'"datePublished": "{P.FECHA_INICIAL}"', html)
+                    self.assertIn(f'"dateModified": "{fecha}"', html)
+
     def test_sitemap_anade_solo_la_url_que_falta(self):
         original = leer(RAIZ / "sitemap.xml")
         with tempfile.TemporaryDirectory() as ruta, patch.object(P, "RAIZ", Path(ruta)):
             sitemap = P.RAIZ / "sitemap.xml"
-            url = f"<url><loc>{P.SITIO}/pollos/kuroiler.html</loc><lastmod>2026-11-10</lastmod></url>"
+            fecha = self.medios["kuroiler"]["dateModified"]
+            url = f"<url><loc>{P.SITIO}/pollos/kuroiler.html</loc><lastmod>{fecha}</lastmod></url>"
+            self.assertIn(url, original)
             sin_url = original.replace(url + "\n", "")
             sitemap.write_text(sin_url, encoding="utf-8")
-            P.actualizar_sitemap()
+            P.actualizar_sitemap(self.medios)
             nuevo = leer(sitemap)
             self.assertEqual(nuevo.count(url), 1)
             self.assertEqual(nuevo.replace(url + "\n", ""), sin_url)
-            P.actualizar_sitemap()
+            P.actualizar_sitemap(self.medios)
             self.assertEqual(leer(sitemap), nuevo)
 
 

@@ -18,6 +18,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parents[2]
 FUENTE = Path(__file__).resolve().parent
 SITIO = "https://granjarentable.com"
+FECHA_INICIAL = "2026-11-10"
 ORDEN = [
     "ross-708",
     "cobb-500",
@@ -240,8 +241,8 @@ def pagina(slug, cuerpo, medio, piezas, razas):
         "@context": "https://schema.org", "@type": "Article",
         "headline": f"{h1}: ficha de pollo de engorde",
         "description": desc, "inLanguage": "es",
-        "image": img_abs, "datePublished": "2026-11-10",
-        "dateModified": medio.get("dateModified", "2026-11-10"),
+        "image": img_abs, "datePublished": FECHA_INICIAL,
+        "dateModified": medio.get("dateModified", FECHA_INICIAL),
         "mainEntityOfPage": url,
         "author": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
         "publisher": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
@@ -387,14 +388,16 @@ def enlazar_razas(texto):
     return texto
 
 
-def actualizar_sitemap():
+def actualizar_sitemap(medios):
     sm = RAIZ / "sitemap.xml"
     s = sm.read_text(encoding="utf-8")
-    rutas = ["pollos-engorde.html"] + [f"pollos/{slug}.html" for slug in ORDEN]
-    faltan = [ruta for ruta in rutas if f"<loc>{SITIO}/{ruta}</loc>" not in s]
+    fechas = {"pollos-engorde.html": FECHA_INICIAL}
+    for slug in ORDEN:
+        fechas[f"pollos/{slug}.html"] = medios[slug].get("dateModified", FECHA_INICIAL)
+    faltan = [ruta for ruta in fechas if f"<loc>{SITIO}/{ruta}</loc>" not in s]
     if not faltan:
         return
-    bloque = "\n".join(f"<url><loc>{SITIO}/{ruta}</loc><lastmod>2026-11-10</lastmod></url>" for ruta in faltan)
+    bloque = "\n".join(f"<url><loc>{SITIO}/{ruta}</loc><lastmod>{fechas[ruta]}</lastmod></url>" for ruta in faltan)
     nuevo, n = re.subn(r"</urlset>", lambda m: bloque + "\n" + m[0], s, count=1)
     if n != 1:
         raise SystemExit("sitemap sin cierre de urlset")
@@ -499,7 +502,7 @@ def main():
             pagina(slug, fichas[slug], medios[slug], piezas, razas), encoding="utf-8")
     hub.write_text(texto_hub, encoding="utf-8")
     catalogo.write_text(texto_catalogo, encoding="utf-8")
-    actualizar_sitemap()
+    actualizar_sitemap(medios)
     comprobar(medios, fichas)
     print(f"{len(ORDEN)} fichas de pollo")
 
