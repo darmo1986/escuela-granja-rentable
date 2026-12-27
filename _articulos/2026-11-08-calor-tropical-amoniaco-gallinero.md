@@ -30,7 +30,7 @@ Hay otra humedad que conviene revisar por separado. Es la del material que cubre
 
 ## Sigue el agua hasta la última gallina
 
-Con calor puede aumentar la demanda de agua. En el [boletín técnico de Hy-Line sobre el suministro de agua a ponedoras](https://www.hyline.com/Upload/Resources/TU%20HEAT%20SPN.pdf#page=3), la revisión incluye el caudal, el funcionamiento de los bebederos y el espacio disponible. Una cantidad fija por ave tomada de otro lote puede quedarse corta. Mantén agua limpia y fresca disponible en todo momento.
+Con calor puede aumentar la demanda de agua. En el [boletín técnico de Hy-Line sobre estrés por calor en ponedoras](https://www.hyline.com/Upload/Resources/TU%20HEAT%20SPN.pdf#page=3), la revisión incluye el caudal, el funcionamiento de los bebederos y el espacio disponible. Una cantidad fija por ave tomada de otro lote puede quedarse corta. Mantén agua limpia y fresca disponible en todo momento.
 
 - Comprueba que llegue agua a los puntos más alejados cuando varias aves beben a la vez. Un depósito lleno confirma la reserva, pero todavía falta comprobar la entrega.
 - Mira si la sombra sigue cubriendo los puntos de bebida por la tarde. Si las aves se aglomeran, revisa si todas pueden acercarse y si conviene repartir los bebederos en varias zonas frescas, como [propone la Universidad de Arizona](https://extension.arizona.edu/news/managing-chickens-extreme-heat).
