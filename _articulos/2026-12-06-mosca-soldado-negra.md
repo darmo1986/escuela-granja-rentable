@@ -86,4 +86,4 @@ Para comparar otros ingredientes puedes volver al [índice de proteína y forraj
 
 ## Vídeo relacionado
 
-Este mismo tema está en vídeo en el canal: [Mosca soldado negra sin cagarla](https://www.youtube.com/watch?v=YICOV2i7utw) (Granja Rentable, YouTube).
+Para ver cómo se crían las larvas, consulta [Mosca soldado negra, la proteína viva que puedes criar para tus gallinas](https://www.youtube.com/watch?v=YICOV2i7utw) (Granja Rentable, YouTube).
