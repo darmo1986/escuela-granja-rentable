@@ -138,15 +138,15 @@
     },
     {
       "id": 12,
-      "pregunta": "Para estar preparado ante un confinamiento por gripe aviar, ¿qué recomienda la L02 en el parque?",
+      "pregunta": "Una granja española de ponedoras de nueva instalación, sujeta al artículo 5.e del Real Decreto 637/2021, da acceso continuo al exterior. ¿Qué debe prever ante un posible confinamiento sanitario?",
       "opciones": [
-        "Quitar la valla mientras dure la alerta",
-        "Soltar las aves para que se dispersen",
-        "Bajar la valla a 50 cm para que puedan salir",
-        "Tener una zona techada o cubierta con red, para dejarlas dentro sin contacto con aves silvestres"
+        "Solo un cerramiento perimetral que controle el acceso de personas",
+        "Únicamente una red que cubra una parte del parque",
+        "Un espacio protegido para una parte del lote y el resto al aire libre",
+        "Instalaciones para confinar al lote completo y protegerlo del contacto con animales silvestres"
       ],
       "correcta": 3,
-      "explicacion": "Con una zona cubierta las aves pueden quedarse dentro. Quien vende tiene el vallado obligatorio (RD 637/2021)."
+      "explicacion": "El artículo 5.e exige capacidad para todas las aves. La previsión del plan de contingencia se refiere a explotaciones ya existentes sin superficie suficiente. La regla del perímetro se trata aparte en el artículo 6.12.a."
     },
     {
       "id": 13,

@@ -31,7 +31,7 @@
     },
     {
       "id": 3,
-      "pregunta": "La producción disminuye durante varios días sin signos graves. ¿Qué revisión inicial es más completa?",
+      "pregunta": "Para interpretar una pequeña variación de puesta en el registro ordinario, sin señales de alarma, ¿qué información de manejo conviene comparar?",
       "opciones": [
         "Agua, consumo de pienso, luz, edad, muda, estrés y posibles pérdidas de huevos",
         "Solo el horario de recogida",
@@ -39,7 +39,7 @@
         "Solo la edad, sin comprobar cambios recientes"
       ],
       "correcta": 0,
-      "explicacion": "La reducción puede tener varias causas; los registros y la revisión del manejo orientan la investigación."
+      "explicacion": "El registro permite comparar cambios de manejo y pérdidas de huevos. Una caída importante sin causa conocida o la aparición de signos graves requiere valoración veterinaria. Véase el artículo 18 del Reglamento (UE) 2016/429."
     },
     {
       "id": 4,
@@ -175,15 +175,15 @@
     },
     {
       "id": 15,
-      "pregunta": "La puesta cae bruscamente y aparecen dificultad respiratoria y mortalidad. ¿Qué debes hacer?",
+      "pregunta": "En el caso de estudio, la puesta cae bruscamente y se registran dificultad respiratoria y muertes inesperadas. ¿Qué permite concluir el registro?",
       "opciones": [
-        "Esperar al siguiente registro semanal",
-        "Atribuirlo a la muda sin consultar",
-        "Modificar únicamente la iluminación",
-        "Avisar urgentemente al veterinario y no tratar por cuenta propia"
+        "La coincidencia de los signos confirma por sí sola una enfermedad específica",
+        "El descenso de puesta basta para atribuir todos los cambios a la muda",
+        "En España, la sospecha de influenza aviar solo se comunica tras confirmar la causa",
+        "Hay una alerta que requiere valoración veterinaria. En España, la sospecha de influenza aviar se comunica sin demora a la autoridad sanitaria"
       ],
       "correcta": 3,
-      "explicacion": "La combinación de signos graves requiere valoración veterinaria urgente."
+      "explicacion": "La OMSA explica que distintas enfermedades pueden presentar signos parecidos. El registro no establece el diagnóstico. Ante sospecha de influenza aviar, la Orden APA/2442/2006, artículo 7.1.b.4.º, exige el aviso oficial sin demora en España."
     }
   ]
 }

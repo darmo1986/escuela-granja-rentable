@@ -18,15 +18,15 @@
     },
     {
       "id": 2,
-      "pregunta": "Según el RD 637/2021, tras limpiar, desinfectar y desratizar entre lotes, ¿cuánto tiempo mínimo de espera se deja antes del siguiente lote?",
+      "pregunta": "En una nave española de engorde sujeta al artículo 6.7 del Real Decreto 637/2021, las tareas de higiene terminaron después de salir el lote. Se pidieron análisis y el informe sigue pendiente. ¿Qué plazo general consta en la norma?",
       "opciones": [
-        "Solo 24 horas",
-        "Ninguno: se meten pollitos ese mismo día",
-        "12 días (7 si hay analíticas que demuestran la eficacia)",
-        "Seis meses"
+        "Al menos 12 días desde la salida de los pollos",
+        "Al menos 7 días desde la solicitud de los análisis",
+        "Al menos 12 días desde que terminaron las operaciones de higiene exigidas",
+        "Al menos 7 días desde que terminaron las operaciones, aunque falten resultados"
       ],
       "correcta": 2,
-      "explicacion": "El RD 637/2021 exige «todo dentro, todo fuera» y al menos 12 días de espera, reducibles a 7 con analíticas."
+      "explicacion": "El plazo general se cuenta por unidad de producción tras finalizar las operaciones exigidas. Para poder reducirlo hasta un mínimo de 7 días hacen falta resultados que demuestren la eficacia de la limpieza y la desinfección. La solicitud por sí sola no basta."
     },
     {
       "id": 3,
