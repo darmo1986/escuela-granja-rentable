@@ -1,6 +1,6 @@
 ---
 titulo: "Yucatán cierra el brote de gripe aviar AH5N1"
-descripcion: "Agricultura levantó el 24 de diciembre la cuarentena en ocho municipios de Yucatán tras 28 días sin casos: huevo y pollo, seguros."
+descripcion: "México levantó la cuarentena interna en ocho municipios de Yucatán tras 28 días sin nuevos casos de gripe aviar AH5N1 en la avicultura comercial."
 fecha: 2026-12-25
 borrador: false
 imagen: img/blog/noticia-yucatan-gripe-aviar.webp
