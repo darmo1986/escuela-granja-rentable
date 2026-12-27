@@ -9,7 +9,7 @@ borrador: false
 noindex: true
 imagen: "img/blog/grandpas-feeders-standard-comedero-automatico.webp"
 imagen_og: "img/blog/grandpas-feeders-standard-comedero-automatico-og.webp"
-imagen_alt: "Comedero automático de pedal Grandpa's Feeders, variante Standard"
+imagen_alt: "Rótulo «Grandpa's Feeders Standard» en letras blancas sobre fondo verde"
 relacionados:
   - comedero-para-pollitos-como-elegir
   - agua-gallinas-ponedoras-bebederos
