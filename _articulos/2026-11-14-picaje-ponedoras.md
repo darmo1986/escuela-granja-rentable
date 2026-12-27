@@ -17,7 +17,7 @@ relacionados:
 
 Si ves a una gallina arrancarle plumas a otra, fíjate en qué pasa justo después. ¿La segunda se aleja del comedero? ¿La siguen hasta la percha? ¿Otras aves se acercan a picar la misma zona? La respuesta te ayuda a decidir dónde hace falta protegerla y qué parte del gallinero conviene revisar.
 
-**Si hay una herida o las aves siguen atacando a una compañera, impide que continúen picándola y pide ayuda veterinaria de inmediato.** Procura que la afectada tenga un espacio protegido con acceso al agua y al alimento. La [guía de Hy-Line sobre picoteo de plumas](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=31) contempla el resguardo de las aves heridas o perseguidas. Ante una hemorragia aguda o debilidad marcada, busca [atención veterinaria de urgencia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
+**Si hay una herida o las aves siguen atacando a una compañera, impide que continúen picándola y pide ayuda veterinaria de inmediato.** Procura que la afectada tenga un espacio protegido con acceso al agua y al alimento. La [guía de Hy-Line para aves Leghorn libres de jaulas](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=31) contempla el resguardo de las aves heridas o perseguidas. Ante una hemorragia aguda o debilidad marcada, busca [atención veterinaria de urgencia](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
 
 ## Observa el movimiento del pico y la reacción de la otra gallina
 
@@ -58,7 +58,7 @@ Valora con el responsable del lote qué material limpio y apropiado puede usarse
 
 Guarda la [etiqueta del alimento](leer-etiqueta-pienso-aves.html), la fecha de apertura del saco y el registro de lo servido, lo que quedó y lo que se perdió por derrames. Anota si alguien incorporó granos u otros alimentos y si cambió la textura del producto.
 
-La [guía de alimentación de Hy-Line para la etapa de postura](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=22) relaciona la composición de la dieta con lo que consumen las aves y la masa de huevo que producen. Un porcentaje de proteína en el saco no te dice cuánta ración alcanzó a comer la gallina que quedó fuera del comedero. Lleva estos datos al nutricionista avícola antes de modificar la dieta.
+La [sección de la guía de Hy-Line sobre alimentación durante la postura](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=22) relaciona la composición de la dieta con lo que consumen las aves y la masa de huevo que producen. Un porcentaje de proteína en el saco no te dice cuánta ración alcanzó a comer la gallina que quedó fuera del comedero. Lleva estos datos al nutricionista avícola antes de modificar la dieta.
 
 ## Qué registrar para saber si el cambio ayudó
 
@@ -86,7 +86,7 @@ Empieza por la seguridad de las aves y el acceso al agua y al alimento. Después
 
 ### ¿Conviene subir la proteína si aparecen tirones?
 
-No cambies la ración solo por ese dato. Revisa el consumo, la etapa productiva y la composición del alimento con un profesional. La [guía de alimentación durante la postura](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=22) explica qué información se necesita para evaluar la dieta.
+No cambies la ración solo por ese dato. Revisa el consumo, la etapa productiva y la composición del alimento con un profesional. La [sección sobre alimentación de la guía de Hy-Line para aves Leghorn](https://www.hyline.com/filesimages/Hy-Line-Products/Hy-Line-Product-PDFs/NA/Leghorn%20Guide%20Spanish.pdf#page=22) explica qué información se necesita para evaluar la dieta.
 
 ### ¿Cuándo puede volver al grupo una gallina protegida?
 
