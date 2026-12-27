@@ -44,14 +44,14 @@
     peso:'Se necesita el peso promedio medido por codorniz en gramos.',
     tasa:'Ingresa la tasa positiva de tu técnico en m³/h por kg de peso vivo.',
     objetivo:'Indica el caudal total de aire exterior que especifica tu técnico en m³/h.',
-    largo:'Indica el largo interior en metros.', ancho:'Indica el ancho interior en metros.',
-    alto:'Indica la altura interior promedio en metros.',
-    altas:'Cuenta solo aberturas altas, por encima de las aves y de las perchas. Confirma la ubicación o cambia los recuentos.'};
+    largo:'Indica el largo interior en metros. Debe ser mayor que cero.', ancho:'Indica el ancho interior en metros. Debe ser mayor que cero.',
+    alto:'Indica la altura media interior en metros. Debe ser mayor que cero.',
+    altas:'Revisa que solo hayas contado aberturas por encima de las aves y las perchas. Marca la casilla para confirmarlo, incluso si anotaste cero.'};
   for (const lado of ['entrada','salida']) {
-    mensajes[lado] = 'Indica cuántas aberturas altas de ' + lado + ' tienes. Usa 0 si no hay ninguna.';
-    mensajes[lado+'Ancho'] = 'Indica el ancho libre de cada ' + lado + ' en centímetros.';
-    mensajes[lado+'Alto'] = 'Indica la altura libre de cada ' + lado + ' en centímetros.';
-    mensajes[lado+'V'] = 'Anota una velocidad media de ' + lado + ' igual o mayor que cero o deja el campo vacío.';
+    mensajes[lado] = 'Indica cuántas aberturas altas de ' + lado + ' tienes. Usa un número entero y escribe 0 si no hay ninguna.';
+    mensajes[lado+'Ancho'] = 'Escribe el ancho libre de cada ' + lado + ' en centímetros. Debe ser mayor que cero.';
+    mensajes[lado+'Alto'] = 'Escribe el alto libre de cada ' + lado + ' en centímetros. Debe ser mayor que cero.';
+    mensajes[lado+'V'] = 'Anota una velocidad media de ' + lado + ' en m/s igual o mayor que cero o deja el campo vacío.';
   }
   function ajustar(f) {
     const cod = f.especie.value === 'Codornices';

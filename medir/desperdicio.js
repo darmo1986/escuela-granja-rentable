@@ -44,9 +44,9 @@
   }, {
     especie:'Elige gallinas o codornices.', aves:'Indica cuántas aves había al comenzar. Usa un entero mayor que cero.',
     dias:'Indica cuántos días completos mediste. Usa un entero mayor que cero.',
-    avesDia:'Suma los recuentos diarios. Incluye las aves del primer día y al menos una en cada día medido.',
+    avesDia:'En Aves-día, suma los recuentos diarios sin decimales. Si mediste un solo día, anota el recuento inicial. Incluye al menos un ave por cada día adicional.',
     inicio:'Anota el peso inicial en kg. Escribe 0 si empezaste con el comedero vacío.',
-    cargas:'Revisa las recargas. El peso inicial más lo servido debe ser mayor que cero.',
+    cargas:'En Pienso servido nuevo, anota los kg de las recargas o escribe 0 si no hubo. La suma del pienso inicial y las recargas debe ser mayor que cero.',
     resto:'El sobrante debe estar entre cero y el total disponible.',
     descarte:'Revisa el descarte. Debe ser cero o más y, sumado al sobrante, no puede superar lo disponible.',
     precio:'Escribe el precio por kilo en tu moneda, sin símbolos. Puede ser cero.'
