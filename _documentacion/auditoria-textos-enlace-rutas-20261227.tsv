@@ -1,0 +1,550 @@
+ruta	tipo	fuente_principal	enlaces_internos	a_html	fragmento_local	recursos	solo_numeral	nombre_aria	sin_texto_propio	sin_nombre_detectado	tarjetas_con_h3	leer_articulo_sin_titulo	grupos_texto_varios_destinos	textos_repetidos_varios_destinos	grupos_nombre_varios_destinos	cambios_html	cambios_js	notas
+/404.html	HTML	404.html	58	56	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/app-codornices/carne/	HTML	app-codornices/carne/index.html	9	8	1	0	0	0	0	0	0	0	0	—	0	0	0	El banner identifica la guía antes del enlace.
+/app-codornices/huevos/	HTML	app-codornices/huevos/index.html	9	8	1	0	0	0	0	0	0	0	0	—	0	0	0	El banner identifica la guía antes del enlace.
+/app-gallinas/	HTML	app-gallinas/index.html	8	6	2	0	0	0	0	0	0	0	0	—	0	0	0	—
+/app.html	HTML	app.html	89	66	9	14	1	4	9	0	0	0	2	excel | pdf	0	0	0	PDF y Excel con nombre ARIA específico. Ver #963.
+/app/	Salto meta	app/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/aviso-legal.html	HTML	aviso-legal.html	52	50	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/ayudas/	HTML	ayudas/index.html	86	67	19	0	1	0	2	0	0	0	5	comparativas | guías de salud | normativa avícola | preguntas frecuentes | vídeos	5	0	0	El rótulo Guías de salud se conserva en el enlace indirecto de #1131.
+/blog/NOTICIAS.html	Jekyll	blog/NOTICIAS.md	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Manual de Jekyll con enlace de nombre de repositorio a la portada. Decisión de plantilla.
+/blog/acaros-piojos-cama-humeda.html	Artículo	_articulos/2026-11-05-acaros-piojos-cama-humeda.md	79	71	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/agua-gallinas-ponedoras-bebederos.html	Artículo	_articulos/2026-11-09-agua-gallinas-ponedoras-bebederos.md	131	72	59	0	2	0	4	0	3	3	1	leer artículo	1	0	0	Con contexto · granjarentable.com/curso.html
+/blog/agua-gallinas-ponedoras.html	Artículo	_articulos/2026-11-13-agua-gallinas-ponedoras.md	78	71	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/agua-pollos-engorde-bebederos-manejo.html	Artículo	_articulos/2026-12-12-agua-pollos-engorde-bebederos-manejo.md	79	71	8	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/agua-verano-gallinas-calidad-cantidad.html	Artículo	_articulos/2026-10-29-agua-verano-gallinas-calidad-cantidad.md	76	68	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/ajo-cebolla-gallinas-limites.html	Artículo	_articulos/2026-12-09-ajo-cebolla-gallinas-limites.md	75	68	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/alimentacion-aves-edades-mezcladas.html	Artículo	_articulos/2026-11-07-alimentacion-aves-edades-mezcladas.md	80	69	11	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/alimentacion-gallinas-ponedoras.html	Artículo	_articulos/2026-10-23-alimentacion-gallinas-ponedoras.md	98	82	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/alimentacion-gallinas-por-etapas.html	Artículo	_articulos/2026-11-09-alimentacion-gallinas-por-etapas.md	124	73	51	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/alimentacion-gallos-adultos.html	Artículo	_articulos/2026-11-07-alimentacion-gallos-adultos.md	80	69	11	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	3	0	0	Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/alimentacion-pollos-engorde-fases.html	Artículo	_articulos/2026-11-07-alimentacion-pollos-engorde-fases.md	81	69	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	3	0	0	Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/alimentacion.html	Categoría	blog/generar.py	224	218	6	0	2	50	51	0	50	0	1	leer artículo	0	0	0	—
+/blog/alimento-casero-vs-balanceado.html	Artículo	_articulos/2026-11-06-alimento-casero-vs-balanceado.md	83	71	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/almacenar-pienso-gallinas.html	Artículo	_articulos/2026-11-07-almacenar-pienso-gallinas.md	77	69	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/aspergilosis-aves.html	Artículo	_articulos/2026-11-01-aspergilosis-aves.md	95	81	14	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	Artículo	_articulos/2026-12-20-avestruces-alimentacion-por-fases-proteina-fibra-calcio.md	103	71	32	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	Artículo	_articulos/2026-12-21-avestruces-carne-piel-plumas-salidas-comerciales.md	86	69	17	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-cercados-altura-materiales-seguridad.html	Artículo	_articulos/2026-12-20-avestruces-cercados-altura-materiales-seguridad.md	106	71	35	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	Artículo	_articulos/2026-12-21-avestruces-clima-lluvia-barro-frio-refugios.md	86	69	17	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	Artículo	_articulos/2026-12-20-avestruces-conservacion-higiene-huevos-fertiles.md	89	69	20	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	Artículo	_articulos/2026-12-20-avestruces-cria-polluelos-primeros-90-dias.md	93	70	23	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	Artículo	_articulos/2026-12-20-avestruces-deformidades-patas-rotacion-tibiotarsal.md	94	69	25	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	Artículo	_articulos/2026-12-20-avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.md	91	69	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	Artículo	_articulos/2026-12-20-avestruces-espacio-por-etapa-criadora-engorde-reproductores.md	109	71	38	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	Artículo	_articulos/2026-12-20-avestruces-forraje-alfalfa-grit-errores-racion.md	105	70	35	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	Artículo	_articulos/2026-12-20-avestruces-impactacion-gastrica-causas-prevencion.md	93	69	24	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	Artículo	_articulos/2026-12-20-avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.md	91	69	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-inversion-inicial-costes-margen-real.html	Artículo	_articulos/2026-12-21-avestruces-inversion-inicial-costes-margen-real.md	86	69	17	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	Artículo	_articulos/2026-12-21-avestruces-limpieza-desinfeccion-objetos-extranos.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	Artículo	_articulos/2026-12-20-avestruces-manejo-fisico-seguro-capucha-corral.md	88	69	19	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	Artículo	_articulos/2026-12-21-avestruces-newcastle-gripe-aviar-protocolo-alerta.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	Artículo	_articulos/2026-12-21-avestruces-parasitos-internos-libyostrongylus-rotacion.md	89	69	20	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	Artículo	_articulos/2026-12-20-avestruces-reproduccion-trios-celo-temporada-puesta.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	Artículo	_articulos/2026-12-21-avestruces-requisitos-legales-registro-matadero-transporte.md	87	69	18	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/azolla-aves.html	Artículo	_articulos/2026-12-06-azolla-aves.md	85	71	14	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/bioseguridad-10-puntos-granja.html	Artículo	_articulos/2026-11-10-bioseguridad-10-puntos-granja.md	87	71	16	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/botiquin-gallinero-que-tener.html	Artículo	_articulos/2026-12-03-botiquin-gallinero-que-tener.md	70	60	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	Artículo	_articulos/2026-11-05-brinsea-ecoglow-600-placa-calor-pollitos.md	74	67	7	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/bronquitis-infecciosa-gallinas.html	Artículo	_articulos/2026-11-01-bronquitis-infecciosa-gallinas.md	95	82	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/buche-agrio-impactado-revisarlo.html	Artículo	_articulos/2026-12-14-buche-agrio-impactado-revisarlo.md	67	59	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/calcio-grit-gallinas-diferencias.html	Artículo	_articulos/2026-11-07-calcio-grit-gallinas-diferencias.md	81	69	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	3	0	0	Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	Artículo	_articulos/2026-12-21-calendario-vacunacion-avicola-engorde-ponedoras-codornices.md	76	58	18	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/calendario-vacunacion-gallinas.html	Artículo	_articulos/2026-10-28-calendario-vacunacion-gallinas.md	74	67	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/calor-tropical-amoniaco-gallinero.html	Artículo	_articulos/2026-11-08-calor-tropical-amoniaco-gallinero.md	79	70	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/cascara-huevos-blandos-rotos.html	Artículo	_articulos/2026-11-07-cascara-huevos-blandos-rotos.md	82	67	15	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/coccidiosis-pollitos.html	Artículo	_articulos/2026-11-01-coccidiosis-pollitos.md	74	67	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-10-errores-principiantes-primer-lote.html	Artículo	_articulos/2026-12-21-codornices-10-errores-principiantes-primer-lote.md	91	69	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-agua-bebederos.html	Artículo	_articulos/2026-11-13-codornices-agua-bebederos.md	80	69	11	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-alimentacion-por-etapas.html	Artículo	_articulos/2026-11-13-codornices-alimentacion-por-etapas.md	83	71	12	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-alojamiento-seguro.html	Artículo	_articulos/2026-11-13-codornices-alojamiento-seguro.md	82	71	11	0	2	0	4	0	3	3	1	leer artículo	1	1	0	—
+/blog/codornices-calor-frio-ventilacion.html	Artículo	_articulos/2026-11-13-codornices-calor-frio-ventilacion.md	77	68	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	Artículo	_articulos/2026-12-21-codornices-coccidiosis-enteritis-ulcerativa-prevencion.md	95	69	26	0	2	0	4	0	3	3	3	leer artículo | preguntas frecuentes | qué es la enteritis ulcerativa	3	0	0	Mismos textos en el índice local, con apartados o niveles distintos. Se conservan encabezados e identificadores.
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	Artículo	_articulos/2026-12-21-codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.md	84	69	15	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-costes-reales-margen-huevos-estuche.html	Artículo	_articulos/2026-12-21-codornices-costes-reales-margen-huevos-estuche.md	91	68	23	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-cuarentena-bioseguridad.html	Artículo	_articulos/2026-11-13-codornices-cuarentena-bioseguridad.md	80	70	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	Artículo	_articulos/2026-12-21-codornices-enfermedades-respiratorias-coriza-amoniaco.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	Artículo	_articulos/2026-12-21-codornices-engorde-carne-ciclo-6-semanas-sacrificio.md	95	68	27	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	Artículo	_articulos/2026-12-21-codornices-fotoperiodo-iluminacion-14-16-horas-puesta.md	90	67	23	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-grupos-picaje.html	Artículo	_articulos/2026-11-13-codornices-grupos-picaje.md	78	69	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	Artículo	_articulos/2026-12-21-codornices-huevos-cascara-blanda-calcio-vitamina-d.md	93	69	24	0	2	0	4	0	3	3	3	enfermedades | leer artículo | preguntas frecuentes	3	0	0	—
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	Artículo	_articulos/2026-12-21-codornices-incubacion-17-dias-temperatura-humedad-volteo.md	89	67	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	Artículo	_articulos/2026-12-21-codornices-jaulas-bateria-vs-aviario-suelo-espacio.md	89	69	20	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-limpieza-cama.html	Artículo	_articulos/2026-11-13-codornices-limpieza-cama.md	79	70	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	Artículo	_articulos/2026-12-21-codornices-muda-estacional-envejecimiento-renovacion-lote.md	95	70	25	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	Artículo	_articulos/2026-12-21-codornices-newcastle-gripe-aviar-protocolo-alerta.md	87	69	18	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-no-ponen-causas.html	Artículo	_articulos/2026-11-29-codornices-no-ponen-causas.md	80	70	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	Pendiente · razas y líneas
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	Artículo	_articulos/2026-12-21-codornices-parasitos-externos-acaros-piojos-higiene.md	89	70	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-ponedoras-cuidados.html	Artículo	_articulos/2026-11-13-codornices-ponedoras-cuidados.md	101	80	21	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-primeros-siete-dias.html	Artículo	_articulos/2026-11-13-codornices-primeros-siete-dias.md	83	71	12	0	2	0	4	0	3	3	1	leer artículo	1	0	0	Pendiente · registro de las codornices de postura
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	Artículo	_articulos/2026-12-21-codornices-razas-lineas-ponedoras-carne-jumbo.md	87	68	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	Artículo	_articulos/2026-12-21-codornices-reproduccion-proporcion-machos-huevos-fertiles.md	95	69	26	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	Artículo	_articulos/2026-12-21-codornices-requisitos-legales-venta-huevos-envasado.md	85	69	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-senales-enfermedad.html	Artículo	_articulos/2026-11-13-codornices-senales-enfermedad.md	80	70	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	Artículo	_articulos/2026-12-21-codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.md	88	67	21	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	Artículo	_articulos/2026-12-21-codornices-splay-leg-patas-abiertas-polluelos-arranque.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	Artículo	_articulos/2026-12-21-codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.md	84	69	15	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/cojera-gallinas-causas-revision.html	Artículo	_articulos/2026-11-26-cojera-gallinas-causas-revision.md	71	60	11	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/colera-aviar-gallinas.html	Artículo	_articulos/2026-11-01-colera-aviar-gallinas.md	91	77	14	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/colibacilosis-aves.html	Artículo	_articulos/2026-11-01-colibacilosis-aves.md	96	83	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/comedero-para-pollitos-como-elegir.html	Artículo	_articulos/2026-11-12-comedero-para-pollitos-como-elegir.md	77	69	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/como-elegir-incubadora.html	Artículo	_articulos/2026-10-19-como-elegir-incubadora.md	83	72	11	0	2	0	4	0	3	3	1	leer artículo	1	0	0	Reserva Grok/#931.
+/blog/comprar-huevos-fertiles-envio.html	HTML	blog/comprar-huevos-fertiles-envio.html	57	55	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/blog/conejos-10-errores-principiantes-granja-conejos.html	Artículo	_articulos/2026-12-21-conejos-10-errores-principiantes-granja-conejos.md	92	70	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	Artículo	_articulos/2026-12-21-conejos-agua-bebederos-chupete-higiene-tuberias.md	91	67	24	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	Artículo	_articulos/2026-12-21-conejos-alimentacion-pienso-heno-fibra-agua-etapas.md	91	67	24	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	Artículo	_articulos/2026-12-21-conejos-coccidiosis-enteropatias-diarrea-prevencion.md	87	70	17	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	Artículo	_articulos/2026-12-21-conejos-costes-reales-margen-granja-cunicultura.md	84	69	15	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	Artículo	_articulos/2026-12-21-conejos-destete-gazapos-30-35-dias-estres-digestivo.md	97	68	29	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	Artículo	_articulos/2026-12-21-conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.md	96	68	28	0	2	0	4	0	3	3	4	leer artículo | preguntas frecuentes | signos | transmisión	4	0	0	Mismos textos en el índice local, con apartados o niveles distintos. Se conservan encabezados e identificadores.
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	Artículo	_articulos/2026-12-21-conejos-engorde-cebo-conversion-peso-sacrificio.md	94	68	26	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	Artículo	_articulos/2026-12-21-conejos-estres-calor-verano-ventilacion-enfriamiento.md	96	69	27	0	2	0	4	0	3	3	3	leer artículo | preguntas frecuentes | salud	3	0	0	—
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	Artículo	_articulos/2026-12-21-conejos-jaula-vs-suelo-parque-bienestar-comparativa.md	84	69	15	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	Artículo	_articulos/2026-12-21-conejos-jaulas-conejeras-medidas-suelo-reposapatas.md	88	67	21	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	Artículo	_articulos/2026-12-21-conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.md	94	68	26	0	2	0	4	0	3	3	3	leer artículo | preguntas frecuentes | salud	3	0	0	—
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	Artículo	_articulos/2026-12-21-conejos-parto-nidal-cuidados-gazapos-primera-semana.md	95	68	27	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	Artículo	_articulos/2026-12-21-conejos-pasteurelosis-respiratoria-rinitis-ventilacion.md	86	68	18	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	Artículo	_articulos/2026-12-21-conejos-razas-carne-neozelandes-californiano-hibridos.md	86	68	18	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	Artículo	_articulos/2026-12-21-conejos-reproduccion-monta-gestacion-31-dias-palpacion.md	89	67	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	Artículo	_articulos/2026-12-21-conejos-requisitos-legales-registro-matadero-venta-carne.md	85	69	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	Artículo	_articulos/2026-12-21-conejos-sarna-auricular-pododermatitis-tina-higiene.md	85	69	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	Artículo	_articulos/2026-12-21-conejos-sexaje-identificacion-tatuaje-registro-madres.md	90	69	21	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/construir-gallinero-casero.html	Artículo	_articulos/2026-10-25-construir-gallinero-casero.md	82	70	12	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	Pendiente · criterios de seguridad del alojamiento
+/blog/conversion-alimenticia-pollos-engorde.html	Artículo	_articulos/2026-11-07-conversion-alimenticia-pollos-engorde.md	81	69	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/copas-lilclucker-bebedero-montaje-presion.html	Artículo	_articulos/2026-11-05-copas-lilclucker-bebedero-montaje-presion.md	74	67	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/coriza-infecciosa-moquillo-ojos.html	Artículo	_articulos/2026-12-08-coriza-infecciosa-moquillo-ojos.md	71	61	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/corral-anti-depredadores.html	Artículo	_articulos/2026-11-17-corral-anti-depredadores.md	79	69	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/coste-mantener-10-gallinas.html	Artículo	_articulos/2026-11-21-coste-mantener-10-gallinas.md	77	68	8	1	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/costo-granja-avicola.html	Artículo	_articulos/2026-10-27-costo-granja-avicola.md	88	78	10	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/criar-codornices-desde-cero.html	Artículo	_articulos/2026-11-09-criar-codornices-desde-cero.md	126	72	54	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/criar-gallinas-ponedoras-primer-huevo.html	Artículo	_articulos/2026-12-21-criar-gallinas-ponedoras-primer-huevo.md	102	67	35	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/criar-pollitos-30-dias.html	Artículo	_articulos/2026-10-22-criar-pollitos-30-dias.md	86	70	16	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	Artículo	_articulos/2026-12-21-cuantas-gallinas-necesito-vivir-huevos.md	82	58	24	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/cuantas-gallinas-para-30-huevos.html	Artículo	_articulos/2026-11-03-cuantas-gallinas-para-30-huevos.md	82	71	10	1	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	Artículo	_articulos/2026-10-29-cuanto-cuesta-criar-100-pollos-engorde.md	86	78	8	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/cuanto-cuesta-montar-granja-gallinas.html	Artículo	_articulos/2026-12-21-cuanto-cuesta-montar-granja-gallinas.md	78	57	21	0	2	0	3	0	2	2	2	leer artículo | preguntas frecuentes	2	0	0	Reserva · calculadora de la web
+/blog/cuanto-cuesta-producir-docena-huevos.html	Artículo	_articulos/2026-11-09-cuanto-cuesta-producir-docena-huevos.md	127	74	53	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/cuanto-dura-un-saco-de-pienso.html	Artículo	_articulos/2026-11-30-cuanto-dura-un-saco-de-pienso.md	86	73	13	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/cuantos-nidales-para-gallinas.html	HTML	blog/cuantos-nidales-para-gallinas.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/blog/cuarentena-gallinas-nuevas.html	Artículo	_articulos/2026-11-16-cuarentena-gallinas-nuevas.md	80	70	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/cucaracha-dubia.html	Artículo	_articulos/2026-12-06-cucaracha-dubia.md	80	71	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/cuidados-codornices.html	Categoría	blog/generar.py	157	152	5	0	2	27	28	0	27	0	1	leer artículo	0	0	0	—
+/blog/densidad-pollos-engorde-metro.html	Artículo	_articulos/2026-11-24-densidad-pollos-engorde-metro.md	81	73	8	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/dos-gallos-gallinero.html	Artículo	_articulos/2026-11-13-dos-gallos-gallinero.md	76	68	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/elegir-gallo-reproductor.html	Artículo	_articulos/2026-11-13-elegir-gallo-reproductor.md	78	70	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/empezar-con-10-gallinas-ponedoras.html	Artículo	_articulos/2026-11-09-empezar-con-10-gallinas-ponedoras.md	109	68	41	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/enfermedad-marek-gallinas.html	Artículo	_articulos/2026-11-01-enfermedad-marek-gallinas.md	89	76	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/enfermedad-newcastle-gallinas.html	Artículo	_articulos/2026-11-01-enfermedad-newcastle-gallinas.md	89	76	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/enfermedades-comunes-gallinas.html	Artículo	_articulos/2026-10-24-enfermedades-comunes-gallinas.md	84	69	15	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/enriquecimiento-gallinero-aburrimiento.html	Artículo	_articulos/2026-11-25-enriquecimiento-gallinero-aburrimiento.md	78	68	10	0	2	0	4	0	3	3	1	leer artículo	2	0	0	Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/errores-pollitos-al-nacer.html	Artículo	_articulos/2026-10-21-errores-pollitos-al-nacer.md	80	67	13	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/espolones-gallo-cuidado-recorte.html	Artículo	_articulos/2026-11-30-espolones-gallo-cuidado-recorte.md	77	70	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	Pendiente · introducir aves nuevas | Pendiente · criterios de selección
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	Artículo	_articulos/2026-11-05-farm-innovators-hb-60p-bebedero-calefactable.md	74	67	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/forraje-hidroponico-gallinas.html	Artículo	_articulos/2026-12-03-forraje-hidroponico-gallinas.md	79	71	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/forraje-verde-hidroponico.html	Artículo	_articulos/2026-12-06-forraje-verde-hidroponico.md	83	74	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/fotoperiodo-gallinas-ponedoras.html	Artículo	_articulos/2026-10-30-fotoperiodo-gallinas-ponedoras.md	78	70	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/frio-pollos-engorde-calor-manejo.html	Artículo	_articulos/2026-12-05-frio-pollos-engorde-calor-manejo.md	78	70	8	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/gallina-clueca-quitar-cluequez.html	Artículo	_articulos/2026-12-15-gallina-clueca-quitar-cluequez.md	85	70	15	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gallina-clueca-vs-incubadora.html	Artículo	_articulos/2026-10-24-gallina-clueca-vs-incubadora.md	87	74	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallinas-criollas.html	Artículo	_articulos/2026-11-11-gallinas-criollas.md	81	69	12	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallinas-de-guinea-pintadas.html	Artículo	_articulos/2026-12-26-gallinas-de-guinea-pintadas.md	87	67	20	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallinas-invierno-frio-luz-agua.html	Artículo	_articulos/2026-11-25-gallinas-invierno-frio-luz-agua.md	79	68	11	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallinas-ponedoras.html	Categoría	blog/generar.py	193	186	7	0	2	38	39	0	38	0	1	leer artículo	0	0	0	—
+/blog/gallinas-por-gallo.html	Artículo	_articulos/2026-11-13-gallinas-por-gallo.md	77	69	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallinas-solo-maiz.html	Artículo	_articulos/2026-11-07-gallinas-solo-maiz.md	80	68	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gallinero-casero-medidas-plano-errores.html	Artículo	_articulos/2026-12-21-gallinero-casero-medidas-plano-errores.md	87	60	27	0	2	0	3	0	2	2	2	gallinas ponedoras | leer artículo	2	0	0	Reserva · gallinas ponedoras
+/blog/gallo-agresivo-personas.html	Artículo	_articulos/2026-11-13-gallo-agresivo-personas.md	75	67	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallo-necesario-huevos.html	Artículo	_articulos/2026-11-13-gallo-necesario-huevos.md	78	70	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallo-revision-salud.html	Artículo	_articulos/2026-11-13-gallo-revision-salud.md	76	68	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallo-viejo-relevo-reproductor.html	Artículo	_articulos/2026-12-15-gallo-viejo-relevo-reproductor.md	78	71	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallos-calor-verano.html	Artículo	_articulos/2026-11-13-gallos-calor-verano.md	75	67	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallos-frio-invierno.html	Artículo	_articulos/2026-11-13-gallos-frio-invierno.md	76	68	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gallos.html	Categoría	blog/generar.py	110	104	6	0	2	12	13	0	12	0	1	leer artículo	0	0	0	—
+/blog/gansos-10-errores-principiantes-primer-lote.html	Artículo	_articulos/2026-12-21-gansos-10-errores-principiantes-primer-lote.md	92	70	22	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	Artículo	_articulos/2026-12-21-gansos-agua-bebederos-estanques-higiene-sin-barro.md	89	67	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	Artículo	_articulos/2026-12-21-gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.md	87	67	20	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	Artículo	_articulos/2026-12-21-gansos-arranque-ansarones-primera-semana-temperatura-agua.md	88	67	21	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	Artículo	_articulos/2026-12-21-gansos-botulismo-aspergilosis-pododermatitis-prevencion.md	85	69	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	Artículo	_articulos/2026-12-21-gansos-clima-frio-calor-sombra-proteccion-invierno.md	85	69	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	Artículo	_articulos/2026-12-21-gansos-costes-reales-margen-carne-huevos-estacionales.md	85	69	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	Artículo	_articulos/2026-12-21-gansos-deficiencia-niacina-ala-de-angel-prevencion.md	94	69	25	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	Artículo	_articulos/2026-12-21-gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.md	94	69	25	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	Artículo	_articulos/2026-12-21-gansos-engorde-carne-desplumado-semana-optima-sacrificio.md	86	70	16	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	Artículo	_articulos/2026-12-21-gansos-espacio-pradera-refugio-cercados-depredadores.md	90	68	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	Artículo	_articulos/2026-12-21-gansos-gripe-aviar-newcastle-aves-silvestres-alerta.md	85	69	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	Artículo	_articulos/2026-12-21-gansos-guardianes-desbroce-herbicida-natural-limites.md	95	68	27	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	Artículo	_articulos/2026-12-21-gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.md	96	68	28	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	Artículo	_articulos/2026-12-21-gansos-limpieza-cama-ventilacion-vacio-sanitario.md	96	68	28	0	2	0	4	0	3	3	3	leer artículo | preguntas frecuentes | salud	3	0	0	—
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	Artículo	_articulos/2026-12-21-gansos-parasitos-internos-amidostomum-rotacion-pastos.md	85	69	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	Artículo	_articulos/2026-12-21-gansos-razas-toulouse-embden-chino-romano-comparativa.md	86	68	18	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	Artículo	_articulos/2026-12-21-gansos-reproduccion-proporcion-machos-temporada-nidales.md	92	68	24	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	Artículo	_articulos/2026-12-21-gansos-vs-patos-comparativa-pastoreo-carne-manejo.md	84	69	15	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/gastos-gallinero-registro-simple.html	Artículo	_articulos/2026-12-06-gastos-gallinero-registro-simple.md	79	70	9	0	2	0	4	0	3	3	1	leer artículo	2	0	0	Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/govee-h5075-higrometro-bluetooth-limites.html	Artículo	_articulos/2026-11-05-govee-h5075-higrometro-bluetooth-limites.md	74	67	7	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/grandpas-feeders-comedero-pedal-guia.html	Artículo	_articulos/2026-11-05-grandpas-feeders-comedero-pedal-guia.md	71	67	4	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/grillo-domestico-acheta.html	Artículo	_articulos/2026-12-06-grillo-domestico-acheta.md	80	71	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gripe-aviar-gallinas.html	Artículo	_articulos/2026-11-01-gripe-aviar-gallinas.md	91	77	14	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/guia-completa-codornices-rentabilidad-negocio.html	Artículo	_articulos/2026-12-21-guia-completa-codornices-rentabilidad-negocio.md	90	70	20	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/guia-completa-cria-avestruces.html	Artículo	_articulos/2026-12-20-guia-completa-cria-avestruces.md	101	70	31	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/guia-completa-cria-conejos-cunicultura.html	Artículo	_articulos/2026-12-21-guia-completa-cria-conejos-cunicultura.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/guia-completa-cria-gansos-ocas.html	Artículo	_articulos/2026-12-21-guia-completa-cria-gansos-ocas.md	89	70	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/guia-completa-cria-patos.html	Artículo	_articulos/2026-12-20-guia-completa-cria-patos.md	102	71	31	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/guia-completa-cria-pavos.html	Artículo	_articulos/2026-12-20-guia-completa-cria-pavos.md	102	73	29	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/gumboro-pollitos.html	Artículo	_articulos/2026-11-01-gumboro-pollitos.md	90	77	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/gusano-de-la-harina.html	Artículo	_articulos/2026-12-06-gusano-de-la-harina.md	89	70	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/harris-farms-nurture-right-360-guia.html	Artículo	_articulos/2026-11-05-harris-farms-nurture-right-360-guia.md	74	67	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/huevos-azules-verdes-razas.html	Artículo	_articulos/2026-11-25-huevos-azules-verdes-razas.md	81	73	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	Artículo	_articulos/2026-12-07-huevos-codorniz-recoger-limpiar-conservar.md	79	70	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/huevos-doble-yema-raros.html	Artículo	_articulos/2026-11-25-huevos-doble-yema-raros.md	78	68	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/huevos-fertiles-guardar-antes-incubar.html	Artículo	_articulos/2026-11-25-huevos-fertiles-guardar-antes-incubar.md	77	67	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/huevos-sobrantes-que-hacer.html	Artículo	_articulos/2026-12-10-huevos-sobrantes-que-hacer.md	80	72	8	0	2	0	4	0	3	3	1	leer artículo	2	0	0	Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/huevos-sucios-evitar-limpiar.html	Artículo	_articulos/2026-12-02-huevos-sucios-evitar-limpiar.md	78	70	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/incubacion-dia-a-dia.html	Artículo	_articulos/2026-11-12-incubacion-dia-a-dia.md	82	71	11	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/incubacion.html	Categoría	blog/generar.py	145	138	7	0	2	23	24	0	23	0	1	leer artículo	0	0	0	—
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	Artículo	_articulos/2026-12-21-incubadora-casera-como-hacerla-y-que-funcione.md	105	75	30	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/	Índice	blog/generar.py	109	106	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	—
+/blog/introducir-gallo-nuevo.html	Artículo	_articulos/2026-11-13-introducir-gallo-nuevo.md	76	68	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/juntar-pollitas-gallinas-adultas.html	Artículo	_articulos/2026-12-12-juntar-pollitas-gallinas-adultas.md	79	70	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/langosta-migratoria.html	Artículo	_articulos/2026-12-06-langosta-migratoria.md	89	70	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/laringotraqueitis-gallinas.html	Artículo	_articulos/2026-11-01-laringotraqueitis-gallinas.md	93	80	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/larva-mosca-domestica.html	Artículo	_articulos/2026-12-06-larva-mosca-domestica.md	80	71	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/leer-etiqueta-pienso-aves.html	Artículo	_articulos/2026-11-07-leer-etiqueta-pienso-aves.md	82	73	9	0	2	0	4	0	3	3	1	leer artículo	2	0	0	Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/lenteja-de-agua-lemna.html	Artículo	_articulos/2026-12-06-lenteja-de-agua-lemna.md	84	70	14	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/levante-pollitas-0-18-semanas.html	Artículo	_articulos/2026-10-24-levante-pollitas-0-18-semanas.md	83	71	12	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/limpiar-desinfectar-incubadora-tandas.html	Artículo	_articulos/2026-12-13-limpiar-desinfectar-incubadora-tandas.md	78	70	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/lombrices-gallinas.html	Artículo	_articulos/2026-11-15-lombrices-gallinas.md	79	69	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/lombriz-roja-californiana.html	Artículo	_articulos/2026-12-06-lombriz-roja-californiana.md	79	71	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/malla-land-guard-media-pulgada-gallinero.html	Artículo	_articulos/2026-11-05-malla-land-guard-media-pulgada-gallinero.md	74	67	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	Artículo	_articulos/2026-11-05-manna-pro-fresh-flakes-cama-pino-aves.md	74	67	7	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/margen-docena-recogida-reparto.html	Artículo	_articulos/2026-11-24-margen-docena-recogida-reparto.md	76	69	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/mejores-razas-gallinas-ponedoras.html	Artículo	_articulos/2026-10-26-mejores-razas-gallinas-ponedoras.md	86	73	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/mezclar-pienso-maiz-proporciones.html	Artículo	_articulos/2026-12-16-mezclar-pienso-maiz-proporciones.md	77	69	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/micoplasmosis-aviar.html	Artículo	_articulos/2026-11-01-micoplasmosis-aviar.md	91	78	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/moringa-para-aves.html	Artículo	_articulos/2026-12-06-moringa-para-aves.md	91	71	20	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/mosca-soldado-negra.html	Artículo	_articulos/2026-12-06-mosca-soldado-negra.md	81	71	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/muda-gallinas-otono.html	Artículo	_articulos/2026-10-31-muda-gallinas-otono.md	76	68	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/negocio-gallinas-ornamentales.html	Artículo	_articulos/2026-11-13-negocio-gallinas-ornamentales.md	81	69	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/negocio-gallinaza-compostada.html	Artículo	_articulos/2026-11-13-negocio-gallinaza-compostada.md	80	67	12	1	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/negocio-gallos-exposicion.html	Artículo	_articulos/2026-11-13-negocio-gallos-exposicion.md	81	69	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/negocio-incubacion-por-encargo.html	Artículo	_articulos/2026-11-13-negocio-incubacion-por-encargo.md	80	68	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/negocio-kits-gallineros.html	Artículo	_articulos/2026-11-13-negocio-kits-gallineros.md	80	68	12	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/negocio-talleres-visitas-gallinas.html	Artículo	_articulos/2026-11-13-negocio-talleres-visitas-gallinas.md	77	69	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/negocio-venta-huevos-consumo.html	Artículo	_articulos/2026-11-13-negocio-venta-huevos-consumo.md	81	71	10	0	2	0	4	0	3	3	2	calculadora de rentabilidad | leer artículo	2	0	0	—
+/blog/negocio-venta-huevos-fertiles.html	Artículo	_articulos/2026-11-13-negocio-venta-huevos-fertiles.md	78	69	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/negocio-venta-pollitas-recria.html	Artículo	_articulos/2026-11-13-negocio-venta-pollitas-recria.md	78	69	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/negocio-venta-pollitos-genetica.html	Artículo	_articulos/2026-11-13-negocio-venta-pollitos-genetica.md	81	70	11	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/negocios-con-gallinas.html	Categoría	blog/generar.py	179	173	6	0	2	35	36	0	35	0	1	leer artículo	0	0	0	—
+/blog/nidos-gallinas-ponedoras.html	Artículo	_articulos/2026-11-25-nidos-gallinas-ponedoras.md	81	71	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/ovoscopia-huevos-fertilizados.html	Artículo	_articulos/2026-10-20-ovoscopia-huevos-fertilizados.md	77	67	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/pagina-10.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-11.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-12.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-13.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-14.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-15.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-16.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	2	0	0	Paginación excluida de cambios. | Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/pagina-17.html	Paginación	blog/generar.py	104	101	3	0	2	0	12	0	11	11	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-18.html	Paginación	blog/generar.py	104	101	3	0	2	0	12	0	11	11	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-19.html	Paginación	blog/generar.py	104	101	3	0	2	0	12	0	11	11	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-2.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-20.html	Paginación	blog/generar.py	104	101	3	0	2	0	12	0	11	11	1	leer artículo	2	0	0	Paginación excluida de cambios. | Se repite el nombre de la foto en tarjetas con títulos diferentes.
+/blog/pagina-21.html	Paginación	blog/generar.py	104	101	3	0	2	0	12	0	11	11	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-22.html	Paginación	blog/generar.py	104	101	3	0	2	0	12	0	11	11	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-23.html	Paginación	blog/generar.py	104	101	3	0	2	0	12	0	11	11	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-24.html	Paginación	blog/generar.py	104	101	3	0	2	0	12	0	11	11	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-25.html	Paginación	blog/generar.py	103	100	3	0	2	0	12	0	11	11	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-3.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-4.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-5.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-6.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-7.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-8.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/pagina-9.html	Paginación	blog/generar.py	107	104	3	0	2	0	13	0	12	12	1	leer artículo	1	0	0	Paginación excluida de cambios.
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	Artículo	_articulos/2026-12-20-patos-agua-bebederos-sin-encharcar-rejilla-drenaje.md	107	69	38	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	Artículo	_articulos/2026-12-20-patos-alimentacion-por-fases-niacina-pellet.md	103	70	33	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	Artículo	_articulos/2026-12-20-patos-arranque-criadora-temperatura-primeras-semanas.md	94	69	25	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	Artículo	_articulos/2026-12-20-patos-botulismo-aguas-estancadas-prevencion.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-costes-margen-engorde-carne-desplumado.html	Artículo	_articulos/2026-12-21-patos-costes-margen-engorde-carne-desplumado.md	86	69	17	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/patos-costes-margen-venta-huevos-pato.html	Artículo	_articulos/2026-12-21-patos-costes-margen-venta-huevos-pato.md	86	69	17	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	Artículo	_articulos/2026-12-20-patos-deficiencia-niacina-patitos-prevencion.md	93	69	24	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	Artículo	_articulos/2026-12-20-patos-enteritis-viral-peste-pato-bioseguridad.md	91	69	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-errores-comunes-agua-pienso-cama.html	Artículo	_articulos/2026-12-21-patos-errores-comunes-agua-pienso-cama.md	91	69	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-espacio-refugio-cercados-depredadores.html	Artículo	_articulos/2026-12-20-patos-espacio-refugio-cercados-depredadores.md	89	69	20	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	Artículo	_articulos/2026-12-21-patos-forrajeo-huerta-estanques-sistemas-integrados.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	Artículo	_articulos/2026-12-21-patos-gripe-aviar-aves-silvestres-bioseguridad.md	86	69	17	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	Artículo	_articulos/2026-12-20-patos-incubacion-28-dias-vs-35-dias-muscovy.md	90	69	21	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	Artículo	_articulos/2026-12-20-patos-limpieza-cama-ventilacion-control-humedad.md	89	68	21	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	Artículo	_articulos/2026-12-20-patos-pododermatitis-bumblefoot-ala-de-angel.md	90	69	21	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	Artículo	_articulos/2026-12-20-patos-razas-carne-pekin-vs-muscovy-criollo.md	116	71	45	0	2	0	4	0	3	3	4	inconvenientes | leer artículo | pollos de engorde | preguntas frecuentes	4	0	0	Mismos textos en el índice local, con apartados o niveles distintos. Se conservan encabezados e identificadores.
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	Artículo	_articulos/2026-12-20-patos-razas-ponedoras-khaki-campbell-corredor-indio.md	113	71	42	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	Artículo	_articulos/2026-12-21-patos-reproduccion-proporcion-machos-huevos-fertiles.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	Artículo	_articulos/2026-12-21-patos-vs-gallinas-ponedoras-comparativa-real.md	86	69	17	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	Artículo	_articulos/2026-12-20-pavos-alimentacion-por-fases-proteina-aminoacidos.md	106	73	33	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	Artículo	_articulos/2026-12-20-pavos-arranque-primera-semana-temperatura-agua.md	115	73	42	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	Artículo	_articulos/2026-12-20-pavos-cama-viruta-humedad-pododermatitis.md	93	69	24	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	Artículo	_articulos/2026-12-20-pavos-coccidiosis-sintomas-cama-prevencion.md	93	69	24	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	Artículo	_articulos/2026-12-21-pavos-comederos-bebederos-altura-desperdicio.md	89	69	20	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/pavos-costes-reales-margen-lote-navidad.html	Artículo	_articulos/2026-12-21-pavos-costes-reales-margen-lote-navidad.md	86	69	17	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	Artículo	_articulos/2026-12-20-pavos-enfermedades-respiratorias-sinusitis-aspergilosis.md	99	69	30	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-errores-principiantes-primer-lote.html	Artículo	_articulos/2026-12-21-pavos-errores-principiantes-primer-lote.md	91	69	22	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	Artículo	_articulos/2026-12-20-pavos-espacio-por-ave-nave-parque-cercado.md	104	71	33	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	Artículo	_articulos/2026-12-21-pavos-estres-calor-verano-ventilacion-agua.md	92	69	23	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	Artículo	_articulos/2026-12-20-pavos-forraje-pasto-grit-alimentacion-mixta.md	90	69	21	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	Artículo	_articulos/2026-12-20-pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.md	89	69	20	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	Artículo	_articulos/2026-12-20-pavos-histomoniasis-cabeza-negra-prevencion.md	107	70	37	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	Artículo	_articulos/2026-12-20-pavos-incubacion-28-dias-temperatura-humedad.md	92	69	23	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	Artículo	_articulos/2026-12-21-pavos-limpieza-vacio-sanitario-desinfeccion-nave.md	91	69	22	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	Artículo	_articulos/2026-12-21-pavos-peso-semanal-conversion-cuando-sacrificar.md	87	69	18	0	2	0	4	0	3	3	3	leer artículo | pollos de engorde | preguntas frecuentes	3	0	0	—
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	Artículo	_articulos/2026-12-20-pavos-picaje-canibalismo-causas-prevencion.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	Artículo	_articulos/2026-12-21-pavos-problemas-patas-splay-leg-cojeras.md	88	69	19	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	Artículo	_articulos/2026-12-20-pavos-reproduccion-natural-proporcion-machos-nidales.md	90	69	21	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pedidos-semanales-huevos-lista-espera.html	Artículo	_articulos/2026-11-24-pedidos-semanales-huevos-lista-espera.md	79	69	8	2	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/peso-pollos-engorde-seguimiento.html	Artículo	_articulos/2026-11-27-peso-pollos-engorde-seguimiento.md	77	70	7	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	Pendiente · conversión del lote
+/blog/picaje-ponedoras.html	Artículo	_articulos/2026-11-14-picaje-ponedoras.md	86	70	16	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pienso-casero-gallinas-ponedoras.html	Artículo	_articulos/2026-12-21-pienso-casero-gallinas-ponedoras.md	87	64	23	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/pienso-iniciador-pollitos.html	Artículo	_articulos/2026-11-07-pienso-iniciador-pollitos.md	82	73	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/piojos-acaro-rojo-tabla.html	Artículo	_articulos/2026-11-23-piojos-acaro-rojo-tabla.md	74	67	7	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	Artículo	_articulos/2026-12-21-pollo-engorde-semana-a-semana-peso-consumo-conversion.md	87	65	22	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/pollos-de-engorde.html	Categoría	blog/generar.py	197	191	6	0	2	40	41	0	40	0	1	leer artículo	0	0	0	—
+/blog/por-que-canta-gallo.html	Artículo	_articulos/2026-11-13-por-que-canta-gallo.md	76	68	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	Artículo	_articulos/2026-10-24-por-que-mis-gallinas-no-ponen-huevos.md	128	84	44	0	2	0	4	0	3	3	4	cómo reconocerlo | leer artículo | preguntas frecuentes | qué hacer paso a paso	4	0	0	Reserva · calculadora de ponedoras y costes | Reserva · calculadora | Mismos textos en el índice local, con apartados o niveles distintos. Se conservan encabezados e identificadores.
+/blog/por-que-no-nacen-errores-incubacion.html	Artículo	_articulos/2026-11-04-por-que-no-nacen-errores-incubacion.md	98	71	27	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/precio-huevo-5-negocios.html	Artículo	_articulos/2026-10-24-precio-huevo-5-negocios.md	87	73	14	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/primer-huevo-pollitas-que-esperar.html	Artículo	_articulos/2026-12-11-primer-huevo-pollitas-que-esperar.md	78	70	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	Artículo	_articulos/2026-11-09-problemas-gallinero-picaje-huevos-rotos-humedad.md	118	70	48	0	2	0	4	0	3	3	3	leer artículo | qué puedes observar | qué revisar	3	0	0	Mismos textos en el índice local, con apartados o niveles distintos. Se conservan encabezados e identificadores.
+/blog/proteina.html	Artículo	_articulos/2026-12-06-proteina.md	99	86	13	0	2	0	4	0	3	3	2	leer artículo | preguntas frecuentes	2	0	0	—
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	Artículo	_articulos/2026-12-22-puedo-vender-huevos-gallinas-requisitos-paises.md	97	53	44	0	2	0	2	0	1	1	1	preguntas frecuentes	1	0	0	—
+/blog/pullorosis-tifosis-salmonela.html	Artículo	_articulos/2026-11-01-pullorosis-tifosis-salmonela.md	89	76	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/que-tiene-mi-gallina-guia-sintomas.html	Artículo	_articulos/2026-12-21-que-tiene-mi-gallina-guia-sintomas.md	133	111	22	0	2	0	4	0	3	3	1	leer artículo	1	0	0	Reserva Grok/#931.
+/blog/ratas-gallinero-control-seguro.html	Artículo	_articulos/2026-11-25-ratas-gallinero-control-seguro.md	77	67	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	Artículo	_articulos/2026-11-25-razas-pollos-engorde-cobb-ross-camperos.md	77	67	10	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/reducir-desperdicio-pienso.html	Artículo	_articulos/2026-11-07-reducir-desperdicio-pienso.md	84	75	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/registros-granja-avicola.html	Artículo	_articulos/2026-10-29-registros-granja-avicola.md	81	71	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	Artículo	_articulos/2026-10-29-renovar-lotes-ponedoras-pollos-engorde.md	82	73	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/reposicion-descarte-tras-muda.html	Artículo	_articulos/2026-11-09-reposicion-descarte-tras-muda.md	84	72	12	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/sacrificio-pollos-engorde-casa.html	Artículo	_articulos/2026-11-25-sacrificio-pollos-engorde-casa.md	77	67	10	0	2	0	4	0	3	3	2	leer artículo | pollos de engorde	2	0	0	—
+/blog/salud.html	Categoría	blog/generar.py	273	266	7	0	2	66	67	0	66	0	1	leer artículo	0	0	0	—
+/blog/sexado-pollitos-gallo-gallina.html	Artículo	_articulos/2026-11-25-sexado-pollitos-gallo-gallina.md	78	68	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/sobras-cocina-gallinas.html	Artículo	_articulos/2026-12-01-sobras-cocina-gallinas.md	78	70	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/supergusano-zophobas.html	Artículo	_articulos/2026-12-06-supergusano-zophobas.md	81	71	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/temperatura-humedad-incubar.html	Artículo	_articulos/2026-10-19-temperatura-humedad-incubar.md	83	74	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/ultimos-dias-incubacion-eclosion.html	Artículo	_articulos/2026-12-04-ultimos-dias-incubacion-eclosion.md	79	70	9	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/vacio-sanitario-gallinero.html	Artículo	_articulos/2026-11-28-vacio-sanitario-gallinero.md	76	68	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/ventilacion-amoniaco-gallinero.html	Artículo	_articulos/2026-12-15-ventilacion-amoniaco-gallinero.md	86	67	19	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/viruela-aviar-gallinas.html	Artículo	_articulos/2026-11-01-viruela-aviar-gallinas.md	91	78	13	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/vitaminas-suplementos-gallinas.html	Artículo	_articulos/2026-11-25-vitaminas-suplementos-gallinas.md	78	68	10	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/volteo-huevos-incubadora.html	Artículo	_articulos/2026-11-24-volteo-huevos-incubadora.md	79	71	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/blog/yema-naranja-que-darles.html	Artículo	_articulos/2026-11-22-yema-naranja-que-darles.md	78	70	8	0	2	0	4	0	3	3	1	leer artículo	1	0	0	—
+/calculadora-espacio.html	Salto meta	calculadora-espacio.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/calculadora-pienso.html	Salto meta	calculadora-pienso.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/calculadora.html	HTML	calculadora.html	61	59	2	0	1	0	1	0	0	0	0	—	0	2	1	—
+/calculadora/	Salto meta	calculadora/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/calculadoras.html	HTML	calculadoras.html	63	56	7	0	1	0	1	0	0	0	0	—	0	1	0	—
+/comparativas.html	HTML	comparativas.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/concurso.html	HTML	concurso.html	50	48	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/condiciones-venta.html	HTML	condiciones-venta.html	57	55	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/contacto.html	HTML	contacto.html	60	58	2	0	1	0	1	0	0	0	0	—	0	0	0	Reserva #929.
+/cookies.html	HTML	cookies.html	51	49	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/criaderos.html	HTML	criaderos.html	118	93	25	0	1	0	1	0	0	0	0	—	0	0	0	—
+/cuenta.html	HTML	cuenta.html	51	49	2	0	1	0	1	0	0	0	0	—	0	0	1	—
+/curso.html	HTML	curso.html	74	71	3	0	1	0	1	0	0	0	0	—	0	2	0	—
+/curso/	Salto meta	curso/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/datos-del-lote/	HTML	datos-del-lote/index.html	71	54	17	0	1	0	1	0	0	0	0	—	0	0	0	—
+/descargas/	HTML	descargas/index.html	70	54	2	14	1	13	1	0	0	0	3	descargar pdf | excel con fórmulas | pdf 1 página	0	0	0	Los cinco «Descargar PDF» llevan el tema en ARIA y en el H2. Ver #963.
+/ebooks.html	Salto meta	ebooks.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/ebooks/	HTML	ebooks/index.html	78	62	9	7	1	0	1	0	0	0	1	abrir la muestra en pdf para ampliar o imprimir	1	0	0	Las siete muestras tienen contexto en su ficha. Ver #921.
+/enfermedades.html	HTML	enfermedades.html	58	56	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/acaro-rojo.html	HTML	enfermedades/acaro-rojo.html	61	58	3	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/bronquitis.html	HTML	enfermedades/bronquitis.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/carencias.html	Salto meta	enfermedades/carencias.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/enfermedades/categoria/carencias.html	HTML	enfermedades/categoria/carencias.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/categoria/digestivas.html	HTML	enfermedades/categoria/digestivas.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/categoria/parasitarias.html	HTML	enfermedades/categoria/parasitarias.html	55	53	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/categoria/patas.html	HTML	enfermedades/categoria/patas.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/categoria/pollitos.html	HTML	enfermedades/categoria/pollitos.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/categoria/puesta.html	HTML	enfermedades/categoria/puesta.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/categoria/respiratorias.html	HTML	enfermedades/categoria/respiratorias.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/categoria/viricas.html	HTML	enfermedades/categoria/viricas.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/coccidiosis.html	HTML	enfermedades/coccidiosis.html	60	58	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/coriza.html	HTML	enfermedades/coriza.html	60	58	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/digestivas.html	Salto meta	enfermedades/digestivas.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/enfermedades/gripe-aviar.html	HTML	enfermedades/gripe-aviar.html	53	51	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/huevo-retenido.html	Salto meta	enfermedades/huevo-retenido.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/enfermedades/	Salto meta	enfermedades/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/enfermedades/lombrices.html	HTML	enfermedades/lombrices.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/marek.html	HTML	enfermedades/marek.html	53	51	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/micoplasma.html	HTML	enfermedades/micoplasma.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/newcastle.html	HTML	enfermedades/newcastle.html	53	51	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/parte-observacion-lote.html	HTML	enfermedades/parte-observacion-lote.html	53	51	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/enfermedades/piojos.html	Salto meta	enfermedades/piojos.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/enfermedades/pododermatitis.html	Salto meta	enfermedades/pododermatitis.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/enfermedades/pollitos.html	Salto meta	enfermedades/pollitos.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/enfermedades/prolapso.html	Salto meta	enfermedades/prolapso.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/enfermedades/sarna-patas.html	Salto meta	enfermedades/sarna-patas.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/examen-final.html	HTML	examen-final.html	51	49	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/faq.html	HTML	faq.html	100	72	28	0	1	0	1	0	0	0	2	curso | enlace a esta respuesta	2	0	0	Cada uno de los 20 enlaces a la respuesta está dentro de su pregunta.
+/guia-empezar.html	HTML	guia-empezar.html	70	63	7	0	1	0	1	0	0	0	0	—	0	1	0	—
+/guia-espacio.html	HTML	guia-espacio.html	58	56	2	0	1	0	1	0	0	0	0	—	0	2	0	—
+/guia-incubadora.html	HTML	guia-incubadora.html	58	56	2	0	1	0	1	0	0	0	0	—	0	3	0	—
+/guias.html	HTML	guias.html	88	86	2	0	1	0	1	0	0	0	0	—	0	1	0	—
+/hoja-registro-puesta.html	HTML	hoja-registro-puesta.html	56	53	2	1	1	0	1	0	0	0	0	—	0	0	0	—
+/incubadora/	Salto meta	incubadora/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/	HTML	index.html	135	132	3	0	1	8	4	0	0	0	0	—	0	0	0	La descarga generada con «descargar el PDF» se presenta tras el formulario y junto al nombre de las hojas. Ver #963.
+/juegos.html	HTML	juegos.html	58	56	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/juegos/	Salto meta	juegos/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l01/	Salto meta	l01/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l02/	Salto meta	l02/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l03/	Salto meta	l03/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l04a/	Salto meta	l04a/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l04b/	Salto meta	l04b/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l05a/	Salto meta	l05a/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l05b/	Salto meta	l05b/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l05c/	Salto meta	l05c/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l06a/	Salto meta	l06a/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l06b/	Salto meta	l06b/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/l06c/	Salto meta	l06c/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/leccion.html	HTML	leccion.html	51	49	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lecciones/l01.html	HTML	lecciones/l01.html	63	61	2	0	1	0	2	0	0	0	0	—	0	0	0	Pendiente · calculadora de costes y densidades | Pendiente · calculadora de densidades
+/lecciones/l02.html	HTML	lecciones/l02.html	56	54	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lecciones/l03.html	HTML	lecciones/l03.html	55	53	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lecciones/l04a.html	HTML	lecciones/l04a.html	56	54	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lecciones/l04b.html	HTML	lecciones/l04b.html	56	54	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lecciones/l05a.html	HTML	lecciones/l05a.html	55	53	2	0	1	0	1	0	0	0	0	—	0	0	0	Reserva #929.
+/lecciones/l05b.html	HTML	lecciones/l05b.html	55	53	2	0	1	0	1	0	0	0	0	—	0	0	0	Reserva #929.
+/lecciones/l05c.html	HTML	lecciones/l05c.html	56	54	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lecciones/l06a.html	HTML	lecciones/l06a.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lecciones/l06b.html	HTML	lecciones/l06b.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lecciones/l06c.html	HTML	lecciones/l06c.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/lista.html	HTML	lista.html	51	49	2	0	1	0	1	0	0	0	0	—	0	0	0	Los enlaces generados a TXT e ICS tienen contexto en el aviso de entrega. Ver #963.
+/material-profesional/alimentacion-automatica.html	HTML	material-profesional/alimentacion-automatica.html	69	58	11	0	1	0	1	0	0	0	0	—	0	0	0	—
+/medir/desperdicio-pienso.html	HTML	medir/desperdicio-pienso.html	13	6	5	2	0	0	1	0	0	0	0	—	0	3	0	—
+/medir/ventilacion-avicola.html	HTML	medir/ventilacion-avicola.html	13	6	5	2	0	0	1	0	0	0	0	—	0	3	0	—
+/normativa-avicola/index.html	HTML	normativa-avicola/index.html	90	51	39	0	1	0	1	0	0	0	0	—	0	0	0	—
+/noticias/ayudas-salmonela-andalucia.html	Noticia	_noticias/2026-12-19-ayudas-salmonela-andalucia.md	61	58	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/noticias/gripe-aviar-nuevas-zonas.html	Noticia	_noticias/2026-12-21-gripe-aviar-nuevas-zonas.md	63	60	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/noticias/gripe-aviar-santona.html	Noticia	_noticias/2026-12-23-gripe-aviar-santona.md	59	56	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/noticias/huevo-colombia-carton-barato.html	Noticia	_noticias/2026-12-22-huevo-colombia-carton-barato.md	59	56	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/noticias/huevo-mexico-navidad.html	Noticia	_noticias/2026-12-20-huevo-mexico-navidad.md	59	56	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/noticias/	Índice	blog/generar.py	83	80	3	0	2	9	10	0	9	0	1	leer la noticia	0	0	0	—
+/noticias/los-angeles-gripe-aviar-mercados.html	Noticia	_noticias/2026-12-26-los-angeles-gripe-aviar-mercados.md	59	56	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/noticias/pollitas-record-minimo.html	Noticia	_noticias/2026-12-24-pollitas-record-minimo.md	59	56	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	Noticia	_noticias/2026-12-25-yucatan-fin-cuarentena-gripe-aviar.md	59	56	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/panel.html	HTML	panel.html	49	47	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/pollos-engorde.html	HTML	pollos-engorde.html	86	84	2	0	1	16	9	0	0	0	3	razas de gallinas | ver la ficha | ver la ficha con vídeo	1	0	0	—
+/pollos/arbor-acres-plus.html	HTML	pollos/arbor-acres-plus.html	62	60	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/pollos/cobb-500.html	HTML	pollos/cobb-500.html	57	55	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/pollos/hubbard-efficiency-plus.html	HTML	pollos/hubbard-efficiency-plus.html	57	55	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/pollos/hubbard-redbro-ja57.html	HTML	pollos/hubbard-redbro-ja57.html	57	55	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/pollos/	Salto meta	pollos/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/pollos/indian-river.html	HTML	pollos/indian-river.html	59	57	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/pollos/kuroiler.html	HTML	pollos/kuroiler.html	57	55	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/pollos/ross-708.html	HTML	pollos/ross-708.html	57	55	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/pollos/sasso.html	HTML	pollos/sasso.html	61	59	2	0	1	0	2	0	0	0	0	—	0	0	0	—
+/preguntas.html	HTML	preguntas.html	51	49	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/preguntas/	Salto meta	preguntas/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/premium.html	HTML	premium.html	56	52	4	0	1	0	1	0	0	0	0	—	0	0	0	—
+/privacidad.html	HTML	privacidad.html	50	48	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/producto/alfombrilla.html	Salto meta	producto/alfombrilla.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/anillas.html	Salto meta	producto/anillas.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/app-pollos-engorde.html	Salto meta	producto/app-pollos-engorde.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/bascula.html	Salto meta	producto/bascula.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/bebedero-campana.html	Salto meta	producto/bebedero-campana.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/bombilla.html	Salto meta	producto/bombilla.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/comedero-tolva.html	Salto meta	producto/comedero-tolva.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/comedero.html	Salto meta	producto/comedero.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/corralito.html	Salto meta	producto/corralito.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/criadora-calor.html	Salto meta	producto/criadora-calor.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/curso-avicultura.html	Salto meta	producto/curso-avicultura.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/ebook-guia-avicultura.html	Salto meta	producto/ebook-guia-avicultura.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/incubadora-24egg-dual.html	Salto meta	producto/incubadora-24egg-dual.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/incubadora-wonegg-48.html	Salto meta	producto/incubadora-wonegg-48.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/	Salto meta	producto/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/medidorph.html	Salto meta	producto/medidorph.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/suplemento.html	Salto meta	producto/suplemento.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/producto/termohigrometro.html	Salto meta	producto/termohigrometro.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/quienes-somos.html	HTML	quienes-somos.html	61	59	2	0	1	0	1	0	0	0	0	—	0	1	0	—
+/razas.html	HTML	razas.html	404	395	9	0	1	61	65	0	0	0	2	ver la ficha | ver la ficha con vídeo	0	0	0	—
+/razas/ameraucana.html	HTML	razas/ameraucana.html	67	65	2	0	1	0	2	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Con contexto · https://granjarentable.com/blog/huevos-azules-verdes-razas.html | Directorio de criaderos. Ver #975.
+/razas/ancona.html	HTML	razas/ancona.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/andaluza-azul.html	HTML	razas/andaluza-azul.html	68	66	2	0	1	0	3	0	0	0	1	guía para empezar tu granja	1	0	0	Directorio de criaderos. Ver #975. | Test de razas. Ver #975.
+/razas/araucana.html	HTML	razas/araucana.html	68	66	2	0	1	0	2	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975. | Test de razas. Ver #975.
+/razas/australorp.html	HTML	razas/australorp.html	66	64	2	0	1	0	2	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975. | Test de razas. Ver #975.
+/razas/ayam-cemani.html	HTML	razas/ayam-cemani.html	65	63	2	0	1	0	2	0	0	0	1	guía para empezar tu granja	1	0	0	Directorio de criaderos. Ver #975.
+/razas/barnevelder.html	HTML	razas/barnevelder.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/bielefelder.html	HTML	razas/bielefelder.html	67	65	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/brahma.html	HTML	razas/brahma.html	66	64	2	0	1	0	2	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975. | Test de razas. Ver #975.
+/razas/bresse.html	HTML	razas/bresse.html	67	65	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/buckeye.html	HTML	razas/buckeye.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/canela-preta.html	HTML	razas/canela-preta.html	71	69	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Pendiente · guía gratuita de Granja Rentable | Directorio de criaderos. Ver #975.
+/razas/caneluda-do-catole.html	HTML	razas/caneluda-do-catole.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/castellana-negra.html	HTML	razas/castellana-negra.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/chantecler.html	HTML	razas/chantecler.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/cochinchina.html	HTML	razas/cochinchina.html	66	64	2	0	1	0	3	0	0	0	1	guía para empezar tu granja	1	0	0	Directorio de criaderos. Ver #975.
+/razas/combatiente-espanol.html	HTML	razas/combatiente-espanol.html	67	65	2	0	1	0	3	0	0	0	1	guía para empezar tu granja	1	0	0	Directorio de criaderos. Ver #975.
+/razas/cornish.html	HTML	razas/cornish.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/cream-legbar.html	HTML	razas/cream-legbar.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/cubalaya.html	HTML	razas/cubalaya.html	66	64	2	0	1	0	3	0	0	0	1	guía para empezar tu granja	1	0	0	Directorio de criaderos. Ver #975.
+/razas/cuello-desnudo.html	HTML	razas/cuello-desnudo.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/delaware.html	HTML	razas/delaware.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/dominique.html	HTML	razas/dominique.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/dorking.html	HTML	razas/dorking.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/eivissenca.html	HTML	razas/eivissenca.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/espanola-cara-blanca.html	HTML	razas/espanola-cara-blanca.html	67	65	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/euskal-oiloa.html	HTML	razas/euskal-oiloa.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/faverolles.html	HTML	razas/faverolles.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/galina-de-mos.html	HTML	razas/galina-de-mos.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/gallina-del-sobrarbe.html	HTML	razas/gallina-del-sobrarbe.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/gallina-empordanesa.html	HTML	razas/gallina-empordanesa.html	67	65	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/gallina-extremena-azul.html	HTML	razas/gallina-extremena-azul.html	67	65	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/gallina-surena.html	HTML	razas/gallina-surena.html	67	65	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/hamburgo.html	HTML	razas/hamburgo.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/houdan.html	HTML	razas/houdan.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/huevos-por-color.html	HTML	razas/huevos-por-color.html	125	123	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/razas/indio-gigante.html	HTML	razas/indio-gigante.html	67	65	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/islandesa.html	HTML	razas/islandesa.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/jersey-giant.html	HTML	razas/jersey-giant.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/leghorn.html	HTML	razas/leghorn.html	67	65	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975. | Test de razas. Ver #975.
+/razas/mallorquina.html	HTML	razas/mallorquina.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/marans.html	HTML	razas/marans.html	65	63	2	0	1	0	2	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/mejores-razas-clima-calido.html	HTML	razas/mejores-razas-clima-calido.html	94	92	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/razas/mejores-razas-doble-proposito.html	HTML	razas/mejores-razas-doble-proposito.html	82	80	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/razas/mejores-razas-patio-pequeno.html	HTML	razas/mejores-razas-patio-pequeno.html	76	74	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/razas/menorquina.html	HTML	razas/menorquina.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/murciana.html	HTML	razas/murciana.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/new-hampshire.html	HTML	razas/new-hampshire.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/orpington.html	HTML	razas/orpington.html	66	64	2	0	1	0	2	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975. | Test de razas. Ver #975.
+/razas/pedresa.html	HTML	razas/pedresa.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/peloco.html	HTML	razas/peloco.html	67	65	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/penedesenca.html	HTML	razas/penedesenca.html	67	65	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/pita-pinta-asturiana.html	HTML	razas/pita-pinta-asturiana.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/plymouth-rock.html	HTML	razas/plymouth-rock.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/polaca.html	HTML	razas/polaca.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/prat.html	HTML	razas/prat.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/rhode-island-red.html	HTML	razas/rhode-island-red.html	66	64	2	0	1	0	2	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975. | Test de razas. Ver #975.
+/razas/sebright.html	HTML	razas/sebright.html	67	65	2	0	1	0	3	0	0	0	1	guía para empezar tu granja	1	0	0	Directorio de criaderos. Ver #975.
+/razas/sedosa-silkie.html	HTML	razas/sedosa-silkie.html	65	63	2	0	1	0	2	0	0	0	1	guía para empezar tu granja	1	0	0	Directorio de criaderos. Ver #975.
+/razas/serama.html	HTML	razas/serama.html	67	65	2	0	1	0	3	0	0	0	1	guía para empezar tu granja	1	0	0	Directorio de criaderos. Ver #975.
+/razas/sussex.html	HTML	razas/sussex.html	66	64	2	0	1	0	2	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975. | Test de razas. Ver #975.
+/razas/utrerana.html	HTML	razas/utrerana.html	66	64	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/valenciana-chulilla.html	HTML	razas/valenciana-chulilla.html	67	65	2	0	1	0	3	0	0	0	1	alimenta bien a tus ponedoras	1	0	0	Directorio de criaderos. Ver #975.
+/razas/welsummer.html	HTML	razas/welsummer.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/razas/wyandotte.html	HTML	razas/wyandotte.html	66	64	2	0	1	0	3	0	0	0	1	cómo hacer tu propio pienso	1	0	0	Directorio de criaderos. Ver #975.
+/recomendados/	Salto meta	recomendados/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/registro-codorniz-carne.html	Salto meta	registro-codorniz-carne.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/registro-codorniz-huevos.html	Salto meta	registro-codorniz-huevos.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/registro.html	HTML	registro.html	54	51	3	0	2	0	1	0	0	0	0	—	0	0	0	—
+/registro/	Salto meta	registro/index.html	1	1	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/test-razas.html	HTML	test-razas.html	56	54	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/tienda.html	HTML	tienda.html	2	2	0	0	0	0	0	0	0	0	0	—	0	0	0	—
+/tsr/tsr-bebederos-gallinas.html	HTML	tsr/tsr-bebederos-gallinas.html	49	47	2	0	1	0	1	0	0	0	0	—	0	0	0	Reserva #929.
+/tsr/tsr-comederos-antirratas.html	HTML	tsr/tsr-comederos-antirratas.html	52	50	2	0	1	0	1	0	0	0	0	—	0	0	0	Reserva #929.
+/tsr/tsr-incubacion-calor-pollitos.html	HTML	tsr/tsr-incubacion-calor-pollitos.html	52	50	2	0	1	0	1	0	0	0	0	—	0	0	0	Reserva #929.
+/videos.html	HTML	videos.html	58	56	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/whatsapp/	Salto meta	whatsapp/index.html	0	0	0	0	0	0	0	0	0	0	0	—	0	0	0	Página de salto excluida de cambios.
+/youtube/alimentacion.html	HTML	youtube/alimentacion.html	74	68	6	0	1	0	1	0	0	0	0	—	0	0	0	—
+/youtube/costes.html	HTML	youtube/costes.html	66	61	5	0	1	0	1	0	0	0	0	—	0	0	0	—
+/youtube/incubacion.html	HTML	youtube/incubacion.html	56	54	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/youtube/	HTML	youtube/index.html	54	52	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/youtube/puesta.html	HTML	youtube/puesta.html	57	55	2	0	1	0	1	0	0	0	0	—	0	0	0	—
+/zona-academica-avicola/	HTML	zona-academica-avicola/index.html	63	52	11	0	1	0	1	0	0	0	0	—	0	0	0	—
+/noticias/america-328-millones-aves-noviembre.html	Noticia	_noticias/2026-12-27-america-328-millones-aves-noviembre.md	59	56	3	0	2	0	1	0	0	0	0	—	0	0	0	—
