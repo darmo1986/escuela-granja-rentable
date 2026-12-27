@@ -1,6 +1,6 @@
 ---
 titulo: "Gripe aviar H5 en mercados de Los Ángeles"
-descripcion: "Los Ángeles prohíbe vender aves vivas al público tras detectar gripe aviar H5 en cinco mercados y en un gallinero de traspatio."
+descripcion: "Tras detectar H5 en cinco mercados y en un gallinero de traspatio, el condado de Los Ángeles prohibió vender aves vivas al público en los mercados."
 fecha: 2026-12-26
 borrador: false
 imagen: img/blog/noticia-los-angeles-gripe-aviar.webp
