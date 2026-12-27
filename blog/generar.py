@@ -82,6 +82,22 @@ CATEGORIAS = (
 )
 CATS = {c[0]: {"nombre": c[1], "slug": c[2], "guia": c[3]} for c in CATEGORIAS}
 SLUGS_CAT = {c[2] for c in CATEGORIAS}
+# El nombre del índice se conserva en las tarjetas y el buscador.
+# La descripción de cabecera también refleja las demás especies del listado.
+DESCRIPCIONES_CATEGORIA = {
+    "ponedoras": (
+        "Guías por nivel sobre nidos, puesta y manejo de gallinas ponedoras. "
+        "También encontrarás lecturas sobre patos ponedores y huevos de pato."
+    ),
+    "engorde": (
+        "Consulta por nivel cómo controlar el peso y el consumo de los pollos de engorde. "
+        "Hay también guías de cría de pavos, patos y conejos."
+    ),
+    "negocios": (
+        "Guías por nivel sobre costes y venta de huevos y pollitos de gallina. "
+        "El índice incluye también la cría de conejos, gansos y avestruces."
+    ),
+}
 ESPECIES = {
     "pollos": "Pollos", "gallinas": "Gallinas", "codornices": "Codornices",
     "patos": "Patos", "pavos": "Pavos", "general": "Avicultura general",
@@ -2396,7 +2412,7 @@ def ld_noticia(noticia, canonical):
 SECCION_NOTICIAS_GUIA = '''
 <h2>Cómo elegimos y contamos las noticias</h2>
 <p>Cada noticia que publicamos se apoya en la fuente que enlazamos en el propio texto: comunicados de organismos oficiales, de las administraciones y de medios de comunicación. La contamos en corto, con la imagen que la acompaña, pensando en el pequeño criador que necesita entender qué ha pasado sin leer un informe entero. Los temas que seguimos son los precios y el mercado del huevo y de las aves, la sanidad aviar —con especial atención a los brotes como la gripe aviar—, la normativa y las ayudas, y las ferias y concursos de razas, tanto en España como en Latinoamérica.</p>
-<p>Una noticia cuenta lo que ha pasado. El cómo actuar ante esa información se desarrolla aparte, en las guías y los artículos del sitio, que enlazamos desde la propia noticia siempre que existen. Así se separa la actualidad del manejo cotidiano: primero se sabe qué ha ocurrido y, después, se consulta la guía práctica que lo desarrolla paso a paso.</p>
+<p>Una noticia cuenta lo que ha pasado. El cómo actuar ante esa información se desarrolla aparte, en las <a href="/guias.html">guías</a> y los <a href="/blog/">artículos</a> del sitio, que enlazamos desde la propia noticia siempre que existen. Así se separa la actualidad del manejo cotidiano: primero se sabe qué ha ocurrido y, después, se consulta la guía práctica que lo desarrolla paso a paso.</p>
 <h2>Preguntas frecuentes</h2>
 <h3>¿De dónde sale la información de cada noticia?</h3>
 <p>De la fuente que aparece enlazada en la propia noticia: el comunicado, la administración o el medio que publicó el dato. Si quieres comprobar un dato o ampliar algo, ahí tienes el punto de partida.</p>
@@ -3066,7 +3082,7 @@ def planificar(raiz, incluir_borradores=False):
             bloque_guias("../"), bloque_curso("../"), anuncio("rect", con_anuncios),
         ] if parte)
         archivos[rel] = envolver(
-            shell, rel, titulo, descripcion, canonical,
+            shell, rel, titulo, DESCRIPCIONES_CATEGORIA.get(clave, descripcion), canonical,
             "index,follow" if indexable else "noindex,follow",
             "website", og_portada, OG_PREDETERMINADA_ALT, ld_categoria(meta) + '<link rel="stylesheet" href="../css/blog-buscar.css"><link rel="stylesheet" href="../css/banners-ventas.css?v=20261127-amazon-shop">',
             contenido, menu_html, pie_html)
