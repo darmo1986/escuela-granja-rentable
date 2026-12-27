@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Siete ebooks activos a 3,00 USD con consentimiento individual y Premium separado."""
 import re
+from html import unescape
 import unittest
 from pathlib import Path
 
@@ -134,13 +135,27 @@ class EbooksVenta(unittest.TestCase):
         bruto = PAGINA.read_text(encoding="utf-8")
         for clave in ("grillos", "mosca-soldado", "gusanos", "plantas-proteicas"):
             self.assertIn(f'id="{clave}"', bruto)  # la ficha sigue en el archivo, comentada
-        datos = json.loads(re.search(r'<script type="application/ld[+]json">(.*?)</script>', bruto, re.S).group(1))
-        productos = [n for n in datos["@graph"] if n["@type"] == "Product"]
-        self.assertEqual(len(productos), 7)
-        for n in productos:
-            self.assertEqual(n["offers"]["price"], "3.00")
-            self.assertEqual(n["offers"]["priceCurrency"], "USD")
-            self.assertEqual(n["offers"]["availability"], "https://schema.org/InStock")
+        bloques = re.findall(r'<script type="application/ld[+]json">(.*?)</script>', bruto, re.S)
+        self.assertEqual(len(bloques), 1)
+        datos = json.loads(bloques[0])
+        self.assertEqual(datos["@type"], "CollectionPage")
+        self.assertNotRegex(bloques[0], r'"@type"\s*:\s*"(?:Product|Offer)"')
+        lista = datos["mainEntity"]
+        self.assertEqual(lista["@type"], "ItemList")
+        elementos = lista["itemListElement"]
+        self.assertEqual(lista["numberOfItems"], 7)
+        self.assertEqual(len(elementos), 7)
+        visibles = re.findall(
+            r'<section class="ebook-venta" id="([^"]+)">.*?<h2[^>]*>(.*?)</h2>',
+            self.html, re.S,
+        )
+        self.assertEqual(
+            [(n["url"], n["name"]) for n in elementos],
+            [("https://granjarentable.com/ebooks/#" + slug, unescape(titulo))
+             for slug, titulo in visibles],
+        )
+        self.assertEqual([n["@type"] for n in elementos], ["ListItem"] * 7)
+        self.assertEqual([n["position"] for n in elementos], list(range(1, 8)))
 
 
 if __name__ == "__main__":
