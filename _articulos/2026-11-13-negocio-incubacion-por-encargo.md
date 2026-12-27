@@ -72,6 +72,8 @@ No prometas un resultado que no controlas. Describe el servicio, sus límites y 
 
 La adecuación depende de su funcionamiento comprobado, capacidad real y del calendario de trabajo. El precio de compra, por sí solo, no demuestra que pueda sostener un servicio comercial.
 
+<!-- fin-faq -->
+
 Compara la capacidad de los equipos y prepara el seguimiento de cada tanda.
 
 - Incubadora Brinsea Ovation 56 EX para 56 huevos de gallina — para incubar tandas de huevos de gallina.
