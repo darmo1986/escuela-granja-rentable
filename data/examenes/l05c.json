@@ -1,0 +1,189 @@
+{
+  "leccion": 8,
+  "codigo": "L05C",
+  "titulo": "Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas",
+  "aprobado_minimo": 10,
+  "nota_version": "Los casos numéricos son ejercicios de lectura de registros. Una docena equivale a 12 huevos.",
+  "preguntas": [
+    {
+      "id": 1,
+      "pregunta": "Dos días seguidos hubo 75 gallinas vivas y se registraron 60 huevos por día. Se vendieron 60 el primer día y 48 el segundo. ¿Qué cambió?",
+      "opciones": [
+        "La puesta diaria bajó al 64 %.",
+        "La puesta siguió en el 80 % y se vendió una docena menos.",
+        "La puesta aumentó porque quedaron huevos sin vender.",
+        "La puesta del segundo día fue del 48 %."
+      ],
+      "correcta": 1,
+      "explicacion": "En ambos días, 60 ÷ 75 × 100 = 80 %. La diferencia de 12 corresponde a ventas. Para explicarla hay que revisar los destinos de los huevos."
+    },
+    {
+      "id": 2,
+      "pregunta": "Del lunes tienes un recuento al cierre. El martes solo tienes el de la mañana. ¿Cómo evitas informar una caída de puesta que quizá no ocurrió?",
+      "opciones": [
+        "Usas los huevos vendidos como recuento de la tarde.",
+        "Duplicas el recuento de la mañana.",
+        "Sustituyes lo que falta por el promedio semanal.",
+        "Marcas el martes como parcial y comparas períodos completos equivalentes."
+      ],
+      "correcta": 3,
+      "explicacion": "El registro distingue una recogida de un día completo. Un dato que falta sigue pendiente y no se anota como cero."
+    },
+    {
+      "id": 3,
+      "pregunta": "Hay una alerta sanitaria en el lote. ¿Qué mensaje aporta hechos verificables al veterinario sin retrasar el aviso?",
+      "opciones": [
+        "Identificación del lote, momento del cambio, signos observados y recuentos disponibles.",
+        "Una enfermedad elegida a partir de la última cifra de ventas.",
+        "El promedio de toda la granja, sin identificar el lote.",
+        "El último informe mensual, sin mencionar el cambio de hoy."
+      ],
+      "correcta": 0,
+      "explicacion": "Comunica de inmediato lo que ya sabes. Separa los datos de las suposiciones e indica qué información falta."
+    },
+    {
+      "id": 4,
+      "pregunta": "Ante una sospecha de influenza aviar, ¿qué diferencia una alerta de un diagnóstico?",
+      "opciones": [
+        "El porcentaje de puesta identifica por sí solo la enfermedad.",
+        "Un registro de vacunación permite descartar la sospecha.",
+        "Los signos justifican evitar el contacto y avisar de inmediato a la autoridad sanitaria y al veterinario, sin dar por confirmada la causa.",
+        "La factura de las pollitas determina si hace falta avisar."
+      ],
+      "correcta": 2,
+      "explicacion": "El SENASA argentino incluye la muerte súbita y la dificultad respiratoria entre las alertas. En cada país se usa el canal oficial correspondiente. La consulta profesional es urgente."
+    },
+    {
+      "id": 5,
+      "pregunta": "El proveedor dice que entregó las pollitas vacunadas, pero el único comprobante identifica otro lote. ¿Cómo queda el registro?",
+      "opciones": [
+        "Como vacunación confirmada por ser del mismo proveedor.",
+        "Como ausencia de vacunación comprobada.",
+        "Como información sin verificar hasta obtener la constancia de ese lote y revisarla con el veterinario.",
+        "Como vacunación confirmada por coincidir la edad."
+      ],
+      "correcta": 2,
+      "explicacion": "Una constancia de otro lote no acredita lo ocurrido en este. Conserva la observación y pide el documento correcto sin rellenar los huecos por deducción."
+    },
+    {
+      "id": 6,
+      "pregunta": "En una carpeta aparecen un plan previsto y un registro de lo realizado. ¿Cuál es la diferencia al revisar la vacunación?",
+      "opciones": [
+        "El plan recoge lo previsto y la constancia vinculada al lote documenta lo realizado.",
+        "El plan acredita que se realizó todo lo previsto.",
+        "Una fecha del plan basta para completar una constancia sin identificar el lote.",
+        "El historial de ventas acredita qué plan se siguió."
+      ],
+      "correcta": 0,
+      "explicacion": "Conviene distinguir lo previsto, lo documentado y lo pendiente. El veterinario y los servicios competentes valoran el contexto sanitario local."
+    },
+    {
+      "id": 7,
+      "pregunta": "El depósito tiene agua, pero algunas aves se agrupan frente a un bebedero que no suministra agua. ¿Qué dato permite comprobar que se recuperó el acceso?",
+      "opciones": [
+        "La capacidad nominal del depósito.",
+        "La lectura del contador general al abrir la jornada.",
+        "La última lectura mensual del contador general.",
+        "Que el agua llega a los puntos afectados y las aves tienen acceso efectivo."
+      ],
+      "correcta": 3,
+      "explicacion": "El depósito indica disponibilidad en origen. Ante una avería hay que asegurar el suministro, corregir el fallo y verificar el servicio donde beben las aves."
+    },
+    {
+      "id": 8,
+      "pregunta": "En dos períodos de igual duración, el contador registró más agua en el segundo. Sin señales de alarma sanitaria, ¿cómo interpretas el dato?",
+      "opciones": [
+        "Cada gallina bebió exactamente el mismo volumen adicional.",
+        "El volumen registrado aumentó. Conviene verificar la lectura y revisar posibles fugas.",
+        "La producción de huevos necesariamente aumentó.",
+        "El registro prueba que todos los bebederos funcionan."
+      ],
+      "correcta": 1,
+      "explicacion": "La medición de agua orienta la revisión. El contador no distingue por sí solo lo que bebieron las aves de lo que pudo perderse."
+    },
+    {
+      "id": 9,
+      "pregunta": "Después de un corte eléctrico, el temporizador muestra el horario programado. ¿Qué falta comprobar para cerrar la incidencia?",
+      "opciones": [
+        "El funcionamiento real de las luces y del equipo afectado, con la hora de la comprobación.",
+        "La hora que figuraba en el programa antes del corte.",
+        "El mensaje de que volvió la corriente en el barrio.",
+        "El horario de iluminación que figura en la ficha del lote."
+      ],
+      "correcta": 0,
+      "explicacion": "El horario guardado describe la programación. Verifica qué funciona realmente y deja constancia de la recuperación del servicio."
+    },
+    {
+      "id": 10,
+      "pregunta": "Había 12 huevos al abrir. Se recogieron 60, se vendieron 48, se usaron 6 en casa y se descartaron 6. Sin otros movimientos, ¿cuántos deben quedar?",
+      "opciones": [
+        "0 huevos.",
+        "6 huevos.",
+        "12 huevos.",
+        "24 huevos."
+      ],
+      "correcta": 2,
+      "explicacion": "El saldo es 12 + 60 − 48 − 6 − 6 = 12 huevos. El saldo inicial también cuenta."
+    },
+    {
+      "id": 11,
+      "pregunta": "Al cierre quedan seis huevos menos de los que indica el registro. ¿Qué anotación es defendible mientras averiguas el motivo?",
+      "opciones": [
+        "Seis ventas en efectivo.",
+        "Seis descartes por rotura.",
+        "Seis huevos destinados al consumo familiar.",
+        "Una diferencia de seis pendiente de comprobar con recuento y movimientos."
+      ],
+      "correcta": 3,
+      "explicacion": "La diferencia señala que el registro y las existencias no coinciden. Asignarla a un destino sin evidencia falsearía las cuentas."
+    },
+    {
+      "id": 12,
+      "pregunta": "En un período cerrado se produjeron 96 huevos y se vendieron 72. ¿Por cuánto divides los costos de producción del período para obtener el costo por docena producida?",
+      "opciones": [
+        "Por 6, las docenas vendidas.",
+        "Por 8, las docenas producidas.",
+        "Por 96, el total de huevos producidos.",
+        "Por 24, la diferencia en huevos."
+      ],
+      "correcta": 1,
+      "explicacion": "96 ÷ 12 = 8 docenas producidas. Dividir por 96 daría el costo por huevo. Las seis docenas vendidas responden a otra pregunta."
+    },
+    {
+      "id": 13,
+      "pregunta": "No había existencias al inicio ni quedaron al cierre. De 96 huevos, 72 se vendieron y 24 se destinaron al hogar. Las ventas deben cubrir todos los costos sin otros ingresos. ¿Qué cálculo corresponde?",
+      "opciones": [
+        "Costo del alimento dividido entre ocho docenas.",
+        "Costo de entrega dividido entre ocho docenas.",
+        "Costos de producción y venta, sin duplicarlos, divididos entre seis docenas vendidas.",
+        "Costos de producción divididos entre 96 huevos."
+      ],
+      "correcta": 2,
+      "explicacion": "Solo 72 ÷ 12 = 6 docenas aportaron ingresos. Se pide cuánto debe recuperar cada una en promedio bajo esas condiciones, no un precio de mercado."
+    },
+    {
+      "id": 14,
+      "pregunta": "Una hoja divide solo el gasto en alimento entre las docenas aprovechables. ¿Qué nombre describe el resultado con precisión?",
+      "opciones": [
+        "Costo de alimento por docena aprovechable.",
+        "Costo total de producción por docena.",
+        "Ganancia por docena vendida.",
+        "Ingreso necesario para cubrir todos los gastos."
+      ],
+      "correcta": 0,
+      "explicacion": "Faltan otras partidas, como el trabajo y la parte del equipo que corresponde al período. El nombre del indicador debe reflejar qué se incluyó."
+    },
+    {
+      "id": 15,
+      "pregunta": "Se produjeron huevos, pero todavía no se vendió ninguno. ¿Qué indicador puedes calcular si conoces los costos de producción del período?",
+      "opciones": [
+        "El ingreso medio por docena vendida, asignándole cero.",
+        "El costo por docena producida, dejando sin calcular el importe por docena vendida.",
+        "El margen por docena vendida, usando los huevos en inventario como ventas.",
+        "El importe por docena vendida, repartiendo el costo entre las aves."
+      ],
+      "correcta": 1,
+      "explicacion": "Hay docenas producidas y se puede calcular su costo. Si se vendieron cero docenas, no hay divisor válido para el promedio por docena vendida."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+/* Cierre de Ponedoras. El índice y la lectura conservan los estilos del curso. */
+#l05c, .cierre-puesta [id] { scroll-margin-top: 9rem; }
+#l05c .lt { min-width: 0; overflow-wrap: anywhere; }
+#l05c .code { margin-right: .65rem; }
+#l05c .st { display: block; margin-top: .3rem; white-space: normal; font-size: .95rem; }
+.cierre-puesta { overflow-wrap: anywhere; }
+.cierre-puesta .kicker { margin-bottom: .35rem; }
+.cierre-puesta h1 { margin-top: 0; }
+.cierre-puesta .atajos, .cierre-puesta .pn { display: flex; flex-wrap: wrap; gap: 0; }
+.cierre-puesta .atajos a, .cierre-puesta .pn a {
+  display: inline-flex; align-items: center; min-height: 44px; margin: 0 .45rem .45rem 0;
+  padding: .5rem .85rem; color: var(--g); background: var(--gl);
+  border: 1px solid var(--line); font-weight: 700; border-radius: .75rem;
+}
+.cierre-puesta .texto { padding: .65rem clamp(1rem, 4vw, 2rem) 1.25rem; }
+.cierre-puesta .balance, .cierre-puesta .formula, .cierre-puesta blockquote,
+.cierre-puesta details { margin: 1rem 0; background: var(--gl); border-radius: .75rem; padding: .75rem 1rem; }
+.cierre-puesta .balance, .cierre-puesta .fuente, .cierre-puesta summary { font: 1rem/1.55 system-ui, sans-serif; }
+.cierre-puesta dt, .cierre-puesta summary { font-weight: 700; color: var(--g); }
+.cierre-puesta dd { margin: 0 0 .7rem; }
+.cierre-puesta dd:last-child { margin-bottom: 0; }
+.cierre-puesta .fuente { border-top: 1px solid var(--line); padding-top: .75rem; }
+.cierre-puesta li { margin-bottom: .6rem; }
+.cierre-puesta ol, .cierre-puesta ul { padding-left: 1.35rem; }
+.cierre-puesta .ejercicio { border-left: 5px solid var(--gold); }
+.cierre-puesta summary { min-height: 44px; padding: .55rem 0; cursor: pointer; }
+.cierre-puesta a:focus-visible, .cierre-puesta summary:focus-visible, #l05c a:focus-visible {
+  outline: 3px solid var(--g); outline-offset: 3px;
+}

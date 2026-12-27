@@ -88,10 +88,12 @@
    "id": "l05c",
    "codigo": "L05C",
    "titulo": "Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas",
-   "estado": "proximamente",
+   "estado": "disponible",
    "video": "",
-   "descripcion": "Enfermedades, vacunas, equipo y cómo llevar las cuentas de la puesta.",
-   "enlace": ""
+   "descripcion": "Distingue una alerta sanitaria de una diferencia de ventas, comprueba los registros y el equipo, y calcula el costo por docena.",
+   "enlace": "",
+   "formato": "lectura",
+   "examen": "l05c.json"
   },
   {
    "id": "l06a",
@@ -121,5 +123,5 @@
    "enlace": ""
   }
  ],
- "enlaceNota": "Cada lección usa solo el campo enlace. Vacío = Próximamente. Vale videos/archivo.mp4 si el archivo ya está en el repositorio, un https que termine en .mp4, o un enlace de YouTube. No pongas una dirección inventada."
+ "enlaceNota": "Las lecciones con formato lectura se abren en lecciones/{id}.html con su examen y sin vídeo. Para las demás, enlace admite videos/archivo.mp4, un https que termine en .mp4 o un enlace de YouTube. Déjalo vacío si el vídeo no está publicado."
 }
