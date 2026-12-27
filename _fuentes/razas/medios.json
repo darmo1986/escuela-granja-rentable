@@ -31,6 +31,7 @@
   "test": true,
   "youtube": {
    "id": "UblUabstp4U",
+   "tema": "los huevos de colores de Araucana y Marans",
    "titulo": "Huevos de Colores: Cómo Vender la Docena a 5€ con Araucana y Marans"
   },
   "galeria": [
@@ -482,6 +483,7 @@
   },
   "youtube": {
    "id": "UblUabstp4U",
+   "tema": "los huevos de colores de Araucana y Marans",
    "titulo": "Huevos de Colores: Cómo Vender la Docena a 5€ con Araucana y Marans"
   },
   "huevo_marron_oscuro": true
