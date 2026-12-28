@@ -523,12 +523,15 @@ async function renderDynamicLesson(){
   const host=document.getElementById('leccion-dyn');
   if(!host)return;
   const id=new URLSearchParams(location.search).get('id')||'';
+  const errorLeccion='<h1>Lección</h1><p>No encontramos esa lección. <a href="'+root+'curso.html">Volver al curso</a>.</p>';
   const data=await cursoWeb();
-  if(!data||!ID_RE.test(id)){host.innerHTML='<p>No encontramos esa lección. <a href="'+root+'curso.html">Volver al curso</a>.</p>';return;}
+  if(!data||!ID_RE.test(id)){host.innerHTML=errorLeccion;return;}
   const lessons=data.lecciones||[];
   const idx=lessons.findIndex(x=>x.id===id);
   const L=idx>=0?lessons[idx]:null;
-  if(!L){host.innerHTML='<p>No encontramos esa lección. <a href="'+root+'curso.html">Volver al curso</a>.</p>';return;}
+  if(!L){host.innerHTML=errorLeccion;return;}
+  const t=document.querySelector('title');
+  if(t)t.textContent=(L.codigo?L.codigo+': ':'')+(L.titulo||'Lección')+' | Curso Granja Rentable';
   const media=lessonMedia(L.enlace);
   const withExam=!!(L.examen&&EXAM_RE.test(L.examen));
   const prev=withExam?lessons.slice(0,idx).filter(x=>x.estado==='disponible'&&x.examen&&EXAM_RE.test(x.examen)).map(x=>x.id):[];
@@ -547,8 +550,6 @@ async function renderDynamicLesson(){
     html+='<section class="quiz lockable" data-exam="'+esc(root+'data/examenes/'+L.examen)+'" data-pass="10" data-key="'+esc(L.id)+'"><h2>Test de la lección</h2><p>Apruebas con 10 aciertos.</p><div class="qwrap">Cargando test…</div></section>';
   }
   host.innerHTML=html;
-  const t=document.querySelector('title');
-  if(t)t.textContent=(L.codigo?L.codigo+': ':'')+(L.titulo||'Lección')+' | Curso Granja Rentable';
 }
 async function mountFinalVideos(){
   const box=document.getElementById('videos-finales');
