@@ -50,6 +50,23 @@ class RazasFichas(unittest.TestCase):
             self.assertNotIn("pendiente", html.lower(), slug)
         self.assertIn("raza-hueco", (ROOT / "razas/cornish.html").read_text(encoding="utf-8"))
 
+    def test_temperamento_de_hamburgo_conserva_el_parrafo_original(self):
+        construir = runpy.run_path(str(ROOT / "_fuentes/razas/construir.py"))
+        fuente = (ROOT / "_fuentes/razas/fichas/hamburgo.md").read_text(encoding="utf-8")
+        _, cuerpo = construir["frontmatter"](fuente)
+        texto = construir["seccion"](cuerpo, ["Temperamento"])
+        self.assertIn("independientes", texto)
+        apartado = f"<h2>Temperamento</h2>\n<p>{texto}</p>"
+        limpio = construir["sin_notas_de_foto"](cuerpo)
+        self.assertIn(apartado, construir["md_a_html"](limpio))
+        self.assertIn(apartado, (ROOT / "razas/hamburgo.html").read_text(encoding="utf-8"))
+
+    def test_fotos_solo_con_contenido(self):
+        cornish = (ROOT / "razas/cornish.html").read_text(encoding="utf-8")
+        self.assertNotIn('<h2>Fotos</h2>\n<div class="raza-hueco"', cornish)
+        delaware = (ROOT / "razas/delaware.html").read_text(encoding="utf-8")
+        self.assertIn("<h2>Fotos</h2>\n<ul>", delaware)
+
     def test_tabla_y_filtro_espanol_usan_las_fichas(self):
         html = (ROOT / "razas.html").read_text(encoding="utf-8")
         self.assertEqual(html.count('<th scope="row">'), 61)

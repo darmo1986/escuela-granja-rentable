@@ -129,7 +129,7 @@ def en_linea(t):
 
 def sin_notas_de_foto(cuerpo):
     """Quita las líneas que piden una foto que aún no está. No inventa otra imagen."""
-    lineas = [ln for ln in cuerpo.splitlines() if not re.search(r"pendiente|Pendientes:", ln, re.I)]
+    lineas = [ln for ln in cuerpo.splitlines() if not re.search(r"\bpendientes?\b", ln, re.I)]
     return "\n".join(lineas)
 
 
@@ -516,7 +516,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     texto = md_a_html(sin_notas_de_foto(cuerpo))
     texto = re.sub(
         r"<h2>Fotos</h2>\n(?=<h2>)",
-        '<h2>Fotos</h2>\n<div class="raza-hueco" aria-hidden="true"></div>\n',
+        '<div class="raza-hueco" aria-hidden="true"></div>\n',
         texto,
         count=1,
     )

@@ -1,0 +1,548 @@
+Ruta	Estado en main	Título HTML en main	H1 en main	N.º H1	H2 main	H2 propuesta	H3	H4	H5	H6	Saltos HTML	Saltos sin ocultos explícitos	Vacíos en main	Grupos exactos H2–H6	Grupos normalizados H2–H6	Observaciones
+/	Sitemap	Cómo criar gallinas y codornices rentables | Granja Rentable	Empieza tu granja con las cuentas claras.	1	27	27	13	0	0	0	0	0	—	0	0	El H1 queda oculto al avanzar el carrusel. Revisar la composición de portada.
+/404.html	Noindex	Página no encontrada | Granja Rentable	No encontramos esta página	1	1	1	0	0	0	0	0	0	—	0	0	—
+/app-codornices/carne/	Sitemap	Codorniz japonesa: registro de engorde | Granja Rentable	Registro de codornices japonesas para carne	1	7	7	1	1	0	0	0	0	H3 L62 (oculto)	0	0	Ficha oculta. El script rellena el nombre al seleccionar el ave.
+/app-codornices/huevos/	Sitemap	Codorniz japonesa: registro de puesta | Granja Rentable	Registro de codornices japonesas para huevos	1	7	7	1	1	0	0	0	0	H3 L62 (oculto)	0	0	Ficha oculta. El script rellena el nombre al seleccionar el ave.
+/app-gallinas/	Sitemap	Gestión de Gallinas: huevos y gastos | Granja Rentable	🐔 Gestión de Gallinas	1	8	8	19	0	0	0	0	0	—	0	0	—
+/app.html	Sitemap	Apps para gallinas, pollos y codornices | Granja Rentable	Apps profesionales para avicultura	1	10	10	15	0	0	0	0	0	—	0	0	—
+/app/	Redirección	Aplicaciones | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/aviso-legal.html	Sitemap	Aviso legal | Granja Rentable	Aviso legal	1	8	8	0	0	0	0	0	0	—	0	0	—
+/ayudas/	Sitemap	Centro de ayuda de Granja Rentable	Centro de ayuda de Granja Rentable	1	10	10	5	0	0	0	0	0	—	0	0	H2 del índice de ocho enlaces. «Centro de ayuda» pasa a «Secciones de ayuda» como en el buscador.
+/blog/	Sitemap	Artículos de avicultura para tu granja | Granja Rentable	Artículos de avicultura	1	7	7	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/NOTICIAS.html	Fuera del sitemap sin noindex	Cómo publicar una noticia del día | escuela-granja-rentable	escuela-granja-rentable | Cómo publicar una noticia del día	2	4	4	0	0	0	0	0	0	—	0	0	H1 de la plantilla y H1 del manual. Pendiente decidir tratamiento del documento.
+/blog/acaros-piojos-cama-humeda.html	Sitemap	Ácaros, piojos y cama húmeda en gallinas | Granja Rentable	Ácaros, piojos y cama húmeda en gallinas	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/agua-gallinas-ponedoras-bebederos.html	Sitemap	Agua para gallinas ponedoras: bebederos y limpieza	Agua para gallinas: bebederos y limpieza	1	17	17	42	0	0	0	0	0	—	0	0	—
+/blog/agua-gallinas-ponedoras.html	Sitemap	Cómo medir el agua que usa tu lote de ponedoras	Cómo medir el agua que usa tu lote de ponedoras	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/agua-pollos-engorde-bebederos-manejo.html	Sitemap	Agua en pollos de engorde: bebederos y manejo	Agua en pollos de engorde: bebederos y manejo	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/agua-verano-gallinas-calidad-cantidad.html	Sitemap	Cuánta agua necesita una gallina en verano | Granja Rentable	Agua en verano para gallinas: calidad y cantidad	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/ajo-cebolla-gallinas-limites.html	Sitemap	Ajo y cebolla en gallinas: qué se sabe y qué evitar	Ajo y cebolla en gallinas: qué se sabe y qué evitar	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/alimentacion-aves-edades-mezcladas.html	Sitemap	Cómo alimentar aves de distintas edades juntas	Cómo alimentar aves de distintas edades juntas	1	6	6	5	0	0	0	0	0	—	0	0	—
+/blog/alimentacion-gallinas-ponedoras.html	Sitemap	Qué comen las gallinas ponedoras: guía completa	Qué comen las gallinas ponedoras: guía completa	1	10	10	7	0	0	0	0	0	—	0	0	—
+/blog/alimentacion-gallinas-por-etapas.html	Sitemap	Alimentación de gallinas por etapas: pollitos y ponedoras	Alimentación de gallinas por etapas: pollitos y ponedoras	1	17	17	34	0	0	0	0	0	—	0	0	—
+/blog/alimentacion-gallos-adultos.html	Sitemap	Qué comen los gallos adultos: elegir su alimento	Qué comen los gallos adultos: elegir su alimento	1	6	6	5	0	0	0	0	0	—	0	0	—
+/blog/alimentacion-pollos-engorde-fases.html	Sitemap	Alimentación de pollos de engorde por fases	Alimentación de pollos de engorde por fases	1	6	6	6	0	0	0	0	0	—	0	0	—
+/blog/alimentacion.html	Sitemap	Alimentación | Artículos | Granja Rentable	Alimentación	1	8	8	50	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/alimento-casero-vs-balanceado.html	Sitemap	Alimento casero o balanceado para gallinas ponedoras	Alimento casero o balanceado para gallinas ponedoras	1	7	7	6	0	0	0	0	0	—	0	0	—
+/blog/almacenar-pienso-gallinas.html	Sitemap	Cómo almacenar pienso para gallinas y pollos	Cómo almacenar pienso para gallinas y pollos	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/aspergilosis-aves.html	Sitemap	Aspergilosis en gallinas y pollitos: causas y prevención	Aspergilosis en aves: hongos, cama y dificultad respiratoria	1	10	10	4	0	0	0	0	0	—	0	0	—
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	Sitemap	Alimentación de avestruces por etapas: proteína y fibra	Alimentación de avestruces por etapas: proteína y fibra	1	17	17	15	0	0	0	0	0	—	0	0	—
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	Sitemap	Qué vende una granja de avestruces: carne, piel y plumas	Qué vende una granja de avestruces: carne, piel y plumas	1	9	9	8	0	0	0	0	0	—	0	0	—
+/blog/avestruces-cercados-altura-materiales-seguridad.html	Sitemap	Cercados para avestruces: altura, materiales y seguridad	Cercados para avestruces: altura, materiales y seguridad	1	17	17	18	0	0	0	0	0	—	0	0	—
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	Sitemap	Avestruces ante lluvia, barro y frío: refugios y drenaje	Avestruces ante lluvia, barro y frío: refugios y drenaje	1	9	9	8	0	0	0	0	0	—	0	0	—
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	Sitemap	Higiene y conservación de huevos fértiles de avestruz	Higiene y conservación de huevos fértiles de avestruz	1	11	11	9	0	0	0	0	0	—	0	0	—
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	Sitemap	Cuidados de polluelos de avestruz de 0 a 90 días	Cuidados de polluelos de avestruz de 0 a 90 días	1	13	13	10	0	0	0	0	0	—	0	0	—
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	Sitemap	Deformidades de patas en polluelos de avestruz: prevención	Deformidades de patas en polluelos de avestruz: prevención	1	9	9	16	0	0	0	0	0	—	0	0	—
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	Sitemap	Onfalitis y diarreas en polluelos de avestruz: prevención	Onfalitis y diarreas en polluelos de avestruz: prevención	1	9	9	13	0	0	0	0	0	—	0	0	—
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	Sitemap	Espacio para avestruces por etapa: criadora, engorde y cría	Espacio para avestruces por etapa: criadora y reproductores	1	18	18	20	0	0	0	0	0	—	0	0	—
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	Sitemap	Alfalfa, forraje y grit en avestruces: evitar impactaciones	Alfalfa, forraje y grit en avestruces: evitar impactaciones	1	16	16	19	0	0	0	0	0	—	0	0	—
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	Sitemap	Impactación gástrica en avestruces: causas y prevención	Impactación gástrica en avestruces: causas y prevención	1	10	10	14	0	0	0	0	0	—	0	0	—
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	Sitemap	Incubación de huevos de avestruz (42 días): guía práctica	Incubación de huevos de avestruz (42 días): guía práctica	1	13	13	9	0	0	0	0	0	—	0	0	—
+/blog/avestruces-inversion-inicial-costes-margen-real.html	Sitemap	Inversión inicial, costes y margen real en avestruces	Inversión inicial, costes y margen real en avestruces	1	9	9	8	0	0	0	0	0	—	0	0	—
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	Sitemap	Limpieza en avestruces: suelos y objetos extraños	Limpieza en avestruces: suelos y objetos extraños	1	9	9	10	0	0	0	0	0	—	0	0	—
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	Sitemap	Seguridad al manejar avestruces: patadas y capucha	Seguridad al manejar avestruces: patadas y capucha	1	10	10	9	0	0	0	0	0	—	0	0	—
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	Sitemap	Newcastle y gripe aviar en avestruces: alerta oficial	Newcastle y gripe aviar en avestruces: alerta oficial	1	9	9	10	0	0	0	0	0	—	0	0	—
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	Sitemap	Parásitos en avestruces: Libyostrongylus y rotación	Parásitos en avestruces: Libyostrongylus y rotación	1	10	10	10	0	0	0	0	0	—	0	0	—
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	Sitemap	Tríos reproductores de avestruz: celo, puesta y manejo	Tríos reproductores de avestruz: celo, puesta y manejo	1	11	11	8	0	0	0	0	0	—	0	0	—
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	Sitemap	Requisitos legales para criar avestruces y matadero	Requisitos legales para criar avestruces y matadero	1	10	10	8	0	0	0	0	0	—	0	0	—
+/blog/azolla-aves.html	Sitemap	Azolla para aves: peso fresco, proteína y restricciones	Azolla para aves: peso fresco, proteína y restricciones	1	8	8	6	0	0	0	0	0	—	0	0	—
+/blog/bioseguridad-10-puntos-granja.html	Sitemap	Bioseguridad avícola: 10 preguntas para revisar tu granja	Bioseguridad: 10 puntos para tu granja	1	3	3	13	0	0	0	0	0	—	0	0	—
+/blog/botiquin-gallinero-que-tener.html	Sitemap	Botiquín del gallinero para la consulta veterinaria	Botiquín del gallinero para la consulta veterinaria	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	Sitemap	Cómo ajustar la Brinsea EcoGlow 600 para pollitos	Cómo ajustar la Brinsea EcoGlow 600 para pollitos	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/bronquitis-infecciosa-gallinas.html	Sitemap	Bronquitis infecciosa: tos, huevos deformes y prevención	Bronquitis infecciosa en gallinas: signos y prevención	1	10	10	3	0	0	0	0	0	—	0	0	—
+/blog/buche-agrio-impactado-revisarlo.html	Sitemap	Buche agrio o impactado en gallinas: qué observar	Buche abultado en gallinas: qué observar sin tocarlo	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/calcio-grit-gallinas-diferencias.html	Sitemap	Calcio y grit para gallinas: no son lo mismo	Calcio y grit para gallinas: no son lo mismo	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	Sitemap	Vacunación avícola: enfermedades y plan local	Vacunación avícola: enfermedades y plan local	1	12	12	7	0	0	0	0	0	—	0	0	—
+/blog/calendario-vacunacion-gallinas.html	Sitemap	Calendario de vacunación de ponedoras por lote	Calendario de vacunación de ponedoras por lote	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/calor-tropical-amoniaco-gallinero.html	Sitemap	Calor tropical y amoníaco en el gallinero | Granja Rentable	Calor tropical y amoníaco en el gallinero	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/cascara-huevos-blandos-rotos.html	Sitemap	Cáscara: huevos blandos, finos y rotos | Granja Rentable	Cáscara: huevos blandos, finos y rotos	1	9	9	7	0	0	0	0	0	—	0	0	—
+/blog/coccidiosis-pollitos.html	Sitemap	Coccidiosis en pollitos y señales de alerta	Coccidiosis en pollitos y señales de alerta	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/codornices-10-errores-principiantes-primer-lote.html	Sitemap	10 errores caros al criar codornices por primera vez	10 errores caros al criar codornices por primera vez	1	4	4	18	0	0	0	0	0	—	0	0	—
+/blog/codornices-agua-bebederos.html	Sitemap	Bebederos para codornices y control del acceso al agua	Bebederos para codornices y control del acceso al agua	1	8	8	4	0	0	0	0	0	—	0	0	—
+/blog/codornices-alimentacion-por-etapas.html	Sitemap	Alimentación de codornices de cría y de postura	Alimentación de codornices de cría y de postura	1	10	10	4	0	0	0	0	0	—	0	0	—
+/blog/codornices-alojamiento-seguro.html	Sitemap	Alojamiento de codornices de postura: nidos y refugios	Cómo elegir entre jaulas y piso para codornices de postura	1	8	8	4	0	0	0	0	0	—	0	0	—
+/blog/codornices-calor-frio-ventilacion.html	Sitemap	Codornices: calor, frío y ventilación del alojamiento	Codornices: calor, frío y ventilación del alojamiento	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	Sitemap	Coccidiosis y enteritis ulcerativa en codornices	Coccidiosis y enteritis ulcerativa en codornices	1	18	18	8	0	0	0	0	0	—	0	1	Ver tabla de coincidencias.
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	Sitemap	Codornices vs. gallinas ponedoras: espacio y rentabilidad	Codornices vs. gallinas ponedoras: espacio y rentabilidad	1	7	7	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-costes-reales-margen-huevos-estuche.html	Sitemap	Huevos de codorniz: coste y margen por estuche vendido	Costes y margen de huevos de codorniz por estuche	1	15	15	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-cuarentena-bioseguridad.html	Sitemap	Codornices nuevas: cuarentena y bioseguridad	Codornices nuevas: cuarentena y bioseguridad	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	Sitemap	Problemas respiratorios en codornices: amoniaco y aire	Problemas respiratorios en codornices: amoniaco y aire	1	11	11	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	Sitemap	Engorde de codornices de carne: ciclo y salida	Engorde de codornices de carne: ciclo y salida	1	19	19	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	Sitemap	Fotoperiodo en codornices ponedoras: horas de luz	Fotoperiodo en codornices ponedoras: horas de luz	1	15	15	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-grupos-picaje.html	Sitemap	Codornices en grupo: convivencia, picaje y refugios	Codornices en grupo: convivencia, picaje y refugios	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	Sitemap	Huevos de codorniz con cáscara blanda: calcio y vitamina D	Huevos de codorniz con cáscara blanda: calcio y vitamina D	1	16	16	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	Sitemap	Incubación de huevos de codorniz: 17 días y humedad	Incubación de huevos de codorniz: 17 días y humedad	1	14	14	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	Sitemap	Codornices en batería o aviario: espacio y manejo	Jaulas en batería o suelo para codornices: espacio	1	13	13	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-limpieza-cama.html	Sitemap	Limpieza de codornices: cama seca y rutina de higiene	Limpieza de codornices: cama seca y rutina de higiene	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	Sitemap	Muda y renovación del lote de codornices ponedoras	Muda y renovación del lote de codornices ponedoras	1	17	17	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	Sitemap	Newcastle y gripe aviar en codornices: protocolo de alerta	Newcastle y gripe aviar en codornices: protocolo de alerta	1	10	10	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-no-ponen-causas.html	Sitemap	Codornices que no ponen: causas y soluciones	Codornices que no ponen: causas y soluciones	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	Sitemap	Parásitos externos en codornices: ácaros, piojos e higiene	Parásitos externos en codornices: ácaros, piojos e higiene	1	8	8	11	0	0	0	0	0	—	0	0	—
+/blog/codornices-ponedoras-cuidados.html	Sitemap	Codornices de postura, de la cría a los primeros huevos	Codornices de postura, de la cría a los primeros huevos	1	11	11	11	0	0	0	0	0	—	0	0	—
+/blog/codornices-primeros-siete-dias.html	Sitemap	Cómo criar codornices japonesas durante la primera semana	Cómo criar codornices japonesas durante la primera semana	1	8	8	5	0	0	0	0	0	—	0	0	—
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	Sitemap	Razas y líneas de codorniz japonesa: ponedoras vs. Jumbo	Razas y líneas de codorniz japonesa: ponedoras vs. Jumbo	1	8	8	11	0	0	0	0	0	—	0	0	—
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	Sitemap	Reproducción de codornices: machos, hembras y fertilidad	Reproducción de codornices: machos, hembras y fertilidad	1	18	18	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	Sitemap	Requisitos legales para vender huevos y carne de codorniz	Requisitos legales para vender huevos y carne de codorniz	1	8	8	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-senales-enfermedad.html	Sitemap	Codorniz enferma: señales de alarma y qué registrar	Codorniz enferma: señales de alarma y qué registrar	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	Sitemap	Cómo sexar codornices: plumaje, canto y espuma cloacal	Cómo sexar codornices: plumaje, canto y espuma cloacal	1	13	13	8	0	0	0	0	0	—	0	0	—
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	Sitemap	Splay leg en codornices: cómo evitar patas abiertas	Splay leg en codornices: cómo evitar patas abiertas	1	7	7	12	0	0	0	0	0	—	0	0	—
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	Sitemap	Vacío sanitario y desinfección en jaulas de codornices	Vacío sanitario y desinfección en jaulas de codornices	1	7	7	8	0	0	0	0	0	—	0	0	—
+/blog/cojera-gallinas-causas-revision.html	Sitemap	Cojera en gallinas: qué observar y cuándo consultar	Cojera en gallinas: qué observar y cuándo consultar	1	8	8	3	0	0	0	0	0	—	0	0	—
+/blog/colera-aviar-gallinas.html	Sitemap	Cólera aviar en gallinas: muertes súbitas y prevención	Cólera aviar en gallinas: signos, contagio y prevención	1	10	10	4	0	0	0	0	0	—	0	0	—
+/blog/colibacilosis-aves.html	Sitemap	Colibacilosis en gallinas y pollos: causas y prevención	Colibacilosis en aves: qué es y cómo prevenirla	1	10	10	3	0	0	0	0	0	—	0	0	—
+/blog/comedero-para-pollitos-como-elegir.html	Sitemap	Comedero para pollitos: cómo elegirlo y evitar derrames	Comedero para pollitos: cómo elegirlo y evitar derrames	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/como-elegir-incubadora.html	Sitemap	Cómo elegir una incubadora de huevos en 2026	Cómo elegir una incubadora de huevos en 2026	1	9	9	3	0	0	0	0	0	—	0	0	—
+/blog/comprar-huevos-fertiles-envio.html	Sitemap	Huevos fértiles por internet: checklist | Granja Rentable	Comprar huevos fértiles por internet: qué comprobar antes de pagar	1	9	9	0	0	0	0	0	0	—	0	0	—
+/blog/conejos-10-errores-principiantes-granja-conejos.html	Sitemap	10 errores caros al montar tu primera granja de conejos	10 errores caros al montar tu primera granja de conejos	1	4	4	18	0	0	0	0	0	—	0	0	—
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	Sitemap	Agua y bebederos de chupete para conejos | Granja Rentable	Agua y bebederos de chupete para conejos	1	16	16	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	Sitemap	Alimentación de conejos por etapas: fibra, heno y agua	Alimentación de conejos por etapas: fibra, heno y agua	1	12	12	12	0	0	0	0	0	—	0	0	—
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	Sitemap	Coccidiosis y enteropatías en conejos: prevención	Coccidiosis y enteropatías en conejos: prevención	1	9	9	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	Sitemap	Costes reales y margen en cunicultura por coneja madre	Costes reales y margen en cunicultura por coneja madre	1	7	7	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	Sitemap	Destete de gazapos a los 30-35 días sin estrés digestivo	Destete de gazapos a los 30-35 días sin estrés digestivo	1	21	21	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	Sitemap	Enfermedad hemorrágica y mixomatosis en conejos	Enfermedad hemorrágica y mixomatosis en conejos	1	16	16	12	0	0	0	0	0	—	2	2	Ver tabla de coincidencias.
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	Sitemap	Engorde de conejos: conversión, peso y salida	Engorde de conejos: conversión, peso y salida	1	18	18	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	Sitemap	Estrés por calor en conejos: ventilación y enfriamiento	Estrés por calor en conejos: ventilación y enfriamiento	1	19	19	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	Sitemap	Conejos en jaula enriquecida vs. suelo y parque: comparativa	Conejos en jaula enriquecida vs. suelo y parque: comparativa	1	7	7	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	Sitemap	Jaulas y conejeras para conejos: medidas y suelo	Jaulas y conejeras para conejos: medidas y suelo	1	13	13	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	Sitemap	Limpieza, amoniaco y vacío sanitario en conejeras	Limpieza, amoniaco y vacío sanitario en conejeras	1	18	18	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	Sitemap	Parto de la coneja: nidal y gazapos en la primera semana	Parto de la coneja: nidal y gazapos en la primera semana	1	19	19	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	Sitemap	Problemas respiratorios en conejos: rinitis y aire	Problemas respiratorios en conejos: rinitis y aire	1	10	10	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	Sitemap	Razas de conejos de carne: Neozelandés y Californiano	Razas de conejos de carne: Neozelandés y Californiano	1	10	10	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	Sitemap	Reproducción de conejos: monta, gestación y nidal	Reproducción de conejos: monta, gestación y nidal	1	14	14	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	Sitemap	Requisitos legales para criar y vender carne de conejo	Requisitos legales para criar y vender carne de conejo	1	8	8	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	Sitemap	Sarna auricular, pododermatitis y tiña en conejos	Sarna auricular, pododermatitis y tiña en conejos	1	8	8	8	0	0	0	0	0	—	0	0	—
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	Sitemap	Sexaje, identificación y registro de madres en conejos	Sexaje, identificación y registro de madres en conejos	1	6	6	15	0	0	0	0	0	—	0	0	—
+/blog/construir-gallinero-casero.html	Sitemap	Cómo construir un gallinero casero paso a paso	Cómo construir un gallinero casero paso a paso	1	9	9	3	0	0	0	0	0	—	0	0	—
+/blog/conversion-alimenticia-pollos-engorde.html	Sitemap	Cómo calcular la conversión alimenticia en pollos de engorde	Conversión alimenticia: calcularla sin errores	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/copas-lilclucker-bebedero-montaje-presion.html	Sitemap	Copas Lil'Clucker para gallinas: montaje y fugas	Copas Lil'Clucker para gallinas: montaje y fugas	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/coriza-infecciosa-moquillo-ojos.html	Sitemap	Coriza infecciosa en gallinas: signos y consulta veterinaria	Coriza infecciosa en gallinas: signos y consulta veterinaria	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/corral-anti-depredadores.html	Sitemap	Corral anti-depredadores para gallinas | Granja Rentable	Corral anti-depredadores para gallinas	1	8	8	3	0	0	0	0	0	—	0	0	—
+/blog/coste-mantener-10-gallinas.html	Sitemap	Cuánto cuesta mantener 10 gallinas ponedoras al mes	Cuánto cuesta mantener 10 gallinas ponedoras al mes	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/costo-granja-avicola.html	Sitemap	Cuánto cuesta montar una granja: presupuesto avícola	Cuánto cuesta montar una granja: presupuesto avícola	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/criar-codornices-desde-cero.html	Sitemap	Codornices para principiantes: empezar y calcular costes	Codornices para principiantes: empezar y calcular costes	1	21	21	34	0	0	0	0	0	—	0	0	—
+/blog/criar-gallinas-ponedoras-primer-huevo.html	Sitemap	Cómo criar gallinas ponedoras paso a paso | Granja Rentable	Cómo criar gallinas ponedoras: del día 1 al primer huevo	1	14	14	23	0	0	0	0	0	—	0	0	—
+/blog/criar-pollitos-30-dias.html	Sitemap	Cómo criar pollitos: guía de los primeros 30 días	Cómo criar pollitos: guía de los primeros 30 días	1	9	9	7	0	0	0	0	0	—	0	0	—
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	Sitemap	Cuántas gallinas necesito para vivir de los huevos	Cuántas gallinas necesito para vivir de los huevos	1	15	15	10	0	0	0	0	0	—	0	0	—
+/blog/cuantas-gallinas-para-30-huevos.html	Sitemap	¿Cuántas gallinas necesito para 30 huevos al día?	¿Cuántas gallinas necesito para 30 huevos al día?	1	7	7	4	0	0	0	0	0	—	0	0	Panel de lección con H3. Ya tratado en la PR 981.
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	Sitemap	Cómo estimar el coste de criar 100 pollos de engorde	Cuánto cuesta criar 100 pollos de engorde en 2026	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/cuanto-cuesta-montar-granja-gallinas.html	Sitemap	Cuánto cuesta montar una granja de gallinas	Cuánto cuesta montar una granja de gallinas	1	12	12	10	0	0	0	0	0	H3 L281 (sin ocultación explícita)	0	0	Top 20 reservado. L281 pierde el H3 de /blog/gastos-gallinero-registro-simple.html al filtrar promociones.
+/blog/cuanto-cuesta-producir-docena-huevos.html	Sitemap	Cuánto cuesta producir una docena de huevos: fórmula y costes	Coste de producir una docena de huevos	1	19	19	34	0	0	0	0	0	—	0	0	—
+/blog/cuanto-dura-un-saco-de-pienso.html	Sitemap	¿Cuánto dura un saco de 20 o 25 kg de pienso para gallinas?	¿Cuánto dura un saco de pienso para tus gallinas?	1	7	7	6	0	0	0	0	0	—	0	0	—
+/blog/cuantos-nidales-para-gallinas.html	Sitemap	Cuántos nidales para gallinas: tabla por tamaño del lote	Cuántos nidales para gallinas ponedoras y dónde ponerlos	1	6	6	0	0	0	0	0	0	—	0	0	—
+/blog/cuarentena-gallinas-nuevas.html	Sitemap	Cuarentena de gallinas nuevas antes de reunir el lote	Cuarentena de gallinas nuevas antes de reunir el lote	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/cucaracha-dubia.html	Sitemap	Cucaracha dubia para gallinas: qué conviene comprobar	Cucaracha dubia para gallinas: qué conviene comprobar	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/cuidados-codornices.html	Sitemap	Cuidados de codornices | Artículos | Granja Rentable	Cuidados de codornices	1	8	8	27	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/densidad-pollos-engorde-metro.html	Sitemap	Densidad en engorde: cuántos pollos caben por metro cuadrado	Densidad en engorde: cuántos pollos caben por metro	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/dos-gallos-gallinero.html	Sitemap	Dos gallos en el gallinero: convivencia y separación	Dos gallos en el gallinero: convivencia y separación	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/elegir-gallo-reproductor.html	Sitemap	Cómo elegir un gallo reproductor y evaluar su fertilidad	Cómo elegir un gallo reproductor y evaluar su fertilidad	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/empezar-con-10-gallinas-ponedoras.html	Sitemap	Cómo empezar con 10 gallinas ponedoras desde cero	Cómo empezar con 10 gallinas ponedoras desde cero	1	16	16	25	0	0	0	0	0	—	0	0	—
+/blog/enfermedad-marek-gallinas.html	Sitemap	Enfermedad de Marek en gallinas: signos y prevención	Enfermedad de Marek: parálisis y tumores en gallinas	1	10	10	3	0	0	0	0	0	—	0	0	—
+/blog/enfermedad-newcastle-gallinas.html	Sitemap	Newcastle en gallinas: signos, contagio y prevención	Enfermedad de Newcastle en gallinas: signos y aviso	1	10	10	3	0	0	0	0	0	—	0	0	—
+/blog/enfermedades-comunes-gallinas.html	Sitemap	5 problemas de salud en gallinas y cuándo pedir ayuda	5 problemas de salud en gallinas y cuándo pedir ayuda	1	9	9	7	0	0	0	0	0	—	0	0	—
+/blog/enriquecimiento-gallinero-aburrimiento.html	Sitemap	Gallinas aburridas: enriquecimiento del gallinero	Gallinas aburridas: enriquecimiento del gallinero	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/errores-pollitos-al-nacer.html	Sitemap	7 errores frecuentes al nacer los pollitos | Granja Rentable	7 errores frecuentes al nacer los pollitos	1	2	2	11	0	0	0	0	0	—	0	0	—
+/blog/espolones-gallo-cuidado-recorte.html	Sitemap	Espolones del gallo: cuidado y recorte seguro	Espolones del gallo: cuidado y recorte seguro	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	Sitemap	Bebedero HB-60P de Farm Innovators durante las heladas	Bebedero HB-60P de Farm Innovators durante las heladas	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/forraje-hidroponico-gallinas.html	Sitemap	Forraje hidropónico para gallinas: 10 semillas y cómo elegir	Forraje hidropónico para gallinas: 10 semillas y cómo elegir	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/forraje-verde-hidroponico.html	Sitemap	Forraje verde hidropónico: proteína y agua | Granja Rentable	Forraje verde hidropónico: proteína y agua	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/fotoperiodo-gallinas-ponedoras.html	Sitemap	Fotoperiodo en ponedoras: luz y puesta | Granja Rentable	Fotoperiodo en ponedoras: luz y puesta	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/frio-pollos-engorde-calor-manejo.html	Sitemap	Frío en pollos de engorde: calor y manejo seguro	Frío en pollos de engorde: calor y manejo seguro	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/gallina-clueca-quitar-cluequez.html	Sitemap	Gallina clueca: quitar la cluequez sin crueldad	Gallina clueca: quitar la cluequez sin crueldad	1	10	10	6	0	0	0	0	0	—	0	0	—
+/blog/gallina-clueca-vs-incubadora.html	Sitemap	Clueca vs incubadora: cuándo conviene cada una	Gallina clueca vs incubadora: ¿cuál conviene?	1	11	11	4	0	0	0	0	0	—	0	0	Panel de lección con H3. Ya tratado en la PR 981.
+/blog/gallinas-criollas.html	Sitemap	Gallinas criollas: rústicas, puesta variable	Gallinas criollas: rústicas, puesta variable	1	9	9	3	0	0	0	0	0	—	0	0	—
+/blog/gallinas-de-guinea-pintadas.html	Sitemap	Gallinas de Guinea (pintadas): las guardianas del gallinero	Gallinas de Guinea (pintadas): las guardianas del gallinero	1	14	14	7	0	0	0	0	0	—	0	0	—
+/blog/gallinas-invierno-frio-luz-agua.html	Sitemap	Gallinas en invierno: frío, luz y agua sin hielo	Gallinas en invierno: frío, luz y agua sin hielo	1	8	8	3	0	0	0	0	0	—	0	0	—
+/blog/gallinas-ponedoras.html	Sitemap	Gallinas ponedoras | Artículos | Granja Rentable	Gallinas ponedoras	1	10	10	38	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/gallinas-por-gallo.html	Sitemap	Cuántas gallinas por gallo: cómo organizar el lote	Cuántas gallinas por gallo: cómo organizar el lote	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/gallinas-solo-maiz.html	Sitemap	¿Pueden comer las gallinas solo maíz? | Granja Rentable	¿Pueden comer las gallinas solo maíz?	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/gallinero-casero-medidas-plano-errores.html	Sitemap	Gallinero casero: medidas por gallina y plano paso a paso	Cómo hacer un gallinero casero: medidas por gallina, plano y errores	1	10	10	18	0	0	0	0	0	H3 L306 (sin ocultación explícita)	0	0	Top 20 reservado. L306 pierde el H3 de /blog/gastos-gallinero-registro-simple.html al filtrar promociones.
+/blog/gallo-agresivo-personas.html	Sitemap	Gallo agresivo con personas: manejo seguro del recinto	Gallo agresivo con personas: manejo seguro del recinto	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/gallo-necesario-huevos.html	Sitemap	¿Hace falta un gallo para que las gallinas pongan huevos?	¿Hace falta un gallo para que las gallinas pongan huevos?	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/gallo-revision-salud.html	Sitemap	Revisión de salud del gallo: qué observar cada día	Revisión de salud del gallo: qué observar cada día	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/gallo-viejo-relevo-reproductor.html	Sitemap	Gallo viejo: cuándo relevar al reproductor | Granja Rentable	Gallo viejo: cuándo toca relevar al reproductor	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/gallos-calor-verano.html	Sitemap	Gallos en verano: agua, sombra y prevención del calor	Gallos en verano: agua, sombra y prevención del calor	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/gallos-frio-invierno.html	Sitemap	Gallos en invierno: cresta, humedad y agua sin hielo	Gallos en invierno: cresta, humedad y agua sin hielo	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/gallos.html	Sitemap	Gallos: cuidados y manejo | Artículos | Granja Rentable	Gallos: cuidados y manejo	1	8	8	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/gansos-10-errores-principiantes-primer-lote.html	Sitemap	10 errores frecuentes al criar gansos por primera vez	10 errores frecuentes al criar gansos por primera vez	1	4	4	18	0	0	0	0	0	—	0	0	—
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	Sitemap	Agua para gansos: bebederos limpios y sin barro	Agua para gansos: bebederos limpios y sin barro	1	14	14	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	Sitemap	Alimentación de gansos por etapas: pasto y pienso	Alimentación de gansos por etapas: pasto y pienso	1	12	12	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	Sitemap	Arranque de ansarones: temperatura, agua y cama seca	Arranque de ansarones: temperatura, agua y cama seca	1	13	13	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	Sitemap	Botulismo, aspergilosis y pododermatitis en gansos	Botulismo, aspergilosis y pododermatitis en gansos	1	8	8	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	Sitemap	Gansos ante frío extremo y olas de calor: refugio y sombra	Gansos ante frío extremo y olas de calor: refugio y sombra	1	7	7	9	0	0	0	0	0	—	0	0	—
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	Sitemap	Costes reales y margen en gansos: carne y huevos	Costes reales y margen en gansos: carne y huevos	1	8	8	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	Sitemap	Niacina y ala de ángel en gansos: causas y prevención	Niacina y ala de ángel en gansos: causas y prevención	1	17	17	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	Sitemap	Enfermedad de Derzsy en ansarones: bioseguridad	Enfermedad de Derzsy en ansarones: bioseguridad	1	17	17	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	Sitemap	Engorde de gansos para carne: semana óptima y desplumado	Engorde de gansos para carne: semana óptima y desplumado	1	7	7	9	0	0	0	0	0	—	0	0	—
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	Sitemap	Espacio, pradera y cercados para gansos | Granja Rentable	Espacio, pradera y cercados para gansos	1	14	14	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	Sitemap	Gripe aviar y Newcastle en gansos: riesgo y alerta	Gripe aviar y Newcastle en gansos: riesgo y alerta	1	8	8	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	Sitemap	Gansos desbrozadores y guardianes: ventajas y límites	Gansos desbrozadores y guardianes: ventajas y límites	1	19	19	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	Sitemap	Incubación de huevos de ganso: 30 días y enfriamiento	Incubación de huevos de ganso: 30 días y enfriamiento	1	20	20	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	Sitemap	Limpieza, cama y ventilación en el alojamiento de gansos	Limpieza, cama y ventilación en el alojamiento de gansos	1	20	20	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	Sitemap	Parásitos internos en gansos: Amidostomum y pastoreo	Parásitos internos en gansos: Amidostomum y pastoreo	1	7	7	9	0	0	0	0	0	—	0	0	—
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	Sitemap	Razas de gansos de granja: Toulouse, Embden y Chino	Razas de gansos de granja: Toulouse, Embden y Chino	1	10	10	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	Sitemap	Reproducción de gansos: machos, temporada y nidales	Reproducción de gansos: machos, temporada y nidales	1	16	16	8	0	0	0	0	0	—	0	0	—
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	Sitemap	Gansos vs. patos de granja: pastoreo, carne y manejo	Gansos vs. patos de granja: pastoreo, carne y manejo	1	7	7	8	0	0	0	0	0	—	0	0	—
+/blog/gastos-gallinero-registro-simple.html	Sitemap	Gastos del gallinero: registro simple que funciona	Gastos del gallinero: registro simple que funciona	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/govee-h5075-higrometro-bluetooth-limites.html	Sitemap	Cómo verificar la lectura del Govee H5075 por Bluetooth	Cómo verificar la lectura del Govee H5075 por Bluetooth	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/grandpas-feeders-comedero-pedal-guia.html	Noindex	Grandpa's Feeders: guía del comedero de pedal	Grandpa's Feeders: guía del comedero de pedal	1	2	2	3	0	0	0	0	0	—	0	0	—
+/blog/grillo-domestico-acheta.html	Sitemap	¿Conviene criar grillos para alimentar a las gallinas?	¿Conviene criar grillos para alimentar a las gallinas?	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/gripe-aviar-gallinas.html	Sitemap	Gripe aviar en gallinas: signos, aviso y prevención	Gripe aviar en gallinas: signos, aviso y prevención	1	10	10	4	0	0	0	0	0	—	0	0	—
+/blog/guia-completa-codornices-rentabilidad-negocio.html	Sitemap	Guía completa de codornices rentables: huevos y carne	Guía completa de codornices rentables: huevos y carne	1	11	11	9	0	0	0	0	0	—	0	0	—
+/blog/guia-completa-cria-avestruces.html	Sitemap	Cría de avestruces: instalaciones, dieta, sanidad y margen	Cría de avestruces: instalaciones, dieta, sanidad y margen	1	11	11	20	0	0	0	0	0	—	0	0	—
+/blog/guia-completa-cria-conejos-cunicultura.html	Sitemap	Guía completa de cría de conejos: jaulas, dieta y margen	Guía completa de cría de conejos: jaulas, dieta y margen	1	11	11	8	0	0	0	0	0	—	0	0	—
+/blog/guia-completa-cria-gansos-ocas.html	Sitemap	Guía completa de cría de gansos y ocas: pastoreo y margen	Guía completa de cría de gansos y ocas: pastoreo y margen	1	11	11	8	0	0	0	0	0	—	0	0	—
+/blog/guia-completa-cria-patos.html	Sitemap	Cría de patos: razas, agua, alimentación, sanidad y margen	Cría de patos: razas, agua, dieta, sanidad y margen	1	11	11	20	0	0	0	0	0	—	0	0	—
+/blog/guia-completa-cria-pavos.html	Sitemap	Cría de pavos: alimentación, espacio, enfermedades y margen	Cría de pavos: dieta, espacio, enfermedades y margen	1	11	11	18	0	0	0	0	0	—	0	0	—
+/blog/gumboro-pollitos.html	Sitemap	Gumboro (bursitis infecciosa): signos y prevención	Gumboro en pollitos: signos, contagio y prevención	1	10	10	3	0	0	0	0	0	—	0	0	—
+/blog/gusano-de-la-harina.html	Sitemap	Gusano de la harina para gallinas y codornices	Gusano de la harina para gallinas y codornices	1	14	14	6	0	0	0	0	0	—	0	0	—
+/blog/harris-farms-nurture-right-360-guia.html	Sitemap	Humedad y volteo en la Harris Farms Nurture Right 360	Humedad y volteo en la Harris Farms Nurture Right 360	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/huevos-azules-verdes-razas.html	Sitemap	Gallinas que ponen huevos azules y verdes | Granja Rentable	Gallinas que ponen huevos azules y verdes	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	Sitemap	Huevos de codorniz: recoger, limpiar y conservar	Huevos de codorniz: recoger, limpiar y conservar	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/huevos-doble-yema-raros.html	Sitemap	Huevos con doble yema y otros huevos raros | Granja Rentable	Huevos con doble yema y otros huevos raros	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/huevos-fertiles-guardar-antes-incubar.html	Sitemap	Huevos fértiles antes de incubar: cómo guardarlos	Huevos fértiles antes de incubar: cómo guardarlos	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/huevos-sobrantes-que-hacer.html	Sitemap	Huevos sobrantes: qué hacer con los de más | Granja Rentable	Huevos sobrantes: qué hacer con los de más	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/huevos-sucios-evitar-limpiar.html	Sitemap	Huevos sucios: cómo evitarlos y cuándo descartarlos	Huevos sucios: cómo evitarlos y cuándo descartarlos	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/incubacion-dia-a-dia.html	Sitemap	Incubación día a día: del día 1 al 21 | Granja Rentable	Incubación día a día: del día 1 al 21	1	9	9	3	0	0	0	0	0	—	0	0	—
+/blog/incubacion.html	Sitemap	Incubación | Artículos | Granja Rentable	Incubación	1	9	9	23	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	Sitemap	Incubadora casera: cómo hacerla y que funcione de verdad	Incubadora casera: cómo hacerla y que funcione de verdad	1	15	15	16	0	0	0	0	0	—	0	0	—
+/blog/introducir-gallo-nuevo.html	Sitemap	Cómo introducir un gallo nuevo en el gallinero	Cómo introducir un gallo nuevo en el gallinero	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/juntar-pollitas-gallinas-adultas.html	Sitemap	Cómo juntar pollitas con gallinas adultas paso a paso	Cómo juntar pollitas con gallinas adultas sin forzarlas	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/langosta-migratoria.html	Sitemap	Langosta migratoria: criar sin liberarla | Granja Rentable	Langosta migratoria: criar sin liberarla	1	14	14	6	0	0	0	0	0	—	0	0	—
+/blog/laringotraqueitis-gallinas.html	Sitemap	Laringotraqueitis aviar en gallinas: signos y prevención	Laringotraqueitis infecciosa aviar: signos y aviso	1	10	10	3	0	0	0	0	0	—	0	0	—
+/blog/larva-mosca-domestica.html	Sitemap	Larvas de mosca doméstica en el gallinero: qué hacer	Larvas de mosca doméstica en el gallinero: qué hacer	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/leer-etiqueta-pienso-aves.html	Sitemap	Cómo leer la etiqueta del pienso para aves | Granja Rentable	Cómo leer la etiqueta del pienso para aves	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/lenteja-de-agua-lemna.html	Sitemap	Lenteja de agua para aves: especie, origen y análisis	Lenteja de agua para aves: especie, origen y análisis	1	8	8	6	0	0	0	0	0	—	0	0	—
+/blog/levante-pollitas-0-18-semanas.html	Sitemap	Levante de pollitas de 0 a 18 semanas: peso, luz y alimento	Levante de pollitas de 0 a 18 semanas: peso, luz y alimento	1	9	9	3	0	0	0	0	0	—	0	0	—
+/blog/limpiar-desinfectar-incubadora-tandas.html	Sitemap	Limpiar la incubadora entre tandas: guía práctica	Limpiar la incubadora entre tandas: guía práctica	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/lombrices-gallinas.html	Sitemap	Lombrices en gallinas: qué indican las señales y pruebas	Lombrices en gallinas: qué indican las señales y pruebas	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/lombriz-roja-californiana.html	Sitemap	¿Puedo dar a mis gallinas lombriz roja del compost?	¿Puedo dar a mis gallinas lombriz roja del compost?	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/malla-land-guard-media-pulgada-gallinero.html	Sitemap	Malla Land Guard de 1/2 pulgada en el gallinero	Malla Land Guard de 1/2 pulgada en el gallinero	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	Sitemap	Cama de pino Fresh Flakes: cómo detectar humedad	Cama de pino Fresh Flakes: cómo detectar humedad	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/margen-docena-recogida-reparto.html	Sitemap	Margen por docena de huevos: recogida, reparto o tienda	Margen por docena: recogida, reparto o tienda	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/mejores-razas-gallinas-ponedoras.html	Sitemap	5 razas de ponedoras para comparar | Granja Rentable	5 razas de ponedoras para comparar	1	2	2	11	0	0	0	0	0	—	0	0	—
+/blog/mezclar-pienso-maiz-proporciones.html	Sitemap	¿Se puede mezclar el pienso de ponedoras con maíz?	¿Se puede mezclar el pienso de ponedoras con maíz?	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/micoplasmosis-aviar.html	Sitemap	Micoplasmosis aviar en gallinas: signos y prevención	Micoplasmosis aviar: signos, contagio y prevención	1	10	10	3	0	0	0	0	0	—	0	0	—
+/blog/moringa-para-aves.html	Sitemap	Moringa para gallinas: hoja como complemento	Moringa para gallinas: hoja como complemento	1	15	15	6	0	0	0	0	0	—	0	0	—
+/blog/mosca-soldado-negra.html	Sitemap	Mosca soldado negra para aves: cómo comparar harinas	Mosca soldado negra para aves: cómo comparar harinas	1	8	8	3	0	0	0	0	0	—	0	0	—
+/blog/muda-gallinas-otono.html	Sitemap	La muda de la gallina: por qué deja de poner en otoño	La muda de la gallina: por qué deja de poner en otoño	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/negocio-gallinas-ornamentales.html	Sitemap	Vender gallinas ornamentales: belleza y selección	Vender gallinas ornamentales: belleza y selección	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/negocio-gallinaza-compostada.html	Sitemap	Gallinaza compostada: convertir un residuo en negocio	Gallinaza compostada: convertir un residuo en negocio	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/negocio-gallos-exposicion.html	Sitemap	Venta de gallos de belleza y exposición: guía de negocio	Venta de gallos de belleza y exposición: guía de negocio	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/negocio-incubacion-por-encargo.html	Sitemap	Incubación por encargo: cómo cobrar el servicio	Incubación por encargo: cómo cobrar el servicio	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/negocio-kits-gallineros.html	Sitemap	Kits para gallineros: vender material y montaje	Kits para gallineros: vender material y montaje	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/negocio-talleres-visitas-gallinas.html	Sitemap	Talleres y visitas con gallinas: plan de negocio	Talleres y visitas con gallinas: plan de negocio	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/negocio-venta-huevos-consumo.html	Sitemap	Vender huevos de gallina: clientes, costes y margen	Vender huevos de gallina: clientes, costes y margen	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/negocio-venta-huevos-fertiles.html	Sitemap	Vender huevos para incubar: negocio y límites	Vender huevos para incubar: negocio y límites	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/negocio-venta-pollitas-recria.html	Sitemap	Venta de pollitas de recría: costes y organización	Venta de pollitas de recría: costes y organización	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/negocio-venta-pollitos-genetica.html	Sitemap	Vender pollitos de genética: cómo montar el negocio	Vender pollitos de genética: cómo montar el negocio	1	7	7	5	0	0	0	0	0	—	0	0	—
+/blog/negocios-con-gallinas.html	Sitemap	Negocios con gallinas | Artículos | Granja Rentable	Negocios con gallinas	1	8	8	35	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/nidos-gallinas-ponedoras.html	Sitemap	Nidos para ponedoras: medidas, cama y ubicación	Nidos para ponedoras: medidas, cama y ubicación	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/ovoscopia-huevos-fertilizados.html	Sitemap	Ovoscopia: cómo saber si un huevo está fertilizado	Ovoscopia: cómo saber si un huevo está fertilizado	1	2	2	8	0	0	0	0	0	—	0	0	—
+/blog/pagina-10.html	Sitemap	Artículos de avicultura, página 10 | Granja Rentable	Artículos de avicultura, página 10	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-11.html	Sitemap	Artículos de avicultura, página 11 | Granja Rentable	Artículos de avicultura, página 11	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-12.html	Sitemap	Artículos de avicultura, página 12 | Granja Rentable	Artículos de avicultura, página 12	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-13.html	Sitemap	Artículos de avicultura, página 13 | Granja Rentable	Artículos de avicultura, página 13	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-14.html	Sitemap	Artículos de avicultura, página 14 | Granja Rentable	Artículos de avicultura, página 14	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-15.html	Sitemap	Artículos de avicultura, página 15 | Granja Rentable	Artículos de avicultura, página 15	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-16.html	Sitemap	Artículos de avicultura, página 16 | Granja Rentable	Artículos de avicultura, página 16	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-17.html	Sitemap	Artículos de avicultura, página 17 | Granja Rentable	Artículos de avicultura, página 17	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-18.html	Sitemap	Artículos de avicultura, página 18 | Granja Rentable	Artículos de avicultura, página 18	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-19.html	Sitemap	Artículos de avicultura, página 19 | Granja Rentable	Artículos de avicultura, página 19	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-2.html	Sitemap	Artículos de avicultura, página 2 | Granja Rentable	Artículos de avicultura, página 2	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-20.html	Sitemap	Artículos de avicultura, página 20 | Granja Rentable	Artículos de avicultura, página 20	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-21.html	Sitemap	Artículos de avicultura, página 21 | Granja Rentable	Artículos de avicultura, página 21	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-22.html	Sitemap	Artículos de avicultura, página 22 | Granja Rentable	Artículos de avicultura, página 22	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-23.html	Sitemap	Artículos de avicultura, página 23 | Granja Rentable	Artículos de avicultura, página 23	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-24.html	Sitemap	Artículos de avicultura, página 24 | Granja Rentable	Artículos de avicultura, página 24	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-25.html	Sitemap	Artículos de avicultura, página 25 | Granja Rentable	Artículos de avicultura, página 25	1	6	6	11	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-3.html	Sitemap	Artículos de avicultura, página 3 | Granja Rentable	Artículos de avicultura, página 3	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-4.html	Sitemap	Artículos de avicultura, página 4 | Granja Rentable	Artículos de avicultura, página 4	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-5.html	Sitemap	Artículos de avicultura, página 5 | Granja Rentable	Artículos de avicultura, página 5	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-6.html	Sitemap	Artículos de avicultura, página 6 | Granja Rentable	Artículos de avicultura, página 6	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-7.html	Sitemap	Artículos de avicultura, página 7 | Granja Rentable	Artículos de avicultura, página 7	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-8.html	Sitemap	Artículos de avicultura, página 8 | Granja Rentable	Artículos de avicultura, página 8	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/pagina-9.html	Sitemap	Artículos de avicultura, página 9 | Granja Rentable	Artículos de avicultura, página 9	1	6	6	12	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	Sitemap	Zona de agua para patos sin encharcar: rejillas y drenaje	Zona de agua para patos sin encharcar: rejillas y drenaje	1	17	17	21	0	0	0	0	0	—	0	0	—
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	Sitemap	Alimentación de patos por etapas: proteína, niacina y pellet	Alimentación de patos por etapas: proteína, niacina y pellet	1	15	15	18	0	0	0	0	0	—	0	0	—
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	Sitemap	Cría de patitos (0 a 4 semanas): calor, agua y cama seca	Cría de patitos (0 a 4 semanas): calor, agua y cama seca	1	13	13	12	0	0	0	0	0	—	0	0	—
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	Sitemap	Botulismo en patos (cuello blando): causas y prevención	Botulismo en patos (cuello blando): causas y prevención	1	10	10	9	0	0	0	0	0	—	0	0	—
+/blog/patos-costes-margen-engorde-carne-desplumado.html	Sitemap	Engorde de patos de carne: costes, desplumado y margen	Engorde de patos de carne: costes, desplumado y margen	1	10	10	8	0	0	0	0	0	—	0	0	—
+/blog/patos-costes-margen-venta-huevos-pato.html	Sitemap	Negocio de huevos de pato: costes, higiene y margen	Negocio de huevos de pato: costes, higiene y margen	1	9	9	8	0	0	0	0	0	—	0	0	—
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	Sitemap	Deficiencia de niacina en patitos: causas y prevención	Deficiencia de niacina en patitos: causas y prevención	1	12	12	12	0	0	0	0	0	—	0	0	—
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	Sitemap	Enteritis viral del pato (peste del pato): bioseguridad	Enteritis viral del pato (peste del pato): bioseguridad	1	11	11	11	0	0	0	0	0	—	0	0	—
+/blog/patos-errores-comunes-agua-pienso-cama.html	Sitemap	Los 10 errores más frecuentes al criar patos (y solución)	Los 10 errores más frecuentes al criar patos (y solución)	1	14	14	8	0	0	0	0	0	—	0	0	—
+/blog/patos-espacio-refugio-cercados-depredadores.html	Sitemap	Espacio, refugio y cercados para patos según raza	Espacio, refugio y cercados para patos según raza	1	12	12	8	0	0	0	0	0	—	0	0	—
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	Sitemap	Patos en pastoreo y estanques: forrajeo y límites	Patos en pastoreo y estanques: forrajeo y límites	1	9	9	10	0	0	0	0	0	—	0	0	—
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	Sitemap	Patos y gripe aviar: riesgo, bioseguridad y alerta	Patos y gripe aviar: riesgo, bioseguridad y alerta	1	9	9	8	0	0	0	0	0	—	0	0	—
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	Sitemap	Incubación de huevos de pato: 28 días vs. 35 en Muscovy	Incubación de huevos de pato: 28 días vs. 35 en Muscovy	1	10	10	11	0	0	0	0	0	—	0	0	—
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	Sitemap	Limpieza, cama y ventilación en naves de patos	Limpieza, cama y ventilación en naves de patos	1	11	11	10	0	0	0	0	0	—	0	0	—
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	Sitemap	Pododermatitis y ala de ángel en patos: prevención	Pododermatitis y ala de ángel en patos: prevención	1	9	9	12	0	0	0	0	0	—	0	0	—
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	Sitemap	Patos de carne: Pekín frente a Muscovy o criollo	Patos de carne: Pekín frente a Muscovy o criollo	1	20	20	25	0	0	0	0	0	—	1	1	Ver tabla de coincidencias.
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	Sitemap	Patos ponedores: Khaki Campbell, Corredor Indio y puesta	Patos ponedores: Khaki Campbell, Corredor Indio y puesta	1	16	16	26	0	0	0	0	0	—	0	0	—
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	Sitemap	Reproducción de patos: machos, fertilidad y huevos limpios	Reproducción de patos: machos, fertilidad y huevos limpios	1	10	10	9	0	0	0	0	0	—	0	0	—
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	Sitemap	Patos ponedores vs. gallinas ponedoras: comparativa	Patos ponedores vs. gallinas ponedoras: comparativa	1	9	9	8	0	0	0	0	0	—	0	0	—
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	Sitemap	Alimentación de pavos por fases: proteína y aminoácidos	Alimentación de pavos por fases: proteína y aminoácidos	1	18	18	15	0	0	0	0	0	—	0	0	—
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	Sitemap	Arranque de pavipollos: temperatura, agua y primeros 14 días	Arranque de pavipollos: temperatura, agua y primeros 14 días	1	12	12	30	0	0	0	0	0	—	0	0	—
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	Sitemap	Cama para pavos: viruta, humedad y pododermatitis	Cama para pavos: viruta, humedad y pododermatitis	1	12	12	12	0	0	0	0	0	—	0	0	—
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	Sitemap	Coccidiosis en pavipollos: signos, cama y prevención	Coccidiosis en pavipollos: signos, cama y prevención	1	12	12	12	0	0	0	0	0	—	0	0	—
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	Sitemap	Comederos y bebederos para pavos: altura y desperdicio	Comederos y bebederos para pavos: altura y desperdicio	1	11	11	9	0	0	0	0	0	—	0	0	—
+/blog/pavos-costes-reales-margen-lote-navidad.html	Sitemap	Costes reales y margen en un lote de pavos de campaña	Costes reales y margen en un lote de pavos de campaña	1	8	8	9	0	0	0	0	0	—	0	0	—
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	Sitemap	Enfermedades respiratorias en pavos: sinusitis y hongos	Enfermedades respiratorias en pavos: sinusitis y hongos	1	12	12	18	0	0	0	0	0	—	0	0	—
+/blog/pavos-errores-principiantes-primer-lote.html	Sitemap	Los 10 errores más caros en tu primer lote de pavos	Los 10 errores más caros en tu primer lote de pavos	1	14	14	8	0	0	0	0	0	—	0	0	—
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	Sitemap	Espacio para pavos por edad: criadora, nave y parque	Espacio para pavos por edad: criadora, nave y parque	1	14	14	19	0	0	0	0	0	—	0	0	—
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	Sitemap	Pavos en verano: estrés por calor, agua y ventilación	Pavos en verano: estrés por calor, agua y ventilación	1	10	10	13	0	0	0	0	0	—	0	0	—
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	Sitemap	Pastoreo y forraje en pavos: ahorro, grit y rotación	Pastoreo y forraje en pavos: ahorro, grit y rotación	1	10	10	11	0	0	0	0	0	—	0	0	—
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	Sitemap	Pavos de pecho ancho vs. razas patrimoniales: comparativa	Pavos de pecho ancho vs. razas patrimoniales: comparativa	1	12	12	8	0	0	0	0	0	—	0	0	—
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	Sitemap	Cabeza negra en pavos: histomoniasis y prevención	Cabeza negra en pavos: histomoniasis y prevención	1	15	15	22	0	0	0	0	0	—	0	0	—
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	Sitemap	Incubación de huevos de pavo (28 días): calor y humedad	Incubación de huevos de pavo (28 días): calor y humedad	1	10	10	13	0	0	0	0	0	—	0	0	—
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	Sitemap	Limpieza y vacío sanitario entre lotes de pavos	Limpieza y vacío sanitario entre lotes de pavos	1	10	10	12	0	0	0	0	0	—	0	0	—
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	Sitemap	Peso semanal y conversión en pavos: cuándo sacrificar	Peso semanal y conversión en pavos: cuándo sacrificar	1	9	9	9	0	0	0	0	0	—	0	0	—
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	Sitemap	Picaje y canibalismo en pavos: causas y prevención	Picaje y canibalismo en pavos: causas y prevención	1	9	9	10	0	0	0	0	0	—	0	0	—
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	Sitemap	Problemas de patas en pavos: splay leg y cojeras	Problemas de patas en pavos: splay leg y cojeras	1	9	9	10	0	0	0	0	0	—	0	0	—
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	Sitemap	Reproducción de pavos patrimoniales: machos y nidales	Reproducción de pavos patrimoniales: machos y nidales	1	12	12	9	0	0	0	0	0	—	0	0	—
+/blog/pedidos-semanales-huevos-lista-espera.html	Sitemap	Pedidos semanales de huevos sin quedarte corto	Pedidos semanales de huevos sin quedarte corto	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/peso-pollos-engorde-seguimiento.html	Sitemap	Peso en pollos de engorde: cómo controlarlo	Peso en pollos de engorde: cómo controlarlo	1	4	4	3	0	0	0	0	0	—	0	0	—
+/blog/picaje-ponedoras.html	Sitemap	Picaje en ponedoras: señales y manejo del gallinero	Picaje en ponedoras: señales y manejo del gallinero	1	6	6	10	0	0	0	0	0	—	0	0	—
+/blog/pienso-casero-gallinas-ponedoras.html	Sitemap	Pienso casero para gallinas ponedoras: guía	Cómo hacer pienso casero para gallinas ponedoras	1	13	13	11	0	0	0	0	0	—	0	0	—
+/blog/pienso-iniciador-pollitos.html	Sitemap	Pienso iniciador para pollitos: cómo elegirlo	Pienso iniciador para pollitos: cómo elegirlo	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/piojos-acaro-rojo-tabla.html	Sitemap	Piojos o ácaro rojo en gallinas, ¿dónde mirar?	Piojos o ácaro rojo en gallinas, ¿dónde mirar?	1	5	5	4	0	0	0	0	0	—	0	0	—
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	Sitemap	Pollo de engorde: peso, consumo y conversión semanal	Pollo de engorde: peso y consumo semana a semana	1	10	10	12	0	0	0	0	0	—	0	0	—
+/blog/pollos-de-engorde.html	Sitemap	Pollos de engorde | Artículos | Granja Rentable	Pollos de engorde	1	9	9	40	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/por-que-canta-gallo.html	Sitemap	Por qué canta el gallo y cómo planificar su alojamiento	Por qué canta el gallo y cómo planificar su alojamiento	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	Sitemap	Por qué mis gallinas no ponen huevos: causas y soluciones	¿Por qué mis gallinas no ponen huevos? Causas y qué revisar	1	20	20	25	0	0	0	0	0	—	2	2	Ver tabla de coincidencias.
+/blog/por-que-no-nacen-errores-incubacion.html	Sitemap	Por qué no nacen los pollitos: causas y diagnóstico	Por qué no nacen los pollitos: fallos de incubación y cómo evitarlos	1	16	16	13	0	0	0	0	0	—	0	0	—
+/blog/precio-huevo-5-negocios.html	Sitemap	5 negocios con gallinas: precio del huevo | Granja Rentable	Precio del huevo y 5 negocios con gallinas	1	6	6	9	0	0	0	0	0	—	0	0	Panel de lección con H3. Ya tratado en la PR 981.
+/blog/primer-huevo-pollitas-que-esperar.html	Sitemap	Primer huevo de tus pollitas: qué esperar | Granja Rentable	Primer huevo de tus pollitas: qué esperar	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	Sitemap	Problemas del gallinero: picaje y humedad | Granja Rentable	Problemas del gallinero: picaje y humedad	1	16	16	32	0	0	0	0	0	—	2	2	Ver tabla de coincidencias.
+/blog/proteina.html	Sitemap	Guías gratis de proteína y forraje para aves	Guías gratis de proteína y forraje para aves	1	7	7	6	0	0	0	0	0	—	0	0	—
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	Sitemap	Vender huevos de gallinas: requisitos por país	¿Puedo vender huevos de mis gallinas? Requisitos por país	1	15	15	36	0	0	0	0	0	H3 L331 (sin ocultación explícita) | H3 L341 (sin ocultación explícita)	0	0	Top 20 reservado. L331 pierde el H3 de /blog/conejos-requisitos-legales-registro-matadero-venta-carne.html al filtrar promociones. Top 20 reservado. L341 pierde el H3 de /blog/avestruces-requisitos-legales-registro-matadero-transporte.html al filtrar promociones.
+/blog/pullorosis-tifosis-salmonela.html	Sitemap	Pullorosis, tifosis y salmonela en gallinas: guía práctica	Salmonelosis en aves: pullorosis, tifosis y prevención	1	10	10	3	0	0	0	0	0	—	0	0	—
+/blog/que-tiene-mi-gallina-guia-sintomas.html	Sitemap	Gallina enferma: guía de síntomas y qué hacer	¿Qué tiene mi gallina? Guía de síntomas	1	10	10	14	0	0	0	0	0	—	0	0	—
+/blog/ratas-gallinero-control-seguro.html	Sitemap	Ratas en el gallinero: detección, prevención y control	Ratas en el gallinero: control sin riesgos	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	Sitemap	Razas de pollos de engorde: Cobb, Ross y camperos	Razas de pollos de engorde: Cobb, Ross y camperos	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/reducir-desperdicio-pienso.html	Sitemap	Cómo reducir el desperdicio de pienso en el gallinero	Cómo reducir el desperdicio de pienso en el gallinero	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/registros-granja-avicola.html	Sitemap	Registros de la granja avícola y cálculo de la puesta	Registros en tu granja avícola: qué anotar y por qué	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	Sitemap	Renovar lotes de ponedoras y pollos de engorde	Renovar lotes de ponedoras y engorde: cuándo y cómo	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/reposicion-descarte-tras-muda.html	Sitemap	Reposición y descarte de gallinas tras la muda	Reposición y descarte de gallinas tras la muda	1	9	9	3	0	0	0	0	0	—	0	0	—
+/blog/sacrificio-pollos-engorde-casa.html	Sitemap	Sacrificar pollos de engorde en casa: guía prudente	Sacrificar pollos de engorde en casa: guía prudente	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/salud.html	Sitemap	Salud | Artículos | Granja Rentable	Salud	1	9	9	66	0	0	0	0	0	—	0	0	El grupo y sus tarjetas usan H2. Patrón compartido con paginación.
+/blog/sexado-pollitos-gallo-gallina.html	Sitemap	Cómo saber si un pollito es gallo o gallina	Cómo saber si un pollito es gallo o gallina	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/sobras-cocina-gallinas.html	Sitemap	Sobras de cocina para gallinas: qué dar y qué no	Sobras de cocina para gallinas: qué dar y qué no	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/supergusano-zophobas.html	Sitemap	Supergusano para aves, ¿cuánta proteína aporta?	Supergusano para aves, ¿cuánta proteína aporta?	1	8	8	3	0	0	0	0	0	—	0	0	—
+/blog/temperatura-humedad-incubar.html	Sitemap	Temperatura y humedad al incubar huevos | Granja Rentable	Temperatura y humedad al incubar huevos	1	7	7	3	0	0	0	0	0	—	0	0	—
+/blog/ultimos-dias-incubacion-eclosion.html	Sitemap	Últimos días de incubación: preparar la eclosión	Últimos días de incubación: preparar la eclosión	1	6	6	3	0	0	0	0	0	—	0	0	—
+/blog/vacio-sanitario-gallinero.html	Sitemap	Vacío sanitario del gallinero entre lotes | Granja Rentable	Vacío sanitario del gallinero entre lotes	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/ventilacion-amoniaco-gallinero.html	Sitemap	Amoniaco y ventilación: caudal para 10, 100 y 1.000 gallinas	Ventilación y amoniaco: tabla para 10, 100 y 1.000 gallinas	1	13	13	6	0	0	0	0	0	—	0	0	—
+/blog/viruela-aviar-gallinas.html	Sitemap	Viruela aviar: costras, forma húmeda y prevención	Viruela aviar en gallinas: costras, contagio y prevención	1	11	11	3	0	0	0	0	0	—	0	0	—
+/blog/vitaminas-suplementos-gallinas.html	Sitemap	¿Necesitan vitaminas extra las gallinas ponedoras?	¿Necesitan vitaminas extra las gallinas ponedoras?	1	8	8	3	0	0	0	0	0	—	0	0	—
+/blog/volteo-huevos-incubadora.html	Sitemap	Volteo de huevos: cada cuánto girarlos y cuándo parar	Volteo de huevos: cada cuánto girarlos y cuándo parar	1	5	5	3	0	0	0	0	0	—	0	0	—
+/blog/yema-naranja-que-darles.html	Sitemap	Yema naranja: qué influye en el color y cuánto tarda	Yema naranja: qué darles a tus gallinas y en qué cantidad	1	6	6	3	0	0	0	0	0	—	0	0	—
+/calculadora-espacio.html	Redirección	Calculadora de espacio por ave | Granja Rentable	Calculadora de espacio por ave	1	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/calculadora-pienso.html	Redirección	Calculadora de coste de pienso | Granja Rentable	Calculadora de coste de pienso	1	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/calculadora.html	Sitemap	Calculadora de rentabilidad del lote | Granja Rentable	Calculadora de rentabilidad del lote	1	7	7	0	0	0	0	0	0	—	0	0	—
+/calculadora/	Redirección	Calculadora de rentabilidad | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/calculadoras.html	Sitemap	Coste por docena, espacio y nacimiento | Granja Rentable	Coste por docena, espacio y nacimiento	1	5	5	0	0	0	0	0	0	—	0	0	—
+/comparativas.html	Sitemap	Comparativas de razas de gallinas | Granja Rentable	Comparativas de razas de gallinas	1	1	1	4	0	0	0	0	0	—	0	0	—
+/concurso.html	Noindex	Concurso retirado | Granja Rentable	Concurso retirado	1	0	0	0	0	0	0	0	0	—	0	0	—
+/condiciones-venta.html	Sitemap	Condiciones de venta | Granja Rentable	Condiciones de venta	1	10	10	0	0	0	0	0	0	—	0	0	—
+/contacto.html	Sitemap	Contacto | Granja Rentable	Contacto	1	12	12	8	0	0	0	0	0	—	0	0	—
+/cookies.html	Sitemap	Cookies | Granja Rentable	Política de cookies	1	5	5	0	0	0	0	0	0	—	0	0	—
+/criaderos.html	Sitemap	Dónde conseguir aves y huevos fértiles | Granja Rentable	Criaderos y proveedores de aves y huevos fértiles por país	1	24	24	189	0	0	0	0	0	—	1	1	Ver tabla de coincidencias.
+/cuenta.html	Noindex	Mi cuenta | Granja Rentable	Mi cuenta	1	0	0	0	0	0	0	0	0	—	0	0	—
+/curso.html	Sitemap	Curso de avicultura gratis | Granja Rentable	Curso de avicultura gratis	1	4	4	0	0	0	0	0	0	—	0	0	—
+/curso/	Redirección	Curso de avicultura gratis | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/datos-del-lote/	Sitemap	Datos del lote avícola | Granja Rentable	Datos del lote avícola	1	6	6	14	0	0	0	0	0	—	0	0	—
+/descargas/	Sitemap	Hojas de registro gratis para tu granja | Granja Rentable	Hojas de registro gratis	1	9	9	0	0	0	0	0	0	—	0	0	—
+/ebooks.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/ebooks/	Sitemap	Guías de avicultura en PDF, 3,00 USD | Granja Rentable	Ebooks de Granja Rentable	1	9	9	0	0	0	0	0	0	—	0	0	El catálogo ofrece guías en PDF bajo el nombre de ebooks.
+/enfermedades.html	Sitemap	Enfermedades de gallinas y pollos | Granja Rentable	Enfermedades de gallinas y pollos	1	6	6	7	0	0	0	0	0	—	0	0	—
+/enfermedades/	Redirección	Enfermedades de gallinas y pollos | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/enfermedades/acaro-rojo.html	Sitemap	Ácaro rojo y piojos de las gallinas | Granja Rentable	Ácaro rojo y piojos	1	18	18	0	0	0	0	0	0	—	0	0	—
+/enfermedades/bronquitis.html	Noindex	Bronquitis infecciosa | Enfermedades | Granja Rentable	Bronquitis infecciosa	1	5	5	0	0	0	0	0	0	—	0	0	—
+/enfermedades/carencias.html	Redirección	Carencias nutricionales | Enfermedades | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/enfermedades/categoria/carencias.html	Noindex	Carencias | Enfermedades | Granja Rentable	Carencias nutricionales	1	0	0	0	0	0	0	0	0	—	0	0	—
+/enfermedades/categoria/digestivas.html	Noindex	Digestivas | Enfermedades | Granja Rentable	Digestivas	1	0	0	0	0	0	0	0	0	—	0	0	—
+/enfermedades/categoria/parasitarias.html	Noindex	Parásitos | Enfermedades | Granja Rentable	Parásitos	1	2	2	0	0	0	0	0	0	—	0	0	—
+/enfermedades/categoria/patas.html	Noindex	Patas y piel | Enfermedades | Granja Rentable	Patas y piel	1	0	0	0	0	0	0	0	0	—	0	0	—
+/enfermedades/categoria/pollitos.html	Noindex	Pollitos | Enfermedades | Granja Rentable	Pollitos	1	0	0	0	0	0	0	0	0	—	0	0	—
+/enfermedades/categoria/puesta.html	Noindex	Problemas de puesta | Enfermedades | Granja Rentable	Problemas de puesta	1	0	0	0	0	0	0	0	0	—	0	0	—
+/enfermedades/categoria/respiratorias.html	Noindex	Respiratorias | Enfermedades | Granja Rentable	Respiratorias	1	1	1	0	0	0	0	0	0	—	0	0	—
+/enfermedades/categoria/viricas.html	Noindex	Víricas graves | Enfermedades | Granja Rentable	Víricas graves de declaración obligatoria	1	0	0	0	0	0	0	0	0	—	0	0	—
+/enfermedades/coccidiosis.html	Sitemap	Coccidiosis en pollitos y gallinas | Granja Rentable	Coccidiosis	1	14	14	0	0	0	0	0	0	—	0	0	—
+/enfermedades/coriza.html	Sitemap	Coriza infecciosa en gallinas | Granja Rentable	Coriza infecciosa	1	7	7	0	0	0	0	0	0	—	0	0	—
+/enfermedades/digestivas.html	Redirección	Problemas digestivos | Enfermedades | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/enfermedades/gripe-aviar.html	Noindex	Gripe aviar | Enfermedades | Granja Rentable	Gripe aviar	1	6	6	0	0	0	0	0	0	—	0	0	—
+/enfermedades/huevo-retenido.html	Redirección	Huevo retenido | Enfermedades | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/enfermedades/lombrices.html	Noindex	Lombrices | Enfermedades | Granja Rentable	Lombrices	1	6	6	0	0	0	0	0	0	—	0	0	—
+/enfermedades/marek.html	Noindex	Marek | Enfermedades | Granja Rentable	Marek	1	6	6	0	0	0	0	0	0	—	0	0	—
+/enfermedades/micoplasma.html	Noindex	Micoplasma | Enfermedades | Granja Rentable	Micoplasma	1	6	6	0	0	0	0	0	0	—	0	0	—
+/enfermedades/newcastle.html	Noindex	Newcastle | Enfermedades | Granja Rentable	Newcastle	1	5	5	0	0	0	0	0	0	—	0	0	—
+/enfermedades/parte-observacion-lote.html	Noindex	Parte de observación del lote | Granja Rentable	Parte de observación del lote	1	3	3	0	0	0	0	0	0	—	0	0	—
+/enfermedades/piojos.html	Redirección	Piojos y otros ácaros | Enfermedades | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/enfermedades/pododermatitis.html	Redirección	Pododermatitis | Enfermedades | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/enfermedades/pollitos.html	Redirección	Problemas de los pollitos | Enfermedades | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/enfermedades/prolapso.html	Redirección	Prolapso | Enfermedades | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/enfermedades/sarna-patas.html	Redirección	Sarna de las patas | Enfermedades | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/examen-final.html	Noindex	Examen final del curso de avicultura | Granja Rentable	🎓 Examen final del curso	1	1	1	0	0	0	0	0	0	—	0	0	—
+/faq.html	Sitemap	Preguntas frecuentes sobre avicultura | Granja Rentable	Preguntas frecuentes	1	0	0	0	0	0	0	0	0	—	0	0	—
+/guia-empezar.html	Sitemap	Cómo empezar una granja de gallinas | Granja Rentable	Cómo empezar una granja de gallinas	1	6	6	0	0	0	0	0	0	—	0	0	—
+/guia-espacio.html	Sitemap	Cuánto espacio necesitan las gallinas | Granja Rentable	Cuánto espacio necesita cada ave	1	4	4	0	0	0	0	0	0	—	0	0	—
+/guia-incubadora.html	Sitemap	Incubación de huevos: días e incubadora | Granja Rentable	Qué incubadora y cuántos días	1	4	4	0	0	0	0	0	0	—	0	0	—
+/guias.html	Sitemap	Guías avícolas: gallinero, pienso y costes | Granja Rentable	Encuentra la guía que necesita tu granja.	1	31	31	0	0	0	0	0	0	—	0	0	El H1 invita a elegir guía. El índice incluye los temas destacados en el título.
+/hoja-registro-puesta.html	Sitemap	Hoja de registro de puesta y pienso | Granja Rentable	Hoja de registro de puesta y pienso	1	3	3	0	0	0	0	0	0	—	0	0	—
+/incubadora/	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/juegos.html	Noindex	Juegos y preguntas de avicultura | Granja Rentable	Juegos y preguntas de avicultura	1	3	3	0	0	0	0	0	0	—	0	0	—
+/juegos/	Redirección	Juegos de avicultura | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l01/	Redirección	L01. Cómo empezar | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l02/	Redirección	L02. Espacio y tipo de granja | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l03/	Redirección	L03. La incubadora | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l04a/	Redirección	L04A. Pollos de engorde (1) | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l04b/	Redirección	L04B. Pollos de engorde (2) | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l05a/	Redirección	L05A. Gallinas ponedoras (1): de la pollita a la puesta | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l05b/	Redirección	L05B. Gallinas ponedoras (2): producción, huevo, cama, limpieza y plagas | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l05c/	Redirección	L05C. Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l06a/	Redirección	L06A. Gallos y genética (1): el gallo, el sexado, el manejo y la fertilidad | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l06b/	Redirección	L06B. Gallos y genética (2): genética fácil y selección de reproductores | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/l06c/	Redirección	L06C. Gallos y genética (3): sistemas de cría, consanguinidad, razas autóctonas y venta | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/leccion.html	Noindex	Lección | Curso Granja Rentable	Lección	1	0	0	0	0	0	0	0	0	—	0	0	El script conserva un H1 en carga, errores y once lecciones válidas en el ensayo de DOM.
+/lecciones/l01.html	Sitemap	L01: Elige carne, huevos o genética | Granja Rentable	L01 Cómo empezar: elige a qué dedicarte (carne, huevos o genética)	1	11	11	10	0	0	0	0	0	—	0	0	—
+/lecciones/l02.html	Sitemap	L02: Espacio y tipo de granja | Granja Rentable	L02 Tipos de explotación y espacio: cómo debe ser tu granja según tu presupuesto	1	10	10	0	0	0	0	0	0	—	0	0	—
+/lecciones/l03.html	Sitemap	L03: Qué incubadora te hace falta | Granja Rentable	L03 La incubadora: qué tipo necesitas según tu presupuesto y tu granja	1	15	15	0	0	0	0	0	0	—	0	0	—
+/lecciones/l04a.html	Sitemap	L04A: Preparar el engorde | Granja Rentable	L04A Pollos de engorde (1): preparación, temperatura, alimento y manejo	1	11	11	0	0	0	0	0	0	—	0	0	—
+/lecciones/l04b.html	Sitemap	L04B: Bioseguridad en el engorde | Granja Rentable	L04B Pollos de engorde (2): amoníaco, bioseguridad, depredadores, enfermedades y vacunas	1	13	13	4	0	0	0	0	0	—	0	0	—
+/lecciones/l05a.html	Fuera del sitemap sin noindex	L05A: De la pollita a la puesta | Granja Rentable	L05A Gallinas ponedoras (1): de la pollita a la puesta	1	5	5	0	0	0	0	0	0	—	0	0	—
+/lecciones/l05b.html	Fuera del sitemap sin noindex	L05B: Producción, huevo y limpieza | Granja Rentable	L05B Gallinas ponedoras (2): producción, huevo, cama, limpieza y plagas	1	5	5	0	0	0	0	0	0	—	0	0	—
+/lecciones/l05c.html	Noindex	L05C: Ponedoras, enfermedades y vacunas | Granja Rentable	L05C. Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas	1	2	2	0	0	0	0	0	0	—	0	0	—
+/lecciones/l06a.html	Noindex	L06A: El gallo, sexado y fertilidad | Granja Rentable	L06A. Gallos y genética (1): el gallo, el sexado, el manejo y la fertilidad	1	2	2	0	0	0	0	0	0	—	0	0	—
+/lecciones/l06b.html	Noindex	L06B: Genética y selección de reproductores | Granja Rentable	L06B. Gallos y genética (2): genética fácil y selección de reproductores	1	2	2	0	0	0	0	0	0	—	0	0	—
+/lecciones/l06c.html	Noindex	L06C: Consanguinidad y razas autóctonas | Granja Rentable	L06C. Gallos y genética (3): sistemas de cría, consanguinidad, razas autóctonas y venta	1	2	2	0	0	0	0	0	0	—	0	0	—
+/lista.html	Noindex	Lista y calendario de la granja | Granja Rentable	Lista y calendario, a cambio del correo	1	0	0	0	0	0	0	0	0	—	0	0	—
+/material-profesional/alimentacion-automatica.html	Sitemap	Alimentación automática avícola: silo, sinfín y platos	Alimentación automática de nave: silo y platos	1	8	8	12	0	0	0	0	0	—	0	0	—
+/medir/desperdicio-pienso.html	Noindex	Desperdicio de pienso | Granja Rentable	Desperdicio de pienso	1	5	5	1	0	0	0	0	0	—	0	0	—
+/medir/ventilacion-avicola.html	Noindex	Ventilación del gallinero | Granja Rentable	Ventilación del gallinero	1	5	5	0	0	0	0	0	0	—	0	0	—
+/normativa-avicola/index.html	Sitemap	Normativa avícola por país y escala | Granja Rentable	Normativa avícola por país y escala	1	18	18	8	0	0	0	0	0	—	0	0	—
+/noticias/	Sitemap	Noticias de avicultura | Granja Rentable	Noticias de avicultura	1	4	4	13	0	0	0	0	0	—	0	0	—
+/noticias/america-328-millones-aves-noviembre.html	Sitemap	América perdió 3,28 millones de aves en noviembre	América perdió 3,28 millones de aves en noviembre	1	5	5	0	0	0	0	0	0	—	0	0	—
+/noticias/ayudas-salmonela-andalucia.html	Sitemap	Ayudas avícolas en Andalucía para controlar la salmonela	Ayudas de salmonela en Andalucía: hasta 18 € por analítica	1	6	6	0	0	0	0	0	0	—	0	0	—
+/noticias/gripe-aviar-nuevas-zonas.html	Sitemap	Cambian las zonas de riesgo y vigilancia por gripe aviar	Cambian las zonas de riesgo y vigilancia por gripe aviar	1	5	5	0	0	0	0	0	0	—	0	0	—
+/noticias/gripe-aviar-santona.html	Sitemap	Gripe aviar H5N1 en Santoña: aviso a los gallineros	Gripe aviar H5N1 en Santoña: aviso a los gallineros	1	5	5	0	0	0	0	0	0	—	0	0	—
+/noticias/huevo-colombia-carton-barato.html	Sitemap	Colombia: el cartón de huevos barato subió un 29 %	Colombia: el cartón de huevos barato subió un 29 %	1	5	5	0	0	0	0	0	0	—	0	0	—
+/noticias/huevo-mexico-navidad.html	Sitemap	El huevo llega a 50 pesos el kilo en México	El huevo llega a 50 pesos el kilo en México	1	5	5	0	0	0	0	0	0	—	0	0	—
+/noticias/los-angeles-gripe-aviar-mercados.html	Sitemap	Gripe aviar H5 en mercados de Los Ángeles | Granja Rentable	Gripe aviar H5 en mercados de Los Ángeles	1	4	4	0	0	0	0	0	0	—	0	0	—
+/noticias/peru-ecuador-lluvias-granjas.html	Sitemap	Huaicos y lluvias aíslan granjas en Perú y Ecuador	Huaicos y lluvias aíslan granjas en Perú y Ecuador	1	5	5	0	0	0	0	0	0	—	0	0	—
+/noticias/pollitas-record-minimo.html	Sitemap	Las pollitas de puesta caen al mínimo desde 1986	Las pollitas de puesta caen al mínimo desde 1986	1	4	4	0	0	0	0	0	0	—	0	0	—
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	Sitemap	Yucatán cierra el brote de gripe aviar AH5N1	Yucatán cierra el brote de gripe aviar AH5N1	1	4	4	0	0	0	0	0	0	—	0	0	—
+/panel.html	Noindex	Panel privado | Granja Rentable	Panel privado	1	0	0	0	0	0	0	0	0	—	0	0	—
+/pollos-engorde.html	Sitemap	Pollos de engorde: ocho fichas | Granja Rentable	Pollos de engorde	1	11	11	0	0	0	0	0	0	—	0	0	—
+/pollos/	Redirección	Pollos de engorde | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/pollos/arbor-acres-plus.html	Sitemap	Pollo Arbor Acres Plus: peso y manejo | Granja Rentable	Pollo Arbor Acres Plus	1	11	11	3	0	0	0	0	0	—	0	0	—
+/pollos/cobb-500.html	Sitemap	Pollo Cobb 500: peso, conversión y manejo | Granja Rentable	Pollo Cobb 500	1	17	17	8	0	0	0	0	0	—	0	0	—
+/pollos/hubbard-efficiency-plus.html	Sitemap	Pollo Hubbard Efficiency Plus: peso y manejo | Granja Rentable	Pollo Hubbard Efficiency Plus	1	17	17	5	0	0	0	0	0	—	3	3	Tres apartados completos se repiten con 11 párrafos. Pendiente editorial. Ver tabla de coincidencias.
+/pollos/hubbard-redbro-ja57.html	Sitemap	Pollo Hubbard Redbro y JA57: peso y manejo | Granja Rentable	Pollo Hubbard Redbro y JA57 (gama Premium)	1	14	14	4	0	0	0	0	0	—	0	0	—
+/pollos/indian-river.html	Sitemap	Pollo Indian River: peso, conversión y manejo | Granja Rentable	Pollo Indian River	1	13	13	0	0	0	0	0	0	—	0	0	—
+/pollos/kuroiler.html	Sitemap	Pollo Kuroiler: peso, puesta y manejo | Granja Rentable	Pollo Kuroiler	1	17	17	0	0	0	0	0	0	—	0	0	—
+/pollos/ross-708.html	Sitemap	Pollo Ross 708: peso, conversión y manejo | Granja Rentable	Pollo Ross 708	1	14	14	4	0	0	0	0	0	—	0	0	—
+/pollos/sasso.html	Sitemap	Pollo Sasso: peso, conversión y manejo | Granja Rentable	Pollo Sasso (Hendrix Genetics)	1	13	13	0	0	0	0	0	0	—	0	0	—
+/preguntas.html	Noindex	Preguntas de avicultura | Granja Rentable	Preguntas de avicultura	1	1	1	0	0	0	0	0	0	—	0	0	—
+/preguntas/	Redirección	Preguntas de avicultura | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/premium.html	Sitemap	Asesoramiento avícola Premium: 29 € | Granja Rentable	Tu granja, con orientación por escrito.	1	8	8	6	0	0	0	0	0	—	0	0	El H1 describe la orientación por escrito del servicio presentado en el cuerpo.
+/privacidad.html	Sitemap	Privacidad | Granja Rentable	Política de privacidad	1	4	4	0	0	0	0	0	0	—	0	0	—
+/producto/	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/alfombrilla.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/anillas.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/app-pollos-engorde.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/bascula.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/bebedero-campana.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/bombilla.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/comedero-tolva.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/comedero.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/corralito.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/criadora-calor.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/curso-avicultura.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/ebook-guia-avicultura.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/incubadora-24egg-dual.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/incubadora-wonegg-48.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/medidorph.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/suplemento.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/producto/termohigrometro.html	Redirección	Ebooks · Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/quienes-somos.html	Sitemap	Quiénes somos | Granja Rentable	Quiénes somos	1	11	11	0	0	0	0	0	0	—	0	0	—
+/razas.html	Sitemap	Razas de gallinas y gallos: 61 fichas | Granja Rentable	Razas de gallinas, gallos y pollos de engorde	1	11	11	65	0	0	0	0	0	—	1	1	Cinco títulos de líneas comerciales al nivel de su grupo. Ya tratados en la PR 981. Ver tabla de coincidencias.
+/razas/ameraucana.html	Sitemap	Gallina Ameraucana: huevos azules y cómo distinguirla	Gallina Ameraucana	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/ancona.html	Sitemap	Gallina Ancona: origen, puesta y cuidados | Granja Rentable	Gallina Ancona	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/andaluza-azul.html	Sitemap	Gallina Andaluza azul: puesta, peso y carácter	Gallina Andaluza azul	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/araucana.html	Sitemap	Gallina Araucana: puesta, peso y carácter | Granja Rentable	Gallina Araucana	1	19	19	10	0	0	0	0	0	—	0	0	—
+/razas/australorp.html	Sitemap	Gallina Australorp: puesta, peso y carácter	Gallina Australorp	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/ayam-cemani.html	Sitemap	Gallina Ayam Cemani: puesta, peso y carácter	Gallina Ayam Cemani	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/barnevelder.html	Sitemap	Gallina Barnevelder: puesta, peso y carácter	Gallina Barnevelder	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/bielefelder.html	Sitemap	Bielefelder: peso y huevo marrón | Granja Rentable	Gallina Bielefelder	1	16	16	11	0	0	0	0	0	—	0	0	—
+/razas/brahma.html	Sitemap	Gallina Brahma: puesta, peso y carácter | Granja Rentable	Gallina Brahma	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/bresse.html	Sitemap	Gallina de Bresse: carne y huevo blanco | Granja Rentable	Gallina Bresse	1	14	14	11	0	0	0	0	0	—	0	0	—
+/razas/buckeye.html	Sitemap	Gallina Buckeye: origen, puesta y cuidados | Granja Rentable	Gallina Buckeye	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/canela-preta.html	Sitemap	Gallina Canela-Preta: origen y huevos de color	Gallina Canela-Preta	1	17	17	13	0	0	0	0	0	—	0	0	—
+/razas/caneluda-do-catole.html	Sitemap	Gallina Caneluda do Catolé: origen y tamaño del huevo	Gallina Caneluda do Catolé	1	14	14	11	0	0	0	0	0	—	0	0	—
+/razas/castellana-negra.html	Sitemap	Gallina Castellana negra: puesta, peso y carácter	Gallina Castellana negra	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/chantecler.html	Sitemap	Gallina Chantecler: origen, puesta y cuidados	Gallina Chantecler	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/cochinchina.html	Sitemap	Gallina Cochinchina: puesta, peso y carácter	Gallina Cochinchina	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/combatiente-espanol.html	Sitemap	Combatiente español: peso y huevo | Granja Rentable	Gallina Combatiente español	1	15	15	11	0	0	0	0	0	—	0	0	—
+/razas/cornish.html	Sitemap	Cornish: la raza inglesa de carne (Dark Cornish)	Cornish: la robusta de carne, en versión Dark	1	14	13	6	0	0	0	0	0	—	0	0	Se retira el H2 «Fotos» sin contenido antes de «Cómo es la Cornish».
+/razas/cream-legbar.html	Sitemap	Gallina Cream Legbar: puesta, peso y carácter	Gallina Cream Legbar	1	17	17	9	0	0	0	0	0	—	0	0	—
+/razas/cubalaya.html	Sitemap	Cubalaya: la raza cubana de cola descendente	Cubalaya: la cubana de cola larga y muchos colores	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/cuello-desnudo.html	Sitemap	Gallina Cuello desnudo: puesta, peso y carácter	Gallina Cuello desnudo	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/delaware.html	Sitemap	Delaware: la blanca americana de doble propósito	Delaware: la blanca americana	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/dominique.html	Sitemap	Gallina Dominique: origen, puesta y cuidados	Gallina Dominique	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/dorking.html	Sitemap	Gallina Dorking: origen, puesta y cuidados | Granja Rentable	Gallina Dorking	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/eivissenca.html	Sitemap	Gallina Eivissenca: puesta, peso y carácter	Gallina Eivissenca	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/espanola-cara-blanca.html	Sitemap	Española cara blanca: estándar y huevo | Granja Rentable	Gallina Española cara blanca	1	14	14	9	0	0	0	0	0	—	0	0	—
+/razas/euskal-oiloa.html	Sitemap	Euskal Oiloa: la gallina autóctona vasca | Granja Rentable	Euskal Oiloa: la gallina vasca, en rojo, blanco y negro	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/faverolles.html	Sitemap	Gallina Faverolles: puesta, peso y carácter	Gallina Faverolles	1	17	17	9	0	0	0	0	0	—	0	0	—
+/razas/galina-de-mos.html	Sitemap	Galiña de Mos: la rubia gallega de Fontefiz	Galiña de Mos: la rubia gallega de Fontefiz	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/gallina-del-sobrarbe.html	Sitemap	Gallina del Sobrarbe: origen, peso y puesta	Gallina del Sobrarbe	1	17	17	9	0	0	0	0	0	—	0	0	—
+/razas/gallina-empordanesa.html	Sitemap	Gallina Empordanesa: origen, peso y puesta | Granja Rentable	Gallina Empordanesa	1	15	15	5	0	0	0	0	0	—	0	0	—
+/razas/gallina-extremena-azul.html	Sitemap	Gallina Extremeña Azul: huevo y puesta | Granja Rentable	Gallina Extremeña Azul	1	14	14	5	0	0	0	0	0	—	0	0	—
+/razas/gallina-surena.html	Sitemap	Gallina Sureña: peso y huevo blanco | Granja Rentable	Gallina Sureña	1	14	14	10	0	0	0	0	0	—	0	0	—
+/razas/hamburgo.html	Sitemap	Gallina Hamburgo: puesta, peso y carácter | Granja Rentable	Gallina Hamburgo	1	17	17	9	0	0	0	0	0	—	0	0	El H2 «Temperamento» recupera el párrafo de la ficha fuente antes de «Clima».
+/razas/houdan.html	Sitemap	Gallina Houdan: origen, puesta y cuidados | Granja Rentable	Gallina Houdan	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/huevos-por-color.html	Sitemap	Huevos por color: razas de gallina | Granja Rentable	Huevos por color	1	5	5	0	0	0	0	0	0	—	0	0	—
+/razas/indio-gigante.html	Sitemap	Índio Gigante: altura y peso mínimos | Granja Rentable	Gallina Índio Gigante	1	15	15	10	0	0	0	0	0	—	0	0	—
+/razas/islandesa.html	Sitemap	Gallina islandesa: origen, puesta y cuidados	Gallina islandesa	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/jersey-giant.html	Sitemap	Gallina Jersey Giant: puesta, peso y carácter	Gallina Jersey Giant	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/leghorn.html	Sitemap	Gallina Leghorn: puesta, peso y carácter | Granja Rentable	Gallina Leghorn	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/mallorquina.html	Sitemap	Gallina Mallorquina: puesta, peso y carácter	Gallina Mallorquina	1	17	17	9	0	0	0	0	0	—	0	0	—
+/razas/marans.html	Sitemap	Gallina Marans: puesta, peso y carácter | Granja Rentable	Gallina Marans	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/mejores-razas-clima-calido.html	Sitemap	Razas de gallinas para clima cálido | Granja Rentable	Mejores razas de gallinas para clima cálido	1	2	2	12	0	0	0	0	0	—	0	0	—
+/razas/mejores-razas-doble-proposito.html	Sitemap	Razas de gallinas de doble propósito | Granja Rentable	Mejores razas de gallinas de doble propósito	1	2	2	8	0	0	0	0	0	—	0	0	—
+/razas/mejores-razas-patio-pequeno.html	Sitemap	Razas de gallinas para patio pequeño | Granja Rentable	Mejores razas de gallinas para patio pequeño	1	2	2	6	0	0	0	0	0	—	0	0	—
+/razas/menorquina.html	Sitemap	Gallina Menorquina: puesta, peso y carácter	Gallina Menorquina	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/murciana.html	Sitemap	Gallina Murciana: origen, peso y puesta | Granja Rentable	Gallina Murciana	1	17	17	9	0	0	0	0	0	—	0	0	—
+/razas/new-hampshire.html	Sitemap	New Hampshire: gallinas y gallos, peso y puesta	New Hampshire: gallinas y gallos	1	17	17	9	0	0	0	0	0	—	0	0	—
+/razas/orpington.html	Sitemap	Gallina Orpington: puesta, peso y carácter | Granja Rentable	Gallina Orpington	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/pedresa.html	Sitemap	Gallina Pedresa: puesta, peso y carácter | Granja Rentable	Gallina Pedresa	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/peloco.html	Sitemap	Gallina Peloco: origen, plumaje y color del huevo	Gallina Peloco	1	15	15	13	0	0	0	0	0	—	0	0	—
+/razas/penedesenca.html	Sitemap	Gallina Penedesenca: huevos morenos y cresta en clavel	Penedesenca: la negra catalana de la Fira del Gall	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/pita-pinta-asturiana.html	Sitemap	Pita Pinta Asturiana: la moteada de Asturias	Pita Pinta Asturiana: la moteada de Asturias	1	15	15	6	0	0	0	0	0	—	0	0	—
+/razas/plymouth-rock.html	Sitemap	Gallina Plymouth Rock: puesta, peso y carácter	Gallina Plymouth Rock	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/polaca.html	Sitemap	Gallina polaca (Polish): origen, puesta y cuidados	Gallina polaca (Polish)	1	13	13	9	0	0	0	0	0	—	0	0	—
+/razas/prat.html	Sitemap	Gallina del Prat: origen, peso y puesta | Granja Rentable	Gallina del Prat	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/rhode-island-red.html	Sitemap	Gallina Rhode Island Red: puesta, peso y carácter	Gallina Rhode Island Red	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/sebright.html	Sitemap	Sebright: la enana de lentejuelas | Granja Rentable	Gallina Sebright	1	14	14	10	0	0	0	0	0	—	0	0	—
+/razas/sedosa-silkie.html	Sitemap	Gallina Sedosa (Silkie): puesta, peso y carácter	Gallina Sedosa (Silkie)	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/serama.html	Sitemap	Serama: la enana del estándar europeo | Granja Rentable	Gallina Serama	1	15	15	11	0	0	0	0	0	—	0	0	—
+/razas/sussex.html	Sitemap	Gallina Sussex: puesta, peso y carácter | Granja Rentable	Gallina Sussex	1	17	17	10	0	0	0	0	0	—	0	0	—
+/razas/utrerana.html	Sitemap	Utrerana: la ponedora tradicional andaluza | Granja Rentable	Utrerana: la andaluza negra y perdiz	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/valenciana-chulilla.html	Sitemap	Gallina Valenciana de Chulilla: puesta y huevo	Gallina Valenciana de Chulilla	1	14	14	5	0	0	0	0	0	—	0	0	—
+/razas/welsummer.html	Sitemap	Gallina Welsummer: puesta, peso y carácter | Granja Rentable	Gallina Welsummer	1	16	16	6	0	0	0	0	0	—	0	0	—
+/razas/wyandotte.html	Sitemap	Gallina Wyandotte: puesta, peso y carácter | Granja Rentable	Gallina Wyandotte	1	17	17	9	0	0	0	0	0	—	0	0	—
+/recomendados/	Redirección	Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/registro-codorniz-carne.html	Redirección	Registro de codornices para carne | Granja Rentable	Registro de codornices para carne	1	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/registro-codorniz-huevos.html	Redirección	Registro de codornices para huevos | Granja Rentable	Registro de codornices para huevos	1	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/registro.html	Noindex	Crea tu cuenta o inicia sesión | Granja Rentable	Crea tu cuenta o inicia sesión	1	0	0	0	0	0	0	0	0	—	0	0	—
+/registro/	Redirección	Regístrate | Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/test-razas.html	Sitemap	Test: qué raza de gallina te conviene | Granja Rentable	¿Qué raza te conviene?	1	5	5	0	0	0	0	0	0	—	0	0	—
+/tienda.html	Noindex	Guías en PDF · Granja Rentable	Guías de Granja Rentable	1	0	0	0	0	0	0	0	0	—	0	0	—
+/videos.html	Sitemap	Videos del canal | Granja Rentable	Videos del canal	1	17	17	4	0	0	0	0	0	—	0	0	—
+/whatsapp/	Redirección	WhatsApp Granja Rentable	—	0	0	0	0	0	0	0	0	0	—	0	0	Meta refresh. Sin exigencia de H1 de contenido.
+/youtube/	Sitemap	Recursos de los vídeos | Granja Rentable	El recurso de cada vídeo	1	6	6	3	0	0	0	0	0	—	0	0	El H1 en singular introduce los materiales de apoyo de los vídeos.
+/youtube/alimentacion.html	Sitemap	Desde YouTube: alimentación y pienso | Granja Rentable	Pon en práctica lo que viste sobre alimentación	1	6	6	0	0	0	0	0	0	—	0	0	—
+/youtube/costes.html	Sitemap	Desde YouTube: costes de tu granja | Granja Rentable	Calcula con los datos de tu granja	1	5	5	0	0	0	0	0	0	—	0	0	—
+/youtube/incubacion.html	Sitemap	Desde YouTube: incubar huevos | Granja Rentable	Si el vídeo era de incubar huevos	1	4	4	4	0	0	0	0	0	—	0	0	—
+/youtube/puesta.html	Sitemap	Desde YouTube: gallinas que no ponen | Granja Rentable	Si el vídeo era de gallinas que no ponen	1	3	3	3	0	0	0	0	0	—	0	0	—
+/zona-academica-avicola/	Sitemap	Zona académica de avicultura | Granja Rentable	Zona académica de avicultura	1	9	9	14	0	0	0	0	0	—	0	0	—
