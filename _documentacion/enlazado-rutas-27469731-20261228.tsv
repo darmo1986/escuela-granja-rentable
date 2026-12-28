@@ -1,0 +1,550 @@
+Ruta	Estado en main	Estado propuesto	Sitemap	Noindex	Salto inmediato	Enlaces internos salientes en main	Salientes a HTML	Locales con #	A archivos	Sin texto con alt	Sin texto con ARIA	Sin nombre detectable	Hacia otra ruta noindex	De ellos a un salto	Variantes de Inicio o YouTube	Entradas desde el sitemap en main	Orígenes distintos en main	Orígenes distintos en la propuesta	Orígenes de contenido en main	Orígenes de contenido en la propuesta	Orígenes de categorías o listados del blog en main	Orígenes de relacionados en main	Orígenes en paginación en main	Orígenes de cabecera o pie en main	Entrantes si hay hasta dos orígenes en main	Enlaces internos en el DOM de main	Salientes propuestos	Cambio en esta ruta
+/blog/agua-gallinas-ponedoras-bebederos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	131	72	59	0	4	0	0	6	0	1	112	81	81	80	80	1	10	1	0	—	139	131	Sustituir la URL visible por el título del curso.
+/blog/huevos-doble-yema-raros.html	Solo categoría y listado	Tres o más orígenes	Sí	No	No	78	68	10	0	4	0	0	6	0	1	6	2	3	1	2	1	0	1	0	/blog/gallinas-ponedoras.html · /blog/pagina-15.html	86	78	Recibe otro enlace desde Primer huevo de tus pollitas.
+/blog/primer-huevo-pollitas-que-esperar.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	14	4	4	3	3	1	2	1	0	—	86	79	Enlazar doble yema.
+/criaderos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	118	93	25	0	1	0	0	6	0	0	535	455	455	70	70	0	0	0	455	—	118	119	Enlazar la mención de Indio Gigante.
+/curso.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	75	72	3	0	1	0	0	10	0	0	1067	455	455	122	122	0	0	24	455	—	70	75	Recibe un texto más descriptivo desde Agua para gallinas.
+/razas/indio-gigante.html	Un origen	Dos orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	6	1	2	1	2	0	0	0	0	/razas.html	67	67	Recibe otro enlace desde Criaderos.
+/noticias/america-328-millones-aves-noviembre.html	Un origen	Un origen	Sí	No	No	59	56	3	0	1	0	0	6	0	1	3	1	1	1	1	0	0	0	0	/noticias/	67	59	—
+/noticias/gripe-aviar-nuevas-zonas.html	Un origen	Un origen	Sí	No	No	63	60	3	0	1	0	0	6	0	1	3	1	1	1	1	0	0	0	0	/noticias/	71	63	—
+/noticias/huevo-colombia-carton-barato.html	Un origen	Un origen	Sí	No	No	59	56	3	0	1	0	0	6	0	1	3	1	1	1	1	0	0	0	0	/noticias/	67	59	—
+/noticias/huevo-mexico-navidad.html	Un origen	Un origen	Sí	No	No	59	56	3	0	1	0	0	6	0	1	3	1	1	1	1	0	0	0	0	/noticias/	67	59	—
+/noticias/los-angeles-gripe-aviar-mercados.html	Un origen	Un origen	Sí	No	No	59	56	3	0	1	0	0	6	0	1	3	1	1	1	1	0	0	0	0	/noticias/	67	59	—
+/pollos/arbor-acres-plus.html	Un origen	Un origen	Sí	No	No	62	60	2	0	1	0	0	6	0	0	4	1	1	1	1	0	0	0	0	/pollos-engorde.html	62	62	—
+/pollos/hubbard-efficiency-plus.html	Un origen	Un origen	Sí	No	No	57	55	2	0	1	0	0	6	0	0	4	1	1	1	1	0	0	0	0	/pollos-engorde.html	57	57	—
+/pollos/hubbard-redbro-ja57.html	Un origen	Un origen	Sí	No	No	57	55	2	0	1	0	0	6	0	0	4	1	1	1	1	0	0	0	0	/pollos-engorde.html	57	57	—
+/pollos/kuroiler.html	Un origen	Un origen	Sí	No	No	57	55	2	0	1	0	0	6	0	0	4	1	1	1	1	0	0	0	0	/pollos-engorde.html	57	57	—
+/precios.html	Un origen	Un origen	Sí	No	No	53	51	2	0	1	0	0	6	0	0	1	1	1	1	1	0	0	0	0	/	53	53	—
+/razas/caneluda-do-catole.html	Un origen	Un origen	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	1	1	1	1	0	0	0	0	/razas.html	66	66	—
+/razas/combatiente-espanol.html	Un origen	Un origen	Sí	No	No	67	65	2	0	3	0	0	6	0	0	5	1	1	1	1	0	0	0	0	/razas.html	67	67	—
+/razas/espanola-cara-blanca.html	Un origen	Un origen	Sí	No	No	67	65	2	0	3	0	0	6	0	0	5	1	1	1	1	0	0	0	0	/razas.html	67	67	—
+/blog/ajo-cebolla-gallinas-limites.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	75	68	7	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/alimentacion.html · /blog/pagina-12.html	83	75	—
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	86	69	17	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-8.html	94	86	—
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	91	69	22	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-11.html · /blog/salud.html	99	91	—
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	88	69	19	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-8.html · /blog/salud.html	96	88	—
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	87	69	18	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-8.html	95	87	—
+/blog/botiquin-gallinero-que-tener.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	70	60	10	0	4	0	0	3	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-14.html · /blog/salud.html	78	70	—
+/blog/buche-agrio-impactado-revisarlo.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	67	59	8	0	4	0	0	4	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-12.html · /blog/salud.html	75	67	—
+/blog/codornices-10-errores-principiantes-primer-lote.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	91	69	22	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/cuidados-codornices.html · /blog/pagina-7.html	99	91	—
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	95	69	26	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-7.html · /blog/salud.html	103	95	—
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	84	69	15	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/cuidados-codornices.html · /blog/pagina-7.html	92	84	—
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	88	69	19	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-7.html · /blog/salud.html	96	88	—
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	93	69	24	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/cuidados-codornices.html · /blog/pagina-7.html	101	93	—
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	87	69	18	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-7.html · /blog/salud.html	95	87	—
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	89	70	19	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/cuidados-codornices.html · /blog/pagina-6.html	97	89	—
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	85	69	16	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/cuidados-codornices.html · /blog/pagina-6.html	93	85	—
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	88	69	19	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/cuidados-codornices.html · /blog/pagina-6.html	96	88	—
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	84	69	15	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/cuidados-codornices.html · /blog/pagina-6.html	92	84	—
+/blog/conejos-10-errores-principiantes-granja-conejos.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	92	70	22	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-6.html	100	92	—
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	84	69	15	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-6.html	92	84	—
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	96	68	28	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-5.html · /blog/salud.html	104	96	—
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	84	69	15	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-5.html	92	84	—
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	86	68	18	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-5.html · /blog/salud.html	94	86	—
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	85	69	16	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-5.html	93	85	—
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	85	69	16	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-4.html · /blog/salud.html	93	85	—
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	90	69	21	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-4.html	98	90	—
+/blog/copas-lilclucker-bebedero-montaje-presion.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	74	67	7	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/gallinas-ponedoras.html · /blog/pagina-21.html	82	74	—
+/blog/coriza-infecciosa-moquillo-ojos.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	71	61	10	0	4	0	0	3	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-12.html · /blog/salud.html	79	71	—
+/blog/criar-gallinas-ponedoras-primer-huevo.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	102	67	35	0	4	0	0	3	0	1	6	2	2	1	1	1	0	1	0	/blog/gallinas-ponedoras.html · /blog/pagina-4.html	110	102	—
+/blog/enriquecimiento-gallinero-aburrimiento.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	78	68	10	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/gallinas-ponedoras.html · /blog/pagina-16.html	86	78	—
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	74	67	7	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/gallinas-ponedoras.html · /blog/pagina-21.html	82	74	—
+/blog/gansos-10-errores-principiantes-primer-lote.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	92	70	22	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-4.html · /blog/pollos-de-engorde.html	100	92	—
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	85	69	16	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-4.html · /blog/salud.html	93	85	—
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	85	69	16	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-4.html · /blog/salud.html	93	85	—
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	85	69	16	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-3.html	93	85	—
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	94	69	25	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-3.html · /blog/salud.html	102	94	—
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	86	70	16	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-3.html · /blog/pollos-de-engorde.html	94	86	—
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	96	68	28	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/incubacion.html · /blog/pagina-3.html	104	96	—
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	84	69	15	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-2.html · /blog/pollos-de-engorde.html	92	84	—
+/blog/gastos-gallinero-registro-simple.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	79	70	9	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/negocios-con-gallinas.html · /blog/pagina-13.html	87	79	—
+/blog/govee-h5075-higrometro-bluetooth-limites.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	74	67	7	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-21.html · /blog/pollos-de-engorde.html	82	74	—
+/blog/harris-farms-nurture-right-360-guia.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	74	67	7	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/incubacion.html · /blog/pagina-21.html	82	74	—
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	105	75	30	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/incubacion.html · /blog/pagina-2.html	113	105	—
+/blog/patos-costes-margen-venta-huevos-pato.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	86	69	17	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/gallinas-ponedoras.html · /blog/pagina-2.html	94	86	—
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	90	69	21	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/incubacion.html · /blog/pagina-10.html	98	90	—
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	90	69	21	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-9.html · /blog/salud.html	98	90	—
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	88	69	19	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/incubacion.html · /blog/pagina-2.html	96	88	—
+/blog/pavos-costes-reales-margen-lote-navidad.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	86	69	17	0	4	0	0	6	0	1	6	2	2	2	2	2	0	0	0	/blog/ · /blog/negocios-con-gallinas.html	94	86	—
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	99	69	30	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-9.html · /blog/salud.html	107	99	—
+/blog/pavos-errores-principiantes-primer-lote.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	91	69	22	0	4	0	0	6	0	1	6	2	2	2	2	2	0	0	0	/blog/ · /blog/pollos-de-engorde.html	99	91	—
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	92	69	23	0	4	0	0	6	0	1	6	2	2	2	2	2	0	0	0	/blog/ · /blog/pollos-de-engorde.html	100	92	—
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	87	69	18	0	4	0	0	6	0	1	6	2	2	2	2	2	0	0	0	/blog/ · /blog/pollos-de-engorde.html	95	87	—
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	88	69	19	0	4	0	0	6	0	1	6	2	2	2	2	2	0	0	0	/blog/ · /blog/salud.html	96	88	—
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	87	65	22	0	4	0	0	3	0	1	6	2	2	2	2	2	0	0	0	/blog/ · /blog/pollos-de-engorde.html	95	87	—
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	77	67	10	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-15.html · /blog/pollos-de-engorde.html	85	77	—
+/blog/sacrificio-pollos-engorde-casa.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	77	67	10	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/pagina-15.html · /blog/pollos-de-engorde.html	85	77	—
+/blog/sexado-pollitos-gallo-gallina.html	Solo categoría y listado	Solo categoría y listado	Sí	No	No	78	68	10	0	4	0	0	6	0	1	6	2	2	1	1	1	0	1	0	/blog/incubacion.html · /blog/pagina-15.html	86	78	—
+/lecciones/l04b.html	Dos orígenes	Dos orígenes	Sí	No	No	56	54	2	0	1	0	0	7	0	1	2	2	2	2	2	0	0	0	0	/curso.html · /lecciones/l04a.html	56	56	—
+/noticias/gripe-aviar-santona.html	Dos orígenes	Dos orígenes	Sí	No	No	59	56	3	0	1	0	0	6	0	1	4	2	2	2	2	0	0	0	0	/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html · /noticias/	67	59	—
+/noticias/peru-ecuador-lluvias-granjas.html	Dos orígenes	Dos orígenes	Sí	No	No	59	56	3	0	1	0	0	6	0	1	4	2	2	2	2	0	0	0	0	/ · /noticias/	67	59	—
+/noticias/pollitas-record-minimo.html	Dos orígenes	Dos orígenes	Sí	No	No	59	56	3	0	1	0	0	6	0	1	4	2	2	2	2	0	0	0	0	/blog/reposicion-descarte-tras-muda.html · /noticias/	67	59	—
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	Dos orígenes	Dos orígenes	Sí	No	No	59	56	3	0	1	0	0	6	0	1	4	2	2	2	2	0	0	0	0	/blog/gripe-aviar-gallinas.html · /noticias/	67	59	—
+/pollos/ross-708.html	Dos orígenes	Dos orígenes	Sí	No	No	57	55	2	0	1	0	0	6	0	0	5	2	2	2	2	0	0	0	0	/pollos-engorde.html · /pollos/indian-river.html	57	57	—
+/razas/bielefelder.html	Dos orígenes	Dos orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/bresse.html	67	67	—
+/razas/bresse.html	Dos orígenes	Dos orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/criaderos.html · /razas.html	67	67	—
+/razas/buckeye.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/castellana-negra.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	7	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/chantecler.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	7	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/cornish.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	7	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/delaware.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/dominique.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/faverolles.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/gallina-del-sobrarbe.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/gallina-empordanesa.html	Dos orígenes	Dos orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	67	67	—
+/razas/gallina-extremena-azul.html	Dos orígenes	Dos orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	7	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	67	67	—
+/razas/gallina-surena.html	Dos orígenes	Dos orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/criaderos.html · /razas.html	67	67	—
+/razas/houdan.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/islandesa.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	7	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/jersey-giant.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	8	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/mallorquina.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/pita-pinta-asturiana.html	Dos orígenes	Dos orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	66	66	—
+/razas/serama.html	Dos orígenes	Dos orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	8	2	2	2	2	0	0	0	0	/razas.html · /razas/mejores-razas-patio-pequeno.html	67	67	—
+/razas/valenciana-chulilla.html	Dos orígenes	Dos orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	6	2	2	2	2	0	0	0	0	/razas.html · /razas/huevos-por-color.html	67	67	—
+/youtube/puesta.html	Dos orígenes	Dos orígenes	Sí	No	No	57	55	2	0	1	0	0	6	0	1	2	2	2	2	2	0	0	0	0	/youtube/ · /youtube/alimentacion.html	57	57	—
+/ayudas/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	67	19	0	2	0	0	7	0	0	3	3	3	3	3	0	0	0	0	—	86	86	—
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	69	17	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	94	86	—
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	69	20	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	97	89	—
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	94	69	25	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	102	94	—
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	105	70	35	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	113	105	—
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	69	22	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	99	91	—
+/blog/avestruces-inversion-inicial-costes-margen-real.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	69	17	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	94	86	—
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	69	19	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	96	88	—
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	69	19	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	96	88	—
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	69	20	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	97	89	—
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	69	19	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	96	88	—
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	58	18	0	4	0	0	3	0	1	9	3	3	2	2	1	1	1	0	—	84	76	—
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	95	68	27	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	103	95	—
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	95	70	25	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	103	95	—
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	95	69	26	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	103	95	—
+/blog/cojera-gallinas-causas-revision.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	71	60	11	0	4	0	0	3	0	1	7	3	3	2	2	1	0	1	0	—	79	71	—
+/blog/comprar-huevos-fertiles-envio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	57	55	2	0	1	0	0	6	0	0	4	3	3	3	3	0	0	0	0	—	57	57	—
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	67	24	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	99	91	—
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	70	17	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	95	87	—
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	96	69	27	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	104	96	—
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	95	68	27	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	103	95	—
+/blog/coste-mantener-10-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	68	8	1	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	85	77	—
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	58	24	0	4	0	0	3	0	1	7	3	3	2	2	1	0	1	0	—	90	82	—
+/blog/cuanto-cuesta-montar-granja-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	57	21	0	3	0	0	3	0	1	9	3	3	2	2	1	1	1	0	—	86	78	—
+/blog/cuantos-nidales-para-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	54	52	2	0	1	0	0	6	0	0	3	3	3	3	3	0	0	0	0	—	54	54	—
+/blog/espolones-gallo-cuidado-recorte.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	70	7	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	85	77	—
+/blog/gallinas-criollas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	69	12	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	89	81	—
+/blog/gallo-viejo-relevo-reproductor.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	71	7	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	86	78	—
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	94	69	25	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	102	94	—
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	85	69	16	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	93	85	—
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	95	68	27	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	103	95	—
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	85	69	16	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	93	85	—
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	92	68	24	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	100	92	—
+/blog/huevos-azules-verdes-razas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	73	8	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	89	81	—
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	70	9	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	87	79	—
+/blog/juntar-pollitas-gallinas-adultas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	70	9	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	87	79	—
+/blog/langosta-migratoria.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	70	19	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	97	89	—
+/blog/limpiar-desinfectar-incubadora-tandas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	86	78	—
+/blog/lombriz-roja-californiana.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	71	8	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	87	79	—
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	74	67	7	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	82	74	—
+/blog/margen-docena-recogida-reparto.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	69	7	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	84	76	—
+/blog/mezclar-pienso-maiz-proporciones.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	69	8	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	85	77	—
+/blog/negocio-gallinas-ornamentales.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	69	12	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	89	81	—
+/blog/negocio-gallinaza-compostada.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	67	12	1	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	88	80	—
+/blog/negocio-incubacion-por-encargo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	68	12	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	88	80	—
+/blog/patos-costes-margen-engorde-carne-desplumado.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	69	17	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	94	86	—
+/blog/patos-errores-comunes-agua-pienso-cama.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	69	22	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	99	91	—
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	69	19	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	96	88	—
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	69	17	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	94	86	—
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	90	69	21	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	98	90	—
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	92	69	23	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	100	92	—
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	69	22	0	4	0	0	6	0	1	7	3	3	3	3	2	0	0	0	—	99	91	—
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	69	19	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	96	88	—
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	90	69	21	0	4	0	0	6	0	1	10	3	3	2	2	1	1	1	0	—	98	90	—
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	97	53	44	0	2	0	0	3	0	1	7	3	3	3	3	2	0	0	0	—	105	97	—
+/blog/que-tiene-mi-gallina-guia-sintomas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	133	111	22	0	4	0	0	44	24	1	7	3	3	3	3	2	0	0	0	—	141	133	—
+/blog/ratas-gallinero-control-seguro.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	67	10	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	85	77	—
+/blog/vitaminas-suplementos-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	68	10	0	4	0	0	6	0	1	9	3	3	2	2	1	1	1	0	—	86	78	—
+/blog/yema-naranja-que-darles.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	7	3	3	2	2	1	0	1	0	—	86	78	—
+/comparativas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	54	52	2	0	1	0	0	6	0	0	3	3	3	3	3	0	0	0	0	—	54	54	—
+/enfermedades/coccidiosis.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	60	58	2	0	1	0	0	10	0	0	6	3	3	3	3	0	0	0	0	—	60	60	—
+/noticias/ayudas-salmonela-andalucia.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	61	58	3	0	1	0	0	6	0	1	5	3	3	3	3	0	0	0	0	—	69	61	—
+/pollos/indian-river.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	59	57	2	0	1	0	0	6	0	0	7	3	3	3	3	0	0	0	0	—	59	59	—
+/pollos/sasso.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	61	59	2	0	2	0	0	6	0	0	7	3	3	3	3	0	0	0	0	—	61	61	—
+/razas/canela-preta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	71	69	2	0	3	0	0	6	0	0	9	3	3	3	3	0	0	0	0	—	71	71	—
+/razas/cuello-desnudo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	11	3	3	3	3	0	0	0	0	—	66	66	—
+/razas/galina-de-mos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	7	3	3	3	3	0	0	0	0	—	66	66	—
+/razas/hamburgo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	9	3	3	3	3	0	0	0	0	—	66	66	—
+/razas/menorquina.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	9	3	3	3	3	0	0	0	0	—	66	66	—
+/razas/murciana.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	9	3	3	3	3	0	0	0	0	—	66	66	—
+/razas/peloco.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	10	3	3	3	3	0	0	0	0	—	67	67	—
+/razas/polaca.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	7	3	3	3	3	0	0	0	0	—	66	66	—
+/razas/sebright.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	11	3	3	3	3	0	0	0	0	—	67	67	—
+/razas/welsummer.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	7	3	3	3	3	0	0	0	0	—	66	66	—
+/youtube/alimentacion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	73	67	6	0	1	0	0	6	0	2	3	3	3	3	3	0	0	0	0	—	73	73	—
+/youtube/incubacion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	56	54	2	0	1	0	0	6	0	1	3	3	3	3	3	0	0	0	0	—	56	56	—
+/blog/agua-gallinas-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	71	7	0	4	0	0	6	0	1	13	4	4	3	3	1	2	1	0	—	86	78	—
+/blog/agua-pollos-engorde-bebederos-manejo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	71	8	0	4	0	0	6	0	1	11	4	4	3	3	1	1	1	0	—	87	79	—
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	103	71	32	0	4	0	0	6	0	1	14	4	4	3	3	1	2	1	0	—	111	103	—
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	90	67	23	0	4	0	0	6	0	1	11	4	4	3	3	1	1	1	0	—	98	90	—
+/blog/codornices-grupos-picaje.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	69	9	0	4	0	0	6	0	1	13	4	4	3	3	1	2	1	0	—	86	78	—
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	67	22	0	4	0	0	6	0	1	14	4	4	3	3	1	2	1	0	—	97	89	—
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	67	21	0	4	0	0	6	0	1	11	4	4	3	3	1	1	1	0	—	96	88	—
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	94	68	26	0	4	0	0	6	0	1	13	4	4	3	3	1	2	1	0	—	102	94	—
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	67	22	0	4	0	0	6	0	1	13	4	4	3	3	1	2	1	0	—	97	89	—
+/blog/frio-pollos-engorde-calor-manejo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	8	4	4	3	3	1	0	1	0	—	86	78	—
+/blog/gallina-clueca-quitar-cluequez.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	85	70	15	0	4	0	0	6	0	1	8	4	4	3	3	1	0	1	0	—	93	85	—
+/blog/gallina-clueca-vs-incubadora.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	74	13	0	4	0	0	6	0	1	14	4	4	3	3	1	2	1	0	—	95	87	—
+/blog/gallinas-de-guinea-pintadas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	67	20	0	4	0	0	6	0	1	10	4	4	4	4	2	1	0	0	—	95	87	—
+/blog/gallo-agresivo-personas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	75	67	8	0	4	0	0	6	0	1	12	4	4	3	3	1	2	1	0	—	83	75	—
+/blog/gallos-calor-verano.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	75	67	8	0	4	0	0	6	0	1	12	4	4	3	3	1	2	1	0	—	83	75	—
+/blog/gallos-frio-invierno.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	68	8	0	4	0	0	6	0	1	12	4	4	3	3	1	2	1	0	—	84	76	—
+/blog/huevos-sucios-evitar-limpiar.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	11	4	4	3	3	1	1	1	0	—	86	78	—
+/blog/larva-mosca-domestica.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	71	9	0	4	0	0	6	0	1	10	4	4	3	3	1	1	1	0	—	88	80	—
+/blog/mejores-razas-gallinas-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	73	13	0	4	0	0	6	0	1	10	4	4	3	3	1	1	1	0	—	94	86	—
+/blog/negocio-kits-gallineros.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	68	12	0	4	0	0	6	0	1	12	4	4	3	3	1	2	1	0	—	88	80	—
+/blog/negocio-talleres-visitas-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	69	8	0	4	0	0	6	0	1	12	4	4	3	3	1	2	1	0	—	85	77	—
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	94	69	25	0	4	0	0	6	0	1	14	4	4	3	3	1	2	1	0	—	102	94	—
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	93	69	24	0	4	0	0	6	0	1	14	4	4	3	3	1	2	1	0	—	101	93	—
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	69	17	0	4	0	0	6	0	1	13	4	4	3	3	1	2	1	0	—	94	86	—
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	93	69	24	0	4	0	0	6	0	1	13	4	4	3	3	1	2	1	0	—	101	93	—
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	69	20	0	4	0	0	6	0	1	14	4	4	4	4	2	2	0	0	—	97	89	—
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	69	20	0	4	0	0	6	0	1	14	4	4	3	3	1	2	1	0	—	97	89	—
+/blog/pedidos-semanales-huevos-lista-espera.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	69	8	2	4	0	0	6	0	1	11	4	4	3	3	1	1	1	0	—	87	79	—
+/blog/pienso-casero-gallinas-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	64	23	0	4	0	0	3	0	1	12	4	4	4	4	2	2	0	0	—	95	87	—
+/blog/piojos-acaro-rojo-tabla.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	68	9	0	4	0	0	6	0	1	11	4	4	3	3	1	1	1	0	—	85	77	—
+/blog/sobras-cocina-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	13	4	4	3	3	1	2	1	0	—	86	78	—
+/blog/vacio-sanitario-gallinero.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	68	8	0	4	0	0	6	0	1	8	4	4	3	3	1	0	1	0	—	84	76	—
+/lecciones/l02.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	56	54	2	0	1	0	0	6	0	1	6	4	4	4	4	0	0	0	0	—	56	56	—
+/lecciones/l04a.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	56	54	2	0	1	0	0	6	0	1	4	4	4	4	4	0	0	0	0	—	56	56	—
+/razas/cubalaya.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	11	4	4	4	4	0	0	0	0	—	66	66	—
+/razas/euskal-oiloa.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	8	4	4	4	4	0	0	0	0	—	66	66	—
+/razas/mejores-razas-clima-calido.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	94	92	2	0	1	0	0	6	0	0	4	4	4	4	4	0	0	0	0	—	94	94	—
+/razas/mejores-razas-doble-proposito.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	80	2	0	1	0	0	6	0	0	4	4	4	4	4	0	0	0	0	—	82	82	—
+/razas/pedresa.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	8	4	4	4	4	0	0	0	0	—	66	66	—
+/razas/rhode-island-red.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	2	0	0	6	0	0	12	4	4	4	4	0	0	0	0	—	66	66	—
+/razas/sedosa-silkie.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	65	63	2	0	2	0	0	6	0	0	11	4	4	4	4	0	0	0	0	—	65	65	—
+/razas/utrerana.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	10	4	4	4	4	0	0	0	0	—	66	66	—
+/videos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	58	56	2	0	1	0	0	6	0	0	4	4	4	4	4	0	0	0	0	—	58	58	—
+/app-gallinas/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	8	6	2	0	0	0	0	0	0	0	9	5	5	5	5	0	0	0	0	—	8	8	—
+/blog/agua-verano-gallinas-calidad-cantidad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	68	8	0	4	0	0	6	0	1	15	5	5	4	4	1	2	1	0	—	84	76	—
+/blog/alimentacion-aves-edades-mezcladas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	69	11	0	4	0	0	6	0	1	12	5	5	4	4	1	1	1	0	—	88	80	—
+/blog/alimentacion-gallos-adultos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	69	11	0	4	0	0	6	0	1	14	5	5	4	4	1	2	1	0	—	88	80	—
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	93	69	24	0	4	0	0	6	0	1	18	5	5	4	4	1	3	1	0	—	101	93	—
+/blog/azolla-aves.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	85	71	14	0	4	0	0	6	0	1	13	5	5	4	4	1	2	1	0	—	93	85	—
+/blog/calcio-grit-gallinas-diferencias.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	69	12	0	4	0	0	6	0	1	15	5	5	4	4	1	3	1	0	—	89	81	—
+/blog/codornices-costes-reales-margen-huevos-estuche.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	68	23	0	4	0	0	6	0	1	15	5	5	4	4	1	2	1	0	—	99	91	—
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	97	68	29	0	4	0	0	6	0	1	18	5	5	4	4	1	3	1	0	—	105	97	—
+/blog/cucaracha-dubia.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	71	9	0	4	0	0	6	0	1	13	5	5	4	4	1	2	1	0	—	88	80	—
+/blog/enfermedad-marek-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	76	13	0	4	0	0	6	0	1	11	5	5	4	4	1	1	1	0	—	97	89	—
+/blog/gallinas-invierno-frio-luz-agua.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	68	11	0	4	0	0	6	0	1	16	5	5	4	4	1	2	1	0	—	87	79	—
+/blog/gallinero-casero-medidas-plano-errores.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	60	27	0	3	0	0	3	0	1	15	5	5	4	4	1	3	1	0	—	95	87	—
+/blog/gallo-necesario-huevos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	11	5	5	4	4	1	1	1	0	—	86	78	—
+/blog/huevos-sobrantes-que-hacer.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	72	8	0	4	0	0	6	0	1	15	5	5	4	4	1	3	1	0	—	88	80	—
+/blog/lenteja-de-agua-lemna.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	84	70	14	0	4	0	0	6	0	1	13	5	5	4	4	1	2	1	0	—	92	84	—
+/blog/malla-land-guard-media-pulgada-gallinero.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	74	67	7	0	4	0	0	6	0	1	15	5	5	4	4	1	3	1	0	—	82	74	—
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	103	70	33	0	4	0	0	6	0	1	15	5	5	4	4	1	2	1	0	—	111	103	—
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	69	19	0	4	0	0	6	0	1	17	5	5	4	4	1	3	1	0	—	96	88	—
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	69	22	0	4	0	0	6	0	1	17	5	5	4	4	1	3	1	0	—	99	91	—
+/blog/patos-espacio-refugio-cercados-depredadores.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	69	20	0	4	0	0	6	0	1	17	5	5	4	4	1	3	1	0	—	97	89	—
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	68	21	0	4	0	0	6	0	1	17	5	5	4	4	1	3	1	0	—	97	89	—
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	113	71	42	0	4	0	0	6	0	1	18	5	5	4	4	1	3	1	0	—	121	113	—
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	107	70	37	0	4	0	0	6	0	1	15	5	5	4	4	1	2	1	0	—	115	107	—
+/blog/supergusano-zophobas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	71	10	0	4	0	0	6	0	1	13	5	5	4	4	1	2	1	0	—	89	81	—
+/blog/ultimos-dias-incubacion-eclosion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	70	9	0	4	0	0	6	0	1	14	5	5	4	4	1	2	1	0	—	87	79	—
+/enfermedades/acaro-rojo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	61	58	3	0	1	0	0	10	0	0	8	5	5	5	5	0	0	0	0	—	61	61	—
+/material-profesional/alimentacion-automatica.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	69	58	11	0	1	0	0	6	0	0	5	5	5	5	5	0	0	0	0	—	69	69	—
+/pollos/cobb-500.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	57	55	2	0	1	0	0	6	0	0	9	5	5	5	5	0	0	0	0	—	57	57	—
+/razas/cream-legbar.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	9	5	5	5	5	0	0	0	0	—	66	66	—
+/razas/mejores-razas-patio-pequeno.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	74	2	0	1	0	0	6	0	0	5	5	5	5	5	0	0	0	0	—	76	76	—
+/razas/new-hampshire.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	19	5	5	5	5	0	0	0	0	—	66	66	—
+/razas/orpington.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	2	0	0	6	0	0	14	5	5	5	5	0	0	0	0	—	66	66	—
+/razas/sussex.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	2	0	0	6	0	0	14	5	5	5	5	0	0	0	0	—	66	66	—
+/razas/wyandotte.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	13	5	5	5	5	0	0	0	0	—	66	66	—
+/app-codornices/carne/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	9	8	1	0	0	0	0	0	0	0	8	6	6	6	6	0	0	0	0	—	9	9	—
+/blog/alimento-casero-vs-balanceado.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	83	71	12	0	4	0	0	6	0	1	18	6	6	5	5	1	4	1	0	—	91	83	—
+/blog/aspergilosis-aves.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	95	81	14	0	4	0	0	6	0	1	16	6	6	5	5	1	2	1	0	—	103	95	—
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	93	70	23	0	4	0	0	6	0	1	22	6	6	5	5	1	4	1	0	—	101	93	—
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	74	67	7	0	4	0	0	6	0	1	18	6	6	5	5	1	4	1	0	—	82	74	—
+/blog/calendario-vacunacion-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	74	67	7	0	4	0	0	6	0	1	13	6	6	5	5	1	1	1	0	—	82	74	—
+/blog/cascara-huevos-blandos-rotos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	67	15	0	4	0	0	6	0	1	19	6	6	5	5	1	3	1	0	—	90	82	—
+/blog/codornices-calor-frio-ventilacion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	68	9	0	4	0	0	6	0	1	17	6	6	5	5	1	3	1	0	—	85	77	—
+/blog/codornices-no-ponen-causas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	70	10	0	4	0	0	6	0	1	20	6	6	5	5	1	4	1	0	—	88	80	—
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	68	19	0	4	0	0	6	0	1	16	6	6	5	5	1	2	1	0	—	95	87	—
+/blog/comedero-para-pollitos-como-elegir.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	69	8	0	4	0	0	6	0	1	12	6	6	5	5	1	1	1	0	—	85	77	—
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	68	18	0	4	0	0	6	0	1	19	6	6	5	5	1	4	1	0	—	94	86	—
+/blog/cuantas-gallinas-para-30-huevos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	71	10	1	4	0	0	6	0	1	17	6	6	5	5	1	3	1	0	—	90	82	—
+/blog/cuanto-dura-un-saco-de-pienso.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	73	13	0	4	0	0	6	0	1	10	6	6	5	5	1	0	1	0	—	94	86	—
+/blog/elegir-gallo-reproductor.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	19	6	6	5	5	1	4	1	0	—	86	78	—
+/blog/forraje-verde-hidroponico.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	83	74	9	0	4	0	0	6	0	1	14	6	6	5	5	1	2	1	0	—	91	83	—
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	67	22	0	4	0	0	6	0	1	21	6	6	5	5	1	4	1	0	—	97	89	—
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	90	68	22	0	4	0	0	6	0	1	21	6	6	5	5	1	4	1	0	—	98	90	—
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	96	68	28	0	4	0	0	6	0	1	20	6	6	5	5	1	4	1	0	—	104	96	—
+/blog/gusano-de-la-harina.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	70	19	0	4	0	0	6	0	1	17	6	6	5	5	1	3	1	0	—	97	89	—
+/blog/levante-pollitas-0-18-semanas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	83	71	12	0	4	0	0	6	0	1	17	6	6	5	5	1	2	1	0	—	91	83	—
+/blog/moringa-para-aves.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	71	20	0	4	0	0	6	0	1	16	6	6	5	5	1	3	1	0	—	99	91	—
+/blog/negocio-gallos-exposicion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	69	12	0	4	0	0	6	0	1	18	6	6	5	5	1	4	1	0	—	89	81	—
+/blog/negocio-venta-pollitos-genetica.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	70	11	0	4	0	0	6	0	1	17	6	6	5	5	1	3	1	0	—	89	81	—
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	93	69	24	0	4	0	0	6	0	1	21	6	6	5	5	1	4	1	0	—	101	93	—
+/blog/peso-pollos-engorde-seguimiento.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	70	7	0	4	0	0	6	0	1	16	6	6	5	5	1	2	1	0	—	85	77	—
+/blog/por-que-canta-gallo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	68	8	0	4	0	0	6	0	1	18	6	6	5	5	1	4	1	0	—	84	76	—
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	73	9	0	4	0	0	6	0	1	18	6	6	5	5	1	4	1	0	—	90	82	—
+/datos-del-lote/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	71	54	17	0	1	0	0	6	0	0	7	6	6	6	6	0	0	0	0	—	71	71	—
+/normativa-avicola/index.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	90	51	39	0	1	0	0	6	0	0	7	6	6	6	6	0	0	0	0	—	90	90	—
+/razas/leghorn.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	14	6	6	6	6	0	0	0	0	—	67	67	—
+/razas/penedesenca.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	67	65	2	0	3	0	0	6	0	0	12	6	6	6	6	0	0	0	0	—	67	67	—
+/razas/prat.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	13	6	6	6	6	0	0	0	0	—	66	66	—
+/youtube/costes.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	61	5	0	1	0	0	6	0	2	6	6	6	6	6	0	0	0	0	—	66	66	—
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	67	24	0	4	0	0	6	0	1	25	7	7	6	6	1	5	1	0	—	99	91	—
+/blog/densidad-pollos-engorde-metro.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	73	8	0	4	0	0	6	0	1	21	7	7	6	6	1	4	1	0	—	89	81	—
+/blog/dos-gallos-gallinero.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	68	8	0	4	0	0	6	0	1	17	7	7	6	6	1	3	1	0	—	84	76	—
+/blog/forraje-hidroponico-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	71	8	0	4	0	0	6	0	1	13	7	7	6	6	1	1	1	0	—	87	79	—
+/blog/gallinas-por-gallo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	69	8	0	4	0	0	6	0	1	24	7	7	6	6	1	5	1	0	—	85	77	—
+/blog/gallo-revision-salud.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	68	8	0	4	0	0	6	0	1	19	7	7	6	6	1	4	1	0	—	84	76	—
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	67	21	0	4	0	0	6	0	1	25	7	7	6	6	1	5	1	0	—	96	88	—
+/blog/grillo-domestico-acheta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	71	9	0	4	0	0	6	0	1	19	7	7	6	6	1	4	1	0	—	88	80	—
+/blog/lombrices-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	69	10	0	4	0	0	6	0	1	17	7	7	6	6	1	3	1	0	—	87	79	—
+/blog/mosca-soldado-negra.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	71	10	0	4	0	0	6	0	1	17	7	7	6	6	1	3	1	0	—	89	81	—
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	106	73	33	0	4	0	0	6	0	1	23	7	7	6	6	1	4	1	0	—	114	106	—
+/blog/picaje-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	70	16	0	4	0	0	6	0	1	21	7	7	6	6	1	4	1	0	—	94	86	—
+/razas/plymouth-rock.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	17	7	7	7	7	0	0	0	0	—	66	66	—
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	69	20	0	4	0	0	6	0	1	21	8	8	7	7	1	4	1	0	—	97	89	—
+/blog/colera-aviar-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	77	14	0	4	0	0	6	0	1	23	8	8	7	7	1	5	1	0	—	99	91	—
+/blog/errores-pollitos-al-nacer.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	67	13	0	4	0	0	6	0	1	20	8	8	7	7	1	4	1	0	—	88	80	—
+/blog/gallinas-solo-maiz.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	68	12	0	4	0	0	6	0	1	23	8	8	7	7	1	5	1	0	—	88	80	—
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	67	20	0	4	0	0	6	0	1	28	8	8	7	7	1	6	1	0	—	95	87	—
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	68	18	0	4	0	0	6	0	1	26	8	8	7	7	1	6	1	0	—	94	86	—
+/blog/huevos-fertiles-guardar-antes-incubar.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	67	10	0	4	0	0	6	0	1	21	8	8	7	7	1	4	1	0	—	85	77	—
+/blog/muda-gallinas-otono.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	68	8	0	4	0	0	6	0	1	18	8	8	7	7	1	3	1	0	—	84	76	—
+/blog/negocio-venta-pollitas-recria.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	69	9	0	4	0	0	6	0	1	22	8	8	7	7	1	5	1	0	—	86	78	—
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	107	69	38	0	4	0	0	6	0	1	29	8	8	7	7	1	6	1	0	—	115	107	—
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	104	71	33	0	4	0	0	6	0	1	28	8	8	7	7	1	6	1	0	—	112	104	—
+/blog/reposicion-descarte-tras-muda.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	84	72	12	0	4	0	0	6	0	1	25	8	8	7	7	1	6	1	0	—	92	84	—
+/blog/volteo-huevos-incubadora.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	71	8	0	4	0	0	6	0	1	24	8	8	7	7	1	5	1	0	—	87	79	—
+/razas/cochinchina.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	12	8	8	8	8	0	0	0	0	—	66	66	—
+/blog/avestruces-cercados-altura-materiales-seguridad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	106	71	35	0	4	0	0	6	0	1	33	9	9	8	8	1	7	1	0	—	114	106	—
+/blog/calor-tropical-amoniaco-gallinero.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	70	9	0	4	0	0	7	0	1	17	9	9	8	8	1	2	1	0	—	87	79	—
+/blog/codornices-agua-bebederos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	69	11	0	4	0	0	6	0	1	22	9	9	8	8	1	4	1	0	—	88	80	—
+/blog/colibacilosis-aves.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	96	83	13	0	4	0	0	6	0	1	20	9	9	8	8	1	3	1	0	—	104	96	—
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	67	21	0	4	0	0	6	0	1	31	9	9	8	8	1	7	1	0	—	96	88	—
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	94	68	26	0	4	0	0	6	0	1	33	9	9	8	8	1	7	1	0	—	102	94	—
+/blog/corral-anti-depredadores.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	69	10	0	4	0	0	7	0	1	22	9	9	8	8	1	4	1	0	—	87	79	—
+/blog/laringotraqueitis-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	93	80	13	0	4	0	0	6	0	1	26	9	9	8	8	1	4	1	0	—	101	93	—
+/blog/nidos-gallinas-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	71	10	0	4	0	0	6	0	1	22	9	9	8	8	1	3	1	0	—	89	81	—
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	116	71	45	0	4	0	0	6	0	1	30	9	9	8	8	1	7	1	0	—	124	116	—
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	115	73	42	0	4	0	0	6	0	1	30	9	9	8	8	1	6	1	0	—	123	115	—
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	118	70	48	0	4	0	0	6	0	1	25	9	9	8	8	1	6	1	0	—	126	118	—
+/blog/ventilacion-amoniaco-gallinero.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	67	19	0	4	0	0	6	0	1	26	9	9	8	8	1	4	1	0	—	94	86	—
+/blog/viruela-aviar-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	78	13	0	4	0	0	6	0	1	26	9	9	8	8	1	6	1	0	—	99	91	—
+/enfermedades/coriza.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	60	58	2	0	1	0	0	10	0	0	12	9	9	9	9	0	0	0	0	—	60	60	—
+/razas/ayam-cemani.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	65	63	2	0	2	0	0	6	0	0	15	9	9	9	9	0	0	0	0	—	65	65	—
+/razas/marans.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	65	63	2	0	2	0	0	6	0	0	14	9	9	9	9	0	0	0	0	—	65	65	—
+/app-codornices/huevos/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	9	8	1	0	0	0	0	0	0	0	12	10	10	10	10	0	0	0	0	—	9	9	—
+/blog/coccidiosis-pollitos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	74	67	7	0	4	0	0	6	0	1	19	10	10	9	9	1	2	1	0	—	82	74	—
+/blog/codornices-alojamiento-seguro.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	71	11	0	4	0	0	6	0	1	28	10	10	9	9	1	6	1	0	—	90	82	—
+/blog/codornices-cuarentena-bioseguridad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	70	10	0	4	0	0	6	0	1	28	10	10	9	9	1	5	1	0	—	88	80	—
+/blog/codornices-limpieza-cama.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	70	9	0	4	0	0	6	0	1	27	10	10	9	9	1	5	1	0	—	87	79	—
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	78	8	0	4	0	0	6	0	1	23	10	10	9	9	1	4	1	0	—	94	86	—
+/blog/enfermedad-newcastle-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	76	13	0	4	0	0	6	0	1	24	10	10	9	9	1	2	1	0	—	97	89	—
+/blog/enfermedades-comunes-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	84	69	15	0	4	0	0	6	0	1	31	10	10	9	9	1	8	1	0	—	92	84	—
+/blog/gumboro-pollitos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	90	77	13	0	4	0	0	6	0	1	26	10	10	9	9	1	5	1	0	—	98	90	—
+/blog/precio-huevo-5-negocios.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	73	14	0	4	0	0	6	0	1	30	10	10	9	9	1	8	1	0	—	95	87	—
+/blog/pullorosis-tifosis-salmonela.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	76	13	0	4	0	0	6	0	1	28	10	10	9	9	1	6	1	0	—	97	89	—
+/blog/registros-granja-avicola.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	71	10	0	4	0	0	6	0	1	19	10	10	9	9	1	2	1	0	—	89	81	—
+/razas/araucana.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	68	66	2	0	2	0	0	6	0	0	21	10	10	10	10	0	0	0	0	—	68	68	—
+/razas/dorking.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	15	10	10	10	10	0	0	0	0	—	66	66	—
+/razas/eivissenca.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	14	10	10	10	10	0	0	0	0	—	66	66	—
+/blog/alimentacion-gallinas-por-etapas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	124	73	51	0	4	0	0	8	0	1	30	11	11	10	10	1	7	1	0	—	132	124	—
+/blog/bronquitis-infecciosa-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	95	82	13	0	4	0	0	6	0	1	28	11	11	10	10	1	4	1	0	—	103	95	—
+/blog/codornices-ponedoras-cuidados.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	101	80	21	0	4	0	0	6	0	1	28	11	11	10	10	1	6	1	0	—	109	101	—
+/blog/como-elegir-incubadora.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	83	72	11	0	4	0	0	7	1	1	25	11	11	10	10	1	4	1	0	—	91	83	—
+/blog/construir-gallinero-casero.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	70	12	0	4	0	0	6	0	1	26	11	11	10	10	1	5	1	0	—	90	82	—
+/blog/gripe-aviar-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	77	14	0	4	0	0	6	0	1	29	11	11	10	10	1	4	1	0	—	99	91	—
+/blog/ovoscopia-huevos-fertilizados.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	67	10	0	4	0	0	6	0	1	31	11	11	10	10	1	6	1	0	—	85	77	—
+/lecciones/l01.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	63	61	2	0	2	0	0	6	0	1	14	11	11	11	11	0	0	0	0	—	63	63	—
+/lecciones/l03.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	55	53	2	0	1	0	0	6	0	1	16	11	11	11	11	0	0	0	0	—	55	55	—
+/blog/acaros-piojos-cama-humeda.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	79	71	8	0	4	0	0	6	0	1	27	12	12	11	11	1	5	1	0	—	87	79	—
+/blog/codornices-alimentacion-por-etapas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	83	71	12	0	4	0	0	6	0	1	36	12	12	11	11	1	8	1	0	—	91	83	—
+/blog/fotoperiodo-gallinas-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	70	8	0	4	0	0	6	0	1	29	12	12	11	11	1	6	1	0	—	86	78	—
+/blog/introducir-gallo-nuevo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	76	68	8	0	4	0	0	6	0	1	37	12	12	11	11	1	9	1	0	—	84	76	—
+/blog/negocio-venta-huevos-consumo.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	71	10	0	4	0	0	6	0	1	34	12	12	11	11	1	7	1	0	—	89	81	—
+/blog/negocio-venta-huevos-fertiles.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	69	9	0	4	0	0	6	0	1	34	12	12	11	11	1	8	1	0	—	86	78	—
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	109	71	38	0	4	0	0	6	0	1	46	13	13	12	12	1	11	1	0	—	117	109	—
+/blog/costo-granja-avicola.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	77	10	0	4	0	0	6	0	1	20	13	13	12	12	1	1	1	0	—	95	87	—
+/blog/micoplasmosis-aviar.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	91	78	13	0	4	0	0	6	0	1	37	13	13	12	12	1	7	1	0	—	99	91	—
+/blog/pienso-iniciador-pollitos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	73	9	0	4	0	0	6	0	1	29	13	13	12	12	1	5	1	0	—	90	82	—
+/blog/codornices-primeros-siete-dias.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	83	71	12	0	4	0	0	6	0	1	45	14	14	13	13	1	12	1	0	—	91	83	—
+/blog/codornices-senales-enfermedad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	70	10	0	4	0	0	6	0	1	37	14	14	13	13	1	8	1	0	—	88	80	—
+/blog/empezar-con-10-gallinas-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	109	68	41	0	4	0	0	6	0	1	36	14	14	13	13	1	9	1	0	—	117	109	—
+/blog/almacenar-pienso-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	77	69	8	0	4	0	0	6	0	1	36	15	15	14	14	1	7	1	0	—	85	77	—
+/blog/guia-completa-codornices-rentabilidad-negocio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	90	70	20	0	4	0	0	6	0	1	51	15	15	14	14	1	13	1	0	—	98	90	—
+/blog/por-que-no-nacen-errores-incubacion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	98	71	27	0	4	0	0	6	0	1	39	15	15	14	14	1	9	1	0	—	106	98	—
+/blog/conversion-alimenticia-pollos-engorde.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	69	12	0	4	0	0	6	0	1	40	16	16	15	15	1	8	1	0	—	89	81	—
+/razas/ancona.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	20	16	16	16	16	0	0	0	0	—	66	66	—
+/blog/criar-codornices-desde-cero.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	126	72	54	0	4	0	0	6	0	1	45	17	17	16	16	1	11	1	0	—	134	126	—
+/blog/guia-completa-cria-conejos-cunicultura.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	69	19	0	4	0	0	6	0	1	55	17	17	16	16	1	15	1	0	—	96	88	—
+/blog/incubacion-dia-a-dia.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	71	11	0	4	0	0	6	0	1	46	17	17	16	16	1	11	1	0	—	90	82	—
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	128	84	44	0	4	0	0	6	0	1	46	18	18	17	17	1	11	1	0	—	136	128	—
+/blog/temperatura-humedad-incubar.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	83	74	9	0	4	0	0	6	0	1	56	18	18	17	17	1	14	1	0	—	91	83	—
+/blog/guia-completa-cria-gansos-ocas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	70	19	0	4	0	0	6	0	1	65	19	19	18	18	1	17	1	0	—	97	89	—
+/blog/reducir-desperdicio-pienso.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	84	75	9	0	4	0	0	9	0	1	54	19	19	18	18	1	11	1	0	—	92	84	—
+/blog/alimentacion-pollos-engorde-fases.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	81	69	12	0	4	0	0	6	0	1	42	20	20	19	19	1	7	1	0	—	89	81	—
+/blog/guia-completa-cria-avestruces.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	101	70	31	0	4	0	0	6	0	1	73	21	21	20	20	1	19	1	0	—	109	101	—
+/blog/guia-completa-cria-pavos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	102	73	29	0	4	0	0	6	0	1	74	21	21	20	20	1	19	1	0	—	110	102	—
+/razas/ameraucana.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	67	65	2	0	2	0	0	6	0	0	25	21	21	21	21	0	0	0	0	—	67	67	—
+/blog/criar-pollitos-30-dias.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	70	16	0	4	0	0	6	0	1	43	22	22	21	21	1	8	1	0	—	94	86	—
+/razas/andaluza-azul.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	68	66	2	0	3	0	0	6	0	0	28	22	22	22	22	0	0	0	0	—	68	68	—
+/blog/guia-completa-cria-patos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	102	71	31	0	4	0	0	6	0	1	78	23	23	22	22	1	21	1	0	—	110	102	—
+/blog/cuarentena-gallinas-nuevas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	80	70	10	0	4	0	0	6	0	1	47	25	25	24	24	1	7	1	0	—	88	80	—
+/blog/alimentacion-gallinas-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	98	82	16	0	4	0	0	7	0	1	61	26	26	25	25	1	12	1	0	—	106	98	—
+/blog/bioseguridad-10-puntos-granja.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	87	71	16	0	4	0	0	6	0	1	67	26	26	25	25	1	15	1	0	—	95	87	—
+/razas/barnevelder.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	3	0	0	6	0	0	33	26	26	26	26	0	0	0	0	—	66	66	—
+/razas/australorp.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	2	0	0	6	0	0	36	29	29	29	29	0	0	0	0	—	66	66	—
+/blog/leer-etiqueta-pienso-aves.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	82	73	9	0	4	0	0	7	0	1	73	31	31	30	30	1	14	1	0	—	90	82	—
+/razas/brahma.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	66	64	2	0	2	0	0	6	0	0	45	32	32	32	32	0	0	0	0	—	66	66	—
+/blog/gallos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	110	104	6	0	1	12	0	6	0	1	45	45	45	1	1	0	0	0	0	—	118	110	—
+/blog/incubacion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	145	138	7	0	1	23	0	6	0	1	57	57	57	2	2	0	0	0	0	—	153	145	—
+/guia-incubadora.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	58	56	2	0	1	0	0	7	0	1	60	60	60	36	36	9	0	24	0	—	58	58	—
+/blog/cuidados-codornices.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	157	152	5	0	1	27	0	6	0	1	64	63	63	3	3	0	0	0	2	—	165	157	—
+/razas/huevos-por-color.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	125	123	2	0	1	0	0	6	0	0	66	65	65	65	65	0	0	0	0	—	125	125	—
+/premium.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	56	52	4	0	1	0	0	6	0	1	70	67	67	7	7	0	0	0	0	—	56	56	—
+/blog/negocios-con-gallinas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	179	173	6	0	1	35	0	6	0	1	69	68	68	2	2	0	0	0	0	—	187	179	—
+/blog/gallinas-ponedoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	193	186	7	0	1	38	0	6	0	1	72	72	72	2	2	0	0	0	0	—	201	193	—
+/blog/pollos-de-engorde.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	197	191	6	0	1	40	0	6	0	1	73	73	73	1	1	0	0	0	0	—	205	197	—
+/blog/alimentacion.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	224	218	6	0	1	50	0	6	0	1	84	83	83	2	2	0	0	0	0	—	232	224	—
+/blog/cuanto-cuesta-producir-docena-huevos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	127	74	53	0	4	0	0	6	0	1	117	87	87	86	86	1	11	1	0	—	135	127	—
+/blog/salud.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	273	266	7	0	1	66	0	6	0	1	101	100	100	3	3	0	0	0	0	—	281	273	—
+/guia-empezar.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	70	63	7	0	1	0	0	6	0	0	200	199	199	175	175	9	0	24	0	—	70	70	—
+/guia-espacio.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	58	56	2	0	1	0	0	6	0	0	208	206	206	182	182	9	0	24	0	—	58	58	—
+/condiciones-venta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	57	55	2	0	1	0	0	6	0	1	777	442	442	4	4	0	0	0	442	—	57	57	—
+/hoja-registro-puesta.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	56	53	2	1	1	0	0	6	0	0	469	442	442	23	23	0	0	0	442	—	56	56	—
+/ebooks/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	78	62	9	7	1	0	0	6	0	1	1541	444	444	40	40	0	0	0	442	—	78	78	—
+/aviso-legal.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	52	50	2	0	1	0	0	6	0	1	1130	455	455	3	3	0	0	0	455	—	52	52	—
+/blog/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	109	106	3	0	13	0	0	6	0	1	1251	455	455	4	4	0	0	1	455	—	117	109	—
+/blog/proteina.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	99	86	13	0	4	0	0	6	0	1	514	455	455	19	19	1	12	1	455	—	107	99	—
+/calculadora.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	61	59	2	0	1	0	0	6	0	0	946	455	455	28	28	0	0	0	455	—	62	61	—
+/calculadoras.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	64	57	7	0	1	0	0	6	0	0	1411	455	455	29	29	0	0	0	455	—	64	64	—
+/contacto.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	61	59	2	0	1	0	0	6	0	1	466	455	455	4	4	0	0	0	455	—	61	61	—
+/cookies.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	51	49	2	0	1	0	0	6	0	1	791	455	455	1	1	0	0	0	455	—	51	51	—
+/descargas/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	70	54	2	14	1	0	0	8	0	0	457	455	455	2	2	0	0	0	455	—	70	70	—
+/enfermedades.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	58	56	2	0	1	0	0	11	0	0	924	455	455	11	11	0	0	0	455	—	58	58	—
+/faq.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	100	72	28	0	1	0	0	7	0	0	459	455	455	3	3	0	0	0	455	—	100	100	—
+/guias.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	88	86	2	0	1	0	0	6	0	0	932	455	455	13	13	0	0	0	455	—	88	88	—
+/noticias/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	83	3	0	1	10	0	6	0	1	1393	455	455	12	12	0	0	0	455	—	94	86	—
+/pollos-engorde.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	86	84	2	0	1	8	0	6	0	0	481	455	455	13	13	0	0	0	455	—	86	86	—
+/privacidad.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	50	48	2	0	1	0	0	6	0	1	799	455	455	6	6	0	0	0	455	—	50	50	—
+/quienes-somos.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	61	59	2	0	1	0	0	6	0	0	758	455	455	2	2	0	0	0	455	—	61	61	—
+/test-razas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	56	54	2	0	1	0	0	6	0	0	469	455	455	12	12	0	0	0	455	—	56	56	—
+/youtube/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	54	52	2	0	1	0	0	6	0	1	913	455	455	3	3	0	0	0	455	—	54	54	—
+/zona-academica-avicola/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	63	52	11	0	1	0	0	6	0	0	460	455	455	5	5	0	0	0	455	—	63	63	—
+/razas.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	405	396	9	0	65	0	0	6	0	0	2003	456	456	80	80	0	0	0	455	—	405	405	—
+/	Tres o más orígenes	Tres o más orígenes	Sí	No	No	138	135	3	0	3	1	0	7	0	0	1318	458	458	6	6	0	0	0	458	—	142	138	—
+/app.html	Tres o más orígenes	Tres o más orígenes	Sí	No	No	89	66	9	14	9	0	0	8	0	0	477	458	458	17	17	0	0	0	455	—	89	89	—
+/blog/pagina-10.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-11.html · /blog/pagina-9.html	115	107	—
+/blog/pagina-11.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-10.html · /blog/pagina-12.html	115	107	—
+/blog/pagina-12.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-11.html · /blog/pagina-13.html	115	107	—
+/blog/pagina-13.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-12.html · /blog/pagina-14.html	115	107	—
+/blog/pagina-14.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-13.html · /blog/pagina-15.html	115	107	—
+/blog/pagina-15.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-14.html · /blog/pagina-16.html	115	107	—
+/blog/pagina-16.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-15.html · /blog/pagina-17.html	115	107	—
+/blog/pagina-17.html	Paginación reservada	Paginación reservada	Sí	No	No	104	101	3	0	12	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-16.html · /blog/pagina-18.html	112	104	—
+/blog/pagina-18.html	Paginación reservada	Paginación reservada	Sí	No	No	104	101	3	0	12	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-17.html · /blog/pagina-19.html	112	104	—
+/blog/pagina-19.html	Paginación reservada	Paginación reservada	Sí	No	No	104	101	3	0	12	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-18.html · /blog/pagina-20.html	112	104	—
+/blog/pagina-2.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/ · /blog/pagina-3.html	115	107	—
+/blog/pagina-20.html	Paginación reservada	Paginación reservada	Sí	No	No	104	101	3	0	12	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-19.html · /blog/pagina-21.html	112	104	—
+/blog/pagina-21.html	Paginación reservada	Paginación reservada	Sí	No	No	104	101	3	0	12	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-20.html · /blog/pagina-22.html	112	104	—
+/blog/pagina-22.html	Paginación reservada	Paginación reservada	Sí	No	No	104	101	3	0	12	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-21.html · /blog/pagina-23.html	112	104	—
+/blog/pagina-23.html	Paginación reservada	Paginación reservada	Sí	No	No	104	101	3	0	12	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-22.html · /blog/pagina-24.html	112	104	—
+/blog/pagina-24.html	Paginación reservada	Paginación reservada	Sí	No	No	104	101	3	0	12	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-23.html · /blog/pagina-25.html	112	104	—
+/blog/pagina-25.html	Paginación reservada	Paginación reservada	Sí	No	No	103	100	3	0	12	0	0	6	0	1	1	1	1	0	0	0	0	1	0	/blog/pagina-24.html	111	103	—
+/blog/pagina-3.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-2.html · /blog/pagina-4.html	115	107	—
+/blog/pagina-4.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-3.html · /blog/pagina-5.html	115	107	—
+/blog/pagina-5.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-4.html · /blog/pagina-6.html	115	107	—
+/blog/pagina-6.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-5.html · /blog/pagina-7.html	115	107	—
+/blog/pagina-7.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-6.html · /blog/pagina-8.html	115	107	—
+/blog/pagina-8.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-7.html · /blog/pagina-9.html	115	107	—
+/blog/pagina-9.html	Paginación reservada	Paginación reservada	Sí	No	No	107	104	3	0	13	0	0	6	0	1	2	2	2	0	0	0	0	2	0	/blog/pagina-10.html · /blog/pagina-8.html	115	107	—
+/404.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	58	56	2	0	1	0	0	6	0	0	0	0	0	0	0	0	0	0	0	—	58	58	—
+/app/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/blog/NOTICIAS.html	Fuera del sitemap	Fuera del sitemap	No	No	No	1	1	0	0	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	—	1	1	—
+/blog/grandpas-feeders-comedero-pedal-guia.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	71	67	4	0	4	0	0	6	0	1	0	0	0	0	0	0	0	0	0	—	79	71	—
+/calculadora-eclosion.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/calculadora-espacio.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/calculadora-pienso.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/calculadora/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/concurso.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	50	48	2	0	1	0	0	6	0	0	0	0	0	0	0	0	0	0	0	—	50	50	—
+/cuenta.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	51	49	2	0	1	0	0	5	0	1	456	456	456	0	0	0	0	0	456	—	51	51	—
+/curso/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/ebooks.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/enfermedades/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/enfermedades/bronquitis.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	9	0	0	3	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	54	54	—
+/enfermedades/carencias.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	3	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	—	1	—
+/enfermedades/categoria/carencias.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	8	0	0	0	0	0	0	0	0	0	0	0	—	54	54	—
+/enfermedades/categoria/digestivas.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	8	0	0	0	0	0	0	0	0	0	0	0	—	54	54	—
+/enfermedades/categoria/parasitarias.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	55	53	2	0	1	0	0	7	0	0	7	4	4	4	4	0	0	0	0	—	55	55	—
+/enfermedades/categoria/patas.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	8	0	0	0	0	0	0	0	0	0	0	0	—	54	54	—
+/enfermedades/categoria/pollitos.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	8	0	0	0	0	0	0	0	0	0	0	0	—	54	54	—
+/enfermedades/categoria/puesta.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	8	0	0	0	0	0	0	0	0	0	0	0	—	54	54	—
+/enfermedades/categoria/respiratorias.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	7	0	0	6	4	4	4	4	0	0	0	0	—	54	54	—
+/enfermedades/categoria/viricas.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	8	0	0	0	0	0	0	0	0	0	0	0	—	54	54	—
+/enfermedades/digestivas.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	4	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	—	1	—
+/enfermedades/gripe-aviar.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	53	51	2	0	1	0	0	8	0	0	2	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	53	53	—
+/enfermedades/huevo-retenido.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	3	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	—	1	—
+/enfermedades/lombrices.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	9	0	0	2	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	54	54	—
+/enfermedades/marek.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	53	51	2	0	1	0	0	8	0	0	2	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	53	53	—
+/enfermedades/micoplasma.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	9	0	0	3	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	54	54	—
+/enfermedades/newcastle.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	53	51	2	0	1	0	0	8	0	0	3	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	53	53	—
+/enfermedades/parte-observacion-lote.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	53	51	2	0	1	0	0	8	0	0	7	6	6	6	6	0	0	0	0	—	53	53	—
+/enfermedades/piojos.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	3	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	—	1	—
+/enfermedades/pododermatitis.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	2	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	—	1	—
+/enfermedades/pollitos.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	4	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	—	1	—
+/enfermedades/prolapso.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	3	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	—	1	—
+/enfermedades/sarna-patas.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	2	1	1	1	1	0	0	0	0	/blog/que-tiene-mi-gallina-guia-sintomas.html	—	1	—
+/examen-final.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	51	49	2	0	1	0	0	6	0	1	2	2	2	2	2	0	0	0	0	/curso.html · /lecciones/l04b.html	51	51	—
+/incubadora/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/juegos.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	58	56	2	0	1	0	0	5	0	0	457	456	456	1	1	0	0	0	456	—	58	58	—
+/juegos/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l01/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l02/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l03/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	1	1	1	1	1	0	0	0	0	/blog/como-elegir-incubadora.html	—	1	—
+/l04a/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l04b/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l05a/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l05b/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l05c/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l06a/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l06b/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/l06c/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/leccion.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	51	49	2	0	1	0	0	6	0	1	2	1	1	1	1	0	0	0	0	/curso.html	51	51	—
+/lecciones/l05a.html	Fuera del sitemap	Fuera del sitemap	No	No	No	55	53	2	0	1	0	0	6	0	1	2	2	2	2	2	0	0	0	0	/blog/levante-pollitas-0-18-semanas.html · /youtube/puesta.html	55	55	—
+/lecciones/l05b.html	Fuera del sitemap	Fuera del sitemap	No	No	No	55	53	2	0	1	0	0	7	0	1	0	0	0	0	0	0	0	0	0	—	55	55	—
+/lecciones/l05c.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	56	54	2	0	1	0	0	8	0	1	0	0	0	0	0	0	0	0	0	—	56	56	—
+/lecciones/l06a.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	9	0	1	0	0	0	0	0	0	0	0	0	—	54	54	—
+/lecciones/l06b.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	9	0	1	0	0	0	0	0	0	0	0	0	—	54	54	—
+/lecciones/l06c.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	52	2	0	1	0	0	8	0	1	0	0	0	0	0	0	0	0	0	—	54	54	—
+/lista.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	51	49	2	0	1	0	0	5	0	0	459	456	456	3	3	0	0	0	456	—	51	51	—
+/medir/desperdicio-pienso.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	13	6	5	2	0	0	0	1	0	0	9	6	6	6	6	0	0	0	0	—	13	13	—
+/medir/ventilacion-avicola.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	13	6	5	2	0	0	0	1	0	0	3	3	3	3	3	0	0	0	0	—	13	13	—
+/panel.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	49	47	2	0	1	0	0	6	0	0	0	0	0	0	0	0	0	0	0	—	49	49	—
+/pollos/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/preguntas.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	51	49	2	0	1	0	0	7	0	0	0	0	0	0	0	0	0	0	0	—	51	51	—
+/preguntas/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/alfombrilla.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/anillas.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/app-pollos-engorde.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/bascula.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/bebedero-campana.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/bombilla.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/comedero-tolva.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/comedero.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/corralito.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/criadora-calor.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/curso-avicultura.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/ebook-guia-avicultura.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/incubadora-24egg-dual.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/incubadora-wonegg-48.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/medidorph.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/suplemento.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/producto/termohigrometro.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/recomendados/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/registro-codorniz-carne.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/registro-codorniz-huevos.html	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/registro.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	54	51	3	0	1	0	0	3	0	1	1331	443	443	2	2	0	0	0	443	—	54	54	—
+/registro/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	1	1	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	—	—	1	—
+/tienda.html	Fuera del sitemap	Fuera del sitemap	No	Sí	No	2	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	2	2	—
+/whatsapp/	Fuera del sitemap	Fuera del sitemap	No	Sí	Sí	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—	0	—
