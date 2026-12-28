@@ -5,6 +5,7 @@ descripcion: "Revisa puerta, malla, suelo y techo del gallinero antes de comprar
 categoria: ponedoras
 fecha: 2026-10-17
 borrador: false
+video: v6WRV8AQRMA
 imagen: "img/blog/corral-anti-depredadores.webp"
 imagen_og: "img/blog/corral-anti-depredadores-og.webp"
 imagen_alt: "Gallina marrón en primer plano a la derecha dentro de un corral seguro con malla metálica, fondo verde desenfocado"

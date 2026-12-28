@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-11-25
 actualizado: 2026-12-17
 borrador: false
+video: feVYktLwYuo
 imagen: "img/blog/vitaminas-suplementos-gallinas.webp"
 imagen_og: "img/blog/vitaminas-suplementos-gallinas-og.webp"
 imagen_alt: "Gallina comiendo verduras de hoja verde y granos en un comedero del gallinero"

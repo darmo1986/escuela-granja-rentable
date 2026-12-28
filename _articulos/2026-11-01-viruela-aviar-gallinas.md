@@ -5,6 +5,7 @@ descripcion: "Viruela aviar: costras en cresta y barbillas, placas en la boca y 
 categoria: salud
 fecha: 2026-11-01
 borrador: false
+video: Htl56QHv-48
 imagen: "img/blog/viruela-aviar-gallinas.webp"
 imagen_og: "img/blog/viruela-aviar-gallinas-og.webp"
 imagen_alt: "Gallo blanco con costras oscuras en la cresta y el resto del lote blanco al fondo"

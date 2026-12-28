@@ -6,6 +6,7 @@ categoria: salud
 fecha: 2026-10-24
 actualizado: 2026-12-17
 borrador: false
+video: roZygvzxRpQ
 imagen: "img/blog/enfermedades-comunes-gallinas.webp"
 imagen_og: "img/blog/enfermedades-comunes-gallinas-og.webp"
 imagen_alt: "Veterinario revisando gallina enferma en granja"

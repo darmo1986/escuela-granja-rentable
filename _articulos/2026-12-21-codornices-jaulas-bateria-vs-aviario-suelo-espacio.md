@@ -6,6 +6,7 @@ categoria: codornices
 fecha: 2026-12-21
 actualizado: 2026-12-21
 borrador: false
+video: IXuOKLSHBRY
 autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.webp"
 imagen_og: "img/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio-og.webp"

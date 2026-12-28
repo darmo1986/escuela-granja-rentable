@@ -6,6 +6,7 @@ categoria: ponedoras
 fecha: 2026-12-15
 actualizado: 2026-12-17
 borrador: false
+video: 4neNoiGBNaU
 imagen: "img/blog/gallina-clueca-vs-incubadora.webp"
 imagen_og: "img/blog/gallina-clueca-vs-incubadora-og.webp"
 imagen_alt: "Gallina clueca de plumaje moteado empollando en un nido de paja, con un huevo debajo"
