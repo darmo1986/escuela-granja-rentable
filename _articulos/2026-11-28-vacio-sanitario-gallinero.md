@@ -4,8 +4,9 @@ titulo_seo: "Vacío sanitario del gallinero entre lotes"
 descripcion: "Qué revisar cuando sale un lote, cómo organizar la limpieza del gallinero y qué confirmar antes de recibir nuevas aves."
 categoria: salud
 fecha: 2026-11-28
-actualizado: 2026-12-17
+actualizado: 2026-12-24
 borrador: false
+sin_promociones: true
 imagen: "img/blog/bioseguridad-10-puntos-granja.webp"
 imagen_og: "img/blog/bioseguridad-10-puntos-granja-og.webp"
 imagen_alt: "Gallinero vacío y limpio con cama nueva después del vacío sanitario entre lotes de aves"
