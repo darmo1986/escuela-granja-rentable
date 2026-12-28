@@ -36,7 +36,7 @@ En esta guía aprenderás a calcular el coste por docena con **tus propios datos
 
 Si cobras 3 por docena vendida, entran 24 y salen 28: faltan 4 para cubrir el coste de esa semana con las ventas. El autoconsumo no se cuenta como ingreso. Son cifras inventadas para enseñar la cuenta, no precios ni márgenes típicos.
 
-**Haz tu cálculo:** usa la [calculadora de pienso por docena](../calculadoras.html#coste-docena) para medir solo el alimento. Si aún no tienes los datos, empieza con la [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). Para usar la calculadora con este ejemplo, introduce 108 huevos aprovechables, no los 120 recogidos ni los 96 vendidos. Si el pienso costó 0,50 por kg y usaste 28 kg, obtendrás 1,56 por docena aprovechable. Mantén el mismo denominador al comparar semanas.
+**Haz tu cálculo:** usa la [calculadora del coste de pienso por docena](../calculadoras.html#coste-docena) para medir solo el alimento. Si aún no tienes los datos, empieza con la [hoja semanal de puesta y pienso](../hoja-registro-puesta.html). Para usar la calculadora con este ejemplo, introduce 108 huevos aprovechables, no los 120 recogidos ni los 96 vendidos. Si el pienso costó 0,50 por kg y usaste 28 kg, obtendrás 1,56 por docena aprovechable. Mantén el mismo denominador al comparar semanas.
 
 ## 1. Qué significa el coste de producción por docena
 

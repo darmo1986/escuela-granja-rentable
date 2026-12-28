@@ -35,7 +35,7 @@ El pienso formulado para ponedoras lleva el calcio, la proteína y las vitaminas
 
 Verduras cocidas o crudas bien lavadas (calabaza, zanahoria, lechuga, brócoli), arroz y pasta cocidos sin salsas fuertes, pan duro remojado en pequeñas cantidades, fruta madura en trozos y cáscaras de huevo bien secas y trituradas son las opciones habituales. Los restos de legumbres bien cocidas, como lentejas o frijoles, aportan algo de proteína extra en muda o en épocas de frío.
 
-Dalas troceadas y en un recipiente limpio, nunca tiradas sobre la cama húmeda. Retira lo que no coman en unas horas: la comida fermentada atrae moscas y puede causar trastornos digestivos. Y lava el recipiente con la misma rutina que los [bebederos y comederos](agua-gallinas-ponedoras-bebederos.html) del gallinero.
+Dalas troceadas y en un recipiente limpio, nunca tiradas sobre la cama húmeda. Retira lo que no coman en unas horas: la comida fermentada atrae moscas y puede causar trastornos digestivos. Y lava el recipiente con la misma rutina que los [bebederos](agua-gallinas-ponedoras-bebederos.html) y comederos del gallinero.
 
 ## Qué evitar siempre
 

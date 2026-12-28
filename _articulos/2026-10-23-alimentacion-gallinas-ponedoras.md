@@ -41,7 +41,7 @@ Para un mismo periodo y un solo tipo de pienso, calcula los kilos utilizados (K)
 - Docenas = H / 12
 - Costo de pienso por docena = (P × K) / (H / 12)
 
-Si H es cero, registra el gasto sin dividir. La misma cuenta está hecha en la [calculadora de coste por docena](../calculadoras.html#coste-docena). Para ver qué saco sale más barato por kilo, sin suponer un precio, usa [la comparación de sacos](../calculadoras.html#sacos).
+Si H es cero, registra el gasto sin dividir. La misma cuenta está hecha en la [calculadora del coste de pienso por docena](../calculadoras.html#coste-docena). Para ver qué saco sale más barato por kilo, sin suponer un precio, usa [la comparación de sacos](../calculadoras.html#sacos).
 
 ## Ejemplo simulado de la calculadora
 
