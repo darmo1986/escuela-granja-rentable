@@ -1,0 +1,548 @@
+origen	sitemap	canónica_origen	internos_sin_fragmento	HTML_directos_main	HTML_directos_PR	recursos	indirectos	variantes_main	variantes_PR	href_corregidos	con_consulta	fragmentos_excluidos	externos_y_otros_excluidos	nota
+/	sí	https://granjarentable.com/	115	114	115	0	0	1	0	1	6	21	26	—
+/404.html	no	—	54	53	54	0	0	1	0	1	0	4	9	Página de error. Sin enlaces entrantes auditados
+/app-codornices/carne/	sí	https://granjarentable.com/app-codornices/carne/	6	6	6	0	0	0	0	0	0	3	0	—
+/app-codornices/huevos/	sí	https://granjarentable.com/app-codornices/huevos/	6	6	6	0	0	0	0	0	0	3	0	—
+/app-gallinas/	sí	https://granjarentable.com/app-gallinas/	5	5	5	0	0	0	0	0	0	3	0	—
+/app.html	sí	https://granjarentable.com/app.html	72	57	58	14	0	1	0	1	0	17	13	—
+/app/	no	https://granjarentable.com/app.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/aviso-legal.html	sí	https://granjarentable.com/aviso-legal.html	48	47	47	0	0	1	1	0	0	4	15	—
+/ayudas/	sí	https://granjarentable.com/ayudas/	65	65	65	0	0	0	0	0	0	21	11	Acceso comprobado desde la portada
+/blog/	sí	https://granjarentable.com/blog/	104	103	103	0	0	1	1	0	1	5	14	—
+/blog/NOTICIAS.html	no	http://granjarentable.com/blog/NOTICIAS.html	1	0	0	0	0	1	1	0	0	0	0	Manual con URL HTTP de Jekyll
+/blog/acaros-piojos-cama-humeda.html	sí	https://granjarentable.com/blog/acaros-piojos-cama-humeda.html	67	66	66	0	0	1	1	0	0	12	19	—
+/blog/agua-gallinas-ponedoras-bebederos.html	sí	https://granjarentable.com/blog/agua-gallinas-ponedoras-bebederos.html	68	67	67	0	0	1	1	0	0	63	23	—
+/blog/agua-gallinas-ponedoras.html	sí	https://granjarentable.com/blog/agua-gallinas-ponedoras.html	67	66	66	0	0	1	1	0	0	11	18	—
+/blog/agua-pollos-engorde-bebederos-manejo.html	sí	https://granjarentable.com/blog/agua-pollos-engorde-bebederos-manejo.html	67	66	66	0	0	1	1	0	0	12	14	—
+/blog/agua-verano-gallinas-calidad-cantidad.html	sí	https://granjarentable.com/blog/agua-verano-gallinas-calidad-cantidad.html	64	63	63	0	0	1	1	0	0	12	18	—
+/blog/ajo-cebolla-gallinas-limites.html	sí	https://granjarentable.com/blog/ajo-cebolla-gallinas-limites.html	64	63	63	0	0	1	1	0	0	11	19	—
+/blog/alimentacion-aves-edades-mezcladas.html	sí	https://granjarentable.com/blog/alimentacion-aves-edades-mezcladas.html	65	64	64	0	0	1	1	0	0	15	18	—
+/blog/alimentacion-gallinas-ponedoras.html	sí	https://granjarentable.com/blog/alimentacion-gallinas-ponedoras.html	75	74	74	0	0	1	1	0	0	23	18	—
+/blog/alimentacion-gallinas-por-etapas.html	sí	https://granjarentable.com/blog/alimentacion-gallinas-por-etapas.html	69	68	68	0	0	1	1	0	0	55	29	—
+/blog/alimentacion-gallos-adultos.html	sí	https://granjarentable.com/blog/alimentacion-gallos-adultos.html	65	64	64	0	0	1	1	0	0	15	18	—
+/blog/alimentacion-pollos-engorde-fases.html	sí	https://granjarentable.com/blog/alimentacion-pollos-engorde-fases.html	65	64	64	0	0	1	1	0	0	16	19	—
+/blog/alimentacion.html	sí	https://granjarentable.com/blog/alimentacion.html	216	215	215	0	0	1	1	0	1	8	14	—
+/blog/alimento-casero-vs-balanceado.html	sí	https://granjarentable.com/blog/alimento-casero-vs-balanceado.html	66	65	65	0	0	1	1	0	0	17	23	—
+/blog/almacenar-pienso-gallinas.html	sí	https://granjarentable.com/blog/almacenar-pienso-gallinas.html	65	64	64	0	0	1	1	0	0	12	20	—
+/blog/aspergilosis-aves.html	sí	https://granjarentable.com/blog/aspergilosis-aves.html	77	76	76	0	0	1	1	0	0	18	24	—
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	sí	https://granjarentable.com/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	67	66	66	0	0	1	1	0	0	36	22	—
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	sí	https://granjarentable.com/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	65	64	64	0	0	1	1	0	0	21	22	—
+/blog/avestruces-cercados-altura-materiales-seguridad.html	sí	https://granjarentable.com/blog/avestruces-cercados-altura-materiales-seguridad.html	67	66	66	0	0	1	1	0	0	39	24	—
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	sí	https://granjarentable.com/blog/avestruces-clima-lluvia-barro-frio-refugios.html	65	64	64	0	0	1	1	0	0	21	23	—
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	sí	https://granjarentable.com/blog/avestruces-conservacion-higiene-huevos-fertiles.html	65	64	64	0	0	1	1	0	0	24	20	—
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	sí	https://granjarentable.com/blog/avestruces-cria-polluelos-primeros-90-dias.html	66	65	65	0	0	1	1	0	0	27	22	—
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	sí	https://granjarentable.com/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	65	64	64	0	0	1	1	0	0	29	22	—
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	sí	https://granjarentable.com/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	65	64	64	0	0	1	1	0	0	26	23	—
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	sí	https://granjarentable.com/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	67	66	66	0	0	1	1	0	0	42	24	—
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	sí	https://granjarentable.com/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	66	65	65	0	0	1	1	0	0	39	22	—
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	sí	https://granjarentable.com/blog/avestruces-impactacion-gastrica-causas-prevencion.html	65	64	64	0	0	1	1	0	0	28	22	—
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	sí	https://granjarentable.com/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	65	64	64	0	0	1	1	0	0	26	22	—
+/blog/avestruces-inversion-inicial-costes-margen-real.html	sí	https://granjarentable.com/blog/avestruces-inversion-inicial-costes-margen-real.html	65	64	64	0	0	1	1	0	0	21	22	—
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	sí	https://granjarentable.com/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	65	64	64	0	0	1	1	0	0	23	23	—
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	sí	https://granjarentable.com/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	65	64	64	0	0	1	1	0	0	23	22	—
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	sí	https://granjarentable.com/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	65	64	64	0	0	1	1	0	0	23	21	—
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	sí	https://granjarentable.com/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	65	64	64	0	0	1	1	0	0	24	23	—
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	sí	https://granjarentable.com/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	65	64	64	0	0	1	1	0	0	23	22	—
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	sí	https://granjarentable.com/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	65	64	64	0	0	1	1	0	0	22	22	—
+/blog/azolla-aves.html	sí	https://granjarentable.com/blog/azolla-aves.html	65	64	64	0	0	1	1	0	0	20	28	—
+/blog/bioseguridad-10-puntos-granja.html	sí	https://granjarentable.com/blog/bioseguridad-10-puntos-granja.html	67	66	66	0	0	1	1	0	0	20	28	—
+/blog/botiquin-gallinero-que-tener.html	sí	https://granjarentable.com/blog/botiquin-gallinero-que-tener.html	57	56	56	0	0	1	1	0	0	13	19	—
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	sí	https://granjarentable.com/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	63	62	62	0	0	1	1	0	0	11	18	—
+/blog/bronquitis-infecciosa-gallinas.html	sí	https://granjarentable.com/blog/bronquitis-infecciosa-gallinas.html	78	77	77	0	0	1	1	0	0	17	26	—
+/blog/buche-agrio-impactado-revisarlo.html	sí	https://granjarentable.com/blog/buche-agrio-impactado-revisarlo.html	56	55	55	0	0	1	1	0	0	11	23	—
+/blog/calcio-grit-gallinas-diferencias.html	sí	https://granjarentable.com/blog/calcio-grit-gallinas-diferencias.html	65	64	64	0	0	1	1	0	0	16	16	—
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	sí	https://granjarentable.com/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	55	54	54	0	0	1	1	0	0	21	38	—
+/blog/calendario-vacunacion-gallinas.html	sí	https://granjarentable.com/blog/calendario-vacunacion-gallinas.html	63	62	62	0	0	1	1	0	0	11	18	—
+/blog/calor-tropical-amoniaco-gallinero.html	sí	https://granjarentable.com/blog/calor-tropical-amoniaco-gallinero.html	66	65	65	0	0	1	1	0	0	13	27	—
+/blog/cascara-huevos-blandos-rotos.html	sí	https://granjarentable.com/blog/cascara-huevos-blandos-rotos.html	63	62	62	0	0	1	1	0	0	19	40	—
+/blog/coccidiosis-pollitos.html	sí	https://granjarentable.com/blog/coccidiosis-pollitos.html	63	62	62	0	0	1	1	0	0	11	16	—
+/blog/codornices-10-errores-principiantes-primer-lote.html	sí	https://granjarentable.com/blog/codornices-10-errores-principiantes-primer-lote.html	66	65	65	0	0	1	1	0	1	25	15	—
+/blog/codornices-agua-bebederos.html	sí	https://granjarentable.com/blog/codornices-agua-bebederos.html	66	65	65	0	0	1	1	0	1	14	21	—
+/blog/codornices-alimentacion-por-etapas.html	sí	https://granjarentable.com/blog/codornices-alimentacion-por-etapas.html	68	67	67	0	0	1	1	0	1	15	23	—
+/blog/codornices-alojamiento-seguro.html	sí	https://granjarentable.com/blog/codornices-alojamiento-seguro.html	68	67	67	0	0	1	1	0	1	14	29	—
+/blog/codornices-calor-frio-ventilacion.html	sí	https://granjarentable.com/blog/codornices-calor-frio-ventilacion.html	65	64	64	0	0	1	1	0	1	12	18	—
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	sí	https://granjarentable.com/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	66	65	65	0	0	1	1	0	1	29	22	—
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	sí	https://granjarentable.com/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	66	65	65	0	0	1	1	0	1	18	16	—
+/blog/codornices-costes-reales-margen-huevos-estuche.html	sí	https://granjarentable.com/blog/codornices-costes-reales-margen-huevos-estuche.html	65	64	64	0	0	1	1	0	1	26	21	—
+/blog/codornices-cuarentena-bioseguridad.html	sí	https://granjarentable.com/blog/codornices-cuarentena-bioseguridad.html	67	66	66	0	0	1	1	0	1	13	17	—
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	sí	https://granjarentable.com/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	66	65	65	0	0	1	1	0	1	22	21	—
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	sí	https://granjarentable.com/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	65	64	64	0	0	1	1	0	1	30	22	—
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	sí	https://granjarentable.com/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	64	63	63	0	0	1	1	0	1	26	21	—
+/blog/codornices-grupos-picaje.html	sí	https://granjarentable.com/blog/codornices-grupos-picaje.html	65	64	64	0	0	1	1	0	1	13	19	—
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	sí	https://granjarentable.com/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	66	65	65	0	0	1	1	0	1	27	23	—
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	sí	https://granjarentable.com/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	64	63	63	0	0	1	1	0	1	25	22	—
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	sí	https://granjarentable.com/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	65	64	64	0	0	1	1	0	1	24	22	—
+/blog/codornices-limpieza-cama.html	sí	https://granjarentable.com/blog/codornices-limpieza-cama.html	67	66	66	0	0	1	1	0	1	12	17	—
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	sí	https://granjarentable.com/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	67	66	66	0	0	1	1	0	1	28	21	—
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	sí	https://granjarentable.com/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	66	65	65	0	0	1	1	0	1	21	20	—
+/blog/codornices-no-ponen-causas.html	sí	https://granjarentable.com/blog/codornices-no-ponen-causas.html	67	66	66	0	0	1	1	0	1	13	14	—
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	sí	https://granjarentable.com/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	67	66	66	0	0	1	1	0	1	22	16	—
+/blog/codornices-ponedoras-cuidados.html	sí	https://granjarentable.com/blog/codornices-ponedoras-cuidados.html	76	75	75	0	0	1	1	0	1	25	41	—
+/blog/codornices-primeros-siete-dias.html	sí	https://granjarentable.com/blog/codornices-primeros-siete-dias.html	68	67	67	0	0	1	1	0	1	15	22	—
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	sí	https://granjarentable.com/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	65	64	64	0	0	1	1	0	1	22	22	—
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	sí	https://granjarentable.com/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	66	65	65	0	0	1	1	0	1	29	22	—
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	sí	https://granjarentable.com/blog/codornices-requisitos-legales-venta-huevos-envasado.html	66	65	65	0	0	1	1	0	1	19	16	—
+/blog/codornices-senales-enfermedad.html	sí	https://granjarentable.com/blog/codornices-senales-enfermedad.html	67	66	66	0	0	1	1	0	1	13	18	—
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	sí	https://granjarentable.com/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	64	63	63	0	0	1	1	0	1	24	21	—
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	sí	https://granjarentable.com/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	66	65	65	0	0	1	1	0	1	22	15	—
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	sí	https://granjarentable.com/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	66	65	65	0	0	1	1	0	1	18	16	—
+/blog/cojera-gallinas-causas-revision.html	sí	https://granjarentable.com/blog/cojera-gallinas-causas-revision.html	57	56	56	0	0	1	1	0	0	14	19	—
+/blog/colera-aviar-gallinas.html	sí	https://granjarentable.com/blog/colera-aviar-gallinas.html	73	72	72	0	0	1	1	0	0	18	27	—
+/blog/colibacilosis-aves.html	sí	https://granjarentable.com/blog/colibacilosis-aves.html	79	78	78	0	0	1	1	0	0	17	26	—
+/blog/comedero-para-pollitos-como-elegir.html	sí	https://granjarentable.com/blog/comedero-para-pollitos-como-elegir.html	65	64	64	0	0	1	1	0	0	12	15	—
+/blog/como-elegir-incubadora.html	sí	https://granjarentable.com/blog/como-elegir-incubadora.html	68	66	66	0	1	1	1	0	0	15	17	Grok y #931
+/blog/comprar-huevos-fertiles-envio.html	sí	https://granjarentable.com/blog/comprar-huevos-fertiles-envio.html	52	51	52	0	0	1	0	1	0	5	9	—
+/blog/conejos-10-errores-principiantes-granja-conejos.html	sí	https://granjarentable.com/blog/conejos-10-errores-principiantes-granja-conejos.html	66	65	65	0	0	1	1	0	0	26	16	—
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	sí	https://granjarentable.com/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	63	62	62	0	0	1	1	0	0	28	21	—
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	sí	https://granjarentable.com/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	63	62	62	0	0	1	1	0	0	28	22	—
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	sí	https://granjarentable.com/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	66	65	65	0	0	1	1	0	0	21	21	—
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	sí	https://granjarentable.com/blog/conejos-costes-reales-margen-granja-cunicultura.html	65	64	64	0	0	1	1	0	0	19	16	—
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	sí	https://granjarentable.com/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	64	63	63	0	0	1	1	0	0	33	19	—
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	sí	https://granjarentable.com/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	64	63	63	0	0	1	1	0	0	32	20	—
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	sí	https://granjarentable.com/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	64	63	63	0	0	1	1	0	0	30	20	—
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	sí	https://granjarentable.com/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	65	64	64	0	0	1	1	0	0	31	20	—
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	sí	https://granjarentable.com/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	65	64	64	0	0	1	1	0	0	19	16	—
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	sí	https://granjarentable.com/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	63	62	62	0	0	1	1	0	0	25	21	—
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	sí	https://granjarentable.com/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	64	63	63	0	0	1	1	0	0	30	20	—
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	sí	https://granjarentable.com/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	64	63	63	0	0	1	1	0	0	31	19	—
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	sí	https://granjarentable.com/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	64	63	63	0	0	1	1	0	0	22	20	—
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	sí	https://granjarentable.com/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	64	63	63	0	0	1	1	0	0	22	19	—
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	sí	https://granjarentable.com/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	63	62	62	0	0	1	1	0	0	26	21	—
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	sí	https://granjarentable.com/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	65	64	64	0	0	1	1	0	0	20	16	—
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	sí	https://granjarentable.com/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	65	64	64	0	0	1	1	0	0	20	16	—
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	sí	https://granjarentable.com/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	65	64	64	0	0	1	1	0	0	25	16	—
+/blog/construir-gallinero-casero.html	sí	https://granjarentable.com/blog/construir-gallinero-casero.html	66	65	65	0	0	1	1	0	0	16	16	—
+/blog/conversion-alimenticia-pollos-engorde.html	sí	https://granjarentable.com/blog/conversion-alimenticia-pollos-engorde.html	64	63	63	0	0	1	1	0	0	17	16	—
+/blog/copas-lilclucker-bebedero-montaje-presion.html	sí	https://granjarentable.com/blog/copas-lilclucker-bebedero-montaje-presion.html	63	62	62	0	0	1	1	0	0	11	16	—
+/blog/coriza-infecciosa-moquillo-ojos.html	sí	https://granjarentable.com/blog/coriza-infecciosa-moquillo-ojos.html	58	57	57	0	0	1	1	0	0	13	21	—
+/blog/corral-anti-depredadores.html	sí	https://granjarentable.com/blog/corral-anti-depredadores.html	65	64	64	0	0	1	1	0	0	14	16	—
+/blog/coste-mantener-10-gallinas.html	sí	https://granjarentable.com/blog/coste-mantener-10-gallinas.html	64	62	62	1	0	1	1	0	0	13	16	—
+/blog/costo-granja-avicola.html	sí	https://granjarentable.com/blog/costo-granja-avicola.html	72	71	71	0	0	1	1	0	0	15	14	—
+/blog/criar-codornices-desde-cero.html	sí	https://granjarentable.com/blog/criar-codornices-desde-cero.html	67	66	66	0	0	1	1	0	1	59	30	—
+/blog/criar-gallinas-ponedoras-primer-huevo.html	sí	https://granjarentable.com/blog/criar-gallinas-ponedoras-primer-huevo.html	64	63	63	0	0	1	1	0	0	38	25	—
+/blog/criar-pollitos-30-dias.html	sí	https://granjarentable.com/blog/criar-pollitos-30-dias.html	66	65	65	0	0	1	1	0	0	20	18	—
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	sí	https://granjarentable.com/blog/cuantas-gallinas-necesito-vivir-huevos.html	55	54	54	0	0	1	1	0	0	27	22	—
+/blog/cuantas-gallinas-para-30-huevos.html	sí	https://granjarentable.com/blog/cuantas-gallinas-para-30-huevos.html	68	66	66	1	0	1	1	0	0	14	16	—
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	sí	https://granjarentable.com/blog/cuanto-cuesta-criar-100-pollos-engorde.html	72	71	71	0	0	1	1	0	0	14	14	—
+/blog/cuanto-cuesta-montar-granja-gallinas.html	sí	https://granjarentable.com/blog/cuanto-cuesta-montar-granja-gallinas.html	54	53	53	0	0	1	1	0	0	24	39	—
+/blog/cuanto-cuesta-producir-docena-huevos.html	sí	https://granjarentable.com/blog/cuanto-cuesta-producir-docena-huevos.html	68	67	67	0	0	1	1	0	0	59	18	—
+/blog/cuanto-dura-un-saco-de-pienso.html	sí	https://granjarentable.com/blog/cuanto-dura-un-saco-de-pienso.html	66	65	65	0	0	1	1	0	0	20	14	—
+/blog/cuantos-nidales-para-gallinas.html	sí	https://granjarentable.com/blog/cuantos-nidales-para-gallinas.html	48	48	48	0	0	0	0	0	0	6	12	—
+/blog/cuarentena-gallinas-nuevas.html	sí	https://granjarentable.com/blog/cuarentena-gallinas-nuevas.html	66	65	65	0	0	1	1	0	0	14	24	—
+/blog/cucaracha-dubia.html	sí	https://granjarentable.com/blog/cucaracha-dubia.html	65	64	64	0	0	1	1	0	0	15	20	—
+/blog/cuidados-codornices.html	sí	https://granjarentable.com/blog/cuidados-codornices.html	150	149	149	0	0	1	1	0	1	7	14	—
+/blog/densidad-pollos-engorde-metro.html	sí	https://granjarentable.com/blog/densidad-pollos-engorde-metro.html	68	67	67	0	0	1	1	0	0	13	14	—
+/blog/dos-gallos-gallinero.html	sí	https://granjarentable.com/blog/dos-gallos-gallinero.html	64	63	63	0	0	1	1	0	0	12	18	—
+/blog/elegir-gallo-reproductor.html	sí	https://granjarentable.com/blog/elegir-gallo-reproductor.html	66	65	65	0	0	1	1	0	0	12	18	—
+/blog/empezar-con-10-gallinas-ponedoras.html	sí	https://granjarentable.com/blog/empezar-con-10-gallinas-ponedoras.html	64	63	63	0	0	1	1	0	0	45	23	—
+/blog/enfermedad-marek-gallinas.html	sí	https://granjarentable.com/blog/enfermedad-marek-gallinas.html	72	71	71	0	0	1	1	0	0	17	26	—
+/blog/enfermedad-newcastle-gallinas.html	sí	https://granjarentable.com/blog/enfermedad-newcastle-gallinas.html	72	71	71	0	0	1	1	0	0	17	28	—
+/blog/enfermedades-comunes-gallinas.html	sí	https://granjarentable.com/blog/enfermedades-comunes-gallinas.html	65	64	64	0	0	1	1	0	0	19	31	—
+/blog/enriquecimiento-gallinero-aburrimiento.html	sí	https://granjarentable.com/blog/enriquecimiento-gallinero-aburrimiento.html	64	63	63	0	0	1	1	0	0	14	18	—
+/blog/errores-pollitos-al-nacer.html	sí	https://granjarentable.com/blog/errores-pollitos-al-nacer.html	63	62	62	0	0	1	1	0	0	17	16	—
+/blog/espolones-gallo-cuidado-recorte.html	sí	https://granjarentable.com/blog/espolones-gallo-cuidado-recorte.html	66	65	65	0	0	1	1	0	0	11	14	—
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	sí	https://granjarentable.com/blog/farm-innovators-hb-60p-bebedero-calefactable.html	63	62	62	0	0	1	1	0	0	11	17	—
+/blog/forraje-hidroponico-gallinas.html	sí	https://granjarentable.com/blog/forraje-hidroponico-gallinas.html	67	66	66	0	0	1	1	0	0	12	21	—
+/blog/forraje-verde-hidroponico.html	sí	https://granjarentable.com/blog/forraje-verde-hidroponico.html	68	67	67	0	0	1	1	0	0	15	21	—
+/blog/fotoperiodo-gallinas-ponedoras.html	sí	https://granjarentable.com/blog/fotoperiodo-gallinas-ponedoras.html	66	65	65	0	0	1	1	0	0	12	23	—
+/blog/frio-pollos-engorde-calor-manejo.html	sí	https://granjarentable.com/blog/frio-pollos-engorde-calor-manejo.html	66	65	65	0	0	1	1	0	0	12	14	—
+/blog/gallina-clueca-quitar-cluequez.html	sí	https://granjarentable.com/blog/gallina-clueca-quitar-cluequez.html	66	65	65	0	0	1	1	0	0	19	24	—
+/blog/gallina-clueca-vs-incubadora.html	sí	https://granjarentable.com/blog/gallina-clueca-vs-incubadora.html	70	69	69	0	0	1	1	0	0	17	16	—
+/blog/gallinas-criollas.html	sí	https://granjarentable.com/blog/gallinas-criollas.html	65	64	64	0	0	1	1	0	0	16	16	—
+/blog/gallinas-de-guinea-pintadas.html	sí	https://granjarentable.com/blog/gallinas-de-guinea-pintadas.html	63	62	62	0	0	1	1	0	0	24	22	—
+/blog/gallinas-invierno-frio-luz-agua.html	sí	https://granjarentable.com/blog/gallinas-invierno-frio-luz-agua.html	64	63	63	0	0	1	1	0	0	15	19	—
+/blog/gallinas-ponedoras.html	sí	https://granjarentable.com/blog/gallinas-ponedoras.html	184	183	183	0	0	1	1	0	1	9	14	—
+/blog/gallinas-por-gallo.html	sí	https://granjarentable.com/blog/gallinas-por-gallo.html	65	64	64	0	0	1	1	0	0	12	18	—
+/blog/gallinas-solo-maiz.html	sí	https://granjarentable.com/blog/gallinas-solo-maiz.html	64	63	63	0	0	1	1	0	0	16	18	—
+/blog/gallinero-casero-medidas-plano-errores.html	sí	https://granjarentable.com/blog/gallinero-casero-medidas-plano-errores.html	57	56	56	0	0	1	1	0	0	30	28	—
+/blog/gallo-agresivo-personas.html	sí	https://granjarentable.com/blog/gallo-agresivo-personas.html	63	62	62	0	0	1	1	0	0	12	18	—
+/blog/gallo-necesario-huevos.html	sí	https://granjarentable.com/blog/gallo-necesario-huevos.html	66	65	65	0	0	1	1	0	0	12	18	—
+/blog/gallo-revision-salud.html	sí	https://granjarentable.com/blog/gallo-revision-salud.html	64	63	63	0	0	1	1	0	0	12	19	—
+/blog/gallo-viejo-relevo-reproductor.html	sí	https://granjarentable.com/blog/gallo-viejo-relevo-reproductor.html	67	66	66	0	0	1	1	0	0	11	14	—
+/blog/gallos-calor-verano.html	sí	https://granjarentable.com/blog/gallos-calor-verano.html	63	62	62	0	0	1	1	0	0	12	17	—
+/blog/gallos-frio-invierno.html	sí	https://granjarentable.com/blog/gallos-frio-invierno.html	64	63	63	0	0	1	1	0	0	12	18	—
+/blog/gallos.html	sí	https://granjarentable.com/blog/gallos.html	101	100	100	0	0	1	1	0	0	9	14	—
+/blog/gansos-10-errores-principiantes-primer-lote.html	sí	https://granjarentable.com/blog/gansos-10-errores-principiantes-primer-lote.html	66	65	65	0	0	1	1	0	0	26	16	—
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	sí	https://granjarentable.com/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	63	62	62	0	0	1	1	0	0	26	22	—
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	sí	https://granjarentable.com/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	63	62	62	0	0	1	1	0	0	24	21	—
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	sí	https://granjarentable.com/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	63	62	62	0	0	1	1	0	0	25	21	—
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	sí	https://granjarentable.com/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	65	64	64	0	0	1	1	0	0	20	22	—
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	sí	https://granjarentable.com/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	65	64	64	0	0	1	1	0	0	20	16	—
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	sí	https://granjarentable.com/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	65	64	64	0	0	1	1	0	0	20	16	—
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	sí	https://granjarentable.com/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	65	64	64	0	0	1	1	0	0	29	21	—
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	sí	https://granjarentable.com/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	65	64	64	0	0	1	1	0	0	29	21	—
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	sí	https://granjarentable.com/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	66	65	65	0	0	1	1	0	0	20	16	—
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	sí	https://granjarentable.com/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	64	63	63	0	0	1	1	0	0	26	21	—
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	sí	https://granjarentable.com/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	65	64	64	0	0	1	1	0	0	20	21	—
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	sí	https://granjarentable.com/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	64	63	63	0	0	1	1	0	0	31	22	—
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	sí	https://granjarentable.com/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	64	63	63	0	0	1	1	0	0	32	22	—
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	sí	https://granjarentable.com/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	64	63	63	0	0	1	1	0	0	32	21	—
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	sí	https://granjarentable.com/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	65	64	64	0	0	1	1	0	0	20	16	—
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	sí	https://granjarentable.com/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	64	63	63	0	0	1	1	0	0	22	21	—
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	sí	https://granjarentable.com/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	64	63	63	0	0	1	1	0	0	28	22	—
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	sí	https://granjarentable.com/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	65	64	64	0	0	1	1	0	0	19	16	—
+/blog/gastos-gallinero-registro-simple.html	sí	https://granjarentable.com/blog/gastos-gallinero-registro-simple.html	66	65	65	0	0	1	1	0	0	13	14	—
+/blog/govee-h5075-higrometro-bluetooth-limites.html	sí	https://granjarentable.com/blog/govee-h5075-higrometro-bluetooth-limites.html	63	62	62	0	0	1	1	0	0	11	17	—
+/blog/grandpas-feeders-comedero-pedal-guia.html	no	https://granjarentable.com/blog/grandpas-feeders-comedero-pedal-guia.html	63	62	62	0	0	1	1	0	0	8	14	—
+/blog/grillo-domestico-acheta.html	sí	https://granjarentable.com/blog/grillo-domestico-acheta.html	65	64	64	0	0	1	1	0	0	15	25	—
+/blog/gripe-aviar-gallinas.html	sí	https://granjarentable.com/blog/gripe-aviar-gallinas.html	73	72	72	0	0	1	1	0	0	18	32	—
+/blog/guia-completa-codornices-rentabilidad-negocio.html	sí	https://granjarentable.com/blog/guia-completa-codornices-rentabilidad-negocio.html	67	66	66	0	0	1	1	0	1	23	22	—
+/blog/guia-completa-cria-avestruces.html	sí	https://granjarentable.com/blog/guia-completa-cria-avestruces.html	66	65	65	0	0	1	1	0	0	35	35	—
+/blog/guia-completa-cria-conejos-cunicultura.html	sí	https://granjarentable.com/blog/guia-completa-cria-conejos-cunicultura.html	65	64	64	0	0	1	1	0	0	23	21	—
+/blog/guia-completa-cria-gansos-ocas.html	sí	https://granjarentable.com/blog/guia-completa-cria-gansos-ocas.html	66	65	65	0	0	1	1	0	0	23	21	—
+/blog/guia-completa-cria-patos.html	sí	https://granjarentable.com/blog/guia-completa-cria-patos.html	67	66	66	0	0	1	1	0	0	35	35	—
+/blog/guia-completa-cria-pavos.html	sí	https://granjarentable.com/blog/guia-completa-cria-pavos.html	69	68	68	0	0	1	1	0	0	33	31	—
+/blog/gumboro-pollitos.html	sí	https://granjarentable.com/blog/gumboro-pollitos.html	73	72	72	0	0	1	1	0	0	17	28	—
+/blog/gusano-de-la-harina.html	sí	https://granjarentable.com/blog/gusano-de-la-harina.html	64	63	63	0	0	1	1	0	0	25	25	—
+/blog/harris-farms-nurture-right-360-guia.html	sí	https://granjarentable.com/blog/harris-farms-nurture-right-360-guia.html	63	62	62	0	0	1	1	0	0	11	19	—
+/blog/huevos-azules-verdes-razas.html	sí	https://granjarentable.com/blog/huevos-azules-verdes-razas.html	67	66	66	0	0	1	1	0	0	14	21	—
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	sí	https://granjarentable.com/blog/huevos-codorniz-recoger-limpiar-conservar.html	67	66	66	0	0	1	1	0	1	12	14	—
+/blog/huevos-doble-yema-raros.html	sí	https://granjarentable.com/blog/huevos-doble-yema-raros.html	64	63	63	0	0	1	1	0	0	14	19	—
+/blog/huevos-fertiles-guardar-antes-incubar.html	sí	https://granjarentable.com/blog/huevos-fertiles-guardar-antes-incubar.html	63	62	62	0	0	1	1	0	0	14	14	—
+/blog/huevos-sobrantes-que-hacer.html	sí	https://granjarentable.com/blog/huevos-sobrantes-que-hacer.html	68	67	67	0	0	1	1	0	0	12	22	—
+/blog/huevos-sucios-evitar-limpiar.html	sí	https://granjarentable.com/blog/huevos-sucios-evitar-limpiar.html	66	65	65	0	0	1	1	0	0	12	16	—
+/blog/incubacion-dia-a-dia.html	sí	https://granjarentable.com/blog/incubacion-dia-a-dia.html	67	66	66	0	0	1	1	0	0	15	18	—
+/blog/incubacion.html	sí	https://granjarentable.com/blog/incubacion.html	136	135	135	0	0	1	1	0	1	9	14	—
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	sí	https://granjarentable.com/blog/incubadora-casera-como-hacerla-y-que-funcione.html	71	70	70	0	0	1	1	0	0	34	67	—
+/blog/introducir-gallo-nuevo.html	sí	https://granjarentable.com/blog/introducir-gallo-nuevo.html	64	63	63	0	0	1	1	0	0	12	18	—
+/blog/juntar-pollitas-gallinas-adultas.html	sí	https://granjarentable.com/blog/juntar-pollitas-gallinas-adultas.html	66	65	65	0	0	1	1	0	0	13	23	—
+/blog/langosta-migratoria.html	sí	https://granjarentable.com/blog/langosta-migratoria.html	64	63	63	0	0	1	1	0	0	25	24	—
+/blog/laringotraqueitis-gallinas.html	sí	https://granjarentable.com/blog/laringotraqueitis-gallinas.html	76	75	75	0	0	1	1	0	0	17	26	—
+/blog/larva-mosca-domestica.html	sí	https://granjarentable.com/blog/larva-mosca-domestica.html	65	64	64	0	0	1	1	0	0	15	22	—
+/blog/leer-etiqueta-pienso-aves.html	sí	https://granjarentable.com/blog/leer-etiqueta-pienso-aves.html	67	66	66	0	0	1	1	0	0	15	21	—
+/blog/lenteja-de-agua-lemna.html	sí	https://granjarentable.com/blog/lenteja-de-agua-lemna.html	64	63	63	0	0	1	1	0	0	20	27	—
+/blog/levante-pollitas-0-18-semanas.html	sí	https://granjarentable.com/blog/levante-pollitas-0-18-semanas.html	67	66	66	0	0	1	1	0	0	16	14	—
+/blog/limpiar-desinfectar-incubadora-tandas.html	sí	https://granjarentable.com/blog/limpiar-desinfectar-incubadora-tandas.html	66	65	65	0	0	1	1	0	0	12	14	—
+/blog/lombrices-gallinas.html	sí	https://granjarentable.com/blog/lombrices-gallinas.html	65	64	64	0	0	1	1	0	0	14	23	—
+/blog/lombriz-roja-californiana.html	sí	https://granjarentable.com/blog/lombriz-roja-californiana.html	65	64	64	0	0	1	1	0	0	14	24	—
+/blog/malla-land-guard-media-pulgada-gallinero.html	sí	https://granjarentable.com/blog/malla-land-guard-media-pulgada-gallinero.html	63	62	62	0	0	1	1	0	0	11	18	—
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	sí	https://granjarentable.com/blog/manna-pro-fresh-flakes-cama-pino-aves.html	63	62	62	0	0	1	1	0	0	11	17	—
+/blog/margen-docena-recogida-reparto.html	sí	https://granjarentable.com/blog/margen-docena-recogida-reparto.html	65	64	64	0	0	1	1	0	0	11	14	—
+/blog/mejores-razas-gallinas-ponedoras.html	sí	https://granjarentable.com/blog/mejores-razas-gallinas-ponedoras.html	68	67	67	0	0	1	1	0	0	18	15	—
+/blog/mezclar-pienso-maiz-proporciones.html	sí	https://granjarentable.com/blog/mezclar-pienso-maiz-proporciones.html	65	64	64	0	0	1	1	0	0	12	21	—
+/blog/micoplasmosis-aviar.html	sí	https://granjarentable.com/blog/micoplasmosis-aviar.html	74	73	73	0	0	1	1	0	0	17	27	—
+/blog/moringa-para-aves.html	sí	https://granjarentable.com/blog/moringa-para-aves.html	65	64	64	0	0	1	1	0	0	26	22	—
+/blog/mosca-soldado-negra.html	sí	https://granjarentable.com/blog/mosca-soldado-negra.html	65	64	64	0	0	1	1	0	0	16	24	—
+/blog/muda-gallinas-otono.html	sí	https://granjarentable.com/blog/muda-gallinas-otono.html	64	63	63	0	0	1	1	0	0	12	15	—
+/blog/negocio-gallinas-ornamentales.html	sí	https://granjarentable.com/blog/negocio-gallinas-ornamentales.html	65	64	64	0	0	1	1	0	0	16	17	—
+/blog/negocio-gallinaza-compostada.html	sí	https://granjarentable.com/blog/negocio-gallinaza-compostada.html	64	62	62	1	0	1	1	0	0	16	17	—
+/blog/negocio-gallos-exposicion.html	sí	https://granjarentable.com/blog/negocio-gallos-exposicion.html	65	64	64	0	0	1	1	0	0	16	17	—
+/blog/negocio-incubacion-por-encargo.html	sí	https://granjarentable.com/blog/negocio-incubacion-por-encargo.html	64	63	63	0	0	1	1	0	0	16	18	—
+/blog/negocio-kits-gallineros.html	sí	https://granjarentable.com/blog/negocio-kits-gallineros.html	64	63	63	0	0	1	1	0	0	16	17	—
+/blog/negocio-talleres-visitas-gallinas.html	sí	https://granjarentable.com/blog/negocio-talleres-visitas-gallinas.html	65	64	64	0	0	1	1	0	0	12	18	—
+/blog/negocio-venta-huevos-consumo.html	sí	https://granjarentable.com/blog/negocio-venta-huevos-consumo.html	65	64	64	0	0	1	1	0	0	16	19	—
+/blog/negocio-venta-huevos-fertiles.html	sí	https://granjarentable.com/blog/negocio-venta-huevos-fertiles.html	65	64	64	0	0	1	1	0	0	13	17	—
+/blog/negocio-venta-pollitas-recria.html	sí	https://granjarentable.com/blog/negocio-venta-pollitas-recria.html	65	64	64	0	0	1	1	0	0	13	17	—
+/blog/negocio-venta-pollitos-genetica.html	sí	https://granjarentable.com/blog/negocio-venta-pollitos-genetica.html	66	65	65	0	0	1	1	0	0	15	18	—
+/blog/negocios-con-gallinas.html	sí	https://granjarentable.com/blog/negocios-con-gallinas.html	171	170	170	0	0	1	1	0	1	8	14	—
+/blog/nidos-gallinas-ponedoras.html	sí	https://granjarentable.com/blog/nidos-gallinas-ponedoras.html	67	66	66	0	0	1	1	0	0	14	23	—
+/blog/ovoscopia-huevos-fertilizados.html	sí	https://granjarentable.com/blog/ovoscopia-huevos-fertilizados.html	63	62	62	0	0	1	1	0	0	14	14	—
+/blog/pagina-10.html	sí	https://granjarentable.com/blog/pagina-10.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-11.html	sí	https://granjarentable.com/blog/pagina-11.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-12.html	sí	https://granjarentable.com/blog/pagina-12.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-13.html	sí	https://granjarentable.com/blog/pagina-13.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-14.html	sí	https://granjarentable.com/blog/pagina-14.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-15.html	sí	https://granjarentable.com/blog/pagina-15.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-16.html	sí	https://granjarentable.com/blog/pagina-16.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-17.html	sí	https://granjarentable.com/blog/pagina-17.html	99	98	98	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-18.html	sí	https://granjarentable.com/blog/pagina-18.html	99	98	98	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-19.html	sí	https://granjarentable.com/blog/pagina-19.html	99	98	98	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-2.html	sí	https://granjarentable.com/blog/pagina-2.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-20.html	sí	https://granjarentable.com/blog/pagina-20.html	99	98	98	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-21.html	sí	https://granjarentable.com/blog/pagina-21.html	99	98	98	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-22.html	sí	https://granjarentable.com/blog/pagina-22.html	99	98	98	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-23.html	sí	https://granjarentable.com/blog/pagina-23.html	99	98	98	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-24.html	sí	https://granjarentable.com/blog/pagina-24.html	99	98	98	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-25.html	sí	https://granjarentable.com/blog/pagina-25.html	98	97	97	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-3.html	sí	https://granjarentable.com/blog/pagina-3.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-4.html	sí	https://granjarentable.com/blog/pagina-4.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-5.html	sí	https://granjarentable.com/blog/pagina-5.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-6.html	sí	https://granjarentable.com/blog/pagina-6.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-7.html	sí	https://granjarentable.com/blog/pagina-7.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-8.html	sí	https://granjarentable.com/blog/pagina-8.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/pagina-9.html	sí	https://granjarentable.com/blog/pagina-9.html	102	101	101	0	0	1	1	0	1	5	14	Paginación reservada
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	sí	https://granjarentable.com/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	65	64	64	0	0	1	1	0	0	42	24	—
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	sí	https://granjarentable.com/blog/patos-alimentacion-por-fases-niacina-pellet.html	66	65	65	0	0	1	1	0	0	37	25	—
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	sí	https://granjarentable.com/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	65	64	64	0	0	1	1	0	0	29	23	—
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	sí	https://granjarentable.com/blog/patos-botulismo-aguas-estancadas-prevencion.html	65	64	64	0	0	1	1	0	0	23	22	—
+/blog/patos-costes-margen-engorde-carne-desplumado.html	sí	https://granjarentable.com/blog/patos-costes-margen-engorde-carne-desplumado.html	65	64	64	0	0	1	1	0	0	21	23	—
+/blog/patos-costes-margen-venta-huevos-pato.html	sí	https://granjarentable.com/blog/patos-costes-margen-venta-huevos-pato.html	65	64	64	0	0	1	1	0	0	21	22	—
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	sí	https://granjarentable.com/blog/patos-deficiencia-niacina-patitos-prevencion.html	65	64	64	0	0	1	1	0	0	28	22	—
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	sí	https://granjarentable.com/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	65	64	64	0	0	1	1	0	0	26	22	—
+/blog/patos-errores-comunes-agua-pienso-cama.html	sí	https://granjarentable.com/blog/patos-errores-comunes-agua-pienso-cama.html	65	64	64	0	0	1	1	0	0	26	23	—
+/blog/patos-espacio-refugio-cercados-depredadores.html	sí	https://granjarentable.com/blog/patos-espacio-refugio-cercados-depredadores.html	65	64	64	0	0	1	1	0	0	24	23	—
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	sí	https://granjarentable.com/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	65	64	64	0	0	1	1	0	0	23	23	—
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	sí	https://granjarentable.com/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	65	64	64	0	0	1	1	0	0	21	22	—
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	sí	https://granjarentable.com/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	65	64	64	0	0	1	1	0	0	25	23	—
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	sí	https://granjarentable.com/blog/patos-limpieza-cama-ventilacion-control-humedad.html	64	63	63	0	0	1	1	0	0	25	23	—
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	sí	https://granjarentable.com/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	65	64	64	0	0	1	1	0	0	25	23	—
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	sí	https://granjarentable.com/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	67	66	66	0	0	1	1	0	0	49	26	—
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	sí	https://granjarentable.com/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	67	66	66	0	0	1	1	0	0	46	28	—
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	sí	https://granjarentable.com/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	65	64	64	0	0	1	1	0	0	23	23	—
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	sí	https://granjarentable.com/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	65	64	64	0	0	1	1	0	0	21	23	—
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	sí	https://granjarentable.com/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	69	68	68	0	0	1	1	0	0	37	23	—
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	sí	https://granjarentable.com/blog/pavos-arranque-primera-semana-temperatura-agua.html	69	68	68	0	0	1	1	0	0	46	34	—
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	sí	https://granjarentable.com/blog/pavos-cama-viruta-humedad-pododermatitis.html	65	64	64	0	0	1	1	0	0	28	23	—
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	sí	https://granjarentable.com/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	65	64	64	0	0	1	1	0	0	28	20	—
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	sí	https://granjarentable.com/blog/pavos-comederos-bebederos-altura-desperdicio.html	65	64	64	0	0	1	1	0	0	24	22	—
+/blog/pavos-costes-reales-margen-lote-navidad.html	sí	https://granjarentable.com/blog/pavos-costes-reales-margen-lote-navidad.html	65	64	64	0	0	1	1	0	0	21	21	—
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	sí	https://granjarentable.com/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	65	64	64	0	0	1	1	0	0	34	22	—
+/blog/pavos-errores-principiantes-primer-lote.html	sí	https://granjarentable.com/blog/pavos-errores-principiantes-primer-lote.html	65	64	64	0	0	1	1	0	0	26	22	—
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	sí	https://granjarentable.com/blog/pavos-espacio-por-ave-nave-parque-cercado.html	67	66	66	0	0	1	1	0	0	37	20	—
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	sí	https://granjarentable.com/blog/pavos-estres-calor-verano-ventilacion-agua.html	65	64	64	0	0	1	1	0	0	27	20	—
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	sí	https://granjarentable.com/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	65	64	64	0	0	1	1	0	0	25	23	—
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	sí	https://granjarentable.com/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	65	64	64	0	0	1	1	0	0	24	22	—
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	sí	https://granjarentable.com/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	66	65	65	0	0	1	1	0	0	41	22	—
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	sí	https://granjarentable.com/blog/pavos-incubacion-28-dias-temperatura-humedad.html	65	64	64	0	0	1	1	0	0	27	23	—
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	sí	https://granjarentable.com/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	65	64	64	0	0	1	1	0	0	26	22	—
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	sí	https://granjarentable.com/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	65	64	64	0	0	1	1	0	0	22	21	—
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	sí	https://granjarentable.com/blog/pavos-picaje-canibalismo-causas-prevencion.html	65	64	64	0	0	1	1	0	0	23	22	—
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	sí	https://granjarentable.com/blog/pavos-problemas-patas-splay-leg-cojeras.html	65	64	64	0	0	1	1	0	0	23	21	—
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	sí	https://granjarentable.com/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	65	64	64	0	0	1	1	0	0	25	23	—
+/blog/pedidos-semanales-huevos-lista-espera.html	sí	https://granjarentable.com/blog/pedidos-semanales-huevos-lista-espera.html	67	64	64	2	0	1	1	0	0	12	16	—
+/blog/peso-pollos-engorde-seguimiento.html	sí	https://granjarentable.com/blog/peso-pollos-engorde-seguimiento.html	66	65	65	0	0	1	1	0	0	11	14	—
+/blog/picaje-ponedoras.html	sí	https://granjarentable.com/blog/picaje-ponedoras.html	66	65	65	0	0	1	1	0	0	20	25	—
+/blog/pienso-casero-gallinas-ponedoras.html	sí	https://granjarentable.com/blog/pienso-casero-gallinas-ponedoras.html	61	60	60	0	0	1	1	0	0	26	39	—
+/blog/pienso-iniciador-pollitos.html	sí	https://granjarentable.com/blog/pienso-iniciador-pollitos.html	68	67	67	0	0	1	1	0	0	14	23	—
+/blog/piojos-acaro-rojo-tabla.html	sí	https://granjarentable.com/blog/piojos-acaro-rojo-tabla.html	64	63	63	0	0	1	1	0	0	13	16	—
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	sí	https://granjarentable.com/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	62	61	61	0	0	1	1	0	0	25	55	—
+/blog/pollos-de-engorde.html	sí	https://granjarentable.com/blog/pollos-de-engorde.html	189	188	188	0	0	1	1	0	1	8	14	—
+/blog/por-que-canta-gallo.html	sí	https://granjarentable.com/blog/por-que-canta-gallo.html	64	63	63	0	0	1	1	0	0	12	18	—
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	sí	https://granjarentable.com/blog/por-que-mis-gallinas-no-ponen-huevos.html	79	78	78	0	0	1	1	0	0	49	22	—
+/blog/por-que-no-nacen-errores-incubacion.html	sí	https://granjarentable.com/blog/por-que-no-nacen-errores-incubacion.html	67	66	66	0	0	1	1	0	0	31	27	—
+/blog/precio-huevo-5-negocios.html	sí	https://granjarentable.com/blog/precio-huevo-5-negocios.html	69	68	68	0	0	1	1	0	0	18	15	—
+/blog/primer-huevo-pollitas-que-esperar.html	sí	https://granjarentable.com/blog/primer-huevo-pollitas-que-esperar.html	66	65	65	0	0	1	1	0	0	12	15	—
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	sí	https://granjarentable.com/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	67	66	66	0	0	1	1	0	1	51	21	—
+/blog/proteina.html	sí	https://granjarentable.com/blog/proteina.html	80	79	79	0	0	1	1	0	0	19	35	—
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	sí	https://granjarentable.com/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	50	49	49	0	0	1	1	0	0	47	62	—
+/blog/pullorosis-tifosis-salmonela.html	sí	https://granjarentable.com/blog/pullorosis-tifosis-salmonela.html	72	71	71	0	0	1	1	0	0	17	35	—
+/blog/que-tiene-mi-gallina-guia-sintomas.html	sí	https://granjarentable.com/blog/que-tiene-mi-gallina-guia-sintomas.html	108	83	83	0	24	1	1	0	0	25	72	Grok y #931
+/blog/ratas-gallinero-control-seguro.html	sí	https://granjarentable.com/blog/ratas-gallinero-control-seguro.html	63	62	62	0	0	1	1	0	0	14	15	—
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	sí	https://granjarentable.com/blog/razas-pollos-engorde-cobb-ross-camperos.html	63	62	62	0	0	1	1	0	0	14	14	—
+/blog/reducir-desperdicio-pienso.html	sí	https://granjarentable.com/blog/reducir-desperdicio-pienso.html	67	66	66	0	0	1	1	0	0	17	21	—
+/blog/registros-granja-avicola.html	sí	https://granjarentable.com/blog/registros-granja-avicola.html	66	65	65	0	0	1	1	0	0	15	20	—
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	sí	https://granjarentable.com/blog/renovar-lotes-ponedoras-pollos-engorde.html	69	68	68	0	0	1	1	0	0	13	20	—
+/blog/reposicion-descarte-tras-muda.html	sí	https://granjarentable.com/blog/reposicion-descarte-tras-muda.html	68	67	67	0	0	1	1	0	0	16	16	—
+/blog/sacrificio-pollos-engorde-casa.html	sí	https://granjarentable.com/blog/sacrificio-pollos-engorde-casa.html	63	62	62	0	0	1	1	0	0	14	14	—
+/blog/salud.html	sí	https://granjarentable.com/blog/salud.html	264	263	263	0	0	1	1	0	1	9	14	—
+/blog/sexado-pollitos-gallo-gallina.html	sí	https://granjarentable.com/blog/sexado-pollitos-gallo-gallina.html	64	63	63	0	0	1	1	0	0	14	14	—
+/blog/sobras-cocina-gallinas.html	sí	https://granjarentable.com/blog/sobras-cocina-gallinas.html	66	65	65	0	0	1	1	0	0	12	16	—
+/blog/supergusano-zophobas.html	sí	https://granjarentable.com/blog/supergusano-zophobas.html	65	64	64	0	0	1	1	0	0	16	26	—
+/blog/temperatura-humedad-incubar.html	sí	https://granjarentable.com/blog/temperatura-humedad-incubar.html	69	68	68	0	0	1	1	0	0	14	16	—
+/blog/ultimos-dias-incubacion-eclosion.html	sí	https://granjarentable.com/blog/ultimos-dias-incubacion-eclosion.html	66	65	65	0	0	1	1	0	0	13	16	—
+/blog/vacio-sanitario-gallinero.html	sí	https://granjarentable.com/blog/vacio-sanitario-gallinero.html	64	63	63	0	0	1	1	0	0	12	25	—
+/blog/ventilacion-amoniaco-gallinero.html	sí	https://granjarentable.com/blog/ventilacion-amoniaco-gallinero.html	63	62	62	0	0	1	1	0	0	23	29	—
+/blog/viruela-aviar-gallinas.html	sí	https://granjarentable.com/blog/viruela-aviar-gallinas.html	74	73	73	0	0	1	1	0	0	17	28	—
+/blog/vitaminas-suplementos-gallinas.html	sí	https://granjarentable.com/blog/vitaminas-suplementos-gallinas.html	64	63	63	0	0	1	1	0	0	14	23	—
+/blog/volteo-huevos-incubadora.html	sí	https://granjarentable.com/blog/volteo-huevos-incubadora.html	67	66	66	0	0	1	1	0	0	12	14	—
+/blog/yema-naranja-que-darles.html	sí	https://granjarentable.com/blog/yema-naranja-que-darles.html	65	64	64	0	0	1	1	0	0	13	18	—
+/calculadora-espacio.html	no	https://granjarentable.com/calculadoras.html	0	0	0	0	0	0	0	0	0	1	0	Página de paso
+/calculadora-pienso.html	no	https://granjarentable.com/calculadoras.html	0	0	0	0	0	0	0	0	0	1	0	Página de paso
+/calculadora.html	sí	https://granjarentable.com/calculadora.html	55	54	55	0	0	1	0	1	0	6	10	—
+/calculadora/	no	https://granjarentable.com/calculadora.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/calculadoras.html	sí	https://granjarentable.com/calculadoras.html	53	52	53	0	0	1	0	1	0	10	10	—
+/comparativas.html	sí	https://granjarentable.com/comparativas.html	49	49	49	0	0	0	0	0	0	5	9	—
+/concurso.html	no	—	46	45	46	0	0	1	0	1	0	4	9	—
+/condiciones-venta.html	sí	https://granjarentable.com/condiciones-venta.html	53	52	52	0	0	1	1	0	0	4	14	—
+/contacto.html	sí	https://granjarentable.com/contacto.html	57	56	56	0	0	1	1	0	0	4	25	Reserva #929
+/cookies.html	sí	https://granjarentable.com/cookies.html	47	46	46	0	0	1	1	0	0	4	10	—
+/criaderos.html	sí	https://granjarentable.com/criaderos.html	87	86	87	0	0	1	0	1	0	31	404	—
+/cuenta.html	no	https://granjarentable.com/cuenta.html	47	46	46	0	0	1	1	0	0	4	10	—
+/curso.html	sí	https://granjarentable.com/curso.html	64	63	64	0	0	1	0	1	2	10	12	—
+/curso/	no	https://granjarentable.com/curso.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/datos-del-lote/	sí	https://granjarentable.com/datos-del-lote/	52	51	52	0	0	1	0	1	0	19	26	—
+/descargas/	sí	https://granjarentable.com/descargas/	66	52	52	14	0	0	0	0	0	4	9	—
+/ebooks.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/ebooks/	sí	https://granjarentable.com/ebooks/	67	58	58	7	0	2	2	0	0	11	12	—
+/enfermedades.html	sí	https://granjarentable.com/enfermedades.html	54	52	54	0	0	2	0	2	0	4	10	—
+/enfermedades/	no	https://granjarentable.com/enfermedades.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/enfermedades/acaro-rojo.html	sí	https://granjarentable.com/enfermedades/acaro-rojo.html	54	52	54	0	0	2	0	2	0	7	14	—
+/enfermedades/bronquitis.html	no	https://granjarentable.com/enfermedades/bronquitis.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/carencias.html	no	https://granjarentable.com/enfermedades.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/enfermedades/categoria/carencias.html	no	https://granjarentable.com/enfermedades/categoria/carencias.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/categoria/digestivas.html	no	https://granjarentable.com/enfermedades/categoria/digestivas.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/categoria/parasitarias.html	no	https://granjarentable.com/enfermedades/categoria/parasitarias.html	51	49	51	0	0	2	0	2	0	4	10	—
+/enfermedades/categoria/patas.html	no	https://granjarentable.com/enfermedades/categoria/patas.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/categoria/pollitos.html	no	https://granjarentable.com/enfermedades/categoria/pollitos.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/categoria/puesta.html	no	https://granjarentable.com/enfermedades/categoria/puesta.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/categoria/respiratorias.html	no	https://granjarentable.com/enfermedades/categoria/respiratorias.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/categoria/viricas.html	no	https://granjarentable.com/enfermedades/categoria/viricas.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/coccidiosis.html	sí	https://granjarentable.com/enfermedades/coccidiosis.html	53	51	53	0	0	2	0	2	0	7	13	—
+/enfermedades/coriza.html	sí	https://granjarentable.com/enfermedades/coriza.html	53	51	53	0	0	2	0	2	0	7	13	—
+/enfermedades/digestivas.html	no	https://granjarentable.com/enfermedades.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/enfermedades/gripe-aviar.html	no	https://granjarentable.com/enfermedades/gripe-aviar.html	49	47	49	0	0	2	0	2	0	4	10	—
+/enfermedades/huevo-retenido.html	no	https://granjarentable.com/enfermedades.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/enfermedades/lombrices.html	no	https://granjarentable.com/enfermedades/lombrices.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/marek.html	no	https://granjarentable.com/enfermedades/marek.html	49	47	49	0	0	2	0	2	0	4	10	—
+/enfermedades/micoplasma.html	no	https://granjarentable.com/enfermedades/micoplasma.html	50	48	50	0	0	2	0	2	0	4	10	—
+/enfermedades/newcastle.html	no	https://granjarentable.com/enfermedades/newcastle.html	49	47	49	0	0	2	0	2	0	4	10	—
+/enfermedades/parte-observacion-lote.html	no	https://granjarentable.com/enfermedades/parte-observacion-lote.html	49	47	49	0	0	2	0	2	0	4	12	—
+/enfermedades/piojos.html	no	https://granjarentable.com/enfermedades/acaro-rojo.html	0	0	0	0	0	0	0	0	0	1	0	Página de paso
+/enfermedades/pododermatitis.html	no	https://granjarentable.com/enfermedades.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/enfermedades/pollitos.html	no	https://granjarentable.com/enfermedades.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/enfermedades/prolapso.html	no	https://granjarentable.com/enfermedades.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/enfermedades/sarna-patas.html	no	https://granjarentable.com/enfermedades.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/examen-final.html	no	https://granjarentable.com/examen-final.html	47	46	46	0	0	1	1	0	0	4	11	—
+/faq.html	sí	https://granjarentable.com/faq.html	68	67	68	0	0	1	0	1	0	32	11	—
+/guia-empezar.html	sí	https://granjarentable.com/guia-empezar.html	57	56	57	0	0	1	0	1	0	13	13	—
+/guia-espacio.html	sí	https://granjarentable.com/guia-espacio.html	53	52	53	0	0	1	0	1	0	5	10	—
+/guia-incubadora.html	sí	https://granjarentable.com/guia-incubadora.html	53	52	52	0	0	1	1	0	0	5	10	—
+/guias.html	sí	https://granjarentable.com/guias.html	80	78	80	0	0	2	0	2	0	8	10	—
+/hoja-registro-puesta.html	sí	https://granjarentable.com/hoja-registro-puesta.html	50	48	49	1	0	1	0	1	0	6	10	—
+/incubadora/	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/juegos.html	no	https://granjarentable.com/juegos.html	54	53	54	0	0	1	0	1	0	4	10	—
+/juegos/	no	—	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l01/	no	https://granjarentable.com/lecciones/l01.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l02/	no	https://granjarentable.com/lecciones/l02.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l03/	no	https://granjarentable.com/lecciones/l03.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l04a/	no	https://granjarentable.com/lecciones/l04a.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l04b/	no	https://granjarentable.com/lecciones/l04b.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l05a/	no	https://granjarentable.com/lecciones/l05a.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l05b/	no	https://granjarentable.com/lecciones/l05b.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l05c/	no	—	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l06a/	no	—	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l06b/	no	—	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/l06c/	no	—	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/leccion.html	no	https://granjarentable.com/leccion.html	47	46	46	0	0	1	1	0	0	4	12	—
+/lecciones/l01.html	sí	https://granjarentable.com/lecciones/l01.html	57	56	56	0	0	1	1	0	0	6	14	—
+/lecciones/l02.html	sí	https://granjarentable.com/lecciones/l02.html	50	49	49	0	0	1	1	0	0	6	13	—
+/lecciones/l03.html	sí	https://granjarentable.com/lecciones/l03.html	50	49	49	0	0	1	1	0	0	5	13	—
+/lecciones/l04a.html	sí	https://granjarentable.com/lecciones/l04a.html	50	49	49	0	0	1	1	0	0	6	13	—
+/lecciones/l04b.html	sí	https://granjarentable.com/lecciones/l04b.html	51	50	50	0	0	1	1	0	0	5	13	—
+/lecciones/l05a.html	no	https://granjarentable.com/lecciones/l05a.html	50	49	49	0	0	1	1	0	0	5	13	Reserva #929
+/lecciones/l05b.html	no	https://granjarentable.com/lecciones/l05b.html	51	50	50	0	0	1	1	0	0	4	13	Reserva #929
+/lecciones/l05c.html	no	https://granjarentable.com/lecciones/l05c.html	52	51	51	0	0	1	1	0	0	4	12	—
+/lecciones/l06a.html	no	https://granjarentable.com/lecciones/l06a.html	50	49	49	0	0	1	1	0	0	4	11	—
+/lecciones/l06b.html	no	https://granjarentable.com/lecciones/l06b.html	50	49	49	0	0	1	1	0	0	4	11	—
+/lecciones/l06c.html	no	https://granjarentable.com/lecciones/l06c.html	50	49	49	0	0	1	1	0	0	4	11	—
+/lista.html	no	https://granjarentable.com/lista.html	47	46	47	0	0	1	0	1	0	4	10	—
+/material-profesional/alimentacion-automatica.html	sí	https://granjarentable.com/material-profesional/alimentacion-automatica.html	56	55	56	0	0	1	0	1	0	13	31	—
+/medir/desperdicio-pienso.html	no	https://granjarentable.com/medir/desperdicio-pienso.html	6	3	4	2	0	1	0	1	0	7	2	—
+/medir/ventilacion-avicola.html	no	https://granjarentable.com/medir/ventilacion-avicola.html	7	4	5	2	0	1	0	1	0	6	4	—
+/normativa-avicola/index.html	sí	https://granjarentable.com/normativa-avicola/index.html	49	48	49	0	0	1	0	1	0	41	46	Canónica propia con index.html
+/noticias/	sí	https://granjarentable.com/noticias/	81	80	80	0	0	1	1	0	0	5	15	—
+/noticias/america-328-millones-aves-noviembre.html	sí	https://granjarentable.com/noticias/america-328-millones-aves-noviembre.html	53	52	52	0	0	1	1	0	0	6	18	—
+/noticias/ayudas-salmonela-andalucia.html	sí	https://granjarentable.com/noticias/ayudas-salmonela-andalucia.html	54	53	53	0	0	1	1	0	0	7	22	—
+/noticias/gripe-aviar-nuevas-zonas.html	sí	https://granjarentable.com/noticias/gripe-aviar-nuevas-zonas.html	54	53	53	0	0	1	1	0	0	9	26	—
+/noticias/gripe-aviar-santona.html	sí	https://granjarentable.com/noticias/gripe-aviar-santona.html	53	52	52	0	0	1	1	0	0	6	19	—
+/noticias/huevo-colombia-carton-barato.html	sí	https://granjarentable.com/noticias/huevo-colombia-carton-barato.html	53	52	52	0	0	1	1	0	0	6	17	—
+/noticias/huevo-mexico-navidad.html	sí	https://granjarentable.com/noticias/huevo-mexico-navidad.html	53	52	52	0	0	1	1	0	0	6	17	—
+/noticias/los-angeles-gripe-aviar-mercados.html	sí	https://granjarentable.com/noticias/los-angeles-gripe-aviar-mercados.html	53	52	52	0	0	1	1	0	0	6	18	—
+/noticias/peru-ecuador-lluvias-granjas.html	sí	https://granjarentable.com/noticias/peru-ecuador-lluvias-granjas.html	53	52	52	0	0	1	1	0	0	6	18	—
+/noticias/pollitas-record-minimo.html	sí	https://granjarentable.com/noticias/pollitas-record-minimo.html	53	52	52	0	0	1	1	0	0	6	18	—
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	sí	https://granjarentable.com/noticias/yucatan-fin-cuarentena-gripe-aviar.html	53	52	52	0	0	1	1	0	0	6	18	—
+/panel.html	no	—	45	45	45	0	0	0	0	0	0	4	9	—
+/pollos-engorde.html	sí	https://granjarentable.com/pollos-engorde.html	80	78	80	0	0	2	0	2	0	6	13	—
+/pollos/	no	https://granjarentable.com/pollos-engorde.html	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/pollos/arbor-acres-plus.html	sí	https://granjarentable.com/pollos/arbor-acres-plus.html	58	56	58	0	0	2	0	2	0	4	17	—
+/pollos/cobb-500.html	sí	https://granjarentable.com/pollos/cobb-500.html	53	51	53	0	0	2	0	2	0	4	15	—
+/pollos/hubbard-efficiency-plus.html	sí	https://granjarentable.com/pollos/hubbard-efficiency-plus.html	53	51	53	0	0	2	0	2	0	4	16	—
+/pollos/hubbard-redbro-ja57.html	sí	https://granjarentable.com/pollos/hubbard-redbro-ja57.html	53	51	53	0	0	2	0	2	0	4	15	—
+/pollos/indian-river.html	sí	https://granjarentable.com/pollos/indian-river.html	55	53	55	0	0	2	0	2	0	4	16	—
+/pollos/kuroiler.html	sí	https://granjarentable.com/pollos/kuroiler.html	53	51	53	0	0	2	0	2	0	4	11	—
+/pollos/ross-708.html	sí	https://granjarentable.com/pollos/ross-708.html	53	51	53	0	0	2	0	2	0	4	17	—
+/pollos/sasso.html	sí	https://granjarentable.com/pollos/sasso.html	57	55	57	0	0	2	0	2	0	4	15	—
+/preguntas.html	no	https://granjarentable.com/preguntas.html	46	45	46	0	0	1	0	1	0	5	10	—
+/preguntas/	no	—	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/premium.html	sí	https://granjarentable.com/premium.html	50	49	49	0	0	1	1	0	0	6	10	—
+/privacidad.html	sí	https://granjarentable.com/privacidad.html	46	45	45	0	0	1	1	0	0	4	17	—
+/producto/	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/alfombrilla.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/anillas.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/app-pollos-engorde.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/bascula.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/bebedero-campana.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/bombilla.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/comedero-tolva.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/comedero.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/corralito.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/criadora-calor.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/curso-avicultura.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/ebook-guia-avicultura.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/incubadora-24egg-dual.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/incubadora-wonegg-48.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/medidorph.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/suplemento.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/producto/termohigrometro.html	no	https://granjarentable.com/ebooks/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/quienes-somos.html	sí	https://granjarentable.com/quienes-somos.html	57	56	57	0	0	1	0	1	0	4	11	—
+/razas.html	sí	https://granjarentable.com/razas.html	385	384	385	0	0	1	0	1	0	19	123	—
+/razas/ameraucana.html	sí	https://granjarentable.com/razas/ameraucana.html	58	56	58	0	0	2	0	2	0	9	18	—
+/razas/ancona.html	sí	https://granjarentable.com/razas/ancona.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/andaluza-azul.html	sí	https://granjarentable.com/razas/andaluza-azul.html	59	57	59	0	0	2	0	2	0	9	21	—
+/razas/araucana.html	sí	https://granjarentable.com/razas/araucana.html	57	55	57	0	0	2	0	2	0	11	21	—
+/razas/australorp.html	sí	https://granjarentable.com/razas/australorp.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/ayam-cemani.html	sí	https://granjarentable.com/razas/ayam-cemani.html	57	55	57	0	0	2	0	2	0	8	19	—
+/razas/barnevelder.html	sí	https://granjarentable.com/razas/barnevelder.html	58	56	58	0	0	2	0	2	0	8	18	—
+/razas/bielefelder.html	sí	https://granjarentable.com/razas/bielefelder.html	58	56	58	0	0	2	0	2	0	9	16	—
+/razas/brahma.html	sí	https://granjarentable.com/razas/brahma.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/bresse.html	sí	https://granjarentable.com/razas/bresse.html	58	56	58	0	0	2	0	2	0	9	14	—
+/razas/buckeye.html	sí	https://granjarentable.com/razas/buckeye.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/canela-preta.html	sí	https://granjarentable.com/razas/canela-preta.html	60	58	60	0	0	2	0	2	0	11	15	—
+/razas/caneluda-do-catole.html	sí	https://granjarentable.com/razas/caneluda-do-catole.html	57	55	57	0	0	2	0	2	0	9	15	—
+/razas/castellana-negra.html	sí	https://granjarentable.com/razas/castellana-negra.html	58	56	58	0	0	2	0	2	0	8	19	—
+/razas/chantecler.html	sí	https://granjarentable.com/razas/chantecler.html	58	56	58	0	0	2	0	2	0	8	14	—
+/razas/cochinchina.html	sí	https://granjarentable.com/razas/cochinchina.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/combatiente-espanol.html	sí	https://granjarentable.com/razas/combatiente-espanol.html	58	56	58	0	0	2	0	2	0	9	16	—
+/razas/cornish.html	sí	https://granjarentable.com/razas/cornish.html	58	56	58	0	0	2	0	2	0	8	13	—
+/razas/cream-legbar.html	sí	https://granjarentable.com/razas/cream-legbar.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/cubalaya.html	sí	https://granjarentable.com/razas/cubalaya.html	58	56	58	0	0	2	0	2	0	8	18	—
+/razas/cuello-desnudo.html	sí	https://granjarentable.com/razas/cuello-desnudo.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/delaware.html	sí	https://granjarentable.com/razas/delaware.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/dominique.html	sí	https://granjarentable.com/razas/dominique.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/dorking.html	sí	https://granjarentable.com/razas/dorking.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/eivissenca.html	sí	https://granjarentable.com/razas/eivissenca.html	58	56	58	0	0	2	0	2	0	8	17	—
+/razas/espanola-cara-blanca.html	sí	https://granjarentable.com/razas/espanola-cara-blanca.html	58	56	58	0	0	2	0	2	0	9	14	—
+/razas/euskal-oiloa.html	sí	https://granjarentable.com/razas/euskal-oiloa.html	58	56	58	0	0	2	0	2	0	8	20	—
+/razas/faverolles.html	sí	https://granjarentable.com/razas/faverolles.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/galina-de-mos.html	sí	https://granjarentable.com/razas/galina-de-mos.html	58	56	58	0	0	2	0	2	0	8	18	—
+/razas/gallina-del-sobrarbe.html	sí	https://granjarentable.com/razas/gallina-del-sobrarbe.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/gallina-empordanesa.html	sí	https://granjarentable.com/razas/gallina-empordanesa.html	58	56	58	0	0	2	0	2	0	9	17	—
+/razas/gallina-extremena-azul.html	sí	https://granjarentable.com/razas/gallina-extremena-azul.html	58	56	58	0	0	2	0	2	0	9	17	—
+/razas/gallina-surena.html	sí	https://granjarentable.com/razas/gallina-surena.html	58	56	58	0	0	2	0	2	0	9	14	—
+/razas/hamburgo.html	sí	https://granjarentable.com/razas/hamburgo.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/houdan.html	sí	https://granjarentable.com/razas/houdan.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/huevos-por-color.html	sí	https://granjarentable.com/razas/huevos-por-color.html	119	117	119	0	0	2	0	2	0	6	18	—
+/razas/indio-gigante.html	sí	https://granjarentable.com/razas/indio-gigante.html	58	56	58	0	0	2	0	2	0	9	15	—
+/razas/islandesa.html	sí	https://granjarentable.com/razas/islandesa.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/jersey-giant.html	sí	https://granjarentable.com/razas/jersey-giant.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/leghorn.html	sí	https://granjarentable.com/razas/leghorn.html	59	57	59	0	0	2	0	2	0	8	19	—
+/razas/mallorquina.html	sí	https://granjarentable.com/razas/mallorquina.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/marans.html	sí	https://granjarentable.com/razas/marans.html	57	55	57	0	0	2	0	2	0	8	17	—
+/razas/mejores-razas-clima-calido.html	sí	https://granjarentable.com/razas/mejores-razas-clima-calido.html	87	85	87	0	0	2	0	2	0	7	30	—
+/razas/mejores-razas-doble-proposito.html	sí	https://granjarentable.com/razas/mejores-razas-doble-proposito.html	75	73	75	0	0	2	0	2	0	7	17	—
+/razas/mejores-razas-patio-pequeno.html	sí	https://granjarentable.com/razas/mejores-razas-patio-pequeno.html	69	67	69	0	0	2	0	2	0	7	14	—
+/razas/menorquina.html	sí	https://granjarentable.com/razas/menorquina.html	58	56	58	0	0	2	0	2	0	8	20	—
+/razas/murciana.html	sí	https://granjarentable.com/razas/murciana.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/new-hampshire.html	sí	https://granjarentable.com/razas/new-hampshire.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/orpington.html	sí	https://granjarentable.com/razas/orpington.html	58	56	58	0	0	2	0	2	0	8	18	—
+/razas/pedresa.html	sí	https://granjarentable.com/razas/pedresa.html	58	56	58	0	0	2	0	2	0	8	19	—
+/razas/peloco.html	sí	https://granjarentable.com/razas/peloco.html	58	56	58	0	0	2	0	2	0	9	15	—
+/razas/penedesenca.html	sí	https://granjarentable.com/razas/penedesenca.html	58	56	58	0	0	2	0	2	0	9	18	—
+/razas/pita-pinta-asturiana.html	sí	https://granjarentable.com/razas/pita-pinta-asturiana.html	58	56	58	0	0	2	0	2	0	8	16	—
+/razas/plymouth-rock.html	sí	https://granjarentable.com/razas/plymouth-rock.html	58	56	58	0	0	2	0	2	0	8	14	—
+/razas/polaca.html	sí	https://granjarentable.com/razas/polaca.html	58	56	58	0	0	2	0	2	0	8	15	—
+/razas/prat.html	sí	https://granjarentable.com/razas/prat.html	58	56	58	0	0	2	0	2	0	8	20	—
+/razas/rhode-island-red.html	sí	https://granjarentable.com/razas/rhode-island-red.html	58	56	58	0	0	2	0	2	0	8	19	—
+/razas/sebright.html	sí	https://granjarentable.com/razas/sebright.html	58	56	58	0	0	2	0	2	0	9	14	—
+/razas/sedosa-silkie.html	sí	https://granjarentable.com/razas/sedosa-silkie.html	57	55	57	0	0	2	0	2	0	8	16	—
+/razas/serama.html	sí	https://granjarentable.com/razas/serama.html	58	56	58	0	0	2	0	2	0	9	14	—
+/razas/sussex.html	sí	https://granjarentable.com/razas/sussex.html	58	56	58	0	0	2	0	2	0	8	18	—
+/razas/utrerana.html	sí	https://granjarentable.com/razas/utrerana.html	58	56	58	0	0	2	0	2	0	8	18	—
+/razas/valenciana-chulilla.html	sí	https://granjarentable.com/razas/valenciana-chulilla.html	58	56	58	0	0	2	0	2	0	9	19	—
+/razas/welsummer.html	sí	https://granjarentable.com/razas/welsummer.html	58	56	58	0	0	2	0	2	0	8	18	—
+/razas/wyandotte.html	sí	https://granjarentable.com/razas/wyandotte.html	58	56	58	0	0	2	0	2	0	8	17	—
+/recomendados/	no	https://granjarentable.com/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/registro-codorniz-carne.html	no	https://granjarentable.com/app-codornices/carne/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/registro-codorniz-huevos.html	no	https://granjarentable.com/app-codornices/huevos/	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/registro.html	no	https://granjarentable.com/registro.html	49	48	48	0	0	1	1	0	0	5	11	—
+/registro/	no	—	1	1	1	0	0	0	0	0	0	0	0	Página de paso
+/test-razas.html	sí	https://granjarentable.com/test-razas.html	50	50	50	0	0	0	0	0	0	6	9	—
+/tienda.html	no	https://granjarentable.com/ebooks/	2	2	2	0	0	0	0	0	0	0	0	Retorno condicional a Ebooks. Sin enlaces entrantes auditados
+/videos.html	sí	https://granjarentable.com/videos.html	54	54	54	0	0	0	0	0	0	4	14	—
+/whatsapp/	no	—	0	0	0	0	0	0	0	0	0	0	1	Página de paso
+/youtube/	sí	https://granjarentable.com/youtube/	50	49	49	0	0	1	1	0	0	4	12	—
+/youtube/alimentacion.html	sí	https://granjarentable.com/youtube/alimentacion.html	59	57	57	0	0	2	2	0	0	14	12	—
+/youtube/costes.html	sí	https://granjarentable.com/youtube/costes.html	57	55	55	0	0	2	2	0	0	9	13	—
+/youtube/incubacion.html	sí	https://granjarentable.com/youtube/incubacion.html	51	50	50	0	0	1	1	0	0	5	12	—
+/youtube/puesta.html	sí	https://granjarentable.com/youtube/puesta.html	52	51	51	0	0	1	1	0	0	5	12	—
+/zona-academica-avicola/	sí	https://granjarentable.com/zona-academica-avicola/	49	48	49	0	0	1	0	1	0	14	31	—
