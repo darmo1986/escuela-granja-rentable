@@ -82,7 +82,7 @@ Prepara la criadora antes de que nazcan: calor, agua segura y suelo que no resba
 
 ## Registro
 
-| Día | Qué anotar |
+| Etapa o día | Qué anotar |
 | --- | --- |
 | Almacenamiento | Temperatura, humedad y días guardados |
 | Día 0 | Número de huevos y hora de carga |

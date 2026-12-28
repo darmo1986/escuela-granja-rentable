@@ -164,7 +164,7 @@ function puestaStats(){
   const iniM=mesISO()+"-01",iniA=ano()+"-01-01";
   $("kpiGranja").innerHTML="<div><b>"+huevosTotal(hoyISO(),hoyISO())+"</b>hoy</div><div><b>"+huevosTotal(iniM,null)+"</b>este mes</div><div><b>"+huevosTotal(iniA,null)+"</b>este año</div><div><b>"+DB.aves.filter(a=>a.sexo==="gallina").length+"</b>gallinas</div>";
   const gs=DB.aves.filter(a=>a.sexo==="gallina");
-  $("tablaPuesta").innerHTML=gs.length?"<table><tr><th>Gallina</th><th>Mes</th><th>Año</th><th>Raza: huevos/año</th></tr>"+gs.map(a=>"<tr><td><b>Nº "+esc(a.numero)+"</b></td><td>"+huevosAve(a.id,iniM,null)+"</td><td>"+huevosAve(a.id,iniA,null)+"</td><td>"+esc(a.raza)+"</td></tr>").join("")+"</table>":"(sin gallinas)";
+  $("tablaPuesta").innerHTML=gs.length?"<table><tr><th scope='col'>Gallina</th><th scope='col'>Huevos del mes</th><th scope='col'>Huevos del año</th><th scope='col'>Raza</th></tr>"+gs.map(a=>"<tr><td><b>Nº "+esc(a.numero)+"</b></td><td>"+huevosAve(a.id,iniM,null)+"</td><td>"+huevosAve(a.id,iniA,null)+"</td><td>"+esc(a.raza)+"</td></tr>").join("")+"</table>":"(sin gallinas)";
   const porEt={};gs.forEach(a=>{const e=edad(a).sem<20?"pollita":(edad(a).dias<=365?"ponedora joven":"adulta");(porEt[e]=porEt[e]||[]).push({a,h:huevosAve(a.id,iniM,null)});});
   $("rankEtapas").innerHTML=Object.keys(porEt).length?Object.keys(porEt).map(e=>{const l=porEt[e].sort((x,y)=>y.h-x.h).slice(0,3);
     return "<b>"+e+":</b> "+l.map((x,i)=>["🥇","🥈","🥉"][i]+" Nº "+esc(x.a.numero)+" ("+x.h+")").join(" · ");}).join("<br>"):"(apunta huevos para ver el ranking)";
@@ -296,8 +296,8 @@ function gestionStats(){
         :'<div class="aviso">Los gastos anotados superan los ingresos anotados en '+(-diferencia/100).toFixed(2)+' €.</div>';
   }
   const lm=DB.movs.slice().sort((a,b)=>b.f.localeCompare(a.f)).slice(0,20);
-  $("listaMov").innerHTML="<h3>Últimos apuntes (con sus notas)</h3>"+(lm.length?"<table><tr><th>Fecha</th><th>Concepto</th><th>€</th><th></th></tr>"+DB.movs.map((m,i)=>({m,i})).sort((a,b)=>b.m.f.localeCompare(a.m.f)).slice(0,20).map(x=>"<tr><td>"+esc(x.m.f)+"</td><td>"+(x.m.t==="gasto"?"🔻":"💚")+" "+esc(x.m.c||"")+(x.m.n?" <i>("+esc(x.m.n)+")</i>":"")+"</td><td>"+(+x.m.e).toFixed(2)+"</td><td><button class='btn peq dan' onclick='borrarMov("+x.i+")'>x</button></td></tr>").join("")+"</table>":"(sin apuntes)")+
-   (DB.pienso.length?"<h3>Pienso</h3><table><tr><th>Fecha</th><th>Kg</th><th>€</th><th>Nota</th><th></th></tr>"+DB.pienso.map((p,i)=>({p,i})).sort((a,b)=>b.p.f.localeCompare(a.p.f)).map(x=>"<tr><td>"+esc(x.p.f)+"</td><td>"+x.p.kg+"</td><td>"+(+x.p.c).toFixed(2)+"</td><td>"+esc(x.p.n||"")+"</td><td><button class='btn peq dan' onclick='borrarPienso("+x.i+")'>x</button></td></tr>").join("")+"</table>":"");
+  $("listaMov").innerHTML="<h3>Últimos apuntes (con sus notas)</h3>"+(lm.length?"<table><tr><th scope='col'>Fecha</th><th scope='col'>Concepto</th><th scope='col'>€</th><th scope='col'>Borrar</th></tr>"+DB.movs.map((m,i)=>({m,i})).sort((a,b)=>b.m.f.localeCompare(a.m.f)).slice(0,20).map(x=>"<tr><td>"+esc(x.m.f)+"</td><td>"+(x.m.t==="gasto"?"🔻":"💚")+" "+esc(x.m.c||"")+(x.m.n?" <i>("+esc(x.m.n)+")</i>":"")+"</td><td>"+(+x.m.e).toFixed(2)+"</td><td><button class='btn peq dan' onclick='borrarMov("+x.i+")'>x</button></td></tr>").join("")+"</table>":"(sin apuntes)")+
+   (DB.pienso.length?"<h3>Pienso</h3><table><tr><th scope='col'>Fecha</th><th scope='col'>Kg</th><th scope='col'>€</th><th scope='col'>Nota</th><th scope='col'>Borrar</th></tr>"+DB.pienso.map((p,i)=>({p,i})).sort((a,b)=>b.p.f.localeCompare(a.p.f)).map(x=>"<tr><td>"+esc(x.p.f)+"</td><td>"+x.p.kg+"</td><td>"+(+x.p.c).toFixed(2)+"</td><td>"+esc(x.p.n||"")+"</td><td><button class='btn peq dan' onclick='borrarPienso("+x.i+")'>x</button></td></tr>").join("")+"</table>":"");
 }
 
 /* ---------- avisos ---------- */
