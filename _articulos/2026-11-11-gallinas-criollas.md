@@ -1,11 +1,12 @@
 ---
-titulo: "Gallinas criollas: rústicas, puesta variable"
-titulo_seo: "Gallinas criollas: rústicas, puesta variable"
-descripcion: "Ventajas y límites reales de las gallinas criollas: rusticidad, pastoreo y longevidad frente a una puesta menor, y cómo seleccionar las mejores."
+titulo: "Gallinas criollas: producción variable y adaptación local"
+titulo_seo: "Gallinas criollas: producción variable y adaptación local"
+descripcion: "Evidencia sobre puesta y adaptación de gallinas criollas, límites de comparación y manejo: cifras locales, no universales."
 categoria: ponedoras
 fecha: 2026-10-11
-actualizado: 2026-12-18
+actualizado: 2026-12-23
 borrador: false
+sin_promociones: true
 imagen: "img/blog/gallinas-criollas.webp"
 imagen_og: "img/blog/gallinas-criollas-og.webp"
 imagen_alt: "Gallinas criollas marrones pastoreando en un patio verde, fondo verde desenfocado"
@@ -14,75 +15,48 @@ relacionados:
   - precio-huevo-5-negocios
   - por-que-mis-gallinas-no-ponen-huevos
 fuentes:
-  - "FAO — Producción familiar de huevos en traspatio, capítulo de alimentación y puesta — https://www.fao.org/4/y4628e/y4628e03.htm"
-  - "Oregon State University Extension, PNW-477 — Feeding the Laying Hen (consumo, proteína y calcio de la ponedora) — https://extension.oregonstate.edu/catalog/pub/pnw477"
+  - "FAO, Small-scale poultry production, capítulo sobre aves locales y sistemas familiares de producción: https://www.fao.org/4/y4628e/y4628e03.htm"
+  - "Agricultura, Sociedad y Desarrollo (2023), artículo científico sobre producción avícola de traspatio en Campeche, DOI 10.22231/asyd.v20i2.893: https://doi.org/10.22231/asyd.v20i2.893"
+  - "Oregon State University Extension, PNW 477, How to feed your laying hens, publicado en 2016 y revisado en 2024: https://extension.oregonstate.edu/catalog/pub/pnw477"
 ---
 
-## Las gallinas de siempre, con sus pros y sus contras
+## Gallinas locales: adaptación y variación, no una promesa universal
 
-Las gallinas criollas son las aves adaptadas a cada lugar durante generaciones: mezcla de razas, colores variados, tamaños distintos y una rusticidad que ninguna línea comercial iguala. Son las gallinas de los patios de siempre, las que pastorean, se buscan la vida y aguantan climas y manejos que otras aves no soportan.
+«Gallina criolla» no identifica una única raza ni una cifra de puesta común a todos los países. Las poblaciones locales difieren entre regiones, familias y sistemas de manejo. La [FAO describe que muchas líneas indígenas se adaptaron a sobrevivir en condiciones difíciles, a menudo con menos productividad que aves seleccionadas por su potencial genético para poner huevos o convertir alimento](https://www.fao.org/4/y4628e/y4628e03.htm). Eso no significa que toda gallina criolla sea más resistente que cualquier línea comercial, ni permite afirmar que todas soporten mejor el calor, vivan más o pongan de una manera determinada.
 
-Pero también hay que decirlo con honestidad: no ponen como una línea comercial. Quien espera 300 huevos al año de una criolla se va a decepcionar, y quien desprecia a la criolla por eso se pierde un ave magnífica para la granja familiar. La clave está en conocer sus ventajas, aceptar sus límites y manejarlas para sacarles lo mejor.
+La misma fuente señala que hay una variación amplia en rasgos productivos entre individuos de una población local. Por eso conviene separar lo que se observó en un estudio concreto de lo que puede esperarse en otro corral: el nombre «criolla» por sí solo no predice el rendimiento de una gallina.
 
-## Qué es una gallina criolla
+## Qué cifras de puesta se han medido
 
-No existe una raza criolla única. Criolla es la gallina local, cruzada durante años sin un estándar estricto, seleccionada por sobrevivir y poner en su entorno, no por un registro. Por eso varían tanto: unas son grandes y otras pequeñas, unas ponen huevos marrones y otras blancos o verdosos, unas son tranquilas y otras muy activas. Esa diversidad es su fortaleza: en cada lote hay aves adaptadas a ese clima, ese suelo y ese manejo.
+[Un estudio publicado en 2023](https://doi.org/10.22231/asyd.v20i2.893) caracterizó sistemas avícolas de traspatio en cuatro ecorregiones de Campeche, México. La encuesta se realizó entre junio y diciembre de 2016 e incluyó a 260 productores. En ese contexto, sus autores reportaron una media general de **45,8 ± 1,6 huevos por gallina al año**. El dato describe los sistemas locales estudiados —incluidos su manejo y condiciones—, no una media mundial ni una cifra que pueda trasladarse sin más a todas las gallinas criollas. La identificación de productores se hizo mediante muestreo no probabilístico por bola de nieve; por eso el resultado caracteriza esa muestra y no debe leerse como una estimación representativa de todas las explotaciones de Campeche.
 
-Su gran ventaja es la adaptación. Una criolla soporta mejor el calor, aprovecha mejor el pastoreo y sigue poniendo en condiciones en las que una línea comercial seleccionada para granjas controladas sufre más. Además, vive más años y mantiene una puesta aceptable durante más tiempo, aunque con altibajos.
-
-## Ventajas y límites, sin adornos
-
-Las cifras de la tabla son orientativas: la puesta de una criolla depende mucho del pastoreo, del clima y de la selección del lote, y la de una línea comercial es la que declaran las fichas de las estirpes en condiciones controladas. La [FAO, en su material sobre producción familiar de huevos](https://www.fao.org/4/y4628e/y4628e03.htm), describe cómo cambia la producción a lo largo del ciclo y entre sistemas de manejo.
-
-| Aspecto | Gallina criolla | Línea comercial de puesta |
+| Afirmación | Qué permite decir la evidencia | Qué no permite concluir |
 | --- | --- | --- |
-| Huevos por año | 150 a 200, con variación | 280 a 320, muy uniforme |
-| Regularidad de puesta | Irregular, con pausas y cluequez | Muy regular, casi sin pausas |
-| Rusticidad y adaptación local | Muy alta | Media, necesita manejo controlado |
-| Aprovechamiento del pastoreo | Excelente | Bueno, pero depende más del alimento |
-| Resistencia al calor | Alta | Media |
-| Longevidad productiva | Larga, varios años | Más corta, puesta intensa y breve |
-| Tamaño y color del huevo | Variable | Uniforme |
-| Cluequez | Frecuente | Rara |
-| Coste de mantenimiento | Bajo, si pastorea | Más alto, depende del balanceado |
-| Uniformidad del lote | Baja | Alta |
+| «Una criolla pone entre 150 y 200 huevos al año» | El estudio de Campeche ofrece un ejemplo cuantificado y contextual: 45,8 ± 1,6 huevos/gallina/año en los sistemas encuestados | No se encontró respaldo para presentar 150–200 como rango universal de gallinas criollas |
+| «Una línea comercial pone entre 280 y 320 huevos al año» | La FAO distingue aves locales de aves seleccionadas por su potencial genético de puesta | Sin identificar línea, edad, ciclo y condiciones, el rango no debe presentarse como comparación universal |
+| «La criolla siempre es más rústica, tolera mejor el calor y vive más» | La FAO describe adaptación de muchas líneas locales a condiciones difíciles | Esa descripción no prueba superioridad frente a todas las líneas comerciales ni una mayor longevidad productiva general |
+| «Todas las criollas ponen parecido» | La FAO destaca variación entre individuos en rasgos productivos | No se debe inferir el rendimiento de un ave individual a partir del promedio de otra región |
 
-La cluequez merece un párrafo aparte: muchas criollas se encluecan, es decir, dejan de poner y se echan a empollar. Para quien quiere incubar de forma natural es una ventaja; para quien quiere huevos todos los días es una interrupción. Si tu objetivo es la puesta, las gallinas que se encluecan a cada rato son las primeras candidatas a no seleccionar como reproductoras.
+La variación local también tiene utilidad práctica: para conocer tu propio lote, registra la puesta por ave o por grupo durante un periodo definido y apunta cambios de manejo, estación y cluequez. Ese registro describe tu corral; no convierte una muestra pequeña en una cifra general aplicable a otras poblaciones.
 
-## Alimentación: pastorean, pero no viven del aire
+## Pastoreo y alimentación: complemento no significa ración completa
 
-Un mito frecuente es que la criolla «se mantiene sola» con lo que encuentra. Pastorear ayuda mucho: insectos, hierba, semillas y tierra le dan proteína extra, variedad y una yema más intensa. Pero una gallina en puesta necesita del orden de 115 a 125 gramos de alimento al día, con un 16 a 18 por ciento de proteína y un 3,5 a 4 por ciento de calcio en la ración, como recogen las [guías de alimentación de la ponedora de Oregon State University, PNW-477](https://extension.oregonstate.edu/catalog/pub/pnw477), y el pastoreo solo no cubre esas cifras.
+La FAO explica que el pastoreo puede aportar recursos disponibles en el entorno de los sistemas familiares, pero que la disponibilidad y la alimentación cambian según las condiciones. [Oregon State University Extension](https://extension.oregonstate.edu/catalog/pub/pnw477) indica que un pienso completo está formulado para aportar los nutrientes requeridos y que el pastoreo puede complementar la ración, no sustituirla automáticamente.
 
-El manejo correcto es el mismo que con cualquier ponedora: balanceado de ponedoras como base, disponible todo el día, pastoreo como complemento y conchilla aparte para el calcio. La diferencia es que la criolla aprovecha mejor el complemento y perdona más un día de manejo imperfecto. Pero perdonar no es lo mismo que rendir: sin base completa, la puesta cae igual, solo que más despacio.
+En esa guía para pequeñas parvadas, Oregon State menciona para el alimento de ponedoras aproximadamente **16 % de proteína y 3–4 % de calcio**. Son valores de referencia de esa guía y de los alimentos a los que se refiere; no son una fórmula universal para cualquier lote local. La fuente consultada no establece un consumo diario universal de gramos por gallina, por lo que aquí no se da una cifra fija de ración. Revisa la etiqueta del alimento disponible en tu país y, si necesitas formular una dieta, consulta a un profesional de nutrición avícola.
 
-## El gallinero y el manejo diario
+## Cluequez y selección: observar antes de generalizar
 
-Las criollas necesitan lo mismo que cualquier gallina, con dos matices: les gusta moverse y necesitan espacio de pastoreo, y muchas son buenas voladoras que saltan cercas bajas. Un patio amplio, con sombra, con un gallinero seco y ventilado, con perchas y nidales con cama limpia, es suficiente. Si el cerco es bajo, algunas se escaparán a poner fuera: un cerco de buena altura y nidales cómodos y oscuros las animan a poner dentro.
+La cluequez puede interrumpir la puesta de una gallina mientras incuba. La FAO señala que la cluequez y la producción de huevos pueden estar correlacionadas negativamente en programas de selección, pero eso no determina con qué frecuencia aparece en todas las poblaciones criollas. Si buscas huevos para consumo, anota qué aves dejan de poner y durante cuánto tiempo; si buscas incubación natural, ese comportamiento puede formar parte del objetivo del lote.
 
-La observación diaria vale igual que con otras aves: una criolla enferma se esconde entre el lote y, como son activas, el cambio de comportamiento se nota rápido si las miras todos los días. Y las aves nuevas necesitan el mismo periodo de separación y observación que en cualquier lote: la rusticidad no protege contra una enfermedad que entra con un ave nueva. El periodo y las condiciones para juntarlas se acuerdan con el veterinario según los antecedentes de ambos grupos, como explica la guía de [cuarentena de gallinas nuevas](cuarentena-gallinas-nuevas.html).
+La FAO también indica que la selección de aves locales por rasgos productivos puede mejorar el potencial de una población, aunque advierte que existen retos logísticos y que algunos rasgos pueden relacionarse entre sí. Por eso, no se promete que un lote aumente su puesta en un número fijo de generaciones. Llevar registros y elegir reproductores según el objetivo son herramientas de seguimiento, no una garantía de resultado.
 
-## Cómo mejorar tu lote sin perder la rusticidad
+## Cómo decidir si una gallina criolla encaja en tu sistema
 
-La mejor forma de mejorar un lote criollo es seleccionar, no comprar aves distintas cada año. El método es sencillo y funciona:
+Antes de elegir aves, define qué necesitas: huevos para el hogar, incubación natural, conservación de una población local o producción más regular. Luego pregunta por el origen del lote y por registros reales de puesta bajo un manejo parecido al que podrás ofrecer. Un resultado observado en Campeche no predice el de una parvada en otro país, y la comparación con una línea comercial debe identificar la línea y las condiciones del dato.
 
-- **Registra la puesta:** marca a las gallinas o lleva registro por corral, y anota cuáles ponen más y cuáles se encluecan a cada rato.
-- **Selecciona por puesta y salud:** deja como reproductoras a las que ponen más huevos, con buena cáscara, sin cluequez constante y sin enfermedades repetidas.
-- **Elige un buen gallo:** un gallo sano, activo, de una gallina buena ponedora, mejora el lote más que cualquier cambio de alimento.
-- **No cruces a ciegas:** cruzar con líneas comerciales puede subir la puesta, pero también puede perder rusticidad y adaptación local. Si cruzas, hazlo poco a poco y quédate con las hijas que mantienen lo mejor de ambos lados.
-- **Ten paciencia:** la selección criolla mejora año a año, no en un mes. En dos o tres generaciones, un lote seleccionado pone claramente más que un lote sin seleccionar, y sigue siendo criollo.
+Para comparar tu corral con tu propia historia, registra por separado el número de gallinas, huevos recogidos, episodios de cluequez y cambios de alimentación o alojamiento. Si baja la puesta, revisa los factores de manejo y consulta la guía de [por qué las gallinas dejan de poner](por-que-mis-gallinas-no-ponen-huevos.html). Para planificar el relevo de aves, puedes leer [reposicion y descarte tras la muda](reposicion-descarte-tras-muda.html); las conclusiones sobre tu lote deben basarse en sus registros, no en promedios atribuidos a todas las criollas.
 
-## Los huevos de criolla: qué esperar
+Ninguna población es «mejor» en absoluto. Las fuentes disponibles permiten hablar de adaptación local, potencial productivo y variación, pero no sostienen una superioridad universal de rusticidad, longevidad, tolerancia al calor o puesta. Elige con el objetivo, el contexto y la evidencia de tu propio sistema en mente.
 
-Los huevos de criolla suelen ser algo más pequeños que los de una línea comercial, con cáscara firme si la dieta lleva calcio suficiente y con una yema de color intenso cuando pastorean. El color de la cáscara varía según el ave: marrones, blancos, cremas y, en algunas líneas, verdosos o azulados. Esa variedad no es un defecto, es la señal de un lote diverso.
-
-La puesta no es uniforme: una criolla puede poner 5 huevos una semana y 2 la siguiente, y parar del todo si se enclueca o si el pastoreo escasea. Para una familia, esa irregularidad se compensa con más gallinas y con huevos de mejor sabor y yema; para una venta diaria en cantidad, ya sabes que la línea comercial es más predecible. Conocer esta diferencia antes de elegir evita la decepción más frecuente con las criollas: esperar de ellas lo que no son.
-
-## Para quién es ideal la gallina criolla
-
-La criolla es ideal para la granja familiar que busca huevos para casa con bajo coste, para quien tiene patio y pastoreo, para quien quiere aves longevas y tranquilas, y para quien disfruta de la diversidad del lote. Es menos adecuada para quien necesita una producción uniforme y predecible para vender todos los días en cantidad, donde una línea comercial da más seguridad.
-
-Ninguna de las dos opciones es mejor en absoluto: depende de tu objetivo. Y muchos granjeros combinan ambas: un lote criollo para casa y pastoreo, y un lote comercial para la venta. Lo importante es decidir con números y con honestidad, no con mitos en ningún sentido.
-
-Las gallinas criollas llevan generaciones alimentando familias sin pedir casi nada. Con buena alimentación, un gallinero seco y un poco de selección, te devuelven huevos, rusticidad y años de compañía en el patio.
-
-Si quieres aprender manejo, alimentación y selección de ponedoras paso a paso, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) te acompaña desde la primera pollita.
+Si quieres aprender manejo y alimentación de ponedoras, el [curso gratuito de Granja Rentable](https://granjarentable.com/curso.html) es un recurso educativo complementario.
