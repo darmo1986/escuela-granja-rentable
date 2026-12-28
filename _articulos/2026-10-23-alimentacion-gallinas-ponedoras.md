@@ -80,7 +80,7 @@ Revisa el calcio que ya aporta el alimento completo. Antes de añadir otra fuent
 ### ¿Cómo se calcula el coste de pienso por docena?
 
 Multiplica los kilos utilizados, incluidas las pérdidas, por el precio por kilo. Divide el resultado entre las docenas aprovechables del mismo periodo. Si no hubo huevos aprovechables, registra el gasto sin calcular un costo por docena.
-
+<!-- fin-faq -->
 El equipo ayuda a reducir pérdidas y facilitar el acceso, pero no sustituye revisar la ración y la salud del lote.
 
 - Comedero de pedal Grandpa's Feeders 20 lb antirratas — para valorar un comedero cerrado y controlar el desperdicio de pienso.
