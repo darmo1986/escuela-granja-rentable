@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-reproduccion-proporcion-machos-temporada-nidales-og.
 imagen_alt: "Bandada de gansos grises de raza Toulouse caminando sobre la hierba de un prado, con vegetación seca al fondo"
 imagen_credito: "Foto: Meg Zimbeck, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foie_Gras_Geese_(Normandie).jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - incubacion
   - manejo

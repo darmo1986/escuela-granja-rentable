@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-costes-reales-margen-carne-huevos-estacionales-og.we
 imagen_alt: "Ganso doméstico blanco de raza Emden descansando sobre pradera verde bien cuidada"
 imagen_credito: "Foto: Isiwal, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gr%C3%BCnau_Cumberland_Wildpark_Emdener_Gans-3304.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - negocio-profesional
   - manejo

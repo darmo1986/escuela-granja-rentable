@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-clima-lluvia-barro-frio-refugios-og.webp"
 imagen_alt: "Avestruz común macho adulto de plumaje negro y blanco de pie sobre terreno seco y soleado"
 imagen_credito: "Foto: Stephen Temple from Cape Town, South Africa, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1M2A4860_%2844158694950%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - instalaciones
   - manejo

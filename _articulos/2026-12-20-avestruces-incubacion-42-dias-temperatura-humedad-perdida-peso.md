@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-p
 imagen_alt: "Hembra de avestruz común echada sobre el suelo arenoso de un cercado junto a cuatro huevos claros"
 imagen_credito: "Foto: Satdeep Gill, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_Ostrich_with_its_eggs_near_Oudtshoorn_%28cropped%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - incubacion
   - manejo

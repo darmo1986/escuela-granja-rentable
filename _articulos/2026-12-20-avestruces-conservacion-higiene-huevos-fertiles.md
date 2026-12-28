@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-conservacion-higiene-huevos-fertiles-og.webp"
 imagen_alt: "Mano sosteniendo un huevo grande y limpio de avestruz de cáscara color crema"
 imagen_credito: "Foto: HTO, dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_ostrich_egg.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - incubacion
   - manejo

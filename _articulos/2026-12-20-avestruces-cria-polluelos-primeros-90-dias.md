@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-cria-polluelos-primeros-90-dias-og.webp"
 imagen_alt: "Dos polluelos de avestruz común con plumón moteado caminando y picoteando sobre hierba"
 imagen_credito: "Foto: Bernard DUPONT, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Common_Ostriches_%28Struthio_camelus%29_juveniles_foraging_..._%2846381362991%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - manejo
   - instalaciones

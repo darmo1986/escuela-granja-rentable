@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-engorde-cebo-conversion-peso-sacrificio-og.webp"
 imagen_alt: "Dos conejos domésticos jóvenes de color leonado dentro de una jaula con suelo de malla, uno mirando de frente y otro de perfil"
 imagen_credito: "Foto: Anitah Pezz, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Breeding_Rabbits_at_home.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - alimentacion
   - negocio-profesional

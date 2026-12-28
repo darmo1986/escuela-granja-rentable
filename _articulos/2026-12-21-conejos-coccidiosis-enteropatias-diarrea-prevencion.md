@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion-og.webp
 imagen_alt: "Conejo doméstico de raza Neozelandés Rojo descansando sobre cama limpia de paja junto a una malla metálica"
 imagen_credito: "Foto: Dguendel, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alsleben_%28Saale%29%2C_Kaninchenausstellung_2022%2C_roter_Neuseel%C3%A4nder.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - salud
   - alimentacion

@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio-og.
 imagen_alt: "Grupo de avestruces de granja comiendo en un comedero de madera bajo una malla de sombra"
 imagen_credito: "Foto: Oleg Bor, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostriches_on_a_farm_in_Eastern_Siberia,_Russia.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - alimentacion
   - manejo

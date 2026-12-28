@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-forraje-alfalfa-grit-errores-racion-og.webp"
 imagen_alt: "Avestruz de granja entre hierba alta y flores silvestres detrás de una valla de malla"
 imagen_credito: "Foto: Gunnar Creutz, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Struts_i_G%C3%B6khem_1541.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - alimentacion
   - manejo

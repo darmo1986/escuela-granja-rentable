@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-biosegurida
 imagen_alt: "Coneja doméstica de color leonado con una cría gris detrás, dentro de una conejera de madera con suelo de malla"
 imagen_credito: "Foto: ScottishFinnishRadish, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Palomino_rabbit_with_kit.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - salud
   - manejo

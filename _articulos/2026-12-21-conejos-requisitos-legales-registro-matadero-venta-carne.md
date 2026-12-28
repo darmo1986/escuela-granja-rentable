@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-requisitos-legales-registro-matadero-venta-carne-og
 imagen_alt: "Grupo de conejos domésticos de raza Deilenaar comiendo juntos sobre cama de paja limpia"
 imagen_credito: "Foto: Felber, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deilenaar.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - normativa
   - negocio-profesional

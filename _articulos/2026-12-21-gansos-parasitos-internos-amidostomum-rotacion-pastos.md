@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos-og.we
 imagen_alt: "Dos gansos blancos domésticos descansando sobre hierba verde en una pradera limpia"
 imagen_credito: "Foto: Karl Gruber, [CC BY-SA 3.0 at](https://creativecommons.org/licenses/by-sa/3.0/at/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hausgans_9971.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - salud
   - manejo

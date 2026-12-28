@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-inversion-inicial-costes-margen-real-og.webp"
 imagen_alt: "Primer plano de la cabeza y el cuello de un avestruz común con otro ejemplar detrás junto a un árbol"
 imagen_credito: "Foto: Sébastien FAILLON, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Autruche_%2815746937629%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - negocio-profesional
   - instalaciones

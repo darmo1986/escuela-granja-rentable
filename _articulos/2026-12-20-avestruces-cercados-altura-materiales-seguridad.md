@@ -12,7 +12,7 @@ imagen_og: "img/blog/avestruces-cercados-altura-materiales-seguridad-og.webp"
 imagen_alt: "Tres avestruces junto a un cercado de postes de madera y alambres lisos, con un comedero delante"
 imagen_credito: "Foto: Joahay, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Avestruzes_em_criadouro.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - avestruces
 temas:
   - instalaciones
   - manejo

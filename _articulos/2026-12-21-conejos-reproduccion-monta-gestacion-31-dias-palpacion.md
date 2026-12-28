@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion-og.w
 imagen_alt: "Gazapo recién nacido de conejo doméstico (Oryctolagus cuniculus domesticus) sostenido suavemente en la palma de una mano"
 imagen_credito: "Foto: NasserHalaweh, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Leporidae_Oryctolagus_cuniculus_domesticus_7.2.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - manejo
   - negocio-profesional

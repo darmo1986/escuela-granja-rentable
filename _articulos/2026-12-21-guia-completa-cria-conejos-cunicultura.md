@@ -12,7 +12,7 @@ imagen_og: "img/blog/guia-completa-cria-conejos-cunicultura-og.webp"
 imagen_alt: "Conejo doméstico blanco de raza Neozelandés Blanco fotografiado de frente en interior luminoso"
 imagen_credito: "Foto: Elizabeth Chamberlain, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:New_Zealand_white_rabbit_ears_low.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - negocio-profesional
   - manejo

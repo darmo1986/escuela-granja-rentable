@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-10-errores-principiantes-granja-conejos-og.webp"
 imagen_alt: "Conejo doméstico blanco y negro comiendo una hoja verde sobre viruta limpia dentro de una conejera de madera"
 imagen_credito: "Foto: Galleytrotter, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mellerud_rabbit.jpeg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - empezar
   - manejo

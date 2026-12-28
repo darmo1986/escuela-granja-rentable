@@ -12,7 +12,7 @@ imagen_og: "img/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas-og.webp"
 imagen_alt: "Conejos blancos, incluida una camada de gazapos, dentro de una jaula de rejilla con vegetales y un nidal"
 imagen_credito: "Foto: Susanne Bollinger, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SB040_Rabbit_farming_Cuba_1.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - conejos
 temas:
   - instalaciones
   - manejo

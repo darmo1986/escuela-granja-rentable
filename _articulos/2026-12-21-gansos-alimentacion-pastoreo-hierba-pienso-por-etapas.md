@@ -12,7 +12,7 @@ imagen_og: "img/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas-og.we
 imagen_alt: "Grupo de gansos blancos de raza Emden sobre la hierba de un prado, junto a árboles y un edificio"
 imagen_credito: "Foto: Bjoertvedt, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anser_anser_domesticus_Emden_Goose_IMG_7734_cloppenburg_museumsdorf.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
-  - general
+  - gansos
 temas:
   - alimentacion
   - manejo
