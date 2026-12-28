@@ -16,9 +16,9 @@ relacionados:
   - lenteja-de-agua-lemna
   - moringa-para-aves
 fuentes:
-  - "Hasan y Chakrabarti, FAO, 2009, documento técnico 531, apartados 2.2.1 y 2.4."
-  - "Balaji y colaboradores, Indian Journal of Poultry Science, 2009, resumen del ensayo con Azolla pinnata."
-  - "MITECO, memoria técnica de Azolla spp. BOE, Real Decreto 630/2013 y Ley 42/2007."
+  - "[Hasan y Chakrabarti, FAO, 2009, documento técnico 531, apartados 2.2.1 y 2.4](https://www.fao.org/4/i1141e/i1141e.pdf)"
+  - "[Balaji y colaboradores, Indian Journal of Poultry Science, 2009, ensayo con Azolla pinnata](https://indianjournals.com/article/ijps-44-2-010)"
+  - "[MITECO, memoria técnica de Azolla spp.](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/temas/conservacion-de-especies/mtjazollasppactualizada_tcm30-69812.pdf)"
 ---
 
 **¿Cuántos kilos de alimento podrías dejar de comprar si tuvieras un kilo de azolla fresca?** El peso de la planta, por sí solo, no permite hacer esa cuenta. Y antes de evaluar una oferta conviene saber si en tu zona puedes siquiera tener la planta.
