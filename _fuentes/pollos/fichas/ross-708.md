@@ -36,4 +36,4 @@ Pesa algo menos que el Ross 308 a la misma edad según los objetivos de 2022 (po
 ## Fuentes
 1. Aviagen, «Ross 708 Broiler Performance Objectives 2022» (as-hatched). https://aviagen.com/assets/Tech_Center/Ross_Broiler/RossxRoss708-BroilerPerformanceObjectives2022-EN.pdf : pesos y conversión.
 2. Aviagen, Ross 308 Performance Objectives 2022. https://aviagen.com/assets/Tech_Center/Ross_Broiler/RossxRoss308-BroilerPerformanceObjectives2022-EN.pdf : comparación y consejos de manejo.
-3. Penn State Extension. https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers
+3. Penn State Extension. [A Quick Guide to Raising Pastured Broilers](https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers)

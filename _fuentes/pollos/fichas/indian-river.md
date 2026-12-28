@@ -37,4 +37,4 @@ Exige el mismo manejo intensivo. [1]
 1. Aviagen, «Indian River Broiler Performance Objectives 2022». https://aviagen.com/assets/Tech_Center/LIR_Broiler/IndianRiver-BroilerPerformanceObjectives2022-EN.pdf
 2. Aviagen, Ross 308 PO 2022. https://aviagen.com/assets/Tech_Center/Ross_Broiler/RossxRoss308-BroilerPerformanceObjectives2022-EN.pdf
 3. The Livestock Conservancy, «Delaware Chicken». https://livestockconservancy.org/delaware-chicken/
-4. Penn State Extension. https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers
+4. Penn State Extension. [A Quick Guide to Raising Pastured Broilers](https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers)

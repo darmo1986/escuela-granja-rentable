@@ -36,7 +36,7 @@ Las tablas oficiales vienen en libras; los kilos son conversión propia. Mismas 
 ## Fuentes
 1. Hubbard, «Efficiency Plus – Broiler Performance Objectives» (imperial, 2023). https://www.hubbardbreeders.com/medias/4822/broiler-performance-objectives-efficiency-plus-enes-imp-20230925-1.pdf
 2. Hubbard, «Hubbard Efficiency Plus». https://www.hubbardbreeders.com/hubbard-efficiency-plus : gama Conventional, machos M77 y M99, documentación.
-3. Penn State Extension. https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers
+3. Penn State Extension. [A Quick Guide to Raising Pastured Broilers](https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers)
 4. Wikimedia Commons, «Hubbard, hen, 16 weken» (CC BY-SA 4.0, Arie M den Toom). https://commons.wikimedia.org/wiki/File:Hubbard,_hen,_16_weken.jpg
 
 Nota: kilos por conversión propia (1 lb = 0,454 kg).
