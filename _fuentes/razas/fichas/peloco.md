@@ -4,6 +4,7 @@ titulo_seo: "Gallina Peloco: origen, plumaje y color del huevo"
 descripcion: "La Peloco es una gallina criolla de Bahía, Brasil, criada por sus huevos y carne. Los juveniles se empluman más tarde y la cáscara puede variar de color."
 categoria: razas
 fecha: 2026-12-03
+actualizado: 2026-12-26
 borrador: false
 slug: "peloco"
 ---

@@ -4,6 +4,7 @@ titulo_seo: "Sebright: la enana de lentejuelas"
 descripcion: "La Sebright es una enana británica. El Sebright Club da 620 g en el gallo y 510 g en la gallina, y huevo blanco o crema."
 categoria: razas
 fecha: 2026-12-06
+actualizado: 2026-12-28
 borrador: false
 slug: "sebright"
 ---

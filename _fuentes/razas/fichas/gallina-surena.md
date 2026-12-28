@@ -4,6 +4,7 @@ titulo_seo: "Gallina Sureña: peso y huevo blanco"
 descripcion: "La Sureña es una gallina grande de Andalucía. FESACOCUR publica el estándar nacional, con peso y huevo blanco."
 categoria: razas
 fecha: 2026-12-06
+actualizado: 2026-12-28
 borrador: false
 slug: "gallina-surena"
 ---

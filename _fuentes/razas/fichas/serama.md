@@ -4,6 +4,7 @@ titulo_seo: "Serama: la enana del estándar europeo"
 descripcion: "La Serama es una gallina enana de origen malayo. El estándar europeo admite hasta 500 g en el gallo y hasta 425 g en la gallina."
 categoria: razas
 fecha: 2026-12-06
+actualizado: 2026-12-28
 borrador: false
 slug: "serama"
 ---

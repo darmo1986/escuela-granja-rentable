@@ -4,6 +4,7 @@ titulo_seo: "Gallina de Bresse: carne y huevo blanco"
 descripcion: "La Bresse es la gallina de mesa francesa de la región de Bresse. Fuera de esa zona el nombre protegido no se usa: se la llama Gauloise."
 categoria: razas
 fecha: 2026-12-06
+actualizado: 2026-12-28
 borrador: false
 slug: "bresse"
 ---
