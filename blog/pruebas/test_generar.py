@@ -537,6 +537,17 @@ class Generador(unittest.TestCase):
         errores = generar.generar(self.tmp)
         self.assertTrue(any("61 caracteres" in e and "60" in e for e in errores))
 
+    def test_fin_faq_solo_delimita_la_respuesta_estructurada(self):
+        texto = ("## Preguntas frecuentes\n\n### ¿Qué anoto?\n\nEl lote.\n\nLa fecha.\n"
+                 "<!-- fin-faq -->\nMaterial de registro.\n\n- Cuaderno\n- Lápiz\n")
+        self.assertEqual(generar.extraer_faq(texto), [("¿Qué anoto?", "El lote. La fecha.")])
+        errores = []
+        visible = generar.markdown_a_html(texto, "ejemplo.md", errores)
+        original = generar.markdown_a_html(texto.replace("<!-- fin-faq -->", ""), "ejemplo.md", errores)
+        self.assertEqual(errores, [])
+        self.assertEqual(visible, original)
+        self.assertIn("Cuaderno", visible)
+
     def test_lista_numerada_faq_noindex_y_scripts(self):
         post(self.tmp, "2026-11-09-pasos.md", borrador="false", leccion="", producto="",
              noindex=True,

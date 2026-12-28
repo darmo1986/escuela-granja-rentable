@@ -71,7 +71,7 @@ El historial de los padres aporta información, pero no garantiza el resultado d
 ### ¿Puedo venderlas también como grandes ponedoras?
 
 Solo utiliza datos que correspondan al lote o a una fuente identificada, con sus límites. Si el comprador busca principalmente huevos, orienta la comparación hacia la aptitud productiva y no únicamente hacia el plumaje.
-
+<!-- fin-faq -->
 Estos materiales ayudan a organizar la identificación, los registros y el traslado de los ejemplares.
 
 - Caja de transporte apilable RentACoop para gallinas — para trasladar aves en condiciones adecuadas de espacio y ventilación.

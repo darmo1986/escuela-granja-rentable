@@ -71,7 +71,7 @@ Solo si se adapta al uso del cliente. La capacidad adicional no compensa un reci
 ### ¿Puedo garantizar menos desperdicio?
 
 Describe las funciones verificadas del material y mide los resultados antes de afirmar un ahorro. La [guía de comederos para pollitos](comedero-para-pollitos-como-elegir.html) explica qué observar y registrar.
-
+<!-- fin-faq -->
 Compara estos componentes y comprueba su compatibilidad antes de presupuestar un kit.
 
 - Gallinero metálico walk-in 10x6,6x6,56 ft para 5-10 gallinas — para delimitar un recinto, comprobando el espacio necesario.

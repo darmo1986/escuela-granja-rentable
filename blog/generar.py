@@ -48,6 +48,7 @@ ALTO_FOTO = 675
 ANCHO_OG = 1200
 ALTO_OG = 630
 MARCA_PAGINA = "<!-- pagina-generada: blog -->"
+FIN_FAQ = "<!-- fin-faq -->"
 
 BLOQUE_COMUNIDAD = (
     '<section class="gr-comunidad" style="background:#14532d;color:#fff;border-radius:14px;'
@@ -480,6 +481,10 @@ def extraer_faq(texto):
             continue
         if not en_faq:
             continue
+        if linea.strip() == FIN_FAQ:
+            cerrar()
+            en_faq = False
+            continue
         if linea.startswith("### "):
             cerrar()
             pregunta = texto_plano(linea[4:])
@@ -510,6 +515,8 @@ def markdown_a_html(texto, origen, errores):
     if texto_prohibido(texto):
         errores.append(f"{origen}: el texto nombra eBay, Mercado Libre o campid. Solo se enlaza la tienda propia, el curso y Amazon.")
     lineas = texto.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    # El límite de la FAQ solo afecta al JSON-LD. Conserva el salto entre párrafos.
+    lineas = ["" if linea.strip() == FIN_FAQ else linea for linea in lineas]
     html = []
     i = 0
     while i < len(lineas):

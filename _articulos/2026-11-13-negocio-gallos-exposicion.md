@@ -69,7 +69,7 @@ Puedes describirlo como candidato para evaluación si tienes criterio para ello.
 ### ¿Conviene vender parejas o tríos?
 
 Puede ser una oferta distinta si conoces la procedencia y puedes describir el parentesco. Lleva su presupuesto separado y confirma que el comprador busca reproducción. Consulta también el negocio de [gallinas ornamentales](negocio-gallinas-ornamentales.html).
-
+<!-- fin-faq -->
 Este material ayuda con la identificación, el transporte y el manejo del grupo reproductor.
 
 - Anillas numeradas multicolor de 16 mm para identificar gallinas, 60 unidades — para identificar aves del tamaño adecuado y relacionarlas con sus registros.
