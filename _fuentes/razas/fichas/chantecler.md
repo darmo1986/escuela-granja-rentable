@@ -43,7 +43,7 @@ La ficha no describe el carácter en un apartado propio.
 
 ### Aspecto físico
 
-La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+La Chantecler tiene una cresta baja en forma de cojín y barbillas reducidas.
 
 ### Sensibilidad a enfermedades
 

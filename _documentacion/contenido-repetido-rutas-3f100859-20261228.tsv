@@ -1,0 +1,548 @@
+ruta	estado	palabras_tras_filtro	mayor_coincidencia_en_main	Jaccard_5_palabras	casos	párrafos_ajustados	observación
+/404.html	noindex	99	/curso.html	0,17 %	—	0	—
+/app/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/app-codornices/carne/	sitemap	315	/app-codornices/huevos/	61,52 %	E01, E02, E03, E04, E09, E10, E27, S01, S02, S05, S14	0	Coinciden los controles y la ayuda. Cambian finalidad y anotación diaria.
+/app-codornices/huevos/	sitemap	293	/app-codornices/carne/	61,52 %	E01, E02, E03, E04, E09, E10, E27, S01, S02, S05, S14	0	Coinciden los controles y la ayuda. Cambian finalidad y anotación diaria.
+/app-gallinas/	sitemap	562	/app.html	0,56 %	—	0	—
+/app.html	sitemap	1249	/descargas/	1,95 %	E08, E14, S41	0	—
+/aviso-legal.html	sitemap	599	/condiciones-venta.html	1,40 %	—	0	—
+/ayudas/	sitemap	1083	/normativa-avicola/index.html	0,27 %	—	0	—
+/blog/NOTICIAS.html	fuera del sitemap	635	/noticias/	1,31 %	—	0	—
+/blog/acaros-piojos-cama-humeda.html	sitemap	479	/blog/precio-huevo-5-negocios.html	0,41 %	—	0	—
+/blog/agua-gallinas-ponedoras-bebederos.html	sitemap	2701	/blog/alimentacion-gallinas-por-etapas.html	0,38 %	—	0	—
+/blog/agua-gallinas-ponedoras.html	sitemap	534	/blog/alimentacion-gallinas-ponedoras.html	1,27 %	—	0	—
+/blog/agua-pollos-engorde-bebederos-manejo.html	sitemap	559	/lecciones/l04a.html	0,42 %	—	0	—
+/blog/agua-verano-gallinas-calidad-cantidad.html	sitemap	1338	/blog/gallos-calor-verano.html	1,15 %	P67	0	—
+/blog/ajo-cebolla-gallinas-limites.html	sitemap	609	/blog/gallinas-invierno-frio-luz-agua.html	0,12 %	—	0	—
+/blog/alimentacion-aves-edades-mezcladas.html	sitemap	407	/blog/almacenar-pienso-gallinas.html	0,09 %	—	0	—
+/blog/alimentacion-gallinas-ponedoras.html	sitemap	756	/blog/agua-gallinas-ponedoras.html	1,27 %	—	0	—
+/blog/alimentacion-gallinas-por-etapas.html	sitemap	2625	/blog/alimentacion-gallinas-ponedoras.html	0,72 %	—	0	—
+/blog/alimentacion-gallos-adultos.html	sitemap	409	/blog/gallinas-solo-maiz.html	0,13 %	—	0	—
+/blog/alimentacion-pollos-engorde-fases.html	sitemap	485	/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	0,24 %	—	0	—
+/blog/alimentacion.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/alimento-casero-vs-balanceado.html	sitemap	1103	/blog/mezclar-pienso-maiz-proporciones.html	0,54 %	—	0	—
+/blog/almacenar-pienso-gallinas.html	sitemap	715	/blog/sobras-cocina-gallinas.html	0,22 %	—	0	—
+/blog/aspergilosis-aves.html	sitemap	658	/blog/viruela-aviar-gallinas.html	0,85 %	—	0	—
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	sitemap	1631	/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	3,56 %	E26, P08, S04, S23, S51	0	—
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	sitemap	1183	/blog/avestruces-clima-lluvia-barro-frio-refugios.html	0,67 %	—	0	—
+/blog/avestruces-cercados-altura-materiales-seguridad.html	sitemap	1666	/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	3,03 %	P29, P48	0	—
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	sitemap	1082	/blog/pavos-errores-principiantes-primer-lote.html	1,07 %	S31	0	—
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	sitemap	1316	/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	0,95 %	—	0	—
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	sitemap	1697	/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	1,31 %	P68	0	—
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	sitemap	1481	/blog/avestruces-cria-polluelos-primeros-90-dias.html	1,31 %	P68	0	—
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	sitemap	1173	/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	0,70 %	—	0	—
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	sitemap	1757	/blog/avestruces-cercados-altura-materiales-seguridad.html	3,03 %	P29, P48	0	—
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	sitemap	1750	/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	3,56 %	E26, P08, S04, S23, S51	0	—
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	sitemap	1616	/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	0,66 %	—	0	—
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	sitemap	1597	/blog/avestruces-conservacion-higiene-huevos-fertiles.html	0,95 %	—	0	—
+/blog/avestruces-inversion-inicial-costes-margen-real.html	sitemap	1151	/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	0,54 %	—	0	—
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	sitemap	1045	/blog/avestruces-clima-lluvia-barro-frio-refugios.html	0,96 %	—	0	—
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	sitemap	1271	/blog/avestruces-impactacion-gastrica-causas-prevencion.html	0,28 %	—	0	—
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	sitemap	1058	/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	2,36 %	E13, P53, S30	0	—
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	sitemap	1034	/enfermedades/marek.html	0,13 %	—	0	—
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	sitemap	1294	/blog/avestruces-conservacion-higiene-huevos-fertiles.html	0,59 %	—	0	—
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	sitemap	981	/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	0,61 %	—	0	—
+/blog/azolla-aves.html	sitemap	685	/blog/proteina.html	0,58 %	—	0	—
+/blog/bioseguridad-10-puntos-granja.html	sitemap	884	/blog/vacio-sanitario-gallinero.html	1,38 %	—	0	—
+/blog/botiquin-gallinero-que-tener.html	sitemap	651	/blog/renovar-lotes-ponedoras-pollos-engorde.html	0,43 %	—	0	—
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	sitemap	327	/blog/govee-h5075-higrometro-bluetooth-limites.html	2,64 %	—	0	—
+/blog/bronquitis-infecciosa-gallinas.html	sitemap	667	/blog/laringotraqueitis-gallinas.html	1,54 %	—	0	—
+/blog/buche-agrio-impactado-revisarlo.html	sitemap	607	/blog/agua-gallinas-ponedoras.html	0,36 %	—	0	—
+/blog/calcio-grit-gallinas-diferencias.html	sitemap	497	/blog/acaros-piojos-cama-humeda.html	0,31 %	—	0	—
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	sitemap	1667	/blog/que-tiene-mi-gallina-guia-sintomas.html	0,91 %	P37	0	—
+/blog/calendario-vacunacion-gallinas.html	sitemap	276	/blog/volteo-huevos-incubadora.html	0,83 %	—	0	—
+/blog/calor-tropical-amoniaco-gallinero.html	sitemap	1089	/medir/ventilacion-avicola.html	0,48 %	—	0	—
+/blog/cascara-huevos-blandos-rotos.html	sitemap	1324	/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	0,45 %	—	0	—
+/blog/coccidiosis-pollitos.html	sitemap	269	/blog/enfermedades-comunes-gallinas.html	0,51 %	—	0	—
+/blog/codornices-10-errores-principiantes-primer-lote.html	sitemap	777	/blog/pavos-errores-principiantes-primer-lote.html	0,34 %	—	0	—
+/blog/codornices-agua-bebederos.html	sitemap	871	/blog/codornices-calor-frio-ventilacion.html	0,56 %	—	0	—
+/blog/codornices-alimentacion-por-etapas.html	sitemap	1194	/blog/codornices-ponedoras-cuidados.html	0,36 %	—	0	—
+/blog/codornices-alojamiento-seguro.html	sitemap	1062	/blog/dos-gallos-gallinero.html	0,52 %	—	0	—
+/blog/codornices-calor-frio-ventilacion.html	sitemap	583	/blog/codornices-primeros-siete-dias.html	1,30 %	—	0	—
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	sitemap	1128	/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	0,77 %	—	0	—
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	sitemap	793	/blog/codornices-requisitos-legales-venta-huevos-envasado.html	0,35 %	—	0	—
+/blog/codornices-costes-reales-margen-huevos-estuche.html	sitemap	1146	/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	0,76 %	E23	0	—
+/blog/codornices-cuarentena-bioseguridad.html	sitemap	498	/blog/introducir-gallo-nuevo.html	0,43 %	—	0	—
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	sitemap	1145	/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	1,29 %	—	0	—
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	sitemap	1409	/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	1,58 %	S32	0	—
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	sitemap	1205	/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	1,58 %	S32	0	—
+/blog/codornices-grupos-picaje.html	sitemap	676	/blog/por-que-canta-gallo.html	0,62 %	—	0	—
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	sitemap	1172	/blog/codornices-costes-reales-margen-huevos-estuche.html	0,57 %	—	0	—
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	sitemap	1593	/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	0,27 %	—	0	—
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	sitemap	1176	/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	0,47 %	—	0	—
+/blog/codornices-limpieza-cama.html	sitemap	573	/blog/codornices-calor-frio-ventilacion.html	0,61 %	—	0	—
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	sitemap	1270	/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	0,84 %	E23	0	—
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	sitemap	913	/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	1,33 %	—	0	—
+/blog/codornices-no-ponen-causas.html	sitemap	702	/blog/peso-pollos-engorde-seguimiento.html	0,70 %	—	0	—
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	sitemap	1397	/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	0,22 %	—	0	—
+/blog/codornices-ponedoras-cuidados.html	sitemap	2694	/blog/codornices-no-ponen-causas.html	0,56 %	—	0	—
+/blog/codornices-primeros-siete-dias.html	sitemap	986	/blog/errores-pollitos-al-nacer.html	1,38 %	—	0	—
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	sitemap	973	/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	0,31 %	—	0	—
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	sitemap	1417	/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	2,17 %	S42	0	—
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	sitemap	943	/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	0,38 %	—	0	—
+/blog/codornices-senales-enfermedad.html	sitemap	538	/blog/gallo-revision-salud.html	0,71 %	—	0	—
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	sitemap	1334	/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	2,17 %	S42	0	—
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	sitemap	1262	/blog/codornices-10-errores-principiantes-primer-lote.html	0,30 %	—	0	—
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	sitemap	949	/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	0,22 %	—	0	—
+/blog/cojera-gallinas-causas-revision.html	sitemap	839	/blog/coriza-infecciosa-moquillo-ojos.html	0,45 %	—	0	—
+/blog/colera-aviar-gallinas.html	sitemap	636	/blog/colibacilosis-aves.html	0,62 %	—	0	—
+/blog/colibacilosis-aves.html	sitemap	684	/blog/viruela-aviar-gallinas.html	0,99 %	—	0	—
+/blog/comedero-para-pollitos-como-elegir.html	sitemap	600	/blog/mezclar-pienso-maiz-proporciones.html	0,22 %	—	0	—
+/blog/como-elegir-incubadora.html	sitemap	766	/blog/gallo-necesario-huevos.html	0,95 %	—	0	Grok y #931. Se conservan los enlaces indirectos.
+/blog/comprar-huevos-fertiles-envio.html	sitemap	774	/blog/ovoscopia-huevos-fertilizados.html	0,17 %	—	0	—
+/blog/conejos-10-errores-principiantes-granja-conejos.html	sitemap	786	/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	1,54 %	P26	0	—
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	sitemap	1258	/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	1,59 %	P44, S08, S17	0	—
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	sitemap	1208	/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	0,49 %	—	0	—
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	sitemap	922	/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	1,91 %	S52, S53	0	—
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	sitemap	955	/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	0,92 %	—	0	—
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	sitemap	1487	/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	1,51 %	P43, S06	0	—
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	sitemap	1123	/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	1,41 %	—	0	—
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	sitemap	1465	/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	1,31 %	P50, P80, S20, S43, S53	0	—
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	sitemap	1098	/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	3,94 %	E05, P65, P80, S03, S43	0	—
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	sitemap	874	/blog/conejos-10-errores-principiantes-granja-conejos.html	1,54 %	P26	0	—
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	sitemap	1372	/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	1,29 %	S17	0	—
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	sitemap	1308	/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	3,94 %	E05, P50, P65, S03, S20, S43	0	—
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	sitemap	1400	/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	1,51 %	P43, S06	0	—
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	sitemap	923	/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	1,91 %	S52	0	—
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	sitemap	927	/blog/guia-completa-cria-conejos-cunicultura.html	0,31 %	—	0	—
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	sitemap	1304	/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	1,59 %	P44, S08, S17	0	—
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	sitemap	922	/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	0,99 %	—	0	—
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	sitemap	1142	/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	0,99 %	—	0	—
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	sitemap	1163	/blog/conejos-10-errores-principiantes-granja-conejos.html	0,37 %	—	0	—
+/blog/construir-gallinero-casero.html	sitemap	776	/blog/fotoperiodo-gallinas-ponedoras.html	0,13 %	—	0	—
+/blog/conversion-alimenticia-pollos-engorde.html	sitemap	452	/blog/sacrificio-pollos-engorde-casa.html	0,14 %	—	0	—
+/blog/copas-lilclucker-bebedero-montaje-presion.html	sitemap	314	/blog/manna-pro-fresh-flakes-cama-pino-aves.html	2,91 %	—	0	—
+/blog/coriza-infecciosa-moquillo-ojos.html	sitemap	736	/blog/cojera-gallinas-causas-revision.html	0,45 %	—	0	—
+/blog/corral-anti-depredadores.html	sitemap	595	/blog/buche-agrio-impactado-revisarlo.html	0,08 %	—	0	—
+/blog/coste-mantener-10-gallinas.html	sitemap	541	/blog/margen-docena-recogida-reparto.html	0,65 %	—	0	—
+/blog/costo-granja-avicola.html	sitemap	762	/blog/negocio-kits-gallineros.html	0,88 %	—	0	—
+/blog/criar-codornices-desde-cero.html	sitemap	3095	/blog/registros-granja-avicola.html	0,69 %	—	0	—
+/blog/criar-gallinas-ponedoras-primer-huevo.html	sitemap	4402	/blog/codornices-primeros-siete-dias.html	0,13 %	—	0	—
+/blog/criar-pollitos-30-dias.html	sitemap	886	/blog/codornices-primeros-siete-dias.html	0,17 %	—	0	—
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	sitemap	2517	/blog/cuanto-cuesta-montar-granja-gallinas.html	0,07 %	—	0	—
+/blog/cuantas-gallinas-para-30-huevos.html	sitemap	679	/blog/precio-huevo-5-negocios.html	0,92 %	E19	0	—
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	sitemap	693	/calculadoras.html	1,34 %	—	0	—
+/blog/cuanto-cuesta-montar-granja-gallinas.html	sitemap	2924	/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	0,29 %	—	0	—
+/blog/cuanto-cuesta-producir-docena-huevos.html	sitemap	2908	/blog/empezar-con-10-gallinas-ponedoras.html	0,37 %	—	0	—
+/blog/cuanto-dura-un-saco-de-pienso.html	sitemap	685	/blog/reducir-desperdicio-pienso.html	0,20 %	—	0	—
+/blog/cuantos-nidales-para-gallinas.html	sitemap	775	/blog/huevos-sucios-evitar-limpiar.html	0,16 %	—	0	—
+/blog/cuarentena-gallinas-nuevas.html	sitemap	853	/blog/vacio-sanitario-gallinero.html	1,41 %	P11, P40	0	—
+/blog/cucaracha-dubia.html	sitemap	835	/blog/larva-mosca-domestica.html	0,78 %	—	0	—
+/blog/cuidados-codornices.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/densidad-pollos-engorde-metro.html	sitemap	444	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	1,26 %	—	0	—
+/blog/dos-gallos-gallinero.html	sitemap	491	/blog/gallinas-por-gallo.html	1,29 %	P71	0	—
+/blog/elegir-gallo-reproductor.html	sitemap	468	/blog/gallo-necesario-huevos.html	0,72 %	—	0	—
+/blog/empezar-con-10-gallinas-ponedoras.html	sitemap	2837	/blog/cuanto-cuesta-producir-docena-huevos.html	0,37 %	—	0	—
+/blog/enfermedad-marek-gallinas.html	sitemap	638	/enfermedades/marek.html	0,43 %	—	0	—
+/blog/enfermedad-newcastle-gallinas.html	sitemap	670	/blog/bronquitis-infecciosa-gallinas.html	0,99 %	—	0	—
+/blog/enfermedades-comunes-gallinas.html	sitemap	733	/blog/lombrices-gallinas.html	0,56 %	—	0	—
+/blog/enriquecimiento-gallinero-aburrimiento.html	sitemap	949	/blog/picaje-ponedoras.html	0,86 %	—	0	—
+/blog/errores-pollitos-al-nacer.html	sitemap	421	/blog/codornices-primeros-siete-dias.html	1,38 %	—	0	—
+/blog/espolones-gallo-cuidado-recorte.html	sitemap	526	/blog/gallo-revision-salud.html	0,93 %	—	0	—
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	sitemap	352	/blog/manna-pro-fresh-flakes-cama-pino-aves.html	2,56 %	—	0	—
+/blog/forraje-hidroponico-gallinas.html	sitemap	876	/blog/azolla-aves.html	0,26 %	—	0	—
+/blog/forraje-verde-hidroponico.html	sitemap	796	/blog/mosca-soldado-negra.html	0,60 %	—	0	—
+/blog/fotoperiodo-gallinas-ponedoras.html	sitemap	787	/blog/farm-innovators-hb-60p-bebedero-calefactable.html	0,36 %	—	0	—
+/blog/frio-pollos-engorde-calor-manejo.html	sitemap	625	/blog/errores-pollitos-al-nacer.html	0,58 %	—	0	—
+/blog/gallina-clueca-quitar-cluequez.html	sitemap	1230	/blog/acaros-piojos-cama-humeda.html	0,30 %	—	0	—
+/blog/gallina-clueca-vs-incubadora.html	sitemap	883	/curso.html	0,58 %	—	0	—
+/blog/gallinas-criollas.html	sitemap	1262	/blog/reposicion-descarte-tras-muda.html	0,68 %	P40, P41	0	—
+/blog/gallinas-de-guinea-pintadas.html	sitemap	1845	/blog/primer-huevo-pollitas-que-esperar.html	0,12 %	—	0	—
+/blog/gallinas-invierno-frio-luz-agua.html	sitemap	1021	/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	0,51 %	—	0	—
+/blog/gallinas-ponedoras.html	sitemap	24	/blog/salud.html	42,86 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/gallinas-por-gallo.html	sitemap	536	/blog/dos-gallos-gallinero.html	1,29 %	—	0	—
+/blog/gallinas-solo-maiz.html	sitemap	391	/blog/coste-mantener-10-gallinas.html	0,22 %	—	0	—
+/blog/gallinero-casero-medidas-plano-errores.html	sitemap	4152	/blog/grandpas-feeders-comedero-pedal-guia.html	0,18 %	—	0	—
+/blog/gallo-agresivo-personas.html	sitemap	460	/blog/dos-gallos-gallinero.html	0,86 %	P71	0	—
+/blog/gallo-necesario-huevos.html	sitemap	521	/blog/como-elegir-incubadora.html	0,95 %	—	0	—
+/blog/gallo-revision-salud.html	sitemap	461	/blog/espolones-gallo-cuidado-recorte.html	0,93 %	—	0	—
+/blog/gallo-viejo-relevo-reproductor.html	sitemap	507	/blog/elegir-gallo-reproductor.html	0,10 %	—	0	—
+/blog/gallos-calor-verano.html	sitemap	513	/blog/agua-verano-gallinas-calidad-cantidad.html	1,15 %	—	0	—
+/blog/gallos-frio-invierno.html	sitemap	484	/blog/codornices-calor-frio-ventilacion.html	0,57 %	—	0	—
+/blog/gallos.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/gansos-10-errores-principiantes-primer-lote.html	sitemap	756	/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	0,55 %	—	0	—
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	sitemap	1161	/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	0,99 %	—	0	—
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	sitemap	1382	/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	2,63 %	—	0	—
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	sitemap	1460	/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	2,63 %	P72, P77	0	—
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	sitemap	859	/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	0,65 %	—	0	—
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	sitemap	773	/blog/gallinas-invierno-frio-luz-agua.html	0,51 %	—	0	—
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	sitemap	1082	/blog/gansos-10-errores-principiantes-primer-lote.html	0,44 %	—	0	—
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	sitemap	1101	/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	0,30 %	—	0	—
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	sitemap	1021	/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	1,41 %	—	0	—
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	sitemap	1207	/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	0,33 %	—	0	—
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	sitemap	1202	/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	1,45 %	P15, P72, P77	0	—
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	sitemap	872	/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	1,33 %	—	0	—
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	sitemap	1334	/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	0,18 %	—	0	—
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	sitemap	1392	/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	0,12 %	—	0	—
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	sitemap	1420	/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	0,66 %	P15	0	—
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	sitemap	1087	/blog/gansos-10-errores-principiantes-primer-lote.html	0,55 %	—	0	—
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	sitemap	976	/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	0,31 %	—	0	—
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	sitemap	1607	/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	0,30 %	—	0	—
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	sitemap	846	/blog/gansos-10-errores-principiantes-primer-lote.html	0,51 %	—	0	—
+/blog/gastos-gallinero-registro-simple.html	sitemap	666	/blog/huevos-codorniz-recoger-limpiar-conservar.html	1,32 %	P61	0	—
+/blog/govee-h5075-higrometro-bluetooth-limites.html	sitemap	343	/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	2,64 %	—	0	—
+/blog/grandpas-feeders-comedero-pedal-guia.html	noindex	450	/blog/manna-pro-fresh-flakes-cama-pino-aves.html	1,74 %	—	0	—
+/blog/grillo-domestico-acheta.html	sitemap	707	/blog/lombriz-roja-californiana.html	1,53 %	E07	0	—
+/blog/gripe-aviar-gallinas.html	sitemap	840	/blog/enfermedad-newcastle-gallinas.html	0,54 %	—	0	—
+/blog/guia-completa-codornices-rentabilidad-negocio.html	sitemap	1284	/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	0,34 %	—	0	—
+/blog/guia-completa-cria-avestruces.html	sitemap	2582	/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	0,98 %	—	0	—
+/blog/guia-completa-cria-conejos-cunicultura.html	sitemap	1330	/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	0,90 %	—	0	—
+/blog/guia-completa-cria-gansos-ocas.html	sitemap	1255	/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	0,43 %	—	0	—
+/blog/guia-completa-cria-patos.html	sitemap	2502	/blog/guia-completa-cria-pavos.html	0,72 %	—	0	—
+/blog/guia-completa-cria-pavos.html	sitemap	2876	/blog/pavos-arranque-primera-semana-temperatura-agua.html	1,16 %	—	0	—
+/blog/gumboro-pollitos.html	sitemap	660	/blog/bronquitis-infecciosa-gallinas.html	1,31 %	—	0	—
+/blog/gusano-de-la-harina.html	sitemap	757	/blog/langosta-migratoria.html	0,70 %	—	0	—
+/blog/harris-farms-nurture-right-360-guia.html	sitemap	396	/blog/manna-pro-fresh-flakes-cama-pino-aves.html	2,05 %	—	0	—
+/blog/huevos-azules-verdes-razas.html	sitemap	815	/blog/agua-gallinas-ponedoras.html	0,07 %	—	0	—
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	sitemap	646	/blog/gastos-gallinero-registro-simple.html	1,32 %	P61	0	—
+/blog/huevos-doble-yema-raros.html	sitemap	922	/blog/ultimos-dias-incubacion-eclosion.html	0,19 %	—	0	—
+/blog/huevos-fertiles-guardar-antes-incubar.html	sitemap	945	/blog/volteo-huevos-incubadora.html	0,94 %	—	0	—
+/blog/huevos-sobrantes-que-hacer.html	sitemap	402	/blog/huevos-sucios-evitar-limpiar.html	2,96 %	—	0	—
+/blog/huevos-sucios-evitar-limpiar.html	sitemap	509	/blog/huevos-sobrantes-que-hacer.html	2,96 %	—	0	—
+/blog/incubacion-dia-a-dia.html	sitemap	798	/blog/acaros-piojos-cama-humeda.html	0,16 %	—	0	—
+/blog/incubacion.html	sitemap	26	/blog/salud.html	39,13 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	sitemap	3614	/blog/por-que-no-nacen-errores-incubacion.html	0,24 %	—	0	—
+/blog/	sitemap	29	/blog/salud.html	34,62 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/introducir-gallo-nuevo.html	sitemap	448	/blog/dos-gallos-gallinero.html	0,54 %	—	0	—
+/blog/juntar-pollitas-gallinas-adultas.html	sitemap	914	/razas/valenciana-chulilla.html	0,14 %	—	0	—
+/blog/langosta-migratoria.html	sitemap	686	/blog/gusano-de-la-harina.html	0,70 %	—	0	—
+/blog/laringotraqueitis-gallinas.html	sitemap	591	/blog/bronquitis-infecciosa-gallinas.html	1,54 %	—	0	—
+/blog/larva-mosca-domestica.html	sitemap	731	/blog/mosca-soldado-negra.html	0,87 %	—	0	—
+/blog/leer-etiqueta-pienso-aves.html	sitemap	747	/blog/pienso-iniciador-pollitos.html	0,36 %	—	0	—
+/blog/lenteja-de-agua-lemna.html	sitemap	748	/blog/azolla-aves.html	0,49 %	—	0	—
+/blog/levante-pollitas-0-18-semanas.html	sitemap	800	/blog/precio-huevo-5-negocios.html	0,78 %	—	0	—
+/blog/limpiar-desinfectar-incubadora-tandas.html	sitemap	528	/blog/volteo-huevos-incubadora.html	0,10 %	—	0	—
+/blog/lombrices-gallinas.html	sitemap	889	/blog/cuarentena-gallinas-nuevas.html	0,93 %	P11, P41	0	—
+/blog/lombriz-roja-californiana.html	sitemap	628	/blog/supergusano-zophobas.html	1,76 %	E07, S44	0	—
+/blog/malla-land-guard-media-pulgada-gallinero.html	sitemap	383	/blog/manna-pro-fresh-flakes-cama-pino-aves.html	2,09 %	—	0	—
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	sitemap	259	/blog/copas-lilclucker-bebedero-montaje-presion.html	2,91 %	—	0	—
+/blog/margen-docena-recogida-reparto.html	sitemap	548	/blog/pedidos-semanales-huevos-lista-espera.html	2,07 %	P82	0	—
+/blog/mejores-razas-gallinas-ponedoras.html	sitemap	536	/razas/leghorn.html	0,34 %	—	0	—
+/blog/mezclar-pienso-maiz-proporciones.html	sitemap	785	/blog/alimento-casero-vs-balanceado.html	0,54 %	—	0	—
+/blog/micoplasmosis-aviar.html	sitemap	660	/blog/laringotraqueitis-gallinas.html	0,49 %	—	0	—
+/blog/moringa-para-aves.html	sitemap	778	/blog/langosta-migratoria.html	0,21 %	—	0	—
+/blog/mosca-soldado-negra.html	sitemap	904	/blog/larva-mosca-domestica.html	0,87 %	—	0	—
+/blog/muda-gallinas-otono.html	sitemap	603	/razas/orpington.html	0,17 %	—	0	—
+/blog/negocio-gallinas-ornamentales.html	sitemap	601	/blog/calendario-vacunacion-gallinas.html	0,70 %	—	0	—
+/blog/negocio-gallinaza-compostada.html	sitemap	643	/blog/elegir-gallo-reproductor.html	0,09 %	—	0	—
+/blog/negocio-gallos-exposicion.html	sitemap	595	/blog/sexado-pollitos-gallo-gallina.html	0,53 %	—	0	—
+/blog/negocio-incubacion-por-encargo.html	sitemap	632	/blog/ovoscopia-huevos-fertilizados.html	0,47 %	—	0	—
+/blog/negocio-kits-gallineros.html	sitemap	621	/blog/costo-granja-avicola.html	0,88 %	—	0	—
+/blog/negocio-talleres-visitas-gallinas.html	sitemap	643	/blog/codornices-limpieza-cama.html	0,58 %	—	0	—
+/blog/negocio-venta-huevos-consumo.html	sitemap	736	/blog/margen-docena-recogida-reparto.html	1,19 %	P82	0	—
+/blog/negocio-venta-huevos-fertiles.html	sitemap	619	/blog/negocio-venta-huevos-consumo.html	0,82 %	—	0	—
+/blog/negocio-venta-pollitas-recria.html	sitemap	622	/razas/ameraucana.html	0,17 %	—	0	—
+/blog/negocio-venta-pollitos-genetica.html	sitemap	657	/blog/elegir-gallo-reproductor.html	0,63 %	—	0	—
+/blog/negocios-con-gallinas.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/nidos-gallinas-ponedoras.html	sitemap	844	/blog/malla-land-guard-media-pulgada-gallinero.html	0,66 %	—	0	—
+/blog/ovoscopia-huevos-fertilizados.html	sitemap	437	/blog/negocio-incubacion-por-encargo.html	0,47 %	—	0	—
+/blog/pagina-10.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-11.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-12.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-13.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-14.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-15.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-16.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-17.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-18.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-19.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-2.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-20.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-21.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-22.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-23.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-24.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-25.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-3.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-4.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-5.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-6.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-7.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-8.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/pagina-9.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Paginación reservada. Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	sitemap	1751	/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	1,58 %	—	0	—
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	sitemap	1944	/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	0,39 %	—	0	—
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	sitemap	1766	/blog/patos-deficiencia-niacina-patitos-prevencion.html	1,11 %	—	0	—
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	sitemap	1246	/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	0,50 %	—	0	—
+/blog/patos-costes-margen-engorde-carne-desplumado.html	sitemap	971	/blog/pavos-costes-reales-margen-lote-navidad.html	0,94 %	P69	0	—
+/blog/patos-costes-margen-venta-huevos-pato.html	sitemap	986	/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	0,92 %	—	0	—
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	sitemap	1560	/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	1,11 %	—	0	—
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	sitemap	1189	/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	1,27 %	—	0	—
+/blog/patos-errores-comunes-agua-pienso-cama.html	sitemap	971	/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	0,93 %	—	0	—
+/blog/patos-espacio-refugio-cercados-depredadores.html	sitemap	1476	/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	0,92 %	—	0	—
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	sitemap	1102	/blog/patos-errores-comunes-agua-pienso-cama.html	0,93 %	—	0	—
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	sitemap	1077	/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	2,36 %	E13, P53, S30	0	—
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	sitemap	1274	/blog/pavos-incubacion-28-dias-temperatura-humedad.html	1,32 %	—	0	—
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	sitemap	1408	/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	0,56 %	—	0	—
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	sitemap	1166	/blog/patos-deficiencia-niacina-patitos-prevencion.html	0,45 %	—	0	—
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	sitemap	1706	/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	4,39 %	E20, P39, P66, S21, S26	0	—
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	sitemap	1734	/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	4,39 %	P39, P66, S21, S26	0	—
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	sitemap	1127	/blog/patos-costes-margen-venta-huevos-pato.html	0,92 %	—	0	—
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	sitemap	1127	/blog/patos-espacio-refugio-cercados-depredadores.html	0,55 %	—	0	—
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	sitemap	1766	/blog/pavos-arranque-primera-semana-temperatura-agua.html	1,31 %	E20, S45	0	—
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	sitemap	2130	/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	1,31 %	S45	0	—
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	sitemap	1597	/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	1,52 %	—	0	—
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	sitemap	1721	/blog/pavos-cama-viruta-humedad-pododermatitis.html	1,52 %	—	0	—
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	sitemap	1168	/blog/pavos-cama-viruta-humedad-pododermatitis.html	0,41 %	—	0	—
+/blog/pavos-costes-reales-margen-lote-navidad.html	sitemap	1092	/blog/patos-costes-margen-engorde-carne-desplumado.html	0,94 %	P69	0	—
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	sitemap	1696	/blog/patos-limpieza-cama-ventilacion-control-humedad.html	0,56 %	—	0	—
+/blog/pavos-errores-principiantes-primer-lote.html	sitemap	1012	/blog/pavos-problemas-patas-splay-leg-cojeras.html	1,67 %	S31	0	—
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	sitemap	1903	/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	0,82 %	—	0	—
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	sitemap	1085	/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	0,33 %	—	0	—
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	sitemap	1210	/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	0,38 %	—	0	—
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	sitemap	1450	/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	0,63 %	—	0	—
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	sitemap	1655	/blog/pavos-espacio-por-ave-nave-parque-cercado.html	0,82 %	—	0	—
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	sitemap	1311	/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	1,32 %	—	0	—
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	sitemap	1290	/blog/pavos-errores-principiantes-primer-lote.html	1,02 %	—	0	—
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	sitemap	1201	/blog/pavos-problemas-patas-splay-leg-cojeras.html	0,48 %	—	0	—
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	sitemap	1241	/blog/pavos-cama-viruta-humedad-pododermatitis.html	0,61 %	—	0	—
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	sitemap	1135	/blog/pavos-errores-principiantes-primer-lote.html	1,67 %	—	0	—
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	sitemap	1324	/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	0,63 %	—	0	—
+/blog/pedidos-semanales-huevos-lista-espera.html	sitemap	643	/blog/margen-docena-recogida-reparto.html	2,07 %	—	0	—
+/blog/peso-pollos-engorde-seguimiento.html	sitemap	449	/blog/codornices-no-ponen-causas.html	0,70 %	—	0	—
+/blog/picaje-ponedoras.html	sitemap	1074	/blog/enriquecimiento-gallinero-aburrimiento.html	0,86 %	—	0	—
+/blog/pienso-casero-gallinas-ponedoras.html	sitemap	2919	/blog/alimentacion-gallinas-por-etapas.html	0,09 %	—	0	—
+/blog/pienso-iniciador-pollitos.html	sitemap	924	/blog/leer-etiqueta-pienso-aves.html	0,36 %	—	0	—
+/blog/piojos-acaro-rojo-tabla.html	sitemap	534	/razas/welsummer.html	0,20 %	—	0	—
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	sitemap	3033	/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	0,18 %	—	0	—
+/blog/pollos-de-engorde.html	sitemap	14	/blog/salud.html	100,00 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/por-que-canta-gallo.html	sitemap	464	/blog/codornices-grupos-picaje.html	0,62 %	—	0	—
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	sitemap	3425	/blog/que-tiene-mi-gallina-guia-sintomas.html	0,19 %	—	0	—
+/blog/por-que-no-nacen-errores-incubacion.html	sitemap	3435	/blog/incubadora-casera-como-hacerla-y-que-funcione.html	0,24 %	—	0	—
+/blog/precio-huevo-5-negocios.html	sitemap	755	/blog/cuantas-gallinas-para-30-huevos.html	0,92 %	E19	0	—
+/blog/primer-huevo-pollitas-que-esperar.html	sitemap	694	/blog/sobras-cocina-gallinas.html	0,81 %	—	0	—
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	sitemap	2129	/blog/alimentacion-gallinas-por-etapas.html	0,53 %	—	0	—
+/blog/proteina.html	sitemap	896	/blog/azolla-aves.html	0,58 %	—	0	—
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	sitemap	5615	/normativa-avicola/index.html	0,27 %	—	0	—
+/blog/pullorosis-tifosis-salmonela.html	sitemap	838	/blog/micoplasmosis-aviar.html	0,41 %	—	0	—
+/blog/que-tiene-mi-gallina-guia-sintomas.html	sitemap	2521	/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	0,91 %	P37	0	Grok y #931. Se conservan los enlaces indirectos.
+/blog/ratas-gallinero-control-seguro.html	sitemap	997	/blog/larva-mosca-domestica.html	0,17 %	—	0	—
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	sitemap	938	/blog/densidad-pollos-engorde-metro.html	1,12 %	P67	0	—
+/blog/reducir-desperdicio-pienso.html	sitemap	861	/blog/alimentacion-gallinas-ponedoras.html	0,31 %	—	0	—
+/blog/registros-granja-avicola.html	sitemap	1047	/blog/renovar-lotes-ponedoras-pollos-engorde.html	1,19 %	—	0	—
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	sitemap	1003	/blog/registros-granja-avicola.html	1,19 %	—	0	—
+/blog/reposicion-descarte-tras-muda.html	sitemap	1407	/blog/gallinas-criollas.html	0,68 %	—	0	—
+/blog/sacrificio-pollos-engorde-casa.html	sitemap	977	/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	0,33 %	—	0	—
+/blog/salud.html	sitemap	14	/blog/pollos-de-engorde.html	100,00 %	—	0	Listado del blog. La coincidencia residual procede de la plantilla del archivo.
+/blog/sexado-pollitos-gallo-gallina.html	sitemap	944	/blog/negocio-gallos-exposicion.html	0,53 %	—	0	—
+/blog/sobras-cocina-gallinas.html	sitemap	676	/blog/primer-huevo-pollitas-que-esperar.html	0,81 %	—	0	—
+/blog/supergusano-zophobas.html	sitemap	770	/blog/lombriz-roja-californiana.html	1,76 %	E07, S44	0	—
+/blog/temperatura-humedad-incubar.html	sitemap	506	/guia-incubadora.html	1,03 %	—	0	—
+/blog/ultimos-dias-incubacion-eclosion.html	sitemap	655	/blog/peso-pollos-engorde-seguimiento.html	0,27 %	—	0	—
+/blog/vacio-sanitario-gallinero.html	sitemap	739	/blog/cuarentena-gallinas-nuevas.html	1,41 %	—	0	—
+/blog/ventilacion-amoniaco-gallinero.html	sitemap	3063	/medir/ventilacion-avicola.html	0,26 %	—	0	—
+/blog/viruela-aviar-gallinas.html	sitemap	653	/blog/colibacilosis-aves.html	0,99 %	—	0	—
+/blog/vitaminas-suplementos-gallinas.html	sitemap	983	/blog/calendario-vacunacion-gallinas.html	0,48 %	—	0	—
+/blog/volteo-huevos-incubadora.html	sitemap	465	/blog/temperatura-humedad-incubar.html	0,95 %	—	0	—
+/blog/yema-naranja-que-darles.html	sitemap	571	/blog/farm-innovators-hb-60p-bebedero-calefactable.html	0,11 %	—	0	—
+/calculadora/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/calculadora-espacio.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/calculadora-pienso.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/calculadora.html	sitemap	727	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	0,71 %	—	0	—
+/calculadoras.html	sitemap	526	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	1,34 %	—	0	—
+/comparativas.html	sitemap	412	/razas/mejores-razas-doble-proposito.html	2,13 %	—	0	—
+/concurso.html	noindex	15	—	—	—	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/condiciones-venta.html	sitemap	1152	/aviso-legal.html	1,40 %	—	0	—
+/contacto.html	sitemap	1461	/quienes-somos.html	0,45 %	—	0	Reserva #929.
+/cookies.html	sitemap	625	/privacidad.html	1,04 %	P42	0	—
+/criaderos.html	sitemap	13151	/normativa-avicola/index.html	0,02 %	—	0	—
+/cuenta.html	noindex	12	/quienes-somos.html	0,13 %	—	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/curso/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/curso.html	sitemap	511	/lecciones/l05a.html	4,61 %	P60	0	El curso recoge una presentación de la lección.
+/datos-del-lote/	sitemap	3078	/zona-academica-avicola/	0,71 %	—	0	—
+/descargas/	sitemap	707	/app.html	1,95 %	E08, E14, S41	0	—
+/ebooks/	sitemap	1508	/condiciones-venta.html	1,38 %	—	0	—
+/ebooks.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/acaro-rojo.html	sitemap	3397	/enfermedades/coriza.html	0,24 %	E22	0	—
+/enfermedades/bronquitis.html	noindex	625	/enfermedades/newcastle.html	1,13 %	—	0	—
+/enfermedades/carencias.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/categoria/carencias.html	noindex	0	—	—	—	0	Sin texto medible tras el filtro. Revisada como plantilla o página funcional.
+/enfermedades/categoria/digestivas.html	noindex	0	—	—	—	0	Sin texto medible tras el filtro. Revisada como plantilla o página funcional.
+/enfermedades/categoria/parasitarias.html	noindex	16	—	—	—	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/enfermedades/categoria/patas.html	noindex	0	—	—	—	0	Sin texto medible tras el filtro. Revisada como plantilla o página funcional.
+/enfermedades/categoria/pollitos.html	noindex	0	—	—	—	0	Sin texto medible tras el filtro. Revisada como plantilla o página funcional.
+/enfermedades/categoria/puesta.html	noindex	0	—	—	—	0	Sin texto medible tras el filtro. Revisada como plantilla o página funcional.
+/enfermedades/categoria/respiratorias.html	noindex	12	—	—	—	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/enfermedades/categoria/viricas.html	noindex	0	—	—	—	0	Sin texto medible tras el filtro. Revisada como plantilla o página funcional.
+/enfermedades/coccidiosis.html	sitemap	2479	/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	0,10 %	—	0	—
+/enfermedades/coriza.html	sitemap	315	/enfermedades/acaro-rojo.html	0,24 %	E22	0	—
+/enfermedades/digestivas.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/gripe-aviar.html	noindex	631	/enfermedades/newcastle.html	3,00 %	—	0	—
+/enfermedades/huevo-retenido.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/lombrices.html	noindex	612	/enfermedades/micoplasma.html	0,11 %	—	0	—
+/enfermedades/marek.html	noindex	629	/blog/enfermedad-marek-gallinas.html	0,43 %	—	0	—
+/enfermedades/micoplasma.html	noindex	579	/enfermedades/bronquitis.html	0,64 %	—	0	—
+/enfermedades/newcastle.html	noindex	536	/enfermedades/gripe-aviar.html	3,00 %	—	0	—
+/enfermedades/parte-observacion-lote.html	noindex	426	/app-codornices/huevos/	0,14 %	—	0	—
+/enfermedades/piojos.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/pododermatitis.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/pollitos.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/prolapso.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades/sarna-patas.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/enfermedades.html	sitemap	784	/blog/buche-agrio-impactado-revisarlo.html	0,22 %	—	0	—
+/examen-final.html	noindex	0	—	—	—	0	Sin texto medible tras el filtro. Revisada como plantilla o página funcional.
+/faq.html	sitemap	1143	/guia-espacio.html	1,45 %	—	0	—
+/guia-empezar.html	sitemap	859	/youtube/alimentacion.html	0,21 %	—	0	—
+/guia-espacio.html	sitemap	709	/faq.html	1,45 %	—	0	—
+/guia-incubadora.html	sitemap	693	/blog/temperatura-humedad-incubar.html	1,03 %	—	0	—
+/guias.html	sitemap	537	/	0,17 %	—	0	—
+/hoja-registro-puesta.html	sitemap	605	/youtube/alimentacion.html	0,34 %	—	0	—
+/incubadora/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/	sitemap	1330	/curso.html	0,45 %	—	0	—
+/juegos/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/juegos.html	noindex	132	/faq.html	0,08 %	—	0	—
+/l01/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l02/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l03/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l04a/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l04b/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l05a/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l05b/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l05c/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l06a/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l06b/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/l06c/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/leccion.html	noindex	3	—	—	—	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/lecciones/l01.html	sitemap	3323	/lecciones/l02.html	0,29 %	E16	0	—
+/lecciones/l02.html	sitemap	441	/curso.html	0,75 %	E16	0	—
+/lecciones/l03.html	sitemap	1082	/lecciones/l02.html	0,67 %	E16	0	—
+/lecciones/l04a.html	sitemap	410	/curso.html	0,66 %	—	0	—
+/lecciones/l04b.html	sitemap	2561	/curso.html	0,20 %	—	0	—
+/lecciones/l05a.html	fuera del sitemap	44	/lecciones/l05b.html	13,46 %	P60	0	Reserva #929. El curso recoge una presentación de la lección. Texto corto. La proporción de palabras compartidas es poco representativa.
+/lecciones/l05b.html	fuera del sitemap	24	/lecciones/l05a.html	13,46 %	—	0	Reserva #929. El curso recoge una presentación de la lección. Texto corto. La proporción de palabras compartidas es poco representativa.
+/lecciones/l05c.html	noindex	35	/lecciones/l06c.html	20,83 %	E21	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/lecciones/l06a.html	noindex	37	/lecciones/l06c.html	20,00 %	E21	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/lecciones/l06b.html	noindex	32	/lecciones/l06c.html	22,22 %	E21	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/lecciones/l06c.html	noindex	35	/lecciones/l06b.html	22,22 %	E21	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/lista.html	noindex	101	/registro.html	5,76 %	—	0	—
+/material-profesional/alimentacion-automatica.html	sitemap	2517	/normativa-avicola/index.html	0,10 %	—	0	—
+/medir/desperdicio-pienso.html	noindex	544	/medir/ventilacion-avicola.html	1,50 %	E11, S54	0	—
+/medir/ventilacion-avicola.html	noindex	844	/medir/desperdicio-pienso.html	1,50 %	E11, S54	0	—
+/normativa-avicola/index.html	sitemap	3480	/blog/criar-codornices-desde-cero.html	0,43 %	—	0	—
+/noticias/america-328-millones-aves-noviembre.html	sitemap	492	/noticias/peru-ecuador-lluvias-granjas.html	1,46 %	—	0	—
+/noticias/ayudas-salmonela-andalucia.html	sitemap	443	/noticias/pollitas-record-minimo.html	0,24 %	—	0	—
+/noticias/gripe-aviar-nuevas-zonas.html	sitemap	358	/blog/alimentacion-gallinas-por-etapas.html	0,20 %	—	0	—
+/noticias/gripe-aviar-santona.html	sitemap	472	/noticias/america-328-millones-aves-noviembre.html	0,74 %	—	0	—
+/noticias/huevo-colombia-carton-barato.html	sitemap	525	/noticias/huevo-mexico-navidad.html	1,61 %	—	0	—
+/noticias/huevo-mexico-navidad.html	sitemap	432	/noticias/huevo-colombia-carton-barato.html	1,61 %	—	0	—
+/noticias/	sitemap	310	/blog/NOTICIAS.html	1,31 %	—	0	—
+/noticias/los-angeles-gripe-aviar-mercados.html	sitemap	460	/noticias/yucatan-fin-cuarentena-gripe-aviar.html	2,29 %	—	0	—
+/noticias/peru-ecuador-lluvias-granjas.html	sitemap	633	/noticias/america-328-millones-aves-noviembre.html	1,46 %	—	0	—
+/noticias/pollitas-record-minimo.html	sitemap	419	/noticias/yucatan-fin-cuarentena-gripe-aviar.html	0,87 %	—	0	—
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	sitemap	398	/noticias/los-angeles-gripe-aviar-mercados.html	2,29 %	—	0	—
+/panel.html	noindex	35	—	—	—	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/pollos/arbor-acres-plus.html	sitemap	1533	/pollos/indian-river.html	1,02 %	P51, P76	0	—
+/pollos/cobb-500.html	sitemap	4825	/pollos/arbor-acres-plus.html	0,54 %	E25, P49, P78	0	—
+/pollos/hubbard-efficiency-plus.html	sitemap	4247	/pollos/indian-river.html	0,63 %	E25, P21, P78, P79	0	—
+/pollos/hubbard-redbro-ja57.html	sitemap	3570	/pollos/cobb-500.html	0,24 %	—	0	—
+/pollos/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/pollos/indian-river.html	sitemap	798	/pollos/arbor-acres-plus.html	1,02 %	E25, P21, P49, P79	0	—
+/pollos/kuroiler.html	sitemap	2272	/razas/rhode-island-red.html	0,21 %	—	0	—
+/pollos/ross-708.html	sitemap	3009	/pollos/arbor-acres-plus.html	0,78 %	P51, P76	0	—
+/pollos/sasso.html	sitemap	1618	/pollos/indian-river.html	0,30 %	—	0	—
+/pollos-engorde.html	sitemap	808	/razas/gallina-extremena-azul.html	0,07 %	—	0	—
+/preguntas/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/preguntas.html	noindex	337	/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	0,05 %	—	0	—
+/premium.html	sitemap	791	/privacidad.html	0,53 %	—	0	—
+/privacidad.html	sitemap	1800	/cookies.html	1,04 %	P42	0	—
+/producto/alfombrilla.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/anillas.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/app-pollos-engorde.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/bascula.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/bebedero-campana.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/bombilla.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/comedero-tolva.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/comedero.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/corralito.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/criadora-calor.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/curso-avicultura.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/ebook-guia-avicultura.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/incubadora-24egg-dual.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/incubadora-wonegg-48.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/medidorph.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/suplemento.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/producto/termohigrometro.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/quienes-somos.html	sitemap	794	/aviso-legal.html	0,81 %	—	0	—
+/razas/ameraucana.html	sitemap	772	/razas/buckeye.html	3,03 %	E12, E24	0	Carácter pendiente de respaldo.
+/razas/ancona.html	sitemap	720	/razas/dominique.html	3,98 %	E12, E15, E24, S33, S46	2	Se precisa el aspecto físico y el carácter con datos de la misma ficha.
+/razas/andaluza-azul.html	sitemap	647	/razas/menorquina.html	4,54 %	P06	0	—
+/razas/araucana.html	sitemap	791	/razas/australorp.html	2,97 %	P05, P25	0	—
+/razas/australorp.html	sitemap	655	/razas/sussex.html	5,39 %	E06, P28, P31, P57, S27, S34, S56	0	—
+/razas/ayam-cemani.html	sitemap	608	/razas/jersey-giant.html	2,85 %	P24, S35, S36	0	—
+/razas/barnevelder.html	sitemap	588	/razas/welsummer.html	3,48 %	—	0	—
+/razas/bielefelder.html	sitemap	785	/razas/gallina-surena.html	1,40 %	—	0	—
+/razas/brahma.html	sitemap	837	/razas/australorp.html	2,73 %	—	0	—
+/razas/bresse.html	sitemap	734	/razas/gallina-surena.html	2,67 %	S25, S57	0	—
+/razas/buckeye.html	sitemap	861	/razas/chantecler.html	4,74 %	E12, E15, E24, S15, S24, S33	2	Se precisa el aspecto físico y el carácter con datos de la misma ficha.
+/razas/canela-preta.html	sitemap	2369	/razas/peloco.html	0,53 %	—	0	—
+/razas/caneluda-do-catole.html	sitemap	2111	/razas/peloco.html	0,53 %	—	0	—
+/razas/castellana-negra.html	sitemap	742	/razas/eivissenca.html	5,69 %	P30, P35, P55, P70, P73, P81, S47, S58	0	—
+/razas/chantecler.html	sitemap	675	/razas/buckeye.html	4,74 %	E12, E15, E24, S24, S33	1	Se precisa el aspecto físico con datos de la misma ficha. Carácter pendiente de respaldo.
+/razas/cochinchina.html	sitemap	628	/razas/australorp.html	4,87 %	—	0	—
+/razas/combatiente-espanol.html	sitemap	904	/razas/gallina-extremena-azul.html	2,52 %	S16	0	—
+/razas/cornish.html	sitemap	1351	/razas/cubalaya.html	3,39 %	E12	0	—
+/razas/cream-legbar.html	sitemap	952	/razas/welsummer.html	2,18 %	—	0	—
+/razas/cubalaya.html	sitemap	1300	/razas/cornish.html	3,39 %	E12	0	—
+/razas/cuello-desnudo.html	sitemap	764	/razas/rhode-island-red.html	4,22 %	P02, P45, S37, S48	0	—
+/razas/delaware.html	sitemap	787	/razas/galina-de-mos.html	2,10 %	E12	0	—
+/razas/dominique.html	sitemap	565	/razas/dorking.html	4,84 %	E12, E15, E24, S24, S33, S55	2	Se precisa el aspecto físico y el carácter con datos de la misma ficha.
+/razas/dorking.html	sitemap	696	/razas/dominique.html	4,84 %	E12, E15, E24, S24, S28, S33, S55	2	Se precisa el aspecto físico y el carácter con datos de la misma ficha.
+/razas/eivissenca.html	sitemap	504	/razas/mallorquina.html	7,21 %	P14, P19, P33, P38, P46, P59, P73, P74, S09, S11, S58, S59	0	—
+/razas/espanola-cara-blanca.html	sitemap	771	/razas/bresse.html	2,30 %	S38, S49	0	—
+/razas/euskal-oiloa.html	sitemap	1182	/razas/galina-de-mos.html	4,21 %	E12, P09	0	—
+/razas/faverolles.html	sitemap	824	/razas/australorp.html	4,12 %	P31, S60	0	—
+/razas/galina-de-mos.html	sitemap	1246	/razas/euskal-oiloa.html	4,21 %	E12, P09	0	—
+/razas/gallina-del-sobrarbe.html	sitemap	825	/razas/eivissenca.html	6,23 %	P14, P54, P55, P56, P59, P75, S07, S11, S47	0	—
+/razas/gallina-empordanesa.html	sitemap	663	/razas/islandesa.html	0,82 %	—	0	—
+/razas/gallina-extremena-azul.html	sitemap	647	/razas/combatiente-espanol.html	2,52 %	S19	0	—
+/razas/gallina-surena.html	sitemap	686	/razas/bresse.html	2,67 %	—	0	—
+/razas/hamburgo.html	sitemap	797	/razas/leghorn.html	6,67 %	P07, P16, P34, P64, S10	0	—
+/razas/houdan.html	sitemap	718	/razas/polaca.html	4,09 %	E12, E15, E24, S24, S33	1	Se precisa el aspecto físico con datos de la misma ficha. Carácter pendiente de respaldo.
+/razas/huevos-por-color.html	sitemap	1109	/razas.html	6,45 %	P01, P03, P04, P05, P10, P12, P17, P19, P22, P23, P24, P25, P27, P28, P30, P35, P36, P58, S29, S36, S59, S61	0	—
+/razas/indio-gigante.html	sitemap	784	/razas/gallina-surena.html	1,69 %	—	0	—
+/razas/islandesa.html	sitemap	761	/razas/dominique.html	4,16 %	E12, E15, E24, S15, S24, S33	2	Se precisa el aspecto físico y el carácter con datos de la misma ficha.
+/razas/jersey-giant.html	sitemap	565	/razas/faverolles.html	3,84 %	S60	0	—
+/razas/leghorn.html	sitemap	741	/razas/hamburgo.html	6,67 %	P34, P57, P64, S10	0	—
+/razas/mallorquina.html	sitemap	840	/razas/eivissenca.html	7,21 %	P22, P33, P46, P54, P63, P75, P81, S07, S09, S47	0	—
+/razas/marans.html	sitemap	716	/razas/welsummer.html	3,04 %	P27, P36, S13	0	—
+/razas/mejores-razas-clima-calido.html	sitemap	1025	/razas.html	3,81 %	P02, P06, P07, P13, P16, P18, P20, P45, P62, S18, S22, S37, S39, S40, S48, S50	0	—
+/razas/mejores-razas-doble-proposito.html	sitemap	670	/razas/mejores-razas-patio-pequeno.html	4,44 %	—	0	—
+/razas/mejores-razas-patio-pequeno.html	sitemap	676	/razas/mejores-razas-doble-proposito.html	4,44 %	P32, P47	0	—
+/razas/menorquina.html	sitemap	669	/razas/andaluza-azul.html	4,54 %	P17, P18, P62	0	—
+/razas/murciana.html	sitemap	800	/razas/gallina-del-sobrarbe.html	4,40 %	P03, P10, P38, P56, P63, P70, P83	0	—
+/razas/new-hampshire.html	sitemap	933	/razas/australorp.html	4,65 %	E06, P20, P31, S34, S56	0	—
+/razas/orpington.html	sitemap	686	/razas/sussex.html	5,88 %	—	0	—
+/razas/pedresa.html	sitemap	540	/razas/eivissenca.html	6,38 %	P23, P74, P83	0	—
+/razas/peloco.html	sitemap	2454	/razas/huevos-por-color.html	0,60 %	P12	0	—
+/razas/penedesenca.html	sitemap	1494	/razas/cubalaya.html	2,10 %	E12, P01, S29, S40, S62	0	—
+/razas/pita-pinta-asturiana.html	sitemap	1237	/razas/galina-de-mos.html	2,62 %	E12	0	—
+/razas/plymouth-rock.html	sitemap	616	/razas/sussex.html	6,84 %	P52	0	—
+/razas/polaca.html	sitemap	737	/razas/houdan.html	4,09 %	E12, E15, E24, S28, S33	1	Se precisa el aspecto físico con datos de la misma ficha. Carácter pendiente de respaldo.
+/razas/prat.html	sitemap	737	/razas/menorquina.html	3,96 %	P13	0	—
+/razas/rhode-island-red.html	sitemap	742	/razas/plymouth-rock.html	5,51 %	—	0	—
+/razas/sebright.html	sitemap	636	/razas/mejores-razas-patio-pequeno.html	2,95 %	P32	0	—
+/razas/sedosa-silkie.html	sitemap	680	/razas/mejores-razas-patio-pequeno.html	2,97 %	P58	0	—
+/razas/serama.html	sitemap	644	/razas/mejores-razas-patio-pequeno.html	2,78 %	P47	0	—
+/razas/sussex.html	sitemap	607	/razas/plymouth-rock.html	6,84 %	P52	0	—
+/razas/utrerana.html	sitemap	1237	/razas/cubalaya.html	3,30 %	E12, P04, S39	0	—
+/razas/valenciana-chulilla.html	sitemap	618	/razas.html	0,67 %	—	0	—
+/razas/welsummer.html	sitemap	535	/razas/barnevelder.html	3,48 %	—	0	—
+/razas/wyandotte.html	sitemap	840	/razas/plymouth-rock.html	3,76 %	E06, P31, S27, S34, S56	0	—
+/razas.html	sitemap	3371	/razas/huevos-por-color.html	6,45 %	E17, E18, S12, S13, S16, S18, S19, S22, S25, S35, S38, S46, S48, S49, S50, S57, S61, S62	0	—
+/recomendados/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/registro/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/registro-codorniz-carne.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/registro-codorniz-huevos.html	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/registro.html	noindex	54	/lista.html	5,76 %	—	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/test-razas.html	sitemap	399	/razas.html	0,82 %	E17, E18, S12	0	—
+/tienda.html	noindex	19	—	—	—	0	Texto corto. La proporción de palabras compartidas es poco representativa.
+/videos.html	sitemap	1357	/ayudas/	0,08 %	—	0	—
+/whatsapp/	redirección	0	—	—	—	0	Sin cuerpo editorial directo.
+/youtube/alimentacion.html	sitemap	585	/blog/costo-granja-avicola.html	0,45 %	—	0	—
+/youtube/costes.html	sitemap	509	/blog/negocio-venta-huevos-consumo.html	0,73 %	—	0	—
+/youtube/incubacion.html	sitemap	655	/blog/volteo-huevos-incubadora.html	0,82 %	—	0	—
+/youtube/	sitemap	595	/blog/avestruces-cria-polluelos-primeros-90-dias.html	0,04 %	—	0	—
+/youtube/puesta.html	sitemap	607	/blog/gallinas-invierno-frio-luz-agua.html	0,31 %	—	0	—
+/zona-academica-avicola/	sitemap	2050	/datos-del-lote/	0,71 %	—	0	—

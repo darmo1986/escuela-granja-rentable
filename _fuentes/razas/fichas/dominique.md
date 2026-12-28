@@ -39,11 +39,11 @@ Comparte las barras del plumaje con la Plymouth Rock barrada. Antes de comprar m
 
 ### Carácter
 
-La ficha no describe el carácter en un apartado propio.
+La Dominique suele ser tranquila y adaptable. La tendencia a incubar varía entre líneas.
 
 ### Aspecto físico
 
-La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+La Dominique combina el plumaje barrado con una cresta rosa de perfil bajo.
 
 ### Sensibilidad a enfermedades
 

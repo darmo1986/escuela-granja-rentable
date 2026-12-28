@@ -39,11 +39,11 @@ Si quieres huevos blancos, compárala con la Leghorn. Si lo que te atrae es el d
 
 ### Carácter
 
-La ficha no describe el carácter en un apartado propio.
+Es una ponedora activa y exploradora que recorre el corral.
 
 ### Aspecto físico
 
-La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+La Ancona tiene plumaje negro moteado de blanco. La cresta puede ser simple o rosa.
 
 ### Sensibilidad a enfermedades
 

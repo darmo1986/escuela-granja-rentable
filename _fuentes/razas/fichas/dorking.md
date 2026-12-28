@@ -39,11 +39,11 @@ Compárala con Sussex si buscas una raza inglesa de uso mixto. Los cinco dedos s
 
 ### Carácter
 
-La ficha no describe el carácter en un apartado propio.
+Las gallinas Dorking suelen ser tranquilas y buenas madres.
 
 ### Aspecto físico
 
-La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+La Dorking es un ave pesada de cinco dedos. Algunas variedades tienen cresta simple.
 
 ### Sensibilidad a enfermedades
 

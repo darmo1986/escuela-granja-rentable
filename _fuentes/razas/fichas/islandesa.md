@@ -39,11 +39,11 @@ No hay un plumaje único que demuestre el origen. Antes de comprar huevos férti
 
 ### Carácter
 
-La ficha no describe el carácter en un apartado propio.
+La islandesa es activa, explora el terreno en busca de alimento y puede volar.
 
 ### Aspecto físico
 
-La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+El plumaje de la gallina islandesa es variado. Por sí solo, el color no acredita su origen.
 
 ### Sensibilidad a enfermedades
 
