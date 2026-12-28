@@ -47,7 +47,7 @@ function fotoReducida(file,cb){const img=new Image();const rd=new FileReader();
     const c=document.createElement("canvas");c.width=w;c.height=h;c.getContext("2d").drawImage(img,0,0,w,h);cb(c.toDataURL("image/jpeg",0.7));};img.src=e.target.result;};
   rd.readAsDataURL(file);}
 function guardarAve(){
-  const num=$("f-num").value.trim();if(!num){alert("Ponle el número, que es su nombre en la app.");return;}
+  const num=$("f-num").value.trim();if(!num){alert("Escribe el número del ave para guardar su ficha.");return;}
   const fn=(cb)=>{const a=editId?ave(editId):{id:"a"+Date.now(),notas:[]};
     Object.assign(a,{numero:num,sexo:$("f-sexo").value,raza:$("f-raza").value,linea:$("f-linea").value,
       anilla:$("f-anilla").value.trim(),fnac:$("f-fnac").value,padre:$("f-padre").value||null,madre:$("f-madre").value||null});
@@ -61,7 +61,7 @@ function guardarAve(){
 function limpiarFormAve(){$("f-num").value="";$("f-anilla").value="";$("f-fnac").value="";$("f-nota").value="";$("f-foto").value="";$("tFormAve").textContent="Añadir ave nueva";$("btnCancAve").style.display="none";}
 function cancelarEdAve(){editId=null;limpiarFormAve();}
 function editarAve(id){const a=ave(id);if(!a)return;editId=id;$("f-num").value=a.numero;$("f-sexo").value=a.sexo;$("f-raza").value=a.raza;$("f-linea").value=a.linea||"";$("f-anilla").value=a.anilla||"";$("f-fnac").value=a.fnac||"";$("f-padre").value=a.padre||"";$("f-madre").value=a.madre||"";$("f-nota").value="";$("tFormAve").textContent="Editar ave Nº "+a.numero;$("btnCancAve").style.display="";window.scrollTo(0,document.querySelector("#tFormAve").offsetTop-60);}
-function borrarAve(id){const a=ave(id);if(!a)return;if(!confirm("¿Borrar el ave Nº "+a.numero+" y sus huevos apuntados?"))return;
+function borrarAve(id){const a=ave(id);if(!a)return;if(!confirm("¿Borrar la ficha del ave Nº "+a.numero+" y sus registros de puesta? Si figura como padre o madre en otras fichas, también se quitará ese vínculo."))return;
   DB.aves=DB.aves.filter(x=>x.id!==id);DB.puestas=DB.puestas.filter(p=>p.ave!==id);
   DB.aves.forEach(x=>{if(x.padre===id)x.padre=null;if(x.madre===id)x.madre=null;});guardar();refrescar();}
 function fichaHTML(a,conBotones){
@@ -84,7 +84,7 @@ function addNotaAve(id){const t=prompt("Nota para el ave Nº "+ave(id).numero+" 
 function borrarNotaAve(id,i){ave(id).notas.splice(i,1);guardar();refrescar();}
 function guardarLinea(){const n=$("n-linea").value.trim();if(!n){alert("Ponle un nombre a la línea.");return;}
   if(linDe(n)){alert("Esa línea ya existe.");return;}DB.lineas.push({nombre:n,color:$("n-color").value});$("n-linea").value="";guardar();refrescar();}
-function borrarLinea(n){if(DB.aves.some(a=>a.linea===n)){alert("Hay aves con esa línea, no se puede borrar.");return;}DB.lineas=DB.lineas.filter(l=>l.nombre!==n);guardar();refrescar();}
+function borrarLinea(n){if(DB.aves.some(a=>a.linea===n)){alert("No se puede borrar esta línea de sangre porque tiene aves asignadas.");return;}DB.lineas=DB.lineas.filter(l=>l.nombre!==n);guardar();refrescar();}
 function listarLineas(){$("listaLineas").innerHTML=DB.lineas.map((l,i)=>'<div class="aviso"><span class="dot" style="background:'+l.color+'"></span> <b>'+esc(l.nombre)+"</b> · "+DB.aves.filter(a=>a.linea===l.nombre).length+' aves <button class="btn peq dan" onclick="borrarLinea(DB.lineas['+i+'].nombre)">quitar</button></div>').join("")||"(sin líneas)";}
 
 /* ---------- copia ---------- */
@@ -159,7 +159,7 @@ function guardarPuesta(){const hoy=fechaPuestaMostrada||hoyISO();const entradas=
   entradas.forEach(i=>{const v=i.value===""?null:+i.value;
     DB.puestas=DB.puestas.filter(p=>!(p.ave===i.dataset.ave&&p.f===hoy));
     if(v!==null&&v>=0)DB.puestas.push({ave:i.dataset.ave,f:hoy,n:v});});
-  guardar();refrescar();alert("Huevos de hoy guardados.");}
+  guardar();refrescar();alert("Datos de puesta guardados.");}
 function puestaStats(){
   const iniM=mesISO()+"-01",iniA=ano()+"-01-01";
   $("kpiGranja").innerHTML="<div><b>"+huevosTotal(hoyISO(),hoyISO())+"</b>hoy</div><div><b>"+huevosTotal(iniM,null)+"</b>este mes</div><div><b>"+huevosTotal(iniA,null)+"</b>este año</div><div><b>"+DB.aves.filter(a=>a.sexo==="gallina").length+"</b>gallinas</div>";
