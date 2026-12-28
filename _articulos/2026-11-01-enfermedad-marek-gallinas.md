@@ -1,6 +1,6 @@
 ---
 titulo: "Enfermedad de Marek: parálisis y tumores en gallinas"
-titulo_seo: "Enfermedad de Marek en gallinas: signos y prevención"
+titulo_seo: "Enfermedad de Marek: parálisis y tumores en gallinas"
 descripcion: "Enfermedad de Marek: la pata hacia delante y la otra hacia atrás. Qué es, cómo se contagia por el polvo y cómo prevenirla en tu gallinero."
 categoria: salud
 fecha: 2026-11-01
