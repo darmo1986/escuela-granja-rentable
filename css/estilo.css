@@ -150,11 +150,9 @@ main { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 18px 0 28
 .nav a.nav-wa { background: #fff; color: #075E54 !important; }
 .nav-extra { background: transparent; border: 2px solid rgba(255,255,255,.75); }
 /* El enlace de Spotify se superpone al de Noticias. Solo la imagen visible
-   debe recibir el clic. Las seis rutas reservadas mantienen su menú actual. */
+   debe recibir el clic. Las tres rutas reservadas mantienen su menú actual. */
 html:not(:has(head > link[rel="canonical"]:is(
-  [href$="/contacto.html"], [href$="/lecciones/l05a.html"], [href$="/lecciones/l05b.html"],
-  [href$="/tsr/tsr-bebederos-gallinas.html"], [href$="/tsr/tsr-comederos-antirratas.html"],
-  [href$="/tsr/tsr-incubacion-calor-pollitos.html"]
+  [href$="/contacto.html"], [href$="/lecciones/l05a.html"], [href$="/lecciones/l05b.html"]
 ))) :is(.gr-tira-banners-menu, .gr-tira-banners) {
   & .tb2 { animation-name: gr-enlace-podcast; }
   & .tb1:focus-visible { z-index: 1; }
@@ -1289,98 +1287,4 @@ a[data-social="tiktok"][hidden],
 li:has(> a[data-social="tiktok"][href="#tiktok-pendiente"]),
 li:has(> a[data-social="tiktok"][hidden]) {
   display: none !important;
-}
-
-/* Preferencias de cookies (enlace «Configurar cookies» del pie). Bloque de
-   Claude 2026-12-28 con las variables del sitio aplicadas por jefe maestro:
-   var(--gold) en el borde superior (como #cookie-banner) y var(--line) en el
-   separador de categorías. */
-#cookie-prefs {
-  position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  z-index: 70;
-  background: #ffffff;
-  border-top: 3px solid var(--gold);
-  box-shadow: 0 -4px 14px rgba(0,0,0,0.18);
-  padding: 20px 16px;
-  font-size: 0.95rem;
-  line-height: 1.45;
-  max-height: 90vh;
-  overflow: auto;
-}
-
-#cookie-prefs .prefs-inner {
-  max-width: 720px;
-  margin: 0 auto;
-  display: flex;
-  gap: 24px;
-  align-items: flex-start;
-  flex-wrap: wrap;
-}
-
-#cookie-prefs .prefs-main {
-  flex: 1 1 320px;
-}
-
-#cookie-prefs .prefs-title {
-  font-size: 1.05rem;
-  font-weight: 600;
-  margin: 0 0 8px;
-}
-
-#cookie-prefs .prefs-intro {
-  margin: 0 0 16px;
-}
-
-#cookie-prefs .prefs-cat {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  padding: 12px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-#cookie-prefs .prefs-cat:last-of-type {
-  border-bottom: 0;
-}
-
-#cookie-prefs .prefs-cat-label {
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-#cookie-prefs .prefs-cat-text {
-  flex: 1;
-  margin: 0;
-}
-
-#cookie-prefs .prefs-cat input[type="checkbox"] {
-  margin-top: 4px;
-  width: 18px;
-  height: 18px;
-}
-
-#cookie-prefs .prefs-cat input:disabled {
-  cursor: not-allowed;
-  opacity: 0.55;
-}
-
-#cookie-prefs .prefs-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-  margin-top: 16px;
-}
-
-#cookie-prefs .prefs-close {
-  background: none;
-  border: 0;
-  font-size: 1.4rem;
-  line-height: 1;
-  cursor: pointer;
-  padding: 0;
-  color: #555;
 }

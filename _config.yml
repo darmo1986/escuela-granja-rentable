@@ -30,6 +30,7 @@ exclude:
   - afiliados-condiciones.html
 
   - comparativas
+  - tsr
   - _articulos
   - blog/plantillas
   - blog/pruebas
