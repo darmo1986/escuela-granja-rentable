@@ -256,22 +256,73 @@ window.addEventListener('storage',e=>{
   if(!accepted){retirarPiloto();window.__adsLoaded=0;document.documentElement.classList.remove('ad-ok');if(window.__grAdTagStarted)location.reload();}
 });
 arrancarAnuncios();
-document.querySelectorAll('[data-cookie-config]').forEach(a=>a.addEventListener('click',e=>{
+
+/* El buscador de cabecera usa el índice público del blog, que resuelve ?q=. */
+const buscadorCabecera=document.getElementById('buscador-cabecera');
+if(buscadorCabecera){
+  buscadorCabecera.action=new URL(root+'blog/',location.href).toString();
+  buscadorCabecera.method='get';
+}
+
+/* Preferencias accesibles y persistentes; conserva CK y los valores si/no del banner. */
+let dialogoPreferenciasCookies=null;
+let enlacePreferenciasCookies=null;
+function crearDialogoPreferenciasCookies(){
+  const d=document.createElement('dialog');
+  d.id='cookie-preferences';
+  d.setAttribute('aria-labelledby','cookie-preferences-title');
+  d.setAttribute('aria-describedby','cookie-preferences-description');
+  d.style.cssText='box-sizing:border-box;width:38rem;max-width:calc(100% - 2rem);padding:1.25rem;border:1px solid #777;border-radius:1rem;background:#fff;color:#20251f;box-shadow:0 1rem 3rem rgba(0,0,0,.28);line-height:1.5';
+  d.innerHTML='<h2 id="cookie-preferences-title">Preferencias de cookies</h2>'+
+    '<p id="cookie-preferences-description">Elige si aceptas o rechazas la carga de anuncios descrita en el aviso del sitio. La elección se guarda en este navegador y puedes cambiarla desde este enlace.</p>'+
+    '<fieldset style="margin:1rem 0;padding:.75rem 1rem;border:1px solid #888;border-radius:.5rem">'+
+      '<legend>Tu elección</legend>'+
+      '<label style="display:block;margin:.4rem 0"><input type="radio" name="gr-cookie-preference" value="si"> Aceptar</label>'+
+      '<label style="display:block;margin:.4rem 0"><input type="radio" name="gr-cookie-preference" value="no"> Rechazar</label>'+
+    '</fieldset>'+
+    '<p data-cookie-status role="status" aria-live="polite"></p>'+
+    '<div style="display:flex;flex-wrap:wrap;gap:.5rem;align-items:center">'+
+      '<button type="button" class="btn gold" data-cookie-action="accept">Aceptar</button>'+
+      '<button type="button" class="btn sec" data-cookie-action="reject">Rechazar</button>'+
+      '<button type="button" class="btn" data-cookie-action="save">Guardar preferencias</button>'+
+      '<button type="button" class="btn sec" data-cookie-action="close">Cerrar</button>'+
+    '</div>';
+  d.addEventListener('click',e=>{
+    const button=e.target&&e.target.closest?e.target.closest('[data-cookie-action]'):null;
+    if(!button){if(e.target===d&&d.open)d.close();return;}
+    const action=button.dataset.cookieAction;
+    if(action==='close'){if(d.open)d.close();return;}
+    let choice=action==='accept'?'si':action==='reject'?'no':'';
+    if(action==='save'){
+      const selected=d.querySelector('input[name="gr-cookie-preference"]:checked');
+      if(!selected){d.querySelector('[data-cookie-status]').textContent='Selecciona Aceptar o Rechazar antes de guardar.';return;}
+      choice=selected.value;
+    }
+    if(choice!=='si'&&choice!=='no')return;
+    try{localStorage.setItem(CK,choice);}catch(err){d.querySelector('[data-cookie-status]').textContent='No se pudo guardar la elección en este navegador.';return;}
+    cerrarPregunta();
+    location.reload();
+  });
+  d.addEventListener('close',()=>{if(enlacePreferenciasCookies&&enlacePreferenciasCookies.isConnected)enlacePreferenciasCookies.focus();});
+  document.body.appendChild(d);
+  return d;
+}
+function abrirPreferenciasCookies(link){
+  enlacePreferenciasCookies=link;
+  if(!dialogoPreferenciasCookies)dialogoPreferenciasCookies=crearDialogoPreferenciasCookies();
+  let choice='';
+  try{choice=localStorage.getItem(CK)||'';}catch(err){}
+  dialogoPreferenciasCookies.querySelectorAll('input[name="gr-cookie-preference"]').forEach(input=>{input.checked=input.value===choice;});
+  const status=dialogoPreferenciasCookies.querySelector('[data-cookie-status]');
+  status.textContent=choice==='si'?'Elección guardada: Aceptar.':choice==='no'?'Elección guardada: Rechazar.':'Aún no hay una elección guardada.';
+  if(typeof dialogoPreferenciasCookies.showModal==='function')dialogoPreferenciasCookies.showModal();
+  else{dialogoPreferenciasCookies.setAttribute('open','');dialogoPreferenciasCookies.setAttribute('role','dialog');dialogoPreferenciasCookies.setAttribute('aria-modal','true');}
+  const current=dialogoPreferenciasCookies.querySelector('input[name="gr-cookie-preference"]:checked');
+  (current||dialogoPreferenciasCookies.querySelector('[data-cookie-action="accept"]')).focus();
+}
+document.querySelectorAll('[data-cookie-config]').forEach(link=>link.addEventListener('click',e=>{
   e.preventDefault();
-  if(esPremiumLocal()){alert('Con Premium esta web no carga anuncios.');return;}
-  if(!adsOn()){alert('Ahora mismo este sitio no usa cookies publicitarias.');return;}
-  localStorage.removeItem(CK);
-  retirarPiloto();
-  window.__adsLoaded=0;
-  document.documentElement.classList.remove('ad-ok');
-  try { sessionStorage.setItem('gr_pedir_cookies','1'); } catch(err){}
-  if(window.__grAdTagStarted){location.reload();return;}
-  if(!adsConfigured()){ alert('Ahora mismo este sitio no usa cookies publicitarias.'); return; }
-  const prev=document.getElementById('cookie-banner');
-  if(prev) prev.remove();
-  const note=document.getElementById('cookie-note');
-  if(note) note.remove();
-  banner();
+  abrirPreferenciasCookies(link);
 }));
 /* ── Progreso, lecciones nuevas (L05A–L06C) y tests ── */
 const passed=id=>!!(prog()[id]&&prog()[id].aprobado);
@@ -519,5 +570,4 @@ window.addEventListener('storage',function(event){if(event.key===PK||event.key==
   bindQuizzes();
 })();
 })();
-
 
