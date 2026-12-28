@@ -43,7 +43,7 @@ La ficha no describe el carácter en un apartado propio.
 
 ### Aspecto físico
 
-La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+La Houdan comparte el copete con la Polaca. También se distingue por la barba y los cinco dedos.
 
 ### Sensibilidad a enfermedades
 

@@ -43,7 +43,7 @@ La ficha no describe el carácter en un apartado propio.
 
 ### Aspecto físico
 
-La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+El gran copete distingue a la Polaca. Una de sus variedades combina plumaje negro y copete blanco.
 
 ### Sensibilidad a enfermedades
 

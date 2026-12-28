@@ -39,11 +39,11 @@ Si estás comparando Buckeye y Rhode Island Red, no te quedes con el color rojiz
 
 ### Carácter
 
-La ficha no describe el carácter en un apartado propio.
+La Buckeye es activa y necesita espacio para moverse. Algunas hembras se encluecan.
 
 ### Aspecto físico
 
-La ficha no trae una descripción física aparte de la aptitud y del color del huevo.
+En la Buckeye destacan el cuerpo ancho, el plumaje caoba y la cresta de guisante.
 
 ### Sensibilidad a enfermedades
 
