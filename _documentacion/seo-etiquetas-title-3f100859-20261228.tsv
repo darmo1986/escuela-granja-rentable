@@ -1,0 +1,548 @@
+Ruta	Estado	Título en main	Caracteres	H1 en main	Marca	Repeticiones literales en otros HTML	Repeticiones normalizadas en otros HTML	Título propuesto si cambia	Observación
+/	sitemap	Cómo criar gallinas y codornices rentables | Granja Rentable	60	Empieza tu granja con las cuentas claras.	Sufijo	0	0	—	La primera diapositiva aporta el H1. El título engloba también las guías de gallinas y codornices.
+/404.html	noindex	Página no encontrada | Granja Rentable	38	No encontramos esta página	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/app-codornices/carne/	sitemap	Codorniz japonesa: registro de engorde | Granja Rentable	56	Registro de codornices japonesas para carne	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/app-codornices/huevos/	sitemap	Codorniz japonesa: registro de puesta | Granja Rentable	55	Registro de codornices japonesas para huevos	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/app-gallinas/	sitemap	Gestión de Gallinas: huevos y gastos | Granja Rentable	54	🐔 Gestión de Gallinas	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/app.html	sitemap	Apps para gallinas, pollos y codornices | Granja Rentable	57	Apps profesionales para avicultura	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/app/	salto	Aplicaciones | Granja Rentable	30	—	Sufijo	0	0	—	Redirección a /app.html.
+/aviso-legal.html	sitemap	Aviso legal | Granja Rentable	29	Aviso legal	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/ayudas/	sitemap	Centro de ayuda de Granja Rentable	34	Centro de ayuda de Granja Rentable	Integrada	0	0	—	Marca integrada en el H1 y en el título. Añadir el sufijo la repetiría.
+/blog/	sitemap	Artículos de avicultura para tu granja | Granja Rentable	56	Artículos de avicultura	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/NOTICIAS.html	fuera	Cómo publicar una noticia del día | escuela-granja-rentable	59	escuela-granja-rentable / Cómo publicar una noticia del día	Nombre del repositorio	0	0	—	Pendiente de plantilla y publicación. El nombre del repositorio procede de Jekyll. Hay un H1 del sitio y otro del manual.
+/blog/acaros-piojos-cama-humeda.html	sitemap	Ácaros, piojos y cama húmeda en gallinas | Granja Rentable	58	Ácaros, piojos y cama húmeda en gallinas	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/agua-gallinas-ponedoras-bebederos.html	sitemap	Agua para gallinas ponedoras: bebederos y limpieza	50	Agua para gallinas: bebederos y limpieza	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/agua-gallinas-ponedoras.html	sitemap	Cómo medir el agua que usa tu lote de ponedoras	47	Cómo medir el agua que usa tu lote de ponedoras	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/agua-pollos-engorde-bebederos-manejo.html	sitemap	Agua en pollos de engorde: bebederos y manejo	45	Agua en pollos de engorde: bebederos y manejo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/agua-verano-gallinas-calidad-cantidad.html	sitemap	Cuánta agua necesita una gallina en verano | Granja Rentable	60	Agua en verano para gallinas: calidad y cantidad	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/ajo-cebolla-gallinas-limites.html	sitemap	Ajo y cebolla en gallinas: qué se sabe y qué evitar	51	Ajo y cebolla en gallinas: qué se sabe y qué evitar	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/alimentacion-aves-edades-mezcladas.html	sitemap	Cómo alimentar aves de distintas edades juntas	46	Cómo alimentar aves de distintas edades juntas	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/alimentacion-gallinas-ponedoras.html	sitemap	Qué comen las gallinas ponedoras: guía completa	47	Qué comen las gallinas ponedoras: guía completa	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/alimentacion-gallinas-por-etapas.html	sitemap	Alimentación de gallinas por etapas: pollitos y ponedoras	57	Alimentación de gallinas por etapas: pollitos y ponedoras	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/alimentacion-gallos-adultos.html	sitemap	Qué comen los gallos adultos: elegir su alimento	48	Qué comen los gallos adultos: elegir su alimento	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/alimentacion-pollos-engorde-fases.html	sitemap	Alimentación de pollos de engorde por fases	43	Alimentación de pollos de engorde por fases	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/alimentacion.html	sitemap	Alimentación | Artículos | Granja Rentable	42	Alimentación	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/alimento-casero-vs-balanceado.html	sitemap	Alimento casero o balanceado para gallinas ponedoras	52	Alimento casero o balanceado para gallinas ponedoras	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/almacenar-pienso-gallinas.html	sitemap	Cómo almacenar pienso para gallinas y pollos	44	Cómo almacenar pienso para gallinas y pollos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/aspergilosis-aves.html	sitemap	Aspergilosis en gallinas y pollitos: causas y prevención	56	Aspergilosis en aves: hongos, cama y dificultad respiratoria	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	sitemap	Alimentación de avestruces por etapas: proteína y fibra	55	Alimentación de avestruces por etapas: proteína y fibra	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	sitemap	Qué vende una granja de avestruces: carne, piel y plumas	56	Qué vende una granja de avestruces: carne, piel y plumas	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-cercados-altura-materiales-seguridad.html	sitemap	Cercados para avestruces: altura, materiales y seguridad	56	Cercados para avestruces: altura, materiales y seguridad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	sitemap	Avestruces ante lluvia, barro y frío: refugios y drenaje	56	Avestruces ante lluvia, barro y frío: refugios y drenaje	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	sitemap	Higiene y conservación de huevos fértiles de avestruz	53	Higiene y conservación de huevos fértiles de avestruz	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	sitemap	Cuidados de polluelos de avestruz de 0 a 90 días	48	Cuidados de polluelos de avestruz de 0 a 90 días	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	sitemap	Deformidades de patas en polluelos de avestruz: prevención	58	Deformidades de patas en polluelos de avestruz: prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	sitemap	Onfalitis y diarreas en polluelos de avestruz: prevención	57	Onfalitis y diarreas en polluelos de avestruz: prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	sitemap	Espacio para avestruces por etapa: criadora, engorde y cría	59	Espacio para avestruces por etapa: criadora y reproductores	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	sitemap	Alfalfa, forraje y grit en avestruces: evitar impactaciones	59	Alfalfa, forraje y grit en avestruces: evitar impactaciones	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	sitemap	Impactación gástrica en avestruces: causas y prevención	55	Impactación gástrica en avestruces: causas y prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	sitemap	Incubación de huevos de avestruz (42 días): guía práctica	57	Incubación de huevos de avestruz (42 días): guía práctica	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-inversion-inicial-costes-margen-real.html	sitemap	Inversión inicial, costes y margen real en avestruces	53	Inversión inicial, costes y margen real en avestruces	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	sitemap	Limpieza en avestruces: suelos y objetos extraños	49	Limpieza en avestruces: suelos y objetos extraños	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	sitemap	Seguridad al manejar avestruces: patadas y capucha	50	Seguridad al manejar avestruces: patadas y capucha	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	sitemap	Newcastle y gripe aviar en avestruces: alerta oficial	53	Newcastle y gripe aviar en avestruces: alerta oficial	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	sitemap	Parásitos en avestruces: Libyostrongylus y rotación	51	Parásitos en avestruces: Libyostrongylus y rotación	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	sitemap	Tríos reproductores de avestruz: celo, puesta y manejo	54	Tríos reproductores de avestruz: celo, puesta y manejo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	sitemap	Requisitos legales para criar avestruces y matadero	51	Requisitos legales para criar avestruces y matadero	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/azolla-aves.html	sitemap	Azolla para aves: peso fresco, proteína y restricciones	55	Azolla para aves: peso fresco, proteína y restricciones	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/bioseguridad-10-puntos-granja.html	sitemap	Bioseguridad avícola: 10 preguntas para revisar tu granja	57	Bioseguridad: 10 puntos para tu granja	Sin sufijo	0	0	—	10 apartados numerados.
+/blog/botiquin-gallinero-que-tener.html	sitemap	Botiquín del gallinero para la consulta veterinaria	51	Botiquín del gallinero para la consulta veterinaria	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	sitemap	Cómo ajustar la Brinsea EcoGlow 600 para pollitos	49	Cómo ajustar la Brinsea EcoGlow 600 para pollitos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/bronquitis-infecciosa-gallinas.html	sitemap	Bronquitis infecciosa: tos, huevos deformes y prevención	56	Bronquitis infecciosa en gallinas: signos y prevención	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/buche-agrio-impactado-revisarlo.html	sitemap	Buche agrio o impactado en gallinas: qué observar	49	Buche abultado en gallinas: qué observar sin tocarlo	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/calcio-grit-gallinas-diferencias.html	sitemap	Calcio y grit para gallinas: no son lo mismo	44	Calcio y grit para gallinas: no son lo mismo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	sitemap	Vacunación avícola: enfermedades y plan local	45	Vacunación avícola: enfermedades y plan local	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/calendario-vacunacion-gallinas.html	sitemap	Calendario de vacunación de ponedoras por lote	46	Calendario de vacunación de ponedoras por lote	Sin sufijo	0	0	—	Pendiente de enfoque. El texto explica cómo documentar fechas por lote. No incluye una pauta universal.
+/blog/calor-tropical-amoniaco-gallinero.html	sitemap	Calor tropical y amoníaco en el gallinero | Granja Rentable	59	Calor tropical y amoníaco en el gallinero	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/cascara-huevos-blandos-rotos.html	sitemap	Cáscara: huevos blandos, finos y rotos | Granja Rentable	56	Cáscara: huevos blandos, finos y rotos	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/coccidiosis-pollitos.html	sitemap	Coccidiosis en pollitos y señales de alerta	43	Coccidiosis en pollitos y señales de alerta	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-10-errores-principiantes-primer-lote.html	sitemap	10 errores caros al criar codornices por primera vez	52	10 errores caros al criar codornices por primera vez	Sin sufijo	0	0	—	10 apartados numerados.
+/blog/codornices-agua-bebederos.html	sitemap	Bebederos para codornices y control del acceso al agua	54	Bebederos para codornices y control del acceso al agua	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-alimentacion-por-etapas.html	sitemap	Alimentación de codornices de cría y de postura	47	Alimentación de codornices de cría y de postura	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-alojamiento-seguro.html	sitemap	Alojamiento de codornices de postura: nidos y refugios	54	Cómo elegir entre jaulas y piso para codornices de postura	Sin sufijo	0	0	—	La elección entre jaula y piso incluye el diseño, los nidos y los refugios.
+/blog/codornices-calor-frio-ventilacion.html	sitemap	Codornices: calor, frío y ventilación del alojamiento	53	Codornices: calor, frío y ventilación del alojamiento	Sin sufijo	0	0	—	Pendiente de alcance por especie. El cuerpo compara edades y ambiente en términos generales.
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	sitemap	Coccidiosis y enteritis ulcerativa en codornices	48	Coccidiosis y enteritis ulcerativa en codornices	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	sitemap	Codornices vs. gallinas ponedoras: espacio y rentabilidad	57	Codornices vs. gallinas ponedoras: espacio y rentabilidad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-costes-reales-margen-huevos-estuche.html	sitemap	Huevos de codorniz: coste y margen por estuche vendido	54	Costes y margen de huevos de codorniz por estuche	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/codornices-cuarentena-bioseguridad.html	sitemap	Codornices nuevas: cuarentena y bioseguridad	44	Codornices nuevas: cuarentena y bioseguridad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	sitemap	Problemas respiratorios en codornices: amoniaco y aire	54	Problemas respiratorios en codornices: amoniaco y aire	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	sitemap	Engorde de codornices de carne: ciclo y salida	46	Engorde de codornices de carne: ciclo y salida	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	sitemap	Fotoperiodo en codornices ponedoras: horas de luz	49	Fotoperiodo en codornices ponedoras: horas de luz	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-grupos-picaje.html	sitemap	Codornices en grupo: convivencia, picaje y refugios	51	Codornices en grupo: convivencia, picaje y refugios	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	sitemap	Huevos de codorniz con cáscara blanda: calcio y vitamina D	58	Huevos de codorniz con cáscara blanda: calcio y vitamina D	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	sitemap	Incubación de huevos de codorniz: 17 días y humedad	51	Incubación de huevos de codorniz: 17 días y humedad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	sitemap	Codornices en batería o aviario: espacio y manejo	49	Jaulas en batería o suelo para codornices: espacio	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/codornices-limpieza-cama.html	sitemap	Limpieza de codornices: cama seca y rutina de higiene	53	Limpieza de codornices: cama seca y rutina de higiene	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	sitemap	Muda y renovación del lote de codornices ponedoras	50	Muda y renovación del lote de codornices ponedoras	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	sitemap	Newcastle y gripe aviar en codornices: protocolo de alerta	58	Newcastle y gripe aviar en codornices: protocolo de alerta	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-no-ponen-causas.html	sitemap	Codornices que no ponen: causas y soluciones	44	Codornices que no ponen: causas y soluciones	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	sitemap	Parásitos externos en codornices: ácaros, piojos e higiene	58	Parásitos externos en codornices: ácaros, piojos e higiene	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-ponedoras-cuidados.html	sitemap	Codornices de postura, de la cría a los primeros huevos	55	Codornices de postura, de la cría a los primeros huevos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-primeros-siete-dias.html	sitemap	Cómo criar codornices japonesas durante la primera semana	57	Cómo criar codornices japonesas durante la primera semana	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	sitemap	Razas y líneas de codorniz japonesa: ponedoras vs. Jumbo	56	Razas y líneas de codorniz japonesa: ponedoras vs. Jumbo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	sitemap	Reproducción de codornices: machos, hembras y fertilidad	56	Reproducción de codornices: machos, hembras y fertilidad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	sitemap	Requisitos legales para vender huevos y carne de codorniz	57	Requisitos legales para vender huevos y carne de codorniz	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-senales-enfermedad.html	sitemap	Codorniz enferma: señales de alarma y qué registrar	51	Codorniz enferma: señales de alarma y qué registrar	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	sitemap	Cómo sexar codornices: plumaje, canto y espuma cloacal	54	Cómo sexar codornices: plumaje, canto y espuma cloacal	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	sitemap	Splay leg en codornices: cómo evitar patas abiertas	51	Splay leg en codornices: cómo evitar patas abiertas	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	sitemap	Vacío sanitario y desinfección en jaulas de codornices	54	Vacío sanitario y desinfección en jaulas de codornices	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/cojera-gallinas-causas-revision.html	sitemap	Cojera en gallinas: qué observar y cuándo consultar	51	Cojera en gallinas: qué observar y cuándo consultar	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/colera-aviar-gallinas.html	sitemap	Cólera aviar en gallinas: muertes súbitas y prevención	54	Cólera aviar en gallinas: signos, contagio y prevención	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/colibacilosis-aves.html	sitemap	Colibacilosis en gallinas y pollos: causas y prevención	55	Colibacilosis en aves: qué es y cómo prevenirla	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/comedero-para-pollitos-como-elegir.html	sitemap	Comedero para pollitos: cómo elegirlo y evitar derrames	55	Comedero para pollitos: cómo elegirlo y evitar derrames	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/como-elegir-incubadora.html	sitemap	Cómo elegir una incubadora de huevos en 2026	44	Cómo elegir una incubadora de huevos en 2026	Sin sufijo	0	0	—	Reserva de enlaces. Valorar con edición si mantener el año en esta guía de criterios de compra.
+/blog/comprar-huevos-fertiles-envio.html	sitemap	Huevos fértiles por internet: checklist | Granja Rentable	57	Comprar huevos fértiles por internet: qué comprobar antes de pagar	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/conejos-10-errores-principiantes-granja-conejos.html	sitemap	10 errores caros al montar tu primera granja de conejos	55	10 errores caros al montar tu primera granja de conejos	Sin sufijo	0	0	—	10 apartados numerados.
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	sitemap	Agua y bebederos de chupete para conejos | Granja Rentable	58	Agua y bebederos de chupete para conejos	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	sitemap	Alimentación de conejos por etapas: fibra, heno y agua	54	Alimentación de conejos por etapas: fibra, heno y agua	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	sitemap	Coccidiosis y enteropatías en conejos: prevención	49	Coccidiosis y enteropatías en conejos: prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	sitemap	Costes reales y margen en cunicultura por coneja madre	54	Costes reales y margen en cunicultura por coneja madre	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	sitemap	Destete de gazapos a los 30-35 días sin estrés digestivo	56	Destete de gazapos a los 30-35 días sin estrés digestivo	Sin sufijo	0	0	Destete de gazapos: cómo reducir el estrés digestivo	Ajuste de titulo_seo. El párrafo de alcance habla de reducir el estrés. El H1 y el índice compartido quedan pendientes.
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	sitemap	Enfermedad hemorrágica y mixomatosis en conejos	47	Enfermedad hemorrágica y mixomatosis en conejos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	sitemap	Engorde de conejos: conversión, peso y salida	45	Engorde de conejos: conversión, peso y salida	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	sitemap	Estrés por calor en conejos: ventilación y enfriamiento	55	Estrés por calor en conejos: ventilación y enfriamiento	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	sitemap	Conejos en jaula enriquecida vs. suelo y parque: comparativa	60	Conejos en jaula enriquecida vs. suelo y parque: comparativa	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	sitemap	Jaulas y conejeras para conejos: medidas y suelo	48	Jaulas y conejeras para conejos: medidas y suelo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	sitemap	Limpieza, amoniaco y vacío sanitario en conejeras	49	Limpieza, amoniaco y vacío sanitario en conejeras	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	sitemap	Parto de la coneja: nidal y gazapos en la primera semana	56	Parto de la coneja: nidal y gazapos en la primera semana	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	sitemap	Problemas respiratorios en conejos: rinitis y aire	50	Problemas respiratorios en conejos: rinitis y aire	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	sitemap	Razas de conejos de carne: Neozelandés y Californiano	53	Razas de conejos de carne: Neozelandés y Californiano	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	sitemap	Reproducción de conejos: monta, gestación y nidal	49	Reproducción de conejos: monta, gestación y nidal	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	sitemap	Requisitos legales para criar y vender carne de conejo	54	Requisitos legales para criar y vender carne de conejo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	sitemap	Sarna auricular, pododermatitis y tiña en conejos	49	Sarna auricular, pododermatitis y tiña en conejos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	sitemap	Sexaje, identificación y registro de madres en conejos	54	Sexaje, identificación y registro de madres en conejos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/construir-gallinero-casero.html	sitemap	Cómo construir un gallinero casero paso a paso	46	Cómo construir un gallinero casero paso a paso	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/conversion-alimenticia-pollos-engorde.html	sitemap	Cómo calcular la conversión alimenticia en pollos de engorde	60	Conversión alimenticia: calcularla sin errores	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/copas-lilclucker-bebedero-montaje-presion.html	sitemap	Copas Lil'Clucker para gallinas: montaje y fugas	48	Copas Lil'Clucker para gallinas: montaje y fugas	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/coriza-infecciosa-moquillo-ojos.html	sitemap	Coriza infecciosa en gallinas: signos y consulta veterinaria	60	Coriza infecciosa en gallinas: signos y consulta veterinaria	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/corral-anti-depredadores.html	sitemap	Corral anti-depredadores para gallinas | Granja Rentable	56	Corral anti-depredadores para gallinas	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/coste-mantener-10-gallinas.html	sitemap	Cuánto cuesta mantener 10 gallinas ponedoras al mes	51	Cuánto cuesta mantener 10 gallinas ponedoras al mes	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/costo-granja-avicola.html	sitemap	Cuánto cuesta montar una granja: presupuesto avícola	52	Cuánto cuesta montar una granja: presupuesto avícola	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/criar-codornices-desde-cero.html	sitemap	Codornices para principiantes: empezar y calcular costes	56	Codornices para principiantes: empezar y calcular costes	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/criar-gallinas-ponedoras-primer-huevo.html	sitemap	Cómo criar gallinas ponedoras paso a paso | Granja Rentable	59	Cómo criar gallinas ponedoras: del día 1 al primer huevo	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/criar-pollitos-30-dias.html	sitemap	Cómo criar pollitos: guía de los primeros 30 días	49	Cómo criar pollitos: guía de los primeros 30 días	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	sitemap	Cuántas gallinas necesito para vivir de los huevos	50	Cuántas gallinas necesito para vivir de los huevos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/cuantas-gallinas-para-30-huevos.html	sitemap	¿Cuántas gallinas necesito para 30 huevos al día?	49	¿Cuántas gallinas necesito para 30 huevos al día?	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	sitemap	Cómo estimar el coste de criar 100 pollos de engorde	52	Cuánto cuesta criar 100 pollos de engorde en 2026	Sin sufijo	0	0	—	El título explica el cálculo. Pendiente la mención al año en el H1 compartido con los listados.
+/blog/cuanto-cuesta-montar-granja-gallinas.html	sitemap	Cuánto cuesta montar una granja de gallinas	43	Cuánto cuesta montar una granja de gallinas	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/cuanto-cuesta-producir-docena-huevos.html	sitemap	Cuánto cuesta producir una docena de huevos: fórmula y costes	61	Coste de producir una docena de huevos	Sin sufijo	0	0	—	61 caracteres. Excepción de hasta 70 en TITULO_MAX_EXTRA. Explica la fórmula y las partidas.
+/blog/cuanto-dura-un-saco-de-pienso.html	sitemap	¿Cuánto dura un saco de 20 o 25 kg de pienso para gallinas?	59	¿Cuánto dura un saco de pienso para tus gallinas?	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/cuantos-nidales-para-gallinas.html	sitemap	Cuántos nidales para gallinas: tabla por tamaño del lote	56	Cuántos nidales para gallinas ponedoras y dónde ponerlos	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/cuarentena-gallinas-nuevas.html	sitemap	Cuarentena de gallinas nuevas antes de reunir el lote	53	Cuarentena de gallinas nuevas antes de reunir el lote	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/cucaracha-dubia.html	sitemap	Cucaracha dubia para gallinas: qué conviene comprobar	53	Cucaracha dubia para gallinas: qué conviene comprobar	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/cuidados-codornices.html	sitemap	Cuidados de codornices | Artículos | Granja Rentable	52	Cuidados de codornices	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/densidad-pollos-engorde-metro.html	sitemap	Densidad en engorde: cuántos pollos caben por metro cuadrado	60	Densidad en engorde: cuántos pollos caben por metro	Sin sufijo	0	0	—	El título precisa la unidad de superficie. Pendiente el H1 compartido con los listados.
+/blog/dos-gallos-gallinero.html	sitemap	Dos gallos en el gallinero: convivencia y separación	52	Dos gallos en el gallinero: convivencia y separación	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/elegir-gallo-reproductor.html	sitemap	Cómo elegir un gallo reproductor y evaluar su fertilidad	56	Cómo elegir un gallo reproductor y evaluar su fertilidad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/empezar-con-10-gallinas-ponedoras.html	sitemap	Cómo empezar con 10 gallinas ponedoras desde cero	49	Cómo empezar con 10 gallinas ponedoras desde cero	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/enfermedad-marek-gallinas.html	sitemap	Enfermedad de Marek en gallinas: signos y prevención	52	Enfermedad de Marek: parálisis y tumores en gallinas	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/enfermedad-newcastle-gallinas.html	sitemap	Newcastle en gallinas: signos, contagio y prevención	52	Enfermedad de Newcastle en gallinas: signos y aviso	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/enfermedades-comunes-gallinas.html	sitemap	5 problemas de salud en gallinas y cuándo pedir ayuda	53	5 problemas de salud en gallinas y cuándo pedir ayuda	Sin sufijo	0	0	—	5 apartados numerados.
+/blog/enriquecimiento-gallinero-aburrimiento.html	sitemap	Gallinas aburridas: enriquecimiento del gallinero	49	Gallinas aburridas: enriquecimiento del gallinero	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/errores-pollitos-al-nacer.html	sitemap	7 errores frecuentes al nacer los pollitos | Granja Rentable	60	7 errores frecuentes al nacer los pollitos	Sufijo	0	0	—	7 apartados numerados.
+/blog/espolones-gallo-cuidado-recorte.html	sitemap	Espolones del gallo: cuidado y recorte seguro	45	Espolones del gallo: cuidado y recorte seguro	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	sitemap	Bebedero HB-60P de Farm Innovators durante las heladas	54	Bebedero HB-60P de Farm Innovators durante las heladas	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/forraje-hidroponico-gallinas.html	sitemap	Forraje hidropónico para gallinas: 10 semillas y cómo elegir	60	Forraje hidropónico para gallinas: 10 semillas y cómo elegir	Sin sufijo	0	0	—	10 filas en la primera tabla.
+/blog/forraje-verde-hidroponico.html	sitemap	Forraje verde hidropónico: proteína y agua | Granja Rentable	60	Forraje verde hidropónico: proteína y agua	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/fotoperiodo-gallinas-ponedoras.html	sitemap	Fotoperiodo en ponedoras: luz y puesta | Granja Rentable	56	Fotoperiodo en ponedoras: luz y puesta	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/frio-pollos-engorde-calor-manejo.html	sitemap	Frío en pollos de engorde: calor y manejo seguro	48	Frío en pollos de engorde: calor y manejo seguro	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallina-clueca-quitar-cluequez.html	sitemap	Gallina clueca: quitar la cluequez sin crueldad	47	Gallina clueca: quitar la cluequez sin crueldad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallina-clueca-vs-incubadora.html	sitemap	Clueca vs incubadora: cuándo conviene cada una	46	Gallina clueca vs incubadora: ¿cuál conviene?	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/gallinas-criollas.html	sitemap	Gallinas criollas: rústicas, puesta variable	44	Gallinas criollas: rústicas, puesta variable	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallinas-de-guinea-pintadas.html	sitemap	Gallinas de Guinea (pintadas): las guardianas del gallinero	59	Gallinas de Guinea (pintadas): las guardianas del gallinero	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallinas-invierno-frio-luz-agua.html	sitemap	Gallinas en invierno: frío, luz y agua sin hielo	48	Gallinas en invierno: frío, luz y agua sin hielo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallinas-ponedoras.html	sitemap	Gallinas ponedoras | Artículos | Granja Rentable	48	Gallinas ponedoras	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/gallinas-por-gallo.html	sitemap	Cuántas gallinas por gallo: cómo organizar el lote	50	Cuántas gallinas por gallo: cómo organizar el lote	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallinas-solo-maiz.html	sitemap	¿Pueden comer las gallinas solo maíz? | Granja Rentable	55	¿Pueden comer las gallinas solo maíz?	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/gallinero-casero-medidas-plano-errores.html	sitemap	Gallinero casero: medidas por gallina y plano paso a paso	57	Cómo hacer un gallinero casero: medidas por gallina, plano y errores	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/gallo-agresivo-personas.html	sitemap	Gallo agresivo con personas: manejo seguro del recinto	54	Gallo agresivo con personas: manejo seguro del recinto	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallo-necesario-huevos.html	sitemap	¿Hace falta un gallo para que las gallinas pongan huevos?	57	¿Hace falta un gallo para que las gallinas pongan huevos?	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallo-revision-salud.html	sitemap	Revisión de salud del gallo: qué observar cada día	50	Revisión de salud del gallo: qué observar cada día	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallo-viejo-relevo-reproductor.html	sitemap	Gallo viejo: cuándo relevar al reproductor | Granja Rentable	60	Gallo viejo: cuándo toca relevar al reproductor	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/gallos-calor-verano.html	sitemap	Gallos en verano: agua, sombra y prevención del calor	53	Gallos en verano: agua, sombra y prevención del calor	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallos-frio-invierno.html	sitemap	Gallos en invierno: cresta, humedad y agua sin hielo	52	Gallos en invierno: cresta, humedad y agua sin hielo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gallos.html	sitemap	Gallos: cuidados y manejo | Artículos | Granja Rentable	55	Gallos: cuidados y manejo	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/gansos-10-errores-principiantes-primer-lote.html	sitemap	10 errores frecuentes al criar gansos por primera vez	53	10 errores frecuentes al criar gansos por primera vez	Sin sufijo	0	0	—	10 apartados numerados.
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	sitemap	Agua para gansos: bebederos limpios y sin barro	47	Agua para gansos: bebederos limpios y sin barro	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	sitemap	Alimentación de gansos por etapas: pasto y pienso	49	Alimentación de gansos por etapas: pasto y pienso	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	sitemap	Arranque de ansarones: temperatura, agua y cama seca	52	Arranque de ansarones: temperatura, agua y cama seca	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	sitemap	Botulismo, aspergilosis y pododermatitis en gansos	50	Botulismo, aspergilosis y pododermatitis en gansos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	sitemap	Gansos ante frío extremo y olas de calor: refugio y sombra	58	Gansos ante frío extremo y olas de calor: refugio y sombra	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	sitemap	Costes reales y margen en gansos: carne y huevos	48	Costes reales y margen en gansos: carne y huevos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	sitemap	Niacina y ala de ángel en gansos: causas y prevención	53	Niacina y ala de ángel en gansos: causas y prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	sitemap	Enfermedad de Derzsy en ansarones: bioseguridad	47	Enfermedad de Derzsy en ansarones: bioseguridad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	sitemap	Engorde de gansos para carne: semana óptima y desplumado	56	Engorde de gansos para carne: semana óptima y desplumado	Sin sufijo	0	0	—	El artículo distingue ventanas por sistema de engorde. Valorar en edición el singular «semana óptima».
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	sitemap	Espacio, pradera y cercados para gansos | Granja Rentable	57	Espacio, pradera y cercados para gansos	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	sitemap	Gripe aviar y Newcastle en gansos: riesgo y alerta	50	Gripe aviar y Newcastle en gansos: riesgo y alerta	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	sitemap	Gansos desbrozadores y guardianes: ventajas y límites	53	Gansos desbrozadores y guardianes: ventajas y límites	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	sitemap	Incubación de huevos de ganso: 30 días y enfriamiento	53	Incubación de huevos de ganso: 30 días y enfriamiento	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	sitemap	Limpieza, cama y ventilación en el alojamiento de gansos	56	Limpieza, cama y ventilación en el alojamiento de gansos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	sitemap	Parásitos internos en gansos: Amidostomum y pastoreo	52	Parásitos internos en gansos: Amidostomum y pastoreo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	sitemap	Razas de gansos de granja: Toulouse, Embden y Chino	51	Razas de gansos de granja: Toulouse, Embden y Chino	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	sitemap	Reproducción de gansos: machos, temporada y nidales	51	Reproducción de gansos: machos, temporada y nidales	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	sitemap	Gansos vs. patos de granja: pastoreo, carne y manejo	52	Gansos vs. patos de granja: pastoreo, carne y manejo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gastos-gallinero-registro-simple.html	sitemap	Gastos del gallinero: registro simple que funciona	50	Gastos del gallinero: registro simple que funciona	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/govee-h5075-higrometro-bluetooth-limites.html	sitemap	Cómo verificar la lectura del Govee H5075 por Bluetooth	55	Cómo verificar la lectura del Govee H5075 por Bluetooth	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/grandpas-feeders-comedero-pedal-guia.html	noindex	Grandpa's Feeders: guía del comedero de pedal	45	Grandpa's Feeders: guía del comedero de pedal	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/grillo-domestico-acheta.html	sitemap	¿Conviene criar grillos para alimentar a las gallinas?	54	¿Conviene criar grillos para alimentar a las gallinas?	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/gripe-aviar-gallinas.html	sitemap	Gripe aviar en gallinas: signos, aviso y prevención	51	Gripe aviar en gallinas: signos, aviso y prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/guia-completa-codornices-rentabilidad-negocio.html	sitemap	Guía completa de codornices rentables: huevos y carne	53	Guía completa de codornices rentables: huevos y carne	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/guia-completa-cria-avestruces.html	sitemap	Cría de avestruces: instalaciones, dieta, sanidad y margen	58	Cría de avestruces: instalaciones, dieta, sanidad y margen	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/guia-completa-cria-conejos-cunicultura.html	sitemap	Guía completa de cría de conejos: jaulas, dieta y margen	56	Guía completa de cría de conejos: jaulas, dieta y margen	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/guia-completa-cria-gansos-ocas.html	sitemap	Guía completa de cría de gansos y ocas: pastoreo y margen	57	Guía completa de cría de gansos y ocas: pastoreo y margen	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/guia-completa-cria-patos.html	sitemap	Cría de patos: razas, agua, alimentación, sanidad y margen	58	Cría de patos: razas, agua, dieta, sanidad y margen	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/guia-completa-cria-pavos.html	sitemap	Cría de pavos: alimentación, espacio, enfermedades y margen	59	Cría de pavos: dieta, espacio, enfermedades y margen	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/gumboro-pollitos.html	sitemap	Gumboro (bursitis infecciosa): signos y prevención	50	Gumboro en pollitos: signos, contagio y prevención	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/gusano-de-la-harina.html	sitemap	Gusano de la harina para gallinas y codornices	46	Gusano de la harina para gallinas y codornices	Sin sufijo	0	0	—	Pendiente de alcance por especie. El título nombra gallinas y codornices. El cuerpo trata el complemento para aves en general.
+/blog/harris-farms-nurture-right-360-guia.html	sitemap	Humedad y volteo en la Harris Farms Nurture Right 360	53	Humedad y volteo en la Harris Farms Nurture Right 360	Sin sufijo	0	0	—	El cuerpo identifica el modelo Nurture Right 360. La atribución comercial requiere revisión editorial.
+/blog/huevos-azules-verdes-razas.html	sitemap	Gallinas que ponen huevos azules y verdes | Granja Rentable	59	Gallinas que ponen huevos azules y verdes	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	sitemap	Huevos de codorniz: recoger, limpiar y conservar	48	Huevos de codorniz: recoger, limpiar y conservar	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/huevos-doble-yema-raros.html	sitemap	Huevos con doble yema y otros huevos raros | Granja Rentable	60	Huevos con doble yema y otros huevos raros	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/huevos-fertiles-guardar-antes-incubar.html	sitemap	Huevos fértiles antes de incubar: cómo guardarlos	49	Huevos fértiles antes de incubar: cómo guardarlos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/huevos-sobrantes-que-hacer.html	sitemap	Huevos sobrantes: qué hacer con los de más | Granja Rentable	60	Huevos sobrantes: qué hacer con los de más	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/huevos-sucios-evitar-limpiar.html	sitemap	Huevos sucios: cómo evitarlos y cuándo descartarlos	51	Huevos sucios: cómo evitarlos y cuándo descartarlos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/incubacion-dia-a-dia.html	sitemap	Incubación día a día: del día 1 al 21 | Granja Rentable	55	Incubación día a día: del día 1 al 21	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/incubacion.html	sitemap	Incubación | Artículos | Granja Rentable	40	Incubación	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	sitemap	Incubadora casera: cómo hacerla y que funcione de verdad	56	Incubadora casera: cómo hacerla y que funcione de verdad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/introducir-gallo-nuevo.html	sitemap	Cómo introducir un gallo nuevo en el gallinero	46	Cómo introducir un gallo nuevo en el gallinero	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/juntar-pollitas-gallinas-adultas.html	sitemap	Cómo juntar pollitas con gallinas adultas paso a paso	53	Cómo juntar pollitas con gallinas adultas sin forzarlas	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/langosta-migratoria.html	sitemap	Langosta migratoria: criar sin liberarla | Granja Rentable	58	Langosta migratoria: criar sin liberarla	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/laringotraqueitis-gallinas.html	sitemap	Laringotraqueitis aviar en gallinas: signos y prevención	56	Laringotraqueitis infecciosa aviar: signos y aviso	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/larva-mosca-domestica.html	sitemap	Larvas de mosca doméstica en el gallinero: qué hacer	52	Larvas de mosca doméstica en el gallinero: qué hacer	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/leer-etiqueta-pienso-aves.html	sitemap	Cómo leer la etiqueta del pienso para aves | Granja Rentable	60	Cómo leer la etiqueta del pienso para aves	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/lenteja-de-agua-lemna.html	sitemap	Lenteja de agua para aves: especie, origen y análisis	53	Lenteja de agua para aves: especie, origen y análisis	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/levante-pollitas-0-18-semanas.html	sitemap	Levante de pollitas de 0 a 18 semanas: peso, luz y alimento	59	Levante de pollitas de 0 a 18 semanas: peso, luz y alimento	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/limpiar-desinfectar-incubadora-tandas.html	sitemap	Limpiar la incubadora entre tandas: guía práctica	49	Limpiar la incubadora entre tandas: guía práctica	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/lombrices-gallinas.html	sitemap	Lombrices en gallinas: qué indican las señales y pruebas	56	Lombrices en gallinas: qué indican las señales y pruebas	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/lombriz-roja-californiana.html	sitemap	¿Puedo dar a mis gallinas lombriz roja del compost?	51	¿Puedo dar a mis gallinas lombriz roja del compost?	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/malla-land-guard-media-pulgada-gallinero.html	sitemap	Malla Land Guard de 1/2 pulgada en el gallinero	47	Malla Land Guard de 1/2 pulgada en el gallinero	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	sitemap	Cama de pino Fresh Flakes: cómo detectar humedad	48	Cama de pino Fresh Flakes: cómo detectar humedad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/margen-docena-recogida-reparto.html	sitemap	Margen por docena de huevos: recogida, reparto o tienda	55	Margen por docena: recogida, reparto o tienda	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/mejores-razas-gallinas-ponedoras.html	sitemap	5 razas de ponedoras para comparar | Granja Rentable	52	5 razas de ponedoras para comparar	Sufijo	0	0	—	5 apartados numerados.
+/blog/mezclar-pienso-maiz-proporciones.html	sitemap	¿Se puede mezclar el pienso de ponedoras con maíz?	50	¿Se puede mezclar el pienso de ponedoras con maíz?	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/micoplasmosis-aviar.html	sitemap	Micoplasmosis aviar en gallinas: signos y prevención	52	Micoplasmosis aviar: signos, contagio y prevención	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/moringa-para-aves.html	sitemap	Moringa para gallinas: hoja como complemento	44	Moringa para gallinas: hoja como complemento	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/mosca-soldado-negra.html	sitemap	Mosca soldado negra para aves: cómo comparar harinas	52	Mosca soldado negra para aves: cómo comparar harinas	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/muda-gallinas-otono.html	sitemap	La muda de la gallina: por qué deja de poner en otoño	53	La muda de la gallina: por qué deja de poner en otoño	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-gallinas-ornamentales.html	sitemap	Vender gallinas ornamentales: belleza y selección	49	Vender gallinas ornamentales: belleza y selección	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-gallinaza-compostada.html	sitemap	Gallinaza compostada: convertir un residuo en negocio	53	Gallinaza compostada: convertir un residuo en negocio	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-gallos-exposicion.html	sitemap	Venta de gallos de belleza y exposición: guía de negocio	56	Venta de gallos de belleza y exposición: guía de negocio	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-incubacion-por-encargo.html	sitemap	Incubación por encargo: cómo cobrar el servicio	47	Incubación por encargo: cómo cobrar el servicio	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-kits-gallineros.html	sitemap	Kits para gallineros: vender material y montaje	47	Kits para gallineros: vender material y montaje	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-talleres-visitas-gallinas.html	sitemap	Talleres y visitas con gallinas: plan de negocio	48	Talleres y visitas con gallinas: plan de negocio	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-venta-huevos-consumo.html	sitemap	Vender huevos de gallina: clientes, costes y margen	51	Vender huevos de gallina: clientes, costes y margen	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-venta-huevos-fertiles.html	sitemap	Vender huevos para incubar: negocio y límites	45	Vender huevos para incubar: negocio y límites	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-venta-pollitas-recria.html	sitemap	Venta de pollitas de recría: costes y organización	50	Venta de pollitas de recría: costes y organización	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocio-venta-pollitos-genetica.html	sitemap	Vender pollitos de genética: cómo montar el negocio	51	Vender pollitos de genética: cómo montar el negocio	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/negocios-con-gallinas.html	sitemap	Negocios con gallinas | Artículos | Granja Rentable	51	Negocios con gallinas	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/nidos-gallinas-ponedoras.html	sitemap	Nidos para ponedoras: medidas, cama y ubicación	47	Nidos para ponedoras: medidas, cama y ubicación	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/ovoscopia-huevos-fertilizados.html	sitemap	Ovoscopia: cómo saber si un huevo está fertilizado	50	Ovoscopia: cómo saber si un huevo está fertilizado	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pagina-10.html	sitemap	Artículos de avicultura, página 10 | Granja Rentable	52	Artículos de avicultura, página 10	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-11.html	sitemap	Artículos de avicultura, página 11 | Granja Rentable	52	Artículos de avicultura, página 11	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-12.html	sitemap	Artículos de avicultura, página 12 | Granja Rentable	52	Artículos de avicultura, página 12	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-13.html	sitemap	Artículos de avicultura, página 13 | Granja Rentable	52	Artículos de avicultura, página 13	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-14.html	sitemap	Artículos de avicultura, página 14 | Granja Rentable	52	Artículos de avicultura, página 14	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-15.html	sitemap	Artículos de avicultura, página 15 | Granja Rentable	52	Artículos de avicultura, página 15	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-16.html	sitemap	Artículos de avicultura, página 16 | Granja Rentable	52	Artículos de avicultura, página 16	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-17.html	sitemap	Artículos de avicultura, página 17 | Granja Rentable	52	Artículos de avicultura, página 17	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-18.html	sitemap	Artículos de avicultura, página 18 | Granja Rentable	52	Artículos de avicultura, página 18	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-19.html	sitemap	Artículos de avicultura, página 19 | Granja Rentable	52	Artículos de avicultura, página 19	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-2.html	sitemap	Artículos de avicultura, página 2 | Granja Rentable	51	Artículos de avicultura, página 2	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-20.html	sitemap	Artículos de avicultura, página 20 | Granja Rentable	52	Artículos de avicultura, página 20	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-21.html	sitemap	Artículos de avicultura, página 21 | Granja Rentable	52	Artículos de avicultura, página 21	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-22.html	sitemap	Artículos de avicultura, página 22 | Granja Rentable	52	Artículos de avicultura, página 22	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-23.html	sitemap	Artículos de avicultura, página 23 | Granja Rentable	52	Artículos de avicultura, página 23	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-24.html	sitemap	Artículos de avicultura, página 24 | Granja Rentable	52	Artículos de avicultura, página 24	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-25.html	sitemap	Artículos de avicultura, página 25 | Granja Rentable	52	Artículos de avicultura, página 25	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-3.html	sitemap	Artículos de avicultura, página 3 | Granja Rentable	51	Artículos de avicultura, página 3	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-4.html	sitemap	Artículos de avicultura, página 4 | Granja Rentable	51	Artículos de avicultura, página 4	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-5.html	sitemap	Artículos de avicultura, página 5 | Granja Rentable	51	Artículos de avicultura, página 5	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-6.html	sitemap	Artículos de avicultura, página 6 | Granja Rentable	51	Artículos de avicultura, página 6	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-7.html	sitemap	Artículos de avicultura, página 7 | Granja Rentable	51	Artículos de avicultura, página 7	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-8.html	sitemap	Artículos de avicultura, página 8 | Granja Rentable	51	Artículos de avicultura, página 8	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/pagina-9.html	sitemap	Artículos de avicultura, página 9 | Granja Rentable	51	Artículos de avicultura, página 9	Sufijo	0	0	—	Paginación reservada. Página identificada por número.
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	sitemap	Zona de agua para patos sin encharcar: rejillas y drenaje	57	Zona de agua para patos sin encharcar: rejillas y drenaje	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	sitemap	Alimentación de patos por etapas: proteína, niacina y pellet	60	Alimentación de patos por etapas: proteína, niacina y pellet	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	sitemap	Cría de patitos (0 a 4 semanas): calor, agua y cama seca	56	Cría de patitos (0 a 4 semanas): calor, agua y cama seca	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	sitemap	Botulismo en patos (cuello blando): causas y prevención	55	Botulismo en patos (cuello blando): causas y prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-costes-margen-engorde-carne-desplumado.html	sitemap	Engorde de patos de carne: costes, desplumado y margen	54	Engorde de patos de carne: costes, desplumado y margen	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-costes-margen-venta-huevos-pato.html	sitemap	Negocio de huevos de pato: costes, higiene y margen	51	Negocio de huevos de pato: costes, higiene y margen	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	sitemap	Deficiencia de niacina en patitos: causas y prevención	54	Deficiencia de niacina en patitos: causas y prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	sitemap	Enteritis viral del pato (peste del pato): bioseguridad	55	Enteritis viral del pato (peste del pato): bioseguridad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-errores-comunes-agua-pienso-cama.html	sitemap	Los 10 errores más frecuentes al criar patos (y solución)	57	Los 10 errores más frecuentes al criar patos (y solución)	Sin sufijo	0	0	—	10 apartados numerados.
+/blog/patos-espacio-refugio-cercados-depredadores.html	sitemap	Espacio, refugio y cercados para patos según raza	49	Espacio, refugio y cercados para patos según raza	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	sitemap	Patos en pastoreo y estanques: forrajeo y límites	49	Patos en pastoreo y estanques: forrajeo y límites	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	sitemap	Patos y gripe aviar: riesgo, bioseguridad y alerta	50	Patos y gripe aviar: riesgo, bioseguridad y alerta	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	sitemap	Incubación de huevos de pato: 28 días vs. 35 en Muscovy	55	Incubación de huevos de pato: 28 días vs. 35 en Muscovy	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	sitemap	Limpieza, cama y ventilación en naves de patos	46	Limpieza, cama y ventilación en naves de patos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	sitemap	Pododermatitis y ala de ángel en patos: prevención	50	Pododermatitis y ala de ángel en patos: prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	sitemap	Patos de carne: Pekín frente a Muscovy o criollo	48	Patos de carne: Pekín frente a Muscovy o criollo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	sitemap	Patos ponedores: Khaki Campbell, Corredor Indio y puesta	56	Patos ponedores: Khaki Campbell, Corredor Indio y puesta	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	sitemap	Reproducción de patos: machos, fertilidad y huevos limpios	58	Reproducción de patos: machos, fertilidad y huevos limpios	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	sitemap	Patos ponedores vs. gallinas ponedoras: comparativa	51	Patos ponedores vs. gallinas ponedoras: comparativa	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	sitemap	Alimentación de pavos por fases: proteína y aminoácidos	55	Alimentación de pavos por fases: proteína y aminoácidos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	sitemap	Arranque de pavipollos: temperatura, agua y primeros 14 días	60	Arranque de pavipollos: temperatura, agua y primeros 14 días	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	sitemap	Cama para pavos: viruta, humedad y pododermatitis	49	Cama para pavos: viruta, humedad y pododermatitis	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	sitemap	Coccidiosis en pavipollos: signos, cama y prevención	52	Coccidiosis en pavipollos: signos, cama y prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	sitemap	Comederos y bebederos para pavos: altura y desperdicio	54	Comederos y bebederos para pavos: altura y desperdicio	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-costes-reales-margen-lote-navidad.html	sitemap	Costes reales y margen en un lote de pavos de campaña	53	Costes reales y margen en un lote de pavos de campaña	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	sitemap	Enfermedades respiratorias en pavos: sinusitis y hongos	55	Enfermedades respiratorias en pavos: sinusitis y hongos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-errores-principiantes-primer-lote.html	sitemap	Los 10 errores más caros en tu primer lote de pavos	51	Los 10 errores más caros en tu primer lote de pavos	Sin sufijo	0	0	—	10 apartados numerados.
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	sitemap	Espacio para pavos por edad: criadora, nave y parque	52	Espacio para pavos por edad: criadora, nave y parque	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	sitemap	Pavos en verano: estrés por calor, agua y ventilación	53	Pavos en verano: estrés por calor, agua y ventilación	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	sitemap	Pastoreo y forraje en pavos: ahorro, grit y rotación	52	Pastoreo y forraje en pavos: ahorro, grit y rotación	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	sitemap	Pavos de pecho ancho vs. razas patrimoniales: comparativa	57	Pavos de pecho ancho vs. razas patrimoniales: comparativa	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	sitemap	Cabeza negra en pavos: histomoniasis y prevención	49	Cabeza negra en pavos: histomoniasis y prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	sitemap	Incubación de huevos de pavo (28 días): calor y humedad	55	Incubación de huevos de pavo (28 días): calor y humedad	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	sitemap	Limpieza y vacío sanitario entre lotes de pavos	47	Limpieza y vacío sanitario entre lotes de pavos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	sitemap	Peso semanal y conversión en pavos: cuándo sacrificar	53	Peso semanal y conversión en pavos: cuándo sacrificar	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	sitemap	Picaje y canibalismo en pavos: causas y prevención	50	Picaje y canibalismo en pavos: causas y prevención	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	sitemap	Problemas de patas en pavos: splay leg y cojeras	48	Problemas de patas en pavos: splay leg y cojeras	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	sitemap	Reproducción de pavos patrimoniales: machos y nidales	53	Reproducción de pavos patrimoniales: machos y nidales	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pedidos-semanales-huevos-lista-espera.html	sitemap	Pedidos semanales de huevos sin quedarte corto	46	Pedidos semanales de huevos sin quedarte corto	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/peso-pollos-engorde-seguimiento.html	sitemap	Peso en pollos de engorde: cómo controlarlo	43	Peso en pollos de engorde: cómo controlarlo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/picaje-ponedoras.html	sitemap	Picaje en ponedoras: señales y manejo del gallinero	51	Picaje en ponedoras: señales y manejo del gallinero	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pienso-casero-gallinas-ponedoras.html	sitemap	Pienso casero para gallinas ponedoras: guía	43	Cómo hacer pienso casero para gallinas ponedoras	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/pienso-iniciador-pollitos.html	sitemap	Pienso iniciador para pollitos: cómo elegirlo	45	Pienso iniciador para pollitos: cómo elegirlo	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/piojos-acaro-rojo-tabla.html	sitemap	Piojos o ácaro rojo en gallinas, ¿dónde mirar?	46	Piojos o ácaro rojo en gallinas, ¿dónde mirar?	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	sitemap	Pollo de engorde: peso, consumo y conversión semanal	52	Pollo de engorde: peso y consumo semana a semana	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/pollos-de-engorde.html	sitemap	Pollos de engorde | Artículos | Granja Rentable	47	Pollos de engorde	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/por-que-canta-gallo.html	sitemap	Por qué canta el gallo y cómo planificar su alojamiento	55	Por qué canta el gallo y cómo planificar su alojamiento	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	sitemap	Por qué mis gallinas no ponen huevos: causas y soluciones	57	¿Por qué mis gallinas no ponen huevos? Causas y qué revisar	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/por-que-no-nacen-errores-incubacion.html	sitemap	Por qué no nacen los pollitos: causas y diagnóstico	51	Por qué no nacen los pollitos: fallos de incubación y cómo evitarlos	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/precio-huevo-5-negocios.html	sitemap	5 negocios con gallinas: precio del huevo | Granja Rentable	59	Precio del huevo y 5 negocios con gallinas	Sufijo	0	0	—	5 apartados numerados.
+/blog/primer-huevo-pollitas-que-esperar.html	sitemap	Primer huevo de tus pollitas: qué esperar | Granja Rentable	59	Primer huevo de tus pollitas: qué esperar	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	sitemap	Problemas del gallinero: picaje y humedad | Granja Rentable	59	Problemas del gallinero: picaje y humedad	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/proteina.html	sitemap	Guías gratis de proteína y forraje para aves	44	Guías gratis de proteína y forraje para aves	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	sitemap	Vender huevos de gallinas: requisitos por país	46	¿Puedo vender huevos de mis gallinas? Requisitos por país	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/pullorosis-tifosis-salmonela.html	sitemap	Pullorosis, tifosis y salmonela en gallinas: guía práctica	58	Salmonelosis en aves: pullorosis, tifosis y prevención	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/que-tiene-mi-gallina-guia-sintomas.html	sitemap	Gallina enferma: guía de síntomas y qué hacer	45	¿Qué tiene mi gallina? Guía de síntomas	Sin sufijo	0	0	—	Reserva de enlaces. Sin cambios.
+/blog/ratas-gallinero-control-seguro.html	sitemap	Ratas en el gallinero: detección, prevención y control	54	Ratas en el gallinero: control sin riesgos	Sin sufijo	0	0	—	El título identifica las medidas descritas. Pendiente la expresión «sin riesgos» del H1 compartido con los listados.
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	sitemap	Razas de pollos de engorde: Cobb, Ross y camperos	49	Razas de pollos de engorde: Cobb, Ross y camperos	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/reducir-desperdicio-pienso.html	sitemap	Cómo reducir el desperdicio de pienso en el gallinero	53	Cómo reducir el desperdicio de pienso en el gallinero	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/registros-granja-avicola.html	sitemap	Registros de la granja avícola y cálculo de la puesta	53	Registros en tu granja avícola: qué anotar y por qué	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	sitemap	Renovar lotes de ponedoras y pollos de engorde	46	Renovar lotes de ponedoras y engorde: cuándo y cómo	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/reposicion-descarte-tras-muda.html	sitemap	Reposición y descarte de gallinas tras la muda	46	Reposición y descarte de gallinas tras la muda	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/sacrificio-pollos-engorde-casa.html	sitemap	Sacrificar pollos de engorde en casa: guía prudente	51	Sacrificar pollos de engorde en casa: guía prudente	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/salud.html	sitemap	Salud | Artículos | Granja Rentable	35	Salud	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/sexado-pollitos-gallo-gallina.html	sitemap	Cómo saber si un pollito es gallo o gallina	43	Cómo saber si un pollito es gallo o gallina	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/sobras-cocina-gallinas.html	sitemap	Sobras de cocina para gallinas: qué dar y qué no	48	Sobras de cocina para gallinas: qué dar y qué no	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/supergusano-zophobas.html	sitemap	Supergusano para aves, ¿cuánta proteína aporta?	47	Supergusano para aves, ¿cuánta proteína aporta?	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/temperatura-humedad-incubar.html	sitemap	Temperatura y humedad al incubar huevos | Granja Rentable	57	Temperatura y humedad al incubar huevos	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/ultimos-dias-incubacion-eclosion.html	sitemap	Últimos días de incubación: preparar la eclosión	48	Últimos días de incubación: preparar la eclosión	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/vacio-sanitario-gallinero.html	sitemap	Vacío sanitario del gallinero entre lotes | Granja Rentable	59	Vacío sanitario del gallinero entre lotes	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/blog/ventilacion-amoniaco-gallinero.html	sitemap	Amoniaco y ventilación: caudal para 10, 100 y 1.000 gallinas	60	Ventilación y amoniaco: tabla para 10, 100 y 1.000 gallinas	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/viruela-aviar-gallinas.html	sitemap	Viruela aviar: costras, forma húmeda y prevención	49	Viruela aviar en gallinas: costras, contagio y prevención	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/blog/vitaminas-suplementos-gallinas.html	sitemap	¿Necesitan vitaminas extra las gallinas ponedoras?	50	¿Necesitan vitaminas extra las gallinas ponedoras?	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/volteo-huevos-incubadora.html	sitemap	Volteo de huevos: cada cuánto girarlos y cuándo parar	53	Volteo de huevos: cada cuánto girarlos y cuándo parar	Sin sufijo	0	0	—	Mismo texto que el H1.
+/blog/yema-naranja-que-darles.html	sitemap	Yema naranja: qué influye en el color y cuánto tarda	52	Yema naranja: qué darles a tus gallinas y en qué cantidad	Sin sufijo	0	0	—	El título recoge los factores y el tiempo del cambio. Pendiente el alcance del H1 compartido con los listados.
+/calculadora-espacio.html	salto	Calculadora de espacio por ave | Granja Rentable	48	Calculadora de espacio por ave	Sufijo	0	0	—	Redirección a /calculadoras.html#espacio.
+/calculadora-pienso.html	salto	Calculadora de coste de pienso | Granja Rentable	48	Calculadora de coste de pienso	Sufijo	0	0	—	Redirección a /calculadoras.html#coste-docena.
+/calculadora.html	sitemap	Calculadora de rentabilidad del lote | Granja Rentable	54	Calculadora de rentabilidad del lote	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/calculadora/	salto	Calculadora de rentabilidad | Granja Rentable	45	—	Sufijo	0	0	—	Redirección a /calculadora.html.
+/calculadoras.html	sitemap	Coste por docena, espacio y nacimiento | Granja Rentable	56	Coste por docena, espacio y nacimiento	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/comparativas.html	sitemap	Comparativas de razas de gallinas | Granja Rentable	51	Comparativas de razas de gallinas	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/concurso.html	noindex	Concurso retirado | Granja Rentable	35	Concurso retirado	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/condiciones-venta.html	sitemap	Condiciones de venta | Granja Rentable	38	Condiciones de venta	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/contacto.html	sitemap	Contacto | Granja Rentable	26	Contacto	Sufijo	0	0	—	Ruta reservada. Solo inventario.
+/cookies.html	sitemap	Cookies | Granja Rentable	25	Política de cookies	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/criaderos.html	sitemap	Dónde conseguir aves y huevos fértiles | Granja Rentable	56	Criaderos y proveedores de aves y huevos fértiles por país	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/cuenta.html	noindex	Mi cuenta | Granja Rentable	27	Mi cuenta	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/curso.html	sitemap	Curso de avicultura gratis | Granja Rentable	44	Curso de avicultura gratis	Sufijo	1	1	—	Coincide con el H1 al quitar el sufijo.
+/curso/	salto	Curso de avicultura gratis | Granja Rentable	44	—	Sufijo	1	1	—	Redirección a /curso.html.
+/datos-del-lote/	sitemap	Datos del lote avícola | Granja Rentable	40	Datos del lote avícola	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/descargas/	sitemap	Hojas de registro gratis para tu granja | Granja Rentable	57	Hojas de registro gratis	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/ebooks.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/ebooks/	sitemap	Guías de avicultura en PDF, 3,00 USD | Granja Rentable	54	Ebooks de Granja Rentable	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/enfermedades.html	sitemap	Enfermedades de gallinas y pollos | Granja Rentable	51	Enfermedades de gallinas y pollos	Sufijo	1	1	—	Coincide con el H1 al quitar el sufijo.
+/enfermedades/	salto	Enfermedades de gallinas y pollos | Granja Rentable	51	—	Sufijo	1	1	—	Redirección a /enfermedades.html.
+/enfermedades/acaro-rojo.html	sitemap	Ácaro rojo y piojos de las gallinas | Granja Rentable	53	Ácaro rojo y piojos	Sufijo	0	0	—	Tema y sección.
+/enfermedades/bronquitis.html	noindex	Bronquitis infecciosa | Enfermedades | Granja Rentable	54	Bronquitis infecciosa	Sufijo	0	0	—	Tema y sección.
+/enfermedades/carencias.html	salto	Carencias nutricionales | Enfermedades | Granja Rentable	56	—	Sufijo	0	0	—	Redirección a /enfermedades.html.
+/enfermedades/categoria/carencias.html	noindex	Carencias | Enfermedades | Granja Rentable	42	Carencias nutricionales	Sufijo	0	0	—	Tema y sección.
+/enfermedades/categoria/digestivas.html	noindex	Digestivas | Enfermedades | Granja Rentable	43	Digestivas	Sufijo	0	0	—	Tema y sección.
+/enfermedades/categoria/parasitarias.html	noindex	Parásitos | Enfermedades | Granja Rentable	42	Parásitos	Sufijo	0	0	—	Tema y sección.
+/enfermedades/categoria/patas.html	noindex	Patas y piel | Enfermedades | Granja Rentable	45	Patas y piel	Sufijo	0	0	—	Tema y sección.
+/enfermedades/categoria/pollitos.html	noindex	Pollitos | Enfermedades | Granja Rentable	41	Pollitos	Sufijo	0	0	—	Tema y sección.
+/enfermedades/categoria/puesta.html	noindex	Problemas de puesta | Enfermedades | Granja Rentable	52	Problemas de puesta	Sufijo	0	0	—	Tema y sección.
+/enfermedades/categoria/respiratorias.html	noindex	Respiratorias | Enfermedades | Granja Rentable	46	Respiratorias	Sufijo	0	0	—	Tema y sección.
+/enfermedades/categoria/viricas.html	noindex	Víricas graves | Enfermedades | Granja Rentable	47	Víricas graves de declaración obligatoria	Sufijo	0	0	—	Tema y sección.
+/enfermedades/coccidiosis.html	sitemap	Coccidiosis en pollitos y gallinas | Granja Rentable	52	Coccidiosis	Sufijo	0	0	—	Tema y sección.
+/enfermedades/coriza.html	sitemap	Coriza infecciosa en gallinas | Granja Rentable	47	Coriza infecciosa	Sufijo	0	0	—	Tema y sección.
+/enfermedades/digestivas.html	salto	Problemas digestivos | Enfermedades | Granja Rentable	53	—	Sufijo	0	0	—	Redirección a /enfermedades.html.
+/enfermedades/gripe-aviar.html	noindex	Gripe aviar | Enfermedades | Granja Rentable	44	Gripe aviar	Sufijo	0	0	—	Tema y sección.
+/enfermedades/huevo-retenido.html	salto	Huevo retenido | Enfermedades | Granja Rentable	47	—	Sufijo	0	0	—	Redirección a /enfermedades.html.
+/enfermedades/lombrices.html	noindex	Lombrices | Enfermedades | Granja Rentable	42	Lombrices	Sufijo	0	0	—	Tema y sección.
+/enfermedades/marek.html	noindex	Marek | Enfermedades | Granja Rentable	38	Marek	Sufijo	0	0	—	Tema y sección.
+/enfermedades/micoplasma.html	noindex	Micoplasma | Enfermedades | Granja Rentable	43	Micoplasma	Sufijo	0	0	—	Tema y sección.
+/enfermedades/newcastle.html	noindex	Newcastle | Enfermedades | Granja Rentable	42	Newcastle	Sufijo	0	0	—	Tema y sección.
+/enfermedades/parte-observacion-lote.html	noindex	Parte de observación del lote | Granja Rentable	47	Parte de observación del lote	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/enfermedades/piojos.html	salto	Piojos y otros ácaros | Enfermedades | Granja Rentable	54	—	Sufijo	0	0	—	Redirección a /enfermedades/acaro-rojo.html#piojos.
+/enfermedades/pododermatitis.html	salto	Pododermatitis | Enfermedades | Granja Rentable	47	—	Sufijo	0	0	—	Redirección a /enfermedades.html.
+/enfermedades/pollitos.html	salto	Problemas de los pollitos | Enfermedades | Granja Rentable	58	—	Sufijo	0	0	—	Redirección a /enfermedades.html.
+/enfermedades/prolapso.html	salto	Prolapso | Enfermedades | Granja Rentable	41	—	Sufijo	0	0	—	Redirección a /enfermedades.html.
+/enfermedades/sarna-patas.html	salto	Sarna de las patas | Enfermedades | Granja Rentable	51	—	Sufijo	0	0	—	Redirección a /enfermedades.html.
+/examen-final.html	noindex	Examen final del curso de avicultura | Granja Rentable	54	🎓 Examen final del curso	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/faq.html	sitemap	Preguntas frecuentes sobre avicultura | Granja Rentable	55	Preguntas frecuentes	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/guia-empezar.html	sitemap	Cómo empezar una granja de gallinas | Granja Rentable	53	Cómo empezar una granja de gallinas	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/guia-espacio.html	sitemap	Cuánto espacio necesitan las gallinas | Granja Rentable	55	Cuánto espacio necesita cada ave	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/guia-incubadora.html	sitemap	Incubación de huevos: días e incubadora | Granja Rentable	57	Qué incubadora y cuántos días	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/guias.html	sitemap	Guías avícolas: gallinero, pienso y costes | Granja Rentable	60	Encuentra la guía que necesita tu granja.	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/hoja-registro-puesta.html	sitemap	Hoja de registro de puesta y pienso | Granja Rentable	53	Hoja de registro de puesta y pienso	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/incubadora/	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/juegos.html	noindex	Juegos y preguntas de avicultura | Granja Rentable	50	Juegos y preguntas de avicultura	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/juegos/	salto	Juegos de avicultura | Granja Rentable	38	—	Sufijo	0	0	—	Redirección a /juegos.html.
+/l01/	salto	L01. Cómo empezar | Granja Rentable	35	—	Sufijo	0	0	—	Redirección a /lecciones/l01.html.
+/l02/	salto	L02. Espacio y tipo de granja | Granja Rentable	47	—	Sufijo	0	1	—	Redirección a /lecciones/l02.html.
+/l03/	salto	L03. La incubadora | Granja Rentable	36	—	Sufijo	0	0	—	Redirección a /lecciones/l03.html.
+/l04a/	salto	L04A. Pollos de engorde (1) | Granja Rentable	45	—	Sufijo	0	0	—	Redirección a /lecciones/l04a.html.
+/l04b/	salto	L04B. Pollos de engorde (2) | Granja Rentable	45	—	Sufijo	0	0	—	Redirección a /lecciones/l04b.html.
+/l05a/	salto	L05A. Gallinas ponedoras (1): de la pollita a la puesta | Granja Rentable	73	—	Sufijo	0	0	—	Redirección a /lecciones/l05a.html. Más de 60 caracteres.
+/l05b/	salto	L05B. Gallinas ponedoras (2): producción, huevo, cama, limpieza y plagas | Granja Rentable	90	—	Sufijo	0	0	—	Redirección a /lecciones/l05b.html. Más de 60 caracteres.
+/l05c/	salto	L05C. Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas | Granja Rentable	87	—	Sufijo	0	0	—	Redirección a /lecciones/l05c.html. Más de 60 caracteres.
+/l06a/	salto	L06A. Gallos y genética (1): el gallo, el sexado, el manejo y la fertilidad | Granja Rentable	93	—	Sufijo	0	0	—	Redirección a /lecciones/l06a.html. Más de 60 caracteres.
+/l06b/	salto	L06B. Gallos y genética (2): genética fácil y selección de reproductores | Granja Rentable	90	—	Sufijo	0	0	—	Redirección a /lecciones/l06b.html. Más de 60 caracteres.
+/l06c/	salto	L06C. Gallos y genética (3): sistemas de cría, consanguinidad, razas autóctonas y venta | Granja Rentable	105	—	Sufijo	0	0	—	Redirección a /lecciones/l06c.html. Más de 60 caracteres.
+/leccion.html	noindex	Lección | Curso Granja Rentable	31	Lección	Otra forma	0	0	—	Plantilla noindex. Se probaron la carga, 11 lecciones y 4 estados de error con el script local.
+/lecciones/l01.html	sitemap	L01: Elige carne, huevos o genética | Granja Rentable	53	L01 Cómo empezar: elige a qué dedicarte (carne, huevos o genética)	Sufijo	0	0	—	Código y tema de la lección.
+/lecciones/l02.html	sitemap	L02: Espacio y tipo de granja | Granja Rentable	47	L02 Tipos de explotación y espacio: cómo debe ser tu granja según tu presupuesto	Sufijo	0	1	—	Código y tema de la lección.
+/lecciones/l03.html	sitemap	L03: Qué incubadora te hace falta | Granja Rentable	51	L03 La incubadora: qué tipo necesitas según tu presupuesto y tu granja	Sufijo	0	0	—	Código y tema de la lección.
+/lecciones/l04a.html	sitemap	L04A: Preparar el engorde | Granja Rentable	43	L04A Pollos de engorde (1): preparación, temperatura, alimento y manejo	Sufijo	0	0	—	Código y tema de la lección.
+/lecciones/l04b.html	sitemap	L04B: Bioseguridad en el engorde | Granja Rentable	50	L04B Pollos de engorde (2): amoníaco, bioseguridad, depredadores, enfermedades y vacunas	Sufijo	0	0	—	Código y tema de la lección.
+/lecciones/l05a.html	fuera	L05A: De la pollita a la puesta | Granja Rentable	49	L05A Gallinas ponedoras (1): de la pollita a la puesta	Sufijo	0	0	—	Ruta reservada fuera del mapa. Título abreviado de la lección. Solo inventario.
+/lecciones/l05b.html	fuera	L05B: Producción, huevo y limpieza | Granja Rentable	52	L05B Gallinas ponedoras (2): producción, huevo, cama, limpieza y plagas	Sufijo	0	0	—	Ruta reservada fuera del mapa. Título abreviado de la lección. Solo inventario.
+/lecciones/l05c.html	noindex	L05C: Ponedoras, enfermedades y vacunas | Granja Rentable	57	L05C. Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas	Sufijo	0	0	—	Código y tema de la lección.
+/lecciones/l06a.html	noindex	L06A: El gallo, sexado y fertilidad | Granja Rentable	53	L06A. Gallos y genética (1): el gallo, el sexado, el manejo y la fertilidad	Sufijo	0	0	—	Código y tema de la lección.
+/lecciones/l06b.html	noindex	L06B: Genética y selección de reproductores | Granja Rentable	61	L06B. Gallos y genética (2): genética fácil y selección de reproductores	Sufijo	0	0	—	61 caracteres. Conserva el código, el tema y la marca del curso. Noindex.
+/lecciones/l06c.html	noindex	L06C: Consanguinidad y razas autóctonas | Granja Rentable	57	L06C. Gallos y genética (3): sistemas de cría, consanguinidad, razas autóctonas y venta	Sufijo	0	0	—	Código y tema de la lección.
+/lista.html	noindex	Lista y calendario de la granja | Granja Rentable	49	Lista y calendario, a cambio del correo	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/material-profesional/alimentacion-automatica.html	sitemap	Alimentación automática avícola: silo, sinfín y platos	54	Alimentación automática de nave: silo y platos	Sin sufijo	0	0	—	El título describe el equipo. Con marca pasaría de 54 a 72 caracteres. Abreviar exige criterio editorial.
+/medir/desperdicio-pienso.html	noindex	Desperdicio de pienso | Granja Rentable	39	Desperdicio de pienso	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/medir/ventilacion-avicola.html	noindex	Ventilación del gallinero | Granja Rentable	43	Ventilación del gallinero	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/normativa-avicola/index.html	sitemap	Normativa avícola por país y escala | Granja Rentable	53	Normativa avícola por país y escala	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/noticias/	sitemap	Noticias de avicultura | Granja Rentable	40	Noticias de avicultura	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/noticias/america-328-millones-aves-noviembre.html	sitemap	América perdió 3,28 millones de aves en noviembre	49	América perdió 3,28 millones de aves en noviembre	Sin sufijo	0	0	—	Mismo texto que el H1.
+/noticias/ayudas-salmonela-andalucia.html	sitemap	Ayudas avícolas en Andalucía para controlar la salmonela	56	Ayudas de salmonela en Andalucía: hasta 18 € por analítica	Sin sufijo	0	0	—	Mismo tema con distinta formulación.
+/noticias/gripe-aviar-nuevas-zonas.html	sitemap	Cambian las zonas de riesgo y vigilancia por gripe aviar	56	Cambian las zonas de riesgo y vigilancia por gripe aviar	Sin sufijo	0	0	—	Mismo texto que el H1.
+/noticias/gripe-aviar-santona.html	sitemap	Gripe aviar H5N1 en Santoña: aviso a los gallineros	51	Gripe aviar H5N1 en Santoña: aviso a los gallineros	Sin sufijo	0	0	—	Mismo texto que el H1.
+/noticias/huevo-colombia-carton-barato.html	sitemap	Colombia: el cartón de huevos barato subió un 29 %	50	Colombia: el cartón de huevos barato subió un 29 %	Sin sufijo	0	0	—	Mismo texto que el H1.
+/noticias/huevo-mexico-navidad.html	sitemap	El huevo llega a 50 pesos el kilo en México	43	El huevo llega a 50 pesos el kilo en México	Sin sufijo	0	0	—	Mismo texto que el H1.
+/noticias/los-angeles-gripe-aviar-mercados.html	sitemap	Gripe aviar H5 en mercados de Los Ángeles | Granja Rentable	59	Gripe aviar H5 en mercados de Los Ángeles	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/noticias/peru-ecuador-lluvias-granjas.html	sitemap	Huaicos y lluvias aíslan granjas en Perú y Ecuador	50	Huaicos y lluvias aíslan granjas en Perú y Ecuador	Sin sufijo	0	0	—	Mismo texto que el H1.
+/noticias/pollitas-record-minimo.html	sitemap	Las pollitas de puesta caen al mínimo desde 1986	48	Las pollitas de puesta caen al mínimo desde 1986	Sin sufijo	0	0	—	Pendiente de enfoque temporal. La noticia se refiere al dato mensual de noviembre en España. El período figura en el texto.
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	sitemap	Yucatán cierra el brote de gripe aviar AH5N1	44	Yucatán cierra el brote de gripe aviar AH5N1	Sin sufijo	0	0	—	Mismo texto que el H1.
+/panel.html	noindex	Panel privado | Granja Rentable	31	Panel privado	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/pollos-engorde.html	sitemap	Pollos de engorde: ocho fichas | Granja Rentable	48	Pollos de engorde	Sufijo	0	0	—	8 fichas en el bloque correspondiente.
+/pollos/	salto	Pollos de engorde | Granja Rentable	35	—	Sufijo	0	0	—	Redirección a /pollos-engorde.html.
+/pollos/arbor-acres-plus.html	sitemap	Pollo Arbor Acres Plus: peso y manejo | Granja Rentable	55	Pollo Arbor Acres Plus	Sufijo	0	0	—	Nombre de la línea y contenido de la ficha.
+/pollos/cobb-500.html	sitemap	Pollo Cobb 500: peso, conversión y manejo | Granja Rentable	59	Pollo Cobb 500	Sufijo	0	0	—	Nombre de la línea y contenido de la ficha.
+/pollos/hubbard-efficiency-plus.html	sitemap	Pollo Hubbard Efficiency Plus: peso y manejo | Granja Rentable	62	Pollo Hubbard Efficiency Plus	Sufijo	0	0	—	62 caracteres. La ficha desarrolla peso y manejo. Límite local de 65.
+/pollos/hubbard-redbro-ja57.html	sitemap	Pollo Hubbard Redbro y JA57: peso y manejo | Granja Rentable	60	Pollo Hubbard Redbro y JA57 (gama Premium)	Sufijo	0	0	—	Nombre de la línea y contenido de la ficha.
+/pollos/indian-river.html	sitemap	Pollo Indian River: peso, conversión y manejo | Granja Rentable	63	Pollo Indian River	Sufijo	0	0	—	63 caracteres. La tabla y el apartado de alimentación respaldan el título. Límite local de 65.
+/pollos/kuroiler.html	sitemap	Pollo Kuroiler: peso, puesta y manejo | Granja Rentable	55	Pollo Kuroiler	Sufijo	0	0	—	Nombre de la línea y contenido de la ficha.
+/pollos/ross-708.html	sitemap	Pollo Ross 708: peso, conversión y manejo | Granja Rentable	59	Pollo Ross 708	Sufijo	0	0	—	Nombre de la línea y contenido de la ficha.
+/pollos/sasso.html	sitemap	Pollo Sasso: peso, conversión y manejo | Granja Rentable	56	Pollo Sasso (Hendrix Genetics)	Sufijo	0	0	—	Nombre de la línea y contenido de la ficha.
+/preguntas.html	noindex	Preguntas de avicultura | Granja Rentable	41	Preguntas de avicultura	Sufijo	1	1	—	Coincide con el H1 al quitar el sufijo.
+/preguntas/	salto	Preguntas de avicultura | Granja Rentable	41	—	Sufijo	1	1	—	Redirección a /preguntas.html.
+/premium.html	sitemap	Asesoramiento avícola Premium: 29 € | Granja Rentable	53	Tu granja, con orientación por escrito.	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/privacidad.html	sitemap	Privacidad | Granja Rentable	28	Política de privacidad	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/producto/	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/alfombrilla.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/anillas.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/app-pollos-engorde.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/bascula.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/bebedero-campana.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/bombilla.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/comedero-tolva.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/comedero.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/corralito.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/criadora-calor.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/curso-avicultura.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/ebook-guia-avicultura.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/incubadora-24egg-dual.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/incubadora-wonegg-48.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/medidorph.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/suplemento.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/producto/termohigrometro.html	salto	Ebooks · Granja Rentable	24	—	Otra forma	19	19	—	Redirección a /ebooks/.
+/quienes-somos.html	sitemap	Quiénes somos | Granja Rentable	31	Quiénes somos	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/razas.html	sitemap	Razas de gallinas y gallos: 61 fichas | Granja Rentable	55	Razas de gallinas, gallos y pollos de engorde	Sufijo	0	0	—	61 fichas en el bloque correspondiente.
+/razas/ameraucana.html	sitemap	Gallina Ameraucana: huevos azules y cómo distinguirla	53	Gallina Ameraucana	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/ancona.html	sitemap	Gallina Ancona: origen, puesta y cuidados | Granja Rentable	59	Gallina Ancona	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/andaluza-azul.html	sitemap	Gallina Andaluza azul: puesta, peso y carácter	46	Gallina Andaluza azul	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/araucana.html	sitemap	Gallina Araucana: puesta, peso y carácter | Granja Rentable	59	Gallina Araucana	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/australorp.html	sitemap	Gallina Australorp: puesta, peso y carácter	43	Gallina Australorp	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/ayam-cemani.html	sitemap	Gallina Ayam Cemani: puesta, peso y carácter	44	Gallina Ayam Cemani	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/barnevelder.html	sitemap	Gallina Barnevelder: puesta, peso y carácter	44	Gallina Barnevelder	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/bielefelder.html	sitemap	Bielefelder: peso y huevo marrón | Granja Rentable	50	Gallina Bielefelder	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/brahma.html	sitemap	Gallina Brahma: puesta, peso y carácter | Granja Rentable	57	Gallina Brahma	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/bresse.html	sitemap	Gallina de Bresse: carne y huevo blanco | Granja Rentable	57	Gallina Bresse	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/buckeye.html	sitemap	Gallina Buckeye: origen, puesta y cuidados | Granja Rentable	60	Gallina Buckeye	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/canela-preta.html	sitemap	Gallina Canela-Preta: origen y huevos de color	46	Gallina Canela-Preta	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/caneluda-do-catole.html	sitemap	Gallina Caneluda do Catolé: origen y tamaño del huevo	53	Gallina Caneluda do Catolé	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/castellana-negra.html	sitemap	Gallina Castellana negra: puesta, peso y carácter	49	Gallina Castellana negra	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/chantecler.html	sitemap	Gallina Chantecler: origen, puesta y cuidados	45	Gallina Chantecler	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/cochinchina.html	sitemap	Gallina Cochinchina: puesta, peso y carácter	44	Gallina Cochinchina	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/combatiente-espanol.html	sitemap	Combatiente español: peso y huevo | Granja Rentable	51	Gallina Combatiente español	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/cornish.html	sitemap	Cornish: la raza inglesa de carne (Dark Cornish)	48	Cornish: la robusta de carne, en versión Dark	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/cream-legbar.html	sitemap	Gallina Cream Legbar: puesta, peso y carácter	45	Gallina Cream Legbar	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/cubalaya.html	sitemap	Cubalaya: la raza cubana de cola descendente	44	Cubalaya: la cubana de cola larga y muchos colores	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/cuello-desnudo.html	sitemap	Gallina Cuello desnudo: puesta, peso y carácter	47	Gallina Cuello desnudo	Sin sufijo	0	0	—	Se describe la puesta sin fijar una cifra anual.
+/razas/delaware.html	sitemap	Delaware: la blanca americana de doble propósito	48	Delaware: la blanca americana	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/dominique.html	sitemap	Gallina Dominique: origen, puesta y cuidados	44	Gallina Dominique	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/dorking.html	sitemap	Gallina Dorking: origen, puesta y cuidados | Granja Rentable	60	Gallina Dorking	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/eivissenca.html	sitemap	Gallina Eivissenca: puesta, peso y carácter	43	Gallina Eivissenca	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/espanola-cara-blanca.html	sitemap	Española cara blanca: estándar y huevo | Granja Rentable	56	Gallina Española cara blanca	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/euskal-oiloa.html	sitemap	Euskal Oiloa: la gallina autóctona vasca | Granja Rentable	58	Euskal Oiloa: la gallina vasca, en rojo, blanco y negro	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/faverolles.html	sitemap	Gallina Faverolles: puesta, peso y carácter	43	Gallina Faverolles	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/galina-de-mos.html	sitemap	Galiña de Mos: la rubia gallega de Fontefiz	43	Galiña de Mos: la rubia gallega de Fontefiz	Sin sufijo	0	0	—	Mismo texto que el H1.
+/razas/gallina-del-sobrarbe.html	sitemap	Gallina del Sobrarbe: origen, peso y puesta	43	Gallina del Sobrarbe	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/gallina-empordanesa.html	sitemap	Gallina Empordanesa: origen, peso y puesta | Granja Rentable	60	Gallina Empordanesa	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/gallina-extremena-azul.html	sitemap	Gallina Extremeña Azul: huevo y puesta | Granja Rentable	56	Gallina Extremeña Azul	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/gallina-surena.html	sitemap	Gallina Sureña: peso y huevo blanco | Granja Rentable	53	Gallina Sureña	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/hamburgo.html	sitemap	Gallina Hamburgo: puesta, peso y carácter | Granja Rentable	59	Gallina Hamburgo	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/houdan.html	sitemap	Gallina Houdan: origen, puesta y cuidados | Granja Rentable	59	Gallina Houdan	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/huevos-por-color.html	sitemap	Huevos por color: razas de gallina | Granja Rentable	52	Huevos por color	Sufijo	0	0	—	Selección por rasgo o uso.
+/razas/indio-gigante.html	sitemap	Índio Gigante: altura y peso mínimos | Granja Rentable	54	Gallina Índio Gigante	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/islandesa.html	sitemap	Gallina islandesa: origen, puesta y cuidados	44	Gallina islandesa	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/jersey-giant.html	sitemap	Gallina Jersey Giant: puesta, peso y carácter	45	Gallina Jersey Giant	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/leghorn.html	sitemap	Gallina Leghorn: puesta, peso y carácter | Granja Rentable	58	Gallina Leghorn	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/mallorquina.html	sitemap	Gallina Mallorquina: puesta, peso y carácter	44	Gallina Mallorquina	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/marans.html	sitemap	Gallina Marans: puesta, peso y carácter | Granja Rentable	57	Gallina Marans	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/mejores-razas-clima-calido.html	sitemap	Razas de gallinas para clima cálido | Granja Rentable	53	Mejores razas de gallinas para clima cálido	Sufijo	0	0	—	Selección por rasgo o uso.
+/razas/mejores-razas-doble-proposito.html	sitemap	Razas de gallinas de doble propósito | Granja Rentable	54	Mejores razas de gallinas de doble propósito	Sufijo	0	0	—	Selección por rasgo o uso.
+/razas/mejores-razas-patio-pequeno.html	sitemap	Razas de gallinas para patio pequeño | Granja Rentable	54	Mejores razas de gallinas para patio pequeño	Sufijo	0	0	—	Selección por rasgo o uso.
+/razas/menorquina.html	sitemap	Gallina Menorquina: puesta, peso y carácter	43	Gallina Menorquina	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/murciana.html	sitemap	Gallina Murciana: origen, peso y puesta | Granja Rentable	57	Gallina Murciana	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/new-hampshire.html	sitemap	New Hampshire: gallinas y gallos, peso y puesta	47	New Hampshire: gallinas y gallos	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/orpington.html	sitemap	Gallina Orpington: puesta, peso y carácter | Granja Rentable	60	Gallina Orpington	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/pedresa.html	sitemap	Gallina Pedresa: puesta, peso y carácter | Granja Rentable	58	Gallina Pedresa	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/peloco.html	sitemap	Gallina Peloco: origen, plumaje y color del huevo	49	Gallina Peloco	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/penedesenca.html	sitemap	Gallina Penedesenca: huevos morenos y cresta en clavel	54	Penedesenca: la negra catalana de la Fira del Gall	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/pita-pinta-asturiana.html	sitemap	Pita Pinta Asturiana: la moteada de Asturias	44	Pita Pinta Asturiana: la moteada de Asturias	Sin sufijo	0	0	—	Mismo texto que el H1.
+/razas/plymouth-rock.html	sitemap	Gallina Plymouth Rock: puesta, peso y carácter	46	Gallina Plymouth Rock	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/polaca.html	sitemap	Gallina polaca (Polish): origen, puesta y cuidados	50	Gallina polaca (Polish)	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/prat.html	sitemap	Gallina del Prat: origen, peso y puesta | Granja Rentable	57	Gallina del Prat	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/rhode-island-red.html	sitemap	Gallina Rhode Island Red: puesta, peso y carácter	49	Gallina Rhode Island Red	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/sebright.html	sitemap	Sebright: la enana de lentejuelas | Granja Rentable	51	Gallina Sebright	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/sedosa-silkie.html	sitemap	Gallina Sedosa (Silkie): puesta, peso y carácter	48	Gallina Sedosa (Silkie)	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/serama.html	sitemap	Serama: la enana del estándar europeo | Granja Rentable	55	Gallina Serama	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/sussex.html	sitemap	Gallina Sussex: puesta, peso y carácter | Granja Rentable	57	Gallina Sussex	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/utrerana.html	sitemap	Utrerana: la ponedora tradicional andaluza | Granja Rentable	60	Utrerana: la andaluza negra y perdiz	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/valenciana-chulilla.html	sitemap	Gallina Valenciana de Chulilla: puesta y huevo	46	Gallina Valenciana de Chulilla	Sin sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/welsummer.html	sitemap	Gallina Welsummer: puesta, peso y carácter | Granja Rentable	60	Gallina Welsummer	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/razas/wyandotte.html	sitemap	Gallina Wyandotte: puesta, peso y carácter | Granja Rentable	60	Gallina Wyandotte	Sufijo	0	0	—	Ficha con nombre y rasgos propios.
+/recomendados/	salto	Granja Rentable	15	—	Otra forma	0	0	—	Redirección a /.
+/registro-codorniz-carne.html	salto	Registro de codornices para carne | Granja Rentable	51	Registro de codornices para carne	Sufijo	0	0	—	Redirección a /app-codornices/carne/.
+/registro-codorniz-huevos.html	salto	Registro de codornices para huevos | Granja Rentable	52	Registro de codornices para huevos	Sufijo	0	0	—	Redirección a /app-codornices/huevos/.
+/registro.html	noindex	Crea tu cuenta o inicia sesión | Granja Rentable	48	Crea tu cuenta o inicia sesión	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/registro/	salto	Regístrate | Granja Rentable	28	—	Sufijo	0	0	—	Redirección a /registro.html.
+/test-razas.html	sitemap	Test: qué raza de gallina te conviene | Granja Rentable	55	¿Qué raza te conviene?	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/tienda.html	noindex	Guías en PDF · Granja Rentable	30	Guías de Granja Rentable	Otra forma	0	0	—	Mismo tema con distinta formulación.
+/videos.html	sitemap	Videos del canal | Granja Rentable	34	Videos del canal	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.
+/whatsapp/	salto	WhatsApp Granja Rentable	24	—	Otra forma	0	0	—	Redirección a destino externo.
+/youtube/	sitemap	Recursos de los vídeos | Granja Rentable	40	El recurso de cada vídeo	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/youtube/alimentacion.html	sitemap	Desde YouTube: alimentación y pienso | Granja Rentable	54	Pon en práctica lo que viste sobre alimentación	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/youtube/costes.html	sitemap	Desde YouTube: costes de tu granja | Granja Rentable	52	Calcula con los datos de tu granja	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/youtube/incubacion.html	sitemap	Desde YouTube: incubar huevos | Granja Rentable	47	Si el vídeo era de incubar huevos	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/youtube/puesta.html	sitemap	Desde YouTube: gallinas que no ponen | Granja Rentable	54	Si el vídeo era de gallinas que no ponen	Sufijo	0	0	—	Mismo tema con distinta formulación.
+/zona-academica-avicola/	sitemap	Zona académica de avicultura | Granja Rentable	46	Zona académica de avicultura	Sufijo	0	0	—	Coincide con el H1 al quitar el sufijo.

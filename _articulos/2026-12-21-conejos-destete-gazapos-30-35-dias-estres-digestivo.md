@@ -1,6 +1,6 @@
 ---
 titulo: "Destete de gazapos a los 30-35 días sin estrés digestivo"
-titulo_seo: "Destete de gazapos a los 30-35 días sin estrés digestivo"
+titulo_seo: "Destete de gazapos: cómo reducir el estrés digestivo"
 descripcion: "Desteta a los gazapos hacia los 30-35 días con una transición gradual: pienso, heno, agua, alojamiento y vigilancia digestiva tras separar a la madre."
 categoria: alimentacion
 fecha: 2026-12-21
