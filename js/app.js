@@ -256,23 +256,87 @@ window.addEventListener('storage',e=>{
   if(!accepted){retirarPiloto();window.__adsLoaded=0;document.documentElement.classList.remove('ad-ok');if(window.__grAdTagStarted)location.reload();}
 });
 arrancarAnuncios();
-document.querySelectorAll('[data-cookie-config]').forEach(a=>a.addEventListener('click',e=>{
-  e.preventDefault();
-  if(esPremiumLocal()){alert('Con Premium esta web no carga anuncios.');return;}
-  if(!adsOn()){alert('Ahora mismo este sitio no usa cookies publicitarias.');return;}
-  localStorage.removeItem(CK);
-  retirarPiloto();
-  window.__adsLoaded=0;
-  document.documentElement.classList.remove('ad-ok');
-  try { sessionStorage.setItem('gr_pedir_cookies','1'); } catch(err){}
-  if(window.__grAdTagStarted){location.reload();return;}
-  if(!adsConfigured()){ alert('Ahora mismo este sitio no usa cookies publicitarias.'); return; }
-  const prev=document.getElementById('cookie-banner');
-  if(prev) prev.remove();
+function abrirPreferenciasCookies(){
+  const pref=document.getElementById('cookie-prefs');
+  if(pref){
+    pref.remove();
+  }
+  const prevBanner=document.getElementById('cookie-banner');
+  if(prevBanner){
+    prevBanner.remove();
+  }
   const note=document.getElementById('cookie-note');
-  if(note) note.remove();
-  banner();
-}));
+  if(note){
+    note.remove();
+  }
+
+  const b=document.createElement('div');
+  b.id='cookie-prefs';
+  b.setAttribute('role','dialog');
+  b.setAttribute('aria-labelledby','cookie-prefs-title');
+
+  const pubCheck=(localStorage.getItem(CK)==='si')?' checked':'';
+  const pubDisabled=esPremiumLocal() ? ' disabled' : '';
+
+  b.innerHTML =
+    '<div class="prefs-inner">' +
+      '<div class="prefs-main">' +
+        '<p class="prefs-title" id="cookie-prefs-title">Preferencias de cookies</p>' +
+        '<p class="prefs-intro">Este sitio guarda en tu navegador solo lo necesario para funcionar y tu elección de cookies. ' +
+        '<a href="'+root+'cookies.html">Política de cookies</a>.</p>' +
+        '<div class="prefs-cat">' +
+          '<span class="prefs-cat-label">Necesarias</span>' +
+          '<input type="checkbox" id="prefs-nec" checked disabled>' +
+          '<p class="prefs-cat-text">Siempre activas: progreso del curso, sesión y tu elección de cookies. Sin ellas la web no recuerda nada.</p>' +
+        '</div>' +
+        '<div class="prefs-cat">' +
+          '<span class="prefs-cat-label">Publicidad</span>' +
+          '<input type="checkbox" id="prefs-pub"'+pubCheck+pubDisabled+'>' +
+          '<p class="prefs-cat-text">Hoy el sitio no carga anuncios de terceros. Si en el futuro se activan, solo se cargarán con tu permiso.</p>' +
+        '</div>' +
+        '<div class="prefs-actions">' +
+          '<button type="button" class="btn" id="prefs-save">Guardar</button>' +
+          '<button type="button" class="btn" id="prefs-cancel">Cerrar</button>' +
+        '</div>' +
+      '</div>' +
+      '<button type="button" class="prefs-close" id="prefs-x" aria-label="Cerrar">&times;</button>' +
+    '</div>';
+
+  document.body.appendChild(b);
+
+  const cerrar = function(){
+    b.remove();
+  };
+
+  const guardar = function(){
+    const pubOn=document.getElementById('prefs-pub').checked;
+    localStorage.setItem(CK, pubOn?'si':'no');
+    cerrarPregunta();
+    if(!pubOn){
+      retirarPiloto();
+      document.documentElement.classList.remove('ad-ok');
+      if(window.__grAdTagStarted){
+        location.reload();
+        return;
+      }
+    } else {
+      if(adsOn() && adsConfigured()){
+        loadAds();
+      }
+    }
+    cerrar();
+  };
+
+  document.getElementById('prefs-save').addEventListener('click', guardar);
+  document.getElementById('prefs-cancel').addEventListener('click', cerrar);
+  document.getElementById('prefs-x').addEventListener('click', cerrar);
+}
+document.querySelectorAll('[data-cookie-config]').forEach(a=>{
+  a.addEventListener('click', function(e){
+    e.preventDefault();
+    abrirPreferenciasCookies();
+  });
+});
 /* ── Progreso, lecciones nuevas (L05A–L06C) y tests ── */
 const passed=id=>!!(prog()[id]&&prog()[id].aprobado);
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
