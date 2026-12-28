@@ -37,4 +37,4 @@ Si quieres vender por tamaño, pesa huevos de tu propio lote durante varias sema
 ## Fuentes
 
 1. [Carvalho y colaboradores: gallinas criollas del nordeste de Brasil, Animals, 2020](https://www.mdpi.com/2076-2615/10/10/1857)
-2. [Almeida y colaboradores: medidas de huevos de gallinas nativas, Archivos de Zootecnia, 2019; tabla I](https://doi.org/10.21071/az.v68i261.3943)
+2. [Almeida y colaboradores: medidas de huevos de gallinas nativas, Archivos de Zootecnia, 2019; tabla I](https://www.uco.es/ucopress/az/index.php/az/article/view/3943)
