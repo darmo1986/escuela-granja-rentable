@@ -4,6 +4,7 @@ titulo_seo: "Combatiente español: peso y huevo"
 descripcion: "El Combatiente español está en el catálogo del MAPA. La ficha morfológica da 2 kg en el gallo y 1,5 kg en la gallina."
 categoria: razas
 fecha: 2026-12-06
+actualizado: 2026-12-28
 borrador: false
 slug: "combatiente-espanol"
 ---

@@ -4,6 +4,7 @@ titulo_seo: "Bielefelder: peso y huevo marrón"
 descripcion: "La Bielefelder es una gallina alemana autosexable. El estándar del BDRG da el peso y 230 huevos como cifra de referencia."
 categoria: razas
 fecha: 2026-12-06
+actualizado: 2026-12-28
 borrador: false
 slug: "bielefelder"
 ---

@@ -4,6 +4,7 @@ titulo_seo: "Gallina Valenciana de Chulilla: puesta y huevo | Granja Rentable"
 descripcion: "La Valenciana de Chulilla, también llamada Gallina de los Serranos, es una raza de corral orientada a la puesta y de huevo blanco cremoso."
 categoria: razas
 fecha: 2026-12-03
+actualizado: 2026-12-26
 borrador: false
 slug: "valenciana-chulilla"
 ---

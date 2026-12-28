@@ -4,7 +4,7 @@ titulo_seo: "Mallorquina: ficha de raza | Granja Rentable"
 descripcion: "Raza autóctona de Mallorca, rústica y de aptitud mixta. Pone pocos huevos, pero es una buena madre y se adapta al campo mediterráneo."
 categoria: razas
 fecha: 2026-11-25
-actualizado: 2026-12-14
+actualizado: 2026-12-28
 borrador: false
 slug: "mallorquina"
 ---
