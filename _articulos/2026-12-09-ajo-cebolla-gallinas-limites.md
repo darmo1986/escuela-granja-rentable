@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-12-09
 actualizado: 2026-12-17
 borrador: false
+sin_promociones: true
 imagen: "img/blog/agua-gallinas-ponedoras.webp"
 imagen_og: "img/blog/agua-gallinas-ponedoras-og.webp"
 imagen_alt: "Gallinas ponedoras en un corral junto a un bebedero de plato rojo con agua limpia"
