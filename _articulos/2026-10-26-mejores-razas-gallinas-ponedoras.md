@@ -84,7 +84,7 @@ Ese récord no salió de un corral cualquiera: lo marcó una gallina en los conc
 
 Mezclar dos razas en el mismo gallinero también funciona: diversificas la puesta y el color de los huevos.
 
-Si aún dudas, haz el [test de 1 minuto para saber tu raza ideal](../test-razas.html): te pregunta clima, espacio y objetivo y te recomienda la ficha.
+Si aún dudas, haz el [test de cuatro preguntas para comparar razas](../test-razas.html): te pregunta clima, espacio y objetivo y te recomienda la ficha.
 
 ### Consejos para comprar tus primeras gallinas
 

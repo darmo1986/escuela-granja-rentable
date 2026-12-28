@@ -251,7 +251,7 @@ Este resultado puede incluir tanto alimento ingerido como desperdiciado, así qu
 
 En condiciones de confort térmico, las aves beben aproximadamente el doble de agua que la cantidad de alimento consumido, según el [Manual de MSD, apartado Agua](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n). La relación cambia con la temperatura, la humedad, la dieta y la producción. Evita usarla como límite de suministro. Mantén agua limpia disponible en todo momento.
 
-Si registras a la vez el pienso y el agua, podrás detectar cambios bruscos en cualquiera de los dos. Cómo medir el agua, elegir bebederos y mantenerlos limpios lo explicamos en nuestra guía [**«Agua para gallinas ponedoras: cuánto beben, qué bebedero elegir y cómo mantenerlo limpio»**](https://granjarentable.com/blog/agua-gallinas-ponedoras-bebederos.html).
+Si registras a la vez el pienso y el agua, podrás detectar cambios bruscos en cualquiera de los dos. Cómo medir el agua, elegir bebederos y mantenerlos limpios lo explicamos en nuestra guía [**«Agua para gallinas: bebederos y limpieza»**](https://granjarentable.com/blog/agua-gallinas-ponedoras-bebederos.html).
 
 ## 10. Cómo saber si el alimento está funcionando
 
@@ -293,7 +293,7 @@ Pesa el alimento en kg. Para calcular el gasto, incluye el descarte porque tambi
 
 Para calcular el costo por docena aprovechable, excluye antes los huevos rotos. Si el recuento elegido es cero, registra el gasto sin dividir. Esta cuenta excluye agua, instalaciones, trabajo, sanidad y comercialización.
 
-Para completar el análisis, consulta nuestra guía [**«Cuánto cuesta producir una docena de huevos: calcula tu coste y tu margen con tus datos»**](https://granjarentable.com/blog/cuanto-cuesta-producir-docena-huevos.html).
+Para completar el análisis, consulta nuestra guía [**«Coste de producir una docena de huevos»**](https://granjarentable.com/blog/cuanto-cuesta-producir-docena-huevos.html).
 
 ## 12. Registro diario de alimentación
 

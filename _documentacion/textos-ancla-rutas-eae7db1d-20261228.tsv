@@ -1,0 +1,550 @@
+ruta	tipo	enlaces_internos	a_HTML	fragmentos_locales	a_archivos	con_texto	sin_texto_con_alt	sin_texto_con_ARIA	sin_nombre	tarjetas_de_lectura	ajustes	variantes_entrantes_base	entrantes_con_texto	orígenes	variantes_entrantes_PR	texto_más_repetido_PR	veces	en_párrafos_listas_tablas	orígenes_de_cuerpo	variantes_de_cuerpo	texto_más_repetido_en_cuerpo	veces_en_cuerpo
+/404.html	directa	58	56	2	0	57	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/app/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/app-codornices/carne/	directa	9	8	1	0	9	0	0	0	0	0	7	8	6	7	Codornices para carne	2	2	2	2	Codornices para carne	1
+/app-codornices/huevos/	directa	9	8	1	0	9	0	0	0	0	0	11	12	10	11	Codornices para huevos	2	6	6	6	Codornices para huevos	1
+/app-gallinas/	directa	8	6	2	0	8	0	0	0	0	0	7	9	5	7	Gestión de Gallinas	2	2	2	2	Gallinas	1
+/app.html	directa	89	66	9	14	80	9	0	0	0	0	14	516	493	15	Aplicaciones	489	15	15	7	Registra tu lote de pollos	8
+/aviso-legal.html	directa	52	50	2	0	51	1	0	0	0	0	1	1163	488	1	Aviso legal	1163	5	3	1	aviso legal	5
+/ayudas/	directa	86	67	19	0	84	2	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/blog/NOTICIAS.html	directa	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/blog/acaros-piojos-cama-humeda.html	directa	79	71	8	0	75	4	0	0	3	0	6	20	12	6	Ácaros, piojos y cama húmeda en gallinas	7	6	6	4	ácaros, piojos y cama húmeda	3
+/blog/agua-gallinas-ponedoras-bebederos.html	directa	131	72	59	0	127	4	0	0	3	0	15	102	82	13	Revisa el suministro de agua y los bebederos	61	76	75	12	Revisa el suministro de agua y los bebederos	61
+/blog/agua-gallinas-ponedoras.html	directa	78	71	7	0	74	4	0	0	3	0	3	9	4	3	Cómo medir el agua que usa tu lote de ponedoras	4	1	1	1	guía de medición por lote	1
+/blog/agua-pollos-engorde-bebederos-manejo.html	directa	79	71	8	0	75	4	0	0	3	0	4	8	4	4	Agua en pollos de engorde: bebederos y manejo	3	2	2	2	manejo de agua y bebederos	1
+/blog/agua-verano-gallinas-calidad-cantidad.html	directa	76	68	8	0	72	4	0	0	3	0	4	11	5	4	Agua en verano para gallinas: calidad y cantidad	4	3	3	2	agua en verano: calidad y cantidad	2
+/blog/ajo-cebolla-gallinas-limites.html	directa	75	68	7	0	71	4	0	0	3	0	2	4	2	2	Ajo y cebolla en gallinas: qué se sabe y qué evitar	2	0	0	0	—	0
+/blog/alimentacion-aves-edades-mezcladas.html	directa	80	69	11	0	76	4	0	0	3	0	5	9	5	5	Cómo alimentar aves de distintas edades juntas	3	3	3	3	guía para lotes de distintas edades	1
+/blog/alimentacion-gallinas-ponedoras.html	directa	98	82	16	0	94	4	0	0	3	1	13	47	26	13	Qué comen las gallinas ponedoras: guía completa	14	17	15	9	alimentación de gallinas ponedoras	3
+/blog/alimentacion-gallinas-por-etapas.html	directa	124	73	51	0	120	4	0	0	3	2	4	21	11	4	Alimentación de gallinas por etapas: pollitos y ponedoras	9	3	3	2	alimentación por etapas	2
+/blog/alimentacion-gallos-adultos.html	directa	80	69	11	0	76	4	0	0	3	0	4	10	5	4	Qué comen los gallos adultos: elegir su alimento	4	2	2	2	guía específica para gallos	1
+/blog/alimentacion-pollos-engorde-fases.html	directa	81	69	12	0	77	4	0	0	3	0	7	33	20	7	Alimentación de pollos de engorde por fases	9	15	15	5	Revisa la alimentación de los pollos de engorde por fases	8
+/blog/alimentacion.html	directa	224	218	6	0	173	1	50	0	50	0	2	85	84	2	Alimentación	53	1	1	1	Alimentación	1
+/blog/alimento-casero-vs-balanceado.html	directa	83	71	12	0	79	4	0	0	3	0	2	12	6	2	Alimento casero o balanceado para gallinas ponedoras	6	0	0	0	—	0
+/blog/almacenar-pienso-gallinas.html	directa	77	69	8	0	73	4	0	0	3	0	10	27	15	10	Cómo almacenar pienso para gallinas y pollos	9	8	8	7	cómo almacenar el pienso	2
+/blog/aspergilosis-aves.html	directa	95	81	14	0	91	4	0	0	3	0	4	12	6	4	Aspergilosis en aves: hongos, cama y dificultad respiratoria	4	4	4	2	Aspergilosis	3
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	directa	103	71	32	0	99	4	0	0	3	0	3	10	4	3	Alimentación de avestruces por etapas: proteína y fibra	4	2	2	1	alimentación de avestruces por etapas	2
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	directa	86	69	17	0	82	4	0	0	3	0	2	4	2	2	Qué vende una granja de avestruces: carne, piel y plumas	2	0	0	0	—	0
+/blog/avestruces-cercados-altura-materiales-seguridad.html	directa	106	71	35	0	102	4	0	0	3	0	4	24	9	4	Cercados para avestruces: altura, materiales y seguridad	10	6	6	3	cercados seguros para avestruces	4
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	directa	86	69	17	0	82	4	0	0	3	0	3	5	3	3	Avestruces ante lluvia, barro y frío: refugios y drenaje	2	1	1	1	refugio contra lluvia y viento	1
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	directa	89	69	20	0	85	4	0	0	3	0	2	7	3	2	higiene y conservación de huevos fértiles de avestruz	4	1	1	1	higiene y conservación de huevos fértiles de avestruz	1
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	directa	93	70	23	0	89	4	0	0	3	0	4	16	6	4	Cuidados de polluelos de avestruz de 0 a 90 días	8	4	4	3	cuidados de polluelos de avestruz de 0 a 90 días	2
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	directa	94	69	25	0	90	4	0	0	3	0	3	7	3	3	Deformidades de patas en polluelos de avestruz: prevención	3	1	1	1	deformidades de patas en polluelos de avestruz	1
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	directa	91	69	22	0	87	4	0	0	3	0	2	4	2	2	Onfalitis y diarreas en polluelos de avestruz: prevención	2	0	0	0	—	0
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	directa	109	71	38	0	105	4	0	0	3	0	4	33	13	4	Espacio para avestruces por etapa: criadora y reproductores	13	7	7	2	espacio para avestruces por etapa	5
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	directa	105	70	35	0	101	4	0	0	3	0	3	5	3	3	Alfalfa, forraje y grit en avestruces: evitar impactaciones	2	1	1	1	alfalfa, forraje y grit en avestruces	1
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	directa	93	69	24	0	89	4	0	0	3	0	3	13	5	3	impactación gástrica en avestruces: causas y prevención	6	3	3	2	impactación gástrica en avestruces	2
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	directa	91	69	22	0	87	4	0	0	3	0	3	7	3	3	Incubación de huevos de avestruz (42 días): guía práctica	3	1	1	1	incubación de huevos de avestruz en 42 días	1
+/blog/avestruces-inversion-inicial-costes-margen-real.html	directa	86	69	17	0	82	4	0	0	3	0	2	7	3	2	inversión inicial, costes y margen real en avestruces	4	1	1	1	inversión inicial, costes y margen real en avestruces	1
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	directa	88	69	19	0	84	4	0	0	3	0	2	4	2	2	Limpieza en avestruces: suelos y objetos extraños	2	0	0	0	—	0
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	directa	88	69	19	0	84	4	0	0	3	0	3	7	3	3	Seguridad al manejar avestruces: patadas y capucha	3	1	1	1	manejo físico seguro con capucha y corral	1
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	directa	88	69	19	0	84	4	0	0	3	0	3	7	3	3	Newcastle y gripe aviar en avestruces: alerta oficial	3	1	1	1	Newcastle y gripe aviar en avestruces	1
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	directa	89	69	20	0	85	4	0	0	3	0	3	7	3	3	Parásitos en avestruces: Libyostrongylus y rotación	3	1	1	1	parásitos en avestruces y rotación de parques	1
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	directa	88	69	19	0	84	4	0	0	3	0	3	7	3	3	Tríos reproductores de avestruz: celo, puesta y manejo	3	1	1	1	manejo de tríos reproductores de avestruz	1
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	directa	87	69	18	0	83	4	0	0	3	0	2	4	2	2	Requisitos legales para criar avestruces y matadero	2	0	0	0	—	0
+/blog/azolla-aves.html	directa	85	71	14	0	81	4	0	0	3	0	3	9	5	3	Azolla para aves: peso fresco, proteína y restricciones	4	1	1	1	Azolla	1
+/blog/bioseguridad-10-puntos-granja.html	directa	87	71	16	0	83	4	0	0	3	0	9	50	26	9	Bioseguridad: 10 puntos para tu granja	17	15	15	6	bioseguridad en 10 puntos	6
+/blog/botiquin-gallinero-que-tener.html	directa	70	60	10	0	66	4	0	0	3	0	2	4	2	2	Botiquín del gallinero para la consulta veterinaria	2	0	0	0	—	0
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	directa	74	67	7	0	70	4	0	0	3	0	2	12	6	2	Cómo ajustar la Brinsea EcoGlow 600 para pollitos	6	0	0	0	—	0
+/blog/bronquitis-infecciosa-gallinas.html	directa	95	82	13	0	91	4	0	0	3	0	4	22	11	4	bronquitis infecciosa	9	10	7	2	bronquitis infecciosa	9
+/blog/buche-agrio-impactado-revisarlo.html	directa	67	59	8	0	63	4	0	0	3	0	2	4	2	2	Buche abultado en gallinas: qué observar sin tocarlo	2	0	0	0	—	0
+/blog/calcio-grit-gallinas-diferencias.html	directa	81	69	12	0	77	4	0	0	3	0	2	10	5	2	Calcio y grit para gallinas: no son lo mismo	5	0	0	0	—	0
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	directa	76	58	18	0	72	4	0	0	3	0	2	6	3	2	Vacunación avícola: enfermedades y plan local	3	0	0	0	—	0
+/blog/calendario-vacunacion-gallinas.html	directa	74	67	7	0	70	4	0	0	3	0	5	10	6	5	Calendario de vacunación de ponedoras por lote	3	4	4	3	registro de vacunación por lote	2
+/blog/calor-tropical-amoniaco-gallinero.html	directa	79	70	9	0	75	4	0	0	3	0	4	13	9	4	calor, amoníaco y ventilación	4	5	5	2	calor, amoníaco y ventilación	4
+/blog/cascara-huevos-blandos-rotos.html	directa	82	67	15	0	78	4	0	0	3	0	6	14	6	6	Cáscara: huevos blandos, finos y rotos	5	4	4	4	cáscaras blandas o rotas	1
+/blog/coccidiosis-pollitos.html	directa	74	67	7	0	70	4	0	0	3	0	5	15	10	5	Coccidiosis en pollitos	5	7	6	3	Coccidiosis en pollitos	5
+/blog/codornices-10-errores-principiantes-primer-lote.html	directa	91	69	22	0	87	4	0	0	3	0	2	4	2	2	10 errores caros al criar codornices por primera vez	2	0	0	0	—	0
+/blog/codornices-agua-bebederos.html	directa	80	69	11	0	76	4	0	0	3	0	6	16	9	6	Bebederos para codornices y control del acceso al agua	6	4	4	4	guía de bebederos para codornices	1
+/blog/codornices-alimentacion-por-etapas.html	directa	83	71	12	0	79	4	0	0	3	0	5	26	12	5	Alimentación de codornices de cría y de postura	10	6	6	3	alimentación de codornices por etapas	3
+/blog/codornices-alojamiento-seguro.html	directa	82	71	11	0	78	4	0	0	3	0	6	20	10	6	Cómo elegir entre jaulas y piso para codornices de postura	8	4	4	4	recursos y refugios del alojamiento	1
+/blog/codornices-calor-frio-ventilacion.html	directa	77	68	9	0	73	4	0	0	3	0	4	12	6	4	Codornices: calor, frío y ventilación del alojamiento	5	2	2	2	calor, frío y ventilación en codornices	1
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	directa	95	69	26	0	91	4	0	0	3	0	2	4	2	2	Coccidiosis y enteritis ulcerativa en codornices	2	0	0	0	—	0
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	directa	84	69	15	0	80	4	0	0	3	0	2	4	2	2	Codornices vs. gallinas ponedoras: espacio y rentabilidad	2	0	0	0	—	0
+/blog/codornices-costes-reales-margen-huevos-estuche.html	directa	91	68	23	0	87	4	0	0	3	0	4	11	5	4	Costes y margen de huevos de codorniz por estuche	4	3	3	2	costes reales y margen en huevos de codorniz	2
+/blog/codornices-cuarentena-bioseguridad.html	directa	80	70	10	0	76	4	0	0	3	0	6	21	10	6	Codornices nuevas: cuarentena y bioseguridad	7	7	7	4	cuarentena y bioseguridad en codornices	4
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	directa	88	69	19	0	84	4	0	0	3	0	2	4	2	2	Problemas respiratorios en codornices: amoniaco y aire	2	0	0	0	—	0
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	directa	95	68	27	0	91	4	0	0	3	0	2	6	3	2	Engorde de codornices de carne: ciclo y salida	3	0	0	0	—	0
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	directa	90	67	23	0	86	4	0	0	3	0	4	8	4	4	Fotoperiodo en codornices ponedoras: horas de luz	3	2	2	2	fotoperiodo de codornices ponedoras	1
+/blog/codornices-grupos-picaje.html	directa	78	69	9	0	74	4	0	0	3	0	3	9	4	3	Codornices en grupo: convivencia, picaje y refugios	4	1	1	1	grupos y picaje	1
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	directa	93	69	24	0	89	4	0	0	3	0	2	4	2	2	Huevos de codorniz con cáscara blanda: calcio y vitamina D	2	0	0	0	—	0
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	directa	89	67	22	0	85	4	0	0	3	0	4	10	4	4	Incubación de huevos de codorniz: 17 días y humedad	4	2	2	2	incubación de huevos de codorniz	1
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	directa	89	69	20	0	85	4	0	0	3	0	4	15	8	4	Jaulas en batería o suelo para codornices: espacio	6	3	3	2	comparación de baterías y aviarios	2
+/blog/codornices-limpieza-cama.html	directa	79	70	9	0	75	4	0	0	3	0	7	20	10	7	Limpieza de codornices: cama seca y rutina de higiene	7	6	6	5	limpieza y cama en codornices	2
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	directa	95	70	25	0	91	4	0	0	3	0	3	7	3	3	Muda y renovación del lote de codornices ponedoras	3	1	1	1	muda y renovación del lote de codornices	1
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	directa	87	69	18	0	83	4	0	0	3	0	2	4	2	2	Newcastle y gripe aviar en codornices: protocolo de alerta	2	0	0	0	—	0
+/blog/codornices-no-ponen-causas.html	directa	80	70	10	0	76	4	0	0	3	0	4	14	6	4	Codornices que no ponen: causas y soluciones	6	2	2	2	por qué las codornices no ponen	1
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	directa	89	70	19	0	85	4	0	0	3	0	2	4	2	2	Parásitos externos en codornices: ácaros, piojos e higiene	2	0	0	0	—	0
+/blog/codornices-ponedoras-cuidados.html	directa	101	80	21	0	97	4	0	0	3	0	6	20	11	6	Codornices de postura, de la cría a los primeros huevos	8	4	4	4	codornices de postura	1
+/blog/codornices-primeros-siete-dias.html	directa	83	71	12	0	79	4	0	0	3	0	4	31	14	4	Cómo criar codornices japonesas durante la primera semana	14	3	3	2	los primeros siete días de las codornices	2
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	directa	87	68	19	0	83	4	0	0	3	0	5	12	6	5	Razas y líneas de codorniz japonesa: ponedoras vs. Jumbo	5	4	4	4	codorniz ponedora	1
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	directa	95	69	26	0	91	4	0	0	3	0	3	5	3	3	Reproducción de codornices: machos, hembras y fertilidad	2	1	1	1	un lote reproductor	1
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	directa	85	69	16	0	81	4	0	0	3	0	2	4	2	2	Requisitos legales para vender huevos y carne de codorniz	2	0	0	0	—	0
+/blog/codornices-senales-enfermedad.html	directa	80	70	10	0	76	4	0	0	3	0	6	27	14	6	Codorniz enferma: señales de alarma y qué registrar	10	7	7	4	guía de señales de enfermedad	3
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	directa	88	67	21	0	84	4	0	0	3	0	4	8	4	4	Cómo sexar codornices: plumaje, canto y espuma cloacal	3	2	2	2	ficha de identificación de machos y hembras	1
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	directa	88	69	19	0	84	4	0	0	3	0	2	4	2	2	Splay leg en codornices: cómo evitar patas abiertas	2	0	0	0	—	0
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	directa	84	69	15	0	80	4	0	0	3	0	2	4	2	2	Vacío sanitario y desinfección en jaulas de codornices	2	0	0	0	—	0
+/blog/cojera-gallinas-causas-revision.html	directa	71	60	11	0	67	4	0	0	3	0	3	5	3	3	Cojera en gallinas: qué observar y cuándo consultar	2	1	1	1	guía de observación de la marcha	1
+/blog/colera-aviar-gallinas.html	directa	91	77	14	0	87	4	0	0	3	0	3	16	8	3	Cólera aviar en gallinas: signos, contagio y prevención	7	2	2	1	Cólera aviar	2
+/blog/colibacilosis-aves.html	directa	96	83	13	0	92	4	0	0	3	0	3	15	9	3	Colibacilosis	5	5	5	1	Colibacilosis	5
+/blog/comedero-para-pollitos-como-elegir.html	directa	77	69	8	0	73	4	0	0	3	0	5	12	8	5	Comedero para pollitos: cómo elegirlo y evitar derrames	4	4	4	3	guía de comederos para pollitos	2
+/blog/como-elegir-incubadora.html	directa	83	72	11	0	79	4	0	0	3	0	6	20	12	6	Cómo elegir una incubadora de huevos en 2026	6	8	8	4	cómo elegir incubadora	4
+/blog/comprar-huevos-fertiles-envio.html	directa	57	55	2	0	56	1	0	0	0	0	3	3	3	3	Comprar huevos fértiles por internet: qué comprobar antes de pagar	1	2	2	2	Comprar huevos fértiles por internet: qué comprobar antes de pagar	1
+/blog/conejos-10-errores-principiantes-granja-conejos.html	directa	92	70	22	0	88	4	0	0	3	0	2	4	2	2	10 errores caros al montar tu primera granja de conejos	2	0	0	0	—	0
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	directa	91	67	24	0	87	4	0	0	3	0	2	6	3	2	Agua y bebederos de chupete para conejos	3	0	0	0	—	0
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	directa	91	67	24	0	87	4	0	0	3	0	5	18	7	5	Alimentación de conejos por etapas: fibra, heno y agua	7	4	4	3	alimentación de conejos	2
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	directa	87	70	17	0	83	4	0	0	3	0	3	7	3	3	Coccidiosis y enteropatías en conejos: prevención	3	1	1	1	prevención de coccidiosis y enteropatías	1
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	directa	84	69	15	0	80	4	0	0	3	0	2	4	2	2	Costes reales y margen en cunicultura por coneja madre	2	0	0	0	—	0
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	directa	97	68	29	0	93	4	0	0	3	0	5	13	5	5	Destete de gazapos a los 30-35 días sin estrés digestivo	5	3	3	3	destete de gazapos sin estrés digestivo	1
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	directa	96	68	28	0	92	4	0	0	3	0	2	4	2	2	Enfermedad hemorrágica y mixomatosis en conejos	2	0	0	0	—	0
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	directa	94	68	26	0	90	4	0	0	3	0	3	9	4	3	Engorde de conejos: conversión, peso y salida	4	1	1	1	engorde, conversión y peso de sacrificio en conejos	1
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	directa	96	69	27	0	92	4	0	0	3	0	3	7	3	3	Estrés por calor en conejos: ventilación y enfriamiento	3	1	1	1	control del estrés por calor en verano	1
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	directa	84	69	15	0	80	4	0	0	3	0	2	4	2	2	Conejos en jaula enriquecida vs. suelo y parque: comparativa	2	0	0	0	—	0
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	directa	88	67	21	0	84	4	0	0	3	0	6	22	9	6	Jaulas y conejeras para conejos: medidas y suelo	9	4	4	4	jaulas y conejeras	1
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	directa	94	68	26	0	90	4	0	0	3	0	7	24	9	7	Limpieza, amoniaco y vacío sanitario en conejeras	9	6	6	5	limpieza de fosas, amoníaco y vacío sanitario	2
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	directa	95	68	27	0	91	4	0	0	3	0	3	5	3	3	Parto de la coneja: nidal y gazapos en la primera semana	2	1	1	1	Revisa la camada discretamente tras el parto	1
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	directa	86	68	18	0	82	4	0	0	3	0	2	4	2	2	Problemas respiratorios en conejos: rinitis y aire	2	0	0	0	—	0
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	directa	86	68	18	0	82	4	0	0	3	0	3	13	6	3	Razas de conejos de carne: Neozelandés y Californiano	6	1	1	1	razas de conejos de carne: Neozelandés, Californiano e híbridos	1
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	directa	89	67	22	0	85	4	0	0	3	0	3	9	4	3	Reproducción de conejos: monta, gestación y nidal	4	1	1	1	reproducción, monta, gestación y palpación en conejos	1
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	directa	85	69	16	0	81	4	0	0	3	0	2	4	2	2	Requisitos legales para criar y vender carne de conejo	2	0	0	0	—	0
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	directa	85	69	16	0	81	4	0	0	3	0	2	4	2	2	Sarna auricular, pododermatitis y tiña en conejos	2	0	0	0	—	0
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	directa	90	69	21	0	86	4	0	0	3	0	2	4	2	2	Sexaje, identificación y registro de madres en conejos	2	0	0	0	—	0
+/blog/construir-gallinero-casero.html	directa	82	70	12	0	78	4	0	0	3	0	6	19	11	6	Cómo construir un gallinero casero paso a paso	7	4	4	3	cómo preparar un gallinero	2
+/blog/conversion-alimenticia-pollos-engorde.html	directa	81	69	12	0	77	4	0	0	3	0	9	30	16	9	Conversión alimenticia: calcularla sin errores	10	8	8	5	conversión alimenticia	4
+/blog/copas-lilclucker-bebedero-montaje-presion.html	directa	74	67	7	0	70	4	0	0	3	0	2	4	2	2	Copas Lil'Clucker para gallinas: montaje y fugas	2	0	0	0	—	0
+/blog/coriza-infecciosa-moquillo-ojos.html	directa	71	61	10	0	67	4	0	0	3	0	2	4	2	2	Coriza infecciosa en gallinas: signos y consulta veterinaria	2	0	0	0	—	0
+/blog/corral-anti-depredadores.html	directa	79	69	10	0	75	4	0	0	3	0	6	16	9	6	Corral anti-depredadores para gallinas	6	1	1	1	corral anti depredadores	1
+/blog/coste-mantener-10-gallinas.html	directa	77	68	8	1	73	4	0	0	3	0	3	7	3	3	Cuánto cuesta mantener 10 gallinas ponedoras al mes	3	1	1	1	coste de mantener unas gallinas	1
+/blog/costo-granja-avicola.html	directa	88	78	10	0	84	4	0	0	3	0	9	17	13	9	coste de una granja avícola	5	9	9	5	coste de una granja avícola	5
+/blog/criar-codornices-desde-cero.html	directa	126	72	54	0	122	4	0	0	3	0	8	32	17	8	Codornices para principiantes: empezar y calcular costes	13	6	6	6	cómo criar codornices desde cero	1
+/blog/criar-gallinas-ponedoras-primer-huevo.html	directa	102	67	35	0	98	4	0	0	3	0	2	4	2	2	Cómo criar gallinas ponedoras: del día 1 al primer huevo	2	0	0	0	—	0
+/blog/criar-pollitos-30-dias.html	directa	86	70	16	0	82	4	0	0	3	0	10	34	23	10	Cómo criar pollitos: guía de los primeros 30 días	13	12	12	7	criar pollitos los primeros 30 días	3
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	directa	82	58	24	0	78	4	0	0	3	0	3	5	3	3	Cuántas gallinas necesito para vivir de los huevos	2	1	1	1	la guía sobre cuántas gallinas hacen falta para vivir de los huevos	1
+/blog/cuantas-gallinas-para-30-huevos.html	directa	82	71	10	1	78	4	0	0	3	0	3	12	6	3	¿Cuántas gallinas necesito para 30 huevos al día?	6	1	1	1	¿cuántas gallinas necesito para 30 huevos al día?	1
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	directa	86	78	8	0	82	4	0	0	3	0	7	17	10	7	Cuánto cuesta criar 100 pollos de engorde en 2026	6	4	4	4	las cuentas de 100 pollos de engorde	1
+/blog/cuanto-cuesta-montar-granja-gallinas.html	directa	78	57	21	0	75	3	0	0	2	0	2	6	3	2	Cuánto cuesta montar una granja de gallinas	3	0	0	0	—	0
+/blog/cuanto-cuesta-producir-docena-huevos.html	directa	127	74	53	0	123	4	0	0	3	1	19	104	87	18	calcula el coste de tu docena	61	76	76	15	calcula el coste de tu docena	61
+/blog/cuanto-dura-un-saco-de-pienso.html	directa	86	73	13	0	82	4	0	0	3	0	6	8	6	6	¿Cuánto dura un saco de pienso para tus gallinas?	2	4	4	4	ejemplo de duración de un saco	1
+/blog/cuantos-nidales-para-gallinas.html	directa	54	52	2	0	53	1	0	0	0	0	3	3	3	3	Cuántos nidales para gallinas ponedoras y dónde ponerlos	1	2	2	2	Cuántos nidales para gallinas ponedoras y dónde ponerlos	1
+/blog/cuarentena-gallinas-nuevas.html	directa	80	70	10	0	76	4	0	0	3	0	12	38	25	12	cuarentena de gallinas nuevas	10	20	20	10	cuarentena de gallinas nuevas	10
+/blog/cucaracha-dubia.html	directa	80	71	9	0	76	4	0	0	3	0	3	9	5	3	Cucaracha dubia para gallinas: qué conviene comprobar	4	1	1	1	Cucaracha dubia	1
+/blog/cuidados-codornices.html	directa	157	152	5	0	129	1	27	0	27	0	6	64	63	6	Cuidados de codornices (27)	32	1	1	1	serie de cuidados de codornices	1
+/blog/densidad-pollos-engorde-metro.html	directa	81	73	8	0	77	4	0	0	3	0	5	15	7	5	Densidad en engorde: cuántos pollos caben por metro	6	3	3	3	densidad bien calculada	1
+/blog/dos-gallos-gallinero.html	directa	76	68	8	0	72	4	0	0	3	0	4	12	7	4	Dos gallos en el gallinero: convivencia y separación	5	2	2	2	dos gallos en el gallinero	1
+/blog/elegir-gallo-reproductor.html	directa	78	70	8	0	74	4	0	0	3	0	3	13	6	3	Cómo elegir un gallo reproductor y evaluar su fertilidad	6	1	1	1	elección y evaluación del reproductor	1
+/blog/empezar-con-10-gallinas-ponedoras.html	directa	109	68	41	0	105	4	0	0	3	0	5	25	14	5	Cómo empezar con 10 gallinas ponedoras desde cero	11	3	3	3	empezar con diez gallinas	1
+/blog/enfermedad-marek-gallinas.html	directa	89	76	13	0	85	4	0	0	3	0	3	8	5	3	Enfermedad de Marek: parálisis y tumores en gallinas	3	2	2	1	Enfermedad de Marek	2
+/blog/enfermedad-newcastle-gallinas.html	directa	89	76	13	0	85	4	0	0	3	0	3	20	10	3	enfermedad de Newcastle	12	12	7	1	enfermedad de Newcastle	12
+/blog/enfermedades-comunes-gallinas.html	directa	84	69	15	0	80	4	0	0	3	0	3	21	10	3	5 problemas de salud en gallinas y cuándo pedir ayuda	10	1	1	1	cinco problemas de salud en gallinas y cuándo pedir ayuda	1
+/blog/enriquecimiento-gallinero-aburrimiento.html	directa	78	68	10	0	74	4	0	0	3	0	2	4	2	2	Gallinas aburridas: enriquecimiento del gallinero	2	0	0	0	—	0
+/blog/errores-pollitos-al-nacer.html	directa	80	67	13	0	76	4	0	0	3	0	3	14	8	3	7 errores frecuentes al nacer los pollitos	6	2	2	1	errores con pollitos al nacer	2
+/blog/espolones-gallo-cuidado-recorte.html	directa	77	70	7	0	73	4	0	0	3	0	3	5	3	3	Espolones del gallo: cuidado y recorte seguro	2	1	1	1	cuidados y recorte de espolones	1
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	directa	74	67	7	0	70	4	0	0	3	0	2	4	2	2	Bebedero HB-60P de Farm Innovators durante las heladas	2	0	0	0	—	0
+/blog/forraje-hidroponico-gallinas.html	directa	79	71	8	0	75	4	0	0	3	0	6	10	7	6	Forraje hidropónico para gallinas: 10 semillas y cómo elegir	3	3	3	3	guía de forraje hidropónico para gallinas	1
+/blog/forraje-verde-hidroponico.html	directa	83	74	9	0	79	4	0	0	3	0	4	10	6	4	Forraje verde hidropónico: proteína y agua	4	2	2	2	cómo comparar agua, materia seca y proteína	1
+/blog/fotoperiodo-gallinas-ponedoras.html	directa	78	70	8	0	74	4	0	0	3	0	6	21	12	6	Fotoperiodo en ponedoras: luz y puesta	8	5	5	4	fotoperiodo en ponedoras	2
+/blog/frio-pollos-engorde-calor-manejo.html	directa	78	70	8	0	74	4	0	0	3	0	4	6	4	4	Frío en pollos de engorde: calor y manejo seguro	2	2	2	2	frío y calor en engorde	1
+/blog/gallina-clueca-quitar-cluequez.html	directa	85	70	15	0	81	4	0	0	3	0	4	6	4	4	Gallina clueca: quitar la cluequez sin crueldad	2	1	1	1	reconocer una gallina clueca	1
+/blog/gallina-clueca-vs-incubadora.html	directa	87	74	13	0	83	4	0	0	3	0	4	10	4	4	Gallina clueca vs incubadora: ¿cuál conviene?	4	2	2	2	gallina clueca o incubadora	1
+/blog/gallinas-criollas.html	directa	81	69	12	0	77	4	0	0	3	0	2	6	3	2	Gallinas criollas: rústicas, puesta variable	3	0	0	0	—	0
+/blog/gallinas-de-guinea-pintadas.html	directa	87	67	20	0	83	4	0	0	3	0	3	7	4	3	Gallinas de Guinea (pintadas): las guardianas del gallinero	3	0	0	0	—	0
+/blog/gallinas-invierno-frio-luz-agua.html	directa	79	68	11	0	75	4	0	0	3	0	6	12	5	6	Gallinas en invierno: frío, luz y agua sin hielo	4	4	2	4	guía de invierno para gallinas	1
+/blog/gallinas-ponedoras.html	directa	193	186	7	0	154	1	38	0	38	0	4	72	72	4	Gallinas ponedoras	38	1	1	1	hub de gallinas ponedoras	1
+/blog/gallinas-por-gallo.html	directa	77	69	8	0	73	4	0	0	3	0	5	17	7	5	Cuántas gallinas por gallo: cómo organizar el lote	7	3	3	3	proporción de gallinas por gallo	1
+/blog/gallinas-solo-maiz.html	directa	80	68	12	0	76	4	0	0	3	0	4	16	8	4	¿Pueden comer las gallinas solo maíz?	7	2	2	2	maíz y alimentación equilibrada	1
+/blog/gallinero-casero-medidas-plano-errores.html	directa	87	60	27	0	84	3	0	0	2	0	2	10	5	2	Cómo hacer un gallinero casero: medidas por gallina, plano y errores	5	0	0	0	—	0
+/blog/gallo-agresivo-personas.html	directa	75	67	8	0	71	4	0	0	3	0	2	8	4	2	Gallo agresivo con personas: manejo seguro del recinto	4	0	0	0	—	0
+/blog/gallo-necesario-huevos.html	directa	78	70	8	0	74	4	0	0	3	0	3	8	5	3	¿Hace falta un gallo para que las gallinas pongan huevos?	4	2	2	2	¿Hace falta un gallo para que las gallinas pongan huevos?	1
+/blog/gallo-revision-salud.html	directa	76	68	8	0	72	4	0	0	3	0	3	13	7	3	Revisión de salud del gallo: qué observar cada día	6	1	1	1	ficha de revisión de salud	1
+/blog/gallo-viejo-relevo-reproductor.html	directa	78	71	7	0	74	4	0	0	3	0	3	5	3	3	Gallo viejo: cuándo toca relevar al reproductor	2	1	1	1	cambiar de reproductor	1
+/blog/gallos-calor-verano.html	directa	75	67	8	0	71	4	0	0	3	0	2	8	4	2	Gallos en verano: agua, sombra y prevención del calor	4	0	0	0	—	0
+/blog/gallos-frio-invierno.html	directa	76	68	8	0	72	4	0	0	3	0	2	8	4	2	Gallos en invierno: cresta, humedad y agua sin hielo	4	0	0	0	—	0
+/blog/gallos.html	directa	110	104	6	0	97	1	12	0	12	0	3	45	45	3	Gallos: cuidados y manejo (12)	32	0	0	0	—	0
+/blog/gansos-10-errores-principiantes-primer-lote.html	directa	92	70	22	0	88	4	0	0	3	0	2	4	2	2	10 errores frecuentes al criar gansos por primera vez	2	0	0	0	—	0
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	directa	89	67	22	0	85	4	0	0	3	0	5	15	6	5	Agua para gansos: bebederos limpios y sin barro	6	3	3	3	agua, bebederos y estanques para gansos	1
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	directa	87	67	20	0	83	4	0	0	3	0	5	20	8	5	Alimentación de gansos por etapas: pasto y pienso	8	4	4	3	alimentación y pastoreo de gansos por etapas	2
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	directa	88	67	21	0	84	4	0	0	3	0	5	18	7	5	Arranque de ansarones: temperatura, agua y cama seca	7	4	4	3	arranque de ansarones	2
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	directa	85	69	16	0	81	4	0	0	3	0	2	4	2	2	Botulismo, aspergilosis y pododermatitis en gansos	2	0	0	0	—	0
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	directa	85	69	16	0	81	4	0	0	3	0	2	4	2	2	Gansos ante frío extremo y olas de calor: refugio y sombra	2	0	0	0	—	0
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	directa	85	69	16	0	81	4	0	0	3	0	2	4	2	2	Costes reales y margen en gansos: carne y huevos	2	0	0	0	—	0
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	directa	94	69	25	0	90	4	0	0	3	0	3	7	3	3	Niacina y ala de ángel en gansos: causas y prevención	3	1	1	1	cómo prevenir la deficiencia de niacina y el ala de ángel	1
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	directa	94	69	25	0	90	4	0	0	3	0	2	4	2	2	Enfermedad de Derzsy en ansarones: bioseguridad	2	0	0	0	—	0
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	directa	86	70	16	0	82	4	0	0	3	0	2	4	2	2	Engorde de gansos para carne: semana óptima y desplumado	2	0	0	0	—	0
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	directa	90	68	22	0	86	4	0	0	3	0	3	15	6	3	Espacio, pradera y cercados para gansos	8	3	3	2	espacio, pradera y cercados para gansos	2
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	directa	85	69	16	0	81	4	0	0	3	0	3	5	3	3	Gripe aviar y Newcastle en gansos: riesgo y alerta	2	1	1	1	gripe aviar o enfermedad de Newcastle	1
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	directa	95	68	27	0	91	4	0	0	3	0	3	7	3	3	Gansos desbrozadores y guardianes: ventajas y límites	3	1	1	1	el papel real de los gansos como guardianes y desbrozadores	1
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	directa	96	68	28	0	92	4	0	0	3	0	2	4	2	2	Incubación de huevos de ganso: 30 días y enfriamiento	2	0	0	0	—	0
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	directa	96	68	28	0	92	4	0	0	3	0	4	14	6	4	Limpieza, cama y ventilación en el alojamiento de gansos	6	2	2	2	limpieza, cama y ventilación en gansos	1
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	directa	85	69	16	0	81	4	0	0	3	0	3	5	3	3	Parásitos internos en gansos: Amidostomum y pastoreo	2	1	1	1	parásitos internos de pastoreo	1
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	directa	86	68	18	0	82	4	0	0	3	0	4	18	8	4	Razas de gansos de granja: Toulouse, Embden y Chino	8	2	2	2	la comparativa de razas de gansos	1
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	directa	92	68	24	0	88	4	0	0	3	0	2	6	3	2	Reproducción de gansos: machos, temporada y nidales	3	0	0	0	—	0
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	directa	84	69	15	0	80	4	0	0	3	0	2	4	2	2	Gansos vs. patos de granja: pastoreo, carne y manejo	2	0	0	0	—	0
+/blog/gastos-gallinero-registro-simple.html	directa	79	70	9	0	75	4	0	0	3	0	2	4	2	2	Gastos del gallinero: registro simple que funciona	2	0	0	0	—	0
+/blog/govee-h5075-higrometro-bluetooth-limites.html	directa	74	67	7	0	70	4	0	0	3	0	2	4	2	2	Cómo verificar la lectura del Govee H5075 por Bluetooth	2	0	0	0	—	0
+/blog/grandpas-feeders-comedero-pedal-guia.html	directa	71	67	4	0	67	4	0	0	3	0	0	0	0	0	—	0	0	0	0	—	0
+/blog/grillo-domestico-acheta.html	directa	80	71	9	0	76	4	0	0	3	0	3	13	7	3	¿Conviene criar grillos para alimentar a las gallinas?	6	1	1	1	Grillo doméstico	1
+/blog/gripe-aviar-gallinas.html	directa	91	77	14	0	87	4	0	0	3	0	4	23	11	4	gripe aviar	10	11	8	2	gripe aviar	10
+/blog/guia-completa-codornices-rentabilidad-negocio.html	directa	90	70	20	0	86	4	0	0	3	0	5	36	15	5	Guía completa de codornices rentables: huevos y carne	15	6	6	3	guía completa de codornices	3
+/blog/guia-completa-cria-avestruces.html	directa	101	70	31	0	97	4	0	0	3	0	3	52	21	3	Cría de avestruces: instalaciones, dieta, sanidad y margen	21	10	10	1	guía completa de cría de avestruces	10
+/blog/guia-completa-cria-conejos-cunicultura.html	directa	88	69	19	0	84	4	0	0	3	0	5	38	17	5	Guía completa de cría de conejos: jaulas, dieta y margen	17	4	4	3	la guía completa de cría de conejos	2
+/blog/guia-completa-cria-gansos-ocas.html	directa	89	70	19	0	85	4	0	0	3	0	5	46	19	5	Guía completa de cría de gansos y ocas: pastoreo y margen	19	8	8	3	la guía completa de cría de gansos	4
+/blog/guia-completa-cria-patos.html	directa	102	71	31	0	98	4	0	0	3	0	3	55	23	3	Cría de patos: razas, agua, dieta, sanidad y margen	23	9	9	1	guía completa de cría de patos	9
+/blog/guia-completa-cria-pavos.html	directa	102	73	29	0	98	4	0	0	3	0	3	53	21	3	Cría de pavos: dieta, espacio, enfermedades y margen	21	11	10	1	guía completa de cría de pavos	11
+/blog/gumboro-pollitos.html	directa	90	77	13	0	86	4	0	0	3	0	3	19	10	3	Gumboro en pollitos: signos, contagio y prevención	7	5	5	1	Gumboro	5
+/blog/gusano-de-la-harina.html	directa	89	70	19	0	85	4	0	0	3	0	3	12	6	3	Gusano de la harina para gallinas y codornices	5	2	2	1	Gusano de la harina	2
+/blog/harris-farms-nurture-right-360-guia.html	directa	74	67	7	0	70	4	0	0	3	0	2	4	2	2	Humedad y volteo en la Harris Farms Nurture Right 360	2	0	0	0	—	0
+/blog/huevos-azules-verdes-razas.html	directa	81	73	8	0	77	4	0	0	3	0	3	6	4	3	Gallinas que ponen huevos azules y verdes	3	2	2	2	https://granjarentable.com/blog/huevos-azules-verdes-razas.html	1
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	directa	79	70	9	0	75	4	0	0	3	0	2	6	3	2	Huevos de codorniz: recoger, limpiar y conservar	3	0	0	0	—	0
+/blog/huevos-doble-yema-raros.html	directa	78	68	10	0	74	4	0	0	3	0	2	4	2	2	Huevos con doble yema y otros huevos raros	2	0	0	0	—	0
+/blog/huevos-fertiles-guardar-antes-incubar.html	directa	77	67	10	0	73	4	0	0	3	0	5	15	8	5	Huevos fértiles antes de incubar: cómo guardarlos	6	3	3	3	guía de huevos fértiles	1
+/blog/huevos-sobrantes-que-hacer.html	directa	80	72	8	0	76	4	0	0	3	0	2	10	5	2	Huevos sobrantes: qué hacer con los de más	5	0	0	0	—	0
+/blog/huevos-sucios-evitar-limpiar.html	directa	78	70	8	0	74	4	0	0	3	0	4	8	4	4	Huevos sucios: cómo evitarlos y cuándo descartarlos	3	2	2	2	evitar y limpiar los huevos sucios	1
+/blog/incubacion-dia-a-dia.html	directa	82	71	11	0	78	4	0	0	3	0	5	34	18	5	Incubación día a día: del día 1 al 21	13	8	8	3	incubación día a día	6
+/blog/incubacion.html	directa	145	138	7	0	121	1	23	0	23	0	3	57	57	3	Incubación (23)	32	1	1	1	la categoría de incubación del blog	1
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	directa	105	75	30	0	101	4	0	0	3	0	2	4	2	2	Incubadora casera: cómo hacerla y que funcione de verdad	2	0	0	0	—	0
+/blog/	directa	109	106	3	0	96	13	0	0	12	0	11	1320	488	11	Artículos	1278	5	4	4	blog	2
+/blog/introducir-gallo-nuevo.html	directa	76	68	8	0	72	4	0	0	3	0	6	26	12	6	Cómo introducir un gallo nuevo en el gallinero	11	4	4	4	introducción de un gallo nuevo	1
+/blog/juntar-pollitas-gallinas-adultas.html	directa	79	70	9	0	75	4	0	0	3	0	3	5	3	3	Cómo juntar pollitas con gallinas adultas sin forzarlas	2	1	1	1	Mezcla gradual con el lote	1
+/blog/langosta-migratoria.html	directa	89	70	19	0	85	4	0	0	3	0	3	5	3	3	Langosta migratoria: criar sin liberarla	2	1	1	1	Langosta migratoria	1
+/blog/laringotraqueitis-gallinas.html	directa	93	80	13	0	89	4	0	0	3	0	4	20	9	4	Laringotraqueitis infecciosa	6	8	6	2	Laringotraqueitis infecciosa	6
+/blog/larva-mosca-domestica.html	directa	80	71	9	0	76	4	0	0	3	0	3	7	4	3	Larvas de mosca doméstica en el gallinero: qué hacer	3	1	1	1	Larva de mosca doméstica	1
+/blog/leer-etiqueta-pienso-aves.html	directa	82	73	9	0	78	4	0	0	3	0	18	57	31	18	Cómo leer la etiqueta del pienso para aves	18	25	25	17	cómo leer la etiqueta del pienso	5
+/blog/lenteja-de-agua-lemna.html	directa	84	70	14	0	80	4	0	0	3	0	3	9	5	3	Lenteja de agua para aves: especie, origen y análisis	4	1	1	1	Lenteja de agua	1
+/blog/levante-pollitas-0-18-semanas.html	directa	83	71	12	0	79	4	0	0	3	0	6	13	6	6	Levante de pollitas de 0 a 18 semanas: peso, luz y alimento	4	5	4	4	levante de pollitas	2
+/blog/limpiar-desinfectar-incubadora-tandas.html	directa	78	70	8	0	74	4	0	0	3	0	3	5	3	3	Limpiar la incubadora entre tandas: guía práctica	2	1	1	1	limpieza de la incubadora entre tandas	1
+/blog/lombrices-gallinas.html	directa	79	69	10	0	75	4	0	0	3	0	4	12	7	4	Lombrices en gallinas: qué indican las señales y pruebas	5	2	2	2	Lombrices en gallinas	1
+/blog/lombriz-roja-californiana.html	directa	79	71	8	0	75	4	0	0	3	0	3	5	3	3	¿Puedo dar a mis gallinas lombriz roja del compost?	2	1	1	1	Lombriz roja	1
+/blog/malla-land-guard-media-pulgada-gallinero.html	directa	74	67	7	0	70	4	0	0	3	0	2	10	5	2	Malla Land Guard de 1/2 pulgada en el gallinero	5	0	0	0	—	0
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	directa	74	67	7	0	70	4	0	0	3	0	2	6	3	2	Cama de pino Fresh Flakes: cómo detectar humedad	3	0	0	0	—	0
+/blog/margen-docena-recogida-reparto.html	directa	76	69	7	0	72	4	0	0	3	0	3	5	3	3	Margen por docena: recogida, reparto o tienda	2	0	0	0	—	0
+/blog/mejores-razas-gallinas-ponedoras.html	directa	86	73	13	0	82	4	0	0	3	1	3	7	4	3	5 razas de ponedoras para comparar	3	1	1	1	guía de razas de gallinas ponedoras	1
+/blog/mezclar-pienso-maiz-proporciones.html	directa	77	69	8	0	73	4	0	0	3	0	3	5	3	3	¿Se puede mezclar el pienso de ponedoras con maíz?	2	1	1	1	qué cambia al agregar maíz al pienso	1
+/blog/micoplasmosis-aviar.html	directa	91	78	13	0	87	4	0	0	3	0	4	28	13	4	Micoplasmosis aviar: signos, contagio y prevención	9	10	7	2	Micoplasmosis aviar	7
+/blog/moringa-para-aves.html	directa	91	71	20	0	87	4	0	0	3	0	3	11	6	3	Moringa para gallinas: hoja como complemento	5	1	1	1	Moringa	1
+/blog/mosca-soldado-negra.html	directa	81	71	10	0	77	4	0	0	3	0	4	12	7	4	Mosca soldado negra para aves: cómo comparar harinas	5	2	2	2	Mosca soldado negra	1
+/blog/muda-gallinas-otono.html	directa	76	68	8	0	72	4	0	0	3	0	5	13	8	5	La muda de la gallina: por qué deja de poner en otoño	5	3	3	3	muda de las gallinas	1
+/blog/negocio-gallinas-ornamentales.html	directa	81	69	12	0	77	4	0	0	3	0	3	7	3	3	Vender gallinas ornamentales: belleza y selección	3	1	1	1	gallinas ornamentales	1
+/blog/negocio-gallinaza-compostada.html	directa	80	67	12	1	76	4	0	0	3	0	2	6	3	2	Gallinaza compostada: convertir un residuo en negocio	3	0	0	0	—	0
+/blog/negocio-gallos-exposicion.html	directa	81	69	12	0	77	4	0	0	3	0	2	12	6	2	Venta de gallos de belleza y exposición: guía de negocio	6	0	0	0	—	0
+/blog/negocio-incubacion-por-encargo.html	directa	80	68	12	0	76	4	0	0	3	0	2	6	3	2	Incubación por encargo: cómo cobrar el servicio	3	0	0	0	—	0
+/blog/negocio-kits-gallineros.html	directa	80	68	12	0	76	4	0	0	3	0	2	8	4	2	Kits para gallineros: vender material y montaje	4	0	0	0	—	0
+/blog/negocio-talleres-visitas-gallinas.html	directa	77	69	8	0	73	4	0	0	3	0	2	8	4	2	Talleres y visitas con gallinas: plan de negocio	4	0	0	0	—	0
+/blog/negocio-venta-huevos-consumo.html	directa	81	71	10	0	77	4	0	0	3	1	9	25	12	9	Vender huevos de gallina: clientes, costes y margen	9	7	7	7	Cómo calcular el coste por docena vendida	1
+/blog/negocio-venta-huevos-fertiles.html	directa	78	69	9	0	74	4	0	0	3	0	6	24	12	6	Vender huevos para incubar: negocio y límites	10	4	4	4	vender huevos para incubar	1
+/blog/negocio-venta-pollitas-recria.html	directa	78	69	9	0	74	4	0	0	3	0	3	15	8	3	Venta de pollitas de recría: costes y organización	7	1	1	1	pollitas de recría	1
+/blog/negocio-venta-pollitos-genetica.html	directa	81	70	11	0	77	4	0	0	3	0	4	12	6	4	Vender pollitos de genética: cómo montar el negocio	5	2	2	2	vender pollitos de genética	1
+/blog/negocios-con-gallinas.html	directa	179	173	6	0	143	1	35	0	35	0	4	69	68	4	Negocios con gallinas	35	1	1	1	sección de negocios con gallinas	1
+/blog/nidos-gallinas-ponedoras.html	directa	81	71	10	0	77	4	0	0	3	0	8	17	9	8	Nidos para ponedoras: medidas, cama y ubicación	5	7	6	6	prueba de una semana	2
+/blog/ovoscopia-huevos-fertilizados.html	directa	77	67	10	0	73	4	0	0	3	0	5	23	11	5	Ovoscopia: cómo saber si un huevo está fertilizado	9	7	7	4	guía de ovoscopia	3
+/blog/pagina-10.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más recientes	1	0	0	0	—	0
+/blog/pagina-11.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-12.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-13.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-14.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-15.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-16.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-17.html	directa	104	101	3	0	92	12	0	0	11	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-18.html	directa	104	101	3	0	92	12	0	0	11	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-19.html	directa	104	101	3	0	92	12	0	0	11	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-2.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-20.html	directa	104	101	3	0	92	12	0	0	11	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-21.html	directa	104	101	3	0	92	12	0	0	11	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-22.html	directa	104	101	3	0	92	12	0	0	11	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-23.html	directa	104	101	3	0	92	12	0	0	11	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-24.html	directa	104	101	3	0	92	12	0	0	11	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-25.html	directa	103	100	3	0	91	12	0	0	11	0	1	1	1	1	Más antiguos	1	0	0	0	—	0
+/blog/pagina-3.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-4.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-5.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-6.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-7.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-8.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más antiguos	1	0	0	0	—	0
+/blog/pagina-9.html	directa	107	104	3	0	94	13	0	0	12	0	2	2	2	2	Más recientes	1	0	0	0	—	0
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	directa	107	69	38	0	103	4	0	0	3	0	4	21	8	4	Zona de agua para patos sin encharcar: rejillas y drenaje	8	5	5	2	zona de agua para patos sin encharcar	4
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	directa	103	70	33	0	99	4	0	0	3	0	4	11	5	4	Alimentación de patos por etapas: proteína, niacina y pellet	4	3	3	2	alimentación de patos por etapas	2
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	directa	94	69	25	0	90	4	0	0	3	0	3	10	4	3	Cría de patitos (0 a 4 semanas): calor, agua y cama seca	4	2	2	1	cría de patitos de 0 a 4 semanas	2
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	directa	88	69	19	0	84	4	0	0	3	0	4	12	5	4	Botulismo en patos (cuello blando): causas y prevención	5	2	2	2	botulismo en patos en aguas estancadas	1
+/blog/patos-costes-margen-engorde-carne-desplumado.html	directa	86	69	17	0	82	4	0	0	3	0	3	5	3	3	Engorde de patos de carne: costes, desplumado y margen	2	1	1	1	calcular el costo del engorde de patos	1
+/blog/patos-costes-margen-venta-huevos-pato.html	directa	86	69	17	0	82	4	0	0	3	0	2	4	2	2	Negocio de huevos de pato: costes, higiene y margen	2	0	0	0	—	0
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	directa	93	69	24	0	89	4	0	0	3	0	3	10	4	3	Deficiencia de niacina en patitos: causas y prevención	4	2	2	1	deficiencia de niacina en patitos	2
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	directa	91	69	22	0	87	4	0	0	3	0	3	12	5	3	Enteritis viral del pato (peste del pato): bioseguridad	5	2	2	1	enteritis viral del pato y bioseguridad	2
+/blog/patos-errores-comunes-agua-pienso-cama.html	directa	91	69	22	0	87	4	0	0	3	0	2	6	3	2	Los 10 errores más frecuentes al criar patos (y solución)	3	0	0	0	—	0
+/blog/patos-espacio-refugio-cercados-depredadores.html	directa	89	69	20	0	85	4	0	0	3	0	3	12	5	3	Espacio, refugio y cercados para patos según raza	5	2	2	1	espacio, refugio y cercados para patos	2
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	directa	88	69	19	0	84	4	0	0	3	0	3	7	3	3	Patos en pastoreo y estanques: forrajeo y límites	3	1	1	1	patos en pastoreo y estanques	1
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	directa	86	69	17	0	82	4	0	0	3	0	3	5	3	3	Patos y gripe aviar: riesgo, bioseguridad y alerta	2	1	1	1	gripe aviar	1
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	directa	90	69	21	0	86	4	0	0	3	0	2	4	2	2	Incubación de huevos de pato: 28 días vs. 35 en Muscovy	2	0	0	0	—	0
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	directa	89	68	21	0	85	4	0	0	3	0	3	12	5	3	Limpieza, cama y ventilación en naves de patos	5	2	2	1	limpieza y ventilación en naves de patos	2
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	directa	90	69	21	0	86	4	0	0	3	0	2	4	2	2	Pododermatitis y ala de ángel en patos: prevención	2	0	0	0	—	0
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	directa	116	71	45	0	112	4	0	0	3	0	4	21	9	4	Patos de carne: Pekín frente a Muscovy o criollo	9	3	3	2	patos de carne: Pekín vs. Muscovy	2
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	directa	113	71	42	0	109	4	0	0	3	0	5	13	5	5	Patos ponedores: Khaki Campbell, Corredor Indio y puesta	5	3	3	3	Khaki Campbell vs. Corredor Indio	1
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	directa	88	69	19	0	84	4	0	0	3	0	2	4	2	2	Reproducción de patos: machos, fertilidad y huevos limpios	2	0	0	0	—	0
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	directa	86	69	17	0	82	4	0	0	3	0	3	9	4	3	Patos ponedores vs. gallinas ponedoras: comparativa	4	1	1	1	patos ponedores vs. gallinas ponedoras	1
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	directa	106	73	33	0	102	4	0	0	3	0	3	17	7	3	Alimentación de pavos por fases: proteína y aminoácidos	6	5	5	1	alimentación de pavos por fases	5
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	directa	115	73	42	0	111	4	0	0	3	0	6	22	9	6	Arranque de pavipollos: temperatura, agua y primeros 14 días	8	6	6	4	arranque de pavos: primera semana, temperatura y agua	2
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	directa	93	69	24	0	89	4	0	0	3	0	5	15	6	5	Cama para pavos: viruta, humedad y pododermatitis	6	3	3	3	gestión de la cama en pavos	1
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	directa	93	69	24	0	89	4	0	0	3	0	3	9	4	3	Coccidiosis en pavipollos: signos, cama y prevención	4	1	1	1	coccidiosis en pavipollos	1
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	directa	89	69	20	0	85	4	0	0	3	0	3	10	4	3	Comederos y bebederos para pavos: altura y desperdicio	4	2	2	1	comederos y bebederos para pavos	2
+/blog/pavos-costes-reales-margen-lote-navidad.html	directa	86	69	17	0	82	4	0	0	3	0	2	4	2	2	Costes reales y margen en un lote de pavos de campaña	2	0	0	0	—	0
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	directa	99	69	30	0	95	4	0	0	3	0	2	4	2	2	Enfermedades respiratorias en pavos: sinusitis y hongos	2	0	0	0	—	0
+/blog/pavos-errores-principiantes-primer-lote.html	directa	91	69	22	0	87	4	0	0	3	0	2	4	2	2	Los 10 errores más caros en tu primer lote de pavos	2	0	0	0	—	0
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	directa	104	71	33	0	100	4	0	0	3	0	3	20	8	3	Espacio para pavos por edad: criadora, nave y parque	8	4	4	1	espacio para pavos por edad	4
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	directa	92	69	23	0	88	4	0	0	3	0	2	4	2	2	Pavos en verano: estrés por calor, agua y ventilación	2	0	0	0	—	0
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	directa	90	69	21	0	86	4	0	0	3	0	3	5	3	3	Pastoreo y forraje en pavos: ahorro, grit y rotación	2	1	1	1	grit insoluble	1
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	directa	89	69	20	0	85	4	0	0	3	0	3	10	4	3	Pavos de pecho ancho vs. razas patrimoniales: comparativa	4	2	2	1	pavos híbridos vs. razas patrimoniales	2
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	directa	107	70	37	0	103	4	0	0	3	0	5	11	5	5	Cabeza negra en pavos: histomoniasis y prevención	4	3	3	3	histomoniasis (cabeza negra) en pavos	1
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	directa	92	69	23	0	88	4	0	0	3	0	3	7	3	3	Incubación de huevos de pavo (28 días): calor y humedad	3	1	1	1	incubación de huevos de pavo en 28 días	1
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	directa	91	69	22	0	87	4	0	0	3	0	3	5	3	3	Limpieza y vacío sanitario entre lotes de pavos	2	1	1	1	limpieza y vacío sanitario	1
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	directa	87	69	18	0	83	4	0	0	3	0	2	4	2	2	Peso semanal y conversión en pavos: cuándo sacrificar	2	0	0	0	—	0
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	directa	88	69	19	0	84	4	0	0	3	0	3	5	3	3	Picaje y canibalismo en pavos: causas y prevención	2	1	1	1	picaje de plumas y el canibalismo	1
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	directa	88	69	19	0	84	4	0	0	3	0	2	4	2	2	Problemas de patas en pavos: splay leg y cojeras	2	0	0	0	—	0
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	directa	90	69	21	0	86	4	0	0	3	0	3	7	3	3	Reproducción de pavos patrimoniales: machos y nidales	3	1	1	1	reproducción natural de pavos patrimoniales	1
+/blog/pedidos-semanales-huevos-lista-espera.html	directa	79	69	8	2	75	4	0	0	3	0	4	8	4	4	Pedidos semanales de huevos sin quedarte corto	3	1	1	1	lista de espera	1
+/blog/peso-pollos-engorde-seguimiento.html	directa	77	70	7	0	73	4	0	0	3	0	6	12	6	6	Peso en pollos de engorde: cómo controlarlo	4	4	4	4	control de peso semanal	1
+/blog/picaje-ponedoras.html	directa	86	70	16	0	82	4	0	0	3	0	5	15	7	5	Picaje en ponedoras: señales y manejo del gallinero	6	3	3	3	picaje en ponedoras	1
+/blog/pienso-casero-gallinas-ponedoras.html	directa	87	64	23	0	83	4	0	0	3	0	2	8	4	2	Cómo hacer pienso casero para gallinas ponedoras	4	0	0	0	—	0
+/blog/pienso-iniciador-pollitos.html	directa	82	73	9	0	78	4	0	0	3	0	8	24	14	8	Pienso iniciador para pollitos: cómo elegirlo	8	8	8	6	guía de pienso iniciador para pollitos	2
+/blog/piojos-acaro-rojo-tabla.html	directa	77	68	9	0	73	4	0	0	3	0	3	8	4	3	Piojos o ácaro rojo en gallinas, ¿dónde mirar?	4	2	2	2	tabla de observación	1
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	directa	87	65	22	0	83	4	0	0	3	0	2	4	2	2	Pollo de engorde: peso y consumo semana a semana	2	0	0	0	—	0
+/blog/pollos-de-engorde.html	directa	197	191	6	0	156	1	40	0	40	0	3	73	73	3	Pollos de engorde	40	0	0	0	—	0
+/blog/por-que-canta-gallo.html	directa	76	68	8	0	72	4	0	0	3	0	2	12	6	2	Por qué canta el gallo y cómo planificar su alojamiento	6	0	0	0	—	0
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	directa	128	84	44	0	124	4	0	0	3	0	9	33	18	9	¿Por qué mis gallinas no ponen huevos? Causas y qué revisar	13	5	5	5	por qué cae la puesta	1
+/blog/por-que-no-nacen-errores-incubacion.html	directa	98	71	27	0	94	4	0	0	3	0	5	28	15	5	Por qué no nacen los pollitos: fallos de incubación y cómo evitarlos	11	6	6	3	por qué no nacen	4
+/blog/precio-huevo-5-negocios.html	directa	87	73	14	0	83	4	0	0	3	0	2	20	10	2	Precio del huevo y 5 negocios con gallinas	10	0	0	0	—	0
+/blog/primer-huevo-pollitas-que-esperar.html	directa	78	70	8	0	74	4	0	0	3	0	4	10	4	4	Primer huevo de tus pollitas: qué esperar	4	2	1	2	qué esperar del primer huevo de las pollitas	1
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	directa	118	70	48	0	114	4	0	0	3	0	3	17	9	3	Problemas del gallinero: picaje y humedad	8	1	1	1	guía de huevos rotos, picaje y humedad	1
+/blog/proteina.html	directa	99	86	13	0	95	4	0	0	3	0	4	533	488	4	Proteína y forraje	503	17	17	2	proteína y forraje	15
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	directa	97	53	44	0	95	2	0	0	1	0	3	5	3	3	¿Puedo vender huevos de mis gallinas? Requisitos por país	2	0	0	0	—	0
+/blog/pullorosis-tifosis-salmonela.html	directa	89	76	13	0	85	4	0	0	3	0	5	20	10	5	Salmonelosis en aves: pullorosis, tifosis y prevención	8	4	4	3	Salmonelosis: pullorosis y tifosis	2
+/blog/que-tiene-mi-gallina-guia-sintomas.html	directa	133	111	22	0	129	4	0	0	3	0	3	5	3	3	¿Qué tiene mi gallina? Guía de síntomas	2	0	0	0	—	0
+/blog/ratas-gallinero-control-seguro.html	directa	77	67	10	0	73	4	0	0	3	0	2	6	3	2	Ratas en el gallinero: control sin riesgos	3	0	0	0	—	0
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	directa	77	67	10	0	73	4	0	0	3	0	2	4	2	2	Razas de pollos de engorde: Cobb, Ross y camperos	2	0	0	0	—	0
+/blog/reducir-desperdicio-pienso.html	directa	84	75	9	0	80	4	0	0	3	1	13	42	20	13	Cómo reducir el desperdicio de pienso en el gallinero	13	16	16	11	cómo reducir el desperdicio de pienso	3
+/blog/registros-granja-avicola.html	directa	81	71	10	0	77	4	0	0	3	0	8	15	10	8	Registros en tu granja avícola: qué anotar y por qué	4	7	7	6	guía de registros de granja	2
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	directa	82	73	9	0	78	4	0	0	3	0	2	12	6	2	Renovar lotes de ponedoras y engorde: cuándo y cómo	6	0	0	0	—	0
+/blog/reposicion-descarte-tras-muda.html	directa	84	72	12	0	80	4	0	0	3	0	3	17	8	3	Reposición y descarte de gallinas tras la muda	8	1	1	1	renovar el lote tras la muda	1
+/blog/sacrificio-pollos-engorde-casa.html	directa	77	67	10	0	73	4	0	0	3	0	2	4	2	2	Sacrificar pollos de engorde en casa: guía prudente	2	0	0	0	—	0
+/blog/salud.html	directa	273	266	7	0	206	1	66	0	66	0	3	101	100	3	Salud	68	2	2	2	Salud	1
+/blog/sexado-pollitos-gallo-gallina.html	directa	78	68	10	0	74	4	0	0	3	0	2	4	2	2	Cómo saber si un pollito es gallo o gallina	2	0	0	0	—	0
+/blog/sobras-cocina-gallinas.html	directa	78	70	8	0	74	4	0	0	3	1	3	9	4	3	Sobras de cocina para gallinas: qué dar y qué no	4	1	1	1	guía sobre sobras de cocina	1
+/blog/supergusano-zophobas.html	directa	81	71	10	0	77	4	0	0	3	0	3	9	5	3	Supergusano para aves, ¿cuánta proteína aporta?	4	1	1	1	Supergusano	1
+/blog/temperatura-humedad-incubar.html	directa	83	74	9	0	79	4	0	0	3	0	8	40	18	8	Temperatura y humedad al incubar huevos	16	8	8	6	temperatura y humedad al incubar	2
+/blog/ultimos-dias-incubacion-eclosion.html	directa	79	70	9	0	75	4	0	0	3	0	4	10	5	4	Últimos días de incubación: preparar la eclosión	4	2	2	2	los últimos días de incubación y la eclosión	1
+/blog/vacio-sanitario-gallinero.html	directa	76	68	8	0	72	4	0	0	3	0	3	6	4	3	vacío sanitario	2	2	2	1	vacío sanitario	2
+/blog/ventilacion-amoniaco-gallinero.html	directa	86	67	19	0	82	4	0	0	3	0	10	21	10	10	Ventilación y amoniaco: tabla para 10, 100 y 1.000 gallinas	6	8	7	7	guía de ventilación y amoniaco	2
+/blog/viruela-aviar-gallinas.html	directa	91	78	13	0	87	4	0	0	3	0	3	18	9	3	Viruela aviar en gallinas: costras, contagio y prevención	8	2	1	1	viruela aviar	2
+/blog/vitaminas-suplementos-gallinas.html	directa	78	68	10	0	74	4	0	0	3	0	2	6	3	2	¿Necesitan vitaminas extra las gallinas ponedoras?	3	0	0	0	—	0
+/blog/volteo-huevos-incubadora.html	directa	79	71	8	0	75	4	0	0	3	0	4	17	8	4	Volteo de huevos: cada cuánto girarlos y cuándo parar	7	3	3	2	guía de volteo de huevos	2
+/blog/yema-naranja-que-darles.html	directa	78	70	8	0	74	4	0	0	3	0	3	5	3	3	Yema naranja: qué darles a tus gallinas y en qué cantidad	2	1	1	1	Dosis y errores	1
+/calculadora/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/calculadora-espacio.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/calculadora-pienso.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/calculadora.html	directa	61	59	2	0	60	1	0	0	0	0	17	1011	488	17	Calculadora de rentabilidad	499	29	25	10	Calculadora de rentabilidad	11
+/calculadoras.html	directa	63	56	7	0	62	1	0	0	0	0	36	1511	488	37	Calendario	488	34	26	25	calculadora de espacio	4
+/comparativas.html	directa	54	52	2	0	53	1	0	0	0	0	3	3	3	3	Comparativas →	1	2	2	2	Comparativas →	1
+/concurso.html	directa	50	48	2	0	49	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/condiciones-venta.html	directa	57	55	2	0	56	1	0	0	0	0	1	810	475	1	Condiciones de venta	810	13	4	1	condiciones de venta	13
+/contacto.html	directa	61	59	2	0	60	1	0	0	0	0	3	500	488	3	Contacto	498	11	5	3	Contacto	9
+/cookies.html	directa	51	49	2	0	50	1	0	0	0	0	1	824	488	1	Cookies	824	1	1	1	cookies	1
+/criaderos.html	directa	118	93	25	0	117	1	0	0	0	0	15	568	488	15	Criaderos por país	489	14	10	11	Buscar criaderos por país →	2
+/cuenta.html	directa	51	49	2	0	50	1	0	0	0	0	1	488	488	1	Mi cuenta	488	0	0	0	—	0
+/curso/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/curso.html	directa	74	71	3	0	73	1	0	0	0	0	23	1151	488	23	Curso gratis	979	48	45	16	curso gratis de Granja Rentable	21
+/datos-del-lote/	directa	71	54	17	0	70	1	0	0	0	0	4	7	6	4	Datos del lote avícola	4	2	1	2	calculadora de aportes de Datos del lote	1
+/descargas/	directa	70	54	2	14	69	1	0	0	0	0	4	493	490	4	Descargas gratis	490	3	3	3	hojas de registro gratuitas	1
+/ebooks/	directa	78	62	9	7	77	1	0	0	0	0	35	1552	478	35	Ebooks	961	180	102	14	Cómo hacer tu propio pienso	72
+/ebooks.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/acaro-rojo.html	directa	61	58	3	0	60	1	0	0	0	0	6	13	7	6	ácaro rojo	5	9	3	3	ácaro rojo	5
+/enfermedades/bronquitis.html	directa	54	52	2	0	53	1	0	0	0	0	2	3	1	2	bronquitis	2	3	1	2	bronquitis	2
+/enfermedades/carencias.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/categoria/carencias.html	directa	54	52	2	0	53	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/categoria/digestivas.html	directa	54	52	2	0	53	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/categoria/parasitarias.html	directa	55	53	2	0	54	1	0	0	0	0	3	22	18	3	Parásitos 2	18	18	18	1	Parásitos 2	18
+/enfermedades/categoria/patas.html	directa	54	52	2	0	53	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/categoria/pollitos.html	directa	54	52	2	0	53	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/categoria/puesta.html	directa	54	52	2	0	53	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/categoria/respiratorias.html	directa	54	52	2	0	53	1	0	0	0	0	3	22	18	3	Respiratorias 1	18	18	18	1	Respiratorias 1	18
+/enfermedades/categoria/viricas.html	directa	54	52	2	0	53	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/coccidiosis.html	directa	60	58	2	0	59	1	0	0	0	0	3	8	5	3	coccidiosis	6	4	1	1	coccidiosis	4
+/enfermedades/coriza.html	directa	60	58	2	0	59	1	0	0	0	0	3	14	11	3	Coriza infecciosa	8	10	7	2	Coriza infecciosa	6
+/enfermedades/digestivas.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/gripe-aviar.html	directa	53	51	2	0	52	1	0	0	0	0	1	2	1	1	gripe aviar	2	2	1	1	gripe aviar	2
+/enfermedades/huevo-retenido.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/lombrices.html	directa	54	52	2	0	53	1	0	0	0	0	1	2	1	1	lombrices	2	2	1	1	lombrices	2
+/enfermedades/marek.html	directa	53	51	2	0	52	1	0	0	0	0	1	2	1	1	Marek	2	2	1	1	Marek	2
+/enfermedades/micoplasma.html	directa	54	52	2	0	53	1	0	0	0	0	1	3	1	1	micoplasma	3	3	1	1	micoplasma	3
+/enfermedades/newcastle.html	directa	53	51	2	0	52	1	0	0	0	0	1	3	1	1	Newcastle	3	3	1	1	Newcastle	3
+/enfermedades/parte-observacion-lote.html	directa	53	51	2	0	52	1	0	0	0	0	3	7	6	3	parte de observación del lote	4	7	6	3	parte de observación del lote	4
+/enfermedades/piojos.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/pododermatitis.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/pollitos.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/prolapso.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades/sarna-patas.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/enfermedades.html	directa	58	56	2	0	57	1	0	0	0	0	20	1033	488	20	Enfermedades	995	39	19	20	Ver las categorías disponibles	6
+/examen-final.html	directa	51	49	2	0	50	1	0	0	0	0	1	2	2	1	Examen final	2	0	0	0	—	0
+/faq.html	directa	100	72	28	0	99	1	0	0	0	2	1	495	488	1	Preguntas frecuentes	495	5	4	1	preguntas frecuentes	5
+/guia-empezar.html	directa	70	63	7	0	69	1	0	0	0	1	6	201	200	6	Carne, huevos o genética	194	167	166	5	Carne, huevos o genética	161
+/guia-espacio.html	directa	58	56	2	0	57	1	0	0	0	2	6	208	206	6	Espacio por ave	141	174	172	5	Espacio por ave	108
+/guia-incubadora.html	directa	58	56	2	0	57	1	0	0	0	0	4	60	60	4	Incubadora y días	57	26	26	3	Incubadora y días	24
+/guias.html	directa	88	86	2	0	87	1	0	0	0	0	13	1001	489	13	Guías prácticas	979	11	10	9	Guías prácticas	2
+/hoja-registro-puesta.html	directa	56	53	2	1	55	1	0	0	0	0	15	502	475	15	Hoja semanal de puesta	476	23	21	11	Hoja semanal de puesta y pienso	5
+/incubadora/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/	directa	135	132	3	0	131	3	1	0	0	0	5	1402	492	5	Inicio	903	2	2	2	Volver a Granja Rentable	1
+/juegos/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/juegos.html	directa	58	56	2	0	57	1	0	0	0	0	4	494	488	4	Juegos	488	5	5	2	Practicar con los juegos	4
+/l01/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l02/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l03/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l04a/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l04b/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l05a/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l05b/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l05c/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l06a/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l06b/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/l06c/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/leccion.html	directa	51	49	2	0	50	1	0	0	0	0	2	2	1	2	L05A Gallinas ponedoras (1): de la pollita a la puesta Vídeo sin test	1	2	1	2	L05A Gallinas ponedoras (1): de la pollita a la puesta Vídeo sin test	1
+/lecciones/l01.html	directa	63	61	2	0	61	2	0	0	0	0	8	16	12	10	L01	5	6	6	6	Lección 01 →	1
+/lecciones/l02.html	directa	56	54	2	0	55	1	0	0	0	0	5	7	4	5	L02 →	3	3	3	3	L02 Tipos de explotación y espacio: cómo debe ser tu granja según tu presupuesto 24 min	1
+/lecciones/l03.html	directa	55	53	2	0	54	1	0	0	0	0	7	18	11	7	Ir a la lección de la incubadora	5	7	6	4	L03 sobre cómo elegir una incubadora	4
+/lecciones/l04a.html	directa	56	54	2	0	55	1	0	0	0	0	2	5	4	2	L04A	4	2	2	2	L04A	1
+/lecciones/l04b.html	directa	56	54	2	0	55	1	0	0	0	0	2	4	3	2	L04B →	3	1	1	1	L04B Pollos de engorde (2): amoníaco, bioseguridad, depredadores, enfermedades y vacunas 29 min	1
+/lecciones/l05a.html	directa	55	53	2	0	54	1	0	0	0	0	3	4	3	3	L05A	2	2	2	2	lección L05A	1
+/lecciones/l05b.html	directa	55	53	2	0	54	1	0	0	0	0	1	2	2	1	L05B →	2	0	0	0	—	0
+/lecciones/l05c.html	directa	56	54	2	0	55	1	0	0	0	0	1	2	2	1	L05C →	2	0	0	0	—	0
+/lecciones/l06a.html	directa	54	52	2	0	53	1	0	0	0	0	1	2	2	1	L06A →	2	0	0	0	—	0
+/lecciones/l06b.html	directa	54	52	2	0	53	1	0	0	0	0	1	2	2	1	L06B →	2	0	0	0	—	0
+/lecciones/l06c.html	directa	54	52	2	0	53	1	0	0	0	0	1	1	1	1	L06C →	1	0	0	0	—	0
+/lista.html	directa	51	49	2	0	50	1	0	0	0	1	3	491	488	3	Lista y calendario	489	2	2	2	lista y calendario de la granja	1
+/material-profesional/alimentacion-automatica.html	directa	69	58	11	0	68	1	0	0	0	0	2	5	5	2	Alimentación automática de nave: silo y platos	4	0	0	0	—	0
+/medir/desperdicio-pienso.html	directa	13	6	5	2	12	1	0	0	0	0	7	11	8	7	calculadora de desperdicio de pienso	4	8	5	4	calculadora de desperdicio de pienso	4
+/medir/ventilacion-avicola.html	directa	13	6	5	2	12	1	0	0	0	0	4	4	4	4	Comparar ventilación	1	1	1	1	calculadora de ventilación	1
+/normativa-avicola/index.html	directa	90	51	39	0	89	1	0	0	0	0	7	7	6	7	Normativa avícola →	1	6	5	6	Normativa avícola →	1
+/noticias/america-328-millones-aves-noviembre.html	directa	59	56	3	0	58	1	0	0	0	0	3	3	2	3	27 de diciembre de 2026 América perdió 3,28 millones de aves en noviembre La OMSA cifra en 3,28 millones las aves perdidas por gripe avi	1	0	0	0	—	0
+/noticias/ayudas-salmonela-andalucia.html	directa	61	58	3	0	60	1	0	0	0	0	4	4	3	4	Ayudas andaluzas para autocontroles (2027)	1	2	2	2	Ayudas andaluzas para autocontroles (2027)	1
+/noticias/gripe-aviar-nuevas-zonas.html	directa	63	60	3	0	62	1	0	0	0	0	2	2	1	2	Cambian las zonas de riesgo y vigilancia por gripe aviar	1	0	0	0	—	0
+/noticias/gripe-aviar-santona.html	directa	59	56	3	0	58	1	0	0	0	0	3	3	2	3	Caso de gripe aviar en una barnacla de Santoña (Cantabria, diciembre de 2026)	1	1	1	1	Caso de gripe aviar en una barnacla de Santoña (Cantabria, diciembre de 2026)	1
+/noticias/huevo-colombia-carton-barato.html	directa	59	56	3	0	58	1	0	0	0	0	2	2	1	2	Colombia: el cartón de huevos barato subió un 29 %	1	0	0	0	—	0
+/noticias/huevo-mexico-navidad.html	directa	59	56	3	0	58	1	0	0	0	0	2	2	1	2	El huevo llega a 50 pesos el kilo en México	1	0	0	0	—	0
+/noticias/	directa	83	80	3	0	73	1	9	0	9	0	4	996	488	4	Noticias	985	0	0	0	—	0
+/noticias/los-angeles-gripe-aviar-mercados.html	directa	59	56	3	0	58	1	0	0	0	0	2	2	1	2	Gripe aviar H5 en mercados de Los Ángeles	1	0	0	0	—	0
+/noticias/pollitas-record-minimo.html	directa	59	56	3	0	58	1	0	0	0	0	3	3	2	3	Pollitas de puesta y reposición en España (datos de noviembre de 2026)	1	1	1	1	Pollitas de puesta y reposición en España (datos de noviembre de 2026)	1
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	directa	59	56	3	0	58	1	0	0	0	0	3	3	2	3	Fin de la cuarentena por gripe aviar en Yucatán (México, diciembre de 2026)	1	1	1	1	Fin de la cuarentena por gripe aviar en Yucatán (México, diciembre de 2026)	1
+/panel.html	directa	49	47	2	0	48	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/pollos/arbor-acres-plus.html	directa	62	60	2	0	61	1	0	0	0	0	2	3	1	2	Arbor Acres Plus	2	1	1	1	Ver la ficha · con vídeo	1
+/pollos/cobb-500.html	directa	57	55	2	0	56	1	0	0	0	0	3	8	5	3	Cobb 500	6	6	5	3	Cobb 500	4
+/pollos/hubbard-efficiency-plus.html	directa	57	55	2	0	56	1	0	0	0	0	2	3	1	2	Hubbard Efficiency Plus	2	1	1	1	Ver la ficha · con vídeo	1
+/pollos/hubbard-redbro-ja57.html	directa	57	55	2	0	56	1	0	0	0	0	2	3	1	2	Hubbard Redbro y JA57	2	1	1	1	Ver la ficha	1
+/pollos/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/pollos/indian-river.html	directa	59	57	2	0	58	1	0	0	0	0	3	6	3	3	Indian River	4	4	3	3	Indian River	2
+/pollos/kuroiler.html	directa	57	55	2	0	56	1	0	0	0	0	2	3	1	2	Kuroiler	2	1	1	1	Ver la ficha · con vídeo	1
+/pollos/ross-708.html	directa	57	55	2	0	56	1	0	0	0	0	2	4	2	2	Ross 708	3	2	2	2	Ross 708	1
+/pollos/sasso.html	directa	61	59	2	0	59	2	0	0	0	0	3	6	3	3	SASSO	4	4	3	3	SASSO	2
+/pollos-engorde.html	directa	86	84	2	0	77	1	8	0	0	0	5	514	488	5	Pollos de engorde	500	9	7	4	pollos de engorde	4
+/preguntas/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/preguntas.html	directa	51	49	2	0	50	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/premium.html	directa	56	52	4	0	55	1	0	0	0	0	3	26	21	3	asesoramiento Premium	18	3	3	2	asesoramiento avícola	2
+/privacidad.html	directa	50	48	2	0	49	1	0	0	0	0	2	835	488	2	Privacidad	824	8	6	2	política de privacidad	7
+/producto/alfombrilla.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/anillas.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/app-pollos-engorde.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/bascula.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/bebedero-campana.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/bombilla.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/comedero-tolva.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/comedero.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/corralito.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/criadora-calor.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/curso-avicultura.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/ebook-guia-avicultura.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/incubadora-24egg-dual.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/incubadora-wonegg-48.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/medidorph.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/suplemento.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/producto/termohigrometro.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/quienes-somos.html	directa	61	59	2	0	60	1	0	0	0	0	3	791	488	3	Quiénes somos	489	2	2	2	quiénes somos	1
+/razas/ameraucana.html	directa	67	65	2	0	65	2	0	0	0	0	3	24	21	3	Ameraucana	22	21	21	3	Ameraucana	19
+/razas/ancona.html	directa	66	64	2	0	63	3	0	0	0	0	2	19	16	2	Ancona	18	16	16	2	Ancona	15
+/razas/andaluza-azul.html	directa	68	66	2	0	65	3	0	0	0	0	3	27	22	3	Andaluza azul	25	22	22	3	Andaluza azul	20
+/razas/araucana.html	directa	68	66	2	0	66	2	0	0	0	0	4	19	10	4	Araucana	16	15	10	4	Araucana	12
+/razas/australorp.html	directa	66	64	2	0	64	2	0	0	0	0	3	35	29	3	Australorp	33	29	28	3	Australorp	27
+/razas/ayam-cemani.html	directa	65	63	2	0	63	2	0	0	0	0	3	14	9	3	Ayam Cemani	12	9	9	3	Ayam Cemani	7
+/razas/barnevelder.html	directa	66	64	2	0	63	3	0	0	0	0	3	32	26	3	Barnevelder	30	27	26	3	Barnevelder	25
+/razas/bielefelder.html	directa	67	65	2	0	64	3	0	0	0	0	2	5	2	2	Bielefelder	4	2	2	2	Bielefelder	1
+/razas/brahma.html	directa	66	64	2	0	64	2	0	0	0	0	2	44	32	2	Brahma	43	40	31	2	Brahma	39
+/razas/bresse.html	directa	67	65	2	0	64	3	0	0	0	0	2	5	2	2	Bresse	4	2	2	2	Bresse	1
+/razas/buckeye.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	2	2	Buckeye	4	2	2	2	Buckeye	1
+/razas/canela-preta.html	directa	71	69	2	0	68	3	0	0	0	0	2	8	3	2	Canela-Preta	7	5	3	2	Canela-Preta	4
+/razas/caneluda-do-catole.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	1	2	Caneluda do Catolé	4	2	1	2	Caneluda do Catolé	1
+/razas/castellana-negra.html	directa	66	64	2	0	63	3	0	0	0	0	2	6	2	2	Castellana negra	5	3	2	2	Castellana negra	2
+/razas/chantecler.html	directa	66	64	2	0	63	3	0	0	0	0	2	6	2	2	Chantecler	5	3	2	2	Chantecler	2
+/razas/cochinchina.html	directa	66	64	2	0	63	3	0	0	0	0	2	11	8	2	Cochinchina	10	8	8	2	Cochinchina	7
+/razas/combatiente-espanol.html	directa	67	65	2	0	64	3	0	0	0	0	2	4	1	2	Combatiente español	3	1	1	1	Ver la ficha · con vídeo	1
+/razas/cornish.html	directa	66	64	2	0	63	3	0	0	0	0	2	6	2	2	Cornish	5	3	2	2	Cornish	2
+/razas/cream-legbar.html	directa	66	64	2	0	63	3	0	0	0	0	2	8	5	2	Cream Legbar	7	5	5	2	Cream Legbar	4
+/razas/cubalaya.html	directa	66	64	2	0	63	3	0	0	0	0	3	10	4	3	Cubalaya	8	5	4	3	Cubalaya	3
+/razas/cuello-desnudo.html	directa	66	64	2	0	63	3	0	0	0	0	3	10	3	3	Cuello desnudo	8	5	3	3	Cuello desnudo	3
+/razas/delaware.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	2	2	Delaware	4	2	2	2	Delaware	1
+/razas/dominique.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	2	2	Dominique	4	2	2	2	Dominique	1
+/razas/dorking.html	directa	66	64	2	0	63	3	0	0	0	0	2	14	10	2	Dorking	13	11	10	2	Dorking	10
+/razas/eivissenca.html	directa	66	64	2	0	63	3	0	0	0	0	2	13	10	2	Eivissenca	12	10	10	2	Eivissenca	9
+/razas/espanola-cara-blanca.html	directa	67	65	2	0	64	3	0	0	0	0	2	4	1	2	Española cara blanca	3	1	1	1	Ver la ficha	1
+/razas/euskal-oiloa.html	directa	66	64	2	0	63	3	0	0	0	0	2	7	4	2	Euskal Oiloa	6	4	4	2	Euskal Oiloa	3
+/razas/faverolles.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	2	2	Faverolles	4	2	2	2	Faverolles	1
+/razas/galina-de-mos.html	directa	66	64	2	0	63	3	0	0	0	0	2	6	3	2	galiña de Mos	5	3	3	2	galiña de Mos	2
+/razas/gallina-del-sobrarbe.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	2	2	Gallina del Sobrarbe	4	2	2	2	Gallina del Sobrarbe	1
+/razas/gallina-empordanesa.html	directa	67	65	2	0	64	3	0	0	0	0	2	5	2	2	Empordanesa	4	2	2	2	Empordanesa	1
+/razas/gallina-extremena-azul.html	directa	67	65	2	0	64	3	0	0	0	0	2	6	2	2	Extremeña Azul	5	3	2	2	Extremeña Azul	2
+/razas/gallina-surena.html	directa	67	65	2	0	64	3	0	0	0	0	2	5	2	2	Sureña	4	2	2	2	Sureña	1
+/razas/hamburgo.html	directa	66	64	2	0	63	3	0	0	0	0	3	8	3	3	Hamburgo	6	3	3	3	Hamburgo	1
+/razas/houdan.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	2	2	Houdan	4	2	2	2	Houdan	1
+/razas/huevos-por-color.html	directa	125	123	2	0	124	1	0	0	0	0	3	66	65	3	Esta raza en la guía Huevos por color	60	65	65	3	Esta raza en la guía Huevos por color	60
+/razas/indio-gigante.html	directa	67	65	2	0	64	3	0	0	0	0	2	5	1	2	Índio Gigante	4	2	1	2	Índio Gigante	1
+/razas/islandesa.html	directa	66	64	2	0	63	3	0	0	0	0	2	6	2	2	Gallina islandesa	5	3	2	2	Gallina islandesa	2
+/razas/jersey-giant.html	directa	66	64	2	0	63	3	0	0	0	0	2	7	2	2	Jersey Giant	6	4	2	2	Jersey Giant	3
+/razas/leghorn.html	directa	67	65	2	0	64	3	0	0	0	0	4	13	6	4	Leghorn	10	7	5	4	Leghorn	4
+/razas/mallorquina.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	2	2	Mallorquina	4	2	2	2	Mallorquina	1
+/razas/marans.html	directa	65	63	2	0	63	2	0	0	0	0	2	13	9	2	Marans	12	10	9	2	Marans	9
+/razas/mejores-razas-clima-calido.html	directa	94	92	2	0	93	1	0	0	0	0	1	4	4	1	Mejores razas de gallinas para clima cálido	4	4	4	1	Mejores razas de gallinas para clima cálido	4
+/razas/mejores-razas-doble-proposito.html	directa	82	80	2	0	81	1	0	0	0	0	1	4	4	1	Mejores razas de gallinas de doble propósito	4	4	4	1	Mejores razas de gallinas de doble propósito	4
+/razas/mejores-razas-patio-pequeno.html	directa	76	74	2	0	75	1	0	0	0	0	2	5	5	2	Mejores razas de gallinas para patio pequeño	4	5	5	2	Mejores razas de gallinas para patio pequeño	4
+/razas/menorquina.html	directa	66	64	2	0	63	3	0	0	0	0	3	8	3	3	Menorquina	6	3	3	3	Menorquina	1
+/razas/murciana.html	directa	66	64	2	0	63	3	0	0	0	0	3	8	3	3	Murciana	6	3	3	3	Murciana	1
+/razas/new-hampshire.html	directa	66	64	2	0	63	3	0	0	0	0	5	17	5	5	New Hampshire	12	9	5	4	New Hampshire	5
+/razas/orpington.html	directa	66	64	2	0	64	2	0	0	0	0	3	13	5	3	Orpington	10	6	5	3	Orpington	3
+/razas/pedresa.html	directa	66	64	2	0	63	3	0	0	0	0	2	7	4	2	Pedresa	6	4	4	2	Pedresa	3
+/razas/peloco.html	directa	67	65	2	0	64	3	0	0	0	0	2	9	3	2	Peloco	8	6	3	2	Peloco	5
+/razas/penedesenca.html	directa	67	65	2	0	64	3	0	0	0	0	3	11	6	3	Penedesenca	9	6	6	3	Penedesenca	4
+/razas/pita-pinta-asturiana.html	directa	66	64	2	0	63	3	0	0	0	0	2	5	2	2	Pita Pinta Asturiana	4	2	2	2	Pita Pinta Asturiana	1
+/razas/plymouth-rock.html	directa	66	64	2	0	63	3	0	0	0	0	3	16	7	3	Plymouth Rock	13	8	6	3	Plymouth Rock	5
+/razas/polaca.html	directa	66	64	2	0	63	3	0	0	0	0	2	6	3	2	Polaca (Polish)	5	3	3	2	Polaca (Polish)	2
+/razas/prat.html	directa	66	64	2	0	63	3	0	0	0	0	4	12	6	4	Gallina del Prat	8	7	6	3	Gallina del Prat	5
+/razas/rhode-island-red.html	directa	66	64	2	0	64	2	0	0	0	0	3	11	4	3	Rhode Island Red	9	6	4	3	Rhode Island Red	4
+/razas/sebright.html	directa	67	65	2	0	64	3	0	0	0	0	3	10	3	3	Sebright	8	5	3	3	Sebright	3
+/razas/sedosa-silkie.html	directa	65	63	2	0	63	2	0	0	0	0	4	10	4	4	Sedosa (Silkie)	7	5	4	4	Sedosa (Silkie)	2
+/razas/serama.html	directa	67	65	2	0	64	3	0	0	0	0	3	7	2	3	Serama	5	2	2	2	Ver la ficha de Serama	1
+/razas/sussex.html	directa	66	64	2	0	64	2	0	0	0	0	3	13	5	3	Sussex	11	7	4	3	Sussex	5
+/razas/utrerana.html	directa	66	64	2	0	63	3	0	0	0	0	3	9	4	3	Utrerana	7	4	4	3	Utrerana	2
+/razas/valenciana-chulilla.html	directa	67	65	2	0	64	3	0	0	0	0	2	5	2	2	Valenciana de Chulilla	4	2	2	2	Valenciana de Chulilla	1
+/razas/welsummer.html	directa	66	64	2	0	63	3	0	0	0	0	2	6	3	2	Welsummer	5	3	3	2	Welsummer	2
+/razas/wyandotte.html	directa	66	64	2	0	63	3	0	0	0	0	3	12	5	3	Wyandotte	9	5	5	3	Wyandotte	2
+/razas.html	directa	404	395	9	0	339	65	0	0	0	1	32	2137	489	32	Razas	562	26	19	21	Comparar hasta tres razas	4
+/recomendados/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/registro/	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/registro-codorniz-carne.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/registro-codorniz-huevos.html	salto	1	1	0	0	1	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/registro.html	directa	54	51	3	0	53	1	0	0	0	0	3	1427	475	3	Regístrate	1425	2	2	2	Registro	1
+/test-razas.html	directa	56	54	2	0	55	1	0	0	0	0	6	500	488	6	¿Qué raza me conviene?	488	2	2	2	test de cuatro preguntas para comparar razas	1
+/tienda.html	directa	2	2	0	0	2	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/tsr/tsr-bebederos-gallinas.html	directa	49	47	2	0	48	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/tsr/tsr-comederos-antirratas.html	directa	52	50	2	0	51	1	0	0	0	0	2	2	2	2	comederos	1	2	2	2	comederos	1
+/tsr/tsr-incubacion-calor-pollitos.html	directa	52	50	2	0	51	1	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/videos.html	directa	58	56	2	0	57	1	0	0	0	0	3	3	3	3	Vídeos →	1	2	2	2	Vídeos →	1
+/whatsapp/	salto	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	0	0	0	0	—	0
+/youtube/alimentacion.html	directa	74	68	6	0	73	1	0	0	0	0	3	3	3	3	desde YouTube: alimentación	1	2	2	2	desde YouTube: alimentación	1
+/youtube/costes.html	directa	66	61	5	0	65	1	0	0	0	0	5	6	6	5	recorrido de costes desde YouTube	2	5	5	4	recorrido de costes desde YouTube	2
+/youtube/incubacion.html	directa	56	54	2	0	55	1	0	0	0	0	3	3	3	3	desde YouTube: incubar	1	2	2	2	desde YouTube: incubar	1
+/youtube/	directa	54	52	2	0	53	1	0	0	0	0	5	979	488	5	Vídeos	488	3	3	3	recurso de ese vídeo	1
+/youtube/puesta.html	directa	57	55	2	0	56	1	0	0	0	0	2	2	2	2	puesta	1	1	1	1	puesta	1
+/zona-academica-avicola/	directa	63	52	11	0	62	1	0	0	0	0	3	493	488	3	Zona académica	488	0	0	0	—	0
