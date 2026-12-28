@@ -57,6 +57,8 @@ th,td{border:1px solid #ddd;padding:6px;text-align:left}th{background:var(--clar
 .bar{height:10px;background:#e0e0e0;border-radius:5px;overflow:hidden;margin:4px 0}.bar i{display:block;height:100%;background:var(--v)}
 footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font-size:13px}
 .guia li{margin:8px 0 8px 20px}
+#guia{scroll-margin-top:16rem}
+@media (scripting:none){#s-guia:has(#guia:target){display:block}}
 @media(min-width:700px){nav#tabs button{font-size:14px}body{padding-bottom:20px}nav#tabs{position:static;border:0;margin-top:8px}}
 .skip{position:absolute;left:-999px;top:8px;background:#fff;color:#1b5e20;padding:8px 12px;z-index:90;border-radius:8px}.skip:focus{left:8px}.app-sitio{display:inline-block;margin:8px 0 0 16px;color:#fff;font-weight:800}</style>
 </head>
@@ -163,7 +165,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <div id="listaAvisos"></div></section>
 
 <section id="s-guia" class="sec"><h2 id="guia-uso-titulo" tabindex="-1">📖 Guía: cómo se usa la app, paso a paso</h2>
-<div class="card guia"><ol>
+<div class="card guia" id="guia"><ol>
 <li><b>Aves:</b> rellena el formulario «Añadir ave nueva» y pulsa «Guardar ave». El <b>número identifica al ave</b> (Ej.: la 12). Elige su <b>línea</b> y el color de anilla se pone solo. Apunta raza, fecha de nacimiento y, si los sabes, padre y madre. Saca una <b>foto</b> para reconocerla. En «Nota» escribe lo que quieras recordar (enfermedades con fecha, carácter…).</li>
 <li><b>Puesta:</b> cada día entra en 🥚, escribe los huevos de cada gallina y pulsa «Guardar huevos de hoy». La app suma el mes y el año, por gallina y de todo el gallinero.</li>
 <li><b>Árbol:</b> elige un ave y verás el dibujo con padres, abuelos, hijos y nietos. Con «Añadir parientes» puedes ponerle padres o crearle un hijo. En «Notas del árbol» apunta cosas de la familia.</li>
