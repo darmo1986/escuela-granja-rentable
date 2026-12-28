@@ -1,0 +1,13 @@
+Archivo o variante	Formato real	Dimensiones o viewBox	link en main	link propuestos	Uso comprobado	Identidad	SHA-256 de los bytes examinados
+/favicon.ico	ICO con PNG	32×32	525	525	Publicado tras restaurar favicon.ico.a85	Marca vigente	27bb0257ac2d66a7c8a6548588140ee9c4b60f0bf8e9cc4ad35064765e7b00ee
+Git favicon.ico	ICO	16×16, 32×32, 48×48	0	0	Binario original de Git anterior a la restauración. Sin URL independiente	Marca vigente	f041ee5b27a8832b7d7a8635aef32450cffc9c30092392afd5298f9395cb3e12
+/img/favicon.svg	SVG con PNG	256×256	485	486	viewBox e imagen interna de 256×256	Marca vigente	0267f6541816def40af3e8223db239b03bcc9b7b3a41a87e3c13a34b20ed2bad
+/img/favicon.png	PNG	64×64	474	474	Coincide con img/favicon.png.a85	Marca vigente	0e3cebe0b13012ae2d327f3fb966d0382930e997595a050a98bd788b1e5cd0e8
+/img/apple-touch-icon.png	PNG	180×180	546	546	Apple. Generado por blog/iconos_pwa.py	Marca vigente	f1c8f30955e34c1d278fe1fb0f8e789b2859ebad776fd16a1026cdde531f65bd
+/img/icon-192.png	PNG	192×192	0	0	6 manifiestos. any. blog/iconos_pwa.py	Marca vigente	98fae0b1a15fad1a3ed326b3cec00cdf3f6cd1155fcdff0152b04e0a6e71f31d
+/img/icon-512.png	PNG	512×512	0	0	6 manifiestos. any. blog/iconos_pwa.py	Marca vigente	ac61452f6d32e22fcd5ea5403cc14c89d2682c8ab8a49af551327f9ec1597d25
+/img/icon-maskable-512.png	PNG	512×512	0	0	6 manifiestos. maskable. blog/iconos_pwa.py	Marca vigente	87b89c68f28ecc93c54a436f9e50fcda7f569c107cc40181d2036cb948cda821
+/img/logo-claro.svg	SVG con JPEG	256×256	0	0	Zona de apps y marca propuesta para la ficha Android en app.html	Marca vigente	1bafb0e18b0e10ede66d68237ebfb06417b824ba5d55f70114120be051c37092
+/img/logo-oscuro.svg	SVG con JPEG	256×256	0	0	Variante de cabecera	Marca vigente	1bafb0e18b0e10ede66d68237ebfb06417b824ba5d55f70114120be051c37092
+/img/logo.jpg	JPEG	256×256	0	0	Los dos SVG de cabecera contienen este JPEG	Marca vigente	7285502d145fe7dc494847ab0869f0f56eeb3ac796a18851b7cd763489f5355b
+/img/app/icono.webp	WebP	256×256	0	0	Solo en la ficha Android de app.html en main. Se retira la referencia y se conserva el archivo	Gallina blanca	d4f2fd5f0d60d8651f7d83ff1da530fe7dbdae3b56e8719e4edc608f1884d3e6
