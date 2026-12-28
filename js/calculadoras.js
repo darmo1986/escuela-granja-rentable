@@ -86,15 +86,28 @@
     return { text: "El pienso disponible cubre aproximadamente " + formato.format(dias) + " días al ritmo indicado. " + aviso };
   }
   function eclosion(iso, especie) {
-    var dias = { gallina: 21, codorniz: 17, pato: 28, pavo: 28 };
-    var d = dias[especie];
-    if (!d) return { error: "Elige la especie." };
+    var tabla = {
+      gallina: { nombre: "Gallina", dias: 21, volteo: 18, nota: null },
+      codorniz: { nombre: "Codorniz japonesa", dias: 17, volteo: 15, nota: "Lo normal es que nazcan entre el día 17 y el 18." },
+      pato: { nombre: "Pato", dias: 28, volteo: 25, nota: null },
+      muscovy: { nombre: "Pato criollo", dias: 35, volteo: 32, nota: "Puede alargarse hasta el día 37." },
+      pavo: { nombre: "Pavo", dias: 28, volteo: 25, nota: null },
+      oca: { nombre: "Oca", dias: 30, volteo: 27, nota: "Según la raza, la incubación puede durar entre 28 y 34 días." }
+    };
+    var datos = Object.prototype.hasOwnProperty.call(tabla, especie) ? tabla[especie] : null;
+    if (!datos) return { error: "Elige la especie." };
     if (!window.GR_lista) return { error: "No se pudo calcular la fecha." };
-    var fin = window.GR_lista.addDays(iso, d);
-    if (!fin) return { error: "Elige el día en que pones los huevos." };
-    var nombres = { gallina: "Gallina", codorniz: "Codorniz", pato: "Pato", pavo: "Pavo" };
     var larga = window.GR_lista.fechaLarga || function (s) { return s; };
-    return { text: nombres[especie] + ": " + d + " días. Si empiezas el " + larga(iso) + ", la fecha orientativa es " + larga(fin) + "." };
+    var finVolteo = window.GR_lista.addDays(iso, datos.volteo);
+    if (!finVolteo) return { error: "Elige el día en que pones los huevos." };
+    var fin = window.GR_lista.addDays(iso, datos.dias);
+    if (!fin) return { error: "Elige el día en que pones los huevos." };
+    var texto = datos.nombre + ": " + datos.dias + " días.";
+    texto += " Empiezas el " + larga(iso) + ".";
+    texto += " Fin del volteo: el día " + datos.volteo + ", el " + larga(finVolteo) + ".";
+    texto += " Fecha orientativa de nacimiento: " + larga(fin) + ".";
+    if (datos.nota) texto += " " + datos.nota;
+    return { text: texto };
   }
   window.GR_calc = { espacio: espacio, alimento: alimento, eclosion: eclosion, sacos: sacos, reserva: reserva };
 

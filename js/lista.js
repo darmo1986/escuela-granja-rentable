@@ -40,7 +40,7 @@
       "",
       "Incubación",
       "- Gallina: 21 días (L01 y L03).",
-      "- Codorniz: 17 días. Pato: 28. Pavo: 28 (L03, MSU)."
+      "- Codorniz: 17 días. Pato: 28. Pato criollo: 35. Pavo: 28 (L03, MSU). Oca: 30 (FAO)."
     ];
     if (iso && addDays(iso, 21)) {
       lines.push("", "Huevos de gallina puestos el " + fechaLarga(iso) + ".", "Fecha orientativa de nacimiento: " + fechaLarga(addDays(iso, 21)) + ".");
@@ -59,13 +59,22 @@
   }
   function ics(iso, especie) {
     especie = especie || "gallina";
-    var datos = {gallina:{dias:21,nombre:"gallina"},codorniz:{dias:17,nombre:"codorniz"},pato:{dias:28,nombre:"pato"},pavo:{dias:28,nombre:"pavo"}};
+    var datos = {
+      gallina: { dias: 21, volteo: 18, nombre: "gallina" },
+      codorniz: { dias: 17, volteo: 15, nombre: "codorniz japonesa" },
+      pato: { dias: 28, volteo: 25, nombre: "pato" },
+      muscovy: { dias: 35, volteo: 32, nombre: "pato criollo" },
+      pavo: { dias: 28, volteo: 25, nombre: "pavo" },
+      oca: { dias: 30, volteo: 27, nombre: "oca" }
+    };
     var plan = Object.prototype.hasOwnProperty.call(datos, especie) && datos[especie];
     if (!plan) return "";
+    var finVolteo = addDays(iso, plan.volteo);
+    var nextVolteo = addDays(finVolteo, 1);
     var fin = addDays(iso, plan.dias);
     var nextStart = addDays(iso, 1);
     var nextFin = addDays(fin, 1);
-    if (!iso || !fin || !nextStart || !nextFin) return "";
+    if (!iso || !finVolteo || !nextVolteo || !fin || !nextStart || !nextFin) return "";
     function stamp(day) { return day.replace(/-/g, ""); }
     var ahora = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
     var id = (especie === "gallina" ? "" : especie + "-");
@@ -80,6 +89,14 @@
       "DTSTART;VALUE=DATE:" + stamp(iso),
       "DTEND;VALUE=DATE:" + stamp(nextStart),
       "SUMMARY:Inicio de incubación (" + plan.nombre + "\\, " + plan.dias + " días)",
+      "TRANSP:TRANSPARENT",
+      "END:VEVENT",
+      "BEGIN:VEVENT",
+      "UID:volteo-" + id + stamp(finVolteo) + "@granjarentable.com",
+      "DTSTAMP:" + ahora,
+      "DTSTART;VALUE=DATE:" + stamp(finVolteo),
+      "DTEND;VALUE=DATE:" + stamp(nextVolteo),
+      "SUMMARY:Fin del volteo (" + plan.nombre + "\\, día " + plan.volteo + ")",
       "TRANSP:TRANSPARENT",
       "END:VEVENT",
       "BEGIN:VEVENT",
