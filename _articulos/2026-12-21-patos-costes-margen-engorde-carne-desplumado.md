@@ -6,6 +6,7 @@ categoria: engorde
 fecha: 2026-12-21
 actualizado: 2026-12-21
 borrador: false
+video: -TpYwACxhpE
 autor: "Juan Pablo González García"
 imagen: "img/blog/patos-costes-margen-engorde-carne-desplumado.webp"
 imagen_og: "img/blog/patos-costes-margen-engorde-carne-desplumado-og.webp"

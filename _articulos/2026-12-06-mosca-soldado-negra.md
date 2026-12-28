@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-12-06
 actualizado: 2026-12-18
 borrador: false
+video: YICOV2i7utw
 guia: empezar
 imagen: "img/blog/mosca-soldado-negra.webp"
 imagen_og: "img/blog/mosca-soldado-negra-og.webp"
