@@ -537,6 +537,19 @@ class Generador(unittest.TestCase):
         errores = generar.generar(self.tmp)
         self.assertTrue(any("61 caracteres" in e and "60" in e for e in errores))
 
+    def test_fin_faq_separa_material_sin_cambiar_el_articulo(self):
+        faq = "## Preguntas frecuentes\n\n### ¿Qué incluye?\n\nPrimer párrafo.\n\nSegundo párrafo."
+        material = "Material adicional\n\n- Elemento de prueba"
+        original = faq + "\n\n" + material
+        marcado = faq + "\n\n<!-- fin-faq -->\n\n" + material
+        self.assertEqual(generar.extraer_faq(marcado),
+                         [("¿Qué incluye?", "Primer párrafo. Segundo párrafo.")])
+        errores = []
+        visible = generar.markdown_a_html(marcado, "prueba", errores)
+        self.assertEqual(visible, generar.markdown_a_html(original, "prueba", errores))
+        self.assertIn("<li>Elemento de prueba</li>", visible)
+        self.assertEqual(errores, [])
+
     def test_lista_numerada_faq_noindex_y_scripts(self):
         post(self.tmp, "2026-11-09-pasos.md", borrador="false", leccion="", producto="",
              noindex=True,

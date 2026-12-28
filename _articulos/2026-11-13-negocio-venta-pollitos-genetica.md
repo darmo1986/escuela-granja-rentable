@@ -68,6 +68,8 @@ Puedes informar del origen y del objetivo de selección documentado. No garantic
 
 Depende de lo que puedas identificar de forma fiable. Explica la oferta antes de cobrar y presupuesta el alojamiento y la salida responsable de los machos.
 
+<!-- fin-faq -->
+
 Para comparar tu siguiente paso, revisa también el negocio de [huevos para incubar](negocio-venta-huevos-fertiles.html) y el de [pollitas de recría](negocio-venta-pollitas-recria.html).
 
 Prepara el equipo de incubación, la criadora y la identificación de las aves.

@@ -74,6 +74,8 @@ No describas como compost terminado un material que no ha pasado el proceso corr
 
 No. La respuesta depende del producto, del suelo, del cultivo y de cómo se aplique. Entrega información técnica respaldada y evita afirmaciones universales.
 
+<!-- fin-faq -->
+
 Estas herramientas ayudan a organizar la recogida y el traslado del material.
 
 - Horca de 6 púas True Temper para estiércol (48") — para recoger y mover estiércol y cama.
