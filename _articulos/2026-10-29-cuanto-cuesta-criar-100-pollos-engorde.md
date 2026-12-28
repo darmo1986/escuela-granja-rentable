@@ -1,6 +1,6 @@
 ---
 titulo: "Cuánto cuesta criar 100 pollos de engorde en 2026"
-titulo_seo: "Cuánto cuesta criar 100 pollos de engorde en 2026"
+titulo_seo: "Cómo estimar el coste de criar 100 pollos de engorde"
 descripcion: "Cómo estimar el coste de 100 pollos de engorde con tu precio de pienso y la ficha de L01. No hay una tarifa única."
 categoria: engorde
 fecha: 2026-10-29

@@ -1,6 +1,6 @@
 ---
 titulo: "Densidad en engorde: cuántos pollos caben por metro"
-titulo_seo: "Densidad en engorde: cuántos pollos caben por metro"
+titulo_seo: "Densidad en engorde: cuántos pollos caben por metro cuadrado"
 descripcion: "Cómo calcular los pollos por metro cuadrado según el peso final, la ventilación y la cama, sin apretar el lote."
 categoria: engorde
 fecha: 2026-11-24

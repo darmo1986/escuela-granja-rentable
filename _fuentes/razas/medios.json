@@ -391,6 +391,7 @@
   }
  },
  "gallina-del-sobrarbe": {
+  "titulo": "Gallina del Sobrarbe: origen, peso y puesta | Granja Rentable",
   "nombre": "Gallina del Sobrarbe",
   "alt": "Gallina del Sobrarbe cenizosa en un corral",
   "credito": {
@@ -503,6 +504,7 @@
   }
  },
  "murciana": {
+  "titulo": "Gallina Murciana: origen, peso y puesta | Granja Rentable",
   "nombre": "Murciana",
   "alt": "Gallina Murciana blanco-crema sobre la hierba",
   "credito": {
@@ -633,6 +635,7 @@
   }
  },
  "prat": {
+  "titulo": "Gallina del Prat: origen, peso y puesta | Granja Rentable",
   "nombre": "Gallina del Prat",
   "alt": "Grupo de gallinas del Prat leonadas en un corral de cría",
   "credito": {

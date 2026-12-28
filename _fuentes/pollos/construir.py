@@ -218,6 +218,7 @@ def bloque_video(medio, credito_html, esc):
 
 
 TITULOS_CORTOS = {
+    "kuroiler": "Pollo Kuroiler: peso, puesta y manejo | Granja Rentable",
     "arbor-acres-plus": "Pollo Arbor Acres Plus: peso y manejo | Granja Rentable",
     "hubbard-efficiency-plus": "Pollo Hubbard Efficiency Plus: peso y manejo | Granja Rentable",
     "hubbard-redbro-ja57": "Pollo Hubbard Redbro y JA57: peso y manejo | Granja Rentable",

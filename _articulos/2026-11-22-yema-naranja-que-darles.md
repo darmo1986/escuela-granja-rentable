@@ -1,6 +1,6 @@
 ---
 titulo: "Yema naranja: qué darles a tus gallinas y en qué cantidad"
-titulo_seo: "Yema naranja: qué darles a tus gallinas y en qué cantidad"
+titulo_seo: "Yema naranja: qué influye en el color y cuánto tarda"
 descripcion: "Alfalfa, maíz, pimentón dulce y tagete: qué pigmenta la yema según las fuentes, cuánto tarda en notarse y qué errores la dejan pálida."
 categoria: alimentacion
 fecha: 2026-11-22
