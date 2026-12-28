@@ -37,6 +37,8 @@ No retrases la consulta para completar el registro. El veterinario decide qué e
 
 La [guía de MSD sobre aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/enfermedades-infecciosas-comunes-en-avicultura-de-traspatio) relaciona el riesgo con la cama muy sucia y húmeda y con el exceso de aves en poco espacio. Describe si la humedad se concentra junto a un bebedero con fuga o se extiende por toda la criadora. Ese dato ayuda a localizar un problema de manejo. La causa de la diarrea requiere valoración veterinaria.
 
+La [ficha de coccidiosis de la guía de enfermedades](https://granjarentable.com/enfermedades/coccidiosis.html) resume qué observar en el lote y cómo prevenirla.
+
 Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
 
 - Desinfectante concentrado REScue (1 galón) — para la desinfección de superficies compatibles según la etiqueta y el protocolo sanitario.
