@@ -297,9 +297,9 @@
 </div>
 <p>Si varía el censo, escribe los recuentos diarios separados por punto y coma. En dos días con 100 y 98 aves hay 198 aves-día. Con 13,86 kg consumidos, la media es 70 g/ave-día. Para pasar del consumo al aporte de lisina, metionina y energía metabolizable, consulta <a href="/datos-del-lote/">Datos del lote</a>.</p>
 <form class="ac-card ac-calc" id="aritmetica-form" hidden>
-<label for="indicador-opcion">Indicador</label>
+<label for="indicador-opcion">Indicador a calcular</label>
 <select id="indicador-opcion" aria-describedby="aritmetica-ayuda">
-<option value="muerte">Mortalidad sobre alojadas</option><option value="puesta">Puesta</option><option value="conversion">Conversión</option><option value="masa">Masa de huevo</option><option value="incubacion">Pérdida de masa</option><option value="cv">Coeficiente de variación</option><option value="consumo">Consumo por ave y día</option>
+<option value="muerte">Mortalidad acumulada sobre alojadas</option><option value="puesta">Puesta sobre hembras presentes</option><option value="conversion">Conversión de pienso en ganancia</option><option value="masa">Masa de huevo por hembra y día</option><option value="incubacion">Pérdida de masa en incubación</option><option value="cv">Coeficiente de variación muestral</option><option value="consumo">Consumo de pienso por ave y día</option>
 </select>
 <p id="aritmetica-ayuda">Escribe los miles sin separar (1600) y los decimales con coma (1,6). Para evitar confundir gramos y kilogramos rechazamos cifras ambiguas como 1.600 y ceros iniciales innecesarios en decimales como 01,6. Separa los pesos o censos de una lista con punto y coma. Cálculo local, sin envío ni almacenamiento.</p>
 <p class="ac-unit" id="formula-activa"></p>
