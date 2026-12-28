@@ -44,7 +44,7 @@ La salida de dinero para comprar una instalación no equivale necesariamente a s
 
 El presupuesto de Maryland para puesta describe alojamiento y equipos, y explica que sus importes y resultados responden a supuestos concretos. No trasladamos sus precios en dólares a otros países ni sus cifras de producción a tu lote.
 
-Una incubadora no es una compra obligatoria para toda granja: decide primero si vas a incubar. Para revisar la instalación, consulta [cómo preparar un gallinero](construir-gallinero-casero.html) y el [espacio de las aves](../guia-espacio.html). Si necesitas comparar equipo, empieza por los criterios de [comederos](../tsr/tsr-comederos-antirratas.html) o [bebederos](agua-gallinas-ponedoras-bebederos.html), antes de abrir una ficha comercial.
+Una incubadora no es una compra obligatoria para toda granja: decide primero si vas a incubar. Para revisar la instalación, consulta [cómo preparar un gallinero](construir-gallinero-casero.html) y el [espacio de las aves](../guia-espacio.html). Si necesitas comparar equipo, empieza por los criterios de comederos o [bebederos](agua-gallinas-ponedoras-bebederos.html), antes de abrir una ficha comercial.
 
 ## No conviertas producción prevista en ventas seguras
 

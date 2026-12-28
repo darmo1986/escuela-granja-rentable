@@ -12,7 +12,7 @@ BLOQUES = set('gr-amazon-banner banner-amazon gr-merch-slide gr-shop-slide gr-me
 
 def retirada(path):
     ruta = unquote(path).strip('/')
-    return (ruta.split('/')[0] in {'tienda', 'comparativas'}
+    return (ruta.split('/')[0] in {'tienda', 'comparativas', 'tsr'}
             or ruta == 'recomendados.html'
             or ruta in {'afiliados.html', 'afiliados-condiciones.html'})
 
