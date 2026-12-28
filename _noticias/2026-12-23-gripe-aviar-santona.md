@@ -1,6 +1,6 @@
 ---
 titulo: "Gripe aviar H5N1 en Santoña: aviso a los gallineros"
-descripcion: "Cantabria confirma H5N1 en una barnacla de Santoña y pide reforzar la bioseguridad también en las aves de autoconsumo. Qué hacer hoy."
+descripcion: "Cantabria confirmó el 22 de diciembre un caso de gripe aviar H5N1 en una barnacla de Santoña. El aviso incluye a quienes crían aves para autoconsumo."
 fecha: 2026-12-23
 borrador: false
 imagen: img/blog/noticia-gripe-aviar-santona.webp
