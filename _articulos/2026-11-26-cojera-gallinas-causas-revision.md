@@ -75,4 +75,4 @@ Si además observas otros cambios en el lote, la página de [enfermedades comune
 - [Manual de veterinaria de MSD: Exploración física de las aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
 - [Manual de veterinaria de MSD: Manejo de aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/manejo-de-aves-de-traspatio).
 - [Ohio State University Extension: Performing a Physical Exam on a Chicken (VME-20)](https://ohioline.osu.edu/factsheet/vme-20).
-- [Virginia Tech Extension: Leg and Foot Disorders in Domestic Poultry (APSC-193NP)](https://pubs.ext.vt.edu/APSC/apsc-193/apsc-193.html).
+- [Virginia Tech Extension: Leg and Foot Disorders in Domestic Poultry (APSC-193NP)](https://www.pubs.ext.vt.edu/APSC/apsc-193/apsc-193.html).
