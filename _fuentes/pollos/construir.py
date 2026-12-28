@@ -394,7 +394,14 @@ def actualizar_sitemap():
     faltan = [ruta for ruta in rutas if f"<loc>{SITIO}/{ruta}</loc>" not in s]
     if not faltan:
         return
-    bloque = "\n".join(f"<url><loc>{SITIO}/{ruta}</loc><lastmod>2026-11-10</lastmod></url>" for ruta in faltan)
+    datos = json.loads((FUENTE / "medios.json").read_text(encoding="utf-8"))
+    fechas = {"pollos-engorde.html": datos["indice"]["dateModified"]}
+    fechas.update({f"pollos/{slug}.html": ficha["dateModified"]
+                   for slug, ficha in medios_de(datos).items()})
+    bloque = "\n".join(
+        f"<url><loc>{SITIO}/{ruta}</loc><lastmod>{fechas[ruta]}</lastmod></url>"
+        for ruta in faltan
+    )
     nuevo, n = re.subn(r"</urlset>", lambda m: bloque + "\n" + m[0], s, count=1)
     if n != 1:
         raise SystemExit("sitemap sin cierre de urlset")
