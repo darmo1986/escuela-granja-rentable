@@ -1,11 +1,12 @@
 ---
 titulo: "Coccidiosis en pollitos y señales de alerta"
 titulo_seo: "Coccidiosis en pollitos y señales de alerta"
-descripcion: "Qué anotar si los pollitos comen menos o tienen diarrea, por qué la edad no confirma la causa y cuándo consultar al veterinario."
+descripcion: "Qué observar si los pollitos comen menos o tienen diarrea, por qué los signos no confirman la causa y cuándo consultar al veterinario."
 categoria: salud
 fecha: 2026-10-01
-actualizado: 2026-12-17
+actualizado: 2026-12-23
 borrador: false
+sin_promociones: true
 imagen: img/blog/coccidiosis-pollitos.webp
 imagen_og: img/blog/coccidiosis-pollitos-og.webp
 imagen_alt: "Pollitos de pocas semanas en la criadora sobre cama limpia y seca, bebiendo agua"
@@ -16,28 +17,35 @@ relacionados:
   - colibacilosis-aves
 ---
 
-**Si ves sangre en las heces, decaimiento intenso o muertes en la criadora, llama de inmediato al veterinario.** La coccidiosis es una posible causa. Para pedir ayuda basta con describir lo que ves, aunque todavía desconozcas el origen.
+**Sangre visible en las heces, decaimiento intenso o muertes en la criadora son motivos para contactar pronto con un veterinario.** La coccidiosis es una posible explicación, pero estas señales por sí solas no permiten saber qué enfermedad tiene el lote. Esta guía es material educativo: no diagnostica ni prescribe tratamientos.
 
-## Qué pistas aportan los cambios del lote
+## Qué puede observarse y qué no demuestra
 
-La coccidiosis afecta al intestino. Algunos pollitos crecen más despacio o comen menos. En otros casos aparece diarrea intensa. El [Manual de veterinaria de MSD, apartado de hallazgos clínicos](https://www.msdvetmanual.com/es/veterinary/aves-de-corral/coccidiosis-en-aves-de-producci%C3%B3n/coccidiosis-en-aves-de-producci%C3%B3n) describe esa variación y explica por qué la edad por sí sola tampoco permite descartar la enfermedad.
+La coccidiosis es una enfermedad parasitaria causada por protozoos. El [Manual Veterinario MSD describe signos variables](https://www.msdvetmanual.com/es/veterinary/aves-de-corral/coccidiosis-en-aves-de-producci%C3%B3n/coccidiosis-en-aves-de-producci%C3%B3n): en algunos lotes puede notarse menor crecimiento; en cuadros graves, diarrea intensa y mortalidad. También pueden cambiar el consumo de alimento o agua, el peso y el aspecto general de las aves. Penn State Extension señala que las infecciones intensas pueden acompañarse de plumas erizadas, depresión, diarrea y, a veces, sangre o mucosidad en las heces.
 
-Distingue lo que has medido de lo que sospechas. Si quedó más alimento en el comedero, anota si también hubo derrames o si cambió el número de aves. Puede ser difícil saber cuánto comió cada pollito a partir del saldo de todo el grupo.
+Una deposición anormal, una mancha rojiza o que un pollito coma menos no confirma coccidiosis. Hay otras causas posibles y las señales pueden solaparse. Tampoco conviene usar una edad fija para descartarla: el MSD explica que la resistencia observada en aves mayores se relaciona con exposiciones previas, no con una inmunidad automática por cumplir cierta edad.
 
-## Qué contar en la llamada
+## Cómo preparar una observación útil, paso a paso
 
-- Identifica la criadora y la edad aproximada de las aves.
-- Indica cuántos pollitos hay, cuántos muestran cambios y si hubo muertes. Si desconoces un dato, dilo.
-- Cuenta qué observaste primero y desde cuándo. Distingue la sangre visible de una mancha cuyo origen no conoces.
-- Si llevas registros, compara el consumo de agua y alimento con el de días anteriores del mismo lote.
+1. **Describe lo que ves, sin etiquetarlo como diagnóstico.** Anota si observaste diarrea, sangre claramente visible, decaimiento, menor apetito o cambios en el aspecto de las aves. Si no puedes distinguir el origen de una mancha, indícalo así.
+2. **Mira el conjunto y registra el momento.** Apunta la edad aproximada del lote, cuántas aves muestran cambios, cuándo empezó y si hubo muertes. No hace falta esperar a completar una ficha para pedir ayuda.
+3. **Compara con los registros del propio lote.** Si los llevas, revisa si el consumo de agua o alimento cambió respecto a días anteriores. Ten en cuenta derrames, alimento desperdiciado o cambios en el número de aves: el consumo total del grupo no dice cuánto comió cada pollito.
+4. **Observa la cama y los bebederos.** Describe si la humedad está localizada junto a un bebedero o si se extiende, si hay cama apelmazada y si parece existir una fuga. El MSD y Penn State Extension relacionan la cama húmeda o muy sucia y el contacto con heces con mayor exposición; observar esos detalles ayuda a explicar el entorno, pero no identifica por sí solo la causa de la diarrea.
+5. **Consulta al veterinario y comparte los datos.** El profesional decidirá qué evaluación corresponde. El MSD describe pruebas como la flotación fecal y, según el caso, el examen de tejidos; Penn State también recomienda la evaluación veterinaria o de laboratorio cuando se sospecha la enfermedad.
 
-No retrases la consulta para completar el registro. El veterinario decide qué evaluación hace falta.
+## Tres situaciones de ejemplo
 
-## Qué observar en la cama
+- **Un pollito come menos, pero no sabes por qué:** registra cuándo lo notaste y qué ocurre con el resto del grupo. No concluyas que es coccidiosis ni administres medicamentos basándote solo en ese signo; solicita orientación veterinaria si el cambio persiste o aparecen señales de alarma.
+- **Hay varias aves decaídas, diarrea con sangre o muertes:** contacta al veterinario sin demora y comunica cuántas aves están afectadas, desde cuándo y qué cambios observaste. No esperes a que aparezcan todos los signos ni retrases la consulta para terminar los registros.
+- **La cama está mojada junto a un bebedero:** anota si la humedad parece localizada y comprueba si observas una fuga. Mantener la cama en condiciones adecuadas forma parte del manejo general, pero secarla no confirma ni sustituye el diagnóstico veterinario.
 
-La [guía de MSD sobre aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/enfermedades-infecciosas-comunes-en-avicultura-de-traspatio) relaciona el riesgo con la cama muy sucia y húmeda y con el exceso de aves en poco espacio. Describe si la humedad se concentra junto a un bebedero con fuga o se extiende por toda la criadora. Ese dato ayuda a localizar un problema de manejo. La causa de la diarrea requiere valoración veterinaria.
+## Qué evitar
 
-Este material ayuda a la higiene y al manejo preventivo; no diagnostica ni trata enfermedades. Ante síntomas o sospecha, consulta a un veterinario.
+No diagnostiques por la edad, el color de una deposición o una sola señal, ni uses esta página para escoger medicamentos, cambios de alimento medicado o tratamientos. El diagnóstico y cualquier decisión sanitaria corresponden al veterinario de la zona; las pruebas de laboratorio pueden ser necesarias. Si hay decaimiento marcado, sangre visible o muertes, prioriza la consulta sobre completar observaciones.
 
-- Desinfectante concentrado REScue (1 galón) — para la desinfección de superficies compatibles según la etiqueta y el protocolo sanitario.
-- Viruta de pino Manna Pro Fresh Flakes para cama de gallinero (4 pies³) — para renovar la cama y mantenerla seca mediante un manejo adecuado.
+## Fuentes
+
+- [Manual Veterinario MSD: Coccidiosis en aves de producción](https://www.msdvetmanual.com/es/veterinary/aves-de-corral/coccidiosis-en-aves-de-producci%C3%B3n/coccidiosis-en-aves-de-producci%C3%B3n) — signos clínicos variables y métodos de diagnóstico descritos por el manual.
+- [Penn State Extension: Managing Chicken Coccidiosis in Small Flocks During Summer](https://extension.psu.edu/managing-chicken-coccidiosis-in-small-flocks-during-summer) — signos posibles, diagnóstico veterinario o de laboratorio y relación entre cama, contacto con heces y exposición.
+
+Granja Rentable publica contenido educativo; no ofrece diagnóstico veterinario. Ante síntomas o sospecha, consulta con un veterinario local.
