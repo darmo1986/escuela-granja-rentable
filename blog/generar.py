@@ -83,6 +83,20 @@ CATEGORIAS = (
 )
 CATS = {c[0]: {"nombre": c[1], "slug": c[2], "guia": c[3]} for c in CATEGORIAS}
 SLUGS_CAT = {c[2] for c in CATEGORIAS}
+DESCRIPCIONES_CATEGORIA = {
+    "ponedoras": (
+        "Guías sobre razas de gallinas ponedoras, puesta y manejo del gallinero. "
+        "También puedes comparar gallinas y patos ponedores."
+    ),
+    "engorde": (
+        "Consulta el peso y el consumo semanal de los pollos de engorde. "
+        "También encontrarás guías sobre la cría de pavos, patos y gansos."
+    ),
+    "negocios": (
+        "Costes de montar una granja de gallinas, venta de huevos y margen por docena. "
+        "También hay artículos sobre conejos, gansos y avestruces."
+    ),
+}
 ESPECIES = {
     "pollos": "Pollos", "gallinas": "Gallinas", "codornices": "Codornices",
     "patos": "Patos", "pavos": "Pavos", "general": "Avicultura general",
@@ -3079,7 +3093,7 @@ def planificar(raiz, incluir_borradores=False):
             bloque_guias("../"), bloque_curso("../"), anuncio("rect", con_anuncios),
         ] if parte)
         archivos[rel] = envolver(
-            shell, rel, titulo, descripcion, canonical,
+            shell, rel, titulo, DESCRIPCIONES_CATEGORIA.get(clave, descripcion), canonical,
             "index,follow" if indexable else "noindex,follow",
             "website", og_portada, OG_PREDETERMINADA_ALT, ld_categoria(meta) + '<link rel="stylesheet" href="../css/blog-buscar.css"><link rel="stylesheet" href="../css/banners-ventas.css?v=20261127-amazon-shop">',
             contenido, menu_html, pie_html)
