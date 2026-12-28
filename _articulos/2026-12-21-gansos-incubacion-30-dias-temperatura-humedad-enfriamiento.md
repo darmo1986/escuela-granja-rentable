@@ -22,7 +22,7 @@ relacionados:
   - incubacion-dia-a-dia
   - gansos-arranque-ansarones-primera-semana-temperatura-agua
 fuentes:
-  - "FAO, Geese, capítulo 8: incubación de 30 días, 37,7 °C, humedad 50-55 %, volteo, enfriamiento y nacedora."
+  - "FAO, Goose Production, capítulo 8: incubación de 30 días, 37,7 °C, humedad 50-55 %, volteo, enfriamiento y nacedora."
   - "Mississippi State University Extension, «Important incubation factors»: fila de ganso con 28-34 días y 99 °F."
 ---
 
@@ -193,7 +193,7 @@ La eclosión comienza el día **30**, según la FAO.
 
 ## Fuentes y referencias
 
-- **FAO:** [Geese, capítulo 8, Incubation](https://www.fao.org/4/y4359e/y4359e0a.htm) — duración, temperatura, humedad, volteo, enfriamiento y nacedora.
+- **FAO:** [Goose Production, capítulo 8, Incubation](https://www.fao.org/4/y4359e/y4359e0a.htm) — duración, temperatura, humedad, volteo, enfriamiento y nacedora.
 - **Mississippi State University Extension:** [Important incubation factors](https://cto.extension.msstate.edu/agriculture/livestock/poultry/important-incubation-factors) — tabla de incubación, fila del ganso.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.

@@ -13,7 +13,7 @@ actualizado: 2026-12-26
 autor: "Equipo editorial de Granja Rentable"
 sin_promociones: true
 fuentes:
-  - "Manual de veterinaria de MSD, «Coriza infecciosa»: agente, signos, transmisión, diagnóstico diferencial y confirmación."
+  - "Manual de veterinaria de Merck, «Coriza infecciosa»: agente, signos, transmisión, diagnóstico diferencial y confirmación."
   - "Manual de veterinaria de MSD, «Exploración física de las aves de traspatio»: observación a distancia y señales de urgencia."
   - "Texas A&M Veterinary Medical Diagnostic Laboratory, «Infectious coryza in chickens»: signos, portadores y diagnósticos diferenciales."
 relacionados:
@@ -22,7 +22,7 @@ relacionados:
   - enfermedades-comunes-gallinas
 ---
 
-La coriza infecciosa es una enfermedad respiratoria de los pollos causada por la bacteria *Avibacterium paragallinarum*, según el [Manual de veterinaria de MSD](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa). Algunas señales que pueden aparecer son menor actividad, secreción nasal, estornudos e hinchazón de la cara. En gallinas ponedoras también puede disminuir el consumo de alimento o agua y reducirse la producción de huevos.
+La coriza infecciosa es una enfermedad respiratoria de los pollos causada por la bacteria *Avibacterium paragallinarum*, según el [Manual de veterinaria de Merck](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa). Algunas señales que pueden aparecer son menor actividad, secreción nasal, estornudos e hinchazón de la cara. En gallinas ponedoras también puede disminuir el consumo de alimento o agua y reducirse la producción de huevos.
 
 Esos signos no bastan para saber qué enfermedad tiene un ave. La información siguiente sirve para observar y explicar lo que ocurre, no para diagnosticar ni indicar tratamientos. Pablo es creador de contenido educativo, no veterinario; para valorar un caso concreto, consulta a un profesional de sanidad aviar de tu zona.
 
@@ -30,7 +30,7 @@ Esos signos no bastan para saber qué enfermedad tiene un ave. La información s
 
 El MSD describe variaciones en los signos: algunos pollos muestran menor actividad, secreción nasal y una hinchazón facial leve; en otros puede ser más marcada. También pueden reducirse el consumo de alimento y agua, y la puesta. No todas las aves presentan el mismo conjunto de señales, y su intensidad no permite confirmar coriza por observación casera.
 
-No uses el olor de una secreción como criterio para confirmar coriza. El [Manual de MSD](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa) enumera diagnósticos diferenciales como micoplasmosis, cólera aviar, laringotraqueítis, Newcastle y bronquitis infecciosa, entre otros. La [micoplasmosis aviar](micoplasmosis-aviar.html) y la [bronquitis infecciosa en gallinas](bronquitis-infecciosa-gallinas.html) tienen sus propias explicaciones; comparar síntomas en una página web no sustituye una evaluación profesional.
+No uses el olor de una secreción como criterio para confirmar coriza. El [Manual de Merck](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa) enumera diagnósticos diferenciales como micoplasmosis, cólera aviar, laringotraqueítis, Newcastle y bronquitis infecciosa, entre otros. La [micoplasmosis aviar](micoplasmosis-aviar.html) y la [bronquitis infecciosa en gallinas](bronquitis-infecciosa-gallinas.html) tienen sus propias explicaciones; comparar síntomas en una página web no sustituye una evaluación profesional.
 
 El MSD indica que la confirmación se realiza mediante pruebas de laboratorio, como PCR o cultivo bacteriano. El veterinario decide si hacen falta y cómo orientar la evaluación. No recolectes muestras ni manipules secreciones para intentar confirmar la enfermedad por tu cuenta.
 
@@ -66,6 +66,6 @@ Para ampliar el contexto general, revisa la página de [enfermedades comunes de 
 
 ## Fuentes consultadas
 
-- [Manual de veterinaria de MSD: Coriza infecciosa](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa), revisión completa y actualización de septiembre de 2024.
+- [Manual de veterinaria de Merck: Coriza infecciosa](https://www.merckvetmanual.com/es-us/aves-de-corral/coriza-infecciosa/coriza-infecciosa), revisión completa y actualización de septiembre de 2024.
 - [Manual de veterinaria de MSD: Exploración física de las aves de traspatio](https://www.msdvetmanual.com/es/animales-ex%C3%B3ticos-y-de-laboratorio/aves-de-traspatio/exploraci%C3%B3n-f%C3%ADsica-de-las-aves-de-traspatio).
 - [Texas A&M Veterinary Medical Diagnostic Laboratory: Infectious coryza in chickens](https://tvmdl.tamu.edu/case-studies/infectious-coryza-in-chickens/), 12 de agosto de 2024.

@@ -35,5 +35,5 @@ Su conversión es algo peor que la del Ross 308 a igual edad (1,555 frente a 1,5
 
 ## Fuentes
 1. Cobb-Vantress, «2022 Cobb500 Broiler Performance & Nutrition Supplement» (as hatched, métrico). https://www.cobbgenetics.com/assets/Cobb-Files/2022-Cobb500-Broiler-Performance-Nutrition-Supplement.pdf (copia leída desde un espejo: el PDF oficial no se descargó directamente).
-2. Penn State Extension. https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers
+2. Penn State Extension. [A Quick Guide to Raising Pastured Broilers](https://extension.psu.edu/a-quick-guide-to-raising-pastured-broilers)
 3. Cobb Genetics, página de producto Cobb 500. https://www.cobbgenetics.com/products/cobb-500 (fotos ©).
