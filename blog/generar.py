@@ -1084,7 +1084,13 @@ def aplicar_menu(html, rel, menu_html, pie_html, hay_posts):
     if 'id="site-nav"' not in html:
         return poner_version(html), False
     raiz = raiz_de(rel)
-    menu = menu_listo(menu_html, raiz, clave_nav(rel))
+    clave = clave_nav(rel)
+    if clave in ("razas", "pollos", "enfermedades", "guias"):
+        # Estas fichas e índices conservan el logo y las migas fuera del menú común.
+        inicio = raiz + "index.html"
+        html = html.replace(f'<a class="brand" href="{inicio}">', '<a class="brand" href="/">', 1)
+        html = html.replace(f'<a href="{inicio}">Inicio</a>', '<a href="/">Inicio</a>', 1)
+    menu = menu_listo(menu_html, raiz, clave)
     if pagina_sin_whatsapp(rel):
         menu = conservar_messenger(quitar_whatsapp_nav(menu), html)
     elif rel.replace("\\", "/") == "premium.html":

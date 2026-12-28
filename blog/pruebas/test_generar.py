@@ -89,6 +89,26 @@ def post(tmp, nombre, **cambios):
 
 
 class Generador(unittest.TestCase):
+    def test_inicio_canonico_en_logo_y_migas_de_fichas_y_guias(self):
+        menu = '<nav id="site-nav" class="nav" aria-label="Principal"></nav>'
+        pie = '<!-- pie-sitio:inicio --><!-- pie-sitio:fin -->'
+        for ruta, prefijo in (("guias.html", ""), ("razas/ancona.html", "../"),
+                              ("pollos/sasso.html", "../"), ("enfermedades/categoria/puesta.html", "../../")):
+            with self.subTest(ruta=ruta):
+                alias = prefijo + "index.html"
+                cabecera = f'<a class="brand" href="{alias}">Granja Rentable</a>'
+                miga = f'<li><a href="{alias}">Inicio</a></li>'
+                otros = (f'<a href="{alias}#contenido">Inicio</a><a href="{alias}?q=aves">Inicio</a>'
+                         f'<a href="{prefijo}normativa-avicola/index.html">Normativa</a>')
+                original = cabecera + menu + miga + otros + pie
+                salida, _ = generar.aplicar_menu(original, ruta, "", pie, True)
+                self.assertIn('<a class="brand" href="/">Granja Rentable</a>', salida)
+                self.assertIn('<li><a href="/">Inicio</a></li>' + otros, salida)
+                self.assertEqual(generar.aplicar_menu(salida, ruta, "", pie, True)[0], salida)
+        logo = '<a class="brand" href="index.html">Granja Rentable</a>'
+        reservado, _ = generar.aplicar_menu(logo + menu + pie, "contacto.html", "", pie, True)
+        self.assertIn(logo, reservado)
+
     def test_firma_en_pies_estaticos(self):
         cuerpo = "<main><p>Juan Pablo González</p><p>Equipo editorial</p></main>"
         for detalle in ("", ", creador educativo de avicultura"):
