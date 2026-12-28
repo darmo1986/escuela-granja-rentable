@@ -30,7 +30,7 @@ El fotoperiodo es el número de horas de luz que recibe el lote cada día. En la
 
 Poultry Extension indica que las codornices japonesas necesitan **14 a 18 horas de luz al día** para mantener la producción de huevos. También indica que los machos que no se guardan para reproducción, y las codornices criadas para carne, deben recibir solo **ocho horas de luz** al día. Esa cantidad no basta para iniciar la madurez sexual, que lleva a gastar energía en peleas y montas, y las aves engordan antes con menos horas de luz.
 
-El título de este artículo habla de 14–16 horas porque es un rango habitual de trabajo dentro de esa franja. La referencia publicada es **14 a 18 horas**. No hace falta pasar de 18 para «forzar» la puesta, y no conviene dejar a las ponedoras con días cortos de invierno sin compensar.
+Las 14 a 16 horas que aparecen en la dirección de esta guía solo abarcan una parte de ese intervalo. La referencia publicada es **14 a 18 horas**. No hace falta pasar de 18 para «forzar» la puesta, y no conviene dejar a las ponedoras con días cortos de invierno sin compensar.
 
 ## Qué cuenta como luz
 
