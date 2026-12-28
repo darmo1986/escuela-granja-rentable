@@ -50,7 +50,7 @@
   }
 
   function paintStatus() {
-    if (status) status.textContent = found + " parejas de 4.";
+    if (status) status.textContent = found + " de 4 parejas encontradas.";
   }
 
   function deal() {
