@@ -31,3 +31,15 @@
 .razas-comparador-resultados tbody tr:nth-child(odd),.razas-comparador-resultados thead{background:#edf4ee;color:#183f28}
 .razas-comparador-resultados a{color:inherit;text-decoration:underline}
 @media(max-width:650px){.razas-comparador-campos{grid-template-columns:minmax(0,1fr)}}
+
+#razas-gallinas,#comparar-razas,#comparar-catalogo{scroll-margin-top:9rem}
+.razas-comparador-resultados:empty{display:none}
+.razas-tabla-wrap:focus-visible,.razas-comparador-resultados:focus-visible{outline:3px solid #245e30;outline-offset:-3px}
+#comparar-catalogo-aviso{margin:.5rem 0;padding:.5rem .75rem;background:#edf4ee;color:#183f28;border-left:3px solid #42704b;font-size:.95rem}
+#comparar-catalogo .razas-tabla{width:100%;min-width:56rem;table-layout:fixed;overflow-wrap:anywhere;line-height:1.45}
+.razas-tabla thead th:first-child{width:14%}
+.razas-tabla th:first-child{position:sticky;left:0;box-shadow:1px 0 #d9d3c4}
+.razas-tabla thead th{background:#edf4ee;color:#183f28}
+@media(max-width:1039px){#razas-gallinas,#comparar-razas,#comparar-catalogo{scroll-margin-top:5rem}}
+@media(max-width:58rem){.razas-tabla{font-size:1rem}}
+@media(min-width:58rem){#comparar-catalogo-aviso{display:none}}

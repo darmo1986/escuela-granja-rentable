@@ -13,7 +13,7 @@
   let data;
   try { data = JSON.parse(panel.querySelector("[data-comparar-datos]").textContent); }
   catch (error) { return; }
-  const known = slug => Object.hasOwn(data, slug);
+  const known = slug => Object.prototype.hasOwnProperty.call(data, slug);
   const valid = ([a, b, c]) => known(a) && known(b) && a !== b && (!c || (known(c) && c !== a && c !== b));
   let shown = [];
 
@@ -38,7 +38,8 @@
   }
   function clear() {
     shown = [];
-    output.replaceChildren();
+    if (output.replaceChildren) output.replaceChildren();
+    else output.textContent = "";
     status.textContent = "";
     share.hidden = true;
   }
@@ -72,8 +73,8 @@
       body.append(row);
     });
     table.append(body);
-    output.replaceChildren(table);
-    status.textContent = "Comparando: " + shown.map(slug => data[slug][0]).join(", ") + ". Desliza la tabla si no cabe en tu pantalla.";
+    output.append(table);
+    status.textContent = "Comparando: " + shown.map(slug => data[slug][0]).join(", ") + ". Si la tabla no cabe, deslízala o usa las flechas del teclado con la tabla seleccionada.";
     share.hidden = false;
   }
   form.addEventListener("submit", function (event) {
