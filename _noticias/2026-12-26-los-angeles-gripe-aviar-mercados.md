@@ -13,7 +13,7 @@ fuentes:
   - "Foto: Thegreenj · [Gallina, en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hen_chicken.jpg), licencia CC BY-SA 3.0"
 ---
 
-El Departamento de Salud Pública del condado de Los Ángeles anunció el 24 de diciembre que ha detectado **gripe aviar H5 en aves de cinco mercados de aves vivas del condado y en una parvada de un corral privado de traspatio**, además de en cinco aves silvestres durante la actual temporada migratoria. Ese mismo día, el Oficial de Salud, Muntu Davis, dictó una **orden obligatoria** para reducir el riesgo de exposición de trabajadores y clientes, porque, como recordó el propio departamento, las aves infectadas con gripe aviar H5 no siempre muestran signos evidentes de enfermedad. **No se han identificado casos humanos ni exposiciones públicas asociadas a estas detecciones, y el riesgo para la población en general se mantiene bajo.**
+El Departamento de Salud Pública del condado de Los Ángeles anunció el 24 de diciembre de 2026 que había detectado **gripe aviar H5 en aves de cinco mercados de aves vivas del condado y en una parvada de un corral privado de traspatio**, además de en cinco aves silvestres durante la temporada migratoria en curso al emitirse el comunicado. Ese mismo día, el Oficial de Salud, Muntu Davis, dictó una **orden obligatoria** para reducir el riesgo de exposición de trabajadores y clientes, porque, como recordó el propio departamento, las aves infectadas con gripe aviar H5 no siempre muestran signos evidentes de enfermedad. Según el comunicado del 24 de diciembre, **hasta esa fecha no se habían identificado casos humanos ni exposiciones públicas asociadas a estas detecciones y el riesgo para la población en general se mantenía bajo.**
 
 ## Qué ordena la medida, punto por punto
 

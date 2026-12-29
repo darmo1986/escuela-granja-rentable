@@ -31,8 +31,8 @@ El MAPA da 2,9 kg y 2,3 kg [1]; la Real Federación Española de Asociaciones de
 
 ## Puesta anual
 
-Entre 110 y 140 huevos al año en los lotes estudiados hoy, según la alimentación y el manejo. [3]
-En los concursos de puesta de los años veinte, algunas estirpes seleccionadas llegaron a 220–225 huevos (el mismo programa también cita registros de unos 200 huevos al año); hoy no se alcanzan esas cifras. [3]
+Entre 110 y 140 huevos al año en los lotes estudiados, según la alimentación y el manejo. [3]
+En los concursos de puesta de los años veinte, algunas estirpes seleccionadas llegaron a 220–225 huevos (el mismo programa también cita registros de unos 200 huevos al año); los lotes estudiados en el programa no alcanzaron esas cifras. [3]
 
 ## Color del huevo
 
@@ -80,7 +80,7 @@ Pone huevo blanco puro de cáscara dura y aprovecha bien los espacios exteriores
 
 ### Desventajas
 
-Su puesta actual es moderada y está lejos de las cifras de las estirpes seleccionadas de hace un siglo. Es inquieta y poco adecuada para quien busca aves muy dóciles, y no sirve para incubar. Encontrar reproductores de procedencia contrastada puede ser difícil, lo que complica formar un lote homogéneo.
+La puesta descrita en el programa de conservación es moderada y está lejos de las cifras de las estirpes seleccionadas de hace un siglo. Es inquieta y poco adecuada para quien busca aves muy dóciles, y no sirve para incubar. Encontrar reproductores de procedencia contrastada puede ser difícil, lo que complica formar un lote homogéneo.
 
 ## Salud
 
@@ -90,7 +90,7 @@ Para vacunas, enfermedades o tratamientos, consulta a un veterinario.
 
 1. MAPA, Catálogo Oficial de Razas, «Raza aviar GALLINA CASTELLANA NEGRA» (datos generales, morfológicos y usos). https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-castellana-negra , https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-castellana-negra/datos_morfologicos y https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-castellana-negra/usos_sistema : origen y distribución, gallo 2,9 kg y gallina 2,3 kg, huevo, cáscara dura, no es buena para carne, rústica, casi nula cloquez.
 2. RFEAGAS, «Gallina Castellana Negra». https://rfeagas.es/razas/avicultura/gallina-castellana-negra/ : gallo de 2,8 a 3,0 kg, gallina de unos 2,3 kg, uso de huevo, rusticidad.
-3. MAPA / GANECA, «Programa de mejora (conservación) de la gallina Castellana Negra» (PDF). https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/catalogo/raza-autoctona-en-peligro-de-extincion/aviar/gallina-castellana-negra/documentacion/anexoiiprogramadeconservacioncastellananegrajulio.pdf : puesta actual de 110 a 140, histórica de 220–225 en concursos y registros de unos 200, huevo medio de 64 g, gallo de unos 3 kg, duerme en árboles, uso histórico en España, cloquez solo en aves viejas.
+3. MAPA / GANECA, «Programa de mejora (conservación) de la gallina Castellana Negra» (PDF). https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/catalogo/raza-autoctona-en-peligro-de-extincion/aviar/gallina-castellana-negra/documentacion/anexoiiprogramadeconservacioncastellananegrajulio.pdf : puesta de 110 a 140 en los lotes estudiados, histórica de 220–225 en concursos y registros de unos 200, huevo medio de 64 g, gallo de unos 3 kg, duerme en árboles, uso histórico en España, cloquez solo en aves viejas.
 4. GANECA, «Prototipo racial raza de gallinas Castellana Negra» (PDF). https://ganeca.org/wordpress/wp-content/uploads/2020/08/Prototipo-racial-GallinaCastellanaNegra-PlanConservacion.pdf : huevo de 60 g como mínimo con cáscara blanca pura, defectos que descalifican.
 
 Nota: el MAPA escribe «de color blando» en la descripción de usos; por el contexto y por [4] se entiende «blanco».

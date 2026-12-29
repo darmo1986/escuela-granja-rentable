@@ -11,7 +11,7 @@ está mal, la acción falla y **deja la web como estaba**.
 Al publicarse una noticia, sin hacer nada más:
 
 - Aparece en el índice `/noticias/`, la primera de la lista (van por fecha).
-- La portada muestra la última en el bloque **«Noticias de hoy»**, con su imagen.
+- La portada muestra la última en el bloque **«Última noticia»**, con su imagen.
 - Entra en el sitemap con su fecha.
 - Su página queda en `/noticias/<titulo-en-minusculas>.html`.
 
