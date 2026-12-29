@@ -49,6 +49,15 @@ html { scroll-behavior: smooth; }
 .herramientas-nav { display:flex; flex-wrap:wrap; gap:8px; margin:1rem 0; }
 .herramientas-nav a { display:inline-flex; align-items:center; min-height:44px; padding:8px 14px; border:1px solid var(--line); border-radius:12px; background:var(--paper); text-decoration:none; font-weight:700; }
 .calc-grid > section[id] { scroll-margin-top:10rem; }
+/* Mantener el rótulo del destino a la vista bajo la cabecera fija. */
+:target:is(
+  #razas-gallinas, #comparar-razas, #comparar-catalogo, #gallos,
+  #equipo-editorial, #quiz, #instalar, h2#preguntas,
+  #calc-espacio, #alimento, h3#calcular, #calc-form
+) { scroll-margin-top: var(--margen-salto-cabecera, 5rem); }
+@media (min-width: 1040px) {
+  :root { --margen-salto-cabecera: 10rem; }
+}
 .calc-out.is-stale { border-left:3px solid var(--gold); padding-left:12px; font-style:italic; }
 body {
   margin: 0;

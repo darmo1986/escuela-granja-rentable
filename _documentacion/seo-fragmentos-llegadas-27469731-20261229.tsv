@@ -1,0 +1,73 @@
+Página y fragmento	Elemento destino	Línea del ID en Pages	Enlaces publicados al destino	Ejemplo de origen	Línea del enlace en Pages	Rótulo de referencia	Ancho en px	Borde inferior de cabecera en px	Inicio del rótulo en main en px	Final del rótulo en main en px	Centro bajo cabecera en main	Inicio del rótulo propuesto en px	Final del rótulo propuesto en px	Centro bajo cabecera en propuesta	Margen CSS propuesto	Alto del documento idéntico
+/app.html#instalar	section	383	3	/app.html	233	Cómo instalarla	320	64	17	42	Sí	97	122	No	80px	Sí
+/app.html#instalar	section	383	3	/app.html	233	Cómo instalarla	390	64	17	42	Sí	97	122	No	80px	Sí
+/app.html#instalar	section	383	3	/app.html	233	Cómo instalarla	1039	64	17	44	Sí	97	124	No	80px	Sí
+/app.html#instalar	section	383	3	/app.html	233	Cómo instalarla	1040	132	17	44	Sí	177	204	No	160px	Sí
+/app.html#instalar	section	383	3	/app.html	233	Cómo instalarla	1280	145	17	49	Sí	177	209	No	160px	Sí
+/app.html#instalar	section	383	3	/app.html	233	Cómo instalarla	1440	145	17	49	Sí	177	209	No	160px	Sí
+/blog/comprar-huevos-fertiles-envio.html#preguntas	h2	153	1	/criaderos.html	122	2. Siete preguntas para enviar al criadero	320	64	0	53	Sí	80	133	No	80px	Sí
+/blog/comprar-huevos-fertiles-envio.html#preguntas	h2	153	1	/criaderos.html	122	2. Siete preguntas para enviar al criadero	390	64	’-0.0	53	Sí	80	133	No	80px	Sí
+/blog/comprar-huevos-fertiles-envio.html#preguntas	h2	153	1	/criaderos.html	122	2. Siete preguntas para enviar al criadero	1039	64	’-0.0	29	Sí	80	109	No	80px	Sí
+/blog/comprar-huevos-fertiles-envio.html#preguntas	h2	153	1	/criaderos.html	122	2. Siete preguntas para enviar al criadero	1040	132	0	29	Sí	160	189	No	160px	Sí
+/blog/comprar-huevos-fertiles-envio.html#preguntas	h2	153	1	/criaderos.html	122	2. Siete preguntas para enviar al criadero	1280	145	0	34	Sí	160	194	No	160px	Sí
+/blog/comprar-huevos-fertiles-envio.html#preguntas	h2	153	1	/criaderos.html	122	2. Siete preguntas para enviar al criadero	1440	145	0	34	Sí	160	194	No	160px	Sí
+/calculadora.html#calc-form	form	180	1	/blog/negocio-venta-huevos-consumo.html	168	Tu lote	320	64	17	42	Sí	97	122	No	80px	Sí
+/calculadora.html#calc-form	form	180	1	/blog/negocio-venta-huevos-consumo.html	168	Tu lote	390	64	17	42	Sí	97	122	No	80px	Sí
+/calculadora.html#calc-form	form	180	1	/blog/negocio-venta-huevos-consumo.html	168	Tu lote	1039	64	17	44	Sí	97	124	No	80px	Sí
+/calculadora.html#calc-form	form	180	1	/blog/negocio-venta-huevos-consumo.html	168	Tu lote	1040	132	17	44	Sí	177	204	No	160px	Sí
+/calculadora.html#calc-form	form	180	1	/blog/negocio-venta-huevos-consumo.html	168	Tu lote	1280	145	17	49	Sí	177	209	No	160px	Sí
+/calculadora.html#calc-form	form	180	1	/blog/negocio-venta-huevos-consumo.html	168	Tu lote	1440	145	17	49	Sí	177	209	No	160px	Sí
+/calculadoras.html#alimento	span	192	1	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	163	Coste de pienso por docena	320	64	0	50	Sí	80	130	No	80px	Sí
+/calculadoras.html#alimento	span	192	1	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	163	Coste de pienso por docena	390	64	’-0.0	24	Sí	80	104	No	80px	Sí
+/calculadoras.html#alimento	span	192	1	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	163	Coste de pienso por docena	1039	64	0	54	Sí	80	134	No	80px	Sí
+/calculadoras.html#alimento	span	192	1	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	163	Coste de pienso por docena	1040	132	’-0.0	54	Sí	160	214	No	160px	Sí
+/calculadoras.html#alimento	span	192	1	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	163	Coste de pienso por docena	1280	145	’-0.0	64	Sí	160	224	No	160px	Sí
+/calculadoras.html#alimento	span	192	1	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	163	Coste de pienso por docena	1440	145	’-0.0	64	Sí	160	224	No	160px	Sí
+/calculadoras.html#calc-espacio	form	178	1	/faq.html	182	Tipo (primer campo)	320	64	’-0.0	80	Sí	80	160	No	80px	Sí
+/calculadoras.html#calc-espacio	form	178	1	/faq.html	182	Tipo (primer campo)	390	64	0	80	Sí	80	160	No	80px	Sí
+/calculadoras.html#calc-espacio	form	178	1	/faq.html	182	Tipo (primer campo)	1039	64	0	80	Sí	80	160	No	80px	Sí
+/calculadoras.html#calc-espacio	form	178	1	/faq.html	182	Tipo (primer campo)	1040	132	0	80	Sí	160	240	No	160px	Sí
+/calculadoras.html#calc-espacio	form	178	1	/faq.html	182	Tipo (primer campo)	1280	145	0	80	Sí	160	240	No	160px	Sí
+/calculadoras.html#calc-espacio	form	178	1	/faq.html	182	Tipo (primer campo)	1440	145	0	80	Sí	160	240	No	160px	Sí
+/datos-del-lote/#calcular	h3	239	2	/zona-academica-avicola/	210	Calculadora de aportes por ave y día	320	64	112	156	No	80	124	No	80px	Sí
+/datos-del-lote/#calcular	h3	239	2	/zona-academica-avicola/	210	Calculadora de aportes por ave y día	390	64	112	134	No	80	102	No	80px	Sí
+/datos-del-lote/#calcular	h3	239	2	/zona-academica-avicola/	210	Calculadora de aportes por ave y día	1039	64	112	134	No	80	102	No	80px	Sí
+/datos-del-lote/#calcular	h3	239	2	/zona-academica-avicola/	210	Calculadora de aportes por ave y día	1040	132	112	134	Sí	160	182	No	160px	Sí
+/datos-del-lote/#calcular	h3	239	2	/zona-academica-avicola/	210	Calculadora de aportes por ave y día	1280	145	112	134	Sí	160	182	No	160px	Sí
+/datos-del-lote/#calcular	h3	239	2	/zona-academica-avicola/	210	Calculadora de aportes por ave y día	1440	145	112	134	Sí	160	182	No	160px	Sí
+/juegos.html#quiz	section	134	1	/preguntas.html	131	Quiz	320	64	4	29	Sí	84	109	No	80px	Sí
+/juegos.html#quiz	section	134	1	/preguntas.html	131	Quiz	390	64	4	29	Sí	84	109	No	80px	Sí
+/juegos.html#quiz	section	134	1	/preguntas.html	131	Quiz	1039	64	4	31	Sí	84	111	No	80px	Sí
+/juegos.html#quiz	section	134	1	/preguntas.html	131	Quiz	1040	132	4	30	Sí	164	190	No	160px	Sí
+/juegos.html#quiz	section	134	1	/preguntas.html	131	Quiz	1280	145	4	37	Sí	161	194	No	160px	Sí
+/juegos.html#quiz	section	134	1	/preguntas.html	131	Quiz	1440	145	4	37	Sí	164	197	No	160px	Sí
+/quienes-somos.html#equipo-editorial	h2	157	302	/blog/acaros-piojos-cama-humeda.html	136	Equipo editorial	320	64	0	25	Sí	80	105	No	80px	Sí
+/quienes-somos.html#equipo-editorial	h2	157	302	/blog/acaros-piojos-cama-humeda.html	136	Equipo editorial	390	64	’-0.0	25	Sí	80	105	No	80px	Sí
+/quienes-somos.html#equipo-editorial	h2	157	302	/blog/acaros-piojos-cama-humeda.html	136	Equipo editorial	1039	64	0	27	Sí	80	107	No	80px	Sí
+/quienes-somos.html#equipo-editorial	h2	157	302	/blog/acaros-piojos-cama-humeda.html	136	Equipo editorial	1040	132	’-0.0	27	Sí	160	187	No	160px	Sí
+/quienes-somos.html#equipo-editorial	h2	157	302	/blog/acaros-piojos-cama-humeda.html	136	Equipo editorial	1280	145	0	32	Sí	160	192	No	160px	Sí
+/quienes-somos.html#equipo-editorial	h2	157	302	/blog/acaros-piojos-cama-humeda.html	136	Equipo editorial	1440	145	0	32	Sí	160	192	No	160px	Sí
+/razas.html#comparar-catalogo	div	330	1	/razas.html	327	Comparar todo el catálogo	320	64	’-0.0	25	Sí	80	105	No	80px	Sí
+/razas.html#comparar-catalogo	div	330	1	/razas.html	327	Comparar todo el catálogo	390	64	’-0.0	25	Sí	80	105	No	80px	Sí
+/razas.html#comparar-catalogo	div	330	1	/razas.html	327	Comparar todo el catálogo	1039	64	’-0.0	27	Sí	80	107	No	80px	Sí
+/razas.html#comparar-catalogo	div	330	1	/razas.html	327	Comparar todo el catálogo	1040	132	0	27	Sí	160	187	No	160px	Sí
+/razas.html#comparar-catalogo	div	330	1	/razas.html	327	Comparar todo el catálogo	1280	145	0	32	Sí	160	192	No	160px	Sí
+/razas.html#comparar-catalogo	div	330	1	/razas.html	327	Comparar todo el catálogo	1440	145	0	32	Sí	160	192	No	160px	Sí
+/razas.html#comparar-razas	details	312	522	/404.html	163	Comparar hasta tres razas de gallinas	320	64	17	73	Sí	97	153	No	80px	Sí
+/razas.html#comparar-razas	details	312	522	/404.html	163	Comparar hasta tres razas de gallinas	390	64	17	73	Sí	97	153	No	80px	Sí
+/razas.html#comparar-razas	details	312	522	/404.html	163	Comparar hasta tres razas de gallinas	1039	64	17	49	Sí	97	129	No	80px	Sí
+/razas.html#comparar-razas	details	312	522	/404.html	163	Comparar hasta tres razas de gallinas	1040	132	17	49	Sí	177	209	No	160px	Sí
+/razas.html#comparar-razas	details	312	522	/404.html	163	Comparar hasta tres razas de gallinas	1280	145	17	49	Sí	177	209	No	160px	Sí
+/razas.html#comparar-razas	details	312	522	/404.html	163	Comparar hasta tres razas de gallinas	1440	145	17	49	Sí	177	209	No	160px	Sí
+/razas.html#gallos	section	1161	490	/404.html	162	Gallos: compara la raza y define para qué los necesitas	320	64	’-0.0	75	Sí	80	155	No	80px	Sí
+/razas.html#gallos	section	1161	490	/404.html	162	Gallos: compara la raza y define para qué los necesitas	390	64	0	50	Sí	80	130	No	80px	Sí
+/razas.html#gallos	section	1161	490	/404.html	162	Gallos: compara la raza y define para qué los necesitas	1039	64	0	27	Sí	80	107	No	80px	Sí
+/razas.html#gallos	section	1161	490	/404.html	162	Gallos: compara la raza y define para qué los necesitas	1040	132	’-0.0	27	Sí	160	187	No	160px	Sí
+/razas.html#gallos	section	1161	490	/404.html	162	Gallos: compara la raza y define para qué los necesitas	1280	145	0	32	Sí	160	192	No	160px	Sí
+/razas.html#gallos	section	1161	490	/404.html	162	Gallos: compara la raza y define para qué los necesitas	1440	145	0	32	Sí	160	192	No	160px	Sí
+/razas.html#razas-gallinas	section	212	5	/blog/huevos-azules-verdes-razas.html	172	Razas de gallinas: 61 fichas	320	64	0	25	Sí	80	105	No	80px	Sí
+/razas.html#razas-gallinas	section	212	5	/blog/huevos-azules-verdes-razas.html	172	Razas de gallinas: 61 fichas	390	64	0	25	Sí	80	105	No	80px	Sí
+/razas.html#razas-gallinas	section	212	5	/blog/huevos-azules-verdes-razas.html	172	Razas de gallinas: 61 fichas	1039	64	’-0.0	27	Sí	80	107	No	80px	Sí
+/razas.html#razas-gallinas	section	212	5	/blog/huevos-azules-verdes-razas.html	172	Razas de gallinas: 61 fichas	1040	132	’-0.0	27	Sí	160	187	No	160px	Sí
+/razas.html#razas-gallinas	section	212	5	/blog/huevos-azules-verdes-razas.html	172	Razas de gallinas: 61 fichas	1280	145	’-0.0	32	Sí	160	192	No	160px	Sí
+/razas.html#razas-gallinas	section	212	5	/blog/huevos-azules-verdes-razas.html	172	Razas de gallinas: 61 fichas	1440	145	’-0.0	32	Sí	160	192	No	160px	Sí
