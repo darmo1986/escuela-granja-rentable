@@ -6,6 +6,19 @@
    UE, EEE, Reino Unido, Suiza, Brasil, zona desconocida o GPC piden Aceptar. */
 (function () {
   document.documentElement.classList.add("js");
+  // La web ya no usa recomendaciones. Algunos enlaces antiguos traían un correo.
+  // Quitamos solo «ref» antes del resto de scripts, sin recargar ni recodificar otros parámetros.
+  try {
+    var parametros = location.search.slice(1).split("&");
+    var resto = parametros.filter(function (par) {
+      return !new URLSearchParams(par).has("ref");
+    });
+    if (resto.length !== parametros.length) {
+      var consulta = resto.join("&");
+      history.replaceState(history.state, "", location.origin + location.pathname +
+        (consulta ? "?" + consulta : "") + location.hash);
+    }
+  } catch (eRef) { /* La página sigue disponible si el navegador bloquea el historial. */ }
   function zonaEstricta(tz) {
     if (!tz || tz === "UTC" || tz.indexOf("Etc/") === 0) return true;
     if (tz.indexOf("Europe/") === 0) return true;
