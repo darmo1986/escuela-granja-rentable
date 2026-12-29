@@ -68,7 +68,10 @@
       const heading = node("th", label);
       heading.scope = "row";
       row.append(heading);
-      shown.forEach(slug => row.append(node("td", data[slug][index + 1] === "—" ? "Sin dato en la ficha" : data[slug][index + 1] || "Sin dato en la ficha")));
+      shown.forEach(slug => {
+        const value = data[slug][index + 1];
+        row.append(node("td", value && value !== "—" ? value : "Sin dato en esta tabla"));
+      });
       body.append(row);
     });
     table.append(body);

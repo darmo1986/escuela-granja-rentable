@@ -45,15 +45,15 @@ function setup(url = "https://granjarentable.com/razas.html") {
 const base = "https://granjarentable.com/razas.html";
 const br = setup(base+"?raza1=canela-preta&raza2=caneluda-do-catole&raza3=peloco#comparar-razas");
 const brRows = br.result.children[0].children[2].children;
-assert.equal(brRows[2].children[2].textContent,"Sin dato en la ficha");
-assert(brRows[3].children.slice(1).every(cell=>cell.textContent==="Sin dato en la ficha"));
+assert.equal(brRows[2].children[2].textContent,"Sin dato en esta tabla");
+assert(brRows[3].children.slice(1).every(cell=>cell.textContent==="Sin dato en esta tabla"));
 const v = setup(base+"?raza1="+fresh[0]+"#comparar-razas"); v.flush();
 assert.equal(v.panel.scrolls,1); assert.equal(v.panel.open,true); assert.equal(v.selects[0].value,fresh[0]);
 assert.equal(v.result.children.length,0);
 const p = setup(base+"?raza1=leghorn&raza2=rhode-island-red&raza3=ancona#comparar-razas");
 assert.equal(p.result.children[0].children[1].children[0].children.length,4);
 assert.equal(p.result.children[0].children[2].children.length,7);
-assert.equal(p.result.children[0].children[2].children[5].children[3].textContent,"Sin dato en la ficha");
+assert.equal(p.result.children[0].children[2].children[5].children[3].textContent,"Sin dato en esta tabla");
 assert.equal(p.share.hidden,false);
 (async () => {
   await p.share.events.click();

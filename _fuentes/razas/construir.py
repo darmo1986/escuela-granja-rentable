@@ -291,16 +291,16 @@ def sin_notas_internas(texto):
 
 def ficha_rapida_html(cuerpo):
     """Resumen compacto con lo que la ficha ya dice. Si la ficha no lo dice, la fila no se muestra."""
-    def dato(nombres, n=150, completo=False):
+    def dato(nombres, limite_completo=None):
         texto = sin_notas_internas(seccion(cuerpo, nombres))
         if not texto or re.match(r"\s*sin (?:dato|cifra)", texto, re.I):
             return ""
-        if completo:
+        if limite_completo:
             todo = re.sub(r"\[\d+\]", "", texto)
             todo = " ".join(re.sub(r"^[-*]\s+", "", todo, flags=re.M).split())
-            if todo and len(todo) <= n:
+            if todo and len(todo) <= limite_completo:
                 return todo
-        limpio = resumen(texto, n)
+        limpio = resumen(texto)
         return limpio if limpio and limpio != "—" else ""
 
     plano = re.sub(r"\[\d+\]", "", cuerpo)
@@ -312,18 +312,21 @@ def ficha_rapida_html(cuerpo):
         frase = " ".join(re.sub(r"^\s*[-*]\s+", "", plano[inicio:m_clo.end()]).split())
         if len(frase) <= 200 and not NOTA_INTERNA.search(frase):
             clo = frase
-    quien = seccion(cuerpo, ["Para quién es"])
-    if re.search(r"principiante|para empezar|buena opción para empezar", quien, re.I):
-        principiantes = "La ficha la recomienda para empezar o para principiantes."
-    else:
-        principiantes = ""
+    # Conserva la condición o cautela de la misma frase que menciona al principiante.
+    quien = sin_notas_internas(seccion(cuerpo, ["Para quién es"]))
+    quien = " ".join(re.sub(r"\[\d+\]", "", quien).split())
+    principiantes = next(
+        (frase for frase in re.split(r"(?<=[.!?])\s+", quien)
+         if re.search(r"\b(?:principiantes?|para empezar)\b", frase, re.I)),
+        "",
+    )
     filas = [
         ("Aptitud", dato(["Aptitud", "Para qué sirve"])),
         ("Color del huevo", dato(["Color del huevo"])),
-        ("Puesta", dato(["Puesta anual"], 170)),
-        ("Peso", dato(["Peso"], 220, True)),
+        ("Puesta", dato(["Puesta anual"])),
+        ("Peso", dato(["Peso"], limite_completo=220)),
         ("Carácter", dato(["Temperamento", "Carácter"])),
-        ("Clima", dato(["Clima"], 170)),
+        ("Clima", dato(["Clima"])),
         ("Cloquez", clo),
         ("Principiantes", principiantes),
     ]
@@ -708,15 +711,15 @@ def comparador_html(fichas, medios):
         aptitud = partes.get("Aptitud") or partes.get("Para qué sirve", "")
         color = partes.get("Color del huevo", "")
         puesta = partes.get("Puesta anual") or partes.get("Puesta", "")
-        datos[slug] = [medios[slug]["nombre"], resumen(origen, 160), limpio(aptitud), limpio(color),
+        datos[slug] = [medios[slug]["nombre"], resumen(origen), limpio(aptitud), limpio(color),
                        limpio(puesta), celda_peso(seccion(cuerpo, ["Peso"])),
-                       resumen(seccion(cuerpo, ["Temperamento", "Carácter"]), 180),
-                       resumen(seccion(cuerpo, ["Clima"]), 180)]
+                       resumen(seccion(cuerpo, ["Temperamento", "Carácter"])),
+                       resumen(seccion(cuerpo, ["Clima"]))]
     opciones = "".join(f'<option value="{esc(slug)}">{esc(ficha[0])}</option>' for slug, ficha in datos.items())
     datos_json = json.dumps(datos, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     return f"""<details class="panel razas-comparador" id="comparar-razas" data-comparar-razas>
 <summary>Comparar hasta tres razas de gallinas</summary>
-<p>Compara puesta, color, peso adulto, carácter y clima. Las cifras vienen de cada ficha: son referencias, no una prueba en las mismas condiciones ni una garantía de puesta. «Sin dato en la ficha» no equivale a cero.</p>
+<p>Compara puesta, color, peso adulto, carácter y clima. Las cifras vienen de cada ficha: son referencias, no una prueba en las mismas condiciones ni una garantía de puesta. «Sin dato en esta tabla» no equivale a cero. Abre la ficha desde el nombre de la raza para consultar los detalles.</p>
 <p class="razas-comparador-ejemplos"><strong>Ejemplos:</strong>
 <a href="?raza1=leghorn&amp;raza2=rhode-island-red#comparar-razas">Leghorn y Rhode Island Red</a> ·
 <a href="?raza1=araucana&amp;raza2=marans&amp;raza3=leghorn#comparar-razas">Azul, chocolate y blanco</a> ·
@@ -761,7 +764,8 @@ def seccion(cuerpo, nombres):
     return ""
 
 
-def resumen(texto, n=120):
+def resumen(texto):
+    """Las celdas y las fichas rápidas conservan la frase hasta su puntuación final."""
     if not texto:
         return "—"
     t = re.sub(r"\[\d+\]", "", texto)
@@ -771,9 +775,7 @@ def resumen(texto, n=120):
         return "—"
     corte = re.match(r".{12,}?[.!?](?:\s|$)", t)
     s = corte.group(0).strip() if corte else t
-    if len(s) > n:
-        s = s[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
-    return s
+    return re.sub(r"\s+([,.;:])", r"\1", s)
 
 
 def celda_peso(texto):
@@ -784,8 +786,7 @@ def celda_peso(texto):
     utiles = [ln for ln in lineas if re.search(r"gallina|gallo|\d", ln, re.I)]
     if not utiles:
         return resumen(limpio)
-    pares = " / ".join(utiles[:2])
-    return pares if len(pares) <= 165 else pares[:165].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return " / ".join(" ".join(linea.split()) for linea in utiles[:2])
 
 
 def tabla_catalogo(fichas, medios):
@@ -805,7 +806,7 @@ def tabla_catalogo(fichas, medios):
     return (
         '<div class="razas-tabla-wrap" id="comparar-catalogo">\n'
         '<h2>Comparar todo el catálogo</h2>\n'
-        '<p>Color del huevo, peso, carácter, clima y aptitud, copiados de cada ficha. Donde la ficha no lo dice, la celda queda en «—».</p>\n'
+        '<p>Color del huevo, peso, carácter, clima y aptitud, copiados de cada ficha. El signo «—» indica que la tabla no recoge ese dato. Puedes abrir cada ficha desde el nombre de la raza.</p>\n'
         '<table class="razas-tabla">\n<thead><tr><th>Raza</th><th>Color del huevo</th><th>Peso</th><th>Carácter</th><th>Clima</th><th>Aptitud</th></tr></thead>\n'
         "<tbody>\n" + "\n".join(filas) + "\n</tbody>\n</table>\n</div>\n"
         '<aside class="gr-oferta-texto" aria-label="Guías y Premium">\n'
