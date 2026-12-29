@@ -1,0 +1,66 @@
+Ruta GET de producción	Código directo	MIME	Bytes idénticos al artefacto	Comparación de HTML con el artefacto de Pages
+/	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/NOTICIAS.html	200	text/html	No	Enlace de Inicio y canónica en HTTPS al servir el manual. HTTP en el artefacto.
+/blog/codornices-agua-bebederos.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/codornices-alimentacion-por-etapas.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/codornices-no-ponen-causas.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/codornices-ponedoras-cuidados.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/codornices-primeros-siete-dias.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/forraje-verde-hidroponico.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/pienso-iniciador-pollitos.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/blog/proteina.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/calculadoras.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/curso.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/descargas/control-pienso.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/control-pienso.xlsx	200	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	Sí	Archivo enlazado
+/descargas/cupo-semanal-huevos.xlsx	200	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	Sí	Archivo enlazado
+/descargas/desperdicio-pienso.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/desperdicio-pienso.xlsx	200	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	Sí	Archivo enlazado
+/descargas/engorde-semanal.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/finanzas-mensuales.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/hoja-puesta-diaria.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/hoja-registro-puesta.csv	200	text/csv	Sí	Archivo enlazado
+/descargas/incubacion.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/pedidos-huevos.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/pedidos-huevos.xlsx	200	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	Sí	Archivo enlazado
+/descargas/registro-pollos-1.0.10.apk	200	application/vnd.android.package-archive	Sí	Archivo enlazado
+/descargas/salud-vacunas.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/ventilacion-avicola.pdf	200	application/pdf	Sí	Archivo enlazado
+/descargas/ventilacion-avicola.xlsx	200	application/vnd.openxmlformats-officedocument.spreadsheetml.sheet	Sí	Archivo enlazado
+/ebooks/muestras/alimenta-ponedoras.pdf	200	application/pdf	Sí	Archivo enlazado
+/ebooks/muestras/enfermedades-gallinas.pdf	200	application/pdf	Sí	Archivo enlazado
+/ebooks/muestras/gallinaza-compostaje.pdf	200	application/pdf	Sí	Archivo enlazado
+/ebooks/muestras/guia-empezar.pdf	200	application/pdf	Sí	Archivo enlazado
+/ebooks/muestras/libro-seguimiento-granja.pdf	200	application/pdf	Sí	Archivo enlazado
+/ebooks/muestras/pienso-elegir.pdf	200	application/pdf	Sí	Archivo enlazado
+/ebooks/muestras/pienso-hacer.pdf	200	application/pdf	Sí	Archivo enlazado
+/enfermedades.html	200	text/html	No	El servidor transforma un mailto en un enlace de protección de correo.
+/enfermedades/acaro-rojo.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/enfermedades/carencias.html	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/enfermedades/digestivas.html	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/enfermedades/huevo-retenido.html	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/enfermedades/piojos.html	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/enfermedades/pododermatitis.html	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/enfermedades/pollitos.html	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/enfermedades/prolapso.html	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/enfermedades/sarna-patas.html	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/guia-espacio.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/img/app/01-inicio.webp	200	image/webp	Sí	Archivo enlazado
+/img/app/02-grafica-peso.webp	200	image/webp	Sí	Archivo enlazado
+/img/app/03-tareas.webp	200	image/webp	Sí	Archivo enlazado
+/img/app/04-seguimiento.webp	200	image/webp	Sí	Archivo enlazado
+/img/app/05-pesada.webp	200	image/webp	Sí	Archivo enlazado
+/img/app/06-ayuno.webp	200	image/webp	Sí	Archivo enlazado
+/img/app/07-cierre.webp	200	image/webp	Sí	Archivo enlazado
+/img/app/08-ayuda.webp	200	image/webp	Sí	Archivo enlazado
+/index.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/juegos.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/l03/	200	text/html	Sí	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/lecciones/l01.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/lecciones/l03.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/lista.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/normativa-avicola/index.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/noticias/peru-proyecto-muda-forzada.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
+/razas.html	200	text/html	No	Coinciden href, ID, robots, canónica, refresh, H1, H2 y data-href.
