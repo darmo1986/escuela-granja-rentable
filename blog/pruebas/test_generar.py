@@ -635,6 +635,10 @@ class Generador(unittest.TestCase):
         self.assertTrue(any(x['href'].endswith('#pienso-hacer') for x in datos))
         for oferta in datos:
             self.assertTrue((RAIZ / oferta['imagen']).is_file())
+            self.assertEqual((oferta["width"], oferta["height"]), generar.medida_webp(RAIZ / oferta["imagen"]))
+        reserva = segundo.split("data-promo-items>", 1)[1].split("</aside>", 1)[0]
+        self.assertIn(f'width="{datos[0]["width"]}" height="{datos[0]["height"]}"', reserva)
+        self.assertIn('loading="lazy"', reserva)
         self.assertLess(segundo.index('js/ofertas.js'), segundo.index('js/registro-banners.js'))
         for archivo in ["ofertas.js", "registro-banners.js"]:
             self.assertIn(f"js/{archivo}?v={generar.VERSION_BANNERS}", segundo)
@@ -642,6 +646,18 @@ class Generador(unittest.TestCase):
         actualizado = generar.colocar_banners("index.html", antiguo, RAIZ)
         self.assertIn(f"js/registro-banners.js?v={generar.VERSION_BANNERS}", actualizado)
         self.assertNotIn("v=antiguo", actualizado)
+
+    def test_miniatura_compacta_respeta_prioridad_de_la_portada(self):
+        for rel in ("index.html", "app.html"):
+            with self.subTest(rel=rel):
+                html = generar.colocar_banners(rel, (RAIZ / rel).read_text(encoding="utf-8"), RAIZ)
+                mini = re.search(r'<img class="banner-ebook-ilustracion"[^>]*>', html).group(0)
+                self.assertEqual(len(re.findall(r'<img\b[^>]*fetchpriority="high"', html)), 1)
+                self.assertIn('loading="eager"', mini)
+                self.assertIn('sizes="96px"', mini)
+                ruta = re.search(r' src="([^"]+)"', mini).group(1)
+                ancho, alto = generar.medida_webp(RAIZ / ruta)
+                self.assertIn(f'width="{ancho}" height="{alto}"', mini)
 
     def test_banners_dos_pasadas_identicas_byte_a_byte(self):
         # insertar_en antepone un salto a cada bloque; quitar_banners tiene

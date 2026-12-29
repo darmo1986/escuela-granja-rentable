@@ -121,6 +121,12 @@ class Noticias(unittest.TestCase):
         self.assertIn(f'sizes="{generar.SIZES_CATEGORIA}"', tarjeta)
         self.assertIn('srcset="../img/blog/noticia-pienso-sube-800.webp 800w, ', tarjeta)
         self.assertIn(f'aria-label="{ficha["titulo"]}"><img', tarjeta)
+        self.assertIn('loading="lazy"', tarjeta)
+        indice = generar.pagina_noticias([dict(ficha, publicar=False), ficha, ficha])
+        self.assertEqual(indice.count('loading="eager"'), 1)
+        primera, segunda = indice.split('class="pcard-media post-media"')[1:]
+        self.assertIn('loading="eager"', primera)
+        self.assertIn('loading="lazy"', segunda)
         self.assertIn(f'Leer la noticia<span class="sr"> «{ficha["titulo"]}»</span>', tarjeta)
         self.assertIn(f'sizes="{generar.SIZES_ARTICULO}"', generar.tarjeta_noticia(ficha, "../"))
 
