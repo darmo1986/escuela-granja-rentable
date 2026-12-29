@@ -4,7 +4,7 @@ descripcion: "La proposición 01263, presentada el 28 de diciembre, quiere prohi
 fecha: 2026-12-29
 borrador: false
 imagen: img/blog/noticia-peru-muda-forzada.webp
-imagen_alt: "Gallinas ponedoras marrones en un gallinero tradicional de pequeña escala bajo techo de zinc"
+imagen_alt: "Gallinas marrones de cresta roja bajo el techo ondulado de un gallinero. Foto ilustrativa."
 imagen_og: img/blog/noticia-peru-muda-forzada-og.webp
 fuentes:
   - "Congreso de la República del Perú · [Ficha oficial de la proposición legislativa 01263-2026-2031-CD](https://wb2server.congreso.gob.pe/spley-portal/#/diputados/expediente/2026/1263) (presentada el 28 de diciembre de 2026): título «Proposición legislativa que fortalece la producción comercial de huevos mediante buenas prácticas y sanidad avícola», autor principal Henry Antonio Albañil Carmona, del Partido Cívico Obras, y estado actual «presentado»"
