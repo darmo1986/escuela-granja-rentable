@@ -1,0 +1,550 @@
+Ruta	Archivo de Pages	H1 o título si no tiene H1	Sitemap	Reserva de ruta	img en main	QR sin src inicial	Ofertas de datos del carrusel	Candidatos srcset incluidos los del carrusel	alt vacío	Sin atributo alt	alt con cambio	Orden del HTML publicado por ID de texto y línea. C indica carrusel. QR indica código dinámico con alt Código QR de esta ficha
+/404.html	404.html	No encontramos esta página	No	—	0	0	0	0	0	0	0	—
+/app-codornices/carne/	app-codornices/carne/index.html	Registro de codornices japonesas para carne	Sí	—	2	1	0	0	1	0	0	A379-L14 QR-L67
+/app-codornices/huevos/	app-codornices/huevos/index.html	Registro de codornices japonesas para huevos	Sí	—	2	1	0	0	1	0	0	A379-L14 QR-L67
+/app-gallinas/	app-gallinas/index.html	🐔 Gestión de Gallinas	Sí	—	0	0	0	0	0	0	0	—
+/app.html	app.html	Apps profesionales para avicultura	Sí	—	13	0	0	3	1	0	1	A030-L159 A393-L162 A394-L172 A033-L172 A393-L253 A022-L339 A023-L343 A024-L347 A025-L351 A026-L355 A027-L359 A028-L363 A029-L367
+/app/	app/index.html	Aplicaciones | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/aviso-legal.html	aviso-legal.html	Aviso legal	Sí	—	0	0	0	0	0	0	0	—
+/ayudas/	ayudas/index.html	Centro de ayuda de Granja Rentable	Sí	—	0	0	0	0	0	0	0	—
+/blog/NOTICIAS.html	blog/NOTICIAS.html	escuela-granja-rentable / Cómo publicar una noticia del día	No	—	0	0	0	0	0	0	0	—
+/blog/acaros-piojos-cama-humeda.html	blog/acaros-piojos-cama-humeda.html	Ácaros, piojos y cama húmeda en gallinas	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A040-L142 A040-L182 A041-L192 A042-L202
+/blog/agua-gallinas-ponedoras-bebederos.html	blog/agua-gallinas-ponedoras-bebederos.html	Agua para gallinas: bebederos y limpieza	Sí	—	6	0	0	9	1	0	0	A394-L141 A031-L141 A041-L144 A046-L411 A043-L421 A332-L431
+/blog/agua-gallinas-ponedoras.html	blog/agua-gallinas-ponedoras.html	Cómo medir el agua que usa tu lote de ponedoras	Sí	—	6	0	0	9	1	0	0	A394-L140 A031-L140 A043-L143 A041-L189 A046-L199 A332-L209
+/blog/agua-pollos-engorde-bebederos-manejo.html	blog/agua-pollos-engorde-bebederos-manejo.html	Agua en pollos de engorde: bebederos y manejo	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A045-L142 A166-L179 A171-L189 A051-L199
+/blog/agua-verano-gallinas-calidad-cantidad.html	blog/agua-verano-gallinas-calidad-cantidad.html	Agua en verano para gallinas: calidad y cantidad	Sí	—	6	0	0	7	1	0	0	A394-L139 A031-L139 A046-L142 A041-L205 A188-L215 A191-L225
+/blog/ajo-cebolla-gallinas-limites.html	blog/ajo-cebolla-gallinas-limites.html	Ajo y cebolla en gallinas: qué se sabe y qué evitar	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A044-L142 A054-L179 A374-L189 A043-L199
+/blog/alimentacion-aves-edades-mezcladas.html	blog/alimentacion-aves-edades-mezcladas.html	Cómo alimentar aves de distintas edades juntas	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A047-L143 A050-L187 A354-L197 A335-L207
+/blog/alimentacion-gallinas-ponedoras.html	blog/alimentacion-gallinas-ponedoras.html	Qué comen las gallinas ponedoras: guía completa	Sí	—	6	0	0	9	1	0	0	A394-L140 A031-L140 A049-L143 A354-L207 A191-L217 A041-L227
+/blog/alimentacion-gallinas-por-etapas.html	blog/alimentacion-gallinas-por-etapas.html	Alimentación de gallinas por etapas: pollitos y ponedoras	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A049-L143 A153-L366 A041-L376 A049-L386
+/blog/alimentacion-gallos-adultos.html	blog/alimentacion-gallos-adultos.html	Qué comen los gallos adultos: elegir su alimento	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A050-L143 A335-L191 A049-L201 A049-L211
+/blog/alimentacion-pollos-engorde-fases.html	blog/alimentacion-pollos-engorde-fases.html	Alimentación de pollos de engorde por fases	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A051-L143 A055-L190 A055-L200 A255-L210
+/blog/alimentacion.html	blog/alimentacion.html	Alimentación	Sí	—	52	0	0	99	1	0	0	A394-L135 A035-L135 A212-L170 A130-L180 A127-L191 A126-L201 A122-L211 A335-L221 A197-L234 A363-L244 A346-L254 A266-L264 A265-L274 A262-L284 A256-L294 A254-L304 A253-L314 A240-L324 A232-L334 A183-L344 A170-L354 A182-L364 A054-L374 A374-L384 A196-L394 A053-L404 A332-L417 A302-L427 A213-L437 A321-L447 A311-L457 A298-L467 A293-L477 A237-L487 A065-L497 A056-L507 A044-L517 A075-L527 A174-L537 A049-L547 A041-L557 A354-L567 A255-L577 A196-L587 A055-L597 A055-L607 A055-L617 A051-L627 A050-L637 A047-L647 A049-L657 A043-L667
+/blog/alimento-casero-vs-balanceado.html	blog/alimento-casero-vs-balanceado.html	Alimento casero o balanceado para gallinas ponedoras	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A053-L143 A196-L208 A055-L218 A049-L228
+/blog/almacenar-pienso-gallinas.html	blog/almacenar-pienso-gallinas.html	Cómo almacenar pienso para gallinas y pollos	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A055-L142 A255-L185 A196-L195 A049-L205
+/blog/aspergilosis-aves.html	blog/aspergilosis-aves.html	Aspergilosis en aves: hongos, cama y dificultad respiratoria	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A358-L142 A121-L238 A246-L248 A373-L258
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	Alimentación de avestruces por etapas: proteína y fibra	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A056-L143 A234-L303 A064-L313 A255-L323
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	blog/avestruces-carne-piel-plumas-salidas-comerciales.html	Qué vende una granja de avestruces: carne, piel y plumas	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A057-L143 A234-L232 A058-L242 A070-L252
+/blog/avestruces-cercados-altura-materiales-seguridad.html	blog/avestruces-cercados-altura-materiales-seguridad.html	Cercados para avestruces: altura, materiales y seguridad	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A058-L143 A234-L313 A064-L323 A076-L333
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	blog/avestruces-clima-lluvia-barro-frio-refugios.html	Avestruces ante lluvia, barro y frío: refugios y drenaje	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A059-L143 A234-L225 A064-L235 A061-L245
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	blog/avestruces-conservacion-higiene-huevos-fertiles.html	Higiene y conservación de huevos fértiles de avestruz	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A060-L143 A234-L242 A073-L252 A064-L262
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	blog/avestruces-cria-polluelos-primeros-90-dias.html	Cuidados de polluelos de avestruz de 0 a 90 días	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A061-L143 A234-L271 A064-L281 A066-L291
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	Deformidades de patas en polluelos de avestruz: prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A062-L143 A234-L247 A064-L257 A056-L267
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	Onfalitis y diarreas en polluelos de avestruz: prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A063-L143 A234-L243 A061-L253 A067-L263
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	Espacio para avestruces por etapa: criadora y reproductores	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A064-L143 A234-L340 A058-L350 A076-L360
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	blog/avestruces-forraje-alfalfa-grit-errores-racion.html	Alfalfa, forraje y grit en avestruces: evitar impactaciones	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A065-L143 A234-L322 A056-L332 A058-L342
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	blog/avestruces-impactacion-gastrica-causas-prevencion.html	Impactación gástrica en avestruces: causas y prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A066-L143 A234-L256 A061-L266 A064-L276
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	Incubación de huevos de avestruz (42 días): guía práctica	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A067-L143 A234-L263 A062-L273 A064-L283
+/blog/avestruces-inversion-inicial-costes-margen-real.html	blog/avestruces-inversion-inicial-costes-margen-real.html	Inversión inicial, costes y margen real en avestruces	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A068-L143 A234-L234 A058-L244 A064-L254
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	Limpieza en avestruces: suelos y objetos extraños	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A069-L143 A234-L232 A066-L242 A061-L252
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	blog/avestruces-manejo-fisico-seguro-capucha-corral.html	Seguridad al manejar avestruces: patadas y capucha	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A070-L143 A234-L234 A058-L244 A064-L254
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	Newcastle y gripe aviar en avestruces: alerta oficial	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A071-L143 A234-L235 A072-L245 A058-L255
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	Parásitos en avestruces: Libyostrongylus y rotación	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A072-L143 A234-L236 A064-L246 A066-L256
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	Tríos reproductores de avestruz: celo, puesta y manejo	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A073-L143 A234-L239 A060-L249 A058-L259
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	blog/avestruces-requisitos-legales-registro-matadero-transporte.html	Requisitos legales para criar avestruces y matadero	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A074-L143 A234-L235 A068-L245 A071-L255
+/blog/azolla-aves.html	blog/azolla-aves.html	Azolla para aves: peso fresco, proteína y restricciones	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A075-L143 A346-L201 A256-L211 A265-L221
+/blog/bioseguridad-10-puntos-granja.html	blog/bioseguridad-10-puntos-granja.html	Bioseguridad: 10 puntos para tu granja	Sí	—	6	0	0	9	1	0	0	A394-L139 A033-L139 A076-L142 A330-L195 A169-L205 A081-L215
+/blog/botiquin-gallinero-que-tener.html	blog/botiquin-gallinero-que-tener.html	Botiquín del gallinero para la consulta veterinaria	Sí	—	4	0	0	8	0	0	0	A169-L138 A169-L188 A178-L198 A084-L208
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	blog/brinsea-ecoglow-600-placa-calor-pollitos.html	Cómo ajustar la Brinsea EcoGlow 600 para pollitos	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A078-L142 A155-L170 A180-L180 A144-L190
+/blog/bronquitis-infecciosa-gallinas.html	blog/bronquitis-infecciosa-gallinas.html	Bronquitis infecciosa en gallinas: signos y prevención	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A088-L142 A185-L239 A239-L249 A147-L259
+/blog/buche-agrio-impactado-revisarlo.html	blog/buche-agrio-impactado-revisarlo.html	Buche abultado en gallinas: qué observar sin tocarlo	Sí	—	4	0	0	8	0	0	0	A206-L138 A261-L178 A089-L188 A054-L198
+/blog/calcio-grit-gallinas-diferencias.html	blog/calcio-grit-gallinas-diferencias.html	Calcio y grit para gallinas: no son lo mismo	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A055-L143 A053-L190 A049-L200 A049-L210
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	Vacunación avícola: enfermedades y plan local	Sí	—	8	0	0	6	0	0	0	A081-L140 A082-L146 A080-L166 A083-L179 A079-L206 A258-L246 A168-L256 A076-L266
+/blog/calendario-vacunacion-gallinas.html	blog/calendario-vacunacion-gallinas.html	Calendario de vacunación de ponedoras por lote	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A084-L142 A330-L182 A261-L192 A178-L202
+/blog/calor-tropical-amoniaco-gallinero.html	blog/calor-tropical-amoniaco-gallinero.html	Calor tropical y amoníaco en el gallinero	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A085-L142 A040-L196 A373-L206 A261-L216
+/blog/cascara-huevos-blandos-rotos.html	blog/cascara-huevos-blandos-rotos.html	Cáscara: huevos blandos, finos y rotos	Sí	—	6	0	0	9	1	0	0	A394-L140 A031-L140 A087-L143 A191-L212 A345-L222 A184-L232
+/blog/coccidiosis-pollitos.html	blog/coccidiosis-pollitos.html	Coccidiosis en pollitos y señales de alerta	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A089-L142 A239-L179 A178-L189 A121-L199
+/blog/codornices-10-errores-principiantes-primer-lote.html	blog/codornices-10-errores-principiantes-primer-lote.html	10 errores caros al criar codornices por primera vez	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A090-L143 A154-L210 A113-L220 A091-L230
+/blog/codornices-agua-bebederos.html	blog/codornices-agua-bebederos.html	Bebederos para codornices y control del acceso al agua	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A091-L142 A113-L203 A107-L213 A094-L223
+/blog/codornices-alimentacion-por-etapas.html	blog/codornices-alimentacion-por-etapas.html	Alimentación de codornices de cría y de postura	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A092-L142 A117-L230 A113-L240 A335-L250
+/blog/codornices-alojamiento-seguro.html	blog/codornices-alojamiento-seguro.html	Cómo elegir entre jaulas y piso para codornices de postura	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A093-L142 A113-L210 A117-L220 A102-L230
+/blog/codornices-calor-frio-ventilacion.html	blog/codornices-calor-frio-ventilacion.html	Codornices: calor, frío y ventilación del alojamiento	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A094-L142 A113-L191 A098-L201 A154-L211
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	Coccidiosis y enteritis ulcerativa en codornices	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A095-L143 A105-L297 A233-L307 A117-L317
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	Codornices vs. gallinas ponedoras: espacio y rentabilidad	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A096-L143 A233-L209 A097-L219 A105-L229
+/blog/codornices-costes-reales-margen-huevos-estuche.html	blog/codornices-costes-reales-margen-huevos-estuche.html	Costes y margen de huevos de codorniz por estuche	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A097-L143 A233-L286 A106-L296 A112-L306
+/blog/codornices-cuarentena-bioseguridad.html	blog/codornices-cuarentena-bioseguridad.html	Codornices nuevas: cuarentena y bioseguridad	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A098-L142 A094-L195 A113-L205 A093-L215
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	Problemas respiratorios en codornices: amoniaco y aire	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A099-L143 A094-L249 A098-L259 A117-L269
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	Engorde de codornices de carne: ciclo y salida	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A100-L143 A233-L288 A114-L298 A092-L308
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	Fotoperiodo en codornices ponedoras: horas de luz	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A101-L143 A233-L261 A112-L271 A111-L281
+/blog/codornices-grupos-picaje.html	blog/codornices-grupos-picaje.html	Codornices en grupo: convivencia, picaje y refugios	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A102-L142 A093-L193 A154-L203 A117-L213
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	Huevos de codorniz con cáscara blanda: calcio y vitamina D	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A103-L143 A111-L277 A108-L287 A233-L297
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	Incubación de huevos de codorniz: 17 días y humedad	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A104-L143 A364-L244 A375-L254 A113-L264
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	Jaulas en batería o suelo para codornices: espacio	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A105-L143 A233-L274 A093-L284 A107-L294
+/blog/codornices-limpieza-cama.html	blog/codornices-limpieza-cama.html	Limpieza de codornices: cama seca y rutina de higiene	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A107-L142 A112-L192 A091-L202 A117-L212
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	Muda y renovación del lote de codornices ponedoras	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A108-L143 A111-L297 A112-L307 A101-L317
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	Newcastle y gripe aviar en codornices: protocolo de alerta	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A109-L143 A098-L243 A117-L253 A233-L263
+/blog/codornices-no-ponen-causas.html	blog/codornices-no-ponen-causas.html	Codornices que no ponen: causas y soluciones	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A111-L142 A154-L183 A184-L193 A055-L203
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	blog/codornices-parasitos-externos-acaros-piojos-higiene.html	Parásitos externos en codornices: ácaros, piojos e higiene	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A110-L143 A107-L228 A098-L238 A117-L248
+/blog/codornices-ponedoras-cuidados.html	blog/codornices-ponedoras-cuidados.html	Codornices de postura, de la cría a los primeros huevos	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A112-L142 A113-L291 A107-L301 A092-L311
+/blog/codornices-primeros-siete-dias.html	blog/codornices-primeros-siete-dias.html	Cómo criar codornices japonesas durante la primera semana	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A113-L142 A093-L207 A155-L217 A112-L227
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	Razas y líneas de codorniz japonesa: ponedoras vs. Jumbo	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A114-L143 A233-L231 A154-L241 A092-L251
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	Reproducción de codornices: machos, hembras y fertilidad	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A115-L143 A118-L295 A104-L305 A233-L315
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	blog/codornices-requisitos-legales-venta-huevos-envasado.html	Requisitos legales para vender huevos y carne de codorniz	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A116-L143 A097-L216 A233-L226 A100-L236
+/blog/codornices-senales-enfermedad.html	blog/codornices-senales-enfermedad.html	Codorniz enferma: señales de alarma y qué registrar	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A117-L142 A092-L196 A113-L206 A093-L216
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	Cómo sexar codornices: plumaje, canto y espuma cloacal	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A118-L143 A154-L246 A112-L256 A102-L266
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	Splay leg en codornices: cómo evitar patas abiertas	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A119-L143 A113-L220 A104-L230 A093-L240
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	Vacío sanitario y desinfección en jaulas de codornices	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A120-L143 A107-L213 A098-L223 A105-L233
+/blog/cojera-gallinas-causas-revision.html	blog/cojera-gallinas-causas-revision.html	Cojera en gallinas: qué observar y cuándo consultar	Sí	—	4	0	0	8	0	0	0	A208-L138 A169-L191 A178-L201 A121-L211
+/blog/colera-aviar-gallinas.html	blog/colera-aviar-gallinas.html	Cólera aviar en gallinas: signos, contagio y prevención	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A360-L142 A086-L249 A373-L259 A246-L269
+/blog/colibacilosis-aves.html	blog/colibacilosis-aves.html	Colibacilosis en aves: qué es y cómo prevenirla	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A121-L142 A358-L241 A246-L251 A086-L261
+/blog/comedero-para-pollitos-como-elegir.html	blog/comedero-para-pollitos-como-elegir.html	Comedero para pollitos: cómo elegirlo y evitar derrames	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A122-L142 A354-L197 A335-L207 A041-L217
+/blog/como-elegir-incubadora.html	blog/como-elegir-incubadora.html	Cómo elegir una incubadora de huevos en 2026	Sí	Grok / #931	6	0	0	11	1	0	0	A394-L139 A033-L139 A124-L142 A368-L200 A291-L210 A245-L220
+/blog/comprar-huevos-fertiles-envio.html	blog/comprar-huevos-fertiles-envio.html	Comprar huevos fértiles por internet: qué comprobar antes de pagar	Sí	—	3	0	0	3	1	0	0	A394-L142 A033-L142 A419-L149
+/blog/conejos-10-errores-principiantes-granja-conejos.html	blog/conejos-10-errores-principiantes-granja-conejos.html	10 errores caros al montar tu primera granja de conejos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A125-L143 A235-L209 A130-L219 A133-L229
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	Agua y bebederos de chupete para conejos	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A126-L143 A235-L244 A139-L254 A091-L264
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	Alimentación de conejos por etapas: fibra, heno y agua	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A127-L143 A154-L228 A364-L238 A245-L248
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	Coccidiosis y enteropatías en conejos: prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A128-L143 A130-L229 A127-L239 A136-L249
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	blog/conejos-costes-reales-margen-granja-cunicultura.html	Costes reales y margen en cunicultura por coneja madre	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A129-L143 A235-L215 A132-L225 A127-L235
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	Destete de gazapos a los 30-35 días sin estrés digestivo	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A130-L143 A235-L291 A127-L301 A135-L311
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	Enfermedad hemorrágica y mixomatosis en conejos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A131-L143 A235-L291 A136-L301 A140-L311
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	Engorde de conejos: conversión, peso y salida	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A132-L143 A235-L270 A127-L280 A139-L290
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	Estrés por calor en conejos: ventilación y enfriamiento	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A133-L143 A136-L283 A135-L293 A235-L303
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	Conejos en jaula enriquecida vs. suelo y parque: comparativa	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A134-L143 A135-L205 A128-L215 A136-L225
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	Jaulas y conejeras para conejos: medidas y suelo	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A135-L143 A154-L235 A364-L245 A245-L255
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	Limpieza, amoniaco y vacío sanitario en conejeras	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A136-L143 A235-L292 A135-L302 A126-L312
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	Parto de la coneja: nidal y gazapos en la primera semana	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A137-L143 A235-L282 A135-L292 A127-L302
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	Problemas respiratorios en conejos: rinitis y aire	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A138-L143 A136-L227 A135-L237 A235-L247
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	Razas de conejos de carne: Neozelandés y Californiano	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A139-L143 A235-L229 A233-L239 A236-L249
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	Reproducción de conejos: monta, gestación y nidal	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A140-L143 A235-L245 A139-L255 A154-L265
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	Requisitos legales para criar y vender carne de conejo	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A141-L143 A235-L217 A132-L227 A136-L237
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	Sarna auricular, pododermatitis y tiña en conejos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A142-L143 A135-L225 A136-L235 A235-L245
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	Sexaje, identificación y registro de madres en conejos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A143-L143 A130-L231 A140-L241 A235-L251
+/blog/construir-gallinero-casero.html	blog/construir-gallinero-casero.html	Cómo construir un gallinero casero paso a paso	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A144-L142 A180-L219 A078-L229 A155-L239
+/blog/conversion-alimenticia-pollos-engorde.html	blog/conversion-alimenticia-pollos-engorde.html	Conversión alimenticia: calcularla sin errores	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A055-L143 A255-L190 A354-L200 A051-L210
+/blog/copas-lilclucker-bebedero-montaje-presion.html	blog/copas-lilclucker-bebedero-montaje-presion.html	Copas Lil'Clucker para gallinas: montaje y fugas	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A260-L142 A177-L170 A198-L180 A252-L190
+/blog/coriza-infecciosa-moquillo-ojos.html	blog/coriza-infecciosa-moquillo-ojos.html	Coriza infecciosa en gallinas: signos y consulta veterinaria	Sí	—	4	0	0	6	0	0	0	A145-L138 A086-L186 A088-L196 A178-L206
+/blog/corral-anti-depredadores.html	blog/corral-anti-depredadores.html	Corral anti-depredadores para gallinas	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A148-L142 A177-L195 A280-L205 A252-L215
+/blog/coste-mantener-10-gallinas.html	blog/coste-mantener-10-gallinas.html	Cuánto cuesta mantener 10 gallinas ponedoras al mes	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A345-L142 A161-L190 A345-L200 A177-L210
+/blog/costo-granja-avicola.html	blog/costo-granja-avicola.html	Cuánto cuesta montar una granja: presupuesto avícola	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A153-L142 A153-L203 A167-L213 A155-L223
+/blog/criar-codornices-desde-cero.html	blog/criar-codornices-desde-cero.html	Codornices para principiantes: empezar y calcular costes	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A154-L143 A177-L435 A153-L445 A105-L455
+/blog/criar-gallinas-ponedoras-primer-huevo.html	blog/criar-gallinas-ponedoras-primer-huevo.html	Cómo criar gallinas ponedoras: del día 1 al primer huevo	Sí	—	8	0	0	6	0	0	0	A158-L139 A159-L179 A156-L209 A160-L228 A157-L273 A259-L341 A257-L351 A049-L361
+/blog/criar-pollitos-30-dias.html	blog/criar-pollitos-30-dias.html	Cómo criar pollitos: guía de los primeros 30 días	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A155-L143 A180-L227 A113-L237 A153-L247
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	blog/cuantas-gallinas-necesito-vivir-huevos.html	Cuántas gallinas necesito para vivir de los huevos	Sí	—	7	0	0	4	0	0	0	A162-L138 A163-L184 A164-L216 A165-L235 A336-L259 A310-L269 A300-L279
+/blog/cuantas-gallinas-para-30-huevos.html	blog/cuantas-gallinas-para-30-huevos.html	¿Cuántas gallinas necesito para 30 huevos al día?	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A161-L142 A267-L200 A153-L210 A345-L220
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	blog/cuanto-cuesta-criar-100-pollos-engorde.html	Cuánto cuesta criar 100 pollos de engorde en 2026	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A167-L142 A051-L195 A055-L205 A354-L215
+/blog/cuanto-cuesta-montar-granja-gallinas.html	blog/cuanto-cuesta-montar-granja-gallinas.html	Cuánto cuesta montar una granja de gallinas	Sí	—	6	0	0	4	0	0	0	A149-L140 A150-L170 A151-L192 A152-L203 A153-L258 A275-L268
+/blog/cuanto-cuesta-producir-docena-huevos.html	blog/cuanto-cuesta-producir-docena-huevos.html	Coste de producir una docena de huevos	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A153-L143 A177-L434 A049-L444 A355-L454
+/blog/cuanto-dura-un-saco-de-pienso.html	blog/cuanto-dura-un-saco-de-pienso.html	¿Cuánto dura un saco de pienso para tus gallinas?	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A174-L143 A354-L198 A055-L208 A255-L218
+/blog/cuantos-nidales-para-gallinas.html	blog/cuantos-nidales-para-gallinas.html	Cuántos nidales para gallinas ponedoras y dónde ponerlos	Sí	—	2	0	0	3	1	0	0	A394-L126 A033-L126
+/blog/cuarentena-gallinas-nuevas.html	blog/cuarentena-gallinas-nuevas.html	Cuarentena de gallinas nuevas antes de reunir el lote	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A169-L142 A330-L195 A178-L205 A076-L215
+/blog/cucaracha-dubia.html	blog/cucaracha-dubia.html	Cucaracha dubia para gallinas: qué conviene comprobar	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A170-L142 A346-L189 A232-L199 A363-L209
+/blog/cuidados-codornices.html	blog/cuidados-codornices.html	Cuidados de codornices	Sí	—	29	0	0	57	1	0	0	A394-L135 A035-L135 A119-L169 A118-L179 A115-L190 A108-L200 A105-L210 A103-L220 A101-L230 A096-L240 A090-L250 A113-L260 A093-L270 A154-L280 A233-L293 A120-L303 A116-L313 A114-L323 A110-L333 A106-L343 A111-L353 A117-L363 A112-L373 A107-L383 A102-L393 A098-L403 A094-L413 A092-L423 A091-L433
+/blog/densidad-pollos-engorde-metro.html	blog/densidad-pollos-engorde-metro.html	Densidad en engorde: cuántos pollos caben por metro	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A171-L142 A051-L182 A055-L192 A354-L202
+/blog/dos-gallos-gallinero.html	blog/dos-gallos-gallinero.html	Dos gallos en el gallinero: convivencia y separación	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A173-L142 A209-L188 A207-L198 A251-L208
+/blog/elegir-gallo-reproductor.html	blog/elegir-gallo-reproductor.html	Cómo elegir un gallo reproductor y evaluar su fertilidad	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A175-L142 A251-L191 A204-L201 A195-L211
+/blog/empezar-con-10-gallinas-ponedoras.html	blog/empezar-con-10-gallinas-ponedoras.html	Cómo empezar con 10 gallinas ponedoras desde cero	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A177-L143 A153-L428 A049-L438 A041-L448
+/blog/enfermedad-marek-gallinas.html	blog/enfermedad-marek-gallinas.html	Enfermedad de Marek: parálisis y tumores en gallinas	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A258-L142 A168-L235 A373-L245 A239-L255
+/blog/enfermedad-newcastle-gallinas.html	blog/enfermedad-newcastle-gallinas.html	Enfermedad de Newcastle en gallinas: signos y aviso	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A168-L142 A147-L245 A185-L255 A239-L265
+/blog/enfermedades-comunes-gallinas.html	blog/enfermedades-comunes-gallinas.html	5 problemas de salud en gallinas y cuándo pedir ayuda	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A178-L143 A360-L190 A373-L200 A088-L210
+/blog/enriquecimiento-gallinero-aburrimiento.html	blog/enriquecimiento-gallinero-aburrimiento.html	Gallinas aburridas: enriquecimiento del gallinero	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A179-L142 A330-L178 A330-L188 A144-L198
+/blog/errores-pollitos-al-nacer.html	blog/errores-pollitos-al-nacer.html	7 errores frecuentes al nacer los pollitos	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A180-L142 A155-L199 A113-L209 A078-L219
+/blog/espolones-gallo-cuidado-recorte.html	blog/espolones-gallo-cuidado-recorte.html	Espolones del gallo: cuidado y recorte seguro	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A205-L142 A207-L175 A203-L185 A251-L195
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	blog/farm-innovators-hb-60p-bebedero-calefactable.html	Bebedero HB-60P de Farm Innovators durante las heladas	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A181-L142 A148-L171 A252-L181 A198-L191
+/blog/forraje-hidroponico-gallinas.html	blog/forraje-hidroponico-gallinas.html	Forraje hidropónico para gallinas: 10 semillas y cómo elegir	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A182-L142 A049-L201 A354-L211 A153-L221
+/blog/forraje-verde-hidroponico.html	blog/forraje-verde-hidroponico.html	Forraje verde hidropónico: proteína y agua	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A183-L142 A346-L194 A265-L204 A256-L214
+/blog/fotoperiodo-gallinas-ponedoras.html	blog/fotoperiodo-gallinas-ponedoras.html	Fotoperiodo en ponedoras: luz y puesta	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A184-L142 A357-L192 A359-L202 A191-L212
+/blog/frio-pollos-engorde-calor-manejo.html	blog/frio-pollos-engorde-calor-manejo.html	Frío en pollos de engorde: calor y manejo seguro	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A172-L142 A171-L179 A155-L189 A166-L199
+/blog/gallina-clueca-quitar-cluequez.html	blog/gallina-clueca-quitar-cluequez.html	Gallina clueca: quitar la cluequez sin crueldad	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A186-L143 A186-L228 A375-L238 A344-L248
+/blog/gallina-clueca-vs-incubadora.html	blog/gallina-clueca-vs-incubadora.html	Gallina clueca vs incubadora: ¿cuál conviene?	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A186-L142 A124-L236 A364-L246 A368-L256
+/blog/gallinas-criollas.html	blog/gallinas-criollas.html	Gallinas criollas: rústicas, puesta variable	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A187-L142 A359-L206 A345-L216 A191-L226
+/blog/gallinas-de-guinea-pintadas.html	blog/gallinas-de-guinea-pintadas.html	Gallinas de Guinea (pintadas): las guardianas del gallinero	Sí	—	6	0	0	9	1	0	0	A394-L141 A031-L141 A336-L144 A148-L238 A076-L248 A169-L258
+/blog/gallinas-invierno-frio-luz-agua.html	blog/gallinas-invierno-frio-luz-agua.html	Gallinas en invierno: frío, luz y agua sin hielo	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A188-L142 A184-L180 A267-L190 A041-L200
+/blog/gallinas-ponedoras.html	blog/gallinas-ponedoras.html	Gallinas ponedoras	Sí	—	40	0	0	61	1	0	0	A394-L135 A035-L135 A300-L171 A158-L181 A257-L192 A177-L202 A264-L212 A161-L222 A280-L235 A153-L245 A252-L255 A181-L265 A355-L275 A345-L285 A148-L295 A336-L308 A310-L318 A297-L328 A198-L338 A308-L348 A301-L358 A042-L368 A186-L378 A259-L388 A279-L398 A243-L408 A242-L418 A188-L428 A179-L438 A260-L448 A267-L458 A184-L468 A357-L478 A046-L488 A191-L498 A259-L508 A187-L518 A359-L528 A087-L538 A162-L551
+/blog/gallinas-por-gallo.html	blog/gallinas-por-gallo.html	Cuántas gallinas por gallo: cómo organizar el lote	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A195-L142 A251-L189 A175-L199 A210-L209
+/blog/gallinas-solo-maiz.html	blog/gallinas-solo-maiz.html	¿Pueden comer las gallinas solo maíz?	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A196-L143 A055-L186 A053-L196 A049-L206
+/blog/gallinero-casero-medidas-plano-errores.html	blog/gallinero-casero-medidas-plano-errores.html	Cómo hacer un gallinero casero: medidas por gallina, plano y errores	Sí	—	7	0	0	4	0	0	0	A198-L138 A199-L177 A201-L195 A200-L220 A202-L244 A144-L283 A042-L293
+/blog/gallo-agresivo-personas.html	blog/gallo-agresivo-personas.html	Gallo agresivo con personas: manejo seguro del recinto	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A203-L142 A343-L189 A251-L199 A207-L209
+/blog/gallo-necesario-huevos.html	blog/gallo-necesario-huevos.html	¿Hace falta un gallo para que las gallinas pongan huevos?	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A204-L142 A175-L189 A195-L199 A343-L209
+/blog/gallo-revision-salud.html	blog/gallo-revision-salud.html	Revisión de salud del gallo: qué observar cada día	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A207-L142 A173-L191 A343-L201 A251-L211
+/blog/gallo-viejo-relevo-reproductor.html	blog/gallo-viejo-relevo-reproductor.html	Gallo viejo: cuándo toca relevar al reproductor	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A176-L142 A175-L182 A195-L192 A251-L202
+/blog/gallos-calor-verano.html	blog/gallos-calor-verano.html	Gallos en verano: agua, sombra y prevención del calor	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A209-L142 A210-L188 A173-L198 A251-L208
+/blog/gallos-frio-invierno.html	blog/gallos-frio-invierno.html	Gallos en invierno: cresta, humedad y agua sin hielo	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A210-L142 A209-L189 A195-L199 A173-L209
+/blog/gallos.html	blog/gallos.html	Gallos: cuidados y manejo	Sí	—	14	0	0	27	1	0	0	A394-L135 A033-L135 A204-L170 A343-L183 A173-L194 A176-L207 A205-L217 A251-L227 A210-L237 A209-L247 A207-L257 A203-L267 A195-L277 A175-L287
+/blog/gansos-10-errores-principiantes-primer-lote.html	blog/gansos-10-errores-principiantes-primer-lote.html	10 errores frecuentes al criar gansos por primera vez	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A211-L143 A236-L209 A214-L219 A218-L229
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	Agua para gansos: bebederos limpios y sin barro	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A212-L143 A236-L244 A227-L254 A091-L264
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	Alimentación de gansos por etapas: pasto y pienso	Sí	—	6	0	0	9	1	0	0	A394-L140 A031-L140 A213-L143 A364-L231 A245-L241 A244-L251
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	Arranque de ansarones: temperatura, agua y cama seca	Sí	—	6	0	0	9	1	0	0	A394-L140 A034-L140 A214-L143 A364-L247 A245-L257 A244-L267
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	Botulismo, aspergilosis y pododermatitis en gansos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A215-L143 A212-L235 A225-L245 A236-L255
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	Gansos ante frío extremo y olas de calor: refugio y sombra	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A216-L143 A221-L203 A212-L213 A225-L223
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	Costes reales y margen en gansos: carne y huevos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A217-L143 A236-L219 A213-L229 A228-L239
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	Niacina y ala de ángel en gansos: causas y prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A218-L143 A213-L273 A214-L283 A236-L293
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	Enfermedad de Derzsy en ansarones: bioseguridad	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A219-L143 A214-L279 A225-L289 A236-L299
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	Engorde de gansos para carne: semana óptima y desplumado	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A220-L143 A236-L219 A227-L229 A213-L239
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	Espacio, pradera y cercados para gansos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A221-L143 A236-L254 A227-L264 A364-L274
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	Gripe aviar y Newcastle en gansos: riesgo y alerta	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A222-L143 A221-L224 A212-L234 A236-L244
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	Gansos desbrozadores y guardianes: ventajas y límites	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A223-L143 A236-L288 A221-L298 A213-L308
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	Incubación de huevos de ganso: 30 días y enfriamiento	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A224-L143 A236-L275 A245-L285 A214-L295
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	Limpieza, cama y ventilación en el alojamiento de gansos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A225-L143 A236-L281 A214-L291 A213-L301
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	Parásitos internos en gansos: Amidostomum y pastoreo	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A226-L143 A213-L222 A212-L232 A225-L242
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	Razas de gansos de granja: Toulouse, Embden y Chino	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A227-L143 A236-L232 A237-L242 A307-L252
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	Reproducción de gansos: machos, temporada y nidales	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A228-L143 A236-L278 A227-L288 A221-L298
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	Gansos vs. patos de granja: pastoreo, carne y manejo	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A229-L143 A236-L212 A227-L222 A223-L232
+/blog/gastos-gallinero-registro-simple.html	blog/gastos-gallinero-registro-simple.html	Gastos del gallinero: registro simple que funciona	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A356-L142 A345-L180 A274-L190 A345-L200
+/blog/govee-h5075-higrometro-bluetooth-limites.html	blog/govee-h5075-higrometro-bluetooth-limites.html	Cómo verificar la lectura del Govee H5075 por Bluetooth	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A230-L142 A263-L174 A078-L184 A144-L194
+/blog/grandpas-feeders-comedero-pedal-guia.html	blog/grandpas-feeders-comedero-pedal-guia.html	Grandpa's Feeders: guía del comedero de pedal	No	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A231-L142 A122-L175 A041-L185 A335-L195
+/blog/grillo-domestico-acheta.html	blog/grillo-domestico-acheta.html	¿Conviene criar grillos para alimentar a las gallinas?	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A232-L142 A346-L189 A266-L199 A240-L209
+/blog/gripe-aviar-gallinas.html	blog/gripe-aviar-gallinas.html	Gripe aviar en gallinas: signos, aviso y prevención	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A147-L142 A246-L252 A086-L262 A185-L272
+/blog/guia-completa-codornices-rentabilidad-negocio.html	blog/guia-completa-codornices-rentabilidad-negocio.html	Guía completa de codornices rentables: huevos y carne	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A233-L143 A114-L250 A154-L260 A092-L270
+/blog/guia-completa-cria-avestruces.html	blog/guia-completa-cria-avestruces.html	Cría de avestruces: instalaciones, dieta, sanidad y margen	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A234-L143 A076-L311 A255-L321 A169-L331
+/blog/guia-completa-cria-conejos-cunicultura.html	blog/guia-completa-cria-conejos-cunicultura.html	Guía completa de cría de conejos: jaulas, dieta y margen	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A235-L143 A139-L243 A233-L253 A236-L263
+/blog/guia-completa-cria-gansos-ocas.html	blog/guia-completa-cria-gansos-ocas.html	Guía completa de cría de gansos y ocas: pastoreo y margen	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A236-L143 A227-L243 A237-L253 A295-L263
+/blog/guia-completa-cria-patos.html	blog/guia-completa-cria-patos.html	Cría de patos: razas, agua, dieta, sanidad y margen	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A237-L143 A076-L314 A255-L324 A042-L334
+/blog/guia-completa-cria-pavos.html	blog/guia-completa-cria-pavos.html	Cría de pavos: dieta, espacio, enfermedades y margen	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A238-L143 A076-L306 A255-L316 A042-L326
+/blog/gumboro-pollitos.html	blog/gumboro-pollitos.html	Gumboro en pollitos: signos, contagio y prevención	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A239-L142 A088-L240 A086-L250 A185-L260
+/blog/gusano-de-la-harina.html	blog/gusano-de-la-harina.html	Gusano de la harina para gallinas y codornices	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A240-L143 A346-L191 A363-L201 A232-L211
+/blog/harris-farms-nurture-right-360-guia.html	blog/harris-farms-nurture-right-360-guia.html	Humedad y volteo en la Harris Farms Nurture Right 360	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A241-L142 A368-L171 A124-L181 A375-L191
+/blog/huevos-azules-verdes-razas.html	blog/huevos-azules-verdes-razas.html	Gallinas que ponen huevos azules y verdes	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A242-L142 A264-L186 A187-L196 A177-L206
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	blog/huevos-codorniz-recoger-limpiar-conservar.html	Huevos de codorniz: recoger, limpiar y conservar	Sí	—	6	0	0	11	1	0	0	A394-L139 A035-L139 A106-L142 A154-L182 A092-L192 A111-L202
+/blog/huevos-doble-yema-raros.html	blog/huevos-doble-yema-raros.html	Huevos con doble yema y otros huevos raros	Sí	—	6	0	0	7	1	0	0	A394-L139 A031-L139 A243-L142 A087-L178 A191-L188 A153-L198
+/blog/huevos-fertiles-guardar-antes-incubar.html	blog/huevos-fertiles-guardar-antes-incubar.html	Huevos fértiles antes de incubar: cómo guardarlos	Sí	—	6	0	0	9	1	0	0	A394-L139 A033-L139 A244-L142 A364-L200 A368-L210 A291-L220
+/blog/huevos-sobrantes-que-hacer.html	blog/huevos-sobrantes-que-hacer.html	Huevos sobrantes: qué hacer con los de más	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A275-L142 A274-L173 A274-L183 A279-L193
+/blog/huevos-sucios-evitar-limpiar.html	blog/huevos-sucios-evitar-limpiar.html	Huevos sucios: cómo evitarlos y cuándo descartarlos	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A279-L142 A280-L172 A087-L182 A244-L192
+/blog/incubacion-dia-a-dia.html	blog/incubacion-dia-a-dia.html	Incubación día a día: del día 1 al 21	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A245-L142 A364-L205 A368-L215 A291-L225
+/blog/incubacion.html	blog/incubacion.html	Incubación	Sí	—	25	0	0	45	1	0	0	A394-L135 A035-L135 A228-L171 A224-L181 A104-L192 A362-L202 A291-L212 A124-L222 A344-L235 A375-L245 A241-L255 A186-L265 A364-L275 A368-L285 A309-L298 A329-L308 A324-L318 A304-L328 A073-L338 A067-L348 A060-L358 A123-L368 A244-L378 A245-L388 A250-L401
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	blog/incubadora-casera-como-hacerla-y-que-funcione.html	Incubadora casera: cómo hacerla y que funcione de verdad	Sí	—	9	0	0	11	1	0	0	A394-L140 A033-L140 A250-L143 A249-L163 A247-L211 A248-L225 A364-L291 A124-L301 A245-L311
+/blog/	blog/index.html	Artículos de avicultura	Sí	—	14	0	0	17	1	0	0	A394-L134 A035-L134 A336-L166 A370-L176 A350-L187 A341-L197 A332-L207 A328-L217 A326-L227 A325-L237 A320-L247 A318-L257 A316-L267 A315-L277
+/blog/introducir-gallo-nuevo.html	blog/introducir-gallo-nuevo.html	Cómo introducir un gallo nuevo en el gallinero	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A251-L142 A195-L190 A175-L200 A343-L210
+/blog/juntar-pollitas-gallinas-adultas.html	blog/juntar-pollitas-gallinas-adultas.html	Cómo juntar pollitas con gallinas adultas sin forzarlas	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A259-L142 A169-L190 A047-L200 A330-L210
+/blog/langosta-migratoria.html	blog/langosta-migratoria.html	Langosta migratoria: criar sin liberarla	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A253-L143 A346-L191 A232-L201 A170-L211
+/blog/laringotraqueitis-gallinas.html	blog/laringotraqueitis-gallinas.html	Laringotraqueitis infecciosa aviar: signos y aviso	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A185-L142 A088-L248 A147-L258 A239-L268
+/blog/larva-mosca-domestica.html	blog/larva-mosca-domestica.html	Larvas de mosca doméstica en el gallinero: qué hacer	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A254-L142 A346-L187 A266-L197 A240-L207
+/blog/leer-etiqueta-pienso-aves.html	blog/leer-etiqueta-pienso-aves.html	Cómo leer la etiqueta del pienso para aves	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A255-L142 A049-L190 A055-L200 A055-L210
+/blog/lenteja-de-agua-lemna.html	blog/lenteja-de-agua-lemna.html	Lenteja de agua para aves: especie, origen y análisis	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A256-L143 A346-L201 A075-L211 A265-L221
+/blog/levante-pollitas-0-18-semanas.html	blog/levante-pollitas-0-18-semanas.html	Levante de pollitas de 0 a 18 semanas: peso, luz y alimento	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A259-L142 A359-L224 A345-L234 A191-L244
+/blog/limpiar-desinfectar-incubadora-tandas.html	blog/limpiar-desinfectar-incubadora-tandas.html	Limpiar la incubadora entre tandas: guía práctica	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A123-L142 A375-L182 A364-L192 A344-L202
+/blog/lombrices-gallinas.html	blog/lombrices-gallinas.html	Lombrices en gallinas: qué indican las señales y pruebas	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A261-L142 A330-L196 A178-L206 A360-L216
+/blog/lombriz-roja-californiana.html	blog/lombriz-roja-californiana.html	¿Puedo dar a mis gallinas lombriz roja del compost?	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A262-L142 A346-L184 A266-L194 A183-L204
+/blog/malla-land-guard-media-pulgada-gallinero.html	blog/malla-land-guard-media-pulgada-gallinero.html	Malla Land Guard de 1/2 pulgada en el gallinero	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A252-L142 A148-L174 A177-L184 A198-L194
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	blog/manna-pro-fresh-flakes-cama-pino-aves.html	Cama de pino Fresh Flakes: cómo detectar humedad	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A263-L142 A167-L173 A155-L183 A078-L193
+/blog/margen-docena-recogida-reparto.html	blog/margen-docena-recogida-reparto.html	Margen por docena: recogida, reparto o tienda	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A345-L142 A274-L195 A153-L205 A275-L215
+/blog/mejores-razas-gallinas-ponedoras.html	blog/mejores-razas-gallinas-ponedoras.html	5 razas de ponedoras para comparar	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A264-L142 A357-L222 A184-L232 A257-L242
+/blog/mezclar-pienso-maiz-proporciones.html	blog/mezclar-pienso-maiz-proporciones.html	¿Se puede mezclar el pienso de ponedoras con maíz?	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A197-L142 A196-L186 A255-L196 A354-L206
+/blog/micoplasmosis-aviar.html	blog/micoplasmosis-aviar.html	Micoplasmosis aviar: signos, contagio y prevención	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A086-L142 A360-L241 A373-L251 A246-L261
+/blog/moringa-para-aves.html	blog/moringa-para-aves.html	Moringa para gallinas: hoja como complemento	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A265-L143 A346-L194 A075-L204 A183-L214
+/blog/mosca-soldado-negra.html	blog/mosca-soldado-negra.html	Mosca soldado negra para aves: cómo comparar harinas	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A266-L142 A346-L207 A232-L217 A254-L227
+/blog/muda-gallinas-otono.html	blog/muda-gallinas-otono.html	La muda de la gallina: por qué deja de poner en otoño	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A267-L142 A359-L186 A161-L196 A191-L206
+/blog/negocio-gallinas-ornamentales.html	blog/negocio-gallinas-ornamentales.html	Vender gallinas ornamentales: belleza y selección	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A268-L143 A270-L199 A276-L209 A277-L219
+/blog/negocio-gallinaza-compostada.html	blog/negocio-gallinaza-compostada.html	Gallinaza compostada: convertir un residuo en negocio	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A269-L143 A277-L199 A270-L209 A276-L219
+/blog/negocio-gallos-exposicion.html	blog/negocio-gallos-exposicion.html	Venta de gallos de belleza y exposición: guía de negocio	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A270-L143 A268-L198 A277-L208 A276-L218
+/blog/negocio-incubacion-por-encargo.html	blog/negocio-incubacion-por-encargo.html	Incubación por encargo: cómo cobrar el servicio	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A271-L143 A276-L200 A274-L210 A273-L220
+/blog/negocio-kits-gallineros.html	blog/negocio-kits-gallineros.html	Kits para gallineros: vender material y montaje	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A272-L143 A273-L200 A278-L210 A276-L220
+/blog/negocio-talleres-visitas-gallinas.html	blog/negocio-talleres-visitas-gallinas.html	Talleres y visitas con gallinas: plan de negocio	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A273-L142 A272-L195 A270-L205 A277-L215
+/blog/negocio-venta-huevos-consumo.html	blog/negocio-venta-huevos-consumo.html	Vender huevos de gallina: clientes, costes y margen	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A274-L142 A278-L199 A276-L209 A277-L219
+/blog/negocio-venta-huevos-fertiles.html	blog/negocio-venta-huevos-fertiles.html	Vender huevos para incubar: negocio y límites	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A276-L142 A274-L195 A278-L205 A271-L215
+/blog/negocio-venta-pollitas-recria.html	blog/negocio-venta-pollitas-recria.html	Venta de pollitas de recría: costes y organización	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A277-L142 A270-L194 A269-L204 A276-L214
+/blog/negocio-venta-pollitos-genetica.html	blog/negocio-venta-pollitos-genetica.html	Vender pollitos de genética: cómo montar el negocio	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A278-L143 A274-L200 A276-L210 A272-L220
+/blog/negocios-con-gallinas.html	blog/negocios-con-gallinas.html	Negocios con gallinas	Sí	—	37	0	0	69	1	0	0	A394-L135 A035-L135 A140-L170 A135-L180 A125-L191 A097-L201 A275-L214 A356-L224 A274-L234 A345-L244 A345-L254 A278-L264 A277-L274 A276-L284 A274-L294 A273-L304 A272-L314 A271-L324 A270-L334 A269-L344 A268-L354 A370-L367 A316-L377 A236-L387 A235-L397 A223-L407 A221-L417 A217-L427 A149-L437 A143-L447 A141-L457 A134-L467 A129-L477 A074-L487 A068-L497 A057-L507 A234-L517
+/blog/nidos-gallinas-ponedoras.html	blog/nidos-gallinas-ponedoras.html	Nidos para ponedoras: medidas, cama y ubicación	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A280-L142 A191-L190 A330-L200 A184-L210
+/blog/ovoscopia-huevos-fertilizados.html	blog/ovoscopia-huevos-fertilizados.html	Ovoscopia: cómo saber si un huevo está fertilizado	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A291-L142 A368-L201 A245-L211 A124-L221
+/blog/pagina-10.html	blog/pagina-10.html	Artículos de avicultura, página 10	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A304-L166 A301-L176 A299-L187 A298-L197 A295-L207 A294-L217 A293-L227 A292-L237 A238-L247 A237-L257 A234-L267 A073-L277
+/blog/pagina-11.html	blog/pagina-11.html	Artículos de avicultura, página 11	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A070-L166 A067-L176 A066-L187 A065-L197 A064-L207 A063-L217 A062-L227 A061-L237 A060-L247 A058-L257 A056-L267 A197-L277
+/blog/pagina-12.html	blog/pagina-12.html	Artículos de avicultura, página 12	Sí	Paginación	14	0	0	25	1	0	0	A394-L134 A035-L134 A042-L166 A176-L176 A186-L187 A206-L197 A123-L207 A259-L217 A045-L227 A257-L237 A275-L247 A044-L257 A145-L267 A106-L277
+/blog/pagina-13.html	blog/pagina-13.html	Artículos de avicultura, página 13	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A363-L166 A346-L176 A266-L187 A265-L197 A262-L207 A256-L217 A254-L227 A253-L237 A240-L247 A232-L257 A356-L267 A183-L277
+/blog/pagina-14.html	blog/pagina-14.html	Artículos de avicultura, página 14	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A170-L166 A075-L176 A172-L187 A344-L197 A182-L207 A169-L217 A279-L227 A054-L237 A205-L247 A174-L257 A111-L267 A077-L277
+/blog/pagina-15.html	blog/pagina-15.html	Artículos de avicultura, página 15	Sí	Paginación	14	0	0	9	1	0	0	A394-L134 A035-L134 A166-L166 A208-L176 A374-L187 A362-L197 A361-L207 A353-L217 A352-L227 A280-L237 A244-L247 A243-L257 A242-L267 A188-L277
+/blog/pagina-16.html	blog/pagina-16.html	Artículos de avicultura, página 16	Sí	Paginación	14	0	0	25	1	0	0	A394-L134 A035-L134 A179-L166 A375-L176 A274-L187 A345-L197 A171-L207 A040-L217 A196-L227 A345-L237 A343-L247 A278-L257 A277-L267 A276-L277
+/blog/pagina-17.html	blog/pagina-17.html	Artículos de avicultura, página 17	Sí	Paginación	13	0	0	25	1	0	0	A394-L134 A035-L134 A274-L166 A273-L176 A272-L187 A271-L197 A270-L207 A269-L217 A268-L227 A251-L237 A210-L247 A209-L257 A207-L267
+/blog/pagina-18.html	blog/pagina-18.html	Artículos de avicultura, página 18	Sí	Paginación	13	0	0	25	1	0	0	A394-L134 A035-L134 A204-L166 A203-L176 A195-L187 A175-L197 A173-L207 A117-L217 A113-L227 A112-L237 A107-L247 A102-L257 A098-L267
+/blog/pagina-19.html	blog/pagina-19.html	Artículos de avicultura, página 19	Sí	Paginación	13	0	0	25	1	0	0	A394-L134 A035-L134 A094-L166 A093-L176 A092-L187 A091-L197 A122-L207 A330-L217 A177-L227 A153-L237 A154-L247 A049-L257 A041-L267
+/blog/pagina-2.html	blog/pagina-2.html	Artículos de avicultura, página 2	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A310-L166 A309-L176 A303-L187 A302-L197 A300-L207 A297-L217 A296-L227 A250-L237 A236-L247 A235-L257 A233-L267 A229-L277
+/blog/pagina-20.html	blog/pagina-20.html	Artículos de avicultura, página 20	Sí	Paginación	13	0	0	25	1	0	0	A394-L134 A035-L134 A354-L166 A335-L176 A255-L187 A196-L197 A055-L207 A055-L217 A055-L227 A051-L237 A050-L247 A047-L257 A263-L267
+/blog/pagina-21.html	blog/pagina-21.html	Artículos de avicultura, página 21	Sí	Paginación	13	0	0	25	1	0	0	A394-L134 A035-L134 A252-L166 A241-L176 A230-L187 A181-L197 A260-L207 A078-L217 A373-L227 A246-L237 A086-L247 A185-L257 A239-L267
+/blog/pagina-22.html	blog/pagina-22.html	Artículos de avicultura, página 22	Sí	Paginación	13	0	0	25	1	0	0	A394-L134 A035-L134 A147-L166 A168-L176 A258-L187 A121-L197 A360-L207 A088-L217 A358-L227 A267-L237 A184-L247 A357-L257 A355-L267
+/blog/pagina-23.html	blog/pagina-23.html	Artículos de avicultura, página 23	Sí	Paginación	13	0	0	23	1	0	0	A394-L134 A035-L134 A167-L166 A046-L176 A084-L187 A153-L197 A264-L207 A144-L217 A345-L227 A191-L237 A259-L247 A186-L257 A178-L267
+/blog/pagina-24.html	blog/pagina-24.html	Artículos de avicultura, página 24	Sí	Paginación	13	0	0	25	1	0	0	A394-L134 A035-L134 A049-L166 A155-L176 A180-L187 A291-L197 A364-L207 A124-L217 A148-L227 A169-L237 A261-L247 A330-L257 A043-L267
+/blog/pagina-25.html	blog/pagina-25.html	Artículos de avicultura, página 25	Sí	Paginación	13	0	0	25	1	0	0	A394-L134 A035-L134 A245-L166 A187-L176 A076-L187 A359-L197 A085-L207 A087-L217 A053-L227 A040-L237 A368-L247 A161-L257 A089-L267
+/blog/pagina-3.html	blog/pagina-3.html	Artículos de avicultura, página 3	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A228-L166 A227-L176 A226-L187 A225-L197 A224-L207 A223-L217 A222-L227 A221-L237 A220-L247 A219-L257 A218-L267 A217-L277
+/blog/pagina-4.html	blog/pagina-4.html	Artículos de avicultura, página 4	Sí	Paginación	14	0	0	19	1	0	0	A394-L134 A035-L134 A216-L166 A215-L176 A214-L187 A213-L197 A212-L207 A211-L217 A198-L227 A149-L237 A162-L247 A158-L257 A143-L267 A142-L277
+/blog/pagina-5.html	blog/pagina-5.html	Artículos de avicultura, página 5	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A141-L166 A140-L176 A139-L187 A138-L197 A137-L207 A136-L217 A135-L227 A134-L237 A133-L247 A132-L257 A131-L267 A130-L277
+/blog/pagina-6.html	blog/pagina-6.html	Artículos de avicultura, página 6	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A129-L166 A128-L176 A127-L187 A126-L197 A125-L207 A120-L217 A119-L227 A118-L237 A116-L247 A115-L257 A114-L267 A110-L277
+/blog/pagina-7.html	blog/pagina-7.html	Artículos de avicultura, página 7	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A109-L166 A108-L176 A105-L187 A104-L197 A103-L207 A101-L217 A100-L227 A099-L237 A097-L247 A096-L257 A095-L267 A090-L277
+/blog/pagina-8.html	blog/pagina-8.html	Artículos de avicultura, página 8	Sí	Paginación	14	0	0	25	1	0	0	A394-L134 A035-L134 A081-L166 A074-L176 A072-L187 A071-L197 A069-L207 A068-L217 A059-L227 A057-L237 A329-L247 A327-L257 A324-L267 A323-L277
+/blog/pagina-9.html	blog/pagina-9.html	Artículos de avicultura, página 9	Sí	Paginación	14	0	0	27	1	0	0	A394-L134 A035-L134 A322-L166 A321-L176 A319-L187 A317-L197 A314-L207 A313-L217 A312-L227 A311-L237 A308-L247 A307-L257 A306-L267 A305-L277
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	Zona de agua para patos sin encharcar: rejillas y drenaje	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A292-L143 A237-L323 A307-L333 A041-L343
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	blog/patos-alimentacion-por-fases-niacina-pellet.html	Alimentación de patos por etapas: proteína, niacina y pellet	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A293-L143 A237-L324 A292-L334 A255-L344
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	blog/patos-arranque-criadora-temperatura-primeras-semanas.html	Cría de patitos (0 a 4 semanas): calor, agua y cama seca	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A294-L143 A237-L287 A298-L297 A307-L307
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	blog/patos-botulismo-aguas-estancadas-prevencion.html	Botulismo en patos (cuello blando): causas y prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A295-L143 A237-L238 A299-L248 A292-L258
+/blog/patos-costes-margen-engorde-carne-desplumado.html	blog/patos-costes-margen-engorde-carne-desplumado.html	Engorde de patos de carne: costes, desplumado y margen	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A296-L143 A237-L225 A307-L235 A293-L245
+/blog/patos-costes-margen-venta-huevos-pato.html	blog/patos-costes-margen-venta-huevos-pato.html	Negocio de huevos de pato: costes, higiene y margen	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A297-L143 A237-L227 A310-L237 A308-L247
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	blog/patos-deficiencia-niacina-patitos-prevencion.html	Deficiencia de niacina en patitos: causas y prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A298-L143 A237-L259 A294-L269 A307-L279
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	blog/patos-enteritis-viral-peste-pato-bioseguridad.html	Enteritis viral del pato (peste del pato): bioseguridad	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A299-L143 A237-L251 A295-L261 A292-L271
+/blog/patos-errores-comunes-agua-pienso-cama.html	blog/patos-errores-comunes-agua-pienso-cama.html	Los 10 errores más frecuentes al criar patos (y solución)	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A300-L143 A237-L241 A292-L251 A298-L261
+/blog/patos-espacio-refugio-cercados-depredadores.html	blog/patos-espacio-refugio-cercados-depredadores.html	Espacio, refugio y cercados para patos según raza	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A301-L143 A237-L254 A292-L264 A305-L274
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	Patos en pastoreo y estanques: forrajeo y límites	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A302-L143 A237-L239 A295-L249 A299-L259
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	Patos y gripe aviar: riesgo, bioseguridad y alerta	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A303-L143 A237-L228 A299-L238 A302-L248
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	Incubación de huevos de pato: 28 días vs. 35 en Muscovy	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A304-L143 A237-L241 A307-L251 A294-L261
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	blog/patos-limpieza-cama-ventilacion-control-humedad.html	Limpieza, cama y ventilación en naves de patos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A305-L143 A237-L258 A292-L268 A301-L278
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	Pododermatitis y ala de ángel en patos: prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A306-L143 A237-L238 A301-L248 A293-L258
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	Patos de carne: Pekín frente a Muscovy o criollo	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A307-L143 A237-L375 A308-L385 A354-L395
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	Patos ponedores: Khaki Campbell, Corredor Indio y puesta	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A308-L143 A237-L318 A307-L328 A076-L338
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	Reproducción de patos: machos, fertilidad y huevos limpios	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A309-L143 A237-L239 A301-L249 A305-L259
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	blog/patos-vs-gallinas-ponedoras-comparativa-real.html	Patos ponedores vs. gallinas ponedoras: comparativa	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A310-L143 A237-L231 A308-L241 A305-L251
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	Alimentación de pavos por fases: proteína y aminoácidos	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A311-L143 A238-L319 A255-L329 A354-L339
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	blog/pavos-arranque-primera-semana-temperatura-agua.html	Arranque de pavipollos: temperatura, agua y primeros 14 días	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A312-L143 A238-L315 A076-L325 A040-L335
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	blog/pavos-cama-viruta-humedad-pododermatitis.html	Cama para pavos: viruta, humedad y pododermatitis	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A313-L143 A238-L277 A319-L287 A312-L297
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	blog/pavos-coccidiosis-sintomas-cama-prevencion.html	Coccidiosis en pavipollos: signos, cama y prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A314-L143 A238-L285 A312-L295 A089-L305
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	blog/pavos-comederos-bebederos-altura-desperdicio.html	Comederos y bebederos para pavos: altura y desperdicio	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A315-L143 A238-L237 A311-L247 A313-L257
+/blog/pavos-costes-reales-margen-lote-navidad.html	blog/pavos-costes-reales-margen-lote-navidad.html	Costes reales y margen en un lote de pavos de campaña	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A316-L143 A238-L232 A322-L242 A315-L252
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	Enfermedades respiratorias en pavos: sinusitis y hongos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A317-L143 A238-L299 A314-L309 A358-L319
+/blog/pavos-errores-principiantes-primer-lote.html	blog/pavos-errores-principiantes-primer-lote.html	Los 10 errores más caros en tu primer lote de pavos	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A318-L143 A238-L238 A312-L248 A323-L258
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	blog/pavos-espacio-por-ave-nave-parque-cercado.html	Espacio para pavos por edad: criadora, nave y parque	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A319-L143 A238-L319 A312-L329 A171-L339
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	blog/pavos-estres-calor-verano-ventilacion-agua.html	Pavos en verano: estrés por calor, agua y ventilación	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A320-L143 A238-L245 A315-L255 A319-L265
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	Pastoreo y forraje en pavos: ahorro, grit y rotación	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A321-L143 A238-L237 A311-L247 A323-L257
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	Pavos de pecho ancho vs. razas patrimoniales: comparativa	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A322-L143 A238-L250 A311-L260 A319-L270
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	blog/pavos-histomoniasis-cabeza-negra-prevencion.html	Cabeza negra en pavos: histomoniasis y prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A323-L143 A238-L305 A319-L315 A076-L325
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	blog/pavos-incubacion-28-dias-temperatura-humedad.html	Incubación de huevos de pavo (28 días): calor y humedad	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A324-L143 A238-L257 A312-L267 A329-L277
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	Limpieza y vacío sanitario entre lotes de pavos	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A325-L143 A238-L235 A313-L245 A314-L255
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	Peso semanal y conversión en pavos: cuándo sacrificar	Sí	—	6	0	0	11	1	0	0	A394-L140 A034-L140 A326-L143 A238-L233 A322-L243 A311-L253
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	blog/pavos-picaje-canibalismo-causas-prevencion.html	Picaje y canibalismo en pavos: causas y prevención	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A327-L143 A238-L231 A319-L241 A313-L251
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	blog/pavos-problemas-patas-splay-leg-cojeras.html	Problemas de patas en pavos: splay leg y cojeras	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A328-L143 A238-L230 A312-L240 A313-L250
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	Reproducción de pavos patrimoniales: machos y nidales	Sí	—	6	0	0	11	1	0	0	A394-L140 A033-L140 A329-L143 A238-L246 A324-L256 A319-L266
+/blog/pedidos-semanales-huevos-lista-espera.html	blog/pedidos-semanales-huevos-lista-espera.html	Pedidos semanales de huevos sin quedarte corto	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A274-L142 A274-L199 A355-L209 A275-L219
+/blog/peso-pollos-engorde-seguimiento.html	blog/peso-pollos-engorde-seguimiento.html	Peso en pollos de engorde: cómo controlarlo	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A166-L142 A055-L175 A051-L185 A171-L195
+/blog/picaje-ponedoras.html	blog/picaje-ponedoras.html	Picaje en ponedoras: señales y manejo del gallinero	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A330-L143 A040-L208 A330-L218 A169-L228
+/blog/pienso-casero-gallinas-ponedoras.html	blog/pienso-casero-gallinas-ponedoras.html	Cómo hacer pienso casero para gallinas ponedoras	Sí	—	7	0	0	6	0	0	0	A332-L139 A333-L147 A334-L183 A331-L215 A049-L283 A255-L293 A055-L303
+/blog/pienso-iniciador-pollitos.html	blog/pienso-iniciador-pollitos.html	Pienso iniciador para pollitos: cómo elegirlo	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A335-L142 A092-L190 A050-L200 A049-L210
+/blog/piojos-acaro-rojo-tabla.html	blog/piojos-acaro-rojo-tabla.html	Piojos o ácaro rojo en gallinas, ¿dónde mirar?	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A040-L142 A040-L194 A368-L204 A076-L214
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	Pollo de engorde: peso y consumo semana a semana	Sí	—	9	0	0	6	0	0	0	A341-L139 A342-L146 A339-L192 A338-L203 A337-L210 A340-L227 A055-L276 A051-L286 A045-L296
+/blog/pollos-de-engorde.html	blog/pollos-de-engorde.html	Pollos de engorde	Sí	—	42	0	0	77	1	0	0	A394-L135 A035-L135 A341-L170 A318-L180 A229-L191 A214-L201 A211-L211 A132-L221 A100-L231 A078-L241 A153-L251 A144-L261 A155-L271 A180-L281 A361-L294 A263-L304 A167-L314 A326-L327 A320-L337 A315-L347 A296-L357 A227-L367 A220-L377 A139-L387 A322-L397 A319-L407 A313-L417 A312-L427 A307-L437 A294-L447 A292-L457 A238-L467 A070-L477 A064-L487 A061-L497 A058-L507 A045-L517 A172-L527 A166-L537 A353-L547 A171-L557 A230-L567
+/blog/por-que-canta-gallo.html	blog/por-que-canta-gallo.html	Por qué canta el gallo y cómo planificar su alojamiento	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A343-L142 A251-L189 A207-L199 A203-L209
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	blog/por-que-mis-gallinas-no-ponen-huevos.html	¿Por qué mis gallinas no ponen huevos? Causas y qué revisar	Sí	—	8	0	0	4	0	0	0	A191-L139 A190-L180 A192-L204 A189-L261 A193-L284 A188-L339 A049-L349 A186-L359
+/blog/por-que-no-nacen-errores-incubacion.html	blog/por-que-no-nacen-errores-incubacion.html	Por qué no nacen los pollitos: fallos de incubación y cómo evitarlos	Sí	—	9	0	0	11	1	0	0	A394-L140 A033-L140 A368-L143 A366-L185 A365-L187 A367-L210 A364-L310 A291-L320 A245-L330
+/blog/precio-huevo-5-negocios.html	blog/precio-huevo-5-negocios.html	Precio del huevo y 5 negocios con gallinas	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A345-L142 A359-L190 A191-L200 A161-L210
+/blog/primer-huevo-pollitas-que-esperar.html	blog/primer-huevo-pollitas-que-esperar.html	Primer huevo de tus pollitas: qué esperar	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A257-L142 A259-L179 A280-L189 A087-L199
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	Problemas del gallinero: picaje y humedad	Sí	—	6	0	0	11	1	0	0	A394-L140 A035-L140 A330-L143 A041-L382 A049-L392 A177-L402
+/blog/proteina.html	blog/proteina.html	Guías gratis de proteína y forraje para aves	Sí	—	6	0	0	11	1	0	0	A394-L140 A031-L140 A346-L143 A049-L205 A182-L215 A092-L225
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	blog/puedo-vender-huevos-gallinas-requisitos-paises.html	¿Puedo vender huevos de mis gallinas? Requisitos por país	Sí	—	6	0	0	0	0	0	0	A370-L140 A370-L147 A372-L166 A371-L217 A369-L249 A149-L318
+/blog/pullorosis-tifosis-salmonela.html	blog/pullorosis-tifosis-salmonela.html	Salmonelosis en aves: pullorosis, tifosis y prevención	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A246-L142 A086-L249 A147-L259 A360-L269
+/blog/que-tiene-mi-gallina-guia-sintomas.html	blog/que-tiene-mi-gallina-guia-sintomas.html	¿Qué tiene mi gallina? Guía de síntomas	Sí	Grok / #931	8	0	0	6	0	0	0	A350-L139 A349-L146 A347-L175 A348-L184 A351-L211 A178-L241 A040-L251 A076-L261
+/blog/ratas-gallinero-control-seguro.html	blog/ratas-gallinero-control-seguro.html	Ratas en el gallinero: control sin riesgos	Sí	—	6	0	0	9	1	0	0	A394-L139 A033-L139 A352-L142 A076-L204 A148-L214 A055-L224
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	blog/razas-pollos-engorde-cobb-ross-camperos.html	Razas de pollos de engorde: Cobb, Ross y camperos	Sí	—	6	0	0	9	1	0	0	A394-L139 A034-L139 A353-L142 A051-L194 A055-L204 A167-L214
+/blog/reducir-desperdicio-pienso.html	blog/reducir-desperdicio-pienso.html	Cómo reducir el desperdicio de pienso en el gallinero	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A354-L142 A122-L201 A335-L211 A255-L221
+/blog/registros-granja-avicola.html	blog/registros-granja-avicola.html	Registros en tu granja avícola: qué anotar y por qué	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A355-L142 A357-L207 A345-L217 A153-L227
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	blog/renovar-lotes-ponedoras-pollos-engorde.html	Renovar lotes de ponedoras y engorde: cuándo y cómo	Sí	—	6	0	0	11	1	0	0	A394-L139 A034-L139 A357-L142 A184-L199 A177-L209 A359-L219
+/blog/reposicion-descarte-tras-muda.html	blog/reposicion-descarte-tras-muda.html	Reposición y descarte de gallinas tras la muda	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A359-L142 A345-L223 A267-L233 A191-L243
+/blog/sacrificio-pollos-engorde-casa.html	blog/sacrificio-pollos-engorde-casa.html	Sacrificar pollos de engorde en casa: guía prudente	Sí	—	6	0	0	9	1	0	0	A394-L139 A034-L139 A361-L142 A167-L203 A357-L213 A055-L223
+/blog/salud.html	blog/salud.html	Salud	Sí	—	68	0	0	127	1	0	0	A394-L135 A035-L135 A225-L171 A222-L181 A219-L192 A218-L202 A215-L212 A138-L222 A137-L232 A136-L242 A133-L252 A131-L262 A128-L272 A109-L282 A099-L292 A095-L302 A081-L312 A169-L322 A077-L335 A352-L345 A040-L355 A330-L365 A076-L375 A328-L388 A325-L398 A303-L408 A226-L418 A216-L428 A142-L438 A072-L448 A071-L458 A069-L468 A059-L478 A327-L488 A323-L498 A317-L508 A314-L518 A306-L528 A305-L538 A299-L548 A295-L558 A066-L568 A063-L578 A062-L588 A206-L598 A145-L608 A208-L618 A373-L628 A246-L638 A086-L648 A185-L658 A239-L668 A147-L678 A168-L688 A258-L698 A121-L708 A360-L718 A088-L728 A358-L738 A084-L748 A178-L758 A169-L768 A261-L778 A330-L788 A085-L798 A040-L808 A089-L818 A350-L831
+/blog/sexado-pollitos-gallo-gallina.html	blog/sexado-pollitos-gallo-gallina.html	Cómo saber si un pollito es gallo o gallina	Sí	—	6	0	0	9	1	0	0	A394-L139 A033-L139 A362-L142 A155-L200 A180-L210 A245-L220
+/blog/sobras-cocina-gallinas.html	blog/sobras-cocina-gallinas.html	Sobras de cocina para gallinas: qué dar y qué no	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A054-L142 A053-L173 A196-L183 A055-L193
+/blog/supergusano-zophobas.html	blog/supergusano-zophobas.html	Supergusano para aves, ¿cuánta proteína aporta?	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A363-L142 A346-L194 A240-L204 A170-L214
+/blog/temperatura-humedad-incubar.html	blog/temperatura-humedad-incubar.html	Temperatura y humedad al incubar huevos	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A364-L142 A245-L191 A368-L201 A291-L211
+/blog/ultimos-dias-incubacion-eclosion.html	blog/ultimos-dias-incubacion-eclosion.html	Últimos días de incubación: preparar la eclosión	Sí	—	6	0	0	9	1	0	0	A394-L139 A033-L139 A344-L142 A375-L184 A364-L194 A244-L204
+/blog/vacio-sanitario-gallinero.html	blog/vacio-sanitario-gallinero.html	Vacío sanitario del gallinero entre lotes	Sí	—	6	0	0	9	1	0	0	A394-L139 A033-L139 A077-L142 A076-L187 A085-L197 A352-L207
+/blog/ventilacion-amoniaco-gallinero.html	blog/ventilacion-amoniaco-gallinero.html	Ventilación y amoniaco: tabla para 10, 100 y 1.000 gallinas	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A042-L142 A144-L322 A085-L332 A330-L342
+/blog/viruela-aviar-gallinas.html	blog/viruela-aviar-gallinas.html	Viruela aviar en gallinas: costras, contagio y prevención	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A373-L142 A360-L238 A086-L248 A246-L258
+/blog/vitaminas-suplementos-gallinas.html	blog/vitaminas-suplementos-gallinas.html	¿Necesitan vitaminas extra las gallinas ponedoras?	Sí	—	6	0	0	9	1	0	0	A394-L139 A031-L139 A374-L142 A055-L197 A049-L207 A255-L217
+/blog/volteo-huevos-incubadora.html	blog/volteo-huevos-incubadora.html	Volteo de huevos: cada cuánto girarlos y cuándo parar	Sí	—	6	0	0	11	1	0	0	A394-L139 A033-L139 A375-L142 A364-L181 A291-L191 A368-L201
+/blog/yema-naranja-que-darles.html	blog/yema-naranja-que-darles.html	Yema naranja: qué darles a tus gallinas y en qué cantidad	Sí	—	6	0	0	11	1	0	0	A394-L139 A031-L139 A196-L142 A196-L172 A053-L182 A153-L192
+/calculadora-eclosion.html	calculadora-eclosion.html	Calculadora de fecha de eclosión	No	—	0	0	0	0	0	0	0	—
+/calculadora-espacio.html	calculadora-espacio.html	Calculadora de espacio por ave	No	—	0	0	0	0	0	0	0	—
+/calculadora-pienso.html	calculadora-pienso.html	Calculadora de coste de pienso	No	—	0	0	0	0	0	0	0	—
+/calculadora.html	calculadora.html	Calculadora de rentabilidad del lote	Sí	—	2	0	0	3	1	0	0	A394-L134 A033-L134
+/calculadora/	calculadora/index.html	Calculadora de rentabilidad | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/calculadoras.html	calculadoras.html	Coste por docena, espacio y nacimiento	Sí	—	2	0	0	3	1	0	0	A394-L133 A033-L133
+/comparativas.html	comparativas.html	Comparativas de razas de gallinas	Sí	—	0	0	0	0	0	0	0	—
+/concurso.html	concurso.html	Concurso retirado	No	—	0	0	0	0	0	0	0	—
+/condiciones-venta.html	condiciones-venta.html	Condiciones de venta	Sí	—	0	0	0	0	0	0	0	—
+/contacto.html	contacto.html	Contacto	Sí	#929	0	0	0	0	0	0	0	—
+/cookies.html	cookies.html	Política de cookies	Sí	—	0	0	0	0	0	0	0	—
+/criaderos.html	criaderos.html	Criaderos y proveedores de aves y huevos fértiles por país	Sí	—	0	0	0	0	0	0	0	—
+/cuenta.html	cuenta.html	Mi cuenta	No	—	0	0	0	0	0	0	0	—
+/curso.html	curso.html	Curso de avicultura gratis	Sí	—	2	0	0	3	1	0	0	A394-L138 A033-L138
+/curso/	curso/index.html	Curso de avicultura gratis | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/datos-del-lote/	datos-del-lote/index.html	Datos del lote avícola	Sí	—	0	0	0	0	0	0	0	—
+/descargas/	descargas/index.html	Hojas de registro gratis	Sí	—	0	0	0	0	0	0	0	—
+/ebooks.html	ebooks.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/ebooks/	ebooks/index.html	Ebooks de Granja Rentable	Sí	—	28	0	0	21	7	0	0	A012-L196 A021-L197 A018-L198 A003-L199 A009-L200 A015-L201 A006-L202 A407-L220 A019-L237 A020-L238 A406-L254 A016-L271 A017-L272 A405-L286 A010-L303 A011-L305 A404-L319 A001-L336 A002-L337 A378-L350 A007-L365 A008-L366 A381-L379 A013-L394 A014-L395 A377-L408 A004-L423 A005-L424
+/enfermedades.html	enfermedades.html	Enfermedades de gallinas y pollos	Sí	—	0	0	0	0	0	0	0	—
+/enfermedades/acaro-rojo.html	enfermedades/acaro-rojo.html	Ácaro rojo y piojos	Sí	—	0	0	0	0	0	0	0	—
+/enfermedades/bronquitis.html	enfermedades/bronquitis.html	Bronquitis infecciosa	No	—	0	0	0	0	0	0	0	—
+/enfermedades/carencias.html	enfermedades/carencias.html	Carencias nutricionales | Enfermedades | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/enfermedades/categoria/carencias.html	enfermedades/categoria/carencias.html	Carencias nutricionales	No	—	0	0	0	0	0	0	0	—
+/enfermedades/categoria/digestivas.html	enfermedades/categoria/digestivas.html	Digestivas	No	—	0	0	0	0	0	0	0	—
+/enfermedades/categoria/parasitarias.html	enfermedades/categoria/parasitarias.html	Parásitos	No	—	0	0	0	0	0	0	0	—
+/enfermedades/categoria/patas.html	enfermedades/categoria/patas.html	Patas y piel	No	—	0	0	0	0	0	0	0	—
+/enfermedades/categoria/pollitos.html	enfermedades/categoria/pollitos.html	Pollitos	No	—	0	0	0	0	0	0	0	—
+/enfermedades/categoria/puesta.html	enfermedades/categoria/puesta.html	Problemas de puesta	No	—	0	0	0	0	0	0	0	—
+/enfermedades/categoria/respiratorias.html	enfermedades/categoria/respiratorias.html	Respiratorias	No	—	0	0	0	0	0	0	0	—
+/enfermedades/categoria/viricas.html	enfermedades/categoria/viricas.html	Víricas graves de declaración obligatoria	No	—	0	0	0	0	0	0	0	—
+/enfermedades/coccidiosis.html	enfermedades/coccidiosis.html	Coccidiosis	Sí	—	0	0	0	0	0	0	0	—
+/enfermedades/coriza.html	enfermedades/coriza.html	Coriza infecciosa	Sí	—	0	0	0	0	0	0	0	—
+/enfermedades/digestivas.html	enfermedades/digestivas.html	Problemas digestivos | Enfermedades | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/enfermedades/gripe-aviar.html	enfermedades/gripe-aviar.html	Gripe aviar	No	—	0	0	0	0	0	0	0	—
+/enfermedades/huevo-retenido.html	enfermedades/huevo-retenido.html	Huevo retenido | Enfermedades | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/enfermedades/	enfermedades/index.html	Enfermedades de gallinas y pollos | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/enfermedades/lombrices.html	enfermedades/lombrices.html	Lombrices	No	—	0	0	0	0	0	0	0	—
+/enfermedades/marek.html	enfermedades/marek.html	Marek	No	—	0	0	0	0	0	0	0	—
+/enfermedades/micoplasma.html	enfermedades/micoplasma.html	Micoplasma	No	—	0	0	0	0	0	0	0	—
+/enfermedades/newcastle.html	enfermedades/newcastle.html	Newcastle	No	—	0	0	0	0	0	0	0	—
+/enfermedades/parte-observacion-lote.html	enfermedades/parte-observacion-lote.html	Parte de observación del lote	No	—	0	0	0	0	0	0	0	—
+/enfermedades/piojos.html	enfermedades/piojos.html	Piojos y otros ácaros | Enfermedades | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/enfermedades/pododermatitis.html	enfermedades/pododermatitis.html	Pododermatitis | Enfermedades | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/enfermedades/pollitos.html	enfermedades/pollitos.html	Problemas de los pollitos | Enfermedades | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/enfermedades/prolapso.html	enfermedades/prolapso.html	Prolapso | Enfermedades | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/enfermedades/sarna-patas.html	enfermedades/sarna-patas.html	Sarna de las patas | Enfermedades | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/examen-final.html	examen-final.html	🎓 Examen final del curso	No	—	0	0	0	0	0	0	0	—
+/faq.html	faq.html	Preguntas frecuentes	Sí	—	2	0	0	3	1	0	0	A394-L136 A033-L136
+/guia-empezar.html	guia-empezar.html	Cómo empezar una granja de gallinas	Sí	—	2	0	0	3	1	0	0	A394-L184 A033-L184
+/guia-espacio.html	guia-espacio.html	Cuánto espacio necesita cada ave	Sí	—	2	0	0	3	1	0	0	A394-L134 A033-L134
+/guia-incubadora.html	guia-incubadora.html	Qué incubadora y cuántos días	Sí	—	2	0	0	3	1	0	0	A394-L134 A033-L134
+/guias.html	guias.html	Encuentra la guía que necesita tu granja.	Sí	—	2	0	0	3	1	0	0	A394-L147 A033-L147
+/hoja-registro-puesta.html	hoja-registro-puesta.html	Hoja de registro de puesta y pienso	Sí	—	0	0	0	0	0	0	0	—
+/incubadora/	incubadora/index.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/	index.html	Empieza tu granjacon las cuentas claras.	Sí	—	31	0	5	25	2	0	1	A393-L159 A030-L161 A387-L181 A390-L191 A391-L201 A384-L211 A388-L213 A385-L220 A386-L228 A413-L231 A392-L232 A389-L233 A394-L238 A035-L238 A380-L318 A383-L319 A382-L320 A376-L321 A378-L322 A381-L323 A377-L324 A418-L378 A288-L400 A336-L410 A370-L410 A350-L410 A194-L415 A048-L416 A146-L417 A035C-L426 A031C-L426 A032C-L426 A034C-L426 A033C-L426 A394-L426 A035-L426
+/juegos.html	juegos.html	Juegos y preguntas de avicultura	No	—	0	0	0	0	0	0	0	—
+/juegos/	juegos/index.html	Juegos de avicultura | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l01/	l01/index.html	L01. Cómo empezar | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l02/	l02/index.html	L02. Espacio y tipo de granja | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l03/	l03/index.html	L03. La incubadora | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l04a/	l04a/index.html	L04A. Pollos de engorde (1) | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l04b/	l04b/index.html	L04B. Pollos de engorde (2) | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l05a/	l05a/index.html	L05A. Gallinas ponedoras (1): de la pollita a la puesta | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l05b/	l05b/index.html	L05B. Gallinas ponedoras (2): producción, huevo, cama, limpieza y plagas | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l05c/	l05c/index.html	L05C. Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l06a/	l06a/index.html	L06A. Gallos y genética (1): el gallo, el sexado, el manejo y la fertilidad | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l06b/	l06b/index.html	L06B. Gallos y genética (2): genética fácil y selección de reproductores | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/l06c/	l06c/index.html	L06C. Gallos y genética (3): sistemas de cría, consanguinidad, razas autóctonas y venta | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/leccion.html	leccion.html	Lección	No	—	0	0	0	0	0	0	0	—
+/lecciones/l01.html	lecciones/l01.html	L01 Cómo empezar: elige a qué dedicarte (carne, huevos o genética)	Sí	—	2	0	0	3	1	0	0	A394-L180 A033-L180
+/lecciones/l02.html	lecciones/l02.html	L02 Tipos de explotación y espacio: cómo debe ser tu granja según tu presupuesto	Sí	—	2	0	0	3	1	0	0	A394-L119 A033-L119
+/lecciones/l03.html	lecciones/l03.html	L03 La incubadora: qué tipo necesitas según tu presupuesto y tu granja	Sí	—	2	0	0	3	1	0	0	A394-L119 A033-L119
+/lecciones/l04a.html	lecciones/l04a.html	L04A Pollos de engorde (1): preparación, temperatura, alimento y manejo	Sí	—	2	0	0	3	1	0	0	A394-L119 A034-L119
+/lecciones/l04b.html	lecciones/l04b.html	L04B Pollos de engorde (2): amoníaco, bioseguridad, depredadores, enfermedades y vacunas	Sí	—	2	0	0	3	1	0	0	A394-L119 A034-L119
+/lecciones/l05a.html	lecciones/l05a.html	L05A Gallinas ponedoras (1): de la pollita a la puesta	No	#929	0	0	0	0	0	0	0	—
+/lecciones/l05b.html	lecciones/l05b.html	L05B Gallinas ponedoras (2): producción, huevo, cama, limpieza y plagas	No	#929	0	0	0	0	0	0	0	—
+/lecciones/l05c.html	lecciones/l05c.html	L05C. Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas	No	—	0	0	0	0	0	0	0	—
+/lecciones/l06a.html	lecciones/l06a.html	L06A. Gallos y genética (1): el gallo, el sexado, el manejo y la fertilidad	No	—	0	0	0	0	0	0	0	—
+/lecciones/l06b.html	lecciones/l06b.html	L06B. Gallos y genética (2): genética fácil y selección de reproductores	No	—	0	0	0	0	0	0	0	—
+/lecciones/l06c.html	lecciones/l06c.html	L06C. Gallos y genética (3): sistemas de cría, consanguinidad, razas autóctonas y venta	No	—	0	0	0	0	0	0	0	—
+/lista.html	lista.html	Lista y calendario, a cambio del correo	No	—	0	0	0	0	0	0	0	—
+/material-profesional/alimentacion-automatica.html	material-profesional/alimentacion-automatica.html	Alimentación automática de nave: silo y platos	Sí	—	1	0	0	2	0	0	0	A052-L208
+/medir/desperdicio-pienso.html	medir/desperdicio-pienso.html	Desperdicio de pienso	No	—	0	0	0	0	0	0	0	—
+/medir/ventilacion-avicola.html	medir/ventilacion-avicola.html	Ventilación del gallinero	No	—	0	0	0	0	0	0	0	—
+/normativa-avicola/index.html	normativa-avicola/index.html	Normativa avícola por país y escala	Sí	—	0	0	0	0	0	0	0	—
+/noticias/america-328-millones-aves-noviembre.html	noticias/america-328-millones-aves-noviembre.html	América perdió 3,28 millones de aves en noviembre	Sí	—	1	0	0	0	0	0	0	A281-L136
+/noticias/ayudas-salmonela-andalucia.html	noticias/ayudas-salmonela-andalucia.html	Ayudas de salmonela en Andalucía: hasta 18 € por analítica	Sí	—	1	0	0	0	0	0	0	A282-L136
+/noticias/gripe-aviar-nuevas-zonas.html	noticias/gripe-aviar-nuevas-zonas.html	Cambian las zonas de riesgo y vigilancia por gripe aviar	Sí	—	1	0	0	0	0	0	0	A284-L136
+/noticias/gripe-aviar-santona.html	noticias/gripe-aviar-santona.html	Gripe aviar H5N1 en Santoña: aviso a los gallineros	Sí	—	1	0	0	0	0	0	0	A283-L136
+/noticias/huevo-colombia-carton-barato.html	noticias/huevo-colombia-carton-barato.html	Colombia: el cartón de huevos barato subió un 29 %	Sí	—	1	0	0	0	0	0	0	A285-L136
+/noticias/huevo-mexico-navidad.html	noticias/huevo-mexico-navidad.html	El huevo llega a 50 pesos el kilo en México	Sí	—	1	0	0	0	0	0	0	A286-L136
+/noticias/	noticias/index.html	Noticias de avicultura	Sí	—	10	0	0	0	0	0	1	A288-L138 A281-L147 A287-L156 A290-L165 A289-L174 A283-L183 A285-L192 A284-L201 A286-L210 A282-L219
+/noticias/los-angeles-gripe-aviar-mercados.html	noticias/los-angeles-gripe-aviar-mercados.html	Gripe aviar H5 en mercados de Los Ángeles	Sí	—	1	0	0	0	0	0	0	A287-L136
+/noticias/peru-ecuador-lluvias-granjas.html	noticias/peru-ecuador-lluvias-granjas.html	Huaicos y lluvias aíslan granjas en Perú y Ecuador	Sí	—	1	0	0	0	0	0	1	A288-L136
+/noticias/pollitas-record-minimo.html	noticias/pollitas-record-minimo.html	Las pollitas de puesta caen al mínimo desde 1986	Sí	—	1	0	0	0	0	0	0	A289-L136
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	noticias/yucatan-fin-cuarentena-gripe-aviar.html	Yucatán cierra el brote de gripe aviar AH5N1	Sí	—	1	0	0	0	0	0	0	A290-L136
+/panel.html	panel.html	Panel privado	No	—	0	0	0	0	0	0	0	—
+/pollos-engorde.html	pollos-engorde.html	Pollos de engorde	Sí	—	8	0	0	0	0	0	0	A401-L245 A396-L256 A395-L267 A399-L278 A397-L289 A398-L300 A403-L311 A400-L322
+/pollos/arbor-acres-plus.html	pollos/arbor-acres-plus.html	Pollo Arbor Acres Plus	Sí	—	1	0	0	0	0	0	0	A395-L162
+/pollos/cobb-500.html	pollos/cobb-500.html	Pollo Cobb 500	Sí	—	1	0	0	0	0	0	0	A396-L162
+/pollos/hubbard-efficiency-plus.html	pollos/hubbard-efficiency-plus.html	Pollo Hubbard Efficiency Plus	Sí	—	1	0	0	0	0	0	0	A397-L162
+/pollos/hubbard-redbro-ja57.html	pollos/hubbard-redbro-ja57.html	Pollo Hubbard Redbro y JA57 (gama Premium)	Sí	—	1	0	0	0	0	0	0	A398-L162
+/pollos/	pollos/index.html	Pollos de engorde | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/pollos/indian-river.html	pollos/indian-river.html	Pollo Indian River	Sí	—	1	0	0	0	0	0	0	A399-L162
+/pollos/kuroiler.html	pollos/kuroiler.html	Pollo Kuroiler	Sí	—	1	0	0	0	0	0	0	A400-L162
+/pollos/ross-708.html	pollos/ross-708.html	Pollo Ross 708	Sí	—	1	0	0	0	0	0	0	A401-L162
+/pollos/sasso.html	pollos/sasso.html	Pollo Sasso (Hendrix Genetics)	Sí	—	2	0	0	0	0	0	0	A403-L180 A402-L184
+/precios.html	precios.html	Precio del huevo por país: cuánto cuesta la docena	Sí	—	0	0	0	0	0	0	0	—
+/preguntas.html	preguntas.html	Preguntas de avicultura	No	—	0	0	0	0	0	0	0	—
+/preguntas/	preguntas/index.html	Preguntas de avicultura | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/premium.html	premium.html	Tu granja, con orientación por escrito.	Sí	—	0	0	0	0	0	0	0	—
+/privacidad.html	privacidad.html	Política de privacidad	Sí	—	0	0	0	0	0	0	0	—
+/producto/alfombrilla.html	producto/alfombrilla.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/anillas.html	producto/anillas.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/app-pollos-engorde.html	producto/app-pollos-engorde.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/bascula.html	producto/bascula.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/bebedero-campana.html	producto/bebedero-campana.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/bombilla.html	producto/bombilla.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/comedero-tolva.html	producto/comedero-tolva.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/comedero.html	producto/comedero.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/corralito.html	producto/corralito.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/criadora-calor.html	producto/criadora-calor.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/curso-avicultura.html	producto/curso-avicultura.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/ebook-guia-avicultura.html	producto/ebook-guia-avicultura.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/incubadora-24egg-dual.html	producto/incubadora-24egg-dual.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/incubadora-wonegg-48.html	producto/incubadora-wonegg-48.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/	producto/index.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/medidorph.html	producto/medidorph.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/suplemento.html	producto/suplemento.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/producto/termohigrometro.html	producto/termohigrometro.html	Ebooks · Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/quienes-somos.html	quienes-somos.html	Quiénes somos	Sí	—	0	0	0	0	0	0	0	—
+/razas.html	razas.html	Razas de gallinas, gallos y pollos de engorde	Sí	—	69	0	0	3	1	0	2	A394-L162 A033-L162 A038-L237 A408-L409 A409-L421 A410-L433 A412-L446 A414-L458 A415-L470 A416-L482 A417-L494 A420-L506 A421-L518 A422-L530 A423-L542 A424-L554 A425-L566 A426-L579 A427-L591 A428-L603 A429-L616 A430-L628 A433-L640 A434-L652 A435-L664 A437-L676 A438-L688 A439-L700 A446-L713 A440-L726 A443-L738 A447-L751 A444-L764 A461-L776 A472-L789 A445-L802 A454-L815 A449-L827 A450-L839 A455-L851 A456-L863 A457-L875 A458-L888 A459-L900 A462-L913 A463-L926 A464-L938 A465-L950 A466-L963 A467-L975 A469-L988 A470-L1001 A471-L1013 A473-L1025 A475-L1037 A476-L1049 A477-L1061 A448-L1073 A478-L1086 A479-L1098 A481-L1111 A482-L1124 A483-L1136 A452-L1148 A463-L1168 A412-L1175 A453-L1204 A451-L1231 A474-L1246
+/razas/ameraucana.html	razas/ameraucana.html	Gallina Ameraucana	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L196 A039-L197 A408-L199
+/razas/ancona.html	razas/ancona.html	Gallina Ancona	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L197 A037-L198 A409-L200
+/razas/andaluza-azul.html	razas/andaluza-azul.html	Gallina Andaluza azul	Sí	—	5	0	0	3	1	0	0	A394-L163 A033-L163 A036-L201 A037-L202 A410-L204
+/razas/araucana.html	razas/araucana.html	Gallina Araucana	Sí	—	6	0	0	3	1	0	0	A394-L163 A031-L163 A036-L201 A039-L202 A412-L204 A411-L212
+/razas/australorp.html	razas/australorp.html	Gallina Australorp	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L201 A039-L202 A414-L204
+/razas/ayam-cemani.html	razas/ayam-cemani.html	Gallina Ayam Cemani	Sí	—	5	0	0	3	1	0	0	A394-L163 A033-L163 A036-L201 A039-L202 A415-L204
+/razas/barnevelder.html	razas/barnevelder.html	Gallina Barnevelder	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L201 A037-L202 A416-L204
+/razas/bielefelder.html	razas/bielefelder.html	Gallina Bielefelder	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L198 A037-L199 A417-L201
+/razas/brahma.html	razas/brahma.html	Gallina Brahma	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L201 A039-L202 A420-L204
+/razas/bresse.html	razas/bresse.html	Gallina Bresse	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L187 A037-L188 A421-L190
+/razas/buckeye.html	razas/buckeye.html	Gallina Buckeye	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L198 A037-L199 A422-L201
+/razas/canela-preta.html	razas/canela-preta.html	Gallina Canela-Preta	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L195 A037-L196 A423-L198
+/razas/caneluda-do-catole.html	razas/caneluda-do-catole.html	Gallina Caneluda do Catolé	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L195 A037-L196 A424-L198
+/razas/castellana-negra.html	razas/castellana-negra.html	Gallina Castellana negra	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L200 A037-L201 A425-L203
+/razas/chantecler.html	razas/chantecler.html	Gallina Chantecler	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L198 A037-L199 A426-L201
+/razas/cochinchina.html	razas/cochinchina.html	Gallina Cochinchina	Sí	—	5	0	0	3	1	0	0	A394-L163 A033-L163 A036-L202 A037-L203 A427-L205
+/razas/combatiente-espanol.html	razas/combatiente-espanol.html	Gallina Combatiente español	Sí	—	5	0	0	3	1	0	0	A394-L163 A033-L163 A036-L197 A037-L198 A428-L200
+/razas/cornish.html	razas/cornish.html	Cornish: la robusta de carne, en versión Dark	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L198 A037-L199 A429-L201
+/razas/cream-legbar.html	razas/cream-legbar.html	Gallina Cream Legbar	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L200 A037-L201 A430-L203
+/razas/cubalaya.html	razas/cubalaya.html	Cubalaya: la cubana de cola larga y muchos colores	Sí	—	7	0	0	3	1	0	0	A394-L163 A033-L163 A036-L198 A037-L199 A433-L201 A431-L209 A432-L213
+/razas/cuello-desnudo.html	razas/cuello-desnudo.html	Gallina Cuello desnudo	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L200 A037-L201 A434-L203
+/razas/delaware.html	razas/delaware.html	Delaware: la blanca americana	Sí	—	6	0	0	3	1	0	0	A394-L163 A034-L163 A036-L198 A037-L199 A435-L201 A436-L209
+/razas/dominique.html	razas/dominique.html	Gallina Dominique	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L197 A037-L198 A437-L200
+/razas/dorking.html	razas/dorking.html	Gallina Dorking	Sí	—	5	0	0	3	1	0	1	A394-L163 A034-L163 A036-L198 A037-L199 A438-L201
+/razas/eivissenca.html	razas/eivissenca.html	Gallina Eivissenca	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L200 A037-L201 A439-L203
+/razas/espanola-cara-blanca.html	razas/espanola-cara-blanca.html	Gallina Española cara blanca	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L189 A037-L190 A440-L192
+/razas/euskal-oiloa.html	razas/euskal-oiloa.html	Euskal Oiloa: la gallina vasca, en rojo, blanco y negro	Sí	—	7	0	0	3	1	0	1	A394-L163 A031-L163 A036-L198 A037-L199 A443-L201 A441-L209 A442-L213
+/razas/faverolles.html	razas/faverolles.html	Gallina Faverolles	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L200 A037-L201 A444-L203
+/razas/galina-de-mos.html	razas/galina-de-mos.html	Galiña de Mos: la rubia gallega de Fontefiz	Sí	—	6	0	0	3	1	0	0	A394-L163 A034-L163 A036-L198 A037-L199 A461-L201 A460-L209
+/razas/gallina-del-sobrarbe.html	razas/gallina-del-sobrarbe.html	Gallina del Sobrarbe	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L199 A037-L200 A445-L202
+/razas/gallina-empordanesa.html	razas/gallina-empordanesa.html	Gallina Empordanesa	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L194 A037-L195 A446-L197
+/razas/gallina-extremena-azul.html	razas/gallina-extremena-azul.html	Gallina Extremeña Azul	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L192 A037-L193 A447-L195
+/razas/gallina-surena.html	razas/gallina-surena.html	Gallina Sureña	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L196 A037-L197 A448-L199
+/razas/hamburgo.html	razas/hamburgo.html	Gallina Hamburgo	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L200 A037-L201 A449-L203
+/razas/houdan.html	razas/houdan.html	Gallina Houdan	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L197 A037-L198 A450-L200
+/razas/huevos-por-color.html	razas/huevos-por-color.html	Huevos por color	Sí	—	7	0	0	3	1	0	0	A394-L141 A031-L141 A408-L171 A416-L203 A414-L220 A415-L255 A409-L284
+/razas/indio-gigante.html	razas/indio-gigante.html	Gallina Índio Gigante	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L197 A037-L198 A452-L200
+/razas/islandesa.html	razas/islandesa.html	Gallina islandesa	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L197 A037-L198 A454-L200
+/razas/jersey-giant.html	razas/jersey-giant.html	Gallina Jersey Giant	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L201 A037-L202 A455-L204
+/razas/leghorn.html	razas/leghorn.html	Gallina Leghorn	Sí	—	5	0	0	3	1	0	0	A394-L181 A031-L181 A036-L219 A039-L220 A456-L222
+/razas/mallorquina.html	razas/mallorquina.html	Gallina Mallorquina	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L201 A037-L202 A457-L204
+/razas/marans.html	razas/marans.html	Gallina Marans	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L200 A039-L201 A458-L203
+/razas/mejores-razas-clima-calido.html	razas/mejores-razas-clima-calido.html	Mejores razas de gallinas para clima cálido	Sí	—	14	0	0	3	1	0	0	A394-L141 A031-L141 A434-L164 A433-L176 A472-L188 A479-L200 A462-L212 A410-L224 A467-L236 A459-L248 A456-L260 A415-L272 A449-L284 A463-L296
+/razas/mejores-razas-doble-proposito.html	razas/mejores-razas-doble-proposito.html	Mejores razas de gallinas de doble propósito	Sí	—	10	0	0	3	1	0	0	A394-L141 A034-L141 A473-L160 A478-L174 A470-L188 A483-L202 A416-L216 A414-L230 A463-L244 A464-L258
+/razas/mejores-razas-patio-pequeno.html	razas/mejores-razas-patio-pequeno.html	Mejores razas de gallinas para patio pequeño	Sí	—	8	0	0	3	1	0	0	A394-L141 A033-L141 A477-L158 A475-L171 A476-L184 A470-L197 A464-L210 A483-L223
+/razas/menorquina.html	razas/menorquina.html	Gallina Menorquina	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L201 A037-L202 A459-L204
+/razas/murciana.html	razas/murciana.html	Gallina Murciana	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L199 A037-L200 A462-L202
+/razas/new-hampshire.html	razas/new-hampshire.html	New Hampshire: gallinas y gallos	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L202 A037-L203 A463-L205
+/razas/orpington.html	razas/orpington.html	Gallina Orpington	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L202 A039-L203 A464-L205
+/razas/pedresa.html	razas/pedresa.html	Gallina Pedresa	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L200 A037-L201 A465-L203
+/razas/peloco.html	razas/peloco.html	Gallina Peloco	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L195 A037-L196 A466-L198
+/razas/penedesenca.html	razas/penedesenca.html	Penedesenca: la negra catalana de la Fira del Gall	Sí	—	6	0	0	3	1	0	0	A394-L163 A031-L163 A036-L198 A037-L199 A467-L201 A468-L209
+/razas/pita-pinta-asturiana.html	razas/pita-pinta-asturiana.html	Pita Pinta Asturiana: la moteada de Asturias	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L199 A037-L200 A469-L202
+/razas/plymouth-rock.html	razas/plymouth-rock.html	Gallina Plymouth Rock	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L202 A037-L203 A470-L205
+/razas/polaca.html	razas/polaca.html	Gallina polaca (Polish)	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L198 A037-L199 A471-L201
+/razas/prat.html	razas/prat.html	Gallina del Prat	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L199 A037-L200 A472-L202
+/razas/rhode-island-red.html	razas/rhode-island-red.html	Gallina Rhode Island Red	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L202 A039-L203 A473-L205
+/razas/sebright.html	razas/sebright.html	Gallina Sebright	Sí	—	5	0	0	3	1	0	0	A394-L163 A033-L163 A036-L196 A037-L197 A475-L199
+/razas/sedosa-silkie.html	razas/sedosa-silkie.html	Gallina Sedosa (Silkie)	Sí	—	5	0	0	3	1	0	0	A394-L163 A033-L163 A036-L201 A039-L202 A476-L204
+/razas/serama.html	razas/serama.html	Gallina Serama	Sí	—	5	0	0	3	1	0	0	A394-L163 A033-L163 A036-L197 A037-L198 A477-L200
+/razas/sussex.html	razas/sussex.html	Gallina Sussex	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L202 A039-L203 A478-L205
+/razas/utrerana.html	razas/utrerana.html	Utrerana: la andaluza negra y perdiz	Sí	—	6	0	0	3	1	0	0	A394-L163 A031-L163 A036-L198 A037-L199 A479-L201 A480-L209
+/razas/valenciana-chulilla.html	razas/valenciana-chulilla.html	Gallina Valenciana de Chulilla	Sí	—	5	0	0	3	1	0	0	A394-L163 A031-L163 A036-L192 A037-L193 A481-L195
+/razas/welsummer.html	razas/welsummer.html	Gallina Welsummer	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L200 A037-L201 A482-L203
+/razas/wyandotte.html	razas/wyandotte.html	Gallina Wyandotte	Sí	—	5	0	0	3	1	0	0	A394-L163 A034-L163 A036-L200 A037-L201 A483-L203
+/recomendados/	recomendados/index.html	Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/registro-codorniz-carne.html	registro-codorniz-carne.html	Registro de codornices para carne	No	—	0	0	0	0	0	0	0	—
+/registro-codorniz-huevos.html	registro-codorniz-huevos.html	Registro de codornices para huevos	No	—	0	0	0	0	0	0	0	—
+/registro.html	registro.html	Crea tu cuenta o inicia sesión	No	—	0	0	0	0	0	0	0	—
+/registro/	registro/index.html	Regístrate | Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/test-razas.html	test-razas.html	¿Qué raza te conviene?	Sí	—	0	0	0	0	0	0	0	—
+/tienda.html	tienda.html	Guías de Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/videos.html	videos.html	Videos del canal	Sí	—	0	0	0	0	0	0	0	—
+/whatsapp/	whatsapp/index.html	WhatsApp Granja Rentable	No	—	0	0	0	0	0	0	0	—
+/youtube/alimentacion.html	youtube/alimentacion.html	Pon en práctica lo que viste sobre alimentación	Sí	—	0	0	0	0	0	0	0	—
+/youtube/costes.html	youtube/costes.html	Calcula con los datos de tu granja	Sí	—	0	0	0	0	0	0	0	—
+/youtube/incubacion.html	youtube/incubacion.html	Si el vídeo era de incubar huevos	Sí	—	0	0	0	0	0	0	0	—
+/youtube/	youtube/index.html	El recurso de cada vídeo	Sí	—	0	0	0	0	0	0	0	—
+/youtube/puesta.html	youtube/puesta.html	Si el vídeo era de gallinas que no ponen	Sí	—	0	0	0	0	0	0	0	—
+/zona-academica-avicola/	zona-academica-avicola/index.html	Zona académica de avicultura	Sí	—	0	0	0	0	0	0	0	—

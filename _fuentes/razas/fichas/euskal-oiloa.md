@@ -49,7 +49,7 @@ Doble aptitud con acento en el huevo: es la ponedora campera por excelencia entr
 
 ## Curiosidades
 
-«Euskal Oiloa» significa, sencillamente, «gallina vasca»; sus variedades se nombran en euskera —gorria, zilarra, beltza— y cada una tiene sus concursos en las ferias vascas; y la foto de grupo de esta ficha, con un gallo rojo y cinco gallinas bajo un árbol, muestra bien el grupo.
+«Euskal Oiloa» significa, sencillamente, «gallina vasca»; sus variedades se nombran en euskera —gorria, zilarra, beltza— y cada una tiene sus concursos en las ferias vascas; y la foto de grupo de esta ficha, con un gallo rojo y cuatro gallinas bajo un árbol, muestra bien el grupo.
 
 ## Fotos
 
