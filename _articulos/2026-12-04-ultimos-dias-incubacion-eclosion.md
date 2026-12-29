@@ -9,6 +9,7 @@ borrador: false
 imagen: "img/blog/por-que-no-nacen-errores-incubacion.webp"
 imagen_og: "img/blog/por-que-no-nacen-errores-incubacion-og.webp"
 imagen_alt: "Huevos en la bandeja de una incubadora en los últimos días antes de la eclosión"
+imagen_og_alt: "Gallina marrón junto a un nido de paja con varios huevos"
 relacionados:
   - volteo-huevos-incubadora
   - temperatura-humedad-incubar

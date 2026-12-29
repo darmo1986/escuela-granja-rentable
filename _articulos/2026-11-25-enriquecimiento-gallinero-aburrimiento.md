@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/enriquecimiento-gallinero-aburrimiento.webp"
 imagen_og: "img/blog/enriquecimiento-gallinero-aburrimiento-og.webp"
 imagen_alt: "Gallinas picoteando paja y bañándose en polvo dentro de un corral amplio con perchas de madera"
+imagen_og_alt: "Gallina marrón dándose un baño de polvo en la tierra"
 actualizado: 2026-12-18
 fuentes:
   - "Virginia Tech Extension — How Environmental Enrichments in Chicken Houses Can Benefit Producers — https://www.pubs.ext.vt.edu/APSC/apsc-245.html"
