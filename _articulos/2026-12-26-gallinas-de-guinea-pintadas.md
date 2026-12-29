@@ -13,6 +13,7 @@ nivel: todos
 fecha: 2026-12-26
 actualizado: 2026-12-26
 borrador: false
+video: EjaO1wXMlWM
 imagen: img/blog/pintadas-guardianas.webp
 imagen_og: img/blog/pintadas-guardianas-og.webp
 imagen_alt: "Gallina de Guinea o pintada de plumaje gris moteado paseando por un jardín verde con flores"

@@ -5,6 +5,7 @@ descripcion: "Distingue el calcio para la puesta del grit insoluble y revisa cu√
 categoria: "alimentacion"
 fecha: "2026-11-07"
 borrador: false
+video: 1VX4UceaQDw
 imagen: "img/blog/alimento-casero-vs-balanceado.webp"
 imagen_og: "img/blog/alimento-casero-vs-balanceado-og.webp"
 imagen_alt: "Gallina marr√≥n junto a un comedero con grano y verduras en una granja"
