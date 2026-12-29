@@ -490,6 +490,26 @@ body:has(#cookie-banner) .wa-float { bottom: 104px; }
 }
 #cookie-note .btn { min-height: 40px; padding: 6px 14px; font-size: .92rem; }
 
+#cookie-prefs {
+  width: min(32rem, calc(100% - 2rem));
+  max-height: 85vh;
+  overflow: auto;
+  margin: auto;
+  padding: clamp(1rem, 4vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+#cookie-prefs::backdrop { background: rgba(15, 35, 18, .56); }
+#cookie-prefs h2 { margin: 0; font-size: 1.35rem; color: var(--gd); }
+#cookie-prefs p { margin: .85rem 0; line-height: 1.55; }
+#cookie-prefs a { text-decoration: underline; }
+#cookie-prefs .btn { margin: .25rem .4rem .25rem 0; max-width: 100%; white-space: normal; }
+#cookie-prefs [hidden] { display: none; }
+#cookie-prefs :focus-visible { outline: 3px solid var(--gm); outline-offset: 3px; }
+
 .gr-banner-foto{margin:1rem 0}
 .gr-banner-foto img{display:block;width:100%;height:auto;border-radius:12px}
 .gr-cta-guia{margin:.4rem 0 1rem}

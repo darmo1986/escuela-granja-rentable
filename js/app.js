@@ -256,83 +256,59 @@ window.addEventListener('storage',e=>{
   if(!accepted){retirarPiloto();window.__adsLoaded=0;document.documentElement.classList.remove('ad-ok');if(window.__grAdTagStarted)location.reload();}
 });
 arrancarAnuncios();
+/* El panel informa. Solo la CMP puede recoger o retirar el consentimiento de Google. */
+function gestorDeGoogle(){
+  const fc=window.googlefc;
+  return fc && fc.callbackQueue && typeof fc.callbackQueue.push==='function' &&
+    typeof fc.showRevocationMessage==='function' ? fc : null;
+}
 function abrirPreferenciasCookies(){
-  const pref=document.getElementById('cookie-prefs');
-  if(pref){
-    pref.remove();
+  if(document.getElementById('cookie-prefs'))return;
+  const panel=document.createElement('dialog');
+  if(typeof panel.showModal!=='function'){
+    location.assign('/cookies.html');
+    return;
   }
-  const prevBanner=document.getElementById('cookie-banner');
-  if(prevBanner){
-    prevBanner.remove();
+  panel.id='cookie-prefs';
+  panel.setAttribute('aria-labelledby','cookie-prefs-title');
+  panel.innerHTML=
+    '<h2 id="cookie-prefs-title">Preferencias de cookies</h2>'+
+    '<p>La web puede recordar tu sesión, el país elegido y el progreso del curso. Puedes consultar y borrar esos datos en los ajustes de tu navegador.</p>'+
+    '<p>Abrir o cerrar este panel no cambia tus permisos. Una respuesta guardada para la antigua red publicitaria no autoriza a Google.</p>'+
+    '<p><a href="/cookies.html">Política de cookies</a> · <a href="/privacidad.html">Privacidad</a></p>'+
+    '<p role="status"></p>'+
+    '<button type="button" class="btn sec" data-retirar hidden>Retirar y volver a elegir</button>'+
+    '<button type="button" class="btn" data-cerrar autofocus>Cerrar</button>';
+  const estado=panel.querySelector('[role="status"]');
+  const retirar=panel.querySelector('[data-retirar]');
+  const cerrar=panel.querySelector('[data-cerrar]');
+  function sinGestor(){
+    retirar.hidden=true;
+    estado.textContent='El gestor de consentimiento de Google no está disponible en esta página. Si ya elegiste, busca el enlace de privacidad de Google donde viste el aviso.';
   }
-  const note=document.getElementById('cookie-note');
-  if(note){
-    note.remove();
-  }
-
-  const b=document.createElement('div');
-  b.id='cookie-prefs';
-  b.setAttribute('role','dialog');
-  b.setAttribute('aria-labelledby','cookie-prefs-title');
-
-  const pubCheck=(localStorage.getItem(CK)==='si')?' checked':'';
-  const pubDisabled=esPremiumLocal() ? ' disabled' : '';
-
-  b.innerHTML =
-    '<div class="prefs-inner">' +
-      '<div class="prefs-main">' +
-        '<p class="prefs-title" id="cookie-prefs-title">Preferencias de cookies</p>' +
-        '<p class="prefs-intro">Este sitio guarda en tu navegador solo lo necesario para funcionar y tu elección de cookies. ' +
-        '<a href="'+root+'cookies.html">Política de cookies</a>.</p>' +
-        '<div class="prefs-cat">' +
-          '<span class="prefs-cat-label">Necesarias</span>' +
-          '<input type="checkbox" id="prefs-nec" checked disabled>' +
-          '<p class="prefs-cat-text">Siempre activas: progreso del curso, sesión y tu elección de cookies. Sin ellas la web no recuerda nada.</p>' +
-        '</div>' +
-        '<div class="prefs-cat">' +
-          '<span class="prefs-cat-label">Publicidad</span>' +
-          '<input type="checkbox" id="prefs-pub"'+pubCheck+pubDisabled+'>' +
-          '<p class="prefs-cat-text">Hoy el sitio no carga anuncios de terceros. Si en el futuro se activan, solo se cargarán con tu permiso.</p>' +
-        '</div>' +
-        '<div class="prefs-actions">' +
-          '<button type="button" class="btn" id="prefs-save">Guardar</button>' +
-          '<button type="button" class="btn" id="prefs-cancel">Cerrar</button>' +
-        '</div>' +
-      '</div>' +
-      '<button type="button" class="prefs-close" id="prefs-x" aria-label="Cerrar">&times;</button>' +
-    '</div>';
-
-  document.body.appendChild(b);
-
-  const cerrar = function(){
-    b.remove();
-  };
-
-  const guardar = function(){
-    const pubOn=document.getElementById('prefs-pub').checked;
-    localStorage.setItem(CK, pubOn?'si':'no');
-    cerrarPregunta();
-    if(!pubOn){
-      retirarPiloto();
-      document.documentElement.classList.remove('ad-ok');
-      if(window.__grAdTagStarted){
-        location.reload();
-        return;
-      }
-    } else {
-      if(adsOn() && adsConfigured()){
-        loadAds();
-      }
-    }
-    cerrar();
-  };
-
-  document.getElementById('prefs-save').addEventListener('click', guardar);
-  document.getElementById('prefs-cancel').addEventListener('click', cerrar);
-  document.getElementById('prefs-x').addEventListener('click', cerrar);
+  if(gestorDeGoogle()){
+    estado.textContent='Si retiras tu elección, Google borrará tu respuesta anterior y volverá a mostrar el aviso cuando corresponda.';
+    retirar.hidden=false;
+  }else sinGestor();
+  retirar.addEventListener('click',()=>{
+    const fc=gestorDeGoogle();
+    if(!fc){ sinGestor(); cerrar.focus(); return; }
+    try{
+      // La llamada oficial borra la respuesta. Nunca se ejecuta al abrir o cerrar.
+      fc.callbackQueue.push(fc.showRevocationMessage);
+      panel.close();
+    }catch(e){ sinGestor(); cerrar.focus(); }
+  });
+  cerrar.addEventListener('click',()=>panel.close());
+  panel.addEventListener('close',()=>panel.remove(),{once:true});
+  document.body.appendChild(panel);
+  panel.showModal();
 }
 document.querySelectorAll('[data-cookie-config]').forEach(a=>{
-  a.addEventListener('click', function(e){
+  if(a.dataset.preferenciasListas)return;
+  a.dataset.preferenciasListas='1';
+  a.setAttribute('aria-haspopup','dialog');
+  a.addEventListener('click',e=>{
     e.preventDefault();
     abrirPreferenciasCookies();
   });
