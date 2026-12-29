@@ -40,7 +40,7 @@ Si el ave no se crió en la zona de Bresse, no la anuncies como Bresse de denomi
 
 > Las características son tendencias de raza, no garantías para cada ave.
 
-### Carácter
+### Cloquez
 
 Rara vez se pone clueca. [1]
 

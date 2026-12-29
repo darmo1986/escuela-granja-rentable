@@ -73,7 +73,7 @@ En la tabla de requerimientos mínimos de Poultry Hub Australia figuran los sigu
 
 Por eso es preferible usar un pienso formulado para patos o, si se emplea un pienso alternativo, comprobar que el aporte vitamínico cubre sus necesidades.
 
-### Sensibilidad a la sal
+## Sensibilidad a la sal
 
 Poultry Hub Australia advierte de que la sal hace las deyecciones más acuosas y que los patitos hasta las 3 semanas de edad son muy sensibles a la sal (señala que un 0,25 % de sal común no es perjudicial, pero no debe añadirse sal extra a las raciones).
 
