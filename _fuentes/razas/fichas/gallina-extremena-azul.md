@@ -4,6 +4,7 @@ titulo_seo: "Gallina Extremeña Azul: huevo y puesta | Granja Rentable"
 descripcion: "La Extremeña Azul es una gallina autóctona de Extremadura de doble propósito. Pone huevos de cáscara marrón clara, no azul."
 categoria: razas
 fecha: 2026-12-03
+actualizado: 2026-12-26
 borrador: false
 slug: "gallina-extremena-azul"
 ---
