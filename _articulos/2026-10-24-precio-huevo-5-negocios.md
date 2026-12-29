@@ -10,7 +10,7 @@ producto: ""
 imagen: img/blog/precio-huevo-negocios.webp
 imagen_alt: "Manos de granjero sosteniendo una cesta de huevos frescos en un puesto de granja, con monedas sobre la mesa"
 imagen_og: img/blog/precio-huevo-negocios-og.webp
-video: ""
+video: L0GYY4NuIgs
 red: ""
 guia: empezar
 actualizado: 2026-12-17

@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-12-03
 actualizado: 2026-12-18
 borrador: false
+video: 4oS2Z7A_1ec
 imagen: "img/blog/forraje-hidroponico-gallinas.webp"
 imagen_og: "img/blog/forraje-hidroponico-gallinas-og.webp"
 imagen_alt: "Bandejas de cultivo sin tierra con forraje verde y una bandeja vacía"

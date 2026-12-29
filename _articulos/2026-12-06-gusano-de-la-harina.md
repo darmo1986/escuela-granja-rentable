@@ -5,6 +5,7 @@ descripcion: "Tenebrio molitor: 25–28 °C, humedad 60–75 % y proteína en fr
 categoria: alimentacion
 fecha: 2026-12-06
 borrador: false
+video: bHtkaUxnx7E
 guia: empezar
 imagen: "img/blog/gusano-de-la-harina.webp"
 imagen_og: "img/blog/gusano-de-la-harina-og.webp"

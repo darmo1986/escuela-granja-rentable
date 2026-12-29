@@ -5,6 +5,7 @@ descripcion: "Evalúa la venta de gallinaza compostada: proceso, lotes, costes d
 categoria: "negocios"
 fecha: "2026-11-13"
 borrador: "false"
+video: _diTTB-zPzQ
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/negocio-gallinaza-compostada.webp"
 imagen_og: "img/blog/negocio-gallinaza-compostada-og.webp"

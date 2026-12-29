@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-12-06
 actualizado: 2026-12-17
 borrador: false
+video: KDstkvMuWR8
 guia: empezar
 imagen: "img/blog/azolla-aves.webp"
 imagen_og: "img/blog/azolla-aves-og.webp"

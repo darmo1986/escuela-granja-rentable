@@ -5,6 +5,7 @@ descripcion: "En otoño muchas gallinas pierden plumas y dejan de poner. Es la m
 categoria: ponedoras
 fecha: 2026-10-30
 borrador: false
+video: oob6EvWezpg
 imagen: img/blog/muda-gallinas-otono.webp
 imagen_og: img/blog/muda-gallinas-otono-og.webp
 imagen_alt: "Gallina ponedora con el plumaje en renovación, con plumas nuevas saliendo entre las viejas"

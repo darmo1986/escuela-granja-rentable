@@ -5,6 +5,7 @@ descripcion: "Hoja de moringa para gallinas: qué midieron los análisis y los e
 categoria: alimentacion
 fecha: 2026-12-06
 borrador: false
+video: YxTHGAgy4sU
 guia: empezar
 imagen: "img/blog/moringa-para-aves.webp"
 imagen_og: "img/blog/moringa-para-aves-og.webp"

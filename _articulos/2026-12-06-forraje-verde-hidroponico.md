@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-12-06
 actualizado: 2026-12-18
 borrador: false
+video: 3MEgWi-09Uo
 guia: empezar
 imagen: "img/blog/forraje-verde-hidroponico.webp"
 imagen_og: "img/blog/forraje-verde-hidroponico-og.webp"

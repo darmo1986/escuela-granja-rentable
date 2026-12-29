@@ -6,6 +6,7 @@ categoria: salud
 fecha: 2026-12-03
 actualizado: 2026-12-24
 borrador: false
+video: lX4GKy914p4
 sin_promociones: true
 imagen: "img/blog/cuarentena-gallinas-nuevas.webp"
 imagen_og: "img/blog/cuarentena-gallinas-nuevas-og.webp"

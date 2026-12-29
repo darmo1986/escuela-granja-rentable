@@ -5,6 +5,7 @@ descripcion: "Diseña talleres avícolas y visitas educativas con un objetivo cl
 categoria: "negocios"
 fecha: "2026-11-13"
 borrador: "false"
+video: PBX_vp_SLj8
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/negocio-talleres-visitas-gallinas.webp"
 imagen_og: "img/blog/negocio-talleres-visitas-gallinas-og.webp"
