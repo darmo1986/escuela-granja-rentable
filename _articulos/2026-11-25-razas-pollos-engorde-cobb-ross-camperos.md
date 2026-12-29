@@ -1,6 +1,6 @@
 ---
 titulo: "Razas de pollos de engorde: Cobb, Ross y camperos"
-titulo_seo: "Razas de pollos de engorde: Cobb, Ross y camperos"
+titulo_seo: "Pollos de engorde: Cobb 500, Ross 308 y camperos"
 descripcion: "Compara las líneas de engorde rápido con los camperos: crecimiento, manejo y qué encaja en tu granja."
 categoria: engorde
 fecha: 2026-11-25

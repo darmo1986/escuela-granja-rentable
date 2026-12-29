@@ -1,6 +1,6 @@
 ---
 titulo: "Pedidos semanales de huevos sin quedarte corto"
-titulo_seo: "Pedidos semanales de huevos sin quedarte corto"
+titulo_seo: "Pedidos semanales de huevos: cupo y lista de espera"
 descripcion: "Calcula cuántas docenas comprometer, prepara una lista de espera y avisa a tus clientes cuando la producción de la semana se queda corta."
 categoria: negocios
 fecha: 2026-11-24
