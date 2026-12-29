@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/huevos-doble-yema-raros.webp"
 imagen_og: "img/blog/huevos-doble-yema-raros-og.webp"
 imagen_alt: "Huevo abierto con dos yemas en un bol junto a huevos de gallina en un nido de paja"
+imagen_og_alt: "Dos yemas en una mitad de la cáscara de un huevo sobre fondo blanco"
 actualizado: 2026-12-18
 fuentes:
   - "Utah State University Extension — A Farmer's Guide to Egg Quality, Safety, and Flock Health — https://extension.usu.edu/small-acreage-livestock/research/a-farmers-guide-to-egg-quality-safety-and-flock-health"

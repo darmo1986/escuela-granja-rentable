@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/ratas-gallinero-control-seguro.webp"
 imagen_og: "img/blog/ratas-gallinero-control-seguro-og.webp"
 imagen_alt: "Gallinero de madera bien cerrado con malla metálica y el pienso guardado en un recipiente hermético"
+imagen_og_alt: "Gallina frente a la puerta abierta de un corral de malla"
 actualizado: 2026-12-17
 fuentes:
   - "Engormix — Control de roedores en explotaciones avícolas — https://www.engormix.com/avicultura/control-plagas-avicultura/control-roedores-explotaciones-planteles_a53164/"

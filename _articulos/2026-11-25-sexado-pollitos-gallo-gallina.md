@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/sexado-pollitos-gallo-gallina.webp"
 imagen_og: "img/blog/sexado-pollitos-gallo-gallina-og.webp"
 imagen_alt: "Dos pollitos amarillos de pocos días sobre paja, observados de cerca en una mano"
+imagen_og_alt: "Varios pollitos de plumón amarillo juntos en primer plano"
 actualizado: 2026-11-25
 fuentes:
   - "Sexing Chicks in the Backyard Flock, Universidad de Arkansas (R. Keith Bramwell) — https://www.thepoultrysite.com/articles/sexing-chicks-in-the-backyard-flock"

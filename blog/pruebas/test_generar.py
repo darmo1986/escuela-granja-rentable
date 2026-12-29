@@ -228,6 +228,32 @@ class Generador(unittest.TestCase):
         self.assertTrue(any("imagen inline inválida" in e for e in errores))
         self.assertNotIn("<img", html)
 
+    def test_alt_de_la_tarjeta_no_cambia_el_cuerpo_ni_los_listados(self):
+        fuente = "2026-11-02-ovoscopia.md"
+        foto = "Dibujo de un huevo al trasluz con una linterna"
+        tarjeta = "Detalle del dibujo con luz & sombra"
+        post(self.tmp, fuente, imagen_alt=foto)
+        errores, antes, _ = generar.planificar(self.tmp)
+        self.assertEqual(errores, [])
+        ruta = "blog/ovoscopia.html"
+        etiqueta = f'<meta property="og:image:alt" content="{foto}">'
+        self.assertEqual(antes[ruta].count(etiqueta), 1)
+        self.assertIn(f'alt="{foto}"', antes[ruta])
+        post(self.tmp, fuente, imagen_alt=foto, imagen_og_alt=tarjeta)
+        errores, despues, _ = generar.planificar(self.tmp)
+        self.assertEqual(errores, [])
+        esperada = etiqueta.replace(foto, "Detalle del dibujo con luz &amp; sombra")
+        antes[ruta] = antes[ruta].replace(etiqueta, esperada)
+        self.assertEqual(despues, antes)
+
+    def test_alt_social_invalido_no_se_publica(self):
+        for texto in ("Corto", "Imagen pendiente de completar", "Una tarjeta con @@MARCA@@ sin resolver"):
+            with self.subTest(texto=texto):
+                post(self.tmp, "2026-11-02-ovoscopia.md", imagen_og_alt=texto)
+                errores, archivos, _ = generar.planificar(self.tmp)
+                self.assertTrue(any("imagen_og_alt" in e for e in errores))
+                self.assertFalse(archivos)
+
     def test_articulo_pilar_no_recibe_banners_ni_cierre_premium(self):
         slug = "por-que-mis-gallinas-no-ponen-huevos"
         original = '<main><p>Contenido educativo.</p></main>'

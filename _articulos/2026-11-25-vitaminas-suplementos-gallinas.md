@@ -10,6 +10,7 @@ video: feVYktLwYuo
 imagen: "img/blog/vitaminas-suplementos-gallinas.webp"
 imagen_og: "img/blog/vitaminas-suplementos-gallinas-og.webp"
 imagen_alt: "Gallina comiendo verduras de hoja verde y granos en un comedero del gallinero"
+imagen_og_alt: "Gallina marrón picoteando hojas verdes en el suelo"
 fuentes:
   - "Deficiencias de vitaminas en aves de producción, Manual de veterinaria de MSD — https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/deficiencias-de-vitaminas-en-aves-de-producci%C3%B3n"
   - "Lección 51: Alimentación de gallinas y patos, FAO — http://www.fao.org/4/T0690S/t0690s0b.htm"
