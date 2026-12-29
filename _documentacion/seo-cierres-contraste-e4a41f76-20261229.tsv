@@ -1,0 +1,127 @@
+clase	origen_o_rotulo	linea_o_id	destino_o_referencia	html_main	dom_main_por_ancho	resultado_y_evidencia	decision
+Cambio	ayudas/index.html	354	blog/index.html y #nav-aprender	—	—	El índice contiene artículos y recursos. Aprender permite entrar en Razas y Guías prácticas. Tienda ya no figura en el menú.	Acotar el buscador y retirar Tienda
+Cambio	ayudas/index.html	363	contacto.html#gr-contacto-form	—	—	Existe Otra consulta. Preparar correo abre el mensaje en la aplicación del usuario.	Aclarar el envío manual
+Cambio	ayudas/index.html	366	registro.html y curso.html	—	—	El curso guarda progreso en el navegador y ofrece guardarlo también en el perfil. Ver js/auth.js, guardarCurso.	Retirar foro y comentarios
+Cambio	blog/agua-gallinas-ponedoras-bebederos.html	206	Tabla Comparativa de bebederos	—	—	La comparación comercial se retira al compilar. La tabla enumera cuatro tipos y la columna Qué revisar.	Remitir a la tabla del artículo
+Cambio	blog/agua-gallinas-ponedoras-bebederos.html	234	Tabla Antes de comprar	—	—	La tabla ya distingue acceso, apoyo, limpieza y compatibilidad.	Retirar segunda remisión al catálogo
+Cambio	blog/alimento-casero-vs-balanceado.html	196	ebooks/#pienso-hacer	—	—	El H2 y la ficha dicen Cómo hacer tu propio pienso.	Corregir la cita en el generador y el HTML
+Cambio	blog/bioseguridad-10-puntos-granja.html	181	curso.html y lecciones/l04b.html	—	—	El temario y el H2 Amoníaco y bioseguridad no sustentan la promesa de un calendario sanitario completo.	Nombrar la lección L04B
+Cambio	blog/codornices-alimentacion-por-etapas.html	211	tienda.html y blog/sin_tienda.py	—	—	El catálogo comercial ya no está disponible. Quedan los dos ejemplos de accesorios en la misma página.	Retirar la referencia comercial
+Cambio	calculadoras.html	283	ayudas/#faq	—	—	Las preguntas cubren buscar y contactar. No hay un manual de entradas de cálculo para cada herramienta.	Identificar las dos preguntas
+Cambio	curso.html	233	ayudas/#curso y #faq	—	—	Hay una sección del curso y preguntas sobre el registro. El índice de ayuda no enlaza cada sección del sitio.	Precisar el cierre
+Cambio	index.html	421	lista.html	—	—	El formulario pide correo y la página identifica el calendario de incubación de gallina.	Explicar qué se pide y qué se obtiene
+Cambio	lecciones/l02.html	227	calculadoras.html#espacio	—	—	El usuario introduce tipo, aves y, cuando procede, peso. El resultado se expresa en m². Ver js/calculadoras.js.	Corregir el sentido del cálculo
+Cambio	lecciones/l02.html	228	calculadoras.html#espacio	—	—	El resultado estima la superficie para el lote.	Precisar el botón del mismo bloque
+Pie	Correo	—	mailto	476	476	Buzón coincidente con Contacto. Sin envío	Sin cambio
+Pie	Razas de gallinas	—	/razas.html	489	489	GET 200. H1 «Razas de gallinas, gallos y pollos de engorde».	Sin cambio
+Pie	Pollos de engorde	—	/pollos-engorde.html	489	489	GET 200. H1 «Pollos de engorde».	Sin cambio
+Pie	Gallos	—	/razas.html#gallos	489	489	GET 200. H1 «Razas de gallinas, gallos y pollos de engorde». ID único. Gallos: compara la raza y define para qué los necesitas	Sin cambio
+Pie	Comparar razas	—	/razas.html#comparar-razas	489	489	GET 200. H1 «Razas de gallinas, gallos y pollos de engorde». ID único. Comparar hasta tres razas de gallinas	Sin cambio
+Pie	¿Qué raza me conviene?	—	/test-razas.html	489	489	GET 200. H1 «¿Qué raza te conviene?».	Sin cambio
+Pie	Criaderos por país	—	/criaderos.html	489	489	GET 200. H1 «Criaderos y proveedores de aves y huevos fértiles por país».	Sin cambio
+Pie	Guías prácticas	—	/guias.html	489	489	GET 200. H1 «Encuentra la guía que necesita tu granja.».	Sin cambio
+Pie	Noticias	—	/noticias/	489	489	GET 200. H1 «Noticias de avicultura».	Sin cambio
+Pie	Artículos	—	/blog/	489	489	GET 200. H1 «Artículos de avicultura».	Sin cambio
+Pie	Proteína y forraje	—	/blog/proteina.html	489	489	GET 200. H1 «Guías gratis de proteína y forraje para aves».	Sin cambio
+Pie	Enfermedades	—	/enfermedades.html	489	826	GET 200. H1 «Enfermedades de gallinas y pollos».	Revisar duplicación de plantilla
+Pie	Curso gratis	—	/curso.html	489	489	GET 200. H1 «Curso de avicultura gratis».	Sin cambio
+Pie	Recursos de los vídeos	—	/youtube/	489	489	GET 200. H1 «El recurso de cada vídeo».	Sin cambio
+Pie	Ebooks	—	/ebooks/	476	476	GET 200. H1 «Ebooks de Granja Rentable».	Sin cambio
+Pie	Calculadora de rentabilidad	—	/calculadora.html	489	826	GET 200. H1 «Calculadora de rentabilidad del lote».	Revisar duplicación de plantilla
+Pie	Calculadoras y calendario	—	/calculadoras.html	489	489	GET 200. H1 «Coste por docena, espacio y nacimiento».	Sin cambio
+Pie	Hoja semanal de puesta	—	/hoja-registro-puesta.html	476	476	GET 200. H1 «Hoja de registro de puesta y pienso».	Sin cambio
+Pie	Lista y calendario	—	/lista.html	489	826	GET 200. H1 «Lista y calendario, a cambio del correo».	Revisar duplicación de plantilla
+Pie	Aplicaciones	—	/app.html	489	489	GET 200. H1 «Apps profesionales para avicultura».	Sin cambio
+Pie	Descargas gratis	—	/descargas/	491	491	GET 200. H1 «Hojas de registro gratis».	Sin cambio
+Pie	Juegos	—	/juegos.html	489	826	GET 200. H1 «Juegos y preguntas de avicultura».	Revisar duplicación de plantilla
+Pie	Quiénes somos	—	/quienes-somos.html	489	489	GET 200. H1 «Quiénes somos».	Sin cambio
+Pie	Contacto	—	/contacto.html	489	489	GET 200. H1 «Contacto».	Sin cambio
+Pie	Preguntas frecuentes	—	/faq.html	489	826	GET 200. H1 «Preguntas frecuentes».	Revisar duplicación de plantilla
+Pie	Mi cuenta	—	/cuenta.html	489	826	GET 200. H1 «Mi cuenta».	Revisar duplicación de plantilla
+Pie	Regístrate	—	/registro.html	476	476	GET 200. H1 «Crea tu cuenta o inicia sesión».	Sin cambio
+Pie	Aviso legal	—	/aviso-legal.html	1163	1163	GET 200. H1 «Aviso legal».	Revisar duplicación de plantilla
+Pie	Privacidad	—	/privacidad.html	826	826	GET 200. H1 «Política de privacidad».	Revisar duplicación de plantilla
+Pie	Cookies	—	/cookies.html	826	826	GET 200. H1 «Política de cookies».	Revisar duplicación de plantilla
+Pie	Condiciones de venta	—	/condiciones-venta.html	800	800	GET 200. H1 «Condiciones de venta».	Revisar duplicación de plantilla
+Pie	Configurar cookies	—	#	826	826	Control local. Diálogo abierto y cancelado en seis páginas a dos anchos	Revisar duplicación de plantilla
+Pie	WhatsApp	—	wa.me	826	826	Número coherente con Contacto y js/config.js. Sin abrir chat	Revisar duplicación de plantilla
+Pie	YouTube	—	https://www.youtube.com/@GranjaRentable	826	826	302 a consentimiento. Sin iniciar sesión ni reproducir vídeos	Revisar duplicación de plantilla
+Pie	Facebook	—	https://www.facebook.com/profile.php?id=61593911055211	826	826	301 y 200 con el mismo identificador y nombre Granja Rentable	Revisar duplicación de plantilla
+Pie	Instagram	—	https://www.instagram.com/granjarentable	489	489	302 a inicio de sesión. Perfil sin confirmar	Sin cambio
+Pie	X	—	https://x.com/juanpab10242455	489	489	403. Acceso sin confirmar	Sin cambio
+Pie	TikTok	—	https://www.tiktok.com/@granjarentable	826	826	200 con título genérico. Identidad sin confirmar	Revisar duplicación de plantilla
+Pie	Spotify	—	https://open.spotify.com/show/112Jk9WOeXE4dAzo2fkMgo	489	489	200. El título identifica Granja Rentable	Sin cambio
+Pie	Guías de cuidados de codornices	—	/blog/cuidados-codornices.html	2	2	GET 200. H1 «Cuidados de codornices».	Sin cambio
+Pie	Herramientas rápidas de avicultura	—	/app.html#herramientas-rapidas	2	2	GET 200. H1 «Apps profesionales para avicultura». ID único. Herramientas rápidas	Sin cambio
+Pie	Revisar la ventilación	—	/medir/ventilacion-avicola.html	1	1	GET 200. H1 «Ventilación del gallinero».	Sin cambio
+Pie	Medir el desperdicio de pienso	—	/medir/desperdicio-pienso.html	1	1	GET 200. H1 «Desperdicio de pienso».	Sin cambio
+Pie	Calculadoras	—	/calculadoras.html	0	337	GET 200. H1 «Coste por docena, espacio y nacimiento».	Revisar duplicación de plantilla
+Pie	Guías	—	/guias.html	0	337	GET 200. H1 «Encuentra la guía que necesita tu granja.».	Revisar duplicación de plantilla
+Externo	gruposanbenito.com	E0002	Ver URL por ID en el inventario de #1211	1	—	Sin HTTPS probado. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.avicolajars.com	E0003	Ver URL por ID en el inventario de #1211	1	—	Sin HTTPS probado. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.codornicesyjaulas.com	E0004	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.dalmirocoello.com	E0005	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.elgranjero.com.ni	E0006	Ver URL por ID en el inventario de #1211	1	—	Sin HTTPS probado. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.huevosperu.com	E0007	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.lagranjagarden.es	E0008	Ver URL por ID en el inventario de #1211	1	—	Sin HTTPS probado. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	4786-ve.all.biz	E0010	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	agromen.com.py	E0028	Ver URL por ID en el inventario de #1211	1	—	Lectura limitada. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	clasipar.paraguay.com	E0113	Ver URL por ID en el inventario de #1211	1	—	Revisión editorial. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	codornizsexadoundia.webnode.cl	E0119	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	criatoriocambari.catalog.kyte.site	E0414	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	criatorioneves.lojaintegrada.com.br	E0416	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	elfinquero.com.ec	E0432	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	elsitioavicola.com	E0433	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	gramogen.com	E0569	Ver URL por ID en el inventario de #1211	1	—	Lectura limitada. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	granjalindavista.com	E0575	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	granjasitiovilatur.com.br	E0577	Ver URL por ID en el inventario de #1211	1	—	Lectura limitada. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	grupoisamisa.com.pe	E0578	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	guiagronicaragua.com	E0580	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	incubandina.ec	E0586	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	lasprimaveras.com	E0604	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	lohmannmexico.com	E0641	Ver URL por ID en el inventario de #1211	1	—	Lectura limitada. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	mx.all.biz	E0648	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	pavosdelcampo.co	E0666	Ver URL por ID en el inventario de #1211	1	—	Revisión editorial. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	pnci.mici.gob.pa	E0681	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	pollitossanpedrodemty.com.mx	E0685	Ver URL por ID en el inventario de #1211	1	—	Pollitos San Pedro. 302 y 200 con Account Suspended	Sin cambiar la fuente ni duplicar propuestas
+Externo	poultry.proultry.com	E0699	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	producersmarket.com	E0704	Ver URL por ID en el inventario de #1211	1	—	Lectura limitada. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	ranchitomx.com	E0718	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	revistafoco.com.py	E0723	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	sanmarino.com.co	E0730	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	urgasa.com	E0754	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.avicolaantoniatoledo.es	E0807	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.avicolasaia.com	E0810	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.avicolavalledeparral.cl	E0814	Ver URL por ID en el inventario de #1211	1	—	Lectura limitada. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.avicolazteca.com	E0815	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.ayclacabana.com	E0818	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.cacareo.cl	E0851	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.campechano.com	E0856	Ver URL por ID en el inventario de #1211	1	—	Campechano. 404. La corrección ya está propuesta en #1211	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.casamu.com.ar	E0858	Ver URL por ID en el inventario de #1211	1	—	Casamú. 302, 308 y 404. Sin página equivalente verificada	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.cemanibrasil.com	E0861	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.criatorioavesornamentais.com.br	E0874	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.criatoriopbs.com.br	E0876	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.distribuidoresavicolas.com	E0879	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.earth.ac.cr	E0880	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.facebook.com	E0901	Ver URL por ID en el inventario de #1211	1	—	Acceso detenido. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.facebook.com	E0902	Ver URL por ID en el inventario de #1211	14	—	Grupo de Facebook. 302 a inicio de sesión. No se confirma la frecuencia anunciada	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.findglocal.com	E0942	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.findglocal.com	E0943	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.grupokaki.com.mx	E0971	Ver URL por ID en el inventario de #1211	1	—	Lectura limitada. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.inia.es	E1001	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.jmfagricultureinc.com	E1009	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.mag.gob.sv	E1023	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.marena.gob.ni	E1096	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.marena.gob.ni	E1097	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.mep.gob.cu	E1106	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.mercadolibre.com.uy	E1107	Ver URL por ID en el inventario de #1211	1	—	Acceso sin confirmar. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.proultry.com	E1219	Ver URL por ID en el inventario de #1211	1	—	Fallo o espera. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.reproducirgeneticaavicola.com	E1224	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.youtube.com	E1284	Ver URL por ID en el inventario de #1211	21	—	Excluido. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.youtube.com	E1285	Ver URL por ID en el inventario de #1211	1	—	Excluido. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.youtube.com	E1297	Ver URL por ID en el inventario de #1211	1	—	Excluido. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.youtube.com	E1321	Ver URL por ID en el inventario de #1211	1	—	Excluido. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www.youtube.com	E1346	Ver URL por ID en el inventario de #1211	1	—	Excluido. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	www2.sii.cl	E1369	Ver URL por ID en el inventario de #1211	3	—	Lectura limitada. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	guiagropecuaria.blogspot.com	N0200	Ver URL por ID en el inventario de #1211	2	—	HTTP reservado. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas
+Externo	barhy.com.ar	N0203	Ver URL por ID en el inventario de #1211	1	—	Precisar rótulo. Resultado de #1211 sobre la misma base, sin nueva petición	Sin cambiar la fuente ni duplicar propuestas

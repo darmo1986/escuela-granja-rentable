@@ -112,7 +112,7 @@ Son recipientes alargados que permiten beber a varias aves.
 
 Ningún tipo es automáticamente el mejor para todas las explotaciones. En la [comparativa en vídeo de campana, tetina y cazoleta](../comparativas/bebederos.html) puedes ver las diferencias de acceso, suciedad y limpieza.
 
-Si ya tienes claro qué sistema necesita tu gallinero, consulta la [comparativa de bebederos de tetina y colgantes](../comparativas/comparativa-bebederos-tetina-vs-colgante.html). Allí puedes contrastar formatos y capacidades del catálogo, revisar las fichas y decidir qué opción encaja con tu instalación antes de hacerte con ella.
+En la tabla «Comparativa de bebederos» puedes comparar las ventajas y limitaciones de los sistemas de gravedad, tetina, copa y canal. Consulta la columna «Qué revisar» para saber en qué fijarte al comprobar tu instalación.
 
 ## Bebederos para pollitos: qué cambia respecto a las adultas
 
@@ -150,7 +150,7 @@ Puedes llevar este registro para identificar tareas pendientes:
 
 Este registro es una herramienta de organización; no permite calcular cuánto ha bebido cada pollito ni diagnosticar enfermedades.
 
-Para completar el equipo, consulta la [guía de pienso iniciador para pollitos](pienso-iniciador-pollitos.html). Si buscas comparar sistemas del catálogo, la [comparativa de tetinas y bebederos colgantes](../comparativas/comparativa-bebederos-tetina-vs-colgante.html) sirve como punto de partida: confirma siempre que el modelo concreto sea adecuado para pollitos.
+Para completar el equipo, consulta la [guía de pienso iniciador para pollitos](pienso-iniciador-pollitos.html). Para elegir el bebedero, vuelve a la tabla «Antes de comprar» de este apartado. Revisa el acceso al agua, el apoyo y la limpieza. Confirma en la ficha del fabricante que el modelo sea adecuado para la edad y el tamaño de tus pollitos.
 
 **Fuentes de este apartado:** [Jacquie Jacob, University of Kentucky — Brooding poultry hatchlings](https://poultry.extension.org/articles/poultry-management/brooding-poultry-hatchlings/) y [Jonathan Moyle, University of Maryland Extension — Housing Requirements](https://www.extension.umd.edu/resource/housing-requirements). Consultadas el 12 de noviembre de 2026. Las tablas son herramientas editoriales propias para aplicar las comprobaciones.
 
