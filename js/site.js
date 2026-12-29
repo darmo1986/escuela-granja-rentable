@@ -2,7 +2,6 @@
   var GR = window.GR || {};
   var PAISES = window.GR_PAISES || {};
   var root = document.body.getAttribute("data-root") || "";
-  var REF_RE = /^(?:[A-Za-z0-9_-]{2,40}|[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,24})$/;
 
   function valid(code) {
     code = String(code || "").toUpperCase();
@@ -11,35 +10,13 @@
 
   var pais = valid(document.documentElement.dataset.pais || "MX");
 
-  function readRef() {
-    try {
-      var raw = localStorage.getItem("gr_ref");
-      if (raw) {
-        var o = JSON.parse(raw);
-        if (o && o.exp > Date.now() && REF_RE.test(o.code)) return o.code;
-      }
-    } catch (e) {}
-    var m = document.cookie.match(/(?:^|; )gr_ref=([^;]+)/);
-    if (m) {
-      try {
-        var c = decodeURIComponent(m[1]);
-        if (REF_RE.test(c)) return c;
-      } catch (e2) {}
+  // Retirar solo los datos de recomendación heredados, incluso si ya no hay ?ref.
+  try { localStorage.removeItem("gr_ref"); } catch (eRef) {}
+  try {
+    if (/(?:^|;\s*)gr_ref=/.test(document.cookie)) {
+      document.cookie = "gr_ref=; Max-Age=0; Path=/; SameSite=Lax";
     }
-    return "";
-  }
-
-  function saveRef(code) {
-    var days = GR.refDays || 30;
-    var exp = Date.now() + days * 86400000;
-    try { localStorage.setItem("gr_ref", JSON.stringify({ code: code, exp: exp })); } catch (e) {}
-    document.cookie = "gr_ref=" + encodeURIComponent(code) + "; Max-Age=" + (days * 86400) + "; Path=/; SameSite=Lax";
-  }
-
-  (function captureRef() {
-    var q = new URLSearchParams(location.search).get("ref");
-    if (q && REF_RE.test(q)) saveRef(q);
-  })();
+  } catch (eCookie) {}
 
   function usdOf(p) {
     if (!p || !p.envio) return null;
@@ -51,8 +28,6 @@
 
   function storeUrl(hash) {
     var u = new URL(root + "ebooks/", location.href);
-    var ref = readRef();
-    if (ref) u.searchParams.set("ref", ref);
     if (hash) u.hash = String(hash).replace(/^#/, "");
     return u.toString();
   }
@@ -411,16 +386,6 @@
     });
     document.querySelectorAll(".js-pais-nombre").forEach(function (el) { el.textContent = p.nombre; });
 
-    var ref = readRef();
-    var note = document.getElementById("ref-note");
-    if (note) {
-      if (ref) {
-        note.hidden = false;
-        note.textContent = ref === "DEMO"
-          ? "Código de prueba DEMO guardado en este navegador (30 días). No genera comisión."
-          : "Llegaste con la recomendación " + ref + ". La guardamos 30 días. Hoy una compra de ebook no genera comisión.";
-      } else note.hidden = true;
-    }
     try { window.dispatchEvent(new CustomEvent("gr-pais", { detail: pais })); } catch (ePaisEvt) {}
   }
 
@@ -671,8 +636,8 @@
       var data = {};
       new FormData(form).forEach(function (v, k) { data[k] = v; });
       data.pais = pais;
-      data.ref = readRef();
-      data.origen = "test" === new URLSearchParams(location.search).get("origen") ? "test" : location.href;
+      data.ref = ""; // Conservar el campo del formulario sin transmitir recomendaciones.
+      data.origen = "test" === new URLSearchParams(location.search).get("origen") ? "test" : location.origin + location.pathname;
       data.consentimiento = "si";
       if (!data._gotcha) data._gotcha = "";
       say("Enviando…");
@@ -770,11 +735,6 @@
         }
       });
     });
-  }
-
-  var refBox = document.getElementById("ref-ejemplo");
-  if (refBox) {
-    refBox.textContent = (GR.siteUrl || "https://granjarentable.com") + "/?ref=TUCODIGO";
   }
 
   (function addToolNav() {
@@ -930,7 +890,7 @@
   document.addEventListener("tienda:tarjetas", function (evento) { evento.detail.forEach(prepararAmazonEspanol); });
   applyPais(pais, false);
   window.GR_estado = function () {
-    return { pais: pais, ref: readRef(), ebooks: storeUrl() };
+    return { pais: pais, ref: "", ebooks: storeUrl() };
   };
 
   function formatoEs(n, decimales) {
