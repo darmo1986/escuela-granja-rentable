@@ -19,7 +19,7 @@ fuentes:
   - "[Manual de veterinaria de MSD — Necesidades nutricionales en aves de producción](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/necesidades-nutricionales-en-aves-de-producci%C3%B3n)"
   - "[Manual de veterinaria de MSD — Deficiencias de vitaminas en aves de producción](https://www.msdvetmanual.com/es/aves-de-corral/nutrici%C3%B3n-y-manejo-ave-de-corral/deficiencias-de-vitaminas-en-aves-de-producci%C3%B3n)"
   - "[Manual de veterinaria de MSD — Bronquitis infecciosa en pollos](https://www.msdvetmanual.com/es/aves-de-corral/bronquitis-infecciosa/bronquitis-infecciosa-en-pollos)"
-  - "[Oregon State University Extension, PNW-477 — Feeding the Laying Hen](https://extension.oregonstate.edu/catalog/pub/pnw477)"
+  - "[Oregon State University Extension, PNW-477 — How to feed your laying hens](https://extension.oregonstate.edu/catalog/pub/pnw477)"
   - "[Utah State University Extension — A Farmer’s Guide to Egg Quality, Safety, and Flock Health](https://extension.usu.edu/small-acreage-livestock/research/a-farmers-guide-to-egg-quality-safety-and-flock-health)"
 ---
 
