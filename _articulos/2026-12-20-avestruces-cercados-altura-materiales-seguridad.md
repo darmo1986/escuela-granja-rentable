@@ -170,7 +170,7 @@ Repasa los principios básicos en [bioseguridad en 10 puntos](bioseguridad-10-pu
 
 ## Cercado y enfermedades
 
-> **Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante signos de enfermedad, consulta a un **veterinario avícola**.
+**Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante signos de enfermedad, consulta a un **veterinario avícola**.
 
 El cercado influye en la salud de varias formas:
 

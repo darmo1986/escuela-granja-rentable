@@ -168,7 +168,7 @@ Con esos datos puedes comparar lotes y decidir si un cambio de pienso o de manej
 
 ## Alimentación y salud: señales de alerta
 
-> **Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante signos de enfermedad, consulta a un **veterinario avícola**.
+**Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante signos de enfermedad, consulta a un **veterinario avícola**.
 
 - **Descenso brusco del consumo** de pienso o agua: puede ser el primer signo de un problema sanitario o de un fallo en el suministro.
 - **Diarrea o cama muy húmeda:** revisa la calidad del pienso, el agua y la higiene.

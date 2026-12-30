@@ -192,7 +192,7 @@ El forrajeo complementa la dieta, pero Cornell advierte de que los patos que dep
 
 ## Enfermedades en patos de carne
 
-> **Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante signos de enfermedad, consulta a un **veterinario avícola**.
+**Aviso sanitario:** esta guía no indica medicamentos, antiparasitarios ni dosis. Ante signos de enfermedad, consulta a un **veterinario avícola**.
 
 ### Señales de alerta
 
