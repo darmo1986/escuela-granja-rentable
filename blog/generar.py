@@ -2279,8 +2279,8 @@ TEXTO_NOTICIAS = (
     "contada en corto y con su imagen."
 )
 DESCRIPCION_NOTICIAS = (
-    "Noticias de avicultura del día para pequeños criadores: precios, sanidad, "
-    "normativa, ferias y razas en España y Latinoamérica."
+    "Noticias de avicultura de España y Latinoamérica por fecha. "
+    "Lee el resumen de cada noticia y consulta las fuentes en el artículo."
 )
 
 
@@ -3047,7 +3047,7 @@ def planificar(raiz, incluir_borradores=False):
     recursos = recursos_busqueda(raiz, archivos)
     busqueda = buscador_blog(visibles, recursos)
     titulo_blog = "Artículos de avicultura para tu granja | Granja Rentable"
-    descripcion_blog = "Artículos de avicultura por especie, tema y nivel. Encuentra guías, calculadoras y lecturas para pollos de engorde, gallinas y codornices."
+    descripcion_blog = "Filtra los artículos de avicultura por sección, especie, tema y nivel. Busca guías y calculadoras o consulta las publicaciones por fecha."
     og_portada = OG_PREDETERMINADA
     cortes = repartir_posts(len(visibles), POR_PAGINA) if visibles else [(0, 0)]
     paginas_indice = len(cortes)
