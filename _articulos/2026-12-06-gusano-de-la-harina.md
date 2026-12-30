@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-12-06
 borrador: false
 video: bHtkaUxnx7E
+video_titulo: "Cría del gusano de la harina para gallinas"
 guia: empezar
 imagen: "img/blog/gusano-de-la-harina.webp"
 imagen_og: "img/blog/gusano-de-la-harina-og.webp"

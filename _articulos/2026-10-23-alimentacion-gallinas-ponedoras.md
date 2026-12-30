@@ -7,6 +7,7 @@ fecha: 2026-10-23
 actualizado: 2026-12-17
 borrador: false
 video: fHzxKjVr7YQ
+video_titulo: "Cuánto come una gallina al día y cómo calcularlo"
 imagen: "img/blog/alimentacion-gallinas-ponedoras.webp"
 imagen_og: "img/blog/alimentacion-gallinas-ponedoras-og.webp"
 imagen_alt: "Gallinas ponedoras comiendo pienso en granja avícola"

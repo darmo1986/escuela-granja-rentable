@@ -7,6 +7,7 @@ fecha: "2026-11-13"
 actualizado: 2026-12-21
 borrador: "false"
 video: B-Ad5BGl2jM
+video_titulo: "¿Cuánto pienso comen 100 codornices al mes?"
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/codornices-alimentacion-por-etapas.webp"
 imagen_og: "img/blog/codornices-alimentacion-por-etapas-og.webp"

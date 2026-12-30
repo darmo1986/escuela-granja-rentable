@@ -14,7 +14,13 @@
       if (!/^[a-zA-Z0-9_-]{6,20}$/.test(id)) return;
       var f = document.createElement("iframe");
       f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?rel=0";
-      f.title = "Video del artículo";
+      var titulo = (b.getAttribute("data-yt-title") || "").trim();
+      f.title = titulo || "Video del artículo";
+      if (titulo) {
+        f.className = "yt-facade";
+        f.width = "720";
+        f.height = "405";
+      }
       f.allow = "accelerometer; encrypted-media; picture-in-picture";
       f.allowFullscreen = true;
       f.loading = "lazy";

@@ -77,6 +77,28 @@ function hero(){
  pause.onclick();motion.matches=false;events.motion();assert.equal(pause.textContent,'Reanudar');
 }
 
+function player(){
+ for(const title of ['¿Cuánto pienso comen 100 codornices al mes?',null]){
+  const button=new E();
+  let iframe;
+  button.getAttribute=k=>k==='data-yt'?'B-Ad5BGl2jM':title;
+  button.replaceWith=el=>{iframe=el;};
+  const doc={documentElement:{classList:{add(){},remove(){}}},querySelector:()=>null,
+   querySelectorAll:s=>s==='.yt-facade[data-yt]'?[button]:[],
+   createElement:tag=>{assert.equal(tag,'iframe');return new E();}};
+  vm.runInNewContext(source('blog.js'),{document:doc,window:{}});
+  assert.equal(iframe,undefined);
+  button.events.click();
+  assert.equal(iframe.src,'https://www.youtube-nocookie.com/embed/B-Ad5BGl2jM?rel=0');
+  assert.equal(iframe.title,title||'Video del artículo');
+  assert.equal(iframe.loading,'lazy');
+  if(title){
+   assert.equal(iframe.className,'yt-facade');
+   assert.equal(iframe.width/iframe.height,16/9);
+  }else assert.equal(iframe.className,undefined);
+ }
+}
+
 async function actions(){
  const container=new E(),copy=new E(),print=new E(),status=new E();
  container.querySelector=s=>s==='[data-post-imprimir]'?print:s==='[data-post-copiar]'?copy:status;
@@ -90,4 +112,4 @@ async function actions(){
  assert.equal(container.children.length,1);assert(container.children[0].selected);assert(container.children[0].readOnly);
  assert.equal(container.children[0].value,copied);assert(status.textContent.includes('seleccionado'));
 }
-(async()=>{search();fichas();hero();await actions();console.log('OK: relevancia, tildes, URL compartida, atrás, limpiar, movimiento reducido, Razas inicial, copiar y alternativa sin permiso, imprimir.');})().catch(e=>{console.error(e);process.exitCode=1;});
+(async()=>{search();fichas();hero();player();await actions();console.log('OK: relevancia, tildes, URL compartida, atrás, limpiar, movimiento reducido, Razas inicial, copiar y alternativa sin permiso, imprimir.');})().catch(e=>{console.error(e);process.exitCode=1;});

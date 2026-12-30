@@ -6,6 +6,7 @@ categoria: alimentacion
 fecha: 2026-11-22
 borrador: false
 video: 68_FLkKT6Jk
+video_titulo: "Diez alimentos y su relación con el color de la yema"
 imagen: "img/blog/gallinas-solo-maiz.webp"
 imagen_og: "img/blog/gallinas-solo-maiz-og.webp"
 imagen_alt: "Gallina parda frente a una mano que le ofrece maíz, con granos sueltos en el suelo"

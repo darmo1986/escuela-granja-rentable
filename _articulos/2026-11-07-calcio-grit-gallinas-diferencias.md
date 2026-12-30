@@ -6,6 +6,7 @@ categoria: "alimentacion"
 fecha: "2026-11-07"
 borrador: false
 video: 1VX4UceaQDw
+video_titulo: "Fuentes de calcio para gallinas ponedoras"
 imagen: "img/blog/alimento-casero-vs-balanceado.webp"
 imagen_og: "img/blog/alimento-casero-vs-balanceado-og.webp"
 imagen_alt: "Gallina marrón junto a un comedero con grano y verduras en una granja"

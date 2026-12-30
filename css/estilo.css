@@ -846,6 +846,8 @@ main ol a, main ul a, .fuentes a, .raza-video-yt a { overflow-wrap: anywhere; wo
   background: #1F5E2E; color: #fff; font: inherit; font-weight: 800; font-size: 1.15rem; cursor: pointer;
   position: relative;
 }
+/* Al pulsar, el iframe sustituye al botón y conserva su caja de 16:9. */
+iframe.yt-facade { display: block; height: auto; padding: 0; cursor: auto; }
 .yt-facade iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 16px; }
 .form-msg a { color: var(--gd); font-weight: 800; }
 .guia-list { display: grid; gap: 12px; }

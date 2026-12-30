@@ -6,6 +6,7 @@ categoria: "negocios"
 fecha: "2026-11-13"
 borrador: "false"
 video: PBX_vp_SLj8
+video_titulo: "Agroturismo con gallinas y visitas a la granja"
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/negocio-talleres-visitas-gallinas.webp"
 imagen_og: "img/blog/negocio-talleres-visitas-gallinas-og.webp"
