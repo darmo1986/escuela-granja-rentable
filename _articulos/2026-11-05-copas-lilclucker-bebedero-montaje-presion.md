@@ -21,7 +21,7 @@ En las copas automáticas grandes de Lil'Clucker, el peso del agua controla la v
 
 ## Antes de perforar el depósito
 
-La [guía de montaje del fabricante](https://lilclucker.com/products/large-automatic-chicken-waterer-cups-orange) indica una pared delgada y acceso al interior para apretar la tuerca. Para el montaje directo, usa una broca de **3/8 de pulgada**. La arandela de goma queda plana por fuera y la tuerca de mariposa se aprieta a mano por dentro.
+La [ficha de las copas automáticas de Lil'Clucker](https://lilclucker.com/products/large-automatic-chicken-waterer-cups-orange) indica una pared delgada y acceso al interior para apretar la tuerca. Para el montaje directo, usa una broca de **3/8 de pulgada**. La arandela de goma queda plana por fuera y la tuerca de mariposa se aprieta a mano por dentro.
 
 Este modelo trabaja por gravedad a **menos de 3 psi**. Si la alimentación viene de una línea de mayor presión, el fabricante indica usar un regulador adecuado o una válvula de flotador. Comprueba la presión que llega a las copas antes de conectarlas.
 

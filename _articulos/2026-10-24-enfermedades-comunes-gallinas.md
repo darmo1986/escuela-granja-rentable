@@ -18,7 +18,7 @@ relacionados:
 
 **Si encuentras muertes inesperadas o varias aves con dificultad para respirar, avisa de inmediato al servicio oficial de sanidad animal y a tu veterinario.** Evita tocar o mover aves enfermas o muertas. El [Senasa de Argentina](https://www.argentina.gob.ar/senasa/influenza-aviar) y el [Servicio Agrícola y Ganadero de Chile](https://www.sag.gob.cl/ambitos-de-accion/influenza-aviar-ia) explican cuándo avisar ante una posible influenza aviar.
 
-Al hablar con el veterinario, empieza por lo que cambió en tu gallinero. Estos cinco ejemplos muestran por qué dos aves con signos parecidos pueden necesitar una evaluación distinta. Si una gallina se ve enferma, [consulta al veterinario](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html) aunque las demás parezcan estar bien.
+Al hablar con el veterinario, empieza por lo que cambió en tu gallinero. Estos cinco ejemplos muestran por qué dos aves con signos parecidos pueden necesitar una evaluación distinta. Si una gallina se ve enferma, consulta al veterinario aunque las demás parezcan estar bien ([guía de los CDC sobre aves de traspatio](https://www.cdc.gov/healthy-pets/about/backyard-poultry.html)).
 
 ## 1. Estornudos y cara hinchada
 
