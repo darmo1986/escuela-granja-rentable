@@ -21,6 +21,11 @@
 <meta name="twitter:description" content="Calcula el coste de pienso por docena con tu precio, compara dos sacos por kilo y estima espacio o fecha de nacimiento. Cifras de las lecciones, no un precio de tu país.">
 <meta name="twitter:image" content="https://granjarentable.com/img/og-default.jpg">
 <meta name="theme-color" content="#1F5E2E">
+<link rel="manifest" href="manifest-calculadoras.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Granja Rentable">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="icon" href="favicon.ico">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="img/favicon.png" sizes="64x64" type="image/png">
@@ -181,7 +186,7 @@
 <p>Para el lote completo (huevos, carne o doble propósito) está la <a href="calculadora.html">calculadora de rentabilidad</a>. La <a href="hoja-registro-puesta.html">hoja de puesta y pienso</a> se descarga sin correo. Si vienes de un vídeo, elige el <a href="youtube/">recurso de ese vídeo</a>. Las guías escritas están en <a href="ebooks/">Ebooks</a>; su precio no se calcula aquí.</p>
 </section>
 
-<nav class="herramientas-nav" aria-label="Elegir calculadora"><a href="#espacio">Espacio por ave</a><a href="#coste-docena">Coste de pienso por docena</a><a href="#sacos">Comparar sacos</a><a href="#duracion-saco">Duración del saco</a><a href="#nacimiento">Fecha de nacimiento</a></nav>
+<nav class="herramientas-nav" aria-label="Elegir calculadora"><a href="#espacio">Espacio por ave</a><a href="#coste-docena">Coste de pienso por docena</a><a href="#sacos">Comparar sacos</a><a href="#duracion-saco">Duración del saco</a><a href="#nacimiento">Fecha de nacimiento</a><a href="#agua">Agua que beben</a></nav>
 <div class="calc-grid">
 <section class="panel calc" id="espacio">
 <h2>Espacio</h2>
@@ -288,6 +293,24 @@
 <p id="calc-eclosion-out" class="calc-out" role="status"></p>
 <button class="btn sec" type="button" id="calc-eclosion-calendario" aria-describedby="ayuda-calendario" hidden>Descargar estas fechas en calendario (.ics)</button>
 <p id="ayuda-calendario" class="fine">El archivo incluye tres eventos de día completo: inicio, fin de volteo y nacimiento orientativo. Descárgalo e impórtalo en tu calendario; esta web no accede a tu cuenta ni programa avisos por sí sola.</p>
+</form>
+</section>
+<section class="panel calc" id="agua">
+<h2>Agua que beben al día</h2>
+<p>Cifras de consumo por ave y día a 21 °C: gallina 250 ml y pollo de engorde de 5 a 8 semanas 400 ml (OMAFRA, Ministerio de Agricultura de Ontario, ficha 23-023); pavo adulto 900 ml (Hybrid Turkeys, guía de consumo de agua del Converter); pato 1 litro (Metzer Farms, con datos del laboratorio de patos de la Universidad Cornell); codorniz japonesa 60 ml (estudios con ponedoras de 17 a 20 semanas). Con calor, el consumo sube un 6,5 % por cada grado por encima de 21 °C (Aviagen, manual Ross). Son estimaciones para planificar el agua y el depósito, no una medición de tu lote.</p>
+<form id="calc-agua">
+<label>Especie<select name="especie">
+<option value="gallina">Gallina (250 ml al día)</option>
+<option value="engorde">Pollo de engorde (400 ml al día)</option>
+<option value="pavo">Pavo (900 ml al día)</option>
+<option value="pato">Pato (1 litro al día)</option>
+<option value="codorniz">Codorniz japonesa (60 ml al día)</option>
+</select></label>
+<label>Aves<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
+<label>Temperatura ambiente (°C)<input name="temp" type="number" min="0" max="45" step="0.5" inputmode="decimal" value="21"></label>
+<button class="btn gold" type="submit">Calcular agua</button>
+<p id="calc-agua-out" class="calc-out" role="status"></p>
+<p class="fine">El depósito recomendado guarda tres días de consumo, por si un día no puedes rellenar. El pato además salpica y ensucia agua junto al bebedero: la cifra es lo que bebe y desperdicia ahí, no el agua de baño.</p>
 </form>
 </section>
 </div>

@@ -29,6 +29,7 @@ MANIFIESTOS_PWA = {
     "app-codornices/carne/index.html": "app-codornices/carne/manifest.webmanifest",
     "calculadora.html": "manifest-calculadora.webmanifest",
     "hoja-registro-puesta.html": "manifest-hoja-puesta.webmanifest",
+    "calculadoras.html": "manifest-calculadoras.webmanifest",
 }
 
 
