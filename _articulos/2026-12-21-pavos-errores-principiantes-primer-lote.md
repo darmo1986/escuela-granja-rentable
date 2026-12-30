@@ -1,6 +1,6 @@
 ---
 titulo: "Los 10 errores más caros en tu primer lote de pavos"
-titulo_seo: "Los 10 errores más caros en tu primer lote de pavos"
+titulo_seo: "10 errores en tu primer lote de pavos y cómo evitarlos"
 descripcion: "Cómo preparar la criadora para pavos, ajustar la altura de los comederos y llevar un registro del peso del lote y de los sacos de pienso."
 categoria: engorde
 fecha: 2026-12-21

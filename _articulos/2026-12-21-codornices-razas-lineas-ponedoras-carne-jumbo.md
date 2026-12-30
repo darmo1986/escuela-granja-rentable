@@ -1,6 +1,6 @@
 ---
 titulo: "Razas y líneas de codorniz japonesa: ponedoras vs. Jumbo"
-titulo_seo: "Razas y líneas de codorniz japonesa: ponedoras vs. Jumbo"
+titulo_seo: "Líneas de codorniz japonesa: ponedoras y Jumbo"
 descripcion: "Comparativa práctica de líneas de codorniz japonesa: ponedoras estándar, Jumbo de carne, Texas A&M y variedades autosexables según tu objetivo."
 categoria: codornices
 fecha: 2026-12-21

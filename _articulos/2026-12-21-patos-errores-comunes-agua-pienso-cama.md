@@ -1,6 +1,6 @@
 ---
 titulo: "Los 10 errores más frecuentes al criar patos (y solución)"
-titulo_seo: "Los 10 errores más frecuentes al criar patos (y solución)"
+titulo_seo: "10 errores al criar patos y cómo corregirlos"
 descripcion: "Los 10 fallos más comunes al criar patos domésticos en agua, pienso, niacina, cama húmeda y depredadores, y cómo corregirlos desde el primer día."
 categoria: ponedoras
 fecha: 2026-12-21

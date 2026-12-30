@@ -1,6 +1,6 @@
 ---
 titulo: "Engorde de gansos para carne: semana óptima y desplumado"
-titulo_seo: "Engorde de gansos para carne: semana óptima y desplumado"
+titulo_seo: "Engorde de gansos: edades de sacrificio y desplumado"
 descripcion: "Ventanas de sacrificio en gansos de carne según FAO, relación con la muda de plumas para evitar cañones, manejo previo y puntos clave del desplumado."
 categoria: engorde
 fecha: 2026-12-21
