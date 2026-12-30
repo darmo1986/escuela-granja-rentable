@@ -1,5 +1,6 @@
 ---
 titulo: "Las pollitas de puesta caen al mínimo desde 1986"
+titulo_seo: "España: mínimo de pollitas de un día para puesta desde 1986"
 descripcion: "En noviembre de 2026, España registró 1,62 millones de pollitas de puesta, un 48,8 % menos que en noviembre de 2025 y el mínimo desde 1986."
 fecha: 2026-12-24
 borrador: false
