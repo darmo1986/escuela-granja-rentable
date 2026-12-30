@@ -1,0 +1,551 @@
+ruta	estado_main	formularios_html	campos_sin_type_hidden	con_label_main	con_label_PR	input_search	botones_html	summary_html	ids_duplicados_html	labels_sin_control_html	formularios_DOM	incluye_auth_form	controles_DOM_390	nombres_AX_390	controles_DOM_1280	nombres_AX_1280	cambio	observación
+/404.html	noindex	1	2	2	2	1	5	0	0	0	2	1	22	8	22	10	—	—
+/app-codornices/carne/	sitemap	5	20	20	20	1	13	6	0	0	5	0	57	10	57	10	Aviso de copia vinculado a descarga y restauración	Probados el filtro y las etiquetas dinámicas de dos filas temporales. El buscador se trata en #968.
+/app-codornices/huevos/	sitemap	5	19	19	19	1	13	6	0	0	5	0	58	9	58	9	Aviso de copia vinculado a descarga y restauración	Probados el filtro y las etiquetas dinámicas de dos filas temporales. El buscador se trata en #968.
+/app-gallinas/	sitemap	0	33	32	32	0	22	0	0	0	0	0	56	22	56	22	Estado del archivo y advertencia de reemplazo	Prioridad alta. La clase sec oculta Cancelar y Descargar copia actual, entre otros botones. La nota del árbol y los campos de puesta sin label están cubiertos por #968. Otros nombres en #988 y #1032.
+/app.html	sitemap	0	1	1	1	0	5	5	0	0	1	1	27	13	27	15	—	—
+/app/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/aviso-legal.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/ayudas/	sitemap	2	3	2	3	2	5	0	0	0	3	1	20	6	20	8	Cabecera con label, nombre del buscador y acción de la lupa. Filtro vinculado a su estado	—
+/blog/NOTICIAS.html	fuera	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	Sin formulario. En la prueba local sin red, el script externo de anclas no se cargó.
+/blog/acaros-piojos-cama-humeda.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/agua-gallinas-ponedoras-bebederos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/agua-gallinas-ponedoras.html	sitemap	0	1	1	1	0	8	1	0	0	1	1	22	6	22	8	—	—
+/blog/agua-pollos-engorde-bebederos-manejo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/agua-verano-gallinas-calidad-cantidad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/ajo-cebolla-gallinas-limites.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/alimentacion-aves-edades-mezcladas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/alimentacion-gallinas-ponedoras.html	sitemap	0	1	1	1	0	9	1	0	0	1	1	24	8	24	10	—	—
+/blog/alimentacion-gallinas-por-etapas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/alimentacion-gallos-adultos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/alimentacion-pollos-engorde-fases.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/alimentacion.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	25	11	25	13	—	—
+/blog/alimento-casero-vs-balanceado.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	21	7	21	9	—	—
+/blog/almacenar-pienso-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/aspergilosis-aves.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-cercados-altura-materiales-seguridad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-inversion-inicial-costes-margen-real.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/azolla-aves.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/bioseguridad-10-puntos-granja.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/botiquin-gallinero-que-tener.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	20	7	20	9	—	—
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/bronquitis-infecciosa-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/buche-agrio-impactado-revisarlo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	19	6	19	8	—	—
+/blog/calcio-grit-gallinas-diferencias.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	20	7	20	9	—	—
+/blog/calendario-vacunacion-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/calor-tropical-amoniaco-gallinero.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/cascara-huevos-blandos-rotos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/coccidiosis-pollitos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-10-errores-principiantes-primer-lote.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-agua-bebederos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-alimentacion-por-etapas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/codornices-alojamiento-seguro.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-calor-frio-ventilacion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-costes-reales-margen-huevos-estuche.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-cuarentena-bioseguridad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-grupos-picaje.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/codornices-limpieza-cama.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-no-ponen-causas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-ponedoras-cuidados.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-primeros-siete-dias.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-senales-enfermedad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/cojera-gallinas-causas-revision.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	19	6	19	8	—	—
+/blog/colera-aviar-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/colibacilosis-aves.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/comedero-para-pollitos-como-elegir.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/como-elegir-incubadora.html	sitemap	0	1	1	1	0	8	1	0	0	1	1	23	7	23	9	—	Reserva #931. Se conserva el enlace indirecto a L03.
+/blog/comprar-huevos-fertiles-envio.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/blog/conejos-10-errores-principiantes-granja-conejos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/construir-gallinero-casero.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/conversion-alimenticia-pollos-engorde.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/copas-lilclucker-bebedero-montaje-presion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/coriza-infecciosa-moquillo-ojos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	19	6	19	8	—	—
+/blog/corral-anti-depredadores.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/coste-mantener-10-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/costo-granja-avicola.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/criar-codornices-desde-cero.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/criar-gallinas-ponedoras-primer-huevo.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	20	7	20	9	—	—
+/blog/criar-pollitos-30-dias.html	sitemap	0	1	1	1	0	8	1	0	0	1	1	22	6	22	8	—	—
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	20	7	20	9	—	—
+/blog/cuantas-gallinas-para-30-huevos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	21	7	21	9	—	—
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/cuanto-cuesta-montar-granja-gallinas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	20	7	20	9	—	—
+/blog/cuanto-cuesta-producir-docena-huevos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/cuanto-dura-un-saco-de-pienso.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/cuantos-nidales-para-gallinas.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/blog/cuarentena-gallinas-nuevas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/cucaracha-dubia.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/cuidados-codornices.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	25	11	25	13	—	—
+/blog/densidad-pollos-engorde-metro.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/dos-gallos-gallinero.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/elegir-gallo-reproductor.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/empezar-con-10-gallinas-ponedoras.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/enfermedad-marek-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/enfermedad-newcastle-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/enfermedades-comunes-gallinas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/enriquecimiento-gallinero-aburrimiento.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/errores-pollitos-al-nacer.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/espolones-gallo-cuidado-recorte.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/forraje-hidroponico-gallinas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/forraje-verde-hidroponico.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/fotoperiodo-gallinas-ponedoras.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/frio-pollos-engorde-calor-manejo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallina-clueca-quitar-cluequez.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/gallina-clueca-vs-incubadora.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	22	8	22	10	—	—
+/blog/gallinas-criollas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallinas-de-guinea-pintadas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/gallinas-invierno-frio-luz-agua.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallinas-ponedoras.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	25	11	25	13	—	—
+/blog/gallinas-por-gallo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallinas-solo-maiz.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallinero-casero-medidas-plano-errores.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	19	6	19	8	—	—
+/blog/gallo-agresivo-personas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallo-necesario-huevos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallo-revision-salud.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallo-viejo-relevo-reproductor.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallos-calor-verano.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallos-frio-invierno.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gallos.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	25	11	25	13	—	—
+/blog/gansos-10-errores-principiantes-primer-lote.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gastos-gallinero-registro-simple.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/govee-h5075-higrometro-bluetooth-limites.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/grandpas-feeders-comedero-pedal-guia.html	noindex	0	1	1	1	0	6	0	0	0	1	1	19	5	19	7	—	—
+/blog/grillo-domestico-acheta.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gripe-aviar-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/guia-completa-codornices-rentabilidad-negocio.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/guia-completa-cria-avestruces.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/guia-completa-cria-conejos-cunicultura.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/guia-completa-cria-gansos-ocas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/guia-completa-cria-patos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/guia-completa-cria-pavos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gumboro-pollitos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/gusano-de-la-harina.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/harris-farms-nurture-right-360-guia.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/huevos-azules-verdes-razas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/huevos-doble-yema-raros.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/huevos-fertiles-guardar-antes-incubar.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/huevos-sobrantes-que-hacer.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/huevos-sucios-evitar-limpiar.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/incubacion-dia-a-dia.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	21	7	21	9	—	—
+/blog/incubacion.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	25	11	25	13	—	—
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/	sitemap	1	7	7	7	1	5	0	0	0	2	1	26	12	26	14	—	—
+/blog/introducir-gallo-nuevo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/juntar-pollitas-gallinas-adultas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/langosta-migratoria.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/laringotraqueitis-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/larva-mosca-domestica.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/leer-etiqueta-pienso-aves.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	21	7	21	9	—	—
+/blog/lenteja-de-agua-lemna.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/levante-pollitas-0-18-semanas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/limpiar-desinfectar-incubadora-tandas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/lombrices-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/lombriz-roja-californiana.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/malla-land-guard-media-pulgada-gallinero.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/margen-docena-recogida-reparto.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/mejores-razas-gallinas-ponedoras.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/mezclar-pienso-maiz-proporciones.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/micoplasmosis-aviar.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/moringa-para-aves.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/mosca-soldado-negra.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/muda-gallinas-otono.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/negocio-gallinas-ornamentales.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/negocio-gallinaza-compostada.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/negocio-gallos-exposicion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/negocio-incubacion-por-encargo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/negocio-kits-gallineros.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/negocio-talleres-visitas-gallinas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/negocio-venta-huevos-consumo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/negocio-venta-huevos-fertiles.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/negocio-venta-pollitas-recria.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/negocio-venta-pollitos-genetica.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	21	7	21	9	—	—
+/blog/negocios-con-gallinas.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	25	11	25	13	—	—
+/blog/nidos-gallinas-ponedoras.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/ovoscopia-huevos-fertilizados.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pagina-10.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-11.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-12.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-13.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-14.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-15.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-16.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-17.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-18.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-19.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-2.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-20.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-21.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-22.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-23.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-24.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-25.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	26	12	26	14	—	Paginación protegida.
+/blog/pagina-3.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-4.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-5.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-6.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-7.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-8.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/pagina-9.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	27	13	27	15	—	Paginación protegida.
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-costes-margen-engorde-carne-desplumado.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/patos-costes-margen-venta-huevos-pato.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-errores-comunes-agua-pienso-cama.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-espacio-refugio-cercados-depredadores.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-costes-reales-margen-lote-navidad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-errores-principiantes-primer-lote.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pedidos-semanales-huevos-lista-espera.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/peso-pollos-engorde-seguimiento.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/picaje-ponedoras.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pienso-casero-gallinas-ponedoras.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	20	7	20	9	—	—
+/blog/pienso-iniciador-pollitos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	21	7	21	9	—	—
+/blog/piojos-acaro-rojo-tabla.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	19	6	19	8	—	—
+/blog/pollos-de-engorde.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	25	11	25	13	—	—
+/blog/por-que-canta-gallo.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/por-que-no-nacen-errores-incubacion.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	22	8	22	10	—	—
+/blog/precio-huevo-5-negocios.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	22	8	22	10	—	—
+/blog/primer-huevo-pollitas-que-esperar.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/proteina.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	19	6	19	8	—	—
+/blog/pullorosis-tifosis-salmonela.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/que-tiene-mi-gallina-guia-sintomas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	20	7	20	9	—	Grok y #931. Se conservan los 24 enlaces indirectos.
+/blog/ratas-gallinero-control-seguro.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/reducir-desperdicio-pienso.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	21	7	21	9	—	—
+/blog/registros-granja-avicola.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/reposicion-descarte-tras-muda.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/sacrificio-pollos-engorde-casa.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/salud.html	sitemap	1	7	7	7	1	5	0	0	0	2	1	25	11	25	13	—	—
+/blog/sexado-pollitos-gallo-gallina.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/sobras-cocina-gallinas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/supergusano-zophobas.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/temperatura-humedad-incubar.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	21	7	21	9	—	—
+/blog/ultimos-dias-incubacion-eclosion.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/vacio-sanitario-gallinero.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/ventilacion-amoniaco-gallinero.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/viruela-aviar-gallinas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/vitaminas-suplementos-gallinas.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/blog/volteo-huevos-incubadora.html	sitemap	0	1	1	1	0	6	1	0	0	1	1	20	6	20	8	—	—
+/blog/yema-naranja-que-darles.html	sitemap	0	1	1	1	0	7	1	0	0	1	1	21	7	21	9	—	—
+/calculadora-eclosion.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/calculadora-espacio.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/calculadora-pienso.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/calculadora.html	sitemap	1	47	47	47	0	9	1	0	0	2	1	70	42	70	44	—	Decimales en texto con inputmode y etiquetas existentes. Sin intervenir en importes.
+/calculadora/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/calculadoras.html	sitemap	5	18	18	18	0	12	0	0	0	6	1	42	26	42	28	Ayuda asociada a la descarga del calendario	El calendario se habilita tras calcular. Los estados de resultado y error de los demás formularios son compartidos.
+/comparativas.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/concurso.html	noindex	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/condiciones-venta.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/contacto.html	sitemap	1	5	5	5	0	5	0	0	0	2	1	22	8	22	10	—	Reserva #929. Cuatro campos etiquetados. Preparar correo usa mailto y deja el envío al usuario. Sin activación.
+/cookies.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/criaderos.html	sitemap	0	3	3	3	1	5	0	0	0	1	1	20	5	20	6	—	—
+/cuenta.html	noindex	0	1	1	1	0	4	0	0	0	1	1	18	4	18	6	—	Solo estado anónimo. No se validó una cuenta real ni cambios de perfil.
+/curso.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/curso/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/datos-del-lote/	sitemap	1	28	28	28	0	10	6	0	0	2	1	56	40	56	42	Aviso de reinicio en especie y cinco referencias de error	El selector cambia de especie y vacía las cifras. Los cinco campos ya marcaban aria-invalid cuando correspondía.
+/descargas/	sitemap	0	1	1	1	0	4	0	0	0	1	1	30	16	30	18	—	—
+/ebooks.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/ebooks/	sitemap	0	8	8	8	0	11	8	0	0	1	1	40	26	40	28	—	—
+/enfermedades.html	sitemap	0	2	2	2	1	12	1	0	0	1	1	27	13	27	14	—	Filtro con alcance de Grok. Sin cambios.
+/enfermedades/acaro-rojo.html	sitemap	0	1	1	1	0	4	1	0	0	1	1	21	7	21	8	—	—
+/enfermedades/bronquitis.html	noindex	0	1	1	1	0	4	1	0	0	1	1	19	5	19	6	—	—
+/enfermedades/carencias.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/enfermedades/categoria/carencias.html	noindex	0	1	1	1	0	4	1	0	0	1	1	18	4	18	5	—	—
+/enfermedades/categoria/digestivas.html	noindex	0	1	1	1	0	4	1	0	0	1	1	18	4	18	5	—	—
+/enfermedades/categoria/parasitarias.html	noindex	0	1	1	1	0	4	1	0	0	1	1	18	4	18	5	—	—
+/enfermedades/categoria/patas.html	noindex	0	1	1	1	0	4	1	0	0	1	1	18	4	18	5	—	—
+/enfermedades/categoria/pollitos.html	noindex	0	1	1	1	0	4	1	0	0	1	1	18	4	18	5	—	—
+/enfermedades/categoria/puesta.html	noindex	0	1	1	1	0	4	1	0	0	1	1	18	4	18	5	—	—
+/enfermedades/categoria/respiratorias.html	noindex	0	1	1	1	0	4	1	0	0	1	1	18	4	18	5	—	—
+/enfermedades/categoria/viricas.html	noindex	0	1	1	1	0	4	1	0	0	1	1	18	4	18	5	—	—
+/enfermedades/coccidiosis.html	sitemap	0	1	1	1	0	4	1	0	0	1	1	21	7	21	8	—	—
+/enfermedades/coriza.html	sitemap	0	1	1	1	0	4	1	0	0	1	1	21	7	21	8	—	—
+/enfermedades/digestivas.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/enfermedades/gripe-aviar.html	noindex	0	1	1	1	0	4	1	0	0	1	1	19	5	19	6	—	—
+/enfermedades/huevo-retenido.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/enfermedades/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/enfermedades/lombrices.html	noindex	0	1	1	1	0	4	1	0	0	1	1	19	5	19	6	—	—
+/enfermedades/marek.html	noindex	0	1	1	1	0	4	1	0	0	1	1	19	5	19	6	—	—
+/enfermedades/micoplasma.html	noindex	0	1	1	1	0	4	1	0	0	1	1	19	5	19	6	—	—
+/enfermedades/newcastle.html	noindex	0	1	1	1	0	4	1	0	0	1	1	19	5	19	6	—	—
+/enfermedades/parte-observacion-lote.html	noindex	0	1	1	1	0	4	1	0	0	1	1	19	5	19	6	—	—
+/enfermedades/piojos.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/enfermedades/pododermatitis.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/enfermedades/pollitos.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/enfermedades/prolapso.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/enfermedades/sarna-patas.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/examen-final.html	noindex	0	1	1	1	0	4	0	0	0	1	1	18	4	18	6	—	—
+/faq.html	sitemap	0	2	2	2	1	5	20	0	0	1	1	39	25	39	27	—	Estado de resultados ya activo. Alcance de la búsqueda abordado en #968.
+/guia-empezar.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/guia-espacio.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/guia-incubadora.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	18	4	18	6	—	—
+/guias.html	sitemap	0	2	2	2	1	5	0	0	0	1	1	20	6	20	8	—	Contador de resultados ya activo. Etiqueta del buscador abordada en #968.
+/hoja-registro-puesta.html	sitemap	0	5	5	5	0	9	0	0	0	1	1	37	23	37	25	—	—
+/incubadora/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/	sitemap	3	6	4	5	2	23	0	0	0	4	1	63	37	63	37	Cabecera con label, nombre del buscador y acción de la lupa	Se mantiene la referencia comercial a gr-ventas-titulo, ausente. El formulario del PDF ya cita hojas-ayuda. Campo antispam excluido.
+/juegos.html	noindex	0	1	1	1	0	20	0	0	0	1	1	44	30	44	32	Grupo de memoria, instrucciones, estado y nombre de reinicio	Nombre de las cartas individuales tratado en #988. Se mantiene la lógica de reparto.
+/juegos/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l01/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l02/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l03/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l04a/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l04b/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l05a/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l05b/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l05c/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l06a/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l06b/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/l06c/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/leccion.html	noindex	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/lecciones/l01.html	sitemap	1	2	1	2	1	5	0	0	0	2	1	102	88	102	90	Cabecera con label, nombre del buscador y acción de la lupa	—
+/lecciones/l02.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/lecciones/l03.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	18	4	18	6	—	—
+/lecciones/l04a.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/lecciones/l04b.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/lecciones/l05a.html	fuera	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	Reserva #929.
+/lecciones/l05b.html	fuera	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	Reserva #929.
+/lecciones/l05c.html	noindex	0	1	1	1	0	4	0	0	0	1	1	18	4	18	6	—	—
+/lecciones/l06a.html	noindex	0	1	1	1	0	4	0	0	0	1	1	18	4	18	6	—	—
+/lecciones/l06b.html	noindex	0	1	1	1	0	4	0	0	0	1	1	18	4	18	6	—	—
+/lecciones/l06c.html	noindex	0	1	1	1	0	4	0	0	0	1	1	18	4	18	6	—	—
+/lista.html	noindex	1	6	5	5	0	5	0	0	0	2	1	23	8	23	10	—	Campo antispam excluido. El estado del formulario sirve para varios errores y para el éxito. Precisión de etiquetas en #968.
+/material-profesional/alimentacion-automatica.html	sitemap	1	7	7	7	0	6	0	0	0	2	1	25	11	25	13	—	—
+/medir/desperdicio-pienso.html	noindex	1	10	10	10	0	4	0	0	0	1	0	17	15	17	15	—	El campo inválido ya se vincula al error y recibe el foco.
+/medir/ventilacion-avicola.html	noindex	1	18	18	18	0	4	0	0	0	1	0	25	20	25	20	—	El campo inválido ya se vincula al error y recibe el foco.
+/normativa-avicola/index.html	sitemap	1	2	2	2	1	4	0	0	0	2	1	18	4	18	6	Filtro vinculado a su estado	—
+/noticias/america-328-millones-aves-noviembre.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/ayudas-salmonela-andalucia.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/gripe-aviar-nuevas-zonas.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/gripe-aviar-santona.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/huevo-colombia-carton-barato.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/huevo-mexico-navidad.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/los-angeles-gripe-aviar-mercados.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/peru-ecuador-lluvias-granjas.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/peru-proyecto-muda-forzada.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/pollitas-record-minimo.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/panel.html	noindex	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/pollos-engorde.html	sitemap	1	2	2	2	1	5	1	0	0	2	1	23	9	23	11	—	—
+/pollos/arbor-acres-plus.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/pollos/cobb-500.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/pollos/hubbard-efficiency-plus.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/pollos/hubbard-redbro-ja57.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/pollos/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/pollos/indian-river.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/pollos/kuroiler.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/pollos/ross-708.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/pollos/sasso.html	sitemap	1	2	1	2	1	5	0	0	0	2	1	21	7	21	9	Cabecera con label, nombre del buscador y acción de la lupa	—
+/precios.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/preguntas.html	noindex	0	1	1	1	0	4	0	0	0	1	1	19	5	19	7	—	—
+/preguntas/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/premium.html	sitemap	2	6	6	6	0	7	0	0	0	3	1	28	11	28	13	—	Fuera de intervención comercial. Correo, WhatsApp y código de un solo uso con autocompletado específico.
+/privacidad.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/producto/alfombrilla.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/anillas.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/app-pollos-engorde.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/bascula.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/bebedero-campana.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/bombilla.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/comedero-tolva.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/comedero.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/corralito.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/criadora-calor.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/curso-avicultura.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/ebook-guia-avicultura.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/incubadora-24egg-dual.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/incubadora-wonegg-48.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/medidorph.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/suplemento.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/producto/termohigrometro.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/quienes-somos.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/razas.html	sitemap	2	6	6	6	1	7	3	0	0	3	1	43	21	43	23	—	El comparador desplegable conserva las etiquetas de sus selectores. Ver también #968.
+/razas/ameraucana.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/ancona.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/andaluza-azul.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	22	8	22	10	—	—
+/razas/araucana.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/australorp.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/ayam-cemani.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/barnevelder.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/bielefelder.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/brahma.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/bresse.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/buckeye.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/canela-preta.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/caneluda-do-catole.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/castellana-negra.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/chantecler.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/cochinchina.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/combatiente-espanol.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/cornish.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/cream-legbar.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/cubalaya.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/cuello-desnudo.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/delaware.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/dominique.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/dorking.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/eivissenca.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/espanola-cara-blanca.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/euskal-oiloa.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/faverolles.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/galina-de-mos.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/gallina-del-sobrarbe.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/gallina-empordanesa.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/gallina-extremena-azul.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/gallina-surena.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/hamburgo.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/houdan.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/huevos-por-color.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/razas/indio-gigante.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/islandesa.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/jersey-giant.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/leghorn.html	sitemap	1	2	1	2	1	5	0	0	0	2	1	23	9	23	11	Cabecera con label, nombre del buscador y acción de la lupa	—
+/razas/mallorquina.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/marans.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/mejores-razas-clima-calido.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/razas/mejores-razas-doble-proposito.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/razas/mejores-razas-patio-pequeno.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/razas/menorquina.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/murciana.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/new-hampshire.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/orpington.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/pedresa.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/peloco.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/penedesenca.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/pita-pinta-asturiana.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/plymouth-rock.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/polaca.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/prat.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/rhode-island-red.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/sebright.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/sedosa-silkie.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/serama.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/sussex.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/utrerana.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/valenciana-chulilla.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/razas/welsummer.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/razas/wyandotte.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/recomendados/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/registro-codorniz-carne.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/registro-codorniz-huevos.html	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/registro.html	noindex	1	5	5	5	0	6	0	0	0	2	1	23	8	23	10	—	Página propia. La contraseña alterna new-password y current-password al cambiar de modo. Mínimo 6 aquí frente a 8 en el diálogo compartido.
+/registro/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/test-razas.html	sitemap	0	1	1	1	0	16	0	0	0	1	1	31	17	31	19	—	—
+/tienda.html	noindex	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	—	—
+/videos.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/whatsapp/	salto	0	0	0	0	0	0	0	0	0	—	—	—	—	—	—	—	—
+/youtube/alimentacion.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	20	6	20	8	—	—
+/youtube/costes.html	sitemap	0	1	1	1	0	4	1	0	0	1	1	20	6	20	8	—	—
+/youtube/incubacion.html	sitemap	0	1	1	1	0	4	4	0	0	1	1	21	7	21	9	—	—
+/youtube/	sitemap	0	1	1	1	0	4	0	0	0	1	1	21	7	21	9	—	—
+/youtube/puesta.html	sitemap	0	1	1	1	0	4	0	0	0	1	1	17	3	17	5	—	—
+/zona-academica-avicola/	sitemap	2	21	21	21	1	11	0	0	0	3	1	46	32	46	34	Tres recuentos vinculados al error de cobertura	El formulario de cobertura ya indica qué recuentos son inválidos. Sin cambios en los cálculos.

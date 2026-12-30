@@ -180,11 +180,11 @@
 </div>
 </section>
 <section class="texto" id="memoria">
-<h2>Memoria</h2>
-<p>Encuentra las parejas. En el celular las cartas se tocan; en la computadora, se hace clic.</p>
-<p id="mem-status">0 parejas de 4.</p>
-<div class="mem-grid" id="mem-grid"></div>
-<p><button type="button" class="btn sec" id="mem-reset">Otra vez</button></p>
+<h2 id="mem-titulo">Memoria</h2>
+<p id="mem-ayuda">Encuentra las parejas. En el celular las cartas se tocan; en la computadora, se hace clic.</p>
+<p id="mem-status" role="status">0 parejas de 4.</p>
+<div class="mem-grid" id="mem-grid" role="group" aria-labelledby="mem-titulo" aria-describedby="mem-ayuda"></div>
+<p><button type="button" class="btn sec" id="mem-reset" aria-label="Otra vez (repartir las cartas)">Otra vez</button></p>
 </section>
 <section class="texto">
 <h2>Sigue en el sitio</h2>
