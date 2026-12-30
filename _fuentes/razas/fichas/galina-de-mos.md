@@ -23,7 +23,7 @@ La Galiña de Mos es la gallina autóctona de Galicia, originaria del municipio 
 
 **El gallo:** mayor, de 3,5 a 4 kg, de un rojo vivo espectacular: esclavina y manto de color rojo dorado intenso, pecho y vientre más oscuros, y hoces de la cola negras con reflejos verdes. Su cresta sencilla es grande y roja, y su porte es erguido y vigilante. Es uno de los gallos más vistosos de las razas españolas.
 
-## Variedades de plumaje
+## Color del plumaje
 
 La raza se presenta en una única capa clásica, la rubia o roxa: gallina parda rojiza y gallo rojo dorado con cola negra. No hay variedades de color separadas como en otras razas; la selección se centra en mantener la intensidad del rojo del gallo y la uniformidad del pardo de la gallina, sin manchas blancas.
 
