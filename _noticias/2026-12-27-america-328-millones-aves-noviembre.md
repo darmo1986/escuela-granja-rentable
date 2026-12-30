@@ -1,5 +1,6 @@
 ---
 titulo: "América perdió 3,28 millones de aves en noviembre"
+titulo_seo: "América perdió 3,28 millones de aves en noviembre de 2026"
 descripcion: "La OMSA cifra en 3,28 millones las aves perdidas por gripe aviar en América en noviembre; Perú notificó brotes y Colombia, un foco de traspatio."
 fecha: 2026-12-27
 borrador: false
