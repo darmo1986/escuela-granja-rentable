@@ -7,6 +7,7 @@ fecha: 2026-12-06
 actualizado: 2026-12-18
 borrador: false
 video: YICOV2i7utw
+video_titulo: "Mosca soldado negra, la proteína viva que puedes criar para tus gallinas"
 guia: empezar
 imagen: "img/blog/mosca-soldado-negra.webp"
 imagen_og: "img/blog/mosca-soldado-negra-og.webp"

@@ -7,6 +7,7 @@ fecha: 2026-12-21
 actualizado: 2026-12-21
 borrador: false
 video: IXuOKLSHBRY
+video_titulo: "Cómo montar un terrario para codornices en el suelo"
 autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.webp"
 imagen_og: "img/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio-og.webp"

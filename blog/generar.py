@@ -67,7 +67,7 @@ BLOQUE_COMUNIDAD = (
 
 CLAVES = {
     "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
-    "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "red",
+    "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "video_titulo", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
     "noindex", "sin_promociones", "especies", "temas", "nivel",
 }
@@ -839,6 +839,11 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
     video = campo(datos, "video")
     if video and not re.fullmatch(r"[A-Za-z0-9_-]{6,20}", video):
         raise Fallo(f"{origen}: video tiene que ser el id de YouTube, sin la dirección completa.")
+    video_titulo = campo(datos, "video_titulo")
+    if video_titulo:
+        if not video or not isinstance(video_titulo, str):
+            raise Fallo(f"{origen}: video_titulo requiere un video y un título de texto.")
+        exigir_limpio(video_titulo, origen, "video_titulo")
     red = campo(datos, "red")
     if red:
         exigir_limpio(red, origen, "red")
@@ -941,6 +946,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "sin_promociones": sin_promociones,
         "faq": extraer_faq(cuerpo),
         "video": video,
+        "video_titulo": video_titulo,
         "red": red,
         "fuentes": [x.strip() for x in fuentes],
         "relacionados": rel_limpios,
@@ -2184,7 +2190,9 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
                + '" rel="noopener nofollow" target="_blank">la publicación en redes</a>.</p>')
     video = ""
     if post["video"]:
-        video = (f'<h2>Vídeo</h2>\n<button class="yt-facade" type="button" data-yt="{esc(post["video"])}">'
+        titulo = post.get("video_titulo")
+        atributo = f' data-yt-title="{esc(titulo)}"' if titulo else ""
+        video = (f'<h2>Vídeo</h2>\n<button class="yt-facade" type="button" data-yt="{esc(post["video"])}"{atributo}>'
                  'Ver el vídeo (se carga al pulsar)</button>')
     cajas = []
     if post["leccion"]:

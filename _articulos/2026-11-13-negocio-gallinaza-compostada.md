@@ -6,6 +6,7 @@ categoria: "negocios"
 fecha: "2026-11-13"
 borrador: "false"
 video: _diTTB-zPzQ
+video_titulo: "Gallinaza compostada y generación de ingresos"
 autor: "Equipo editorial de Granja Rentable"
 imagen: "img/blog/negocio-gallinaza-compostada.webp"
 imagen_og: "img/blog/negocio-gallinaza-compostada-og.webp"
