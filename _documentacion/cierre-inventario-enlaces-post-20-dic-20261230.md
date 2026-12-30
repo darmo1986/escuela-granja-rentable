@@ -1,6 +1,7 @@
 # Cierre del inventario de enlazado interno post-20-dic-2026
 
-**Base del inventario:** `origin/main` en `72cd2109bbe12ddae9316f90e196abf3baa0cead`.  
+**Base del inventario:** `origin/main` en `72cd2109bbe12ddae9316f90e196abf3baa0cead`.
+
 **Alcance:** las 13 rutas identificadas en la PR [#1227](https://github.com/darmo1986/escuela-granja-rentable/pull/1227), y las ocho mejoras de enlazado presentadas después. Este documento no cambia páginas, artículos, HTML ni sitemap.
 
 ## Estado de las 13 rutas
