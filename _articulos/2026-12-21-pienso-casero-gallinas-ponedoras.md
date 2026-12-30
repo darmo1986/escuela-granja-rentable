@@ -174,7 +174,7 @@ Para valorar si el pienso más barato también reduce el gasto por huevo, regist
 
 **Granja en México con sorgo escobero.** Identifica primero la especie de sorgo. El dato de INIFAP corresponde a una muestra de sorgo escobero y el ensayo no respalda usarlo como sustituto directo del sorgo granífero. No copies el 30 % del experimento como inclusión: en esa prueba perjudicó resultados productivos en una línea pesada.
 
-Si el coste total casero queda igual o por encima del alimento completo, o si falta cualquier dato de formulación, comprar un pienso completo para la etapa puede ser la opción más sencilla de comprobar. Para reducir pérdidas antes de cambiar la fórmula, revisa [cómo almacenar el pienso](almacenar-pienso-gallinas.html) y [cómo reducir el desperdicio](reducir-desperdicio-pienso.html).
+Si el coste total casero queda igual o por encima del alimento completo, o si falta cualquier dato de formulación, comprar un pienso completo para la etapa puede ser la opción más sencilla de comprobar. Para reducir pérdidas antes de cambiar la fórmula, revisa [cómo almacenar el pienso](almacenar-pienso-gallinas.html) y [cómo reducir el desperdicio](reducir-desperdicio-pienso.html). Para ver otras guías del tema, consulta también el [índice de artículos sobre gallinas ponedoras](gallinas-ponedoras.html).
 
 ## Vídeo relacionado
 
