@@ -1421,15 +1421,24 @@ def srcset_banner(raiz_url, clave):
     return f"{base}-360.webp 360w, {base}-720.webp 720w, {base}-1200.webp 1200w"
 
 
-def html_ilustracion(raiz_url, clave, eager=False):
+def alto_banner(clave):
+    """Altura del WebP de 600 px que sirve de base al srcset."""
+    return 397 if clave == "elegir" else 400
+
+
+def html_ilustracion(raiz_url, clave, *, compacto, prioritaria, alto):
     nombre = EBOOK_ILUSTRACION[clave]
     base = f"{raiz_url}img/banners/{nombre}"
-    sizes = "96px" if eager else "(max-width: 600px) 100vw, 320px"
-    carga = 'fetchpriority="high"' if eager else 'loading="lazy"'
+    sizes = "96px" if compacto else "(max-width: 600px) 100vw, 320px"
+    carga = 'loading="eager"' if compacto else 'loading="lazy"'
+    if prioritaria:
+        carga = 'fetchpriority="high"'
+    if alto is None:
+        alto = alto_banner(clave)
     return (
         f'<img class="banner-ebook-ilustracion" src="{esc(base + ".webp")}" '
         f'srcset="{esc(srcset_banner(raiz_url, clave))}" sizes="{sizes}" '
-        f'alt="{esc(EBOOK_ALT[clave])}" width="600" height="469" '
+        f'alt="{esc(EBOOK_ALT[clave])}" width="600" height="{alto}" '
         f'{carga} decoding="async">'
     )
 
@@ -1443,7 +1452,8 @@ CLASE_PUESTO = {
 }
 
 
-def html_banner_estatico(raiz_url, ebook_clave, amazon_tema, tag, precio="", puesto="completo", eager=False):
+def html_banner_estatico(raiz_url, ebook_clave, amazon_tema, tag, precio="", puesto="completo",
+                         *, prioritaria=False, alto=None):
     titulo, href = EBOOK_POR_CLAVE[ebook_clave]
     id_ebook = id_banner("ebook", ebook_clave)
     enlace = con_utm_interno(raiz_url + href, id_ebook)
@@ -1459,7 +1469,7 @@ def html_banner_estatico(raiz_url, ebook_clave, amazon_tema, tag, precio="", pue
         f'<div class="banner-ebook-marca">'
         f'<img src="{esc(raiz_url)}img/logo-oscuro.svg" alt="" width="36" height="36" loading="lazy" decoding="async">'
         f'<span>Granja Rentable</span></div>'
-        f'{html_ilustracion(raiz_url, ebook_clave, eager=eager)}'
+        f'{html_ilustracion(raiz_url, ebook_clave, compacto=puesto == "compacto", prioritaria=prioritaria, alto=alto)}'
         f'<div class="banner-ebook-texto">'
         f'<p class="banner-ebook-titulo">{esc(EBOOK_TITULAR[ebook_clave])}</p>'
         f'<p class="banner-ebook-guia">{esc(guia)}</p>'
@@ -1509,6 +1519,7 @@ def html_banner(raiz_url, ebook_clave, amazon_tema, tag, precio=""):
                         "titulo": EBOOK_TITULAR[clave], "descripcion": titulo,
                         "href": raiz_url + href, "precio": precio_banner(clave),
                         "imagen": raiz_url + "img/banners/" + EBOOK_ILUSTRACION[clave] + ".webp",
+                        "width": 600, "height": alto_banner(clave),
                         "srcset": srcset_banner(raiz_url, clave),
                         "sizes": "(max-width: 600px) 40vw, 280px",
                         "alt": EBOOK_ALT[clave]})
@@ -1799,16 +1810,20 @@ def colocar_banners(rel, html, raiz, post=None):
     raiz_url = raiz_de(rel)
     recursos = bool(post and RECURSOS_ARTICULO.get(post.get("slug") or ""))
 
-    def ebook(puesto, cual, eager=False):
-        return html_banner_estatico(raiz_url, cual, None, "", puesto=puesto, eager=eager)
-
     def grupo(bloque):
         return f'<div class="anuncios-arriba" data-anuncios-arriba>\n{bloque}\n</div>'
 
     cortes = []
     arriba = punto_franja(html)
     if arriba is not None:
-        cortes.append((arriba, grupo(ebook("compacto", clave, eager=True))))
+        # Conservar el marcado compartido de los artículos y la paginación del blog.
+        blog = rel.startswith("blog/")
+        # Si la portada ya prioriza su foto, la miniatura puede cargar sin competir con ella.
+        foto_previa = re.search(r'<img\b[^>]*\bfetchpriority="high"', html[:arriba])
+        compacto = html_banner_estatico(
+            raiz_url, clave, None, "", puesto="compacto",
+            prioritaria=blog or not foto_previa, alto=469 if blog else None)
+        cortes.append((arriba, grupo(compacto)))
     tercio = punto_tercio(html)
     if tercio is not None:
         cortes.append((tercio, '<div class="anuncio-tercio" data-anuncio-tercio></div>'))
@@ -2382,11 +2397,12 @@ def url_noticia(slug):
     return "/noticias/" + slug + ".html"
 
 
-def tarjeta_noticia(noticia, raiz, *, sizes=SIZES_ARTICULO):
+def tarjeta_noticia(noticia, raiz, *, sizes=SIZES_ARTICULO, primera=False):
+    carga = "eager" if primera else "lazy"
     href = url_noticia(noticia["slug"])
     titulo = esc(noticia["titulo"])
     return f'''<article class="pcard">
-<a class="pcard-media post-media" href="{esc(href)}" aria-label="{titulo}"><img src="{esc(raiz + noticia["imagen"])}" alt="{esc(noticia["imagen_alt"])}"{attrs_srcset(raiz, noticia, sizes=sizes)} width="1200" height="675" loading="lazy" decoding="async"></a>
+<a class="pcard-media post-media" href="{esc(href)}" aria-label="{titulo}"><img src="{esc(raiz + noticia["imagen"])}" alt="{esc(noticia["imagen_alt"])}"{attrs_srcset(raiz, noticia, sizes=sizes)} width="1200" height="675" loading="{carga}" decoding="async"></a>
 <div class="pcard-body">
 <p class="pcard-cat">{esc(fecha_larga(noticia["fecha"]))}</p>
 <h3><a href="{esc(href)}">{titulo}</a></h3>
@@ -2488,7 +2504,7 @@ def pagina_noticias(noticias, incluir_borradores=False):
             'o no ayuda a cuidar mejor el gallinero, no se publica.</p>\n</section>')
     if visibles:
         listado = ('<h2>Últimas noticias</h2>\n<div class="pgrid">\n'
-                   + "\n".join(tarjeta_noticia(n, "../") for n in visibles) + "\n</div>")
+                   + "\n".join(tarjeta_noticia(n, "../", primera=i == 0) for i, n in enumerate(visibles)) + "\n</div>")
     else:
         listado = ('<p class="blog-vacio">La redacción está en marcha y la primera noticia llega enseguida. '
                    'Mientras tanto, tienes los <a href="/blog/">artículos</a> y las '
