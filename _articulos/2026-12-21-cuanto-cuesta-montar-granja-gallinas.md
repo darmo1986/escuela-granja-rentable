@@ -172,4 +172,4 @@ Para ver otro presupuesto de puesta explicado partida a partida, consulta el ví
 
 ## Alcance y responsabilidad editorial
 
-El artículo es contenido educativo de Granja Rentable. Juan es creador de contenido educativo, no avicultor ni veterinario. Los ejemplos no sustituyen un proyecto técnico, la verificación oficial del uso de una parcela ni una cotización. Para una decisión de inversión, conserva fuentes, fecha y alcance de cada cifra; no tomes una media estadística o un caso histórico como presupuesto de una granja concreta.
+El artículo es contenido educativo de Granja Rentable. Juan es creador de contenido educativo, no avicultor ni veterinario. Los ejemplos no sustituyen un proyecto técnico, la verificación oficial del uso de una parcela ni una cotización. Para una decisión de inversión, conserva fuentes, fecha y alcance de cada cifra; no tomes una media estadística o un caso histórico como presupuesto de una granja concreta. Para seguir con recursos sobre el manejo de ponedoras, consulta el [índice de artículos sobre gallinas ponedoras](gallinas-ponedoras.html).
