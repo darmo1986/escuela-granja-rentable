@@ -8,6 +8,10 @@
 # publica solo _site/. _articulos/ empieza por _ y Jekyll no la copia; está
 # en esta lista, igual que las plantillas y el generador, para que el
 # Markdown y el código no se puedan descargar.
+# El tema de Pages usa site.lang y el generador de etiquetas OG usa site.locale.
+lang: es
+locale: es_419
+
 exclude:
   - _fuentes
   - supabase
