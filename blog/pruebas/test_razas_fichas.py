@@ -329,6 +329,26 @@ class RazasFichas(unittest.TestCase):
             self.assertNotIn("nuestro vídeo", html)
             self.assertIn(f"Canal: {html_mod.escape(medios[slug]['youtube']['canal'])}", html)
 
+    def test_descripciones_completas_en_ficha_catalogo_y_test(self):
+        construir = runpy.run_path(str(ROOT / "_fuentes/razas/construir.py"))
+        catalogo = (ROOT / "razas.html").read_text(encoding="utf-8")
+        js = (ROOT / "js/test-razas-datos.js").read_text(encoding="utf-8")
+        perfiles = {fila["id"]: fila["d"] for fila in json.loads(js.split("=", 1)[1].strip().rstrip(";"))}
+        for slug in ("ameraucana", "ancona", "cubalaya", "delaware",
+                     "indio-gigante", "polaca", "sebright", "utrerana"):
+            with self.subTest(slug=slug):
+                fuente = (ROOT / "_fuentes/razas/fichas" / f"{slug}.md").read_text(encoding="utf-8")
+                datos, cuerpo = construir["frontmatter"](fuente)
+                texto = datos["descripcion"]
+                self.assertTrue(texto.endswith("."))
+                self.assertLessEqual(len(texto), 140)
+                self.assertEqual(construir["texto_resumen"](datos, cuerpo), texto)
+                self.assertEqual(perfiles[slug], texto)
+                self.assertIn(f"<p>{construir['en_linea'](texto)}</p>", catalogo)
+                ficha = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+                contenido = construir["esc"](texto)
+                self.assertIn(f'<meta name="description" content="{contenido}">', ficha)
+
     def test_seo_faq_cta_e_imagenes(self):
         import json as jsonlib
         titulos = []

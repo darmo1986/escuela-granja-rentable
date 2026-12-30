@@ -255,6 +255,14 @@ def meta_desc(texto, maximo=155):
     return corte[:corte.rfind(" ")].rstrip(",;:") + "…"
 
 
+def texto_resumen(datos, cuerpo):
+    """Usa la descripción de la ficha si el primer párrafo dejaría la meta a medias."""
+    texto = intro(cuerpo)
+    if datos.get("descripcion") and meta_desc(sin_marcado(texto)).endswith("…"):
+        return datos["descripcion"]
+    return texto
+
+
 def titulo_seo(texto):
     """Título único y de 60 caracteres como máximo, con la marca si cabe."""
     base = re.sub(r"\s*\|\s*Granja Rentable\s*$", "", texto).strip()
@@ -486,7 +494,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     url = f"{SITIO}/razas/{slug}.html"
     titulo = titulo_seo(medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable")
     fecha = datos.get("fecha") or FECHA_DEFECTO
-    desc = meta_desc(sin_marcado(intro(cuerpo)))
+    desc = meta_desc(sin_marcado(texto_resumen(datos, cuerpo)))
     img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
     w, h = dims
     alt_og = medio["alt"]
@@ -817,7 +825,7 @@ def tabla_catalogo(fichas, medios):
     )
 
 
-def perfil_test(slug, medio, cuerpo, etiquetas):
+def perfil_test(slug, medio, datos, cuerpo, etiquetas):
     clima = seccion(cuerpo, ["Clima"]).lower()
     temper = seccion(cuerpo, ["Temperamento", "Carácter"]).lower()
     peso = seccion(cuerpo, ["Peso"])
@@ -835,7 +843,7 @@ def perfil_test(slug, medio, cuerpo, etiquetas):
         "id": slug,
         "n": medio["nombre"],
         "u": f"razas/{slug}.html",
-        "d": meta_desc(sin_marcado(intro(cuerpo)), 160),
+        "d": meta_desc(sin_marcado(texto_resumen(datos, cuerpo)), 160),
         "tags": etiquetas,
         "calor": calor,
         "frio": frio,
@@ -1073,7 +1081,7 @@ def bloque_hub(fichas, medios, dims):
         tarjetas.append(
             f'<article class="raza" data-fichas-texto="{esc(texto)}" data-fichas-etiquetas="{esc(clases)}">\n<div class="raza-media">{media}</div>\n'
             f'<div class="raza-body">\n<h3><a href="razas/{slug}.html">{esc(m["nombre"])}</a></h3>\n{marca}'
-            f'<p>{en_linea(meta_desc(intro(cuerpo), 140))}</p>\n'
+            f'<p>{en_linea(meta_desc(texto_resumen(datos, cuerpo), 140))}</p>\n'
             f'<p class="fine"><a href="razas/{slug}.html" aria-label="Ver la ficha{extra} de {esc(m["nombre"])}">Ver la ficha{extra}</a></p>\n</div>\n</article>')
     return ('<!-- razas:inicio -->\n<section id="razas-gallinas">\n\n\n\n\n\n<div class="anuncio-tercio" data-anuncio-tercio></div>'
             f'<h2>Razas de gallinas: {len(fichas)} fichas</h2>\n'
@@ -1172,7 +1180,7 @@ def main(argv=None):
     (RAIZ / "razas").mkdir(exist_ok=True)
     for slug, datos, cuerpo in fichas:
         _, etiquetas = datos_catalogo(cuerpo, bool(medios[slug].get("video") or medios[slug].get("youtube")), medios[slug].get("uso_ornamental"), medios[slug].get("huevo_marron_oscuro"))
-        perfiles.append(perfil_test(slug, medios[slug], cuerpo, etiquetas))
+        perfiles.append(perfil_test(slug, medios[slug], datos, cuerpo, etiquetas))
         (RAIZ / "razas" / f"{slug}.html").write_text(
             pagina(slug, datos, cuerpo, medios[slug], dims[slug], piezas, etiquetas, relacionadas[slug]), encoding="utf-8")
     (RAIZ / "razas" / "huevos-por-color.html").write_text(

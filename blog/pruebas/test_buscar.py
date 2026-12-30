@@ -30,6 +30,17 @@ class Buscador(unittest.TestCase):
         self.assertEqual([p["categoria"] for p in self.indice(html)], ["Alimentación", "Incubación"])
         self.assertEqual(self.indice(html)[0]["descripcion"], "Compara etiquetas")
 
+    def test_hoja_de_puesta_explica_el_guardado_local_en_el_buscador(self):
+        raiz = Path(__file__).resolve().parents[2]
+        ruta = "hoja-registro-puesta.html"
+        recursos = g.recursos_busqueda(raiz, {ruta: (raiz / ruta).read_text(encoding="utf-8")})
+        indice = self.indice(g.buscador_blog([entrada()], recursos))
+        textos = [fila["descripcion"] for fila in indice if fila["href"] == "/" + ruta]
+        self.assertEqual(len(textos), 1)
+        self.assertIn("solo en el navegador", textos[0])
+        self.assertIn("ningún servidor", textos[0])
+        self.assertIn("Granja Rentable no las ve", textos[0])
+
     def test_negocios_aparece_en_busqueda_y_navegacion(self):
         html = g.buscador_blog([entrada('venta-pollitos', categoria='negocios')])
         self.assertEqual(self.indice(html)[0]['categoria'], 'Negocios con gallinas')

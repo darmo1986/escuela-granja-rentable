@@ -1,7 +1,7 @@
 ---
 titulo: "Índio Gigante"
 titulo_seo: "Índio Gigante: altura y peso mínimos"
-descripcion: "El Índio Gigante es una gallina alta de Brasil. Las transcripciones del estándar de la ABRACIG dan una altura y un peso mínimos."
+descripcion: "El Índio Gigante es una raza brasileña de patas largas. La ficha explica los mínimos de altura y peso que recoge su estándar."
 categoria: razas
 fecha: 2026-12-06
 borrador: false
