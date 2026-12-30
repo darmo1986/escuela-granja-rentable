@@ -2,13 +2,13 @@
 titulo: "Cómo construir un gallinero casero paso a paso"
 titulo_seo: "Cómo construir un gallinero casero paso a paso"
 descripcion: "Planifica el gallinero con medidas útiles, una hoja de materiales y comprobaciones de ventilación, limpieza y seguridad."
-categoria: engorde
+categoria: ponedoras
 fecha: 2026-10-25
 borrador: false
 imagen: "img/blog/construir-gallinero-casero.webp"
 imagen_og: "img/blog/construir-gallinero-casero-og.webp"
 imagen_alt: "Gallinero de madera en construcción en patio de granja"
-actualizado: 2026-11-13
+actualizado: 2026-12-23
 autor: "Equipo editorial de Granja Rentable"
 relacionados:
   - errores-pollitos-al-nacer
@@ -40,7 +40,29 @@ Marca dentro del croquis equipos, nidales, zonas de descanso y pasillos. Disting
 | Recorrido de limpieza | Completar | Retirada de cama y acceso a rincones |
 | Zona exterior y su cierre | Completar | Protección y manejo fuera del refugio |
 
-## 3. Haz una lista de materiales por función
+## 3. Traza un plano funcional antes de comprar
+
+El croquis debe mostrar el recinto, el acceso de limpieza y la conexión con el parque. Es un esquema para ordenar el proyecto, no un plano estructural ni una recomendación de capacidad.
+
+| Zona del croquis | Qué dibujar | Qué comprobar |
+| --- | --- | --- |
+| Acceso | Puerta y recorrido para entrar, limpiar y sacar equipos | La puerta abre por completo y permite llegar a las esquinas |
+| Interior | Ubicación de agua, alimento, perchas y nidales | Los nidales quedan separados de las perchas; los equipos se pueden revisar y limpiar |
+| Aire y luz | Ventanas o ventilaciones y su protección | El aire se renueva sin lluvia directa ni una corriente sobre la zona de descanso |
+| Parque | Puerta de salida, perímetro y cubierta si el riesgo local lo requiere | El cierre cubre las vías de entrada de depredadores |
+
+Virginia Tech recomienda un alojamiento seco y sin corrientes, en una zona bien drenada, y explica medidas de protección frente a depredadores. La Universidad de Maryland recomienda ventilación regulable y separar los nidales de las perchas. Sus guías describen criterios para pequeñas parvadas; adapta el diseño a la especie, el lugar y las reglas locales.
+
+Sigue este orden antes de alojar aves:
+
+1. Define las aves, el tamaño del lote y si tendrán acceso al exterior. Comprueba las condiciones locales aplicables al lugar y al tipo de actividad.
+2. Revisa el drenaje del terreno y dibuja el refugio y el parque. Marca puertas, recorridos de limpieza y equipos.
+3. Señala en el croquis los huecos de ventilación y el cerramiento que protegerá puertas, ventanas y parque.
+4. Cuenta piezas y superficies desde el dibujo. Para estructura, cubierta, anclajes y cargas de viento, sigue un diseño adecuado al terreno o pide orientación técnica.
+5. Monta según ese diseño y las instrucciones de los materiales. Revisa el drenaje, la protección de los huecos y el acceso de mantenimiento.
+6. Antes de introducir aves, prueba puertas, tapas, ventilación, limpieza y evacuación del agua con el gallinero vacío.
+
+## 4. Haz una lista de materiales por función
 
 No elijas materiales reciclados solo porque sean gratuitos. Comprueba su estado, procedencia, superficies y posibilidad de limpieza antes de destinarlos a un alojamiento animal.
 
@@ -54,13 +76,13 @@ No elijas materiales reciclados solo porque sean gratuitos. Comprueba su estado,
 
 Multiplica unidades por precio presupuestado y añade por separado transporte, herramientas y consumibles. No apliques una merma universal: calcula cortes y formatos comerciales con tu croquis.
 
-## 4. Resuelve drenaje y ventilación
+## 5. Resuelve drenaje y ventilación
 
 Maryland recomienda un emplazamiento bien drenado y ventilación regulable. Comprueba cómo llega y sale el agua de lluvia y dónde se acumula humedad. No confíes en elevar un suelo una cantidad fija para resolver todos los problemas del terreno.
 
 Define entradas y salidas de aire protegidas frente a lluvia y animales. La renovación debe funcionar sin dirigir una corriente sobre la zona de descanso. Dos ventanas opuestas no garantizan por sí solas un resultado adecuado en cualquier clima.
 
-## 5. Revisa el cerramiento como un conjunto
+## 6. Revisa el cerramiento como un conjunto
 
 Virginia Tech destaca la protección de huecos, la prevención de excavaciones y el cierre de las aves antes del anochecer cuando el parque no ofrece protección suficiente. Maryland describe malla metálica de abertura pequeña para proteger ventanas.
 
@@ -68,13 +90,13 @@ Un cerramiento que mantiene las gallinas dentro no necesariamente impide entrar 
 
 Una puerta automática añade un mecanismo que también debes comprobar. No la presentes como protección completa del gallinero ni como compra obligatoria. Consulta los [criterios de seguridad del alojamiento](../guias.html) y comprueba físicamente todos los accesos.
 
-## 6. Coloca el interior pensando en el mantenimiento
+## 7. Coloca el interior pensando en el mantenimiento
 
 Sitúa equipos para observar su funcionamiento y limpiarlos. Verifica que los animales pequeños acceden al agua y al alimento y que los derrames se pueden detectar. No coloques por norma todos los comederos fuera: decide cómo proteger alimento y agua del clima y de otros animales.
 
 Para elegir puntos de bebida utiliza la [guía de agua y bebederos](agua-gallinas-ponedoras-bebederos.html). El tamaño del depósito no demuestra que todas las aves puedan beber.
 
-## 7. Comprueba el montaje antes de alojar aves
+## 8. Comprueba el montaje antes de alojar aves
 
 - Las puertas y tapas completan su recorrido y cierran sin dejar huecos imprevistos.
 - No quedan alambres sueltos, clavos, puntas o bordes cortantes.
