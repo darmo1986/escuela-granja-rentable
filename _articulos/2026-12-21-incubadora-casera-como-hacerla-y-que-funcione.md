@@ -197,6 +197,8 @@ Una incubadora fabricada con termostato y control documentados reduce incertidum
 
 Si los pollitos no nacen o la eclosión sale irregular, no subas calor “por si acaso”: registra qué ocurrió y contrasta los síntomas con [por qué no nacen los pollitos: errores de incubación](por-que-no-nacen-errores-incubacion.html). Esta guía casera cubre el diseño y el ensayo; el diagnóstico de una tanda completa es otra pregunta.
 
+Para consultar los demás contenidos sobre el tema, visita el [índice de incubación](/blog/incubacion.html).
+
 ## Vídeos relacionados
 
 Vídeo de Granja Rentable sobre incubación en una incubadora automática: [Incubar huevos para ganar dinero: lo que hay que saber antes](https://www.youtube.com/watch?v=iJXpq5dXrWw) (formato normal del canal, no Short). El título del vídeo habla de rentabilidad; aquí lo enlazamos únicamente por su contenido de incubación, sin respaldar resultados económicos ni promesas de nacimientos.
