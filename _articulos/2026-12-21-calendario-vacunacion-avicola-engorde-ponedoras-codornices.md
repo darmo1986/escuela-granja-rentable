@@ -85,6 +85,8 @@ Como mínimo, pregunta por:
 
 No des por hecha una vacunación por una frase verbal como «vienen vacunadas». Si el documento está incompleto, pide aclaración al proveedor y deja el dato marcado como pendiente de confirmar. El manual de manejo de [Aviagen Ross](https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf) incluye los antecedentes de vacunación y salud proporcionados por la incubadora entre la información que conviene obtener al recibir pollitos. [Aviagen Ross Management Handbook](https://aviagen.com/assets/Tech_Center/Ross_Broiler/Aviagen-ROSS-Broiler-Handbook-EN.pdf)
 
+Para ampliar la consulta sobre ponedoras, puedes seguir con el [índice de artículos sobre gallinas ponedoras](gallinas-ponedoras.html).
+
 ![Pollitas ponedoras en recría con una persona registrando observaciones del lote](../img/blog/calendario-vacunacion-avicola-ponedoras.webp)
 
 *Fotografía editorial generada con IA; la hoja no contiene datos reales ni representa una granja identificable.*
