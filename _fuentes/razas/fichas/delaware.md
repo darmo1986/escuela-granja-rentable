@@ -23,7 +23,7 @@ La Delaware nació en 1940 en el estado de Delaware (Estados Unidos), de la mano
 
 **El gallo:** alcanza unos 3,9 kg. Es un ave grande y de porte erguido, con la esclavina y la cola barradas en negro bien marcadas. También lleva la cresta sencilla y las patas amarillas.
 
-## Variedades de plumaje
+## Color del plumaje
 
 Solo hay una variedad reconocida: la blanca barrada. El plumaje es blanco en el cuerpo, con la esclavina y la cola barradas en negro; es ese barrado lo que distingue a la Delaware de otras gallinas blancas.
 

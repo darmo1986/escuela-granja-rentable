@@ -13,7 +13,7 @@ Ave de doble propósito de Keggfarms (India) para aldeas y cría en libertad. Se
 | Tipo de granja | Traspatio y libertad [1] |
 | Supervivencia | 85 % a 7 meses (local: 83 %) [1] |
 
-## Cuidados
+## Condiciones del ensayo en Uganda
 En el ensayo se vacunaron (bronquitis, Newcastle y Gumboro) y se tuvieron confinadas 11 semanas antes de salir. [1] Plan sanitario: consulta a un veterinario.
 
 ## Carácter
