@@ -134,7 +134,42 @@
     if (temp > 21) lines.push("El calor sube el consumo un " + Math.round((factor - 1) * 100) + " % (regla de Aviagen: +6,5 % por grado sobre 21 °C).");
     return { text: lines.join(" ") };
   }
-  window.GR_calc = { espacio: espacio, alimento: alimento, eclosion: eclosion, sacos: sacos, reserva: reserva, agua: agua };
+  function deposito(especie, n, temp) {
+    var tabla = {
+      gallina: { nombre: "Gallina", ml: 250 },
+      engorde: { nombre: "Pollo de engorde", ml: 400 },
+      pavo: { nombre: "Pavo", ml: 900 },
+      pato: { nombre: "Pato", ml: 1000 },
+      codorniz: { nombre: "Codorniz japonesa", ml: 60 }
+    };
+    var datos = Object.prototype.hasOwnProperty.call(tabla, especie) ? tabla[especie] : null;
+    if (!datos) return { error: "Elige la especie." };
+    if (!Number.isSafeInteger(n) || n < 1) return { error: "Escribe un número entero de aves, mayor que cero." };
+    if (!Number.isFinite(temp)) temp = 21;
+    if (temp < 0 || temp > 45) return { error: "Escribe una temperatura entre 0 y 45 °C." };
+    var factor = temp > 21 ? Math.pow(1.065, temp - 21) : 1;
+    var litrosDia = datos.ml * factor * n / 1000;
+    if (!Number.isFinite(litrosDia)) return { error: "Las cifras son demasiado grandes para calcular. Revisa las unidades." };
+    var reserva = litrosDia * 3;
+    var tamanos = [25, 50, 100, 200, 300, 500, 750, 1000];
+    var elegido = null;
+    for (var i = 0; i < tamanos.length; i++) {
+      if (tamanos[i] >= reserva) { elegido = tamanos[i]; break; }
+    }
+    var formato = new Intl.NumberFormat("es-ES", { maximumSignificantDigits: 4 });
+    var lines = [
+      "Para " + n + " aves: " + formato.format(litrosDia) + " litros al día y una reserva de tres días de " + formato.format(reserva) + " litros."
+    ];
+    if (elegido !== null) {
+      lines.push("Depósito recomendado: " + formato.format(elegido) + " litros (tamaño comercial que cubre esa reserva).");
+    } else {
+      var exacto = Math.ceil(reserva);
+      lines.push("Ningún tamaño típico llega hasta esa reserva: necesitas " + formato.format(exacto) + " litros.");
+    }
+    if (temp > 21) lines.push("El calor sube el consumo un " + Math.round((factor - 1) * 100) + " % (regla de Aviagen: +6,5 % por grado sobre 21 °C).");
+    return { text: lines.join(" ") };
+  }
+  window.GR_calc = { espacio: espacio, alimento: alimento, eclosion: eclosion, sacos: sacos, reserva: reserva, agua: agua, deposito: deposito };
 
   function paint(id, result) {
     var out = document.getElementById(id);
@@ -142,7 +177,7 @@
     out.textContent = result.error || result.text || "";
     out.classList.remove('is-stale');
   }
-  ['espacio','alimento','sacos','reserva','eclosion','agua'].forEach(function (name) {
+  ['espacio','alimento','sacos','reserva','eclosion','agua','deposito'].forEach(function (name) {
     var form = document.getElementById('calc-' + name), out = document.getElementById('calc-' + name + '-out');
     if (!form || !out) return;
     function changed() {
@@ -205,6 +240,11 @@
   if (formAgua) formAgua.addEventListener("submit", function (event) {
     event.preventDefault();
     paint("calc-agua-out", agua(formAgua.querySelector("[name=especie]").value, num(formAgua, "n"), num(formAgua, "temp")));
+  });
+  var formDeposito = document.getElementById("calc-deposito");
+  if (formDeposito) formDeposito.addEventListener("submit", function (event) {
+    event.preventDefault();
+    paint("calc-deposito-out", deposito(formDeposito.querySelector("[name=especie]").value, num(formDeposito, "n"), num(formDeposito, "temp")));
   });
   var eco = document.getElementById("calc-eclosion");
   var calendar = document.getElementById('calc-eclosion-calendario');
