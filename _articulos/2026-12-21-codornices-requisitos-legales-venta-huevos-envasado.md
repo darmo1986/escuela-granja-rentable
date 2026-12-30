@@ -33,6 +33,8 @@ fuentes:
 
 Como la regulación exacta varía según el país, la comunidad autónoma o el municipio, esta guía resume los pilares comunes que debes confirmar ante la autoridad agraria y sanitaria de tu zona antes de vender el primer estuche. Para cuadrar tus números junto con los costes de legalización, revisa [costes reales y margen en huevos de codorniz](codornices-costes-reales-margen-huevos-estuche.html) y [la guía completa de codornices rentables](guia-completa-codornices-rentabilidad-negocio.html).
 
+Para consultar la información organizada por país y escala, revisa también la [normativa avícola por país y escala](/normativa-avicola/index.html).
+
 ## 1. Registro ganadero y clasificación de la explotación
 
 Antes de comercializar cualquier producto, la granja debe estar dada de alta en el registro oficial de explotaciones ganaderas de tu territorio (por ejemplo, el REGA en España según el Real Decreto 637/2021, o el registro pecuario equivalente en cada país de América Latina).
