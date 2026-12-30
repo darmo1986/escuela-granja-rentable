@@ -1,0 +1,54 @@
+Archivo de salto	Destino inmediato sin fragmento	Archivo final publicado	Ruta canónica del destino	Meta y canónica coinciden en ruta	Enlace alternativo al mismo archivo	location.replace coincide en ruta	Otro salto inmediato	Enlaces entrantes en main	Enlaces entrantes tras propuesta
+app/index.html	/app.html	app.html	/app.html	Sí	Sí	Sí	No	0	0
+calculadora-espacio.html	/calculadoras.html	calculadoras.html	/calculadoras.html	Sí	Sí	Sin script	No	0	0
+calculadora-pienso.html	/calculadoras.html	calculadoras.html	/calculadoras.html	Sí	Sí	Sin script	No	0	0
+calculadora/index.html	/calculadora.html	calculadora.html	/calculadora.html	Sí	Sí	Sí	No	0	0
+curso/index.html	/curso.html	curso.html	/curso.html	Sí	Sí	Sí	No	0	0
+ebooks.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+enfermedades/carencias.html	/enfermedades.html	enfermedades.html	/enfermedades.html	Sí	Sí	Sí	No	3	3
+enfermedades/digestivas.html	/enfermedades.html	enfermedades.html	/enfermedades.html	Sí	Sí	Sí	No	4	4
+enfermedades/huevo-retenido.html	/enfermedades.html	enfermedades.html	/enfermedades.html	Sí	Sí	Sí	No	3	3
+enfermedades/index.html	/enfermedades.html	enfermedades.html	/enfermedades.html	Sí	Sí	Sí	No	1	0
+enfermedades/piojos.html	/enfermedades/acaro-rojo.html	enfermedades/acaro-rojo.html	/enfermedades/acaro-rojo.html	Sí	Sí	Sí	No	3	3
+enfermedades/pododermatitis.html	/enfermedades.html	enfermedades.html	/enfermedades.html	Sí	Sí	Sí	No	2	2
+enfermedades/pollitos.html	/enfermedades.html	enfermedades.html	/enfermedades.html	Sí	Sí	Sí	No	4	4
+enfermedades/prolapso.html	/enfermedades.html	enfermedades.html	/enfermedades.html	Sí	Sí	Sí	No	3	3
+enfermedades/sarna-patas.html	/enfermedades.html	enfermedades.html	/enfermedades.html	Sí	Sí	Sí	No	2	2
+incubadora/index.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+juegos/index.html	/juegos.html	juegos.html	/juegos.html	Sí	Sí	Sí	No	0	0
+l01/index.html	/lecciones/l01.html	lecciones/l01.html	/lecciones/l01.html	Sí	Sí	Sí	No	0	0
+l02/index.html	/lecciones/l02.html	lecciones/l02.html	/lecciones/l02.html	Sí	Sí	Sí	No	0	0
+l03/index.html	/lecciones/l03.html	lecciones/l03.html	/lecciones/l03.html	Sí	Sí	Sí	No	1	1
+l04a/index.html	/lecciones/l04a.html	lecciones/l04a.html	/lecciones/l04a.html	Sí	Sí	Sí	No	0	0
+l04b/index.html	/lecciones/l04b.html	lecciones/l04b.html	/lecciones/l04b.html	Sí	Sí	Sí	No	0	0
+l05a/index.html	/lecciones/l05a.html	lecciones/l05a.html	/lecciones/l05a.html	Sí	Sí	Sí	No	0	0
+l05b/index.html	/lecciones/l05b.html	lecciones/l05b.html	/lecciones/l05b.html	Sí	Sí	Sí	No	0	0
+l05c/index.html	/lecciones/l05c.html	lecciones/l05c.html	/lecciones/l05c.html	Sí	Sí	Sí	No	0	0
+l06a/index.html	/lecciones/l06a.html	lecciones/l06a.html	/lecciones/l06a.html	Sí	Sí	Sí	No	0	0
+l06b/index.html	/lecciones/l06b.html	lecciones/l06b.html	/lecciones/l06b.html	Sí	Sí	Sí	No	0	0
+l06c/index.html	/lecciones/l06c.html	lecciones/l06c.html	/lecciones/l06c.html	Sí	Sí	Sí	No	0	0
+pollos/index.html	/pollos-engorde.html	pollos-engorde.html	/pollos-engorde.html	Sí	Sí	Sin script	No	0	0
+preguntas/index.html	/preguntas.html	preguntas.html	/preguntas.html	Sí	Sí	Sí	No	0	0
+producto/alfombrilla.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/anillas.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/app-pollos-engorde.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/bascula.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/bebedero-campana.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/bombilla.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/comedero-tolva.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/comedero.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/corralito.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/criadora-calor.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/curso-avicultura.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/ebook-guia-avicultura.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/incubadora-24egg-dual.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/incubadora-wonegg-48.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/index.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/medidorph.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/suplemento.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+producto/termohigrometro.html	/ebooks/	ebooks/index.html	/ebooks/	Sí	Sí	Sí	No	0	0
+recomendados/index.html	/	index.html	/	Sí	Sí	Sí	No	0	0
+registro-codorniz-carne.html	/app-codornices/carne/	app-codornices/carne/index.html	/app-codornices/carne/	Sí	Sí	Sin script	No	0	0
+registro-codorniz-huevos.html	/app-codornices/huevos/	app-codornices/huevos/index.html	/app-codornices/huevos/	Sí	Sí	Sin script	No	0	0
+registro/index.html	/registro.html	registro.html	/registro.html	Sí	Sí	Sí	No	0	0
+whatsapp/index.html	Externo a WhatsApp	—	—	—	—	—	—	0	0
