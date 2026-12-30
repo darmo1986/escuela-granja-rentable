@@ -293,7 +293,7 @@ Si observas dificultad respiratoria, falta persistente de apetito, diarrea impor
 
 ### ¿Cuál es el siguiente paso después de leer esta guía?
 
-Para la etapa de crecimiento, revisa [levante de pollitas de 0 a 18 semanas](levante-pollitas-0-18-semanas.html); para decidir y mantener la ración, consulta [alimentación de gallinas ponedoras](alimentacion-gallinas-ponedoras.html); y para la preparación del alojamiento, el [artículo sobre qué esperar del primer huevo](primer-huevo-pollitas-que-esperar.html) enlaza a su vez la guía de nidales.
+Para la etapa de crecimiento, revisa [levante de pollitas de 0 a 18 semanas](levante-pollitas-0-18-semanas.html); para decidir y mantener la ración, consulta [alimentación de gallinas ponedoras](alimentacion-gallinas-ponedoras.html); y para la preparación del alojamiento, el [artículo sobre qué esperar del primer huevo](primer-huevo-pollitas-que-esperar.html) enlaza a su vez la guía de nidales. Si quieres explorar otros temas de manejo y puesta, consulta también el [índice de artículos sobre gallinas ponedoras](gallinas-ponedoras.html).
 
 ---
 
