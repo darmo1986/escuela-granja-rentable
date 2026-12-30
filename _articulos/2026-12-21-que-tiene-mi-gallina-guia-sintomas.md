@@ -175,6 +175,8 @@ Usa estas fichas para ampliar la información del signo que observaste. Cada una
 
 Para anotar hechos antes de una consulta, abre la [ficha de observación del lote](../enfermedades/parte-observacion-lote.html). Para una explicación general de señales frecuentes y cómo comunicarlas, continúa con [cinco problemas de salud en gallinas y cuándo pedir ayuda](enfermedades-comunes-gallinas.html). Esa lectura complementa esta tabla; no intenta dar un diagnóstico.
 
+Si buscas más información sobre el manejo y la puesta, consulta el [índice de artículos sobre gallinas ponedoras](gallinas-ponedoras.html).
+
 ## Vídeos relacionados
 
 El canal de Granja Rentable publicó [«Las 7 enfermedades que pueden vaciarte el gallinero (y sus señales)»](https://www.youtube.com/watch?v=roZygvzxRpQ), un vídeo relacionado sobre signos de enfermedad. Úsalo como complemento audiovisual. Esta guía no adopta recomendaciones de tratamientos, dosis o protocolos que puedan aparecer en el vídeo; ante un ave enferma, confirma los pasos con un veterinario y las autoridades sanitarias de tu zona.
