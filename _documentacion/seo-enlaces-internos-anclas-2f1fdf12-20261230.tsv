@@ -1,0 +1,52 @@
+Página e ID de destino	Enlaces desde otro HTML	Orígenes distintos	De ellos con consulta (enlaces)	Origen de ejemplo	Fuente en 2f1fdf12	Línea de la fuente	Método de verificación del ID	Coincidencias del ID
+/#contenido	1	1	0	/404.html	index.html	156	ID explícito en HTML	1
+/app-codornices/carne/#guia-uso	1	1	0	/app.html	app-codornices/carne/index.html	17	ID explícito en HTML	1
+/app-codornices/huevos/#guia-uso	1	1	0	/app.html	app-codornices/huevos/index.html	17	ID explícito en HTML	1
+/app-gallinas/#guia	1	1	0	/app.html	app-gallinas/index.html	168	ID explícito en HTML	1
+/app.html#apps-codornices	1	1	0	/	app.html	183	ID explícito en HTML	1
+/app.html#herramientas-rapidas	2	2	0	/medir/desperdicio-pienso.html	app.html	251	ID explícito en HTML	1
+/app.html#registro-pollos	4	4	0	/app-codornices/carne/	app.html	268	ID explícito en HTML	1
+/blog/acaros-piojos-cama-humeda.html#apartado-ejemplo-de-una-anotacion-util	1	1	0	/enfermedades/acaro-rojo.html	_articulos/2026-11-05-acaros-piojos-cama-humeda.md	36	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/bioseguridad-10-puntos-granja.html#apartado-4-quien-mas-tiene-acceso-al-agua-y-al-alimento	1	1	0	/noticias/gripe-aviar-nuevas-zonas.html	_articulos/2026-11-10-bioseguridad-10-puntos-granja.md	35	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/bioseguridad-10-puntos-granja.html#apartado-diez-preguntas-para-recorrer-la-granja	1	1	0	/enfermedades/coriza.html	_articulos/2026-11-10-bioseguridad-10-puntos-granja.md	21	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/coccidiosis-pollitos.html#apartado-que-observar-en-la-cama	1	1	0	/enfermedades/coccidiosis.html	_articulos/2026-11-01-coccidiosis-pollitos.md	36	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/codornices-alojamiento-seguro.html#apartado-un-caso-real-de-huevos-en-el-bano-de-arena	1	1	0	/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	_articulos/2026-11-13-codornices-alojamiento-seguro.md	56	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/comprar-huevos-fertiles-envio.html#preguntas	1	1	0	/criaderos.html	blog/comprar-huevos-fertiles-envio.html	162	ID explícito en HTML	1
+/blog/criar-codornices-desde-cero.html#apartado-5-como-preparar-el-recinto-antes-de-comprar	1	1	0	/blog/codornices-grupos-picaje.html	_articulos/2026-11-09-criar-codornices-desde-cero.md	137	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/cuanto-cuesta-producir-docena-huevos.html#apartado-paso-1-calcula-el-precio-por-kilogramo	1	1	0	/blog/coste-mantener-10-gallinas.html	_articulos/2026-11-09-cuanto-cuesta-producir-docena-huevos.md	116	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/cuarentena-gallinas-nuevas.html#apartado-que-pedirle-al-criadero	2	2	0	/criaderos.html	_articulos/2026-11-16-cuarentena-gallinas-nuevas.md	28	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/negocio-venta-huevos-consumo.html#apartado-calcula-un-coste-por-docena-que-puedas-defender	1	1	0	/app-gallinas/	_articulos/2026-11-13-negocio-venta-huevos-consumo.md	44	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/nidos-gallinas-ponedoras.html#apartado-como-saber-si-el-cambio-ayudo	3	2	0	/blog/cuantos-nidales-para-gallinas.html	_articulos/2026-11-25-nidos-gallinas-ponedoras.md	60	Encabezado convertido por blog/generar.py L1994–2016	1
+/blog/registros-granja-avicola.html#apartado-que-anotar-en-cada-ronda	1	1	0	/enfermedades/coccidiosis.html	_articulos/2026-10-29-registros-granja-avicola.md	34	Encabezado convertido por blog/generar.py L1994–2016	1
+/calculadora.html#calc-form	1	1	0	/blog/negocio-venta-huevos-consumo.html	calculadora.html	196	ID explícito en HTML	1
+/calculadoras.html#alimento	1	1	0	/blog/cuanto-cuesta-criar-100-pollos-engorde.html	calculadoras.html	203	ID explícito en HTML	1
+/calculadoras.html#calc-espacio	1	1	0	/faq.html	calculadoras.html	189	ID explícito en HTML	1
+/calculadoras.html#coste-docena	21	16	0	/	calculadoras.html	202	ID explícito en HTML	1
+/calculadoras.html#duracion-saco	1	1	0	/blog/cuanto-dura-un-saco-de-pienso.html	calculadoras.html	262	ID explícito en HTML	1
+/calculadoras.html#espacio	7	7	0	/curso.html	calculadoras.html	186	ID explícito en HTML	1
+/calculadoras.html#nacimiento	6	6	0	/app.html	calculadoras.html	274	ID explícito en HTML	1
+/calculadoras.html#sacos	6	6	0	/	calculadoras.html	247	ID explícito en HTML	1
+/criaderos.html#chile	3	2	0	/razas.html	criaderos.html	205	ID explícito en HTML	1
+/criaderos.html#mexico	1	1	0	/razas.html	criaderos.html	136	ID explícito en HTML	1
+/curso.html#temario-publicado	7	7	0	/	curso.html	187	ID explícito en HTML	1
+/datos-del-lote/#calcular	1	1	0	/zona-academica-avicola/	datos-del-lote/index.html	250	ID explícito en HTML	1
+/descargas/#control-pienso	1	1	0	/medir/desperdicio-pienso.html	descargas/index.html	137	ID explícito en HTML	1
+/ebooks/#alimenta-ponedoras	178	106	171	/	ebooks/index.html	328	ID explícito en HTML	1
+/ebooks/#asesoramiento	2	2	0	/razas.html	ebooks/index.html	475	ID explícito en HTML	1
+/ebooks/#enfermedades-gallinas	1	1	0	/	ebooks/index.html	418	ID explícito en HTML	1
+/ebooks/#gallinaza-compostaje	1	1	0	/	ebooks/index.html	360	ID explícito en HTML	1
+/ebooks/#guia-empezar	189	162	186	/	ebooks/index.html	295	ID explícito en HTML	1
+/ebooks/#libro-seguimiento-granja	3	3	0	/	ebooks/index.html	389	ID explícito en HTML	1
+/ebooks/#pienso-elegir	5	5	0	/	ebooks/index.html	263	ID explícito en HTML	1
+/ebooks/#pienso-hacer	188	81	184	/	ebooks/index.html	229	ID explícito en HTML	1
+/enfermedades/acaro-rojo.html#piojos	1	1	0	/enfermedades/piojos.html	enfermedades/acaro-rojo.html	291	ID explícito en HTML	1
+/juegos.html#quiz	1	1	0	/preguntas.html	juegos.html	145	ID explícito en HTML	1
+/medir/desperdicio-pienso.html#formulas	1	1	0	/blog/reducir-desperdicio-pienso.html	medir/desperdicio-pienso.html	53	ID explícito en HTML	1
+/medir/desperdicio-pienso.html#hojas	1	1	0	/blog/reducir-desperdicio-pienso.html	medir/desperdicio-pienso.html	38	ID explícito en HTML	1
+/normativa-avicola/index.html#capacidad	2	2	0	/blog/criar-codornices-desde-cero.html	normativa-avicola/index.html	421	ID explícito en HTML	1
+/normativa-avicola/index.html#espana	3	3	0	/blog/criar-codornices-desde-cero.html	normativa-avicola/index.html	298	ID explícito en HTML	1
+/privacidad.html#app-pollos	1	1	0	/app.html	privacidad.html	162	ID explícito en HTML	1
+/quienes-somos.html#equipo-editorial	304	304	0	/blog/acaros-piojos-cama-humeda.html	quienes-somos.html	168	ID explícito en HTML	1
+/razas.html#comparar-razas	518	489	20	/	razas.html	323	ID explícito en HTML	1
+/razas.html#gallos	490	489	0	/	razas.html	1172	ID explícito en HTML	1
+/razas.html#razas-gallinas	3	3	1	/	razas.html	222	ID explícito en HTML	1
