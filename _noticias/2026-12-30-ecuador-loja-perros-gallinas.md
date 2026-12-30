@@ -4,7 +4,7 @@ descripcion: "Diario Crónica recoge hoy más de 50 casos en Loja en 2026, con m
 fecha: 2026-12-30
 borrador: false
 imagen: img/blog/noticia-loja-perros-gallinas.webp
-imagen_alt: "Dos gallinas Brahma en el patio de una casa, en un corral de traspatio"
+imagen_alt: "Dos aves de corral picotean en un patio de tierra junto a dos pollitos y un muro de bloques. Foto ilustrativa."
 imagen_og: img/blog/noticia-loja-perros-gallinas-og.webp
 fuentes:
   - "Diario Crónica (Loja, Ecuador) · [Perros atacan aves de corral y dejan pérdidas económicas a familias lojanas](https://cronica.com.ec/2026/12/30/perros-atacan-aves-de-corral-y-dejan-perdidas-economicas-a-familias-lojanas/) (publicado el 30 de diciembre de 2026): más de 50 casos registrados en Loja en lo que va de 2026, con más de 100 aves afectadas; casos de Cecilia González, en Carigán, y de Valentina Carpio, en Motupe Alto, la mañana del 29 de diciembre; y explicación de la jurista Piedad Acaro sobre el artículo 2226 del Código Civil ecuatoriano y las vías de denuncia"
