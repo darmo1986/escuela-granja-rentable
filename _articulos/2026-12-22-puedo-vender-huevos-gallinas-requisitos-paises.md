@@ -322,6 +322,8 @@ Esta guía no fija una unidad de venta universal. La forma de presentación, cla
 
 Pide que cada entidad indique qué parte controla, qué norma o procedimiento aplica y si la respuesta se refiere a la granja, al producto, al traslado o al punto de venta. Conserva respuestas por escrito y escala la consulta al área jurídica o sanitaria territorial competente si la discrepancia afecta una obligación concreta. No publiques como requisito una frase o trámite que una fuente oficial no respalde.
 
+Para explorar otras guías sobre manejo y puesta, visita el [índice de artículos sobre gallinas ponedoras](gallinas-ponedoras.html).
+
 ## Vídeos relacionados
 
 Como complemento sobre organización de ventas y presentación de huevos, puedes ver el vídeo largo del canal Granja Rentable [«Doce cambios para que te paguen más por la misma docena de huevos»](https://www.youtube.com/watch?v=akW7OZj-L6U) (9:19, publicado el 28 de noviembre de 2026). El vídeo **no es una guía legal** y no sustituye las fuentes oficiales enlazadas en este artículo; sus ejemplos de precios no se reproducen aquí.
