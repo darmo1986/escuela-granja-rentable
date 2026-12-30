@@ -28,6 +28,7 @@ MANIFIESTOS = [
     "manifest.webmanifest",
     "manifest-calculadora.webmanifest",
     "manifest-hoja-puesta.webmanifest",
+    "manifest-calculadoras.webmanifest",
     "app-gallinas/manifest.webmanifest",
     "app-codornices/huevos/manifest.webmanifest",
     "app-codornices/carne/manifest.webmanifest",
@@ -109,7 +110,7 @@ class TestArchivosPwa(unittest.TestCase):
         self.assertIn('peticion.method !== "GET"', sw)
         self.assertIn('url.origin !== self.location.origin', sw)
         self.assertIn('addEventListener("fetch"', sw)
-        self.assertIn('"gr-pwa-v1"', sw)
+        self.assertIn('"gr-pwa-v3"', sw)
 
     def test_registro_e_instalacion(self):
         js = (RAIZ / "js" / "pwa.js").read_text(encoding="utf-8")

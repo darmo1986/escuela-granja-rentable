@@ -8,7 +8,7 @@
      Apps Script) y cualquier otro origen no se tocan.
    - No se guardan descargas (APK, PDF, XLSX) ni vídeos.
    Los datos de las apps viven en localStorage y no pasan por aquí. */
-var CACHE = "gr-pwa-v2";
+var CACHE = "gr-pwa-v3";
 
 var NUCLEO = [
   "/",
@@ -25,7 +25,12 @@ var NUCLEO = [
   "/app-codornices/carne/",
   "/app-codornices/carne/manifest.webmanifest",
   "/calculadora.html",
-  "/hoja-registro-puesta.html"
+  "/hoja-registro-puesta.html",
+  "/calculadoras.html",
+  "/manifest-calculadoras.webmanifest",
+  "/css/estilo.css?v=20261214-menu",
+  "/js/calculadoras.js?v=20261214-nav",
+  "/js/lista.js?v=20261214-nav"
 ];
 
 self.addEventListener("install", function (evento) {
