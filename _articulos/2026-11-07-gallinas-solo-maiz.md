@@ -58,5 +58,5 @@ Un solo suplemento no corrige todos los posibles desequilibrios de una dieta bas
 
 ## Fuente y siguiente lectura
 
-[Universidad de Minnesota: criar gallinas para huevos](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs). Para distinguir un alimento completo de otro producto, utiliza la [guía de etiquetas](leer-etiqueta-pienso-aves.html).
+[Universidad de Minnesota: criar gallinas para huevos](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs). Para distinguir un alimento completo de otro producto, utiliza la [guía para leer la etiqueta del pienso para aves](leer-etiqueta-pienso-aves.html).
 

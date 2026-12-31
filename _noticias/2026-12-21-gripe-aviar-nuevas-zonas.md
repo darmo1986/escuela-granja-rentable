@@ -32,7 +32,7 @@ Para revisar tu gallinero, consulta [quién tiene acceso al agua y al alimento](
 
 ## Cómo comprobar si tu municipio figura en el BOE
 
-Busca tu municipio en los anexos II y III de la orden y confirma la provincia. El anexo I enumera humedales. La [ficha de España](/normativa-avicola/index.html#espana) explica los trámites generales de registro.
+Busca tu municipio en los anexos II y III de la orden y confirma la provincia. El anexo I enumera humedales. La [ficha de normativa avícola de España](/normativa-avicola/index.html#espana) explica los trámites generales de registro.
 
 La resolución establece un plazo máximo de un mes para presentar un recurso de alzada, contado a partir del día siguiente a su publicación en el BOE.
 
