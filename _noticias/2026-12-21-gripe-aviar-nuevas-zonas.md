@@ -1,5 +1,6 @@
 ---
 titulo: "Cambian las zonas de riesgo y vigilancia por gripe aviar"
+titulo_seo: "Gripe aviar: España revisa las zonas de riesgo y vigilancia"
 descripcion: "El 22 de diciembre de 2026, Cullera entra en zona de especial riesgo por gripe aviar. Aguasal y Olmedo pasan a zona de especial vigilancia."
 fecha: 2026-12-21
 borrador: false

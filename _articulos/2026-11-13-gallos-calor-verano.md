@@ -1,6 +1,6 @@
 ---
 titulo: "Gallos en verano: agua, sombra y prevención del calor"
-titulo_seo: "Gallos en verano: agua, sombra y prevención del calor"
+titulo_seo: "Gallos en verano: agua, sombra y ventilación"
 descripcion: "Prepara el gallinero para el calor con controles de agua, sombra y ventilación. Reconoce cambios que requieren atención veterinaria."
 categoria: "gallos"
 fecha: "2026-11-13"
