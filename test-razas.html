@@ -233,6 +233,12 @@
 (function(){
 var R=window.GR_TEST_RAZAS||[];
 var filtros={huevos:"puesta",carne:"carne",doble:"doble",color:"color"};
+var textosFiltro={
+  puesta:"Ver razas con aptitud de puesta",
+  carne:"Ver razas orientadas a carne",
+  doble:"Ver razas de doble propósito",
+  color:"Ver razas con huevos azules o verdes"
+};
 var P={p1:null,p2:null,p3:null,p4:null};
 function tiene(r,tag){return (r.tags||[]).indexOf(tag)>=0;}
 function encaja(r){
@@ -278,8 +284,8 @@ var best=ranking[0];
 var otra=ranking[1]?'<p>Otra opción para tu objetivo: <a href="'+ranking[1].u+'">'+ranking[1].n+'</a>.</p>':'';
 var preseleccion=ranking.slice(0,3).map(function(r){return /^razas\/([a-z0-9-]+)\.html$/.exec(r.u);});
 var comparar=preseleccion.length>1&&preseleccion.every(Boolean)
-? '<p><a class="btn sec" href="razas.html?'+preseleccion.map(function(m,i){return 'raza'+(i+1)+'='+encodeURIComponent(m[1]);}).join('&amp;')+'#comparar-razas">Comparar estas '+preseleccion.length+' razas</a></p>' : '';
-v.innerHTML='<h2>Para empezar a comparar: '+best.n+'</h2>'+cautela+'<p>'+best.d+'</p><p><a class="btn gold" href="'+best.u+'">Ver ficha de '+best.n+' →</a></p>'+otra+comparar+'<p><a href="razas.html?filtro='+filtros[P.p1]+'#razas-gallinas">Ver más razas para este objetivo</a></p><p><a href="criaderos.html">Buscar criaderos</a> · <a href="calculadora.html">Calcular costes</a></p>';
+? '<p><a class="btn sec" href="razas.html?'+preseleccion.map(function(m,i){return 'raza'+(i+1)+'='+encodeURIComponent(m[1]);}).join('&amp;')+'#comparar-razas">Comparar las '+preseleccion.length+' primeras razas del test</a></p>' : '';
+v.innerHTML='<h2>Para empezar a comparar: '+best.n+'</h2>'+cautela+'<p>'+best.d+'</p><p><a class="btn gold" href="'+best.u+'">Ver ficha de '+best.n+' →</a></p>'+otra+comparar+'<p><a href="razas.html?filtro='+filtros[P.p1]+'#razas-gallinas">'+textosFiltro[filtros[P.p1]]+'</a></p><p><a href="criaderos.html">Buscar criaderos</a> · <a href="calculadora.html">Calcular costes</a></p>';
 }
 v.focus({preventScroll:true});
 v.scrollIntoView({block:"nearest",behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
