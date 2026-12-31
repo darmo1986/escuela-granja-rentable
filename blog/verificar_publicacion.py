@@ -47,12 +47,20 @@ def errores_html_sitemap(urls, paginas):
         if ruta not in paginas:
             yield f'Falta el HTML del sitemap: {url}'
             continue
-        meta = MetadatosSitemap()
+        meta = Enlaces()
         meta.feed(paginas[ruta].read_text(encoding='utf-8'))
         meta.close()
         if meta.noindex:
             yield f'Página noindex en sitemap: {url}'
-        if any(urljoin(url, href) != url for href in meta.canonicals):
+        if meta.salto:
+            yield f'Redirección en sitemap: {url}'
+        if not meta.canonicals:
+            yield f'Falta la canónica en sitemap: {url}'
+        elif len(meta.canonicals) > 1:
+            yield f'Varias canónicas en sitemap: {url}'
+        elif not meta.canonicals[0].strip():
+            yield f'Canónica vacía en sitemap: {url}'
+        elif urljoin(urljoin(url, meta.base or ''), meta.canonicals[0].strip()) != url:
             yield f'Canónica distinta en sitemap: {url}'
 
 
@@ -132,7 +140,7 @@ def verificar_salida(destino, version, posts, categorias):
     return errores
 
 
-class Enlaces(HTMLParser):
+class Enlaces(MetadatosSitemap):
     def __init__(self):
         super().__init__()
         self.base = None
@@ -140,6 +148,8 @@ class Enlaces(HTMLParser):
         self.salto = None
 
     def handle_starttag(self, tag, attrs):
+        if tag in ('link', 'meta'):
+            super().handle_starttag(tag, attrs)
         if tag not in ('base', 'a', 'area', 'meta'):
             return
         datos = dict(attrs)

@@ -12,7 +12,7 @@ class Publicacion(unittest.TestCase):
         self.tmp = tempfile.TemporaryDirectory()
         self.raiz = Path(self.tmp.name)
         self.activos = ''.join(f'<script src="js/{x}.js?v=prueba"></script>' for x in ['config','app','site'])
-        self.home = '<link rel="manifest" href="manifest.webmanifest"><a href="curso.html" data-inicio-curso>Empezar el curso gratis</a><section aria-labelledby="recientes-titulo"><article class="gr-article">Nuevo</article></section>' + self.activos
+        self.home = '<link rel="canonical" href="/"><link rel="manifest" href="manifest.webmanifest"><a href="curso.html" data-inicio-curso>Empezar el curso gratis</a><section aria-labelledby="recientes-titulo"><article class="gr-article">Nuevo</article></section>' + self.activos
         (self.raiz / 'index.html').write_text(self.home)
         (self.raiz / 'blog').mkdir()
         (self.raiz / 'blog/tema.html').write_text(self.activos)
@@ -60,12 +60,40 @@ class Publicacion(unittest.TestCase):
         (self.raiz / 'guias.html').write_text('<meta name="robots" content="index,follow">')
         self.assertEqual(self.errores(), [])
 
+    def test_sitemap_exige_una_canonica_con_destino(self):
+        url = 'https://granjarentable.com/'
+        propia = '<link rel="canonical" href="/">'
+        for marcado, error in (
+            ('', 'Falta la canónica en sitemap'),
+            ('<link rel="canonical">', 'Canónica vacía en sitemap'),
+            ('<link rel="canonical" href="">', 'Canónica vacía en sitemap'),
+            ('<link rel="canonical" href="   ">', 'Canónica vacía en sitemap'),
+            (propia * 2, 'Varias canónicas en sitemap'),
+            (propia + '<link rel="canonical" href="/blog/">', 'Varias canónicas en sitemap'),
+        ):
+            with self.subTest(marcado=marcado):
+                (self.raiz / 'index.html').write_text(self.home.replace(propia, marcado))
+                self.assertEqual(self.errores(), [f'{error}: {url}'])
+
+    def test_sitemap_comprueba_base_y_salto_inmediato(self):
+        url = 'https://granjarentable.com/'
+        for marcado, error in (
+            ('<base href="https://otro.example/">', 'Canónica distinta en sitemap'),
+            ('<meta http-equiv="refresh" content="0; URL=/curso.html">', 'Redirección en sitemap'),
+        ):
+            with self.subTest(marcado=marcado):
+                (self.raiz / 'index.html').write_text(marcado + self.home)
+                self.assertEqual(self.errores(), [f'{error}: {url}'])
+        (self.raiz / 'index.html').write_text('<meta http-equiv="refresh" content="60">' + self.home)
+        self.assertEqual(self.errores(), [])
+
     def test_sitemap_con_senales_contradictorias(self):
         url = 'https://granjarentable.com/blog/tema.html'
         (self.raiz / 'sitemap.xml').write_text(f'<urlset><url><loc>{url}</loc></url></urlset>')
+        propia = f'<link rel="canonical" href="{url}">'
         for marcado, error in (
-            ('<meta name="robots" content="noindex,follow">', 'Página noindex en sitemap'),
-            ('<meta name="ROBOTS" content="index"><meta name="Googlebot" content="NONE">',
+            (propia + '<meta name="robots" content="noindex,follow">', 'Página noindex en sitemap'),
+            (propia + '<meta name="ROBOTS" content="index"><meta name="Googlebot" content="NONE">',
              'Página noindex en sitemap'),
             ('<link rel="canonical" href="/blog/">', 'Canónica distinta en sitemap'),
         ):
