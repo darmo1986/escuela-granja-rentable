@@ -241,11 +241,13 @@ class Generador(unittest.TestCase):
         pagina = self.tmp / "blog/prueba.html"
         post(self.tmp, nombre, video="B-Ad5BGl2jM", video_titulo="Agua & alimento")
         self.assertEqual(generar.generar(self.tmp), [])
-        self.assertIn('data-yt="B-Ad5BGl2jM" data-yt-title="Agua &amp; alimento"',
+        self.assertIn('data-yt="B-Ad5BGl2jM" data-yt-title="Agua &amp; alimento">'
+                      'Agua &amp; alimento · Ver el vídeo (se carga al pulsar)</button>',
                       pagina.read_text(encoding="utf-8"))
         post(self.tmp, nombre, video="B-Ad5BGl2jM")
         self.assertEqual(generar.generar(self.tmp), [])
-        self.assertIn('data-yt="B-Ad5BGl2jM">', pagina.read_text(encoding="utf-8"))
+        self.assertIn('data-yt="B-Ad5BGl2jM">Ver el vídeo (se carga al pulsar)</button>',
+                      pagina.read_text(encoding="utf-8"))
         post(self.tmp, nombre, video_titulo="Agua")
         self.assertIn("video_titulo", str(generar.generar(self.tmp)))
 
