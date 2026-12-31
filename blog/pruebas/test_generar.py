@@ -894,6 +894,28 @@ class Generador(unittest.TestCase):
         self.assertEqual(otra.count("data-banner="), html.count("data-banner="))
         self.assertEqual(otra.count("data-banner="), 1)
 
+    def test_sin_promociones_conserva_tarjeta_con_registro_en_el_slug(self):
+        slug = "gastos-gallinero-registro-simple"
+        titulo = "Gastos del gallinero: registro simple que funciona"
+        post(self.tmp, "2026-11-02-montaje.md", sin_promociones=True,
+             relacionados=[slug], leccion="", producto="")
+        post(self.tmp, f"2026-11-03-{slug}.md", titulo=titulo, fecha="2026-11-03")
+        self.assertEqual(generar.generar(self.tmp), [])
+        html = (self.tmp / "blog" / "montaje.html").read_text(encoding="utf-8")
+        tarjeta = html.split('<section class="post-relacionados">', 1)[1].split('</section>', 1)[0]
+        enlace = f'href="/blog/{slug}.html"'
+        self.assertIn(f'<h3><a {enlace}>{titulo}</a></h3>', tarjeta)
+        self.assertEqual(tarjeta.count(enlace), 3)  # Imagen, título y «Leer artículo».
+
+    def test_sin_promociones_solo_admite_la_ruta_exacta_del_articulo_con_registro(self):
+        articulo = "/blog/gastos-gallinero-registro-simple.html"
+        premium = "/blog/alta-registro-premium.html"
+        for ruta in ("/registro.html", "/blog/registro.html", premium,
+                     f"https://example.org{articulo}", f"/registro/?volver={articulo}"):
+            with self.subTest(ruta=ruta):
+                enlace = f'<a href="{ruta}">Alta</a>'
+                self.assertEqual(generar.quitar_promociones_articulo(enlace, {articulo, premium}), "")
+
     def test_sin_promociones_es_local_al_articulo(self):
         post(self.tmp, "2026-11-10-sin-promociones.md", sin_promociones=True, leccion="", producto="")
         post(self.tmp, "2026-11-11-con-promociones.md", leccion="", producto="")
