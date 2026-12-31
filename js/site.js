@@ -797,7 +797,8 @@
       ["juegos.html", "Juegos"]
     ].forEach(function (pair) {
       var href = root + pair[0];
-      if (ul.querySelector('a[href="' + href + '"], a[href="/' + pair[0] + '"]')) return;
+      // Los enlaces de «Sitio» pueden estar repartidos entre varias listas.
+      if (p.parentElement.querySelector('a[href="' + href + '"], a[href="/' + pair[0] + '"]')) return;
       var li = document.createElement("li");
       var a = document.createElement("a");
       a.href = href;
