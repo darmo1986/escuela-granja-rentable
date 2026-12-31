@@ -137,7 +137,7 @@ Evitar cualquier contacto directo o indirecto (agua, comederos, charcas) con pat
 ## Fuentes y referencias
 
 - **Merck Veterinary Manual:** [Duck Viral Enteritis](https://www.merckvetmanual.com/poultry/duck-viral-enteritis/duck-viral-enteritis) — etiología (*Mardivirus anatidalpha1*), signos clínicos, latencia, mortalidad y prevención por bioseguridad.
-- **Cornell University Duck Research Laboratory:** [Health Care](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-lab/health-care) — prevención sanitaria y bioseguridad en patos.
+- **Cornell University Duck Research Laboratory:** [Duck Health Care](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-lab/health-care) — prevención sanitaria y bioseguridad en patos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** MiNe, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_03.jpg), licencia [CC BY 2.0](https://creativecommons.org/licenses/by/2.0).

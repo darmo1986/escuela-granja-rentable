@@ -111,7 +111,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 - [MAPA: enfermedad de Newcastle](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/newcastle/enf_newcastle)
 - [Manual Merck de Veterinaria: Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry)
 - [FAO: sanidad animal en aves de corral](https://www.fao.org/poultry-production-products/production/animal-health/es)
-- [Universidad Estatal de Iowa (CFSPH): enfermedad de Newcastle](https://cfsph.iastate.edu/diseaseinfo/disease/?disease=newcastle-disease&lang=es)
+- [Universidad Estatal de Iowa (CFSPH): enfermedad de Newcastle](https://www.cfsph.iastate.edu/diseaseinfo/disease/?disease=newcastle-disease&lang=es)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)
 - [MAPA: lista de enfermedades de declaración obligatoria](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo)

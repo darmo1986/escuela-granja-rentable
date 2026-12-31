@@ -118,7 +118,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 - [Manual Merck de Veterinaria: Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds)
 - [EFSA: influenza aviar](https://www.efsa.europa.eu/es/topics/topic/avian-influenza)
 - [FAO: Avian influenza](https://www.fao.org/animal-health/animal-diseases/avian-influenza/en)
-- [Universidad Estatal de Iowa (CFSPH): influenza aviar](https://cfsph.iastate.edu/diseaseinfo/disease/?disease=avian-influenza&lang=es)
+- [Universidad Estatal de Iowa (CFSPH): influenza aviar](https://www.cfsph.iastate.edu/diseaseinfo/disease/?disease=avian-influenza&lang=es)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)
 - [MAPA: lista de enfermedades de declaración obligatoria](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/alertas-sanitarias/lista_enfermedades_edo)

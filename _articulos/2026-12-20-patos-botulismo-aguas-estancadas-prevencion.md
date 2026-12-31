@@ -123,7 +123,7 @@ Cerrar el acceso a charcas estancadas y barrizales, suministrar siempre agua pot
 ## Fuentes y referencias
 
 - **Merck Veterinary Manual:** [Botulism in Poultry (Limberneck, Western Duck Sickness)](https://www.merckvetmanual.com/poultry/botulism/botulism-in-poultry) — etiología (*Clostridium botulinum*), ciclo de larvas de mosca y cadáveres, parálisis flácida y prevención.
-- **Cornell University Duck Research Laboratory:** [Health Care](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-lab/health-care) — higiene del agua y prevención sanitaria en patos.
+- **Cornell University Duck Research Laboratory:** [Duck Health Care](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-lab/health-care) — higiene del agua y prevención sanitaria en patos.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Vis M, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farm_Vembanad_lake_2013.jpg), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
