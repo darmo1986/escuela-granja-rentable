@@ -1,6 +1,6 @@
 ---
 titulo: "Espacio para avestruces por etapa: criadora y reproductores"
-titulo_seo: "Espacio para avestruces por etapa: criadora, engorde y cría"
+titulo_seo: "Espacio para avestruces: criadora, engorde y reproductores"
 descripcion: "Cuánto espacio necesita un avestruz por etapa: criadora, salidas de ejercicio, engorde y parques de reproductores, con datos de la FAO."
 categoria: engorde
 fecha: 2026-12-20

@@ -1,6 +1,6 @@
 ---
 titulo: "Temperatura y humedad al incubar huevos"
-titulo_seo: "Temperatura y humedad al incubar huevos"
+titulo_seo: "Temperatura y humedad al incubar huevos de gallina"
 descripcion: "Temperatura y humedad al incubar huevos de gallina según L03 (MSU): 37,8 °C en aire forzado y humedad por fase."
 categoria: incubacion
 fecha: 2026-10-19
