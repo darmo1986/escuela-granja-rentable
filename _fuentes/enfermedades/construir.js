@@ -416,7 +416,7 @@ function paginaCategoria(cat) {
   if (listas.length) cuerpo += "<p>" + esc(cat.nota) + "</p>\n";
   cuerpo += '<p class="enf-aviso">' + esc(data.aviso) + "</p>\n";
   if (cat.id === "viricas") cuerpo += avisoGripe() + avisoNewcastle();
-  if (!listas.length) cuerpo += "<p>Esta categoría no tiene fichas publicadas. <a href=\"../../enfermedades.html\">Ver las categorías disponibles</a>.</p>\n";
+  if (!listas.length) cuerpo += "<p>Esta categoría no tiene fichas publicadas. <a href=\"../../enfermedades.html\">Ver las categorías con fichas de enfermedades</a>.</p>\n";
   else cuerpo += '<div class="enf-grid">\n' + listas.map(function (art) {
     return tarjeta(art, "../" + art.id + ".html", "h2");
   }).join("") + "</div>\n";

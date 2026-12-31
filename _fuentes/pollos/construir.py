@@ -330,6 +330,8 @@ def tarjetas(fichas, medios, razas):
     for slug in ORDEN:
         m = medios[slug]
         extra = " · con vídeo" if m.get("video") else ""
+        etiqueta = f'Ver la ficha{extra} de {razas.esc(m["nombre"])}'
+        texto_enlace = f"Ver la ficha{extra}" if extra else etiqueta
         pie = razas.credito_html(m["credito"])
         if m.get("pie"):
             pie = razas.esc(m["pie"]) + ". " + pie
@@ -341,7 +343,7 @@ def tarjetas(fichas, medios, razas):
             f"<figcaption>{pie}</figcaption>\n</figure></div>\n"
             f'<div class="raza-body">\n<h2><a href="pollos/{slug}.html">{razas.esc(m["nombre"])}</a></h2>\n'
             f"<p>{razas.esc(extracto(razas.intro(fichas[slug]), razas.meta_desc))}</p>\n"
-            f'<p class="fine"><a href="pollos/{slug}.html" aria-label="Ver la ficha{extra} de {razas.esc(m["nombre"])}">Ver la ficha{extra}</a></p>\n</div>\n</article>'
+            f'<p class="fine"><a href="pollos/{slug}.html" aria-label="{etiqueta}">{texto_enlace}</a></p>\n</div>\n</article>'
         )
     return "\n".join(html)
 
