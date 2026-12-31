@@ -262,7 +262,7 @@
   "galeria": [
    {
     "archivo": "delaware-pollita.webp",
-    "alt": "Pollita Delaware joven en primer plano, con otra ave desenfocada detrás",
+    "alt": "Pollita Delaware blanca con motas oscuras en el cuello y otra ave parda al fondo",
     "credito": {
      "autor": "Josh Larios",
      "licencia": "CC BY-SA 2.0",
@@ -281,7 +281,7 @@
  },
  "eivissenca": {
   "nombre": "Eivissenca",
-  "alt": "Díptico de gallina y gallo de raza Eivissenca",
+  "alt": "Díptico de la raza Eivissenca con la cabeza de la gallina a la izquierda y el gallo de cuerpo entero a la derecha",
   "credito": {
    "autor": "Govern de les Illes Balears",
    "licencia": "CC BY-SA 3.0",
@@ -456,7 +456,7 @@
  },
  "mallorquina": {
   "nombre": "Mallorquina",
-  "alt": "Gallina Mallorquina rossa comiendo en un corral",
+  "alt": "Gallina Mallorquina rossa de plumaje claro y cola oscura junto a un comedero con grano",
   "credito": {
    "autor": "Andreu Adrover",
    "licencia": "CC BY-SA 3.0",
@@ -716,7 +716,7 @@
   "galeria": [
    {
     "archivo": "utrerana-gallo.webp",
-    "alt": "Gallo Utrerana negro visto desde arriba, picoteando en suelo de barro",
+    "alt": "Gallo Utrerana de plumaje negro y cresta roja visto desde arriba sobre tierra",
     "credito": {
      "autor": "El Pantera",
      "licencia": "CC BY-SA 3.0",
@@ -753,7 +753,7 @@
  },
  "wyandotte": {
   "nombre": "Wyandotte",
-  "alt": "Gallinas Wyandotte plateadas ribeteadas buscando comida en el suelo",
+  "alt": "Dos gallinas Wyandotte de plumaje plateado ribeteado de negro junto a un tronco",
   "credito": {
    "envato": true
   },
