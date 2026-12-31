@@ -68,7 +68,7 @@ Ofrece alimento completo destinado a su especie y etapa, con una presentación q
 
 ### Del primer registro a la futura postura
 
-Si estás criando futuras ponedoras, conserva la fecha de nacimiento y la identificación de cada tanda. Cuando pases a un recinto mayor, anota si cambió el tipo de bebedero y confirma que las aves lo usan. La [prueba del agua](codornices-agua-bebederos.html) ayuda a separar un fallo de la salida de un problema de acceso.
+Si estás criando futuras ponedoras, conserva la fecha de nacimiento y la identificación de cada tanda. Cuando pases a un recinto mayor, anota si cambió el tipo de bebedero y confirma que las aves lo usan. La [prueba del bebedero](codornices-agua-bebederos.html) ayuda a separar un fallo de la salida de un problema de acceso.
 
 Cuando puedas confirmar cuántas hembras hay, abre una ficha para ese grupo. Mantén su procedencia y sus cambios de alimento junto al [registro de las codornices de postura](codornices-ponedoras-cuidados.html). Si todavía desconoces el sexo, conserva el conteo del grupo como tal.
 

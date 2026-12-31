@@ -26,7 +26,7 @@ Si el alojamiento recibe menos de 14 horas de luz, añade una bombilla cálida d
 
 Una codorniz menor de 6 semanas aún no está lista, y una hembra de más de 18 meses baja su ritmo de forma natural por edad. Si compraste aves adultas sin conocer su edad, dales unas semanas de adaptación antes de juzgar: el traslado frena la puesta y la recuperan poco a poco.
 
-También influye la estirpe: las líneas ponedoras seleccionadas rinden mucho más que las de ornamentación o las mixtas. Si vas a reponer, revisa las [razas y líneas](../razas.html) y pregunta al criador por la edad real y el historial de puesta de sus reproductoras.
+También influye la estirpe: las líneas ponedoras seleccionadas rinden mucho más que las de ornamentación o las mixtas. Si vas a reponer, revisa las [razas y líneas de codorniz japonesa](codornices-razas-lineas-ponedoras-carne-jumbo.html) y pregunta al criador por la edad real y el historial de puesta de sus reproductoras.
 
 ## Pienso y agua: el segundo sospechoso
 

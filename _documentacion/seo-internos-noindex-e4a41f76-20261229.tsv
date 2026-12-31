@@ -1,0 +1,32 @@
+Destino explícito	Estado	Enlaces desde otra ruta	Orígenes distintos	Ejemplo en Pages	Texto o nombre	href	Destino tras el salto	Decisión
+/cuenta.html	Noindex	488	488	/404.html L204	Mi cuenta	/cuenta.html	—	Acceso, lista o cuenta con función propia.
+/enfermedades/bronquitis.html	Noindex	3	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L157	bronquitis	../enfermedades/bronquitis.html	—	Ficha sanitaria desde la guía reservada. Un artículo sobre la misma enfermedad no equivale a la ficha.
+/enfermedades/carencias.html	Redirección	3	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L162	carencias nutricionales	../enfermedades/carencias.html	/enfermedades.html	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/enfermedades/categoria/parasitarias.html	Noindex	22	18	/enfermedades/acaro-rojo.html L159	Parásitos	categoria/parasitarias.html	—	Listado temático propio. Conservar su alcance.
+/enfermedades/categoria/respiratorias.html	Noindex	22	18	/enfermedades/acaro-rojo.html L166	Respiratorias1	categoria/respiratorias.html	—	Listado temático propio. Conservar su alcance.
+/enfermedades/digestivas.html	Redirección	4	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L160	problemas digestivos	../enfermedades/digestivas.html	/enfermedades.html	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/enfermedades/gripe-aviar.html	Noindex	2	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L158	gripe aviar	../enfermedades/gripe-aviar.html	—	Ficha sanitaria desde la guía reservada. Un artículo sobre la misma enfermedad no equivale a la ficha.
+/enfermedades/huevo-retenido.html	Redirección	3	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L168	huevo retenido	../enfermedades/huevo-retenido.html	/enfermedades.html	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/enfermedades/lombrices.html	Noindex	2	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L162	lombrices	../enfermedades/lombrices.html	—	Ficha sanitaria desde la guía reservada. Un artículo sobre la misma enfermedad no equivale a la ficha.
+/enfermedades/marek.html	Noindex	2	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L159	Marek	../enfermedades/marek.html	—	Ficha sanitaria desde la guía reservada. Un artículo sobre la misma enfermedad no equivale a la ficha.
+/enfermedades/micoplasma.html	Noindex	3	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L157	micoplasma	../enfermedades/micoplasma.html	—	Ficha sanitaria desde la guía reservada. Un artículo sobre la misma enfermedad no equivale a la ficha.
+/enfermedades/newcastle.html	Noindex	3	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L158	Newcastle	../enfermedades/newcastle.html	—	Ficha sanitaria desde la guía reservada. Un artículo sobre la misma enfermedad no equivale a la ficha.
+/enfermedades/parte-observacion-lote.html	Noindex	7	6	/blog/buche-agrio-impactado-revisarlo.html L164	parte de observación del lote	../enfermedades/parte-observacion-lote.html	—	Herramienta o parte específico. No se sustituye por un índice.
+/enfermedades/piojos.html	Redirección	3	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L164	piojos	../enfermedades/piojos.html	/enfermedades/acaro-rojo.html#piojos	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/enfermedades/pododermatitis.html	Redirección	2	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L165	pododermatitis	../enfermedades/pododermatitis.html	/enfermedades.html	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/enfermedades/pollitos.html	Redirección	4	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L160	problemas de pollitos	../enfermedades/pollitos.html	/enfermedades.html	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/enfermedades/prolapso.html	Redirección	3	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L169	prolapso	../enfermedades/prolapso.html	/enfermedades.html	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/enfermedades/sarna-patas.html	Redirección	2	1	/blog/que-tiene-mi-gallina-guia-sintomas.html L166	sarna de las patas	../enfermedades/sarna-patas.html	/enfermedades.html	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/examen-final.html	Noindex	2	2	/curso.html L223	Examen final	examen-final.html	—	Lección o examen propio. El temario no sustituye al contenido.
+/juegos.html	Noindex	495	489	/404.html L195	Juegos	/juegos.html	—	Actividad o página de preguntas. La FAQ general tiene otro contenido.
+/l03/	Redirección	1	1	/blog/como-elegir-incubadora.html L171	lección de incubación	../l03/index.html	/lecciones/l03.html	Reservado a Grok en #931. Salto de un paso con llegada en sitemap.
+/leccion.html	Noindex	2	1	/curso.html L208	L05AGallinas ponedoras (1): de la pollita a la puestaVídeo sin test	leccion.html?id=l05a	—	Visor con consultas id=l05a e id=l05b. Lecciones de #929 y vídeos fuera del cambio.
+/lecciones/l05c.html	Noindex	3	3	/l05c/ L19	L05C. Gallinas ponedoras (3): enfermedades, vacunas, equipo y cuentas	https://granjarentable.com/lecciones/l05c.html	—	Lección o examen propio. El temario no sustituye al contenido.
+/lecciones/l06a.html	Noindex	3	3	/l06a/ L19	L06A. Gallos y genética (1): el gallo, el sexado, el manejo y la fertilidad	https://granjarentable.com/lecciones/l06a.html	—	Lección o examen propio. El temario no sustituye al contenido.
+/lecciones/l06b.html	Noindex	3	3	/l06b/ L19	L06B. Gallos y genética (2): genética fácil y selección de reproductores	https://granjarentable.com/lecciones/l06b.html	—	Lección o examen propio. El temario no sustituye al contenido.
+/lecciones/l06c.html	Noindex	2	2	/l06c/ L19	L06C. Gallos y genética (3): sistemas de cría, consanguinidad, razas autóctonas y venta	https://granjarentable.com/lecciones/l06c.html	—	Lección o examen propio. El temario no sustituye al contenido.
+/lista.html	Noindex	491	488	/404.html L192	Lista y calendario	/lista.html	—	Acceso, lista o cuenta con función propia.
+/medir/desperdicio-pienso.html	Noindex	10	7	/app.html L240	Calcular desperdicio	medir/desperdicio-pienso.html	—	Herramienta o parte específico. No se sustituye por un índice.
+/medir/ventilacion-avicola.html	Noindex	4	4	/app.html L246	Comparar ventilación	medir/ventilacion-avicola.html	—	Herramienta o parte específico. No se sustituye por un índice.
+/preguntas.html	Noindex	1	1	/preguntas/ L19	Preguntas de avicultura	https://granjarentable.com/preguntas.html	—	Actividad o página de preguntas. La FAQ general tiene otro contenido.
+/registro.html	Noindex	1428	476	/404.html L35	Regístrate	/registro.html	—	Acceso, lista o cuenta con función propia.

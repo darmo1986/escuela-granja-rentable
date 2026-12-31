@@ -72,7 +72,7 @@ Pide una respuesta concreta si la etiqueta solo menciona «aves de caza». Confi
 
 Comprueba especie de destino, etapa, instrucciones, conservación, identificación del lote y fecha de uso preferente. Si contiene un medicamento o un aditivo con condiciones de empleo, solicita indicaciones profesionales antes de utilizarlo en aves cuyos huevos se destinan a consumo.
 
-No añadas calcio por rutina a un grupo de polluelos porque se comercialice para ponedoras. Tampoco intentes resolver una cáscara anormal acumulando suplementos sin revisar alimentación, manejo y salud. En la [guía de ponedoras](codornices-ponedoras-cuidados.html) encontrarás un registro para ordenar esa revisión.
+No añadas calcio por rutina a un grupo de polluelos porque se comercialice para ponedoras. Tampoco intentes resolver una cáscara anormal acumulando suplementos sin revisar alimentación, manejo y salud. En la [guía de codornices ponedoras](codornices-ponedoras-cuidados.html) encontrarás un registro para ordenar esa revisión.
 
 ## Mide lo que desaparece del comedero
 

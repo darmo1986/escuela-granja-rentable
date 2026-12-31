@@ -72,6 +72,6 @@ Lleva por separado los datos de la bandeja y los del gallinero. En la [hoja de p
 
 ## Otras guías para continuar
 
-Si estás eligiendo el grano, consulta la [comparación de diez semillas](forraje-hidroponico-gallinas.html). El índice de [proteína y forraje](proteina.html) reúne otras fuentes para comparar. Para revisar el alimento según la etapa, tienes las guías de [inicio de los pollitos](pienso-iniciador-pollitos.html) y [alimentación de ponedoras](alimentacion-gallinas-ponedoras.html).
+Si estás eligiendo el grano, consulta la [comparación de diez semillas](forraje-hidroponico-gallinas.html). El índice de [proteína y forraje](proteina.html) reúne otras fuentes para comparar. Para revisar el alimento según la etapa, tienes las guías de [pienso iniciador para pollitos](pienso-iniciador-pollitos.html) y [alimentación de ponedoras](alimentacion-gallinas-ponedoras.html).
 
 Para profundizar, consulta la [guía para empezar tu granja](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#guia-empezar) y [Alimenta bien a tus ponedoras](../ebooks/?utm_source=web&utm_medium=guia&utm_campaign=proteina#alimenta-ponedoras).
