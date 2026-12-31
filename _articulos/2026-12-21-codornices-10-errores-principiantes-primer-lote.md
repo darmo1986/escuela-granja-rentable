@@ -28,7 +28,7 @@ fuentes:
   - "FAO, Small-Scale Poultry Production (Technical Guide): planificación de instalaciones, higiene y gestión de lotes."
 ---
 
-**La mayoría de las bajas y pérdidas de dinero en el primer lote de codornices japonesas no ocurren por mala suerte, sino por repetir los mismos errores evitables durante las primeras semanas.** Como la codorniz crece a toda velocidad y pesa muy poco al nacer, un fallo pequeño en el bebedero, en el suelo de la criadora o en la ventilación cuesta medio lote en cuestión de horas.
+**La mayoría de las bajas y pérdidas de dinero en el primer lote de [codornices japonesas](cuidados-codornices.html) no ocurren por mala suerte, sino por repetir los mismos errores evitables durante las primeras semanas.** Como la codorniz crece a toda velocidad y pesa muy poco al nacer, un fallo pequeño en el bebedero, en el suelo de la criadora o en la ventilación cuesta medio lote en cuestión de horas.
 
 Repasar estos diez fallos antes de encender la incubadora o comprar tus primeras aves te ahorrará animales, pienso y dinero. Combina esta lista con [cómo criar codornices desde cero](criar-codornices-desde-cero.html) y [los primeros siete días de las codornices](codornices-primeros-siete-dias.html).
 
