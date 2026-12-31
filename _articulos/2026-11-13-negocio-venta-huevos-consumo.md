@@ -27,6 +27,8 @@ Empieza por una pregunta concreta: ¿quién comprará, cuántas unidades quiere 
 
 La recogida en un punto acordado, el reparto por una ruta y la venta a un comercio exigen trabajos diferentes. Compara el ingreso que conservas después de envases, tiempo, desplazamientos y condiciones del comprador. El canal con mayor precio anunciado no siempre deja el mejor resultado.
 
+Dos noticias de diciembre de 2026 ilustran la importancia del canal y la unidad de venta. Una compara [el kilo de huevo en mercados y tiendas de Pachuca](../noticias/huevo-mexico-navidad.html) y la otra analiza [el cartón de huevos en supermercados de Colombia](../noticias/huevo-colombia-carton-barato.html).
+
 La [guía de comercialización directa de Minnesota](https://extension.umn.edu/agriculture/farm-operations-and-systems/agricultural-business-management/marketing-farm-products/direct-farm-marketing) aconseja conocer las necesidades del cliente, incluido formato y regularidad. Para tu prueba, concreta una presentación, una frecuencia y una zona de entrega.
 
 ## Separa producción, disponibilidad y venta

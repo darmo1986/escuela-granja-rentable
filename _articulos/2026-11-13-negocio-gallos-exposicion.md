@@ -46,6 +46,8 @@ Consulta el manejo con un profesional y adapta la alimentación a su etapa y con
 | Evaluación | Rasgos observados y estándar utilizado, si corresponde |
 | Entrega | Fecha, documentación y condiciones acordadas |
 
+Para ver qué rasgos anotar, consulta la [altura y el peso del Índio Gigante](../razas/indio-gigante.html) y la [forma de la cresta del Combatiente español](../razas/combatiente-espanol.html).
+
 Un vídeo breve de movimiento natural puede completar las fotos. No conviertas una observación puntual en una garantía de carácter para cualquier entorno. Y no utilices una imagen de otro gallo como si fuera la del ejemplar anunciado.
 
 ## Cobra por un producto descrito, calcula por todo el lote

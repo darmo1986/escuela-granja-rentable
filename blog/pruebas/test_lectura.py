@@ -41,6 +41,18 @@ class Lectura(unittest.TestCase):
         for bloque in (g.tarjeta(aves, "../"), g.listado([aves], 1, [(0, 1)])):
             self.assertIn('href="/blog/aves.html">Leer artículo →</a>', bloque)
 
+    def test_acceso_al_final_del_archivo_solo_desde_el_indice(self):
+        for total in (1, 2, 3, 5):
+            posts = [self.entrada(str(n), leccion="") for n in range(total)]
+            cortes = [(n, n + 1) for n in range(total)]
+            for pagina in range(1, total + 1):
+                html = g.listado(posts, pagina, cortes)
+                if pagina == 1 and total > 2:
+                    self.assertIn(f'href="/blog/pagina-{total}.html">Ir a los artículos más antiguos', html)
+                else:
+                    self.assertNotIn("Ir a los artículos más antiguos", html)
+                self.assertLessEqual(html.count(f'href="/blog/pagina-{total}.html"'), 1)
+
     def test_tiempo_estimado_usa_texto_y_minimo(self):
         self.assertEqual(g.minutos_lectura(''), 1)
         self.assertEqual(g.minutos_lectura('<p>' + 'palabra ' * 201 + '</p>'), 2)

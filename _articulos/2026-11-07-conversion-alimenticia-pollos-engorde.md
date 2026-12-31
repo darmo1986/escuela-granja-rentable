@@ -29,7 +29,7 @@ La ganancia es el peso final menos el inicial del periodo. No corresponde usar s
 
 Supongamos un lote sin bajas durante el periodo, con pesos totales de 12 kg al inicio y 42 kg al final. La ganancia es 30 kg. Si la ingesta medida es 60 kg, la conversión es 60 / 30 = 2.
 
-Son datos hipotéticos para enseñar la operación, **no un objetivo productivo ni el resultado de una prueba de Granja Rentable**. El tipo de ave, la edad y las condiciones cambian lo que tendría sentido esperar.
+Son datos hipotéticos para enseñar la operación, **no un objetivo productivo ni el resultado de una prueba de Granja Rentable**. El tipo de ave, la edad y las condiciones cambian lo que tendría sentido esperar. Para comparar qué datos publica el fabricante según el tipo de ave, revisa las fichas de [Hubbard Efficiency Plus](../pollos/hubbard-efficiency-plus.html) y [Hubbard Redbro y JA57](../pollos/hubbard-redbro-ja57.html).
 
 ## Lo comprado no es necesariamente lo comido
 

@@ -70,7 +70,7 @@ Las vacunas frente a la gripe aviar existen, pero en la Unión Europea su uso de
 
 ### Confinamientos: cómo funcionan y dónde consultarlos
 
-En España, la [Orden APA/2442/2006](https://boe.es/buscar/act.php?id=BOE-A-2006-13654) define unos municipios de **especial riesgo** y de **especial vigilancia**, situados en o alrededor de marismas, riberas, costas, lagos y otros humedales. Cuando el riesgo sube, el Ministerio publica órdenes que activan medidas como el **confinamiento** de las aves (que no estén al aire libre) y, si el riesgo es muy alto, puede extenderlas a más municipios. Cuando el riesgo baja, otra orden las levanta.
+En España, la [Orden APA/2442/2006](https://boe.es/buscar/act.php?id=BOE-A-2006-13654) define unos municipios de **especial riesgo** y de **especial vigilancia**, situados en o alrededor de marismas, riberas, costas, lagos y otros humedales. Cuando el riesgo sube, el Ministerio publica órdenes que activan medidas como el **confinamiento** de las aves (que no estén al aire libre) y, si el riesgo es muy alto, puede extenderlas a más municipios. Cuando el riesgo baja, otra orden las levanta. Como ejemplo, consulta [qué cambió en las zonas de riesgo y vigilancia en diciembre de 2026](../noticias/gripe-aviar-nuevas-zonas.html).
 
 Las fechas cambian cada temporada, así que no te fíes de lo que leas en redes ni en esta página. Consulta siempre la [página de influenza aviar del MAPA](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/influenza-aviar/influenza_aviar) o la de tu comunidad autónoma. Si no puedes encerrar a tus aves, el *Plan de confinamiento y bioseguridad* del MAPA propone alternativas para reducir el riesgo.
 
