@@ -2,6 +2,7 @@
 titulo: "Margen por docena: recogida, reparto o tienda"
 titulo_seo: "Margen por docena de huevos: recogida, reparto o tienda"
 descripcion: "Compara tres canales de venta de huevos con la misma hoja de cálculo y averigua cuántas docenas necesita una ruta para compensar."
+descripcion_seo: "Compara el margen por docena en la recogida en granja, el reparto y la venta a tiendas con un ejemplo y una tabla de registro semanal."
 categoria: negocios
 fecha: 2026-11-24
 borrador: false

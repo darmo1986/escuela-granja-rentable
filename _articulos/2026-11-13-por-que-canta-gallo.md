@@ -2,6 +2,7 @@
 titulo: "Por qué canta el gallo y cómo planificar su alojamiento"
 titulo_seo: "Por qué canta el gallo y cómo planificar su alojamiento"
 descripcion: "Conoce el papel del reloj biológico y las señales sociales en el canto del gallo. Organiza observaciones sin prometer silencio total."
+descripcion_seo: "Descubre cómo influye el reloj biológico en el canto del gallo y cómo registrar horarios y sonidos para planificar su alojamiento."
 categoria: "gallos"
 fecha: "2026-11-13"
 borrador: "false"
