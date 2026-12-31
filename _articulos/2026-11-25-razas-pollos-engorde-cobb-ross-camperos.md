@@ -26,7 +26,7 @@ Cuando se habla de Cobb 500 y Ross 308, lo correcto es llamarlos líneas genéti
 
 La distinción importa: una línea comercial no se reproduce en casa para obtener los mismos pollitos, sino que se compra cada vez a la incubadora. Y los camperos no son una línea concreta, sino una forma de cría que la norma europea regula con menciones concretas en la etiqueta.
 
-## Cobb 500: crecimiento rápido
+## [Cobb 500](/pollos/cobb-500.html): crecimiento rápido
 
 El Cobb 500 es conocido por su crecimiento rápido y por su rendimiento en canal, sobre todo en pechuga. Según sus objetivos oficiales de rendimiento de 2022, recogidos por varias guías técnicas, un lote mixto de machos y hembras alcanza de media unos 2.521 g a los 35 días y unos 3.278 g a los 42 días, con una conversión acumulada de alrededor de 1,56 kg de pienso por cada kilo de peso vivo a esa edad. A los 28 días el objetivo ronda los 1.783 g.
 
@@ -44,6 +44,8 @@ El Ross 308 es la otra gran línea de referencia. Sus objetivos oficiales de 202
 
 Los datos son objetivos publicados por cada empresa para lotes mixtos en 2022. Cada empresa mide en sus propias condiciones, así que la comparación hay que leerla como una referencia, no como el resultado de criar las dos líneas en la misma granja.
 
+Si el proveedor ofrece [Ross 708](/pollos/ross-708.html), no uses para ese lote las cifras de Ross 308 de esta tabla: comprueba la ficha de la línea que te entrega.
+
 ## Camperos: más tiempo, más campo y otra lógica
 
 Los camperos juegan en otra liga. No se trata de llegar a 3 kg en seis semanas, sino de criar aves de crecimiento lento con salida al exterior y más edad. La norma europea regula las menciones que pueden aparecer en la etiqueta:
@@ -53,6 +55,8 @@ Los camperos juegan en otra liga. No se trata de llegar a 3 kg en seis semanas, 
 - **Campero criado en total libertad:** como el tradicional en edad y estirpe, pero sin límite de superficie exterior.
 
 En las tres menciones, el pienso de la fase de engorde debe llevar al menos un 70 % de cereales, y las densidades máximas en nave son menores que en la cría convencional. Un campero tradicional tarda casi el doble que una línea rápida en estar listo, come más pienso en total por ave y necesita parque, pero a cambio da una carne más firme y un producto que se vende de otra manera y a otro precio. Es una opción de gusto y de mercado, no de eficiencia. Y ojo con las palabras: «de corral» por sí solo no es una mención regulada; lo que garantiza las condiciones es que el envase diga «campero», «campero tradicional» o «campero criado en total libertad».
+
+Si comparas aves para un sistema campero, consulta las fichas de [Sasso](/pollos/sasso.html) y [Hubbard Redbro y JA57](/pollos/hubbard-redbro-ja57.html) y pide la referencia exacta del cruce. Una línea genética, por sí sola, no acredita el sistema de cría.
 
 ## Qué encaja en tu granja
 

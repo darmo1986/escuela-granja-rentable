@@ -38,6 +38,8 @@ L01 da objetivos orientativos de catálogo, no una garantía de patio:
 
 Para 100 pollos, si usaras el objetivo del día 42 y llegaran los 100: 100 × 4,93 = 493 kg de pienso. El coste de ese pienso es 493 × el precio por kilo de tu saco. Si el ciclo que tú haces es el de 35 días, la misma idea con 3,3 kg da 330 kg, y el coste es 330 × tu precio.
 
+Si te ofrecen una raza de mesa como la [Bresse](/razas/bresse.html), no uses estas cifras de catálogo para presupuestarla. Consulta la ficha para distinguir la raza del producto con denominación de origen y calcula el coste con los pesajes y consumos de tu propio lote.
+
 ## Lo que la ficha no incluye
 
 - **Bajas.** L01 no da un porcentaje de mortalidad de patio. Si se mueren aves, el pienso que ya comieron se reparte entre menos pollos vendidos. Anótalo; no lo estimes con una cifra de esta página.
