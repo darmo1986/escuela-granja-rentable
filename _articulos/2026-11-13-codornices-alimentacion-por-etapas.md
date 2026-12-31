@@ -111,7 +111,7 @@ Cuando cambies de producto, anota fecha, motivo y pauta indicada por el proveedo
 
 Para empezar, prepara una ficha con especie, edad, objetivo y alimento actual. Es un paso pequeño que facilita cualquier consulta y evita comprar por costumbre un producto que no corresponde a tu lote.
 
-El catálogo no ofrece aquí un pienso completo específico para codornices. Elige la ración de acuerdo con su especie y edad; estos accesorios ayudan a conservarla y distribuirla.
+Elige la ración según la especie y la edad de las aves. Estos accesorios ayudan a conservarla y distribuirla.
 
 - Contenedor hermético Vittles Vault para 40 lb de pienso — para conservar seco el alimento completo específico para codornices.
 - Comedero de suelo Double-Tuf para pollitos, 20 cm — para distribuir el alimento si el tamaño y las aberturas permiten un acceso seguro.

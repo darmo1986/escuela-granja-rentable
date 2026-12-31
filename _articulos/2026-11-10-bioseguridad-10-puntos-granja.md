@@ -74,4 +74,4 @@ Imagina una granja familiar donde alguien hace las entregas y otra persona atien
 
 Escribe la fecha junto a cada cambio y vuelve a recorrer el lugar con quien te reemplaza. Si aparece una urgencia sanitaria, haz el aviso en ese momento, aunque el recorrido esté incompleto.
 
-Si quieres el manejo sanitario completo con calendario y rutinas, el [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) lo explica paso a paso.
+La lección L04B del [curso gratis de Granja Rentable](https://granjarentable.com/curso.html) trata la bioseguridad en pollos de engorde.

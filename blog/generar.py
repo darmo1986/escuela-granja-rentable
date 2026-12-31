@@ -2063,7 +2063,7 @@ CIERRES_TEMA = {
     ),
     "alimento-casero-vs-balanceado": (
         "Si vas a mezclar el pienso",
-        "El artículo compara casero y balanceado. El PDF «Haz tu propio pienso» detalla ingredientes y preparación. No promete una conversión ni un peso. Cuesta 3,00 USD y el cargo sigue en dólares.",
+        "El artículo compara casero y balanceado. El PDF «Cómo hacer tu propio pienso» detalla ingredientes y preparación. No promete una conversión ni un peso. Cuesta 3,00 USD y el cargo sigue en dólares.",
         "ebooks/#pienso-hacer",
         "Ver cómo hacer tu propio pienso",
     ),
