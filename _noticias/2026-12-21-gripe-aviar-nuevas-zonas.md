@@ -4,7 +4,7 @@ descripcion: "El 22 de diciembre de 2026, Cullera entra en zona de especial ries
 fecha: 2026-12-21
 borrador: false
 imagen: img/blog/noticia-gripe-aviar-zonas-riesgo.webp
-imagen_alt: "Embarcadero de madera sobre la Albufera de Valencia, el humedal junto al que se encuentra Cullera"
+imagen_alt: "Embarcadero de madera en la Albufera de Valencia, con reflejos en el agua y nubes sobre el horizonte"
 imagen_og: img/blog/noticia-gripe-aviar-zonas-riesgo-og.webp
 fuentes:
   - "Boletín Oficial del Estado (BOE) · [Resolución de 14 de diciembre de 2026, BOE-A-2026-26658](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26658), publicada el 21 de diciembre de 2026"

@@ -4,7 +4,7 @@ descripcion: "Cantabria confirmó el 22 de diciembre un caso de gripe aviar H5N1
 fecha: 2026-12-23
 borrador: false
 imagen: img/blog/noticia-gripe-aviar-santona.webp
-imagen_alt: "Las marismas de Santoña, el humedal cántabro donde se recogió la barnacla positiva a H5N1"
+imagen_alt: "Canales de agua entre la vegetación de las marismas de Santoña, con montes al fondo"
 imagen_og: img/blog/noticia-gripe-aviar-santona-og.webp
 fuentes:
   - "Gobierno de Cantabria · Consejería de Desarrollo Rural, Ganadería, Pesca y Alimentación, comunicado del 22 de diciembre de 2026: positivo H5N1 confirmado por el Laboratorio Central de Veterinaria de Algete y llamamiento a extremar la bioseguridad, recogido por [Animal's Health](https://www.animalshealth.es/avicultura/cantabria-pide-extremar-medidas-prevencion-tras-detectarse-caso-gripe-aviar-aves-silvestres/amp) (22 de diciembre de 2026)"
