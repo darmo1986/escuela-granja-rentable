@@ -227,6 +227,6 @@ El [vídeo largo de Granja Rentable sobre incubación](https://www.youtube.com/w
 - [Mississippi State University Extension: Testing incubated eggs for embryo development](https://extension.msstate.edu/agriculture/livestock/poultry/testing-incubated-eggs-for-embryo-development).
 - [Mississippi State University Extension: Trouble Shooting Failures with Egg Incubation](https://extension.msstate.edu/agriculture/livestock/poultry/trouble-shooting-failures-egg-incubation).
 - [Texas A&M AgriLife Extension: Hatching Eggs in the Classroom, E-635](https://poultry.tamu.edu/wp-content/uploads/sites/14/2023/07/E-635-Hatching-Eggs-in-the-Classroom-A-Teachers-Guide.pdf).
-- [UF/IFAS Extension: A Systematic Approach to Solving Hatchability and Chick Quality Problems, VM101](https://ask.ifas.ufl.edu/publication/VM101.pdf).
+- [UF/IFAS Extension: A Systematic Approach to Solving Hatchability and Chick Quality Problems (PDF, VM136 en portada)](https://ask.ifas.ufl.edu/publication/VM101.pdf).
 - [University of Maryland Extension: Hatching Eggs at Home, FS-1114](https://extension.umd.edu/resource/hatching-eggs-home-fs-1114).
 - [Utah State University Extension: Hatching and Caring for Chicks](https://extension.usu.edu/utah4h/research/hatching-and-caring-for-chicks).

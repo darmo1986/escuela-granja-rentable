@@ -64,7 +64,7 @@ Una vez que tengas un proceso y un producto aptos para la oferta, prepara un lot
 
 Registra si el comprador repite y por qué. Si el transporte absorbe el resultado, compara un pedido mínimo o recogida local antes de aumentar volumen. El objetivo es una actividad que pague su trabajo y gestión, no simplemente sacar residuos de la granja.
 
-Si quieres ver cómo elegir los materiales y ajustar las proporciones, abre las [dos páginas de muestra de Gallinaza y compostaje](../ebooks/muestras/gallinaza-compostaje.pdf). El PDF de muestra se puede leer gratis.
+Si quieres ver cómo elegir los materiales y ajustar las proporciones, abre las [dos páginas de muestra de Gallinaza y compostaje (PDF)](../ebooks/muestras/gallinaza-compostaje.pdf). El PDF de muestra se puede leer gratis.
 
 ## Preguntas frecuentes
 

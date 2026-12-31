@@ -25,7 +25,7 @@ Si tu duda es cuántas aves harían falta para plantear un objetivo económico, 
 
 ## Calcula la puesta a partir de tu registro
 
-Elige un periodo del que tengas datos completos. Anota cada día las ponedoras presentes y los huevos recogidos. Si se te pasó una anotación, distingue ese día de uno en que recogiste cero huevos. Puedes usar la [hoja de puesta diaria para imprimir](../descargas/hoja-puesta-diaria.pdf).
+Elige un periodo del que tengas datos completos. Anota cada día las ponedoras presentes y los huevos recogidos. Si se te pasó una anotación, distingue ese día de uno en que recogiste cero huevos. Puedes usar la [hoja de puesta diaria en PDF para imprimir](../descargas/hoja-puesta-diaria.pdf).
 
 1. Suma el número de ponedoras presentes cada día. Ese total se llama **aves-día**. Cuenta también las que no pusieron.
 2. Divide los huevos recogidos entre las aves-día. Obtienes los huevos por gallina y día.
