@@ -4,7 +4,7 @@ descripcion: "El condado de Los Ángeles prohibió la venta de aves vivas a part
 fecha: 2026-12-26
 borrador: false
 imagen: img/blog/noticia-los-angeles-gripe-aviar.webp
-imagen_alt: "Gallina de traspatio en primer plano, con el plumaje marrón y la cresta roja"
+imagen_alt: "Primer plano de una gallina de plumaje marrón y blanco, cresta roja y pico entreabierto"
 imagen_og: img/blog/noticia-los-angeles-gripe-aviar-og.webp
 fuentes:
   - "Los Angeles County Department of Public Health · comunicado del 24 de diciembre de 2026 · [Additional H5 Bird Flu Detections Identified in Los Angeles County](http://publichealth.lacounty.gov/phcommon/public/media/mediapubhpdetail.cfm?prid=5521): gripe aviar H5 detectada en aves de cinco mercados de aves vivas y en una parvada de traspatio, orden del Oficial de Salud con equipo de protección obligatorio y prohibición de vender aves vivas al público, sin casos humanos y con riesgo bajo para la población"
