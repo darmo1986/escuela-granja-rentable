@@ -1,7 +1,7 @@
 ---
 titulo: Utrerana: la andaluza negra y perdiz
 titulo_seo: Utrerana: la ponedora tradicional andaluza | Granja Rentable
-descripcion: La Utrerana es la gallina autóctona de Utrera (Sevilla): elegante, de cresta grande y ponedora de huevo blanco.
+descripcion: "La Utrerana es una ponedora andaluza de huevo blanco. Joaquín del Castillo la seleccionó en Utrera, Sevilla, a principios del siglo XX."
 categoria: razas
 fecha: 2026-11-27
 actualizado: 2026-12-14
