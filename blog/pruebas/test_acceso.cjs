@@ -15,6 +15,7 @@ assert.match(clave, /\brequired\b/);
 assert.match(formulario, /type="checkbox"[^>]*required/);
 assert.match(formulario, /id="btn-submit"[^>]*disabled/);
 assert.match(registro, /id="registro-google"[^>]*hidden/);
+assert.match(registro, /<button type="button" id="link-login" disabled>Entrar<\/button>/);
 assert.match(modal, /id="auth-google"[^>]*hidden/);
 assert.match(modal, /ext\.google === true/);
 assert.doesNotMatch(modal + registro, /Google se activará|SETUP\.md/);
@@ -37,6 +38,7 @@ async function probar(google, conCliente = true) {
   await new Promise(resolve => setImmediate(resolve));
   assert.equal(obtener('registro-google').hidden, !conCliente || google !== true);
   assert.equal(obtener('btn-submit').disabled, !conCliente);
+  assert.equal(obtener('link-login').disabled, !conCliente);
   if (!conCliente) return;
   for (const alta of [false, true]) {
     obtener('link-login').click({ preventDefault() {} });

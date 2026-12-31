@@ -156,7 +156,7 @@ Entrar con Google</button>
 <button class="btn gold" type="submit" id="btn-submit" disabled>Crear mi cuenta</button>
 <p class="form-msg" role="status" id="registro-msg"></p>
 </form>
-<p class="fine" style="text-align:center;margin-top:.75rem"><span id="registro-pregunta">¿Ya tienes cuenta?</span> <a href="#" id="link-login">Entrar</a></p>
+<p class="fine auth-links" style="align-items:center;justify-content:center;margin-top:.75rem"><span id="registro-pregunta">¿Ya tienes cuenta?</span> <button type="button" id="link-login" disabled>Entrar</button></p>
 <noscript><p>Activa JavaScript para entrar en tu cuenta.</p></noscript>
 <script>
 /* Acceso a la cuenta. Este formulario usa exclusivamente el cliente de autenticación. */
@@ -240,6 +240,7 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     });
   });
   btnSubmit.disabled = !sb;
+  linkLogin.disabled = !sb;
 })();
 </script>
 <p class="fine">Al crear tu cuenta aceptas la <a href="privacidad.html">política de privacidad</a>. Si ya quieres escribirnos, <a data-social="whatsapp" href="https://wa.me/34656267726?text=Hola%2C%20escribo%20desde%20el%20sitio%20de%20Granja%20Rentable">WhatsApp</a>.</p>

@@ -41,7 +41,8 @@ def aplicar_pwa(rel, html):
     """Enlaza el manifiesto y carga js/pwa.js en una página."""
     if "</head>" not in html or "</body>" not in html:
         return html
-    raiz = raiz_de(rel)
+    # La página de error también se sirve desde rutas inexistentes anidadas.
+    raiz = "/" if rel == "404.html" else raiz_de(rel)
     if 'rel="manifest"' not in html:
         enlace = f'<link rel="manifest" href="{raiz}{MANIFIESTOS_PWA.get(rel, "manifest.webmanifest")}">'
         if 'name="theme-color"' not in html:

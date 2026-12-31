@@ -5,14 +5,6 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Página no encontrada | Granja Rentable</title>
 <meta name="robots" content="noindex,follow">
-<base href="/">
-<script>
-(function () {
-  var marker = "/escuela-granja-rentable/";
-  var at = location.pathname.indexOf(marker);
-  if (at >= 0) document.querySelector("base").href = location.pathname.slice(0, at + marker.length);
-})();
-</script>
 <meta name="theme-color" content="#1F5E2E">
 <link rel="icon" href="favicon.ico">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
@@ -20,7 +12,15 @@
 <link rel="stylesheet" href="css/estilo.css?v=20261214-menu">
 <script src="js/boot.js?v=20261214-nav"></script>
 </head>
-<body>
+<body data-root="/">
+<script>
+// La raíz de los recursos dinámicos no debe cambiar la base de #contenido.
+(function () {
+  var marker = "/escuela-granja-rentable/";
+  var at = location.pathname.indexOf(marker);
+  if (at >= 0) document.body.dataset.root = location.pathname.slice(0, at + marker.length);
+})();
+</script>
 <a class="skip" id="salto-404" href="#contenido">Saltar al contenido</a>
 <header class="top">
 <div class="bar wrap">
@@ -151,10 +151,6 @@
 </ul>
 </section>
 </main>
-<script>
-// Con <base>, una ancla sola apuntaría a la portada, no a esta página 404.
-document.getElementById("salto-404").href = location.pathname + location.search + "#contenido";
-</script>
 <footer class="foot">
 <div class="wrap foot-grid">
 <div>

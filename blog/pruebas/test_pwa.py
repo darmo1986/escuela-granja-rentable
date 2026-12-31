@@ -42,6 +42,12 @@ class TestAplicarPwa(unittest.TestCase):
         self.assertIn('src="js/pwa.js?v=20261218-pwa"', salida)
         self.assertIn('href="img/apple-touch-icon.png"', salida)
 
+    def test_recursos_desde_una_ruta_inexistente(self):
+        salida = pwa.aplicar_pwa("404.html", PAGINA)
+        self.assertIn('href="/manifest.webmanifest"', salida)
+        self.assertIn('href="/img/apple-touch-icon.png"', salida)
+        self.assertIn('src="/js/pwa.js?', salida)
+
     def test_cada_app_con_su_manifiesto(self):
         for rel, manifiesto in pwa.MANIFIESTOS_PWA.items():
             salida = pwa.aplicar_pwa(rel, PAGINA)
