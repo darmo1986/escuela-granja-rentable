@@ -1,6 +1,6 @@
 ---
 titulo: "Huevos sobrantes: qué hacer con los de más"
-titulo_seo: "Huevos sobrantes: qué hacer con los de más"
+titulo_seo: "Cómo calcular cuántos huevos sobran y cuáles conservar"
 descripcion: "Calcula cuántos huevos aptos te sobran, conserva bien los que vas a usar y comprueba los requisitos antes de ofrecer el excedente."
 categoria: negocios
 fecha: 2026-12-10
