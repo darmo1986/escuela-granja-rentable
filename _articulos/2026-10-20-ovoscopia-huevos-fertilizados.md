@@ -1,6 +1,6 @@
 ---
 titulo: "Ovoscopia: cómo saber si un huevo está fertilizado"
-titulo_seo: "Ovoscopia: cómo saber si un huevo está fertilizado"
+titulo_seo: "Ovoscopia: cómo revisar los huevos al trasluz"
 descripcion: "Aprende a hacer la ovoscopia paso a paso: qué linterna usar, qué ver los días 7 y 14 y qué huevos descartar de la incubadora."
 categoria: incubacion
 fecha: 2026-10-20

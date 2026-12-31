@@ -43,7 +43,7 @@ Pregunta a la asociación de criadores por el origen de las aves y cómo se acre
 
 ## Cómo es la Valenciana de Chulilla
 
-### Antes de elegirla
+### Edad de las pollitas y registros de la explotación
 
 Es una raza para puesta en corral. Al comprar pollitas, pide su edad y los registros de la explotación: conocer el número anual de referencia del catálogo no dice cuándo empezará a poner una pollita concreta. [3][4]
 
