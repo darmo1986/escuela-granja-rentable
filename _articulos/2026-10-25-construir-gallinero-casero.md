@@ -66,7 +66,7 @@ Virginia Tech destaca la protección de huecos, la prevención de excavaciones y
 
 Un cerramiento que mantiene las gallinas dentro no necesariamente impide entrar a un depredador. Revisa uniones entre techo y pared, esquinas, puerta, acceso a huevos y contacto con el suelo. La elección de malla, fijaciones y protección del perímetro debe responder a los animales y condiciones del lugar.
 
-Una puerta automática añade un mecanismo que también debes comprobar. No la presentes como protección completa del gallinero ni como compra obligatoria. Consulta los [criterios de seguridad del alojamiento](../guias.html) y comprueba físicamente todos los accesos.
+Una puerta automática añade un mecanismo que también debes comprobar. No la presentes como protección completa del gallinero ni como compra obligatoria. Busca «Proteger el corral de depredadores» en el [directorio de guías avícolas](../guias.html) y comprueba físicamente todos los accesos.
 
 ## 6. Coloca el interior pensando en el mantenimiento
 

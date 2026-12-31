@@ -26,7 +26,7 @@ No peses solo a los más grandes ni solo a los pequeños: la muestra debe mezcla
 
 Tan importante como el peso medio es la uniformidad: si unos pesan el doble que otros, hay un problema de acceso al comedero, de jerarquía o de salud en los rezagados. Revisa que haya boca de comedero suficiente para todos a la vez y que el agua nunca falte, porque sin agua dejan de comer en horas.
 
-Lleva también el registro del pienso que entra al galpón cada semana. Con el peso ganado y el alimento consumido puedes calcular la [conversión del lote](../calculadora.html) y comparar unas semanas con otras, no con tablas de otros, porque cada estirpe, clima y manejo dan ritmos distintos.
+Lleva también el registro del pienso que entra al galpón cada semana. Con el peso ganado y el alimento consumido puedes calcular la conversión del lote y comparar unas semanas con otras, no con tablas de otros, porque cada estirpe, clima y manejo dan ritmos distintos. Para comparar costes e ingresos, usa la [calculadora de rentabilidad del lote](../calculadora.html).
 
 ## Cuándo preocuparse
 
