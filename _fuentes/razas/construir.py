@@ -719,7 +719,7 @@ def comparador_html(fichas, medios):
 <p>Compara puesta, color, peso adulto, carácter y clima. Las cifras vienen de cada ficha: son referencias, no una prueba en las mismas condiciones ni una garantía de puesta. «Sin dato en la ficha» no equivale a cero.</p>
 <p class="razas-comparador-ejemplos"><strong>Ejemplos:</strong>
 <a href="?raza1=leghorn&amp;raza2=rhode-island-red#comparar-razas">Leghorn y Rhode Island Red</a> ·
-<a href="?raza1=araucana&amp;raza2=marans&amp;raza3=leghorn#comparar-razas">Azul, chocolate y blanco</a> ·
+<a href="?raza1=araucana&amp;raza2=marans&amp;raza3=leghorn#comparar-razas">Araucana, Marans y Leghorn</a> ·
 <a href="?raza1=gallina-extremena-azul&amp;raza2=andaluza-azul#comparar-razas">Extremeña Azul y Andaluza azul</a></p>
 <form action="razas.html#comparar-razas" method="get" hidden><div class="razas-comparador-campos">
 <label for="comparar-primera">Primera raza<select id="comparar-primera" name="raza1" required><option value="">Selecciona una raza</option>{opciones}</select></label>
