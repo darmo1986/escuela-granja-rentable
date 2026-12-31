@@ -1,5 +1,6 @@
 ---
 titulo: "Huaicos y lluvias aíslan granjas en Perú y Ecuador"
+titulo_seo: "Huaicos y lluvias pueden aislar granjas en Perú y Ecuador"
 descripcion: "El CENEPRED evalúa el riesgo del 27 al 29 de diciembre, el MTC cierra 15 días Ático-Ocoña y Ecuador suma 3.638 animales muertos por las lluvias."
 fecha: 2026-12-28
 borrador: false
