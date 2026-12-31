@@ -84,7 +84,7 @@ Cornell advierte de que **el hacinamiento puede ser extremadamente perjudicial**
 ### Parque exterior
 
 - **Ubica el refugio en una zona alta y bien drenada.** Cornell recomienda suelo arenoso cuando esté disponible, porque drena rápido tras la lluvia.
-- **Cercado:** Cornell indica que un cercado bajo, de unos 61 cm, es suficiente para los Pekín, que no vuelan, pero no para los Muscovy, que vuelan con facilidad. Para razas ponedoras activas, valora la capacidad de vuelo de tus aves y protege frente a depredadores.
+- **Cercado:** Para razas ponedoras activas, valora la capacidad de vuelo de tus aves y protege frente a depredadores.
 - **Protección nocturna:** si hay depredadores, cubre las zonas abiertas con malla.
 
 ### Suelo
