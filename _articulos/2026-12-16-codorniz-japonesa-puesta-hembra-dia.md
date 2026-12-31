@@ -34,7 +34,7 @@ Vamos a cerrar la semana de un grupo ficticio de codornices japonesas (*Coturnix
 
 ## Qué cuenta como una hembra-día
 
-Una hembra presente durante un día aporta una hembra-día. Diez hembras durante tres días completos aportan 30. Cuenta todas las hembras vivas del grupo de puesta, incluidas las que ese día no pusieron. Deja aparte los machos, la recría y otros lotes cuyos huevos no entran en la recogida.
+Una hembra presente durante un día aporta una hembra-día. Diez hembras durante tres días completos aportan 30. Cuenta todas las hembras vivas del [grupo de puesta](/blog/cuidados-codornices.html), incluidas las que ese día no pusieron. Deja aparte los machos, la recría y otros lotes cuyos huevos no entran en la recogida.
 
 En el apartado 2.4 de su estudio en codorniz japonesa, [Al-Khalaifah y colaboradores](https://www.mdpi.com/2076-2615/15/23/3379) dividen los huevos del día entre las hembras vivas y multiplican por 100. Para aplicar ese cálculo a nuestra semana con censos distintos, sumamos los huevos de los días con registro completo y las hembras presentes en esos mismos días.
 
