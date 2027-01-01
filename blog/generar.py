@@ -2513,7 +2513,7 @@ def pagina_noticias(noticias, incluir_borradores=False):
 
 
 def actualizar_portada_noticias(html, noticias):
-    """El bloque «Noticias de hoy» de la portada se renueva con las noticias."""
+    """La portada presenta la noticia más reciente con su fecha de publicación."""
     if "<!-- inicio-noticias:inicio -->" not in html:
         return html
     publicadas = [n for n in noticias if n.get("publicar")]
@@ -2531,9 +2531,10 @@ def actualizar_portada_noticias(html, noticias):
     else:
         cuerpo = (f'<p>{esc(TEXTO_NOTICIAS)}</p>'
                   '<p><a class="btn gold" href="noticias/">Ver las noticias →</a></p>')
+    titulo = "Última noticia" if publicadas else "Noticias de avicultura"
     bloque = ('<section class="gr-section" aria-labelledby="noticias-titulo">'
               '<div class="gr-section-head"><div><p class="gr-kicker">ACTUALIDAD AVÍCOLA</p>'
-              '<h2 id="noticias-titulo">Noticias de hoy</h2></div>'
+              f'<h2 id="noticias-titulo">{titulo}</h2></div>'
               '<a href="noticias/">Todas las noticias →</a></div>'
               + cuerpo + '</section>')
     return re.sub(r'<!-- inicio-noticias:inicio -->.*?<!-- inicio-noticias:fin -->',

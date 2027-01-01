@@ -130,6 +130,6 @@ Los huecos de anuncio del blog siguen el interruptor de `js/config.js`. Con fals
 La sección [Noticias](/noticias/) usa el mismo flujo: Markdown en
 `_noticias/` con fecha en el nombre, foto en `img/blog/` (`noticia-…`) y
 `borrador: false` para publicar. El generador crea la página, la pone
-primera en el índice, la muestra en el bloque «Noticias de hoy» de la
+primera en el índice, la muestra en el bloque «Última noticia» de la
 portada y la añade al sitemap. La guía completa está en
 [blog/NOTICIAS.md](NOTICIAS.md).

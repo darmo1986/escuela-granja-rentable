@@ -1,0 +1,551 @@
+ruta	estado	GET_muestra	fuente_o_generador	fecha_fuente	revision_fuente	publicacion_LD	modificacion_LD	fecha_editorial_visible	contraste	OG_fecha	lastmod_sitemap	fechas_absolutas_en_texto	elementos_time	indicios_main	indicios_propuesta	coincidencias_en_main_con_linea	cambio_verificado	observacion	pendiente_sin_cambio
+/404.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/app-codornices/carne/	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-27	0	0	1	1	actual L56	—	—	—
+/app-codornices/huevos/	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-27	0	0	1	1	actual L56	—	—	—
+/app-gallinas/	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-19	0	0	10	10	actuales L103, ahora L103, actual L104, hoy L113, hoy L114, este mes L116, este año L116, este mes L117, este año L118, hoy L170	—	—	—
+/app.html	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-12-18	0	0	6	6	hoy L201, hoy L204, hoy L303, hoy L348, hoy L377, aún no L394	—	—	L394. Confirmar disponibilidad de la versión de Google Play. Guardar huevos de hoy depende del lector.
+/app/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/aviso-legal.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	0	0	—	—	—	—
+/ayudas/	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-26	0	0	1	1	actual L354	—	—	—
+/blog/NOTICIAS.html	fuera	200	—	—	—	—	—	—	sin fecha LD	0	—	2	0	3	2	hoy L56, hoy L67, esta semana L116	Manual sincronizado con el rótulo de portada. Sustitución literal simulada en la salida de Jekyll.	—	—
+/blog/acaros-piojos-cama-humeda.html	sitemap	—	_articulos/2026-11-05-acaros-piojos-cama-humeda.md	2026-10-05	2026-12-17	2026-10-05	2026-12-17	2026-10-05 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	mañana L159	—	Prefijo del archivo 2026-11-05 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/agua-gallinas-ponedoras-bebederos.html	sitemap	—	_articulos/2026-11-09-agua-gallinas-ponedoras-bebederos.md	2026-11-09	2026-12-17	2026-11-09	2026-12-17	2026-11-09 / 2026-12-17	coincide	0	2026-12-17	3	0	0	0	—	—	—	—
+/blog/agua-gallinas-ponedoras.html	sitemap	—	_articulos/2026-11-13-agua-gallinas-ponedoras.md	2026-10-13	2026-12-17	2026-10-13	2026-12-17	2026-10-13 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	Prefijo del archivo 2026-11-13 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/agua-pollos-engorde-bebederos-manejo.html	sitemap	—	_articulos/2026-12-12-agua-pollos-engorde-bebederos-manejo.md	2026-12-12	2026-12-12	2026-12-12	2026-12-12	2026-12-12	coincide	0	2026-12-12	1	0	2	2	últimas semanas L150, mañana L153	—	—	—
+/blog/agua-verano-gallinas-calidad-cantidad.html	sitemap	—	_articulos/2026-10-29-agua-verano-gallinas-calidad-cantidad.md	2026-10-29	2026-11-01	2026-10-29	2026-11-01	2026-10-29 / 2026-11-01	coincide	0	2026-11-01	2	0	6	6	mañana L151, hace una semana L154, mañana L157, mañana L167, la semana que viene L181, mañana L183	—	—	L184 enlaza a /blog/agua-gallinas-ponedoras-bebederos.html publicada el 2026-11-09, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/ajo-cebolla-gallinas-limites.html	sitemap	—	_articulos/2026-12-09-ajo-cebolla-gallinas-limites.md	2026-12-09	2026-12-17	2026-12-09	2026-12-17	2026-12-09 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	última vez L158	—	—	—
+/blog/alimentacion-aves-edades-mezcladas.html	sitemap	—	_articulos/2026-11-07-alimentacion-aves-edades-mezcladas.md	2026-11-07	2026-12-17	2026-11-07	2026-12-17	2026-11-07 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	aún no L147	—	—	—
+/blog/alimentacion-gallinas-ponedoras.html	sitemap	—	_articulos/2026-10-23-alimentacion-gallinas-ponedoras.md	2026-10-23	2026-12-17	2026-10-23	2026-12-17	2026-10-23 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/alimentacion-gallinas-por-etapas.html	sitemap	—	_articulos/2026-11-09-alimentacion-gallinas-por-etapas.md	2026-11-09	2026-12-17	2026-11-09	2026-12-17	2026-11-09 / 2026-12-17	coincide	0	2026-12-17	2	0	2	2	aún no L201, aún no L310	—	—	—
+/blog/alimentacion-gallos-adultos.html	sitemap	—	_articulos/2026-11-07-alimentacion-gallos-adultos.md	2026-11-07	2026-12-17	2026-11-07	2026-12-17	2026-11-07 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/alimentacion-pollos-engorde-fases.html	sitemap	—	_articulos/2026-11-07-alimentacion-pollos-engorde-fases.md	2026-11-07	2026-12-17	2026-11-07	2026-12-17	2026-11-07 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	reciente L166	—	—	—
+/blog/alimentacion.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	4	4	recientes L8, recientes L13, recientes L22, recientes L133	—	—	—
+/blog/alimento-casero-vs-balanceado.html	sitemap	—	_articulos/2026-11-06-alimento-casero-vs-balanceado.md	2026-10-06	2026-12-17	2026-10-06	2026-12-17	2026-10-06 / 2026-12-17	coincide	0	2026-12-17	2	0	2	2	hoy L147, hoy L156	—	Prefijo del archivo 2026-11-06 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/almacenar-pienso-gallinas.html	sitemap	—	_articulos/2026-11-07-almacenar-pienso-gallinas.md	2026-11-07	2026-12-18	2026-11-07	2026-12-18	2026-11-07 / 2026-12-18	coincide	0	2026-12-18	2	0	4	4	mañana L149, mañana L165, hoy L166, mañana L170	—	—	—
+/blog/aspergilosis-aves.html	sitemap	—	_articulos/2026-11-01-aspergilosis-aves.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	1	1	aún no L152	—	—	—
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	sitemap	—	_articulos/2026-12-20-avestruces-alimentacion-por-fases-proteina-fibra-calcio.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	sitemap	—	_articulos/2026-12-21-avestruces-carne-piel-plumas-salidas-comerciales.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/avestruces-cercados-altura-materiales-seguridad.html	sitemap	—	_articulos/2026-12-20-avestruces-cercados-altura-materiales-seguridad.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	sitemap	—	_articulos/2026-12-21-avestruces-clima-lluvia-barro-frio-refugios.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	sitemap	—	_articulos/2026-12-20-avestruces-conservacion-higiene-huevos-fertiles.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	sitemap	—	_articulos/2026-12-20-avestruces-cria-polluelos-primeros-90-dias.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	sitemap	—	_articulos/2026-12-20-avestruces-deformidades-patas-rotacion-tibiotarsal.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	sitemap	—	_articulos/2026-12-20-avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	sitemap	—	_articulos/2026-12-20-avestruces-espacio-por-etapa-criadora-engorde-reproductores.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	sitemap	—	_articulos/2026-12-20-avestruces-forraje-alfalfa-grit-errores-racion.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	1	1	aún no L270	—	—	—
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	sitemap	—	_articulos/2026-12-20-avestruces-impactacion-gastrica-causas-prevencion.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	sitemap	—	_articulos/2026-12-20-avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	2	2	últimos días L166, últimos días L239	—	—	—
+/blog/avestruces-inversion-inicial-costes-margen-real.html	sitemap	—	_articulos/2026-12-21-avestruces-inversion-inicial-costes-margen-real.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	sitemap	—	_articulos/2026-12-21-avestruces-limpieza-desinfeccion-objetos-extranos.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	mañana L179	—	—	—
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	sitemap	—	_articulos/2026-12-20-avestruces-manejo-fisico-seguro-capucha-corral.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	2	2	mañana L171, mañana L195	—	—	—
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	sitemap	—	_articulos/2026-12-21-avestruces-newcastle-gripe-aviar-protocolo-alerta.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	vigente L191	—	—	—
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	sitemap	—	_articulos/2026-12-21-avestruces-parasitos-internos-libyostrongylus-rotacion.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	recientemente L177	—	—	—
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	sitemap	—	_articulos/2026-12-20-avestruces-reproduccion-trios-celo-temporada-puesta.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	sitemap	—	_articulos/2026-12-21-avestruces-requisitos-legales-registro-matadero-transporte.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/azolla-aves.html	sitemap	—	_articulos/2026-12-06-azolla-aves.md	2026-12-06	2026-12-17	2026-12-06	2026-12-17	2026-12-06 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/bioseguridad-10-puntos-granja.html	sitemap	—	_articulos/2026-11-10-bioseguridad-10-puntos-granja.md	2026-10-10	2026-12-17	2026-10-10	2026-12-17	2026-10-10 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	mañana L146	—	Prefijo del archivo 2026-11-10 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/botiquin-gallinero-que-tener.html	sitemap	—	_articulos/2026-12-03-botiquin-gallinero-que-tener.md	2026-12-03	2026-12-24	2026-12-03	2026-12-24	2026-12-03 / 2026-12-24	coincide	0	2026-12-24	2	0	4	4	hoy L142, actual L157, ahora L164, mañana L168	—	—	—
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	sitemap	—	_articulos/2026-11-05-brinsea-ecoglow-600-placa-calor-pollitos.md	2026-11-05	2026-12-19	2026-11-05	2026-12-19	2026-11-05 / 2026-12-19	coincide	0	2026-12-19	2	0	1	1	ahora L151	—	—	—
+/blog/bronquitis-infecciosa-gallinas.html	sitemap	—	_articulos/2026-11-01-bronquitis-infecciosa-gallinas.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	0	0	—	—	—	—
+/blog/buche-agrio-impactado-revisarlo.html	sitemap	—	_articulos/2026-12-14-buche-agrio-impactado-revisarlo.md	2026-12-14	2026-12-24	2026-12-14	2026-12-24	2026-12-14 / 2026-12-24	coincide	0	2026-12-24	2	0	5	5	última vez L142, mañana L145, mañana L162, última vez L163, hoy L163	—	—	—
+/blog/calcio-grit-gallinas-diferencias.html	sitemap	—	_articulos/2026-11-07-calcio-grit-gallinas-diferencias.md	2026-11-07	2026-12-17	2026-11-07	2026-12-17	2026-11-07 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	sitemap	—	_articulos/2026-12-21-calendario-vacunacion-avicola-engorde-ponedoras-codornices.md	2026-12-21	2026-12-22	2026-12-21	2026-12-22	2026-12-21 / 2026-12-22	coincide	0	2026-12-22	7	0	8	8	vigentes L154, actual L158, vigentes L159, actual L164, actual L198, vigentes L199, sigue vigente L214, reciente L214	—	—	—
+/blog/calendario-vacunacion-gallinas.html	sitemap	—	_articulos/2026-10-28-calendario-vacunacion-gallinas.md	2026-10-28	2026-12-17	2026-10-28	2026-12-17	2026-10-28 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/calor-tropical-amoniaco-gallinero.html	sitemap	—	_articulos/2026-11-08-calor-tropical-amoniaco-gallinero.md	2026-10-08	2026-12-17	2026-10-08	2026-12-17	2026-10-08 / 2026-12-17	coincide	0	2026-12-17	2	0	3	3	mañana L146, mañana L176, ahora L182	—	Prefijo del archivo 2026-11-08 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/cascara-huevos-blandos-rotos.html	sitemap	—	_articulos/2026-11-07-cascara-huevos-blandos-rotos.md	2026-10-07	2026-12-22	2026-10-07	2026-12-22	2026-10-07 / 2026-12-22	coincide	0	2026-12-22	2	0	3	3	reciente L161, recientes L171, recientes L181	—	Prefijo del archivo 2026-11-07 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/coccidiosis-pollitos.html	sitemap	—	_articulos/2026-11-01-coccidiosis-pollitos.md	2026-10-01	2026-12-17	2026-10-01	2026-12-17	2026-10-01 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	Prefijo del archivo 2026-11-01 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/codornices-10-errores-principiantes-primer-lote.html	sitemap	—	_articulos/2026-12-21-codornices-10-errores-principiantes-primer-lote.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-agua-bebederos.html	sitemap	—	_articulos/2026-11-13-codornices-agua-bebederos.md	2026-11-13	2026-12-21	2026-11-13	2026-12-21	2026-11-13 / 2026-12-21	coincide	0	2026-12-21	2	0	0	0	—	—	—	—
+/blog/codornices-alimentacion-por-etapas.html	sitemap	—	_articulos/2026-11-13-codornices-alimentacion-por-etapas.md	2026-11-13	2026-12-21	2026-11-13	2026-12-21	2026-11-13 / 2026-12-21	coincide	0	2026-12-21	2	0	3	3	actual L177, vigente L208, actual L210	—	—	—
+/blog/codornices-alojamiento-seguro.html	sitemap	—	_articulos/2026-11-13-codornices-alojamiento-seguro.md	2026-11-13	2026-12-21	2026-11-13	2026-12-21	2026-11-13 / 2026-12-21	coincide	0	2026-12-21	2	0	0	0	—	—	—	—
+/blog/codornices-calor-frio-ventilacion.html	sitemap	200	_articulos/2026-11-13-codornices-calor-frio-ventilacion.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	2	2	actual L165, mañana L167	—	—	—
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	sitemap	—	_articulos/2026-12-21-codornices-coccidiosis-enteritis-ulcerativa-prevencion.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	sitemap	—	_articulos/2026-12-21-codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-costes-reales-margen-huevos-estuche.html	sitemap	—	_articulos/2026-12-21-codornices-costes-reales-margen-huevos-estuche.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-cuarentena-bioseguridad.html	sitemap	—	_articulos/2026-11-13-codornices-cuarentena-bioseguridad.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	1	1	aún no L146	—	—	—
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	sitemap	—	_articulos/2026-12-21-codornices-enfermedades-respiratorias-coriza-amoniaco.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	sitemap	—	_articulos/2026-12-21-codornices-engorde-carne-ciclo-6-semanas-sacrificio.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	sitemap	—	_articulos/2026-12-21-codornices-fotoperiodo-iluminacion-14-16-horas-puesta.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	mañana L164	—	—	—
+/blog/codornices-grupos-picaje.html	sitemap	—	_articulos/2026-11-13-codornices-grupos-picaje.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	1	1	reciente L160	—	—	—
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	sitemap	—	_articulos/2026-12-21-codornices-huevos-cascara-blanda-calcio-vitamina-d.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	hace poco L169	—	—	—
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	sitemap	—	_articulos/2026-12-21-codornices-incubacion-17-dias-temperatura-humedad-volteo.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	6	6	mañana L164, últimos días L170, últimos días L174, últimos días L184, últimos días L220, últimos días L235	—	—	—
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	sitemap	—	_articulos/2026-12-21-codornices-jaulas-bateria-vs-aviario-suelo-espacio.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-limpieza-cama.html	sitemap	—	_articulos/2026-11-13-codornices-limpieza-cama.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	sitemap	—	_articulos/2026-12-21-codornices-muda-estacional-envejecimiento-renovacion-lote.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	2	2	recientes L166, siguen activas L245	—	—	—
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	sitemap	—	_articulos/2026-12-21-codornices-newcastle-gripe-aviar-protocolo-alerta.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	recientes L193	—	—	—
+/blog/codornices-no-ponen-causas.html	sitemap	—	_articulos/2026-11-29-codornices-no-ponen-causas.md	2026-11-29	2026-11-29	2026-11-29	2026-11-29	2026-11-29	coincide	0	2026-11-29	1	0	1	1	aún no L152	—	—	—
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	sitemap	—	_articulos/2026-12-21-codornices-parasitos-externos-acaros-piojos-higiene.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-ponedoras-cuidados.html	sitemap	—	_articulos/2026-11-13-codornices-ponedoras-cuidados.md	2026-11-13	2026-12-21	2026-11-13	2026-12-21	2026-11-13 / 2026-12-21	coincide	0	2026-12-21	2	0	8	8	mañana L144, mañana L147, ahora L167, a la fecha L207, mañana L208, mañana L211, hoy L224	—	—	—
+/blog/codornices-primeros-siete-dias.html	sitemap	—	_articulos/2026-11-13-codornices-primeros-siete-dias.md	2026-11-13	2026-12-21	2026-11-13	2026-12-21	2026-11-13 / 2026-12-21	coincide	0	2026-12-21	2	0	2	2	actual L146, acaba de L158	—	—	—
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	sitemap	—	_articulos/2026-12-21-codornices-razas-lineas-ponedoras-carne-jumbo.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	sitemap	—	_articulos/2026-12-21-codornices-reproduccion-proporcion-machos-huevos-fertiles.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	sitemap	—	_articulos/2026-12-21-codornices-requisitos-legales-venta-huevos-envasado.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	vigente L189	—	—	—
+/blog/codornices-senales-enfermedad.html	sitemap	—	_articulos/2026-11-13-codornices-senales-enfermedad.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	2	2	recientes L162, recientes L163	—	—	—
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	sitemap	—	_articulos/2026-12-21-codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	2	2	acaba de L164, aún no L191	—	—	—
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	sitemap	—	_articulos/2026-12-21-codornices-splay-leg-patas-abiertas-polluelos-arranque.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	sitemap	—	_articulos/2026-12-21-codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/cojera-gallinas-causas-revision.html	sitemap	—	_articulos/2026-11-26-cojera-gallinas-causas-revision.md	2026-11-26	2026-12-25	2026-11-26	2026-12-25	2026-11-26 / 2026-12-25	coincide	0	2026-12-25	2	0	2	2	recientes L153, recientes L165	—	—	—
+/blog/colera-aviar-gallinas.html	sitemap	—	_articulos/2026-11-01-colera-aviar-gallinas.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	1	1	mañana L146	—	—	—
+/blog/colibacilosis-aves.html	sitemap	—	_articulos/2026-11-01-colibacilosis-aves.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	0	0	—	—	—	L182 enlaza a /blog/agua-gallinas-ponedoras-bebederos.html publicada el 2026-11-09, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/comedero-para-pollitos-como-elegir.html	sitemap	—	_articulos/2026-11-12-comedero-para-pollitos-como-elegir.md	2026-11-12	2026-12-18	2026-11-12	2026-12-18	2026-11-12 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/como-elegir-incubadora.html	sitemap	—	_articulos/2026-10-19-como-elegir-incubadora.md	2026-10-19	2026-11-13	2026-10-19	2026-11-13	2026-10-19 / 2026-11-13	coincide	0	2026-11-13	2	0	1	1	vigentes L180	—	—	Edición 2026. Revisar al cambiar de año sin renovar la fecha automáticamente.
+/blog/comprar-huevos-fertiles-envio.html	sitemap	200	—	—	—	2026-11-18	2026-11-22	—	sin fecha editorial visible comparable	0	—	0	0	2	2	recientes L146, actuales L150	—	Entrada en sitemap sin lastmod. Sin fecha visible para inferirlo.	—
+/blog/conejos-10-errores-principiantes-granja-conejos.html	sitemap	—	_articulos/2026-12-21-conejos-10-errores-principiantes-granja-conejos.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	sitemap	—	_articulos/2026-12-21-conejos-agua-bebederos-chupete-higiene-tuberias.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	sitemap	—	_articulos/2026-12-21-conejos-alimentacion-pienso-heno-fibra-agua-etapas.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	aún no L164	—	—	—
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	sitemap	—	_articulos/2026-12-21-conejos-coccidiosis-enteropatias-diarrea-prevencion.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	recientes L191	—	—	—
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	sitemap	—	_articulos/2026-12-21-conejos-costes-reales-margen-granja-cunicultura.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	sitemap	—	_articulos/2026-12-21-conejos-destete-gazapos-30-35-dias-estres-digestivo.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	3	3	aún no L152, mañana L245, recientes L248	—	—	—
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	sitemap	—	_articulos/2026-12-21-conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	sitemap	—	_articulos/2026-12-21-conejos-engorde-cebo-conversion-peso-sacrificio.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	sitemap	—	_articulos/2026-12-21-conejos-estres-calor-verano-ventilacion-enfriamiento.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	sitemap	—	_articulos/2026-12-21-conejos-jaula-vs-suelo-parque-bienestar-comparativa.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	hoy L161	—	—	L161. Hoy el estándar requiere comprobar alcance y vigencia.
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	sitemap	—	_articulos/2026-12-21-conejos-jaulas-conejeras-medidas-suelo-reposapatas.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	vigente L164	—	—	—
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	sitemap	—	_articulos/2026-12-21-conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	sitemap	—	_articulos/2026-12-21-conejos-parto-nidal-cuidados-gazapos-primera-semana.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	mañana L242	—	—	—
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	sitemap	—	_articulos/2026-12-21-conejos-pasteurelosis-respiratoria-rinitis-ventilacion.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	sitemap	—	_articulos/2026-12-21-conejos-razas-carne-neozelandes-californiano-hibridos.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	sitemap	—	_articulos/2026-12-21-conejos-reproduccion-monta-gestacion-31-dias-palpacion.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	sitemap	—	_articulos/2026-12-21-conejos-requisitos-legales-registro-matadero-venta-carne.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	sitemap	—	_articulos/2026-12-21-conejos-sarna-auricular-pododermatitis-tina-higiene.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	sitemap	—	_articulos/2026-12-21-conejos-sexaje-identificacion-tatuaje-registro-madres.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/construir-gallinero-casero.html	sitemap	—	_articulos/2026-10-25-construir-gallinero-casero.md	2026-10-25	2026-11-13	2026-10-25	2026-11-13	2026-10-25 / 2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/conversion-alimenticia-pollos-engorde.html	sitemap	—	_articulos/2026-11-07-conversion-alimenticia-pollos-engorde.md	2026-11-07	2026-12-17	2026-11-07	2026-12-17	2026-11-07 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/copas-lilclucker-bebedero-montaje-presion.html	sitemap	—	_articulos/2026-11-05-copas-lilclucker-bebedero-montaje-presion.md	2026-11-05	2026-12-19	2026-11-05	2026-12-19	2026-11-05 / 2026-12-19	coincide	0	2026-12-19	2	0	0	0	—	—	—	—
+/blog/coriza-infecciosa-moquillo-ojos.html	sitemap	—	_articulos/2026-12-08-coriza-infecciosa-moquillo-ojos.md	2026-12-08	2026-12-26	2026-12-08	2026-12-26	2026-12-08 / 2026-12-26	coincide	0	2026-12-26	3	0	1	1	recientes L157	—	—	—
+/blog/corral-anti-depredadores.html	sitemap	—	_articulos/2026-11-17-corral-anti-depredadores.md	2026-10-17	2026-12-17	2026-10-17	2026-12-17	2026-10-17 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	Prefijo del archivo 2026-11-17 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/coste-mantener-10-gallinas.html	sitemap	—	_articulos/2026-11-21-coste-mantener-10-gallinas.md	2026-11-21	2026-12-17	2026-11-21	2026-12-17	2026-11-21 / 2026-12-17	coincide	0	2026-12-17	2	0	2	2	este mes L146, próximo mes L162	—	—	—
+/blog/costo-granja-avicola.html	sitemap	—	_articulos/2026-10-27-costo-granja-avicola.md	2026-10-27	2026-11-13	2026-10-27	2026-11-13	2026-10-27 / 2026-11-13	coincide	0	2026-11-13	2	0	1	1	actual L176	—	—	—
+/blog/criar-codornices-desde-cero.html	sitemap	—	_articulos/2026-11-09-criar-codornices-desde-cero.md	2026-11-09	2026-12-19	2026-11-09	2026-12-19	2026-11-09 / 2026-12-19	coincide	0	2026-12-19	3	0	1	1	actuales L212	—	—	—
+/blog/criar-gallinas-ponedoras-primer-huevo.html	sitemap	—	_articulos/2026-12-21-criar-gallinas-ponedoras-primer-huevo.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	reciente L284	—	—	—
+/blog/criar-pollitos-30-dias.html	sitemap	—	_articulos/2026-10-22-criar-pollitos-30-dias.md	2026-10-22	2026-11-13	2026-10-22	2026-11-13	2026-10-22 / 2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	sitemap	—	_articulos/2026-12-21-cuantas-gallinas-necesito-vivir-huevos.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	3	3	vigente L215, hoy L215, vigentes L228	—	—	—
+/blog/cuantas-gallinas-para-30-huevos.html	sitemap	—	_articulos/2026-11-03-cuantas-gallinas-para-30-huevos.md	2026-10-03	2026-12-18	2026-10-03	2026-12-18	2026-10-03 / 2026-12-18	coincide	0	2026-12-18	2	0	1	1	aún no L155	—	Prefijo del archivo 2026-11-03 distinto de fecha. Se respeta la declaración editorial.	L147 enlaza a /blog/cuantas-gallinas-necesito-vivir-huevos.html publicada el 2026-12-21, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	sitemap	—	_articulos/2026-10-29-cuanto-cuesta-criar-100-pollos-engorde.md	2026-10-29	2026-11-08	2026-10-29	2026-11-08	2026-10-29 / 2026-11-08	coincide	0	2026-11-08	2	0	2	2	hoy L147, mañana L158	—	—	H1 con año 2026. Revisar al cambiar de año. Precios reservados.
+/blog/cuanto-cuesta-montar-granja-gallinas.html	sitemap	—	_articulos/2026-12-21-cuanto-cuesta-montar-granja-gallinas.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	13	13	actual L142, vigente L144, actual L152, actual L160, vigente L162, hoy L191, hoy L200, actual L202, actual L226, actual L232, hoy L233, vigente L237, actuales L241	—	—	—
+/blog/cuanto-cuesta-producir-docena-huevos.html	sitemap	—	_articulos/2026-11-09-cuanto-cuesta-producir-docena-huevos.md	2026-11-09	2026-12-03	2026-11-09	2026-12-03	2026-11-09 / 2026-12-03	coincide	0	2026-12-03	2	0	5	5	hoy L145, aún no L162, hoy L266, este mes L381, hoy L397	—	—	—
+/blog/cuanto-dura-un-saco-de-pienso.html	sitemap	—	_articulos/2026-11-30-cuanto-dura-un-saco-de-pienso.md	2026-11-30	2026-12-17	2026-11-30	2026-12-17	2026-11-30 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/cuantos-nidales-para-gallinas.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/blog/cuarentena-gallinas-nuevas.html	sitemap	—	_articulos/2026-11-16-cuarentena-gallinas-nuevas.md	2026-10-16	2026-12-17	2026-10-16	2026-12-17	2026-10-16 / 2026-12-17	coincide	0	2026-12-17	2	0	2	2	recientes L174, ayer L174	—	Prefijo del archivo 2026-11-16 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/cucaracha-dubia.html	sitemap	—	_articulos/2026-12-06-cucaracha-dubia.md	2026-12-06	2026-12-18	2026-12-06	2026-12-18	2026-12-06 / 2026-12-18	coincide	0	2026-12-18	3	0	0	0	—	—	—	—
+/blog/cuidados-codornices.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	4	4	recientes L8, recientes L13, recientes L22, recientes L133	—	—	—
+/blog/densidad-pollos-engorde-metro.html	sitemap	—	_articulos/2026-11-24-densidad-pollos-engorde-metro.md	2026-11-24	2026-11-24	2026-11-24	2026-11-24	2026-11-24	coincide	0	2026-11-24	1	0	0	0	—	—	—	—
+/blog/dos-gallos-gallinero.html	sitemap	—	_articulos/2026-11-13-dos-gallos-gallinero.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	4	4	actual L147, hoy L147, hoy L150, acaba de L168	—	—	—
+/blog/elegir-gallo-reproductor.html	sitemap	—	_articulos/2026-11-13-elegir-gallo-reproductor.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	1	1	hoy L153	—	—	L170 enlaza a /blog/gallo-viejo-relevo-reproductor.html publicada el 2026-12-15, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/empezar-con-10-gallinas-ponedoras.html	sitemap	—	_articulos/2026-11-09-empezar-con-10-gallinas-ponedoras.md	2026-11-09	2026-11-09	2026-11-09	2026-11-09	2026-11-09	coincide	0	2026-11-09	1	0	2	2	mañana L145, mañana L267	—	—	—
+/blog/enfermedad-marek-gallinas.html	sitemap	—	_articulos/2026-11-01-enfermedad-marek-gallinas.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	1	1	reciente L189	—	—	—
+/blog/enfermedad-newcastle-gallinas.html	sitemap	—	_articulos/2026-11-01-enfermedad-newcastle-gallinas.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	0	0	—	—	—	—
+/blog/enfermedades-comunes-gallinas.html	sitemap	—	_articulos/2026-10-24-enfermedades-comunes-gallinas.md	2026-10-24	2026-12-17	2026-10-24	2026-12-17	2026-10-24 / 2026-12-17	coincide	0	2026-12-17	2	0	2	2	hace poco L151, hoy L161	—	—	—
+/blog/enriquecimiento-gallinero-aburrimiento.html	sitemap	—	_articulos/2026-11-25-enriquecimiento-gallinero-aburrimiento.md	2026-11-25	2026-12-18	2026-11-25	2026-12-18	2026-11-25 / 2026-12-18	coincide	0	2026-12-18	2	0	2	2	mañana L152, hoy L160	—	—	—
+/blog/errores-pollitos-al-nacer.html	sitemap	—	_articulos/2026-10-21-errores-pollitos-al-nacer.md	2026-10-21	2026-10-21	2026-10-21	2026-10-21	2026-10-21	coincide	0	2026-10-21	1	0	0	0	—	—	—	—
+/blog/espolones-gallo-cuidado-recorte.html	sitemap	—	_articulos/2026-11-30-espolones-gallo-cuidado-recorte.md	2026-11-30	2026-11-30	2026-11-30	2026-11-30	2026-11-30	coincide	0	2026-11-30	1	0	1	1	reciente L155	—	—	—
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	sitemap	—	_articulos/2026-11-05-farm-innovators-hb-60p-bebedero-calefactable.md	2026-11-05	2026-12-19	2026-11-05	2026-12-19	2026-11-05 / 2026-12-19	coincide	0	2026-12-19	2	0	1	1	la próxima vez L153	—	—	—
+/blog/forraje-hidroponico-gallinas.html	sitemap	—	_articulos/2026-12-03-forraje-hidroponico-gallinas.md	2026-12-03	2026-12-18	2026-12-03	2026-12-18	2026-12-03 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/forraje-verde-hidroponico.html	sitemap	—	_articulos/2026-12-06-forraje-verde-hidroponico.md	2026-12-06	2026-12-18	2026-12-06	2026-12-18	2026-12-06 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/fotoperiodo-gallinas-ponedoras.html	sitemap	—	_articulos/2026-10-30-fotoperiodo-gallinas-ponedoras.md	2026-10-30	2026-12-18	2026-10-30	2026-12-18	2026-10-30 / 2026-12-18	coincide	0	2026-12-18	2	0	2	2	ahora L158, mañana L162	—	—	—
+/blog/frio-pollos-engorde-calor-manejo.html	sitemap	—	_articulos/2026-12-05-frio-pollos-engorde-calor-manejo.md	2026-12-05	2026-12-05	2026-12-05	2026-12-05	2026-12-05	coincide	0	2026-12-05	1	0	1	1	mañana L159	—	—	—
+/blog/gallina-clueca-quitar-cluequez.html	sitemap	—	_articulos/2026-12-15-gallina-clueca-quitar-cluequez.md	2026-12-15	2026-12-17	2026-12-15	2026-12-17	2026-12-15 / 2026-12-17	coincide	0	2026-12-17	2	0	5	5	ayer L147, hoy L147, últimos días L192, últimos días L251	—	—	—
+/blog/gallina-clueca-vs-incubadora.html	sitemap	—	_articulos/2026-10-24-gallina-clueca-vs-incubadora.md	2026-10-24	2026-10-24	2026-10-24	2026-10-24	2026-10-24	coincide	0	2026-10-24	1	0	0	0	—	—	—	—
+/blog/gallinas-criollas.html	sitemap	—	_articulos/2026-11-11-gallinas-criollas.md	2026-10-11	2026-12-18	2026-10-11	2026-12-18	2026-10-11 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	Prefijo del archivo 2026-11-11 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/gallinas-de-guinea-pintadas.html	sitemap	—	_articulos/2026-12-26-gallinas-de-guinea-pintadas.md	2026-12-26	2026-12-26	2026-12-26	2026-12-26	2026-12-26	coincide	0	2026-12-26	1	0	2	2	hoy L150, últimos días L190	—	—	—
+/blog/gallinas-invierno-frio-luz-agua.html	sitemap	—	_articulos/2026-11-25-gallinas-invierno-frio-luz-agua.md	2026-11-25	2026-12-18	2026-11-25	2026-12-18	2026-11-25 / 2026-12-18	coincide	0	2026-12-18	2	0	4	4	mañana L151, mañana L155, mañana L158	—	—	—
+/blog/gallinas-ponedoras.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-26	0	0	1	1	recientes L133	—	—	—
+/blog/gallinas-por-gallo.html	sitemap	—	_articulos/2026-11-13-gallinas-por-gallo.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/gallinas-solo-maiz.html	sitemap	—	_articulos/2026-11-07-gallinas-solo-maiz.md	2026-11-07	2026-12-17	2026-11-07	2026-12-17	2026-11-07 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/gallinero-casero-medidas-plano-errores.html	sitemap	—	_articulos/2026-12-21-gallinero-casero-medidas-plano-errores.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	3	0	1	1	vigente L219	—	—	—
+/blog/gallo-agresivo-personas.html	sitemap	—	_articulos/2026-11-13-gallo-agresivo-personas.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/gallo-necesario-huevos.html	sitemap	—	_articulos/2026-11-13-gallo-necesario-huevos.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	1	1	aún no L161	—	—	—
+/blog/gallo-revision-salud.html	sitemap	—	_articulos/2026-11-13-gallo-revision-salud.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	2	2	recientes L170, hoy L171	—	—	—
+/blog/gallo-viejo-relevo-reproductor.html	sitemap	—	_articulos/2026-12-15-gallo-viejo-relevo-reproductor.md	2026-12-15	2026-12-15	2026-12-15	2026-12-15	2026-12-15	coincide	0	2026-12-15	1	0	0	0	—	—	—	—
+/blog/gallos-calor-verano.html	sitemap	—	_articulos/2026-11-13-gallos-calor-verano.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	1	1	mañana L153	—	—	—
+/blog/gallos-frio-invierno.html	sitemap	—	_articulos/2026-11-13-gallos-frio-invierno.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/gallos.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-15	0	0	4	4	recientes L8, recientes L13, recientes L22, recientes L133	—	—	—
+/blog/gansos-10-errores-principiantes-primer-lote.html	sitemap	—	_articulos/2026-12-21-gansos-10-errores-principiantes-primer-lote.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	sitemap	—	_articulos/2026-12-21-gansos-agua-bebederos-estanques-higiene-sin-barro.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	mañana L152	—	—	—
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	sitemap	—	_articulos/2026-12-21-gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	2	2	últimas semanas L145, últimas semanas L209	—	—	—
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	sitemap	—	_articulos/2026-12-21-gansos-arranque-ansarones-primera-semana-temperatura-agua.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	mañana L192	—	—	—
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	sitemap	—	_articulos/2026-12-21-gansos-botulismo-aspergilosis-pododermatitis-prevencion.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	sitemap	—	_articulos/2026-12-21-gansos-clima-frio-calor-sombra-proteccion-invierno.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	mañana L155	—	—	—
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	sitemap	—	_articulos/2026-12-21-gansos-costes-reales-margen-carne-huevos-estacionales.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	sitemap	—	_articulos/2026-12-21-gansos-deficiencia-niacina-ala-de-angel-prevencion.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	sitemap	—	_articulos/2026-12-21-gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	sitemap	—	_articulos/2026-12-21-gansos-engorde-carne-desplumado-semana-optima-sacrificio.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	sitemap	—	_articulos/2026-12-21-gansos-espacio-pradera-refugio-cercados-depredadores.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	sitemap	—	_articulos/2026-12-21-gansos-gripe-aviar-newcastle-aves-silvestres-alerta.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	vigentes L203	—	—	L151 enlaza a /noticias/gripe-aviar-santona.html publicada el 2026-12-23, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	sitemap	—	_articulos/2026-12-21-gansos-guardianes-desbroce-herbicida-natural-limites.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	2	2	recientes L249, ahora L254	—	—	—
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	sitemap	—	_articulos/2026-12-21-gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	sitemap	—	_articulos/2026-12-21-gansos-limpieza-cama-ventilacion-vacio-sanitario.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	2	2	mañana L174, mañana L234	—	—	—
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	sitemap	—	_articulos/2026-12-21-gansos-parasitos-internos-amidostomum-rotacion-pastos.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	sitemap	—	_articulos/2026-12-21-gansos-razas-toulouse-embden-chino-romano-comparativa.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	sitemap	—	_articulos/2026-12-21-gansos-reproduccion-proporcion-machos-temporada-nidales.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	sitemap	—	_articulos/2026-12-21-gansos-vs-patos-comparativa-pastoreo-carne-manejo.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/gastos-gallinero-registro-simple.html	sitemap	—	_articulos/2026-12-06-gastos-gallinero-registro-simple.md	2026-12-06	2026-12-06	2026-12-06	2026-12-06	2026-12-06	coincide	0	2026-12-06	1	0	1	1	hoy L159	—	—	—
+/blog/govee-h5075-higrometro-bluetooth-limites.html	sitemap	—	_articulos/2026-11-05-govee-h5075-higrometro-bluetooth-limites.md	2026-11-05	2026-12-19	2026-11-05	2026-12-19	2026-11-05 / 2026-12-19	coincide	0	2026-12-19	2	0	5	5	actual L8, actual L13, actual L22, ahora L144, ahora L146	—	—	—
+/blog/grandpas-feeders-comedero-pedal-guia.html	noindex	—	_articulos/2026-11-05-grandpas-feeders-comedero-pedal-guia.md	2026-11-05	2026-12-19	2026-11-05	2026-12-19	2026-11-05 / 2026-12-19	coincide	0	—	3	0	0	0	—	—	—	L135 y 147. Distinguir actualización de artículo y revisión documental, con fechas distintas.
+/blog/grillo-domestico-acheta.html	sitemap	—	_articulos/2026-12-06-grillo-domestico-acheta.md	2026-12-06	2026-12-18	2026-12-06	2026-12-18	2026-12-06 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/gripe-aviar-gallinas.html	sitemap	200	_articulos/2026-11-01-gripe-aviar-gallinas.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	2	2	hoy L146, últimos años L156	—	—	L146 y 156. Más preocupa hoy y últimos años requieren contexto fechado. L207 enlaza a /noticias/yucatan-fin-cuarentena-gripe-aviar.html publicada el 2026-12-25, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/guia-completa-codornices-rentabilidad-negocio.html	sitemap	—	_articulos/2026-12-21-guia-completa-codornices-rentabilidad-negocio.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/guia-completa-cria-avestruces.html	sitemap	—	_articulos/2026-12-20-guia-completa-cria-avestruces.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	L173 enlaza a /blog/avestruces-clima-lluvia-barro-frio-refugios.html publicada el 2026-12-21, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/guia-completa-cria-conejos-cunicultura.html	sitemap	—	_articulos/2026-12-21-guia-completa-cria-conejos-cunicultura.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/guia-completa-cria-gansos-ocas.html	sitemap	—	_articulos/2026-12-21-guia-completa-cria-gansos-ocas.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/guia-completa-cria-patos.html	sitemap	—	_articulos/2026-12-20-guia-completa-cria-patos.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	L225 enlaza a /blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html publicada el 2026-12-21, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/guia-completa-cria-pavos.html	sitemap	—	_articulos/2026-12-20-guia-completa-cria-pavos.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	3	3	recientemente L214, últimos años L223, último mes L272	—	—	L148 enlaza a /blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html publicada el 2026-12-21, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/gumboro-pollitos.html	sitemap	—	_articulos/2026-11-01-gumboro-pollitos.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	1	1	recientes L195	—	—	—
+/blog/gusano-de-la-harina.html	sitemap	—	_articulos/2026-12-06-gusano-de-la-harina.md	2026-12-06	2026-12-06	2026-12-06	2026-12-06	2026-12-06	coincide	0	2026-12-06	2	0	1	1	vigente L168	—	—	—
+/blog/harris-farms-nurture-right-360-guia.html	sitemap	—	_articulos/2026-11-05-harris-farms-nurture-right-360-guia.md	2026-11-05	2026-12-19	2026-11-05	2026-12-19	2026-11-05 / 2026-12-19	coincide	0	2026-12-19	2	0	0	0	—	—	—	—
+/blog/huevos-azules-verdes-razas.html	sitemap	—	_articulos/2026-11-25-huevos-azules-verdes-razas.md	2026-11-25	2026-12-18	2026-11-25	2026-12-18	2026-11-25 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	sitemap	—	_articulos/2026-12-07-huevos-codorniz-recoger-limpiar-conservar.md	2026-12-07	2026-12-07	2026-12-07	2026-12-07	2026-12-07	coincide	0	2026-12-07	1	0	2	2	mañana L148	—	—	—
+/blog/huevos-doble-yema-raros.html	sitemap	—	_articulos/2026-11-25-huevos-doble-yema-raros.md	2026-11-25	2026-12-18	2026-11-25	2026-12-18	2026-11-25 / 2026-12-18	coincide	0	2026-12-18	3	0	2	2	acaban de L148, aún no L157	—	—	—
+/blog/huevos-fertiles-guardar-antes-incubar.html	sitemap	—	_articulos/2026-11-25-huevos-fertiles-guardar-antes-incubar.md	2026-11-25	2026-11-25	2026-11-25	2026-11-25	2026-11-25	coincide	0	2026-11-25	1	0	0	0	—	—	—	—
+/blog/huevos-sobrantes-que-hacer.html	sitemap	—	_articulos/2026-12-10-huevos-sobrantes-que-hacer.md	2026-12-10	2026-12-10	2026-12-10	2026-12-10	2026-12-10	coincide	0	2026-12-10	1	0	1	1	esta semana L146	—	—	—
+/blog/huevos-sucios-evitar-limpiar.html	sitemap	—	_articulos/2026-12-02-huevos-sucios-evitar-limpiar.md	2026-12-02	2026-12-17	2026-12-02	2026-12-17	2026-12-02 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	mañana L151	—	—	—
+/blog/incubacion-dia-a-dia.html	sitemap	—	_articulos/2026-11-12-incubacion-dia-a-dia.md	2026-10-12	2026-11-13	2026-10-12	2026-11-13	2026-10-12 / 2026-11-13	coincide	0	2026-11-13	2	0	1	1	estos días L193	—	Prefijo del archivo 2026-11-12 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/incubacion.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-25	0	0	6	6	recientes L8, recientes L13, recientes L22, recientes L133, últimos días L238, últimos días L236	—	—	—
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	sitemap	—	_articulos/2026-12-21-incubadora-casera-como-hacerla-y-que-funcione.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	últimos días L232	—	—	—
+/blog/	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-12-26	0	0	1	1	reciente L132	—	Archivo y páginas 2 a 25 en orden cronológico descendente.	—
+/blog/introducir-gallo-nuevo.html	sitemap	—	_articulos/2026-11-13-introducir-gallo-nuevo.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	2	2	actual L146, reciente L169	—	—	—
+/blog/juntar-pollitas-gallinas-adultas.html	sitemap	—	_articulos/2026-12-12-juntar-pollitas-gallinas-adultas.md	2026-12-12	2026-12-18	2026-12-12	2026-12-18	2026-12-12 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/langosta-migratoria.html	sitemap	—	_articulos/2026-12-06-langosta-migratoria.md	2026-12-06	2026-12-06	2026-12-06	2026-12-06	2026-12-06	coincide	0	2026-12-06	2	0	2	2	mañana L154, vigente L168	—	—	—
+/blog/laringotraqueitis-gallinas.html	sitemap	—	_articulos/2026-11-01-laringotraqueitis-gallinas.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	0	0	—	—	—	—
+/blog/larva-mosca-domestica.html	sitemap	—	_articulos/2026-12-06-larva-mosca-domestica.md	2026-12-06	2026-12-18	2026-12-06	2026-12-18	2026-12-06 / 2026-12-18	coincide	0	2026-12-18	3	0	2	2	ayer L160, hoy L160	—	—	—
+/blog/leer-etiqueta-pienso-aves.html	sitemap	—	_articulos/2026-11-07-leer-etiqueta-pienso-aves.md	2026-11-07	2026-12-18	2026-11-07	2026-12-18	2026-11-07 / 2026-12-18	coincide	0	2026-12-18	2	0	1	1	aún no L173	—	—	—
+/blog/lenteja-de-agua-lemna.html	sitemap	—	_articulos/2026-12-06-lenteja-de-agua-lemna.md	2026-12-06	2026-12-17	2026-12-06	2026-12-17	2026-12-06 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/levante-pollitas-0-18-semanas.html	sitemap	—	_articulos/2026-10-24-levante-pollitas-0-18-semanas.md	2026-10-24	2026-12-17	2026-10-24	2026-12-17	2026-10-24 / 2026-12-17	coincide	0	2026-12-17	2	0	3	3	aún no L180, aún no L208, esta vez L210	—	—	—
+/blog/limpiar-desinfectar-incubadora-tandas.html	sitemap	—	_articulos/2026-12-13-limpiar-desinfectar-incubadora-tandas.md	2026-12-13	2026-12-13	2026-12-13	2026-12-13	2026-12-13	coincide	0	2026-12-13	1	0	2	2	ahora L167, últimos días L205	—	—	—
+/blog/lombrices-gallinas.html	sitemap	—	_articulos/2026-11-15-lombrices-gallinas.md	2026-10-15	2026-12-17	2026-10-15	2026-12-17	2026-10-15 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	hoy L164	—	Prefijo del archivo 2026-11-15 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/lombriz-roja-californiana.html	sitemap	—	_articulos/2026-12-06-lombriz-roja-californiana.md	2026-12-06	2026-12-18	2026-12-06	2026-12-18	2026-12-06 / 2026-12-18	coincide	0	2026-12-18	2	0	1	1	hoy L160	—	—	—
+/blog/malla-land-guard-media-pulgada-gallinero.html	sitemap	—	_articulos/2026-11-05-malla-land-guard-media-pulgada-gallinero.md	2026-11-05	2026-12-19	2026-11-05	2026-12-19	2026-11-05 / 2026-12-19	coincide	0	2026-12-19	2	0	0	0	—	—	—	—
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	sitemap	—	_articulos/2026-11-05-manna-pro-fresh-flakes-cama-pino-aves.md	2026-11-05	2026-12-19	2026-11-05	2026-12-19	2026-11-05 / 2026-12-19	coincide	0	2026-12-19	2	0	0	0	—	—	—	—
+/blog/margen-docena-recogida-reparto.html	sitemap	—	_articulos/2026-11-24-margen-docena-recogida-reparto.md	2026-11-24	2026-11-24	2026-11-24	2026-11-24	2026-11-24	coincide	0	2026-11-24	1	0	0	0	—	—	—	—
+/blog/mejores-razas-gallinas-ponedoras.html	sitemap	—	_articulos/2026-10-26-mejores-razas-gallinas-ponedoras.md	2026-10-26	2026-12-17	2026-10-26	2026-12-17	2026-10-26 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/mezclar-pienso-maiz-proporciones.html	sitemap	—	_articulos/2026-12-16-mezclar-pienso-maiz-proporciones.md	2026-12-16	2026-12-17	2026-12-16	2026-12-17	2026-12-16 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/micoplasmosis-aviar.html	sitemap	—	_articulos/2026-11-01-micoplasmosis-aviar.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	0	0	—	—	—	—
+/blog/moringa-para-aves.html	sitemap	—	_articulos/2026-12-06-moringa-para-aves.md	2026-12-06	2026-12-17	2026-12-06	2026-12-17	2026-12-06 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/mosca-soldado-negra.html	sitemap	—	_articulos/2026-12-06-mosca-soldado-negra.md	2026-12-06	2026-12-18	2026-12-06	2026-12-18	2026-12-06 / 2026-12-18	coincide	0	2026-12-18	3	0	2	2	ahora L157, hoy L186	—	—	—
+/blog/muda-gallinas-otono.html	sitemap	—	_articulos/2026-10-31-muda-gallinas-otono.md	2026-10-30	2026-12-17	2026-10-30	2026-12-17	2026-10-30 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	estas semanas L161	—	Prefijo del archivo 2026-10-31 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/negocio-gallinas-ornamentales.html	sitemap	—	_articulos/2026-11-13-negocio-gallinas-ornamentales.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	2	2	actuales L159, actuales L204	—	—	—
+/blog/negocio-gallinaza-compostada.html	sitemap	—	_articulos/2026-11-13-negocio-gallinaza-compostada.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	1	1	actuales L214	—	—	—
+/blog/negocio-gallos-exposicion.html	sitemap	—	_articulos/2026-11-13-negocio-gallos-exposicion.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	3	3	actuales L8, actuales L13, actuales L22	—	—	—
+/blog/negocio-incubacion-por-encargo.html	sitemap	—	_articulos/2026-11-13-negocio-incubacion-por-encargo.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/negocio-kits-gallineros.html	sitemap	—	_articulos/2026-11-13-negocio-kits-gallineros.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	1	1	actuales L164	—	—	—
+/blog/negocio-talleres-visitas-gallinas.html	sitemap	—	_articulos/2026-11-13-negocio-talleres-visitas-gallinas.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	1	1	actuales L210	—	—	—
+/blog/negocio-venta-huevos-consumo.html	sitemap	—	_articulos/2026-11-13-negocio-venta-huevos-consumo.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/negocio-venta-huevos-fertiles.html	sitemap	—	_articulos/2026-11-13-negocio-venta-huevos-fertiles.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	0	0	—	—	—	—
+/blog/negocio-venta-pollitas-recria.html	sitemap	—	_articulos/2026-11-13-negocio-venta-pollitas-recria.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	2	0	2	2	actuales L168, actuales L199	—	—	—
+/blog/negocio-venta-pollitos-genetica.html	sitemap	—	_articulos/2026-11-13-negocio-venta-pollitos-genetica.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	1	0	1	1	actuales L159	—	—	—
+/blog/negocios-con-gallinas.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-22	0	0	2	2	recientes L133, actuales L339	—	—	—
+/blog/nidos-gallinas-ponedoras.html	sitemap	—	_articulos/2026-11-25-nidos-gallinas-ponedoras.md	2026-11-25	2026-12-18	2026-11-25	2026-12-18	2026-11-25 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/ovoscopia-huevos-fertilizados.html	sitemap	—	_articulos/2026-10-20-ovoscopia-huevos-fertilizados.md	2026-10-20	2026-10-20	2026-10-20	2026-10-20	2026-10-20	coincide	0	2026-10-20	1	0	1	1	aún no L174	—	—	—
+/blog/pagina-10.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-20	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-11.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-20	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-12.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-26	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-13.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-18	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-14.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-25	0	0	1	1	últimos días L200	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-15.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-25	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-16.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-26	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-17.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-13	0	0	1	1	actuales L212	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-18.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-19.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-2.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-20.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-19	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-21.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-19	0	0	1	1	actual L192	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-22.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-19	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-23.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-24.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-17	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-25.html	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-12-22	0	0	1	1	recientes L277	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-3.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-4.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-5.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-6.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-7.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-8.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-22	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/pagina-9.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-20	0	0	0	0	—	—	Paginación protegida. Orden del archivo comprobado.	—
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	sitemap	—	_articulos/2026-12-20-patos-agua-bebederos-sin-encharcar-rejilla-drenaje.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	sitemap	—	_articulos/2026-12-20-patos-alimentacion-por-fases-niacina-pellet.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	2	2	a la fecha L236, a la fecha L298	—	—	—
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	sitemap	—	_articulos/2026-12-20-patos-arranque-criadora-temperatura-primeras-semanas.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	sitemap	—	_articulos/2026-12-20-patos-botulismo-aguas-estancadas-prevencion.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/patos-costes-margen-engorde-carne-desplumado.html	sitemap	—	_articulos/2026-12-21-patos-costes-margen-engorde-carne-desplumado.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/patos-costes-margen-venta-huevos-pato.html	sitemap	—	_articulos/2026-12-21-patos-costes-margen-venta-huevos-pato.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	4	4	mañana L174, mañana L175, mañana L201	—	—	—
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	sitemap	—	_articulos/2026-12-20-patos-deficiencia-niacina-patitos-prevencion.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	1	1	hoy L209	—	—	—
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	sitemap	—	_articulos/2026-12-20-patos-enteritis-viral-peste-pato-bioseguridad.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/patos-errores-comunes-agua-pienso-cama.html	sitemap	—	_articulos/2026-12-21-patos-errores-comunes-agua-pienso-cama.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/patos-espacio-refugio-cercados-depredadores.html	sitemap	—	_articulos/2026-12-20-patos-espacio-refugio-cercados-depredadores.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	3	3	mañana L186, mañana L227	—	—	—
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	sitemap	—	_articulos/2026-12-21-patos-forrajeo-huerta-estanques-sistemas-integrados.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	sitemap	—	_articulos/2026-12-21-patos-gripe-aviar-aves-silvestres-bioseguridad.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	sitemap	—	_articulos/2026-12-20-patos-incubacion-28-dias-vs-35-dias-muscovy.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	4	4	mañana L167, última semana L179, aún no L214, en los últimos 3 días L232	—	—	—
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	sitemap	—	_articulos/2026-12-20-patos-limpieza-cama-ventilacion-control-humedad.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	sitemap	—	_articulos/2026-12-20-patos-pododermatitis-bumblefoot-ala-de-angel.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	sitemap	—	_articulos/2026-12-20-patos-razas-carne-pekin-vs-muscovy-criollo.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	sitemap	—	_articulos/2026-12-20-patos-razas-ponedoras-khaki-campbell-corredor-indio.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	1	1	mañana L220	—	—	—
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	sitemap	—	_articulos/2026-12-21-patos-reproduccion-proporcion-machos-huevos-fertiles.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	5	5	mañana L183, mañana L185, mañana L202, mañana L212	—	—	—
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	sitemap	—	_articulos/2026-12-21-patos-vs-gallinas-ponedoras-comparativa-real.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	sitemap	—	_articulos/2026-12-20-pavos-alimentacion-por-fases-proteina-aminoacidos.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	sitemap	—	_articulos/2026-12-20-pavos-arranque-primera-semana-temperatura-agua.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	2	2	última hora L150, recientemente L157	—	—	—
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	sitemap	—	_articulos/2026-12-20-pavos-cama-viruta-humedad-pododermatitis.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	sitemap	—	_articulos/2026-12-20-pavos-coccidiosis-sintomas-cama-prevencion.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	sitemap	—	_articulos/2026-12-21-pavos-comederos-bebederos-altura-desperdicio.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/pavos-costes-reales-margen-lote-navidad.html	sitemap	—	_articulos/2026-12-21-pavos-costes-reales-margen-lote-navidad.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	sitemap	—	_articulos/2026-12-20-pavos-enfermedades-respiratorias-sinusitis-aspergilosis.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/pavos-errores-principiantes-primer-lote.html	sitemap	—	_articulos/2026-12-21-pavos-errores-principiantes-primer-lote.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	4	4	último mes L145, recientemente L152, último mes L185, recientemente L208	—	—	—
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	sitemap	—	_articulos/2026-12-20-pavos-espacio-por-ave-nave-parque-cercado.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	1	1	recientemente L232	—	—	—
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	sitemap	—	_articulos/2026-12-21-pavos-estres-calor-verano-ventilacion-agua.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	1	1	mañana L221	—	—	—
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	sitemap	—	_articulos/2026-12-20-pavos-forraje-pasto-grit-alimentacion-mixta.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	2	2	últimos años L176, últimos años L197	—	—	—
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	sitemap	—	_articulos/2026-12-20-pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	1	1	hasta la fecha L212	—	—	—
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	sitemap	—	_articulos/2026-12-20-pavos-histomoniasis-cabeza-negra-prevencion.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	3	3	actualmente L204, vigente L205, actualmente L281	—	—	L204 y 281. Actualmente en tratamientos requiere revisión especializada.
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	sitemap	—	_articulos/2026-12-20-pavos-incubacion-28-dias-temperatura-humedad.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	5	5	última semana L147, última semana L208, última semana L221, última semana L234, en los últimos 3 días L248	—	—	—
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	sitemap	—	_articulos/2026-12-21-pavos-limpieza-vacio-sanitario-desinfeccion-nave.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	0	0	—	—	—	—
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	sitemap	—	_articulos/2026-12-21-pavos-peso-semanal-conversion-cuando-sacrificar.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	2	2	últimas semanas L157, últimas semanas L197	—	—	—
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	sitemap	—	_articulos/2026-12-20-pavos-picaje-canibalismo-causas-prevencion.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	sitemap	—	_articulos/2026-12-21-pavos-problemas-patas-splay-leg-cojeras.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	2	2	mañana L178, últimas semanas L180	—	—	—
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	sitemap	—	_articulos/2026-12-20-pavos-reproduccion-natural-proporcion-machos-nidales.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	1	0	0	0	—	—	—	—
+/blog/pedidos-semanales-huevos-lista-espera.html	sitemap	—	_articulos/2026-11-24-pedidos-semanales-huevos-lista-espera.md	2026-11-24	2026-11-24	2026-11-24	2026-11-24	2026-11-24	coincide	0	2026-11-24	1	0	3	3	reciente L157, esta semana L169, esta semana L170	—	—	—
+/blog/peso-pollos-engorde-seguimiento.html	sitemap	—	_articulos/2026-11-27-peso-pollos-engorde-seguimiento.md	2026-11-27	2026-11-27	2026-11-27	2026-11-27	2026-11-27	coincide	0	2026-11-27	1	0	1	1	mañana L148	—	—	—
+/blog/picaje-ponedoras.html	sitemap	—	_articulos/2026-11-14-picaje-ponedoras.md	2026-10-14	2026-12-17	2026-10-14	2026-12-17	2026-10-14 / 2026-12-17	coincide	0	2026-12-17	2	0	2	2	ahora L162, actual L167	—	Prefijo del archivo 2026-11-14 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/pienso-casero-gallinas-ponedoras.html	sitemap	—	_articulos/2026-12-21-pienso-casero-gallinas-ponedoras.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	4	0	2	2	vigente L210, actual L224	—	01/07/2027 indica aplicación futura.	—
+/blog/pienso-iniciador-pollitos.html	sitemap	—	_articulos/2026-11-07-pienso-iniciador-pollitos.md	2026-11-07	2026-12-18	2026-11-07	2026-12-18	2026-11-07 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/piojos-acaro-rojo-tabla.html	sitemap	—	_articulos/2026-11-23-piojos-acaro-rojo-tabla.md	2026-11-23	2026-12-26	2026-11-23	2026-12-26	2026-11-23 / 2026-12-26	coincide	0	2026-12-26	2	0	1	1	mañana L165	—	—	—
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	sitemap	—	_articulos/2026-12-21-pollo-engorde-semana-a-semana-peso-consumo-conversion.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	1	0	7	7	actual L141, la semana anterior L149, actual L149, recientes L176, la semana anterior L182, actual L208, vigente L209	—	—	—
+/blog/pollos-de-engorde.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	0	0	2	2	recientes L133, actual L572	—	—	—
+/blog/por-que-canta-gallo.html	sitemap	—	_articulos/2026-11-13-por-que-canta-gallo.md	2026-11-13	2026-11-13	2026-11-13	2026-11-13	2026-11-13	coincide	0	2026-11-13	1	0	3	3	mañana L150, actuales L162, mañana L172	—	—	—
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	sitemap	—	_articulos/2026-10-24-por-que-mis-gallinas-no-ponen-huevos.md	2026-10-24	2026-12-21	2026-10-24	2026-12-21	2026-10-24 / 2026-12-21	coincide	0	2026-12-21	2	0	3	3	siguen activas L169, aún no L188, recientes L306	—	—	—
+/blog/por-que-no-nacen-errores-incubacion.html	sitemap	—	_articulos/2026-11-04-por-que-no-nacen-errores-incubacion.md	2026-10-04	2026-12-21	2026-10-04	2026-12-21	2026-10-04 / 2026-12-21	coincide	0	2026-12-21	2	0	3	3	últimos días L157, últimos días L209, últimos días L237	—	Prefijo del archivo 2026-11-04 distinto de fecha. Se respeta la declaración editorial.	—
+/blog/precio-huevo-5-negocios.html	sitemap	—	_articulos/2026-10-24-precio-huevo-5-negocios.md	2026-10-24	2026-12-17	2026-10-24	2026-12-17	2026-10-24 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/primer-huevo-pollitas-que-esperar.html	sitemap	—	_articulos/2026-12-11-primer-huevo-pollitas-que-esperar.md	2026-12-11	2026-12-17	2026-12-11	2026-12-17	2026-12-11 / 2026-12-17	coincide	0	2026-12-17	2	0	2	2	aún no L157, aún no L164	—	—	—
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	sitemap	—	_articulos/2026-11-09-problemas-gallinero-picaje-huevos-rotos-humedad.md	2026-11-09	2026-11-09	2026-11-09	2026-11-09	2026-11-09	coincide	0	2026-11-09	1	0	1	1	recientes L280	—	—	—
+/blog/proteina.html	sitemap	—	_articulos/2026-12-06-proteina.md	2026-12-06	2026-12-17	2026-12-06	2026-12-17	2026-12-06 / 2026-12-17	coincide	0	2026-12-17	2	0	3	3	actual L181, actual L187	—	—	—
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	sitemap	—	_articulos/2026-12-22-puedo-vender-huevos-gallinas-requisitos-paises.md	2026-12-22	2026-12-22	2026-12-22	2026-12-22	2026-12-22	coincide	0	2026-12-22	4	0	8	8	vigente L188, ahora L190, vigentes L190, vigente L216, vigente L230, vigente L237, actual L244	—	—	—
+/blog/pullorosis-tifosis-salmonela.html	sitemap	—	_articulos/2026-11-01-pullorosis-tifosis-salmonela.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	0	0	—	—	—	L203 enlaza a /noticias/ayudas-salmonela-andalucia.html publicada el 2026-12-19, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/que-tiene-mi-gallina-guia-sintomas.html	sitemap	—	_articulos/2026-12-21-que-tiene-mi-gallina-guia-sintomas.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	2	0	2	2	recientes L193, reciente L206	—	—	—
+/blog/ratas-gallinero-control-seguro.html	sitemap	—	_articulos/2026-11-25-ratas-gallinero-control-seguro.md	2026-11-25	2026-12-17	2026-11-25	2026-12-17	2026-11-25 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	hoy L190	—	—	—
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	sitemap	—	_articulos/2026-11-25-razas-pollos-engorde-cobb-ross-camperos.md	2026-11-25	2026-11-25	2026-11-25	2026-11-25	2026-11-25	coincide	0	2026-11-25	1	0	0	0	—	—	—	—
+/blog/reducir-desperdicio-pienso.html	sitemap	—	_articulos/2026-11-07-reducir-desperdicio-pienso.md	2026-11-07	2026-12-18	2026-11-07	2026-12-18	2026-11-07 / 2026-12-18	coincide	0	2026-12-18	2	0	2	2	mañana L154, mañana L171	—	—	—
+/blog/registros-granja-avicola.html	sitemap	—	_articulos/2026-10-29-registros-granja-avicola.md	2026-10-29	2026-12-19	2026-10-29	2026-12-19	2026-10-29 / 2026-12-19	coincide	0	2026-12-19	3	0	2	2	mañana L190, hoy L190	—	—	—
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	sitemap	—	_articulos/2026-10-29-renovar-lotes-ponedoras-pollos-engorde.md	2026-10-29	2026-12-18	2026-10-29	2026-12-18	2026-10-29 / 2026-12-18	coincide	0	2026-12-18	2	0	1	1	actual L147	—	—	—
+/blog/reposicion-descarte-tras-muda.html	sitemap	—	_articulos/2026-11-09-reposicion-descarte-tras-muda.md	2026-10-09	2026-12-18	2026-10-09	2026-12-18	2026-10-09 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	Prefijo del archivo 2026-11-09 distinto de fecha. Se respeta la declaración editorial.	L177 enlaza a /noticias/pollitas-record-minimo.html publicada el 2026-12-24, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/sacrificio-pollos-engorde-casa.html	sitemap	—	_articulos/2026-11-25-sacrificio-pollos-engorde-casa.md	2026-11-25	2026-11-25	2026-11-25	2026-11-25	2026-11-25	coincide	0	2026-11-25	1	0	1	1	vigente L147	—	—	—
+/blog/salud.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-26	0	0	4	4	recientes L8, recientes L13, recientes L22, recientes L133	—	—	—
+/blog/sexado-pollitos-gallo-gallina.html	sitemap	—	_articulos/2026-11-25-sexado-pollitos-gallo-gallina.md	2026-11-25	2026-11-25	2026-11-25	2026-11-25	2026-11-25	coincide	0	2026-11-25	1	0	1	1	aún no L153	—	—	—
+/blog/sobras-cocina-gallinas.html	sitemap	—	_articulos/2026-12-01-sobras-cocina-gallinas.md	2026-12-01	2026-12-17	2026-12-01	2026-12-17	2026-12-01 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/supergusano-zophobas.html	sitemap	—	_articulos/2026-12-06-supergusano-zophobas.md	2026-12-06	2026-12-18	2026-12-06	2026-12-18	2026-12-06 / 2026-12-18	coincide	0	2026-12-18	2	0	0	0	—	—	—	—
+/blog/temperatura-humedad-incubar.html	sitemap	—	_articulos/2026-10-19-temperatura-humedad-incubar.md	2026-10-19	2026-11-08	2026-10-19	2026-11-08	2026-10-19 / 2026-11-08	coincide	0	2026-11-08	2	0	2	2	en los últimos 3 días L147, a la fecha L160	—	—	—
+/blog/ultimos-dias-incubacion-eclosion.html	sitemap	—	_articulos/2026-12-04-ultimos-dias-incubacion-eclosion.md	2026-12-04	2026-12-25	2026-12-04	2026-12-25	2026-12-04 / 2026-12-25	coincide	0	2026-12-25	4	0	6	6	últimos días L7, últimos días L12, últimos días L21, últimos días L132, últimos días L134, estos días L146	—	—	—
+/blog/vacio-sanitario-gallinero.html	sitemap	—	_articulos/2026-11-28-vacio-sanitario-gallinero.md	2026-11-28	2026-12-17	2026-11-28	2026-12-17	2026-11-28 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/ventilacion-amoniaco-gallinero.html	sitemap	—	_articulos/2026-12-15-ventilacion-amoniaco-gallinero.md	2026-12-15	2026-12-17	2026-12-15	2026-12-17	2026-12-15 / 2026-12-17	coincide	0	2026-12-17	2	0	0	0	—	—	—	—
+/blog/viruela-aviar-gallinas.html	sitemap	—	_articulos/2026-11-01-viruela-aviar-gallinas.md	2026-11-01	2026-11-01	2026-11-01	2026-11-01	2026-11-01	coincide	0	2026-11-01	2	0	0	0	—	—	—	L180 enlaza a /blog/agua-gallinas-ponedoras-bebederos.html publicada el 2026-11-09, posterior a la revisión declarada. Confirmar si hubo revisión de fondo.
+/blog/vitaminas-suplementos-gallinas.html	sitemap	—	_articulos/2026-11-25-vitaminas-suplementos-gallinas.md	2026-11-25	2026-12-17	2026-11-25	2026-12-17	2026-11-25 / 2026-12-17	coincide	0	2026-12-17	2	0	2	2	mañana L162, recientes L180	—	—	—
+/blog/volteo-huevos-incubadora.html	sitemap	—	_articulos/2026-11-24-volteo-huevos-incubadora.md	2026-11-24	2026-11-24	2026-11-24	2026-11-24	2026-11-24	coincide	0	2026-11-24	1	0	1	1	mañana L148	—	—	—
+/blog/yema-naranja-que-darles.html	sitemap	—	_articulos/2026-11-22-yema-naranja-que-darles.md	2026-11-22	2026-12-17	2026-11-22	2026-12-17	2026-11-22 / 2026-12-17	coincide	0	2026-12-17	2	0	1	1	mañana L152	—	—	—
+/calculadora-eclosion.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/calculadora-espacio.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/calculadora-pienso.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/calculadora.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-18	0	0	1	1	actuales L176	—	—	—
+/calculadora/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/calculadoras.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-30	0	0	1	1	hoy L253	—	—	—
+/comparativas.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-22	0	0	0	0	—	—	—	—
+/concurso.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/condiciones-venta.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	1	1	reciente L129	—	—	—
+/contacto.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-26	0	0	1	1	hace dos días L198	—	—	—
+/cookies.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	0	0	—	—	—	—
+/criaderos.html	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-12-21	190	189	9	8	aún no L123, actual L124, actual L138, vigente L170, vigente L247, próxima campaña L275, vigente L279, hoy L322, aún no L335	L275, 322, 335. Campaña de Plantamus y actividad de Chiqui Yema y San Miguel según el time propio de cada ficha.	18/06/2027 es una vigencia de ficha.	L247. Vigencia del registro de Athenas sin fecha de caducidad verificable en la ficha.
+/cuenta.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/curso.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	1	1	esta semana L214	—	—	—
+/curso/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/datos-del-lote/	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	—	2	1	0	0	—	—	—	—
+/descargas/	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-12-18	0	0	0	0	—	—	—	—
+/ebooks.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/ebooks/	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-03	0	0	1	1	hoy L193	—	—	—
+/enfermedades.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	1	1	hoy L177	—	—	—
+/enfermedades/acaro-rojo.html	sitemap	—	—	—	—	2026-10-18	2026-12-21	2026-12-21	coincide actualización	0	2026-12-21	1	0	2	2	mañana L189, mañana L294	—	—	—
+/enfermedades/bronquitis.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	1	0	0	0	—	—	—	—
+/enfermedades/carencias.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/categoria/carencias.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/categoria/digestivas.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/categoria/parasitarias.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/categoria/patas.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/categoria/pollitos.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/categoria/puesta.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/categoria/respiratorias.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/categoria/viricas.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	2	2	hoy L164, hoy L165	—	—	—
+/enfermedades/coccidiosis.html	sitemap	200	—	—	—	2026-10-18	2026-12-21	2026-12-21	coincide actualización	0	2026-12-21	1	0	3	3	mañana L209, ahora L237, mañana L238	—	—	—
+/enfermedades/coriza.html	sitemap	—	—	—	—	2026-10-18	2026-12-21	2026-12-21	coincide actualización	0	2026-12-21	1	0	0	0	—	—	—	—
+/enfermedades/digestivas.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/gripe-aviar.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	1	0	1	1	hoy L146	—	—	—
+/enfermedades/huevo-retenido.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/lombrices.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	1	0	0	0	—	—	—	—
+/enfermedades/marek.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	1	0	0	0	—	—	—	—
+/enfermedades/micoplasma.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	1	0	0	0	—	—	—	—
+/enfermedades/newcastle.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	1	0	1	1	hoy L146	—	—	—
+/enfermedades/parte-observacion-lote.html	noindex	—	—	—	—	2026-12-16	2026-12-16	2026-12-16	coincide edición	0	—	3	0	1	1	mañana L179	—	—	—
+/enfermedades/piojos.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/pododermatitis.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/pollitos.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/prolapso.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/enfermedades/sarna-patas.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/examen-final.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/faq.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-19	0	0	2	2	mañana L216, esta semana L217	—	—	—
+/guia-empezar.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-22	1	0	0	0	—	—	—	—
+/guia-espacio.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	1	1	último día L226	—	—	—
+/guia-incubadora.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	2	2	estos días L172, última semana L212	—	—	—
+/guias.html	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-12-22	0	0	0	0	—	—	—	—
+/hoja-registro-puesta.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-18	0	0	1	1	esta semana L158	—	—	—
+/incubadora/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-12-22	3	0	2	1	mañana L187, hoy L400	Última noticia con fecha de la pieza. Si falta, Noticias de avicultura. Generador y plantilla.	Una noticia del 29/12 y artículos del 26, 22 y 21/12.	La cadencia futura es editorial. No se modifica la frecuencia anunciada.
+/juegos.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/juegos/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l01/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l02/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l03/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l04a/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l04b/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l05a/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l05b/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l05c/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l06a/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l06b/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/l06c/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/leccion.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/lecciones/l01.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	9	9	aún no L219, mañana L235, mañana L253, últimas semanas L253, ahora L253, mañana L274, mañana L312	—	—	—
+/lecciones/l02.html	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	0	0	—	—	—	—
+/lecciones/l03.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	0	0	—	—	—	—
+/lecciones/l04a.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	0	0	—	—	—	—
+/lecciones/l04b.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	3	3	mañana L190, mañana L202, últimas semanas L211	—	—	—
+/lecciones/l05a.html	fuera	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/lecciones/l05b.html	fuera	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/lecciones/l05c.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	2	2	próximamente L116, próximamente L119	—	—	L116 y 119. Próximamente sin calendario confirmado. Vídeos reservados.
+/lecciones/l06a.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	2	2	próximamente L116, próximamente L119	—	—	L116 y 119. Próximamente sin calendario confirmado. Vídeos reservados.
+/lecciones/l06b.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	2	2	próximamente L116, próximamente L119	—	—	L116 y 119. Próximamente sin calendario confirmado. Vídeos reservados.
+/lecciones/l06c.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	2	2	próximamente L116, próximamente L119	—	—	L116 y 119. Próximamente sin calendario confirmado. Vídeos reservados.
+/lista.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/material-profesional/alimentacion-automatica.html	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	—	5	2	2	2	hoy L338, vigente L359	—	16/06/2027 corresponde a revisión prevista.	—
+/medir/desperdicio-pienso.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/medir/ventilacion-avicola.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/normativa-avicola/index.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	—	12	6	6	6	hoy L282, vigente L321, actual L348, vigente L384, actual L434, vigente L461	—	—	—
+/noticias/america-328-millones-aves-noviembre.html	sitemap	200	_noticias/2026-12-27-america-328-millones-aves-noviembre.md	2026-12-27	2026-12-27	2026-12-27	2026-12-27	2026-12-27	coincide	0	2026-12-27	3	0	1	1	la temporada anterior L142	—	—	—
+/noticias/ayudas-salmonela-andalucia.html	sitemap	200	_noticias/2026-12-19-ayudas-salmonela-andalucia.md	2026-12-19	2026-12-21	2026-12-19	2026-12-21	2026-12-19 / 2026-12-21	coincide	0	2026-12-21	8	0	0	0	—	—	31/12/2026 y 19/01/2027 son límites del plazo.	—
+/noticias/gripe-aviar-nuevas-zonas.html	sitemap	200	_noticias/2026-12-21-gripe-aviar-nuevas-zonas.md	2026-12-21	2026-12-21	2026-12-21	2026-12-21	2026-12-21	coincide	0	2026-12-21	8	0	0	0	—	—	—	—
+/noticias/gripe-aviar-santona.html	sitemap	200	_noticias/2026-12-23-gripe-aviar-santona.md	2026-12-23	2026-12-23	2026-12-23	2026-12-23	2026-12-23	coincide	0	2026-12-23	5	0	2	0	ayer L138, hoy L144	Confirmación del 22/12/2026 según Gobierno de Cantabria. Revisión sin alusión al día de lectura.	—	—
+/noticias/huevo-colombia-carton-barato.html	sitemap	200	_noticias/2026-12-22-huevo-colombia-carton-barato.md	2026-12-22	2026-12-22	2026-12-22	2026-12-22	2026-12-22	coincide	0	2026-12-22	3	0	3	3	anoche L138, último trimestre L142, hoy L144	—	—	Precios reservados. L138 a 144, anoche, último trimestre y hoy en la pieza del 22/12.
+/noticias/huevo-mexico-navidad.html	sitemap	200	_noticias/2026-12-20-huevo-mexico-navidad.md	2026-12-20	2026-12-20	2026-12-20	2026-12-20	2026-12-20	coincide	0	2026-12-20	3	0	5	5	este sábado L138, ayer L138, hoy L144, esta semana L144, vigente L144	—	—	Precios reservados. L138 y 144, este sábado y hoy en el contexto de la noticia del 20/12.
+/noticias/	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	2026-12-29	12	0	0	0	—	—	11 tarjetas con fecha de publicación coincidente y orden descendente.	Verificar la continuidad de la frecuencia anunciada si se interrumpe la serie.
+/noticias/los-angeles-gripe-aviar-mercados.html	sitemap	200	_noticias/2026-12-26-los-angeles-gripe-aviar-mercados.md	2026-12-26	2026-12-26	2026-12-26	2026-12-26	2026-12-26	coincide	0	2026-12-26	4	0	1	0	actual L138	Temporada y balance referidos al comunicado del 24/12/2026.	—	—
+/noticias/peru-ecuador-lluvias-granjas.html	sitemap	200	_noticias/2026-12-28-peru-ecuador-lluvias-granjas.md	2026-12-28	2026-12-28	2026-12-28	2026-12-28	2026-12-28	coincide	0	2026-12-28	2	0	6	0	últimos días L138, anoche L138, hoy L138, ayer L140, estos días L144	Parte del 27/12 y escenario del 27 al 29/12/2026 según la noticia y su primera fuente.	—	—
+/noticias/peru-proyecto-muda-forzada.html	sitemap	200	_noticias/2026-12-29-peru-proyecto-muda-forzada.md	2026-12-29	2026-12-29	2026-12-29	2026-12-29	2026-12-29	coincide	0	2026-12-29	4	0	4	0	esta semana L138, hoy L138, hoy L144, actual L145	Presentación el 28/12. Estado de la proposición al publicar el 29/12/2026 según la ficha citada.	—	—
+/noticias/pollitas-record-minimo.html	sitemap	200	_noticias/2026-12-24-pollitas-record-minimo.md	2026-12-24	2026-12-24	2026-12-24	2026-12-24	2026-12-24	coincide	0	2026-12-24	3	0	6	0	ayer L138, ahora L138, esta navidad L140, ahora L140, la próxima primavera L140, este año L142	Noviembre 2026 frente a noviembre 2025 según entradilla y fuente MAPA, dato del 23/12. Navidad 2026 y primavera 2027 según el cuerpo.	—	No recalcular las 490 observaciones de la fuente por simple calendario. Seguimiento de diciembre aún por verificar.
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	sitemap	200	_noticias/2026-12-25-yucatan-fin-cuarentena-gripe-aviar.md	2026-12-25	2026-12-25	2026-12-25	2026-12-25	2026-12-25	coincide	0	2026-12-25	3	0	2	1	ayer L138, última semana L138	Anuncio del 24/12/2026 y situación descrita al publicar. No se infiere fecha de efecto.	—	Los 42 días del texto y el día del anuncio no fijan por sí solos el fin efectivo de la medida.
+/panel.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/pollos-engorde.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-26	0	0	0	0	—	—	—	—
+/pollos/arbor-acres-plus.html	sitemap	—	_fuentes/pollos/medios.json	2026-11-10	2026-12-25	2026-11-10	2026-12-25	—	sin fecha editorial visible comparable	0	2026-12-25	0	0	2	2	actual L166, ahora L230	—	—	—
+/pollos/cobb-500.html	sitemap	200	_fuentes/pollos/medios.json	2026-11-10	2026-12-26	2026-11-10	2026-12-26	—	sin fecha editorial visible comparable	0	2026-12-26	0	0	6	6	últimas semanas L209, últimas semanas L229, últimas semanas L269, vigente L295, últimos años L295, vigente L305	—	—	—
+/pollos/hubbard-efficiency-plus.html	sitemap	—	_fuentes/pollos/medios.json	2026-11-10	2026-12-26	2026-11-10	2026-12-26	—	sin fecha editorial visible comparable	0	2026-12-26	0	0	0	0	—	—	—	—
+/pollos/hubbard-redbro-ja57.html	sitemap	—	_fuentes/pollos/medios.json	2026-11-10	2026-12-26	2026-11-10	2026-12-26	—	sin fecha editorial visible comparable	0	2026-12-26	0	0	0	0	—	—	—	—
+/pollos/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/pollos/indian-river.html	sitemap	—	_fuentes/pollos/medios.json	2026-11-10	2026-12-25	2026-11-10	2026-12-25	—	sin fecha editorial visible comparable	0	2026-12-25	0	0	0	0	—	—	—	—
+/pollos/kuroiler.html	sitemap	—	_fuentes/pollos/medios.json	2026-11-10	2026-12-26	2026-11-10	2026-12-26	—	sin fecha editorial visible comparable	0	2026-12-26	0	0	0	0	—	—	—	—
+/pollos/ross-708.html	sitemap	—	_fuentes/pollos/medios.json	2026-11-10	2026-12-26	2026-11-10	2026-12-26	—	sin fecha editorial visible comparable	0	2026-12-26	0	0	3	3	últimas semanas L203, últimas semanas L206, últimos días L218	—	—	—
+/pollos/sasso.html	sitemap	—	_fuentes/pollos/medios.json	2026-11-10	2026-12-25	2026-11-10	2026-12-25	—	sin fecha editorial visible comparable	0	2026-12-25	0	0	0	0	—	—	—	—
+/precios.html	sitemap	—	—	—	—	—	2026-12-28	2026-12-28	coincide actualización	0	2026-12-28	18	0	3	3	hoy L6, hoy L12, hoy L20	—	—	Precios reservados. Hoy exige comprobar la vigencia de cada serie, no basta la fecha de la página.
+/preguntas.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/preguntas/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/premium.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-07	0	0	0	0	—	—	—	—
+/privacidad.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-01	0	0	2	2	ahora mismo L139, ahora mismo L140	—	—	L139 y 140. Ahora mismo sobre activaciones. Texto legal reservado.
+/producto/alfombrilla.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/anillas.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/app-pollos-engorde.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/bascula.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/bebedero-campana.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/bombilla.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/comedero-tolva.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/comedero.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/corralito.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/criadora-calor.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/curso-avicultura.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/ebook-guia-avicultura.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/incubadora-24egg-dual.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/incubadora-wonegg-48.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/medidorph.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/suplemento.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/producto/termohigrometro.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/quienes-somos.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-18	1	0	0	0	—	—	—	—
+/razas.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-15	1	0	1	1	hoy L338	Catálogo y datos del comparador. Misma referencia a los lotes estudiados de Castellana Negra.	—	—
+/razas/ameraucana.html	sitemap	—	_fuentes/razas/construir.py	2026-11-28	2026-12-18	2026-11-28	2026-12-18	—	sin fecha editorial visible comparable	0	2026-12-18	0	0	0	0	—	—	—	—
+/razas/ancona.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/andaluza-azul.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	3	3	hoy L169, hoy L211, hoy L239	—	—	—
+/razas/araucana.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-03	2026-11-09	2026-12-03	—	sin fecha editorial visible comparable	0	2026-12-03	0	0	1	1	actual L233	—	—	—
+/razas/australorp.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/ayam-cemani.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/barnevelder.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	3	3	hoy L261, hoy L276, hoy L285	—	—	—
+/razas/bielefelder.html	sitemap	—	_fuentes/razas/construir.py	2026-12-06	2026-12-06	2026-12-06	2026-12-06	—	sin fecha editorial visible comparable	0	2026-12-06	0	0	0	0	—	—	—	—
+/razas/brahma.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	1	1	hoy L211	—	—	—
+/razas/bresse.html	sitemap	—	_fuentes/razas/construir.py	2026-12-06	2026-12-06	2026-12-06	2026-12-06	—	sin fecha editorial visible comparable	0	2026-12-06	0	0	0	0	—	—	—	—
+/razas/buckeye.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/canela-preta.html	sitemap	—	_fuentes/razas/construir.py	2026-12-03	2026-12-03	2026-12-03	2026-12-03	—	sin fecha editorial visible comparable	0	2026-12-03	0	0	0	0	—	—	—	—
+/razas/caneluda-do-catole.html	sitemap	—	_fuentes/razas/construir.py	2026-12-03	2026-12-03	2026-12-03	2026-12-03	—	sin fecha editorial visible comparable	0	2026-12-03	0	0	0	0	—	—	—	—
+/razas/castellana-negra.html	sitemap	200	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	7	1	hoy L171, hoy L210, hoy L250, actual L279, actual L286, hoy L295	L171, 250, 279, 286, 295. Puesta observada en los lotes del programa citado [3]. FAQ sincronizada.	—	L210. Comprobar la distribución geográfica actual antes de fecharla.
+/razas/chantecler.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/cochinchina.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	1	0	0	0	—	—	—	—
+/razas/combatiente-espanol.html	sitemap	—	_fuentes/razas/construir.py	2026-12-06	2026-12-06	2026-12-06	2026-12-06	—	sin fecha editorial visible comparable	0	2026-12-06	0	0	0	0	—	—	—	—
+/razas/cornish.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/cream-legbar.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/cubalaya.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	2	0	0	0	—	—	—	—
+/razas/cuello-desnudo.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	1	1	hoy L210	—	—	—
+/razas/delaware.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	2	2	hoy L236, hoy L254	—	—	L236 y 254. Comprobar vigencia de la lista de vigilancia citada.
+/razas/dominique.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	2	2	hoy L207, hoy L240	—	—	—
+/razas/dorking.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/eivissenca.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/espanola-cara-blanca.html	sitemap	—	_fuentes/razas/construir.py	2026-12-06	2026-12-06	2026-12-06	2026-12-06	—	sin fecha editorial visible comparable	0	2026-12-06	3	0	0	0	—	—	—	—
+/razas/euskal-oiloa.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	2	2	hoy L217, hoy L240	—	—	—
+/razas/faverolles.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	1	0	0	0	—	—	—	—
+/razas/galina-de-mos.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	2	2	hoy L213, hoy L236	—	—	L213 y 236. Verificar clasificación de conservación vigente.
+/razas/gallina-del-sobrarbe.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/gallina-empordanesa.html	sitemap	—	_fuentes/razas/construir.py	2026-12-03	2026-12-03	2026-12-03	2026-12-03	—	sin fecha editorial visible comparable	0	2026-12-03	0	0	0	0	—	—	—	—
+/razas/gallina-extremena-azul.html	sitemap	—	_fuentes/razas/construir.py	2026-12-03	2026-12-03	2026-12-03	2026-12-03	—	sin fecha editorial visible comparable	0	2026-12-03	0	0	0	0	—	—	—	—
+/razas/gallina-surena.html	sitemap	—	_fuentes/razas/construir.py	2026-12-06	2026-12-06	2026-12-06	2026-12-06	—	sin fecha editorial visible comparable	0	2026-12-06	2	0	0	0	—	—	—	—
+/razas/hamburgo.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	1	0	0	0	—	—	—	—
+/razas/houdan.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	1	0	0	0	—	—	—	—
+/razas/huevos-por-color.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-03	0	0	0	0	—	—	—	—
+/razas/indio-gigante.html	sitemap	—	_fuentes/razas/construir.py	2026-12-06	2026-12-06	2026-12-06	2026-12-06	—	sin fecha editorial visible comparable	0	2026-12-06	0	0	0	0	—	—	—	—
+/razas/islandesa.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/jersey-giant.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	1	0	0	0	—	—	—	—
+/razas/leghorn.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/mallorquina.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/marans.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/mejores-razas-clima-calido.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-15	0	0	2	2	hoy L150, hoy L229	—	—	—
+/razas/mejores-razas-doble-proposito.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-15	0	0	0	0	—	—	—	—
+/razas/mejores-razas-patio-pequeno.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-12-15	0	0	0	0	—	—	—	—
+/razas/menorquina.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/murciana.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/new-hampshire.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/orpington.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/pedresa.html	sitemap	—	_fuentes/razas/construir.py	2026-11-25	2026-12-14	2026-11-25	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/peloco.html	sitemap	—	_fuentes/razas/construir.py	2026-12-03	2026-12-03	2026-12-03	2026-12-03	—	sin fecha editorial visible comparable	0	2026-12-03	0	0	0	0	—	—	—	—
+/razas/penedesenca.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	4	4	reciente L213, hoy L213, reciente L236, hoy L236	—	Reciente matizado por el periodo histórico explícito en el mismo párrafo.	—
+/razas/pita-pinta-asturiana.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	1	0	1	1	hoy L209	—	—	L209. Verificar clasificación de conservación vigente.
+/razas/plymouth-rock.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	2	2	actuales L212, actual L293	—	—	—
+/razas/polaca.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/prat.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/rhode-island-red.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/sebright.html	sitemap	—	_fuentes/razas/construir.py	2026-12-06	2026-12-06	2026-12-06	2026-12-06	—	sin fecha editorial visible comparable	0	2026-12-06	0	0	0	0	—	—	—	—
+/razas/sedosa-silkie.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/serama.html	sitemap	—	_fuentes/razas/construir.py	2026-12-06	2026-12-06	2026-12-06	2026-12-06	—	sin fecha editorial visible comparable	0	2026-12-06	0	0	0	0	—	—	—	—
+/razas/sussex.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/utrerana.html	sitemap	—	_fuentes/razas/construir.py	2026-11-27	2026-12-14	2026-11-27	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	1	0	2	2	última hora L247, última hora L277	—	—	—
+/razas/valenciana-chulilla.html	sitemap	—	_fuentes/razas/construir.py	2026-12-03	2026-12-03	2026-12-03	2026-12-03	—	sin fecha editorial visible comparable	0	2026-12-03	0	0	0	0	—	—	—	—
+/razas/welsummer.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	0	0	—	—	—	—
+/razas/wyandotte.html	sitemap	—	_fuentes/razas/construir.py	2026-11-09	2026-12-14	2026-11-09	2026-12-14	—	sin fecha editorial visible comparable	0	2026-12-14	0	0	1	1	actual L210	—	—	—
+/recomendados/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/registro-codorniz-carne.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/registro-codorniz-huevos.html	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/registro.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/registro/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/test-razas.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-22	0	0	0	0	—	—	—	—
+/tienda.html	noindex	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/videos.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-20	0	0	2	2	ahora L107, actual L130	—	—	—
+/whatsapp/	salto	—	—	—	—	—	—	—	sin fecha LD	0	—	0	0	0	0	—	—	—	—
+/youtube/alimentacion.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-08	0	0	1	1	ahora L160	—	—	—
+/youtube/costes.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-08	0	0	0	0	—	—	—	—
+/youtube/incubacion.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-08	0	0	3	3	acaba de L153, últimos días L159	—	—	—
+/youtube/	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-08	0	0	0	0	—	—	—	—
+/youtube/puesta.html	sitemap	—	—	—	—	—	—	—	sin fecha LD	0	2026-11-08	0	0	1	1	estas semanas L151	—	—	—
+/zona-academica-avicola/	sitemap	200	—	—	—	—	—	—	sin fecha LD	0	—	3	2	2	2	esta edición L210, vigentes L369	—	—	—
