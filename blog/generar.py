@@ -2813,7 +2813,8 @@ class DatosLectura(MetadatosSitemap):
         if tag == "meta":
             a = {k: v or "" for k, v in attrs}
             if a.get("name", "").lower() == "description":
-                self.descripcion = a.get("content", "")
+                # El índice de recursos puede conservar su resumen al cambiar la meta.
+                self.descripcion = a.get("data-descripcion-buscador", "").strip() or a.get("content", "")
             if a.get("http-equiv", "").lower() == "refresh":
                 self.redirige = True
 
