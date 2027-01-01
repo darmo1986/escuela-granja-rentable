@@ -106,6 +106,18 @@ class Publicacion(unittest.TestCase):
         pagina.write_text(self.activos + enlaces + '<a href="../ausente.html#tema">Guía</a>')
         self.assertEqual(self.errores(), ['blog/tema.html: destino interno ausente: ../ausente.html#tema'])
 
+    def test_canonica_interna_http_fuera_del_sitemap(self):
+        manual = self.raiz / 'blog' / 'NOTICIAS.html'
+        http = 'http://granjarentable.com/blog/NOTICIAS.html'
+        for base, href in (('', http), ('<base href="http://granjarentable.com/blog/">', 'NOTICIAS.html')):
+            with self.subTest(href=href):
+                manual.write_text(base + f'<link rel="canonical" href="{href}">')
+                self.assertEqual(self.errores(), [f'blog/NOTICIAS.html: canónica interna sin HTTPS: {href}'])
+
+        manual.write_text('<link rel="canonical" href="https://granjarentable.com/blog/NOTICIAS.html">'
+                          '<a href="http://granjarentable.com/">Inicio</a>')
+        self.assertEqual(self.errores(), [])
+
     def test_redirecciones_internas(self):
         def salto(origen, destino):
             (self.raiz / origen).write_text(f'<meta content="0; URL={destino}" http-equiv="refresh">')
