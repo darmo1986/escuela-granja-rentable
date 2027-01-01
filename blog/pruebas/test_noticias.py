@@ -130,6 +130,20 @@ class Noticias(unittest.TestCase):
         self.assertIn(f'Leer la noticia<span class="sr"> «{ficha["titulo"]}»</span>', tarjeta)
         self.assertIn(f'sizes="{generar.SIZES_ARTICULO}"', generar.tarjeta_noticia(ficha, "../"))
 
+    def test_h1_de_noticia_conserva_titulo_y_tarjetas(self):
+        noticia(self.tmp, "2026-12-19-incubacion.md", titulo="Datos de incubación",
+                titulo_seo="Incubación en España", h1="Datos de incubación en España")
+        self.assertEqual(generar.generar(self.tmp), [])
+        html = (self.tmp / "noticias/incubacion.html").read_text(encoding="utf-8")
+        self.assertIn("<title>Incubación en España | Granja Rentable</title>", html)
+        self.assertIn("<h1>Datos de incubación en España</h1>", html)
+        self.assertIn('"headline":"Datos de incubación en España"', html)
+        self.assertEqual(html.count("Datos de incubación en España"), 2)
+        for ruta in ("index.html", "noticias/index.html"):
+            indice = (self.tmp / ruta).read_text(encoding="utf-8")
+            self.assertIn("Datos de incubación", indice)
+            self.assertNotIn("Datos de incubación en España", indice)
+
     def test_publicada_sale_en_indice_portada_y_sitemap_y_el_borrador_no(self):
         noticia(self.tmp, "2026-12-19-pienso-sube.md")
         noticia(self.tmp, "2026-12-19-borrador-oculto.md", borrador="true",

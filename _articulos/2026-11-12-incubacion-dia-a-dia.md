@@ -1,5 +1,6 @@
 ---
 titulo: "Incubación día a día: del día 1 al 21"
+h1: "Incubación de huevos de gallina: del día 1 al 21"
 titulo_seo: "Incubación de huevos de gallina: calendario de 21 días"
 descripcion: "Organiza una tanda de huevos de gallina: preparación, controles, ovoscopia, fin del volteo y registro de nacimientos."
 categoria: incubacion
