@@ -132,7 +132,7 @@ def verificar_salida(destino, version, posts, categorias):
     return errores
 
 
-class Enlaces(HTMLParser):
+class Enlaces(MetadatosSitemap):
     def __init__(self):
         super().__init__()
         self.base = None
@@ -140,6 +140,8 @@ class Enlaces(HTMLParser):
         self.salto = None
 
     def handle_starttag(self, tag, attrs):
+        if tag in ('link', 'meta'):
+            super().handle_starttag(tag, attrs)
         if tag not in ('base', 'a', 'area', 'meta'):
             return
         datos = dict(attrs)
@@ -168,6 +170,11 @@ def errores_enlaces(destino):
         lector.feed((destino / rel).read_text(encoding='utf-8'))
         lector.close()
         base = urljoin(f'{SITIO}/{rel}', lector.base or '')
+        # La canónica se genera también en documentos que no figuran en el sitemap.
+        for href in lector.canonicals:
+            url = urlsplit(urljoin(base, href.strip()))
+            if url.scheme == 'http' and url.hostname in HOSTS:
+                yield f'{rel}: canónica interna sin HTTPS: {href}'
         for href in sorted(lector.hrefs):
             url = urlsplit(urljoin(base, href))
             if url.scheme not in ('http', 'https') or url.hostname not in HOSTS:
