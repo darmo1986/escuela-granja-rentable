@@ -1026,6 +1026,8 @@ def pagina_colores(fichas, medios, dims, piezas):
 <meta property="og:title" content="{esc(titulo)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{SITIO}/img/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_419">
 <meta property="og:image:alt" content="Gallinas picoteando en la hierba al aire libre">
 <meta name="twitter:card" content="summary_large_image">
