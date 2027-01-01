@@ -58,3 +58,10 @@ include:
   # Jekyll trata exclude como prefijo. No retirar estas dos rutas de compatibilidad.
   - tienda.html
   - comparativas.html
+
+# El manual se sirve por HTTP y HTTPS. Ambas versiones comparten la canónica.
+defaults:
+  - scope:
+      path: "blog/NOTICIAS.md"
+    values:
+      canonical_url: "https://granjarentable.com/blog/NOTICIAS.html"
