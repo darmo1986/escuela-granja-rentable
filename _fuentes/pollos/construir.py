@@ -239,7 +239,7 @@ def pagina(slug, cuerpo, medio, piezas, razas):
     img_abs = f"{SITIO}/{medio['foto']}"
     ld = {
         "@context": "https://schema.org", "@type": "Article",
-        "headline": f"{h1}: ficha de pollo de engorde",
+        "headline": h1,
         "description": desc, "inLanguage": "es",
         "image": img_abs, "datePublished": "2026-11-10",
         "dateModified": medio.get("dateModified", "2026-11-10"),
