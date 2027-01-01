@@ -36,7 +36,7 @@ Los huevos puestos fuera del nido, en el suelo o en rincones, casi siempre salen
 
 ¿Y lavar un huevo apenas manchado para comerlo en casa? La cáscara es porosa y lleva una cutícula que la protege: lavar un huevo sucio puede empujar la suciedad y los gérmenes hacia dentro en vez de protegerlo, por eso las pautas de higiene de AESAN desaconsejan lavar los huevos y recomiendan conservarlos sin lavar, en un lugar fresco y limpio. La solución de fondo no es lavar mejor, sino recoger huevos limpios: nido seco, cama renovada y recogida frecuente. Si un huevo llega muy sucio, la decisión segura es descartarlo.
 
-Esta recomendación se refiere a huevos para consumo. Si estás seleccionando huevos para incubar, consulta la [guía de huevos fértiles](/blog/huevos-fertiles-guardar-antes-incubar.html). Si vas a vender huevos, no uses prácticas domésticas en lugar de las condiciones de higiene y trazabilidad que exija tu autoridad local.
+Esta recomendación se refiere a huevos para consumo. Si estás seleccionando huevos para incubar, consulta la [guía para guardar huevos fértiles antes de incubar](/blog/huevos-fertiles-guardar-antes-incubar.html). Si vas a vender huevos, no uses prácticas domésticas en lugar de las condiciones de higiene y trazabilidad que exija tu autoridad local.
 
 ## Rutina de recogida
 

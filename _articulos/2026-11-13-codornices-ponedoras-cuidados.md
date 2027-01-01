@@ -163,7 +163,7 @@ En un [ensayo de Berto y colaboradores](https://www.scielo.br/j/rbca/a/8jCtyVZds
 3. Si detectas golpes en un punto concreto, corrige ese contacto y vuelve a medir los descartes. Si la alteración aparece desde la puesta, conserva la etiqueta del alimento y consulta al profesional que evalúa al lote.
 4. Compara dos resultados al cerrar el período. ¿Cambió el total por hembra? ¿Cambió la proporción que quedó aprovechable? Así podrás saber qué problema sigue pendiente.
 
-El ensayo comparó dietas controladas. Una fisura por sí sola no indica cuánto calcio recibe tu grupo. Evita ajustar suplementos por intuición. Si hay una caída brusca, decaimiento o dificultad respiratoria, solicita atención veterinaria sin esperar a completar la semana. Esta [guía de observación](codornices-senales-enfermedad.html) ayuda a preparar los datos para la consulta.
+El ensayo comparó dietas controladas. Una fisura por sí sola no indica cuánto calcio recibe tu grupo. Evita ajustar suplementos por intuición. Si hay una caída brusca, decaimiento o dificultad respiratoria, solicita atención veterinaria sin esperar a completar la semana. Esta [guía para registrar señales de alarma en codornices](codornices-senales-enfermedad.html) ayuda a preparar los datos para la consulta.
 
 ## Cuánto alimento se usa por docena
 

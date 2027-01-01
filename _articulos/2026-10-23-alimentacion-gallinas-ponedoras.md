@@ -47,7 +47,7 @@ Si H es cero, registra el gasto sin dividir. La misma cuenta está hecha en la [
 
 ## Ejemplo simulado de la calculadora
 
-Imagina que quedan 2 kg al inicio, agregas 11 kg y al final queda 1 kg útil. En total utilizaste 2 + 11 − 1 = **12 kg**. Si pagaste 1 unidad monetaria por kilo, gastaste 12 unidades en alimento. Con 24 huevos aprovechables, el costo por docena es 12 ÷ 2 = **6 unidades**. Repite el cálculo con tu comprobante y tu [hoja de registro](../hoja-registro-puesta.html).
+Imagina que quedan 2 kg al inicio, agregas 11 kg y al final queda 1 kg útil. En total utilizaste 2 + 11 − 1 = **12 kg**. Si pagaste 1 unidad monetaria por kilo, gastaste 12 unidades en alimento. Con 24 huevos aprovechables, el costo por docena es 12 ÷ 2 = **6 unidades**. Repite el cálculo con tu comprobante y tu [hoja de registro de puesta y pienso](../hoja-registro-puesta.html).
 
 ## Dónde se pierde el saco
 

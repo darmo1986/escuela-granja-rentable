@@ -1,0 +1,74 @@
+Destino normalizado	Estado en main	Meta robots	Destino del salto	Enlaces recibidos (Pages)	De páginas directas distintas del destino	Páginas directas de origen distintas del destino	Al propio documento	Desde páginas de paso	Enlaces recibidos tras JS (499 directas)	Origen de ejemplo	Texto de ejemplo en main	Textos ajustados	Decisión
+/blog/grandpas-feeders-comedero-pedal-guia.html	Noindex	noindex,follow	—	4	0	0	4	0	4	/blog/grandpas-feeders-comedero-pedal-guia.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/concurso.html	Noindex	noindex,follow	—	2	0	0	2	0	2	/concurso.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/cuenta.html	Noindex	noindex,follow	—	494	491	491	3	0	833	/	Mi cuenta	0	Acceso de uso directo o de navegación. Se conserva la exclusión.
+/descargas/control-pienso.pdf	Recurso	—	—	1	1	1	0	0	1	/descargas/	PDF · 1 página de inventario de pienso, A4 horizontal	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/control-pienso.xlsx	Recurso	—	—	1	1	1	0	0	1	/descargas/	XLSX · 31 filas para el inventario de pienso por partida	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/cupo-semanal-huevos.xlsx	Recurso	—	—	2	2	2	0	0	2	/blog/pedidos-semanales-huevos-lista-espera.html	Descarga la plantilla de cupo semanal (Excel)	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/desperdicio-pienso.pdf	Recurso	—	—	3	3	3	0	0	3	/app.html	Desperdicio de pienso, descargar en PDF	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/desperdicio-pienso.xlsx	Recurso	—	—	3	3	3	0	0	3	/app.html	Desperdicio de pienso, descargar en Excel	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/engorde-semanal.pdf	Recurso	—	—	1	1	1	0	0	1	/descargas/	Descargar PDF: Engorde semanal	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/finanzas-mensuales.pdf	Recurso	—	—	2	2	2	0	0	2	/blog/coste-mantener-10-gallinas.html	hoja de finanzas mensuales	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/hoja-puesta-diaria.pdf	Recurso	—	—	2	2	2	0	0	2	/blog/cuantas-gallinas-para-30-huevos.html	hoja de puesta diaria para imprimir	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/hoja-registro-puesta.csv	Recurso	—	—	1	1	1	0	0	1	/hoja-registro-puesta.html	Descargar plantilla vacía de puesta y pienso (CSV)	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/incubacion.pdf	Recurso	—	—	1	1	1	0	0	1	/descargas/	Descargar PDF: Registro de incubación	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/pedidos-huevos.pdf	Recurso	—	—	1	1	1	0	0	1	/descargas/	PDF · 2 páginas de pedidos y cobros de huevos, A4 horizontal	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/pedidos-huevos.xlsx	Recurso	—	—	2	2	2	0	0	2	/blog/pedidos-semanales-huevos-lista-espera.html	hoja de pedidos y cobros de huevos (Excel)	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/registro-pollos-1.0.10.apk	Recurso	—	—	2	2	1	0	0	2	/app.html	Descargar para Android	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/salud-vacunas.pdf	Recurso	—	—	1	1	1	0	0	1	/descargas/	Descargar PDF: Salud y vacunas	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/ventilacion-avicola.pdf	Recurso	—	—	3	3	3	0	0	3	/app.html	Ventilación del gallinero, descargar en PDF	0	Archivo presente en el artefacto. Sin cambios.
+/descargas/ventilacion-avicola.xlsx	Recurso	—	—	3	3	3	0	0	3	/app.html	Ventilación del gallinero, descargar en Excel	0	Archivo presente en el artefacto. Sin cambios.
+/ebooks/muestras/alimenta-ponedoras.pdf	Recurso	—	—	1	1	1	0	0	1	/ebooks/	Abrir la muestra en PDF para ampliar o imprimir	0	Archivo presente en el artefacto. Sin cambios.
+/ebooks/muestras/enfermedades-gallinas.pdf	Recurso	—	—	1	1	1	0	0	1	/ebooks/	Abrir la muestra en PDF para ampliar o imprimir	0	Archivo presente en el artefacto. Sin cambios.
+/ebooks/muestras/gallinaza-compostaje.pdf	Recurso	—	—	2	2	2	0	0	2	/blog/negocio-gallinaza-compostada.html	dos páginas de muestra de Gallinaza y compostaje	0	Archivo presente en el artefacto. Sin cambios.
+/ebooks/muestras/guia-empezar.pdf	Recurso	—	—	1	1	1	0	0	1	/ebooks/	Abrir la muestra en PDF para ampliar o imprimir	0	Archivo presente en el artefacto. Sin cambios.
+/ebooks/muestras/libro-seguimiento-granja.pdf	Recurso	—	—	1	1	1	0	0	1	/ebooks/	Abrir la muestra en PDF para ampliar o imprimir	0	Archivo presente en el artefacto. Sin cambios.
+/ebooks/muestras/pienso-elegir.pdf	Recurso	—	—	1	1	1	0	0	1	/ebooks/	Abrir la muestra en PDF para ampliar o imprimir	0	Archivo presente en el artefacto. Sin cambios.
+/ebooks/muestras/pienso-hacer.pdf	Recurso	—	—	1	1	1	0	0	1	/ebooks/	Abrir la muestra en PDF para ampliar o imprimir	0	Archivo presente en el artefacto. Sin cambios.
+/enfermedades/bronquitis.html	Noindex	noindex,follow	—	5	3	1	2	0	5	/blog/que-tiene-mi-gallina-guia-sintomas.html	bronquitis	0	Recurso educativo con noindex. Revisar su visibilidad requiere decisión editorial.
+/enfermedades/carencias.html	Salto HTML	noindex,follow	/enfermedades.html	3	3	1	0	0	3	/blog/que-tiene-mi-gallina-guia-sintomas.html	carencias nutricionales	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/enfermedades/categoria/carencias.html	Noindex	noindex,follow	—	2	0	0	2	0	2	/enfermedades/categoria/carencias.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/enfermedades/categoria/digestivas.html	Noindex	noindex,follow	—	2	0	0	2	0	2	/enfermedades/categoria/digestivas.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/enfermedades/categoria/parasitarias.html	Noindex	noindex,follow	—	25	22	18	3	0	25	/enfermedades.html	Parásitos2	0	Categoría de Enfermedades. Se conserva la navegación. Revisar las migas por separado en #1288.
+/enfermedades/categoria/patas.html	Noindex	noindex,follow	—	2	0	0	2	0	2	/enfermedades/categoria/patas.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/enfermedades/categoria/pollitos.html	Noindex	noindex,follow	—	2	0	0	2	0	2	/enfermedades/categoria/pollitos.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/enfermedades/categoria/puesta.html	Noindex	noindex,follow	—	2	0	0	2	0	2	/enfermedades/categoria/puesta.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/enfermedades/categoria/respiratorias.html	Noindex	noindex,follow	—	25	22	18	3	0	25	/enfermedades.html	Respiratorias1	0	Categoría de Enfermedades. Se conserva la navegación. Revisar las migas por separado en #1288.
+/enfermedades/categoria/viricas.html	Noindex	noindex,follow	—	2	0	0	2	0	2	/enfermedades/categoria/viricas.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/enfermedades/digestivas.html	Salto HTML	noindex,follow	/enfermedades.html	4	4	1	0	0	4	/blog/que-tiene-mi-gallina-guia-sintomas.html	problemas digestivos	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/enfermedades/gripe-aviar.html	Noindex	noindex,follow	—	4	2	1	2	0	4	/blog/que-tiene-mi-gallina-guia-sintomas.html	gripe aviar	0	Recurso educativo con noindex. Revisar su visibilidad requiere decisión editorial.
+/enfermedades/huevo-retenido.html	Salto HTML	noindex,follow	/enfermedades.html	3	3	1	0	0	3	/blog/que-tiene-mi-gallina-guia-sintomas.html	huevo retenido	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/enfermedades/lombrices.html	Noindex	noindex,follow	—	4	2	1	2	0	4	/blog/que-tiene-mi-gallina-guia-sintomas.html	lombrices	0	Recurso educativo con noindex. Revisar su visibilidad requiere decisión editorial.
+/enfermedades/marek.html	Noindex	noindex,follow	—	4	2	1	2	0	4	/blog/que-tiene-mi-gallina-guia-sintomas.html	Marek	0	Recurso educativo con noindex. Revisar su visibilidad requiere decisión editorial.
+/enfermedades/micoplasma.html	Noindex	noindex,follow	—	5	3	1	2	0	5	/blog/que-tiene-mi-gallina-guia-sintomas.html	micoplasma	0	Recurso educativo con noindex. Revisar su visibilidad requiere decisión editorial.
+/enfermedades/newcastle.html	Noindex	noindex,follow	—	5	3	1	2	0	5	/blog/que-tiene-mi-gallina-guia-sintomas.html	Newcastle	0	Recurso educativo con noindex. Revisar su visibilidad requiere decisión editorial.
+/enfermedades/parte-observacion-lote.html	Noindex	noindex,follow	—	9	7	6	2	0	9	/blog/buche-agrio-impactado-revisarlo.html	parte de observación del lote	0	Recurso educativo con noindex. Revisar su visibilidad requiere decisión editorial.
+/enfermedades/piojos.html	Salto HTML	noindex,follow	/enfermedades/acaro-rojo.html#piojos	3	3	1	0	0	3	/blog/que-tiene-mi-gallina-guia-sintomas.html	piojos	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/enfermedades/pododermatitis.html	Salto HTML	noindex,follow	/enfermedades.html	2	2	1	0	0	2	/blog/que-tiene-mi-gallina-guia-sintomas.html	pododermatitis	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/enfermedades/pollitos.html	Salto HTML	noindex,follow	/enfermedades.html	4	4	1	0	0	4	/blog/que-tiene-mi-gallina-guia-sintomas.html	problemas de pollitos	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/enfermedades/prolapso.html	Salto HTML	noindex,follow	/enfermedades.html	3	3	1	0	0	3	/blog/que-tiene-mi-gallina-guia-sintomas.html	prolapso	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/enfermedades/sarna-patas.html	Salto HTML	noindex,follow	/enfermedades.html	2	2	1	0	0	2	/blog/que-tiene-mi-gallina-guia-sintomas.html	sarna de las patas	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/examen-final.html	Noindex	noindex,follow	—	4	2	2	2	0	3	/curso.html	Examen final	0	Acceso a lección, plantilla o examen del curso. No se altera la selección de páginas.
+/img/app/01-inicio.webp	Recurso	—	—	1	1	1	0	0	1	/app.html	Inicio de Registro de pollos con las revisiones del día para el lote	0	Archivo presente en el artefacto. Sin cambios.
+/img/app/02-grafica-peso.webp	Recurso	—	—	1	1	1	0	0	1	/app.html	En la gráfica de ejemplo, el último peso del lote queda por debajo de la curva de la guía Ross 308	0	Archivo presente en el artefacto. Sin cambios.
+/img/app/03-tareas.webp	Recurso	—	—	1	1	1	0	0	1	/app.html	Tareas del día 7 con la cuenta atrás del ciclo y el botón «Pesar ahora»	0	Archivo presente en el artefacto. Sin cambios.
+/img/app/04-seguimiento.webp	Recurso	—	—	1	1	1	0	0	1	/app.html	Hoja del día con campos para anotar el pienso, el agua, las muertes y los descartes	0	Archivo presente en el artefacto. Sin cambios.
+/img/app/05-pesada.webp	Recurso	—	—	1	1	1	0	0	1	/app.html	Peso medio de las 12 aves pesadas una a una y datos de uniformidad del lote	0	Archivo presente en el artefacto. Sin cambios.
+/img/app/06-ayuno.webp	Recurso	—	—	1	1	1	0	0	1	/app.html	Aviso de ayuno y plazo de espera antes del sacrificio	0	Archivo presente en el artefacto. Sin cambios.
+/img/app/07-cierre.webp	Recurso	—	—	1	1	1	0	0	1	/app.html	Pantalla de cierre del lote con el costo por pollo y por kilo	0	Archivo presente en el artefacto. Sin cambios.
+/img/app/08-ayuda.webp	Recurso	—	—	1	1	1	0	0	1	/app.html	Pantalla de ayuda con guías paso a paso y botones «Veterinario» y «Serv. oficiales»	0	Archivo presente en el artefacto. Sin cambios.
+/juegos.html	Noindex	noindex,follow	—	501	497	491	3	1	839	/	Juegos	0	Acceso de uso directo o de navegación. Se conserva la exclusión.
+/l03/	Salto HTML	noindex,follow	/lecciones/l03.html	1	1	1	0	0	1	/blog/como-elegir-incubadora.html	lección de incubación	0	Reserva #931. Se conserva el acceso indirecto. El destino final y el fragmento, cuando lo hay, existen.
+/leccion.html	Noindex	noindex,follow	—	4	2	1	2	0	4	/curso.html	L05AGallinas ponedoras (1): de la pollita a la puestaVídeo sin test	0	Acceso a lección, plantilla o examen del curso. No se altera la selección de páginas.
+/lecciones/l05a.html	Fuera sin noindex	index,follow	—	7	4	3	2	1	6	/blog/levante-pollitas-0-18-semanas.html	lección L05A	0	Lección de la reserva #929. Canónica propia fuera del mapa.
+/lecciones/l05b.html	Fuera sin noindex	index,follow	—	5	2	2	2	1	4	/lecciones/l05a.html	L05B →	0	Lección de la reserva #929. Canónica propia fuera del mapa.
+/lecciones/l05c.html	Noindex	noindex,follow	—	5	2	2	2	1	4	/lecciones/l05b.html	L05C →	0	Acceso a lección, plantilla o examen del curso. No se altera la selección de páginas.
+/lecciones/l06a.html	Noindex	noindex,follow	—	5	2	2	2	1	4	/lecciones/l05c.html	L06A →	0	Acceso a lección, plantilla o examen del curso. No se altera la selección de páginas.
+/lecciones/l06b.html	Noindex	noindex,follow	—	5	2	2	2	1	4	/lecciones/l06a.html	L06B →	0	Acceso a lección, plantilla o examen del curso. No se altera la selección de páginas.
+/lecciones/l06c.html	Noindex	noindex,follow	—	4	1	1	2	1	3	/lecciones/l06b.html	L06C →	0	Acceso a lección, plantilla o examen del curso. No se altera la selección de páginas.
+/lista.html	Noindex	noindex,follow	—	497	494	491	3	0	836	/	Lista y calendarioOrganiza las tareas de tu granja →	1	Acceso de uso directo o de navegación. Se conserva la exclusión.
+/medir/desperdicio-pienso.html	Noindex	noindex,follow	—	15	10	7	5	0	15	/app.html	Calcular desperdicio	2	Herramienta en línea con noindex. Se identifica qué se calcula o compara. Sin cambios de destino.
+/medir/ventilacion-avicola.html	Noindex	noindex,follow	—	9	4	4	5	0	9	/app.html	Comparar ventilación	2	Herramienta en línea con noindex. Se identifica qué se calcula o compara. Sin cambios de destino.
+/panel.html	Noindex	noindex,nofollow	—	2	0	0	2	0	2	/panel.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/preguntas.html	Noindex	noindex,follow	—	3	0	0	2	1	2	/preguntas.html	Saltar al contenido	0	Solo enlaces en la propia página o desde saltos HTML.
+/registro.html	Noindex	noindex,follow	—	1443	1436	478	6	1	1442	/	Regístrate	0	Acceso de uso directo o de navegación. Se conserva la exclusión.

@@ -30,7 +30,7 @@ fuentes:
 
 **Criar pavos por primera vez no es difícil, pero no es «criar pollos grandes»: aplicar al pavipollo las mismas rutinas de un pollo campero suele traducirse en bajas evitables en la primera semana, brotes de cabeza negra o un lote que se come su propio margen en pienso desperdiciado.** Conocer de antemano los diez errores más frecuentes te ahorra dinero, sustos y meses de trabajo perdido desde el primer día.
 
-Esta guía práctica repasa uno a uno los **10 errores más caros** que cometen los principiantes en su primer lote de pavos y la solución concreta para cada uno, apoyada en las recomendaciones de la University of New Hampshire Cooperative Extension y el Merck Veterinary Manual. Para profundizar en el arranque y la bioseguridad, consulta [arranque de pavipollos la primera semana](pavos-arranque-primera-semana-temperatura-agua.html) y [histomoniasis (cabeza negra) en pavos](pavos-histomoniasis-cabeza-negra-prevencion.html).
+Esta guía práctica repasa uno a uno los **10 errores más caros** que cometen los principiantes en su primer lote de pavos y la solución concreta para cada uno, apoyada en las recomendaciones de la University of New Hampshire Cooperative Extension y el Merck Veterinary Manual. Para profundizar en el arranque y la bioseguridad, consulta [arranque de pavipollos: primeros 14 días](pavos-arranque-primera-semana-temperatura-agua.html) y [histomoniasis (cabeza negra) en pavos](pavos-histomoniasis-cabeza-negra-prevencion.html).
 
 ## 1. Juntar pavos con gallinas (o criarlos donde hubo gallinas)
 

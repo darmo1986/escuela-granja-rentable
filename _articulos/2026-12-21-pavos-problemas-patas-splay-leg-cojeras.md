@@ -29,7 +29,7 @@ fuentes:
 
 **Los problemas de patas son una de las causas más frecuentes de bajas, sufrimiento animal y descarte de canales en pavos, especialmente en líneas pesadas de pecho ancho.** Un pavo que cojea no llega bien al comedero ni al bebedero, pierde peso, sufre picaje por parte de sus compañeros y pasa demasiado tiempo tumbado sobre la cama húmeda, lo que desemboca en ampollas pectorales y decomisos. La buena noticia es que la inmensa mayoría de estos problemas se pueden reducir en gran medida corrigiendo el suelo de arranque, la cama, la nutrición mineral y el espacio.
 
-Esta guía distingue los dos grandes momentos críticos —las **patas abiertas** (*splay leg*) **en pavipollos recién nacidos** y las **cojeras y pododermatitis durante el engorde**— y explica paso a paso cómo prevenirlos. Para completar el manejo de las dos etapas, consulta [arranque de pavipollos la primera semana](pavos-arranque-primera-semana-temperatura-agua.html) y [gestión de la cama y pododermatitis en pavos](pavos-cama-viruta-humedad-pododermatitis.html).
+Esta guía distingue los dos grandes momentos críticos —las **patas abiertas** (*splay leg*) **en pavipollos recién nacidos** y las **cojeras y pododermatitis durante el engorde**— y explica paso a paso cómo prevenirlos. Para completar el manejo de las dos etapas, consulta [arranque de pavipollos: primeros 14 días](pavos-arranque-primera-semana-temperatura-agua.html) y [gestión de la cama y pododermatitis en pavos](pavos-cama-viruta-humedad-pododermatitis.html).
 
 ## Etapa 1: Patas abiertas (*splay leg*) en los primeros días
 

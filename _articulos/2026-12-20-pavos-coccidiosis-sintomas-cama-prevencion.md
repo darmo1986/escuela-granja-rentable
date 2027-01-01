@@ -30,7 +30,7 @@ fuentes:
 
 **La coccidiosis en pavipollos es una enfermedad intestinal causada por protozoos del género** *Eimeria* **que aparece sobre todo en las primeras ocho semanas de vida y puede provocar diarrea intensa, retraso del crecimiento y alta mortalidad.** La humedad de la cama, la temperatura de la criadora y errores básicos de manejo —como usar pienso de iniciación de pollitos o combinar vacunación con pienso medicado— multiplican el riesgo de brote.
 
-Esta guía explica qué especies de *Eimeria* afectan al pavo, cómo se completa su ciclo en la cama, qué signos deben ponerte en alerta, por qué el iniciador de pollos no sirve como sustituto, qué error anula la protección cuando se vacuna en incubadora y cómo proteger el margen de beneficio mediante manejo y bioseguridad. Si estás preparando la llegada del lote, revisa antes [arranque de pavos: primera semana, temperatura y agua](pavos-arranque-primera-semana-temperatura-agua.html) y la [guía completa de cría de pavos](guia-completa-cria-pavos.html).
+Esta guía explica qué especies de *Eimeria* afectan al pavo, cómo se completa su ciclo en la cama, qué signos deben ponerte en alerta, por qué el iniciador de pollos no sirve como sustituto, qué error anula la protección cuando se vacuna en incubadora y cómo proteger el margen de beneficio mediante manejo y bioseguridad. Si estás preparando la llegada del lote, revisa antes [arranque de pavipollos: primeros 14 días](pavos-arranque-primera-semana-temperatura-agua.html) y la [guía completa de cría de pavos](guia-completa-cria-pavos.html).
 
 ## Qué es la coccidiosis en pavos y por qué es específica de especie
 

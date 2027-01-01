@@ -31,7 +31,7 @@ fuentes:
 
 **Incubar huevos de pavo dura 28 días —una semana más que el huevo de gallina— y exige temperatura muy estable en torno a 37,5 °C, humedad bien regulada, volteo constante hasta el día 25 y una higiene escrupulosa de la nacedora.** La mayoría de los fracasos al incubar pavos no ocurren por culpa de los reproductores, sino por huevos almacenados demasiado tiempo, fluctuaciones térmicas, falta de ventilación en la última semana o contaminación en la bandeja de nacimiento.
 
-Esta guía paso a paso detalla cómo seleccionar, conservar e incubar huevos fértiles de pavo desde el día 0 hasta la salida a criadora, con tabla diaria de referencia, calendario de ovoscopia y diagnóstico práctico de errores. Si estás preparando el lote reproductor, consulta también [reproducción natural de pavos patrimoniales](pavos-reproduccion-natural-proporcion-machos-nidales.html) y [arranque de pavipollos en la primera semana](pavos-arranque-primera-semana-temperatura-agua.html).
+Esta guía paso a paso detalla cómo seleccionar, conservar e incubar huevos fértiles de pavo desde el día 0 hasta la salida a criadora, con tabla diaria de referencia, calendario de ovoscopia y diagnóstico práctico de errores. Si estás preparando el lote reproductor, consulta también [reproducción natural de pavos patrimoniales](pavos-reproduccion-natural-proporcion-machos-nidales.html) y [arranque de pavipollos: primeros 14 días](pavos-arranque-primera-semana-temperatura-agua.html).
 
 ## Selección y conservación de huevos fértiles antes de incubar
 
