@@ -8,6 +8,7 @@ actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/bioseguridad-10-puntos-granja.webp"
 imagen_og: "img/blog/bioseguridad-10-puntos-granja-og.webp"
+imagen_og_alt: "Tres gallinas marrones en un gallinero con paja"
 imagen_alt: "Gallinero vacío y limpio con cama nueva después del vacío sanitario entre lotes de aves"
 relacionados:
   - bioseguridad-10-puntos-granja

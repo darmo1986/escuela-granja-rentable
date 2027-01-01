@@ -7,6 +7,7 @@ fecha: 2026-11-26
 borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
+imagen_og_alt: "Gallo de plumaje rojizo y negro que se acicala junto a una valla blanca"
 imagen_alt: "Persona observando la pata y los dedos de un ave en un gallinero"
 actualizado: 2026-12-25
 autor: "Equipo editorial de Granja Rentable"

@@ -7,6 +7,7 @@ fecha: 2026-11-29
 borrador: false
 imagen: "img/blog/codornices-ponedoras-cuidados.webp"
 imagen_og: "img/blog/codornices-ponedoras-cuidados-og.webp"
+imagen_og_alt: "Dos huevos moteados de codorniz sobre un fondo liso"
 imagen_alt: "Codornices ponedoras japonesas comiendo en un alojamiento limpio con bebedero y cama seca"
 relacionados:
   - criar-codornices-desde-cero

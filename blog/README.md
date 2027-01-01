@@ -99,7 +99,7 @@ Di siempre **pollos de engorde**. No uses «pollo de carne» ni «broiler».
 
 `sin_promociones: true` omite banners editoriales y accesos a ebooks, tienda y afiliados solo en ese artículo. Se usa cuando una publicación debe mantenerse sin elementos comerciales; no cambia las plantillas ni el comportamiento de las demás páginas.
 
-`imagen_alt` describe la foto. Sin imagen, o con una medida distinta, **no se publica**.
+`imagen_alt` describe la foto del artículo y los listados. Si la imagen de redes necesita otra descripción, usa `imagen_og_alt` para esa tarjeta. Este campo opcional solo afecta a `og:image:alt` y `twitter:image:alt`. Sin imagen, o con una medida distinta, **no se publica**.
 
 ## 3. Guardar
 

@@ -9,6 +9,7 @@ autor: "Equipo editorial de Granja Rentable"
 borrador: false
 leccion: l01
 imagen: img/blog/cuantas-gallinas-30-huevos.webp
+imagen_og_alt: "Gallina marrón sobre varios huevos en un nido de madera"
 imagen_alt: "Bandada de gallinas ponedoras marrones en un corral verde con una caja de huevos frescos en primer plano"
 imagen_og: img/blog/cuantas-gallinas-30-huevos-og.webp
 red: ""

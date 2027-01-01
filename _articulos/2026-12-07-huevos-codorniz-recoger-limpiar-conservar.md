@@ -7,6 +7,7 @@ fecha: 2026-12-07
 borrador: false
 imagen: "img/blog/codornices-limpieza-cama.webp"
 imagen_og: "img/blog/codornices-limpieza-cama-og.webp"
+imagen_og_alt: "Dos codornices en primer plano junto a una zona cubierta con malla"
 imagen_alt: "Alojamiento de codornices con cama limpia y seca, base de una recogida de huevos higiénica"
 relacionados:
   - criar-codornices-desde-cero

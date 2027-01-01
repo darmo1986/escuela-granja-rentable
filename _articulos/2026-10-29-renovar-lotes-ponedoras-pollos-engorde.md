@@ -7,6 +7,7 @@ fecha: 2026-10-29
 borrador: false
 imagen: img/blog/renovar-lotes-ponedoras-pollos-engorde.webp
 imagen_og: img/blog/renovar-lotes-ponedoras-pollos-engorde-og.webp
+imagen_og_alt: "Gallinero de madera vacío con paja en el suelo y un pulverizador junto a la puerta"
 imagen_alt: "Gallinas ponedoras jóvenes en granja, lote renovado"
 actualizado: 2026-12-18
 autor: "Equipo editorial de Granja Rentable"
