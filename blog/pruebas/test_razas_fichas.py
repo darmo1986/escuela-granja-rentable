@@ -402,6 +402,21 @@ class RazasFichas(unittest.TestCase):
         robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
         self.assertIn("Sitemap: https://granjarentable.com/sitemap.xml", robots)
 
+    def test_descripcion_de_article_conserva_la_frase_de_la_ficha(self):
+        construir = runpy.run_path(str(ROOT / "_fuentes/razas/construir.py"))
+        for ruta in (ROOT / "_fuentes/razas/fichas").glob("*.md"):
+            with self.subTest(ficha=ruta.stem):
+                _, cuerpo = construir["frontmatter"](ruta.read_text(encoding="utf-8"))
+                inicio = construir["sin_marcado"](construir["intro"](cuerpo))
+                ficha = (ROOT / "razas" / f"{ruta.stem}.html").read_text(encoding="utf-8")
+                bloques = re.findall(r'<script type="application/ld\+json">(.*?)</script>', ficha, re.S)
+                articulo, = [b for b in map(json.loads, bloques) if b.get("@type") == "Article"]
+                descripcion = articulo["description"]
+                self.assertTrue(descripcion)
+                self.assertTrue(inicio.startswith(descripcion))
+                if descripcion != inicio:
+                    self.assertTrue(descripcion.endswith((".", "!", "?")))
+
     def test_fechas_de_cada_ficha_en_json_ld_y_sitemap(self):
         mapa = ElementTree.parse(ROOT / "sitemap.xml")
         fechas = {url.findtext("{*}loc"): url.findtext("{*}lastmod")
