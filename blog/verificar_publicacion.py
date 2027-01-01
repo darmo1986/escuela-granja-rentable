@@ -34,11 +34,59 @@ class Destacados(HTMLParser):
             self.primero = datos
 
 
+def errores_robots(robots):
+    """Comprobar el anuncio del mapa de este sitio en el artefacto de Pages."""
+    if not robots.is_file():
+        yield 'Falta robots.txt en el sitio construido.'
+        return
+    mapa = SITIO + '/sitemap.xml'
+    for linea in robots.read_text(encoding='utf-8-sig').splitlines():
+        campo, _, valor = linea.partition('#')[0].partition(':')
+        if campo.strip().lower() == 'sitemap' and valor.strip() == mapa:
+            return
+    yield f'robots.txt no anuncia {mapa}'
+
+
+def errores_sitemap(sitemap, paginas):
+    if not sitemap.is_file():
+        yield 'Falta el sitemap en el sitio construido.'
+        return
+    try:
+        raiz = ElementTree.parse(sitemap).getroot()
+    except ElementTree.ParseError as error:
+        yield f'XML del sitemap no válido: {error}'
+        return
+    # Solo los hijos directos del mismo espacio de nombres, sin incluir image:loc.
+    if raiz.tag.rsplit('}', 1)[-1] != 'urlset':
+        yield 'Falta el elemento urlset en el sitemap.'
+        return
+    ns = raiz.tag.removesuffix('urlset')
+    entradas = raiz.findall(ns + 'url')
+    if not entradas:
+        yield 'El sitemap no contiene entradas url.'
+        return
+    urls = []
+    for numero, entrada in enumerate(entradas, 1):
+        destinos = entrada.findall(ns + 'loc')
+        url = (destinos[0].text or '').strip() if len(destinos) == 1 else ''
+        if not url:
+            yield f'La entrada {numero} del sitemap debe tener un único elemento loc con texto.'
+            continue
+        if not url.startswith(SITIO + '/'):
+            yield f'URL fuera del sitio en el sitemap: {url}'
+            continue
+        urls.append(url)
+    if len(urls) != len(set(urls)):
+        yield 'El sitemap contiene URL duplicadas.'
+    for url in urls:
+        if retirada(urlsplit(url).path):
+            yield 'Destino retirado en sitemap: ' + url
+    yield from errores_html_sitemap(urls, paginas)
+
+
 def errores_html_sitemap(urls, paginas):
     """Comprobar solo el HTML local que el sitemap ya incluye."""
     for url in urls:
-        if not url.startswith(SITIO + '/'):
-            continue
         ruta = unquote(urlsplit(url).path[1:])
         if not ruta or ruta.endswith('/'):
             ruta += 'index.html'
@@ -102,15 +150,8 @@ def verificar_salida(destino, version, posts, categorias):
         html_publicados[rel] = pagina
         for tipo, url in documento(rel, pagina.read_text(encoding='utf-8')).enlaces:
             errores.append(f'{rel}: destino retirado ({tipo}): {url}')
-    sitemap = destino / 'sitemap.xml'
-    if sitemap.is_file():
-        urls = [u.text or '' for u in ElementTree.parse(sitemap).findall('.//{*}loc')]
-        if len(urls) != len(set(urls)):
-            errores.append('El sitemap contiene URL duplicadas.')
-        errores.extend('Destino retirado en sitemap: ' + u for u in urls if retirada(urlsplit(u).path))
-        errores.extend(errores_html_sitemap(urls, html_publicados))
-    else:
-        errores.append('Falta el sitemap en el sitio construido.')
+    errores.extend(errores_robots(destino / 'robots.txt'))
+    errores.extend(errores_sitemap(destino / 'sitemap.xml', html_publicados))
     for ruta in ('manifest.webmanifest', 'sw.js', 'js/pwa.js',
                  'img/icon-192.png', 'img/icon-512.png',
                  'img/icon-maskable-512.png', 'img/apple-touch-icon.png',

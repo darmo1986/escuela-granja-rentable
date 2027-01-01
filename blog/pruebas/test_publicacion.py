@@ -21,6 +21,7 @@ class Publicacion(unittest.TestCase):
         (self.raiz / 'ebooks').mkdir()
         for rel in ('tienda.html', 'comparativas.html', 'ebooks/index.html', 'guias.html', '404.html', 'curso.html'):
             (self.raiz / rel).write_text('Conservar')
+        (self.raiz / 'robots.txt').write_text('Sitemap: https://granjarentable.com/sitemap.xml\n')
         (self.raiz / 'sitemap.xml').write_text('<urlset><url><loc>https://granjarentable.com/</loc></url></urlset>')
         for rel in ('manifest.webmanifest', 'sw.js', 'js/pwa.js',
                     'img/icon-192.png', 'img/icon-512.png',
@@ -46,6 +47,51 @@ class Publicacion(unittest.TestCase):
 
     def test_salida_valida(self):
         self.assertEqual(self.errores(), [])
+
+    def test_robots_anuncia_el_sitemap_publicado(self):
+        robots = self.raiz / 'robots.txt'
+        robots.unlink()
+        self.assertEqual(self.errores(), ['Falta robots.txt en el sitio construido.'])
+        mapa = 'https://granjarentable.com/sitemap.xml'
+        for texto in ('', f'# Sitemap: {mapa}', f'User-agent: Sitemap: {mapa}',
+                      f'Sitemap: {mapa}.bak', 'Sitemap: /sitemap.xml'):
+            with self.subTest(texto=texto):
+                robots.write_text(texto)
+                self.assertEqual(self.errores(), [f'robots.txt no anuncia {mapa}'])
+        robots.write_text(f'\ufeffsItEmAp :  {mapa}  # principal\nSitemap: https://otro.example/mapa.xml\n',
+                          encoding='utf-8')
+        self.assertEqual(self.errores(), [])
+
+    def test_sitemap_incompleto_o_sin_entradas(self):
+        mapa = self.raiz / 'sitemap.xml'
+        mapa.write_text('<urlset>')
+        self.assertIn('XML del sitemap no válido', self.errores()[0])
+        mapa.write_text('<otro/>')
+        self.assertEqual(self.errores(), ['Falta el elemento urlset en el sitemap.'])
+        mapa.write_text('<urlset/>')
+        self.assertEqual(self.errores(), ['El sitemap no contiene entradas url.'])
+
+    def test_sitemap_exige_una_loc_por_entrada(self):
+        mapa = self.raiz / 'sitemap.xml'
+        inicio = '<loc>https://granjarentable.com/</loc>'
+        for valor in ('', '<loc/>', '<loc>  </loc>', inicio + '<loc>https://granjarentable.com/curso.html</loc>'):
+            with self.subTest(valor=valor):
+                mapa.write_text(f'<urlset><url>{inicio}</url><url>{valor}</url></urlset>')
+                self.assertEqual(self.errores(), ['La entrada 2 del sitemap debe tener un único elemento loc con texto.'])
+
+    def test_sitemap_distingue_paginas_de_extensiones_xml(self):
+        mapa = self.raiz / 'sitemap.xml'
+        mapa.write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:i="urn:imagen">'
+                        '<url><loc> https://granjarentable.com/ </loc>'
+                        '<i:image><i:loc>https://otro.example/foto.jpg</i:loc></i:image></url></urlset>')
+        self.assertEqual(self.errores(), [])
+
+    def test_sitemap_exige_url_absoluta_del_sitio(self):
+        mapa = self.raiz / 'sitemap.xml'
+        for url in ('/', 'http://granjarentable.com/', 'https://granjarentable.com.example/'):
+            with self.subTest(url=url):
+                mapa.write_text(f'<urlset><url><loc>{url}</loc></url></urlset>')
+                self.assertEqual(self.errores(), [f'URL fuera del sitio en el sitemap: {url}'])
 
     def test_sitemap_con_indice_de_directorio_y_pagina_ausente(self):
         mapa = self.raiz / 'sitemap.xml'
