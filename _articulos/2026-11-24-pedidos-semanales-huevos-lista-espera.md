@@ -30,7 +30,7 @@ Suma por separado los huevos recogidos, los que apartaste y los que destinaste a
 
 En este ejemplo, la semana más baja dejó 78 huevos, equivalentes a seis docenas completas y seis huevos. Si reservas 12 huevos como margen, el cupo baja a **cinco docenas fijas**. Los 12 son una decisión del ejemplo. Ajusta el margen según la variación de tu lote y lo que te costaría incumplir un pedido. Si la producción reciente cae por debajo de lo previsto, recalcula antes de confirmar la semana siguiente.
 
-[Descarga la plantilla de cupo semanal (Excel)](../descargas/cupo-semanal-huevos.xlsx). Incluye el ejemplo de arriba y una hoja en blanco. Introduce tus recuentos y el margen que quieras reservar; la hoja calcula cuántas docenas completas puedes planificar. Antes de confirmar, vuelve a contar lo que tienes disponible.
+[Descarga la plantilla de cupo semanal de huevos (Excel)](../descargas/cupo-semanal-huevos.xlsx). Incluye el ejemplo de arriba y una hoja en blanco. Introduce tus recuentos y el margen que quieras reservar; la hoja calcula cuántas docenas completas puedes planificar. Antes de confirmar, vuelve a contar lo que tienes disponible.
 
 ## Reserva primero y ofrece sobrantes al cerrar
 

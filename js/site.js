@@ -559,11 +559,11 @@
     } else {
       a.href = url;
       a.removeAttribute("aria-disabled");
-      a.textContent = "Descargar para Android";
       if (/\.apk(?:$|\?)/i.test(url)) {
         var nombre = url.split("/").pop().split("?")[0] || "registro-pollos.apk";
         a.setAttribute("download", nombre);
       } else {
+        a.textContent = "Descargar para Android";
         a.removeAttribute("download");
       }
     }

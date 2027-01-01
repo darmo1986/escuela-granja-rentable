@@ -34,6 +34,7 @@ textarea{resize:vertical;min-height:60px}
 .row{display:flex;gap:8px}.row>*{flex:1}
 button.btn{background:var(--v);color:#fff;border:0;border-radius:9px;padding:11px 14px;font-size:16px;margin:8px 4px 8px 0;cursor:pointer}
 button.btn.sec{background:#fff;color:var(--vc);border:1.5px solid var(--v)}
+.copia-seguridad button.btn.sec{display:inline-block}
 button.btn.dan{background:#fff;color:var(--rojo);border:1.5px solid var(--rojo)}
 button.btn.peq{padding:6px 10px;font-size:14px;margin:4px 4px 4px 0}
 .aviso{background:#fff8e1;border-left:5px solid var(--av);padding:10px;border-radius:8px;margin:8px 0}
@@ -95,13 +96,13 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <div class="row"><div><label for="n-linea">Nueva línea</label><input id="n-linea" placeholder="Ej: Línea camperas 1"></div>
 <div><label for="n-color">Su color</label><input id="n-color" type="color" value="#d32f2f" style="height:44px"></div></div>
 <button class="btn sec" onclick="guardarLinea()">Añadir línea</button></div>
-<div class="card"><h3>💾 Copia de seguridad</h3>
+<div class="card copia-seguridad"><h3>💾 Copia de seguridad</h3>
 <p style="font-size:14px">Tus datos se guardan en este navegador. Descarga una copia de vez en cuando por si cambias de móvil.</p>
 <button class="btn sec" onclick="descargarCopia()">⬇️ Descargar copia (JSON)</button>
 <label for="imp" style="margin-top:8px">Recuperar copia</label><input id="imp" type="file" aria-describedby="estadoCopia" accept=".json" disabled>
 <div id="confirmarCopia" class="aviso" hidden role="group" aria-label="Confirmar recuperación de la copia">
 <p id="aviso-reemplazar"><strong>Recuperar esta copia reemplazará tus datos actuales.</strong> No se mezclarán con los del archivo. Puedes descargar una copia de lo que tienes ahora antes de continuar.</p>
-<button id="copiaDescargar" type="button" class="btn sec">Descargar copia actual</button>
+<button id="copiaDescargar" type="button" class="btn sec">Descargar copia actual (JSON)</button>
 <button id="copiaCancelar" type="button" class="btn sec">Cancelar</button>
 <button id="copiaConfirmar" type="button" aria-describedby="aviso-reemplazar" class="btn dan">Reemplazar datos</button>
 </div>
