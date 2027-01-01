@@ -200,7 +200,7 @@
 </select></label>
 <label>Aves<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
 <label data-kg hidden>Kilos por pollo<input name="kg" type="number" min="0.1" step="0.1" inputmode="decimal" value="2.5"></label>
-<button class="btn gold" type="submit">Calcular espacio</button>
+<button class="btn gold" type="submit">Calcular espacio para las aves</button>
 <p id="calc-espacio-out" class="calc-out" role="status"></p>
 </form>
 </section>
@@ -244,7 +244,7 @@
 <label>Kilos usados<input name="kg" type="number" min="0" step="0.1" inputmode="decimal" required></label>
 <label>Huevos enteros<input name="huevos" type="number" min="0" step="1" inputmode="numeric" value="0"></label>
 <label>Kilos producidos<input name="carne" type="number" min="0" step="0.1" inputmode="decimal" value="0"></label>
-<p class="split"><button class="btn gold" type="submit">Calcular coste</button> <button class="btn sec" type="button" id="calc-alimento-ejemplo">Cargar números de prueba</button></p>
+<p class="split"><button class="btn gold" type="submit">Calcular coste del pienso</button> <button class="btn sec" type="button" id="calc-alimento-ejemplo">Probar el coste del pienso con un ejemplo</button></p>
 <p id="calc-alimento-out" class="calc-out" role="status"></p>
 </form>
 <p>La guía de la ración es <a href="blog/alimentacion-gallinas-ponedoras.html">qué comen las ponedoras</a>. El lote de engorde, con la ficha de L01 y sin tarifa, está en <a href="blog/cuanto-cuesta-criar-100-pollos-engorde.html">cuánto cuesta criar 100 pollos</a>.</p>
@@ -259,7 +259,7 @@
 <label>Precio del saco B<input name="precioB" type="number" min="0" step="0.01" inputmode="decimal" required></label>
 <label>Kilos del saco B<input name="kgB" type="number" min="0.1" step="0.1" inputmode="decimal" required></label>
 <label>Kilos que vas a gastar, si ya los sabes<input name="usados" type="number" min="0" step="0.1" inputmode="decimal" value="0"></label>
-<p class="split"><button class="btn gold" type="submit">Comparar sacos</button> <button class="btn sec" type="button" id="calc-sacos-ejemplo">Cargar números de prueba</button></p>
+<p class="split"><button class="btn gold" type="submit">Comparar el coste por kilo</button> <button class="btn sec" type="button" id="calc-sacos-ejemplo">Comparar dos sacos de ejemplo</button></p>
 <p id="calc-sacos-out" class="calc-out" role="status"></p>
 </form>
 <p>La prueba usa 10 por 20 kg y 18 por 40 kg. Sale 0,50 y 0,45 por kilo. Con 25 kg gastados, 12,50 y 11,25. Son números para ver la división, no una oferta.</p>
@@ -271,7 +271,7 @@
 <label>Pienso disponible (kg)<input name="disponible" type="number" min="0" step="any" inputmode="decimal" required></label>
 <label>Gasto diario del lote (kg)<input name="diario" type="number" min="0" step="any" inputmode="decimal" required></label>
 <label>Días que quieres cubrir al hacer el pedido<input name="plazo" type="number" min="1" step="1" inputmode="numeric" required></label>
-<p class="split"><button class="btn gold" type="submit">Calcular cuándo pedir</button></p>
+<p class="split"><button class="btn gold" type="submit">Calcular cuándo pedir pienso</button></p>
 <p id="calc-reserva-out" class="calc-out" role="status"></p>
 </form>
 <p>¿Todavía no sabes cuántos kilos gasta tu lote? <a href="blog/cuanto-dura-un-saco-de-pienso.html">Mide una semana y sigue el ejemplo de los sacos de 20 y 25 kg.</a></p>
@@ -289,7 +289,7 @@
 <option value="oca">Oca o ganso (30 días)</option>
 </select></label>
 <label>Día en que pones los huevos<input name="fecha" type="date" required></label>
-<button class="btn gold" type="submit">Calcular fecha</button>
+<button class="btn gold" type="submit">Estimar fecha de nacimiento</button>
 <p id="calc-eclosion-out" class="calc-out" role="status"></p>
 <button class="btn sec" type="button" id="calc-eclosion-calendario" aria-describedby="ayuda-calendario" hidden>Descargar estas fechas en calendario (.ics)</button>
 <p id="ayuda-calendario" class="fine">El archivo incluye tres eventos de día completo: inicio, fin de volteo y nacimiento orientativo. Descárgalo e impórtalo en tu calendario; esta web no accede a tu cuenta ni programa avisos por sí sola.</p>
@@ -308,7 +308,7 @@
 </select></label>
 <label>Aves<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
 <label>Temperatura ambiente (°C)<input name="temp" type="number" min="0" max="45" step="0.5" inputmode="decimal" value="21"></label>
-<button class="btn gold" type="submit">Calcular agua</button>
+<button class="btn gold" type="submit">Estimar consumo diario de agua</button>
 <p id="calc-agua-out" class="calc-out" role="status"></p>
 <p class="fine">El depósito recomendado guarda tres días de consumo, por si un día no puedes rellenar. El pato además salpica y ensucia agua junto al bebedero: la cifra es lo que bebe y desperdicia ahí, no el agua de baño.</p>
 </form>
@@ -327,7 +327,7 @@
 </select></label>
 <label>Aves<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
 <label>Temperatura ambiente (°C)<input name="temp" type="number" min="0" max="45" step="0.5" inputmode="decimal" value="21"></label>
-<button class="btn gold" type="submit">Calcular depósito</button>
+<button class="btn gold" type="submit">Calcular capacidad del depósito</button>
 <p id="calc-deposito-out" class="calc-out" role="status"></p>
 <p class="fine">El tamaño mostrado es la reserva de tres días ya redondeada al tamaño comercial. Si tu lote bebe más por calor, la calculadora lo tiene en cuenta con la temperatura. La guía explica qué material y qué cuidados mirar antes de comprar.</p>
 </form>

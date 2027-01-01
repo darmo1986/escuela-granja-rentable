@@ -1,0 +1,557 @@
+ruta	estado	tipo	enlaces HTML	botones HTML	desplegables HTML	selección amplia HTML	sin texto ni alternativa HTML	CTA visibles 1280	CTA visibles 390	grupos repetidos HTML main	grupos repetidos HTML propuesta	coincidencias que permanecen (revisar en contexto)	rótulos corregidos
+/	Sitemap	HTML	164	23	0	136	0	111	107	1	1	«pausar»	0
+/404.html	Noindex	HTML	67	5	0	37	0	25	19	0	0	—	0
+/app-codornices/carne/	Sitemap	HTML	9	13	6	23	0	8	8	0	0	—	0
+/app-codornices/huevos/	Sitemap	HTML	9	13	6	23	0	8	8	0	0	—	0
+/app-gallinas/	Sitemap	HTML	8	22	0	26	0	13	13	1	1	«cancelar»	0
+/app.html	Sitemap	HTML	102	5	5	60	0	46	40	3	1	«cómo empezar»	4
+/app/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/aviso-legal.html	Sitemap	HTML	67	4	0	34	0	22	16	0	0	—	0
+/ayudas/	Sitemap	HTML	97	5	0	49	0	36	30	0	0	—	0
+/blog/	Sitemap	Índice	123	5	0	67	0	55	49	1	1	Lectura por tarjeta	0
+/blog/NOTICIAS.html	Fuera del sitemap	Manual	1	0	0	0	0	0	0	0	0	—	0
+/blog/acaros-piojos-cama-humeda.html	Sitemap	Artículo	98	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/agua-gallinas-ponedoras-bebederos.html	Sitemap	Artículo	154	6	1	54	0	39	33	1	1	Lectura por tarjeta	0
+/blog/agua-gallinas-ponedoras.html	Sitemap	Artículo	96	8	1	52	0	38	32	1	1	Lectura por tarjeta	0
+/blog/agua-pollos-engorde-bebederos-manejo.html	Sitemap	Artículo	93	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/agua-verano-gallinas-calidad-cantidad.html	Sitemap	Artículo	94	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/ajo-cebolla-gallinas-limites.html	Sitemap	Artículo	94	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/alimentacion-aves-edades-mezcladas.html	Sitemap	Artículo	98	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/alimentacion-gallinas-ponedoras.html	Sitemap	Artículo	116	9	1	55	0	41	35	1	1	Lectura por tarjeta	0
+/blog/alimentacion-gallinas-por-etapas.html	Sitemap	Artículo	153	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/alimentacion-gallos-adultos.html	Sitemap	Artículo	98	6	1	50	0	38	32	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/alimentacion-pollos-engorde-fases.html	Sitemap	Artículo	100	6	1	50	0	38	32	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/alimentacion.html	Sitemap	Categoría	238	5	0	145	0	133	127	4	4	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/alimento-casero-vs-balanceado.html	Sitemap	Artículo	106	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/almacenar-pienso-gallinas.html	Sitemap	Artículo	97	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/aspergilosis-aves.html	Sitemap	Artículo	119	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	Sitemap	Artículo	125	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	Sitemap	Artículo	108	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-cercados-altura-materiales-seguridad.html	Sitemap	Artículo	130	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	Sitemap	Artículo	109	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	Sitemap	Artículo	109	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	Sitemap	Artículo	115	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	Sitemap	Artículo	116	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	Sitemap	Artículo	114	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	Sitemap	Artículo	133	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	Sitemap	Artículo	127	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	Sitemap	Artículo	115	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	Sitemap	Artículo	113	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-inversion-inicial-costes-margen-real.html	Sitemap	Artículo	108	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	Sitemap	Artículo	111	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	Sitemap	Artículo	110	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	Sitemap	Artículo	109	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	Sitemap	Artículo	112	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	Sitemap	Artículo	110	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	Sitemap	Artículo	109	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/azolla-aves.html	Sitemap	Artículo	113	7	1	55	0	43	37	1	1	Lectura por tarjeta	0
+/blog/bioseguridad-10-puntos-granja.html	Sitemap	Artículo	115	6	1	56	0	44	38	1	1	Lectura por tarjeta	0
+/blog/botiquin-gallinero-que-tener.html	Sitemap	Artículo	89	7	1	48	0	38	33	1	1	Lectura por tarjeta	0
+/blog/brinsea-ecoglow-600-placa-calor-pollitos.html	Sitemap	Artículo	92	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/bronquitis-infecciosa-gallinas.html	Sitemap	Artículo	121	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/buche-agrio-impactado-revisarlo.html	Sitemap	Artículo	90	6	1	45	0	35	30	1	1	Lectura por tarjeta	0
+/blog/calcio-grit-gallinas-diferencias.html	Sitemap	Artículo	97	7	1	51	0	39	33	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	Sitemap	Artículo	115	7	1	60	0	50	45	1	1	Lectura por tarjeta	0
+/blog/calendario-vacunacion-gallinas.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/calor-tropical-amoniaco-gallinero.html	Sitemap	Artículo	106	6	1	55	0	43	37	1	1	Lectura por tarjeta	0
+/blog/cascara-huevos-blandos-rotos.html	Sitemap	Artículo	122	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/coccidiosis-pollitos.html	Sitemap	Artículo	90	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-10-errores-principiantes-primer-lote.html	Sitemap	Artículo	106	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-agua-bebederos.html	Sitemap	Artículo	101	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/codornices-alimentacion-por-etapas.html	Sitemap	Artículo	106	7	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-alojamiento-seguro.html	Sitemap	Artículo	111	6	1	54	0	42	36	1	1	Lectura por tarjeta	0
+/blog/codornices-calor-frio-ventilacion.html	Sitemap	Artículo	95	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	Sitemap	Artículo	117	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	Sitemap	Artículo	100	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-costes-reales-margen-huevos-estuche.html	Sitemap	Artículo	112	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-cuarentena-bioseguridad.html	Sitemap	Artículo	97	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	Sitemap	Artículo	109	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	Sitemap	Artículo	117	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	Sitemap	Artículo	111	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-grupos-picaje.html	Sitemap	Artículo	97	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	Sitemap	Artículo	116	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	Sitemap	Artículo	111	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	Sitemap	Artículo	111	7	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-limpieza-cama.html	Sitemap	Artículo	96	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	Sitemap	Artículo	116	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	Sitemap	Artículo	107	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-no-ponen-causas.html	Sitemap	Artículo	94	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	Sitemap	Artículo	105	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-ponedoras-cuidados.html	Sitemap	Artículo	142	6	1	55	0	43	37	1	1	Lectura por tarjeta	0
+/blog/codornices-primeros-siete-dias.html	Sitemap	Artículo	105	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	Sitemap	Artículo	109	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	Sitemap	Artículo	117	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	Sitemap	Artículo	102	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-senales-enfermedad.html	Sitemap	Artículo	98	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	Sitemap	Artículo	109	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	Sitemap	Artículo	103	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	Sitemap	Artículo	100	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/cojera-gallinas-causas-revision.html	Sitemap	Artículo	90	6	1	45	0	35	30	1	1	Lectura por tarjeta	0
+/blog/colera-aviar-gallinas.html	Sitemap	Artículo	118	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/colibacilosis-aves.html	Sitemap	Artículo	122	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/comedero-para-pollitos-como-elegir.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/como-elegir-incubadora.html	Sitemap	Artículo	100	8	1	53	0	39	33	1	1	Lectura por tarjeta	0
+/blog/comprar-huevos-fertiles-envio.html	Sitemap	Guía autónoma	66	4	0	37	0	25	19	0	0	—	2
+/blog/conejos-10-errores-principiantes-granja-conejos.html	Sitemap	Artículo	108	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	Sitemap	Artículo	112	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	Sitemap	Artículo	113	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	Sitemap	Artículo	108	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	Sitemap	Artículo	100	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	Sitemap	Artículo	116	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	Sitemap	Artículo	116	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	Sitemap	Artículo	114	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	Sitemap	Artículo	116	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	Sitemap	Artículo	100	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	Sitemap	Artículo	109	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	Sitemap	Artículo	114	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	Sitemap	Artículo	114	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	Sitemap	Artículo	106	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	Sitemap	Artículo	105	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	Sitemap	Artículo	110	6	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	Sitemap	Artículo	101	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	Sitemap	Artículo	101	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	Sitemap	Artículo	106	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/construir-gallinero-casero.html	Sitemap	Artículo	98	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/conversion-alimenticia-pollos-engorde.html	Sitemap	Artículo	97	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/copas-lilclucker-bebedero-montaje-presion.html	Sitemap	Artículo	90	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/coriza-infecciosa-moquillo-ojos.html	Sitemap	Artículo	92	6	1	45	0	35	30	1	1	Lectura por tarjeta	0
+/blog/corral-anti-depredadores.html	Sitemap	Artículo	95	7	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/coste-mantener-10-gallinas.html	Sitemap	Artículo	93	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/costo-granja-avicola.html	Sitemap	Artículo	101	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/criar-codornices-desde-cero.html	Sitemap	Artículo	156	7	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/criar-gallinas-ponedoras-primer-huevo.html	Sitemap	Artículo	128	7	1	54	0	44	39	1	1	Lectura por tarjeta	0
+/blog/criar-pollitos-30-dias.html	Sitemap	Artículo	104	8	1	52	0	38	32	1	1	Lectura por tarjeta	0
+/blog/cuantas-gallinas-necesito-vivir-huevos.html	Sitemap	Artículo	104	7	1	53	0	43	38	1	1	Lectura por tarjeta	0
+/blog/cuantas-gallinas-para-30-huevos.html	Sitemap	Artículo	98	6	1	54	0	42	36	1	1	Lectura por tarjeta	0
+/blog/cuanto-cuesta-criar-100-pollos-engorde.html	Sitemap	Artículo	100	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/cuanto-cuesta-montar-granja-gallinas.html	Sitemap	Artículo	118	7	1	56	0	46	41	2	2	Lectura por tarjeta · «mapa»	0
+/blog/cuanto-cuesta-producir-docena-huevos.html	Sitemap	Artículo	145	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/cuanto-dura-un-saco-de-pienso.html	Sitemap	Artículo	100	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/cuantos-nidales-para-gallinas.html	Sitemap	Guía autónoma	66	4	0	36	0	24	18	0	0	—	0
+/blog/cuarentena-gallinas-nuevas.html	Sitemap	Artículo	104	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/cucaracha-dubia.html	Sitemap	Artículo	100	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/cuidados-codornices.html	Sitemap	Categoría	171	5	0	98	0	86	80	1	1	Lectura por tarjeta	0
+/blog/densidad-pollos-engorde-metro.html	Sitemap	Artículo	95	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/dos-gallos-gallinero.html	Sitemap	Artículo	94	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/elegir-gallo-reproductor.html	Sitemap	Artículo	96	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/empezar-con-10-gallinas-ponedoras.html	Sitemap	Artículo	132	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/enfermedad-marek-gallinas.html	Sitemap	Artículo	115	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/enfermedad-newcastle-gallinas.html	Sitemap	Artículo	117	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/enfermedades-comunes-gallinas.html	Sitemap	Artículo	115	7	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/enriquecimiento-gallinero-aburrimiento.html	Sitemap	Artículo	96	6	1	50	0	38	32	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/errores-pollitos-al-nacer.html	Sitemap	Artículo	96	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/espolones-gallo-cuidado-recorte.html	Sitemap	Artículo	91	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/farm-innovators-hb-60p-bebedero-calefactable.html	Sitemap	Artículo	91	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/forraje-hidroponico-gallinas.html	Sitemap	Artículo	100	7	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/forraje-verde-hidroponico.html	Sitemap	Artículo	104	7	1	55	0	43	37	1	1	Lectura por tarjeta	0
+/blog/fotoperiodo-gallinas-ponedoras.html	Sitemap	Artículo	101	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/frio-pollos-engorde-calor-manejo.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallina-clueca-quitar-cluequez.html	Sitemap	Artículo	109	7	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/gallina-clueca-vs-incubadora.html	Sitemap	Artículo	103	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/gallinas-criollas.html	Sitemap	Artículo	97	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallinas-de-guinea-pintadas.html	Sitemap	Artículo	109	7	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/gallinas-invierno-frio-luz-agua.html	Sitemap	Artículo	98	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallinas-ponedoras.html	Sitemap	Categoría	207	5	0	122	0	110	104	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/gallinas-por-gallo.html	Sitemap	Artículo	95	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallinas-solo-maiz.html	Sitemap	Artículo	98	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallinero-casero-medidas-plano-errores.html	Sitemap	Artículo	116	6	1	47	0	37	32	1	1	Lectura por tarjeta	0
+/blog/gallo-agresivo-personas.html	Sitemap	Artículo	93	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallo-necesario-huevos.html	Sitemap	Artículo	96	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/gallo-revision-salud.html	Sitemap	Artículo	95	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/gallo-viejo-relevo-reproductor.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallos-calor-verano.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallos-frio-invierno.html	Sitemap	Artículo	94	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gallos.html	Sitemap	Categoría	124	5	0	69	0	57	51	1	1	Lectura por tarjeta	0
+/blog/gansos-10-errores-principiantes-primer-lote.html	Sitemap	Artículo	108	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	Sitemap	Artículo	111	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	Sitemap	Artículo	108	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	Sitemap	Artículo	109	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	Sitemap	Artículo	107	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	Sitemap	Artículo	101	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	Sitemap	Artículo	101	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	Sitemap	Artículo	115	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	Sitemap	Artículo	115	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	Sitemap	Artículo	102	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	Sitemap	Artículo	111	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	Sitemap	Artículo	106	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	Sitemap	Artículo	117	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	Sitemap	Artículo	118	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	Sitemap	Artículo	117	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	Sitemap	Artículo	101	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	Sitemap	Artículo	107	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	Sitemap	Artículo	114	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	Sitemap	Artículo	100	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gastos-gallinero-registro-simple.html	Sitemap	Artículo	93	6	1	50	0	38	32	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/govee-h5075-higrometro-bluetooth-limites.html	Sitemap	Artículo	91	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/grandpas-feeders-comedero-pedal-guia.html	Noindex	Artículo	85	6	0	49	0	37	31	1	1	Lectura por tarjeta	0
+/blog/grillo-domestico-acheta.html	Sitemap	Artículo	105	6	1	54	0	42	36	1	1	Lectura por tarjeta	0
+/blog/gripe-aviar-gallinas.html	Sitemap	Artículo	123	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/guia-completa-codornices-rentabilidad-negocio.html	Sitemap	Artículo	112	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/guia-completa-cria-avestruces.html	Sitemap	Artículo	136	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/guia-completa-cria-conejos-cunicultura.html	Sitemap	Artículo	109	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/guia-completa-cria-gansos-ocas.html	Sitemap	Artículo	110	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/guia-completa-cria-patos.html	Sitemap	Artículo	137	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/guia-completa-cria-pavos.html	Sitemap	Artículo	133	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/gumboro-pollitos.html	Sitemap	Artículo	118	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/gusano-de-la-harina.html	Sitemap	Artículo	114	7	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/harris-farms-nurture-right-360-guia.html	Sitemap	Artículo	93	6	1	54	0	42	36	1	1	Lectura por tarjeta	0
+/blog/huevos-azules-verdes-razas.html	Sitemap	Artículo	102	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/huevos-codorniz-recoger-limpiar-conservar.html	Sitemap	Artículo	93	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/huevos-doble-yema-raros.html	Sitemap	Artículo	97	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/huevos-fertiles-guardar-antes-incubar.html	Sitemap	Artículo	91	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/huevos-sobrantes-que-hacer.html	Sitemap	Artículo	102	6	1	51	0	39	33	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/huevos-sucios-evitar-limpiar.html	Sitemap	Artículo	94	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/incubacion-dia-a-dia.html	Sitemap	Artículo	100	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/incubacion.html	Sitemap	Categoría	159	5	0	93	0	81	75	1	1	Lectura por tarjeta	0
+/blog/incubadora-casera-como-hacerla-y-que-funcione.html	Sitemap	Artículo	173	7	1	70	0	57	51	1	1	Lectura por tarjeta	0
+/blog/introducir-gallo-nuevo.html	Sitemap	Artículo	94	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/juntar-pollitas-gallinas-adultas.html	Sitemap	Artículo	102	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/langosta-migratoria.html	Sitemap	Artículo	113	6	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/laringotraqueitis-gallinas.html	Sitemap	Artículo	119	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/larva-mosca-domestica.html	Sitemap	Artículo	102	6	1	54	0	42	36	1	1	Lectura por tarjeta	0
+/blog/leer-etiqueta-pienso-aves.html	Sitemap	Artículo	103	6	1	55	0	43	37	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/lenteja-de-agua-lemna.html	Sitemap	Artículo	111	6	1	56	0	44	38	1	1	Lectura por tarjeta	0
+/blog/levante-pollitas-0-18-semanas.html	Sitemap	Artículo	97	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/limpiar-desinfectar-incubadora-tandas.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/lombrices-gallinas.html	Sitemap	Artículo	102	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/lombriz-roja-californiana.html	Sitemap	Artículo	103	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/malla-land-guard-media-pulgada-gallinero.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/manna-pro-fresh-flakes-cama-pino-aves.html	Sitemap	Artículo	91	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/margen-docena-recogida-reparto.html	Sitemap	Artículo	90	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/mejores-razas-gallinas-ponedoras.html	Sitemap	Artículo	101	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/mezclar-pienso-maiz-proporciones.html	Sitemap	Artículo	98	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/micoplasmosis-aviar.html	Sitemap	Artículo	118	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/moringa-para-aves.html	Sitemap	Artículo	113	7	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/mosca-soldado-negra.html	Sitemap	Artículo	105	7	1	54	0	42	36	1	1	Lectura por tarjeta	0
+/blog/muda-gallinas-otono.html	Sitemap	Artículo	91	7	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/negocio-gallinas-ornamentales.html	Sitemap	Artículo	98	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/negocio-gallinaza-compostada.html	Sitemap	Artículo	97	7	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/negocio-gallos-exposicion.html	Sitemap	Artículo	98	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/negocio-incubacion-por-encargo.html	Sitemap	Artículo	98	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/negocio-kits-gallineros.html	Sitemap	Artículo	97	6	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/negocio-talleres-visitas-gallinas.html	Sitemap	Artículo	95	7	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/negocio-venta-huevos-consumo.html	Sitemap	Artículo	100	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/negocio-venta-huevos-fertiles.html	Sitemap	Artículo	95	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/negocio-venta-pollitas-recria.html	Sitemap	Artículo	95	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/negocio-venta-pollitos-genetica.html	Sitemap	Artículo	99	6	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/negocios-con-gallinas.html	Sitemap	Categoría	193	5	0	115	0	103	97	3	3	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/nidos-gallinas-ponedoras.html	Sitemap	Artículo	104	6	1	56	0	44	38	1	1	Lectura por tarjeta	0
+/blog/ovoscopia-huevos-fertilizados.html	Sitemap	Artículo	91	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pagina-10.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-11.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-12.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-13.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-14.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-15.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-16.html	Sitemap	Paginación	121	5	0	68	0	56	50	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/pagina-17.html	Sitemap	Paginación	118	5	0	66	0	54	48	1	1	Lectura por tarjeta	0
+/blog/pagina-18.html	Sitemap	Paginación	118	5	0	66	0	54	48	1	1	Lectura por tarjeta	0
+/blog/pagina-19.html	Sitemap	Paginación	118	5	0	66	0	54	48	1	1	Lectura por tarjeta	0
+/blog/pagina-2.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-20.html	Sitemap	Paginación	118	5	0	66	0	54	48	2	2	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/pagina-21.html	Sitemap	Paginación	118	5	0	66	0	54	48	1	1	Lectura por tarjeta	0
+/blog/pagina-22.html	Sitemap	Paginación	118	5	0	66	0	54	48	1	1	Lectura por tarjeta	0
+/blog/pagina-23.html	Sitemap	Paginación	118	5	0	67	0	55	49	1	1	Lectura por tarjeta	0
+/blog/pagina-24.html	Sitemap	Paginación	118	5	0	66	0	54	48	1	1	Lectura por tarjeta	0
+/blog/pagina-25.html	Sitemap	Paginación	117	5	0	65	0	53	47	1	1	Lectura por tarjeta	0
+/blog/pagina-3.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-4.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-5.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-6.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-7.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-8.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/pagina-9.html	Sitemap	Paginación	121	5	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	Sitemap	Artículo	131	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	Sitemap	Artículo	128	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	Sitemap	Artículo	117	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	Sitemap	Artículo	110	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-costes-margen-engorde-carne-desplumado.html	Sitemap	Artículo	109	7	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/patos-costes-margen-venta-huevos-pato.html	Sitemap	Artículo	108	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	Sitemap	Artículo	115	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	Sitemap	Artículo	113	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-errores-comunes-agua-pienso-cama.html	Sitemap	Artículo	114	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-espacio-refugio-cercados-depredadores.html	Sitemap	Artículo	112	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	Sitemap	Artículo	111	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	Sitemap	Artículo	108	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	Sitemap	Artículo	113	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	Sitemap	Artículo	112	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	Sitemap	Artículo	113	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	Sitemap	Artículo	142	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	Sitemap	Artículo	141	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	Sitemap	Artículo	111	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	Sitemap	Artículo	109	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	Sitemap	Artículo	129	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	Sitemap	Artículo	149	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	Sitemap	Artículo	116	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	Sitemap	Artículo	113	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	Sitemap	Artículo	111	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-costes-reales-margen-lote-navidad.html	Sitemap	Artículo	107	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	Sitemap	Artículo	121	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-errores-principiantes-primer-lote.html	Sitemap	Artículo	113	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	Sitemap	Artículo	124	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	Sitemap	Artículo	112	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	Sitemap	Artículo	113	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	Sitemap	Artículo	111	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	Sitemap	Artículo	129	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	Sitemap	Artículo	115	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	Sitemap	Artículo	113	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	Sitemap	Artículo	108	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	Sitemap	Artículo	110	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	Sitemap	Artículo	109	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	Sitemap	Artículo	113	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/pedidos-semanales-huevos-lista-espera.html	Sitemap	Artículo	95	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/peso-pollos-engorde-seguimiento.html	Sitemap	Artículo	91	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/picaje-ponedoras.html	Sitemap	Artículo	111	6	1	55	0	43	37	1	1	Lectura por tarjeta	0
+/blog/pienso-casero-gallinas-ponedoras.html	Sitemap	Artículo	127	7	1	57	0	47	42	1	1	Lectura por tarjeta	0
+/blog/pienso-iniciador-pollitos.html	Sitemap	Artículo	105	6	1	55	0	43	37	1	1	Lectura por tarjeta	0
+/blog/piojos-acaro-rojo-tabla.html	Sitemap	Artículo	93	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/pollo-engorde-semana-a-semana-peso-consumo-conversion.html	Sitemap	Artículo	142	6	1	84	0	74	69	1	1	Lectura por tarjeta	0
+/blog/pollos-de-engorde.html	Sitemap	Categoría	211	5	0	125	0	113	107	1	1	Lectura por tarjeta	0
+/blog/por-que-canta-gallo.html	Sitemap	Artículo	94	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	Sitemap	Artículo	150	7	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/por-que-no-nacen-errores-incubacion.html	Sitemap	Artículo	125	7	1	58	0	46	40	1	1	Lectura por tarjeta	0
+/blog/precio-huevo-5-negocios.html	Sitemap	Artículo	102	7	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/primer-huevo-pollitas-que-esperar.html	Sitemap	Artículo	93	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	Sitemap	Artículo	139	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/proteina.html	Sitemap	Artículo	134	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	Sitemap	Artículo	160	6	1	51	0	41	36	0	0	—	0
+/blog/pullorosis-tifosis-salmonela.html	Sitemap	Artículo	124	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/que-tiene-mi-gallina-guia-sintomas.html	Sitemap	Artículo	206	7	1	51	0	41	36	1	1	Lectura por tarjeta	0
+/blog/ratas-gallinero-control-seguro.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/razas-pollos-engorde-cobb-ross-camperos.html	Sitemap	Artículo	91	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/reducir-desperdicio-pienso.html	Sitemap	Artículo	105	6	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/registros-granja-avicola.html	Sitemap	Artículo	101	6	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/renovar-lotes-ponedoras-pollos-engorde.html	Sitemap	Artículo	102	6	1	53	0	41	35	1	1	Lectura por tarjeta	0
+/blog/reposicion-descarte-tras-muda.html	Sitemap	Artículo	100	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/sacrificio-pollos-engorde-casa.html	Sitemap	Artículo	91	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/salud.html	Sitemap	Categoría	287	5	0	179	0	167	161	4	4	Lectura por tarjeta · Miniaturas con el mismo alt	0
+/blog/sexado-pollitos-gallo-gallina.html	Sitemap	Artículo	92	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/sobras-cocina-gallinas.html	Sitemap	Artículo	94	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/supergusano-zophobas.html	Sitemap	Artículo	107	6	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/temperatura-humedad-incubar.html	Sitemap	Artículo	99	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/ultimos-dias-incubacion-eclosion.html	Sitemap	Artículo	95	6	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/vacio-sanitario-gallinero.html	Sitemap	Artículo	101	6	1	55	0	43	37	1	1	Lectura por tarjeta	0
+/blog/ventilacion-amoniaco-gallinero.html	Sitemap	Artículo	115	6	1	56	0	44	38	1	1	Lectura por tarjeta	0
+/blog/viruela-aviar-gallinas.html	Sitemap	Artículo	119	7	1	52	0	40	34	1	1	Lectura por tarjeta	0
+/blog/vitaminas-suplementos-gallinas.html	Sitemap	Artículo	101	7	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/blog/volteo-huevos-incubadora.html	Sitemap	Artículo	93	6	1	50	0	38	32	1	1	Lectura por tarjeta	0
+/blog/yema-naranja-que-darles.html	Sitemap	Artículo	96	7	1	51	0	39	33	1	1	Lectura por tarjeta	0
+/calculadora-agua.html	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/calculadora-deposito.html	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/calculadora-eclosion.html	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/calculadora-espacio.html	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/calculadora-pienso.html	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/calculadora.html	Sitemap	HTML	71	9	1	44	0	31	25	0	0	—	3
+/calculadora/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/calculadoras.html	Sitemap	HTML	79	14	0	52	0	39	33	2	0	—	9
+/comparativas.html	Sitemap	HTML	63	4	0	34	0	22	16	0	0	—	0
+/concurso.html	Noindex	HTML	59	4	0	34	0	22	16	0	0	—	0
+/condiciones-venta.html	Sitemap	HTML	71	4	0	34	0	22	16	0	0	—	0
+/contacto.html	Sitemap	HTML	86	5	0	35	0	23	17	0	0	—	0
+/contenedores-agua.html	Sitemap	HTML	65	4	0	36	0	24	18	0	0	—	0
+/cookies.html	Sitemap	HTML	65	4	0	34	0	22	16	0	0	—	0
+/criaderos.html	Sitemap	HTML	522	5	0	415	0	402	395	1	1	«avisar de un cambio»	0
+/cuenta.html	Noindex	HTML	61	4	0	34	0	23	17	0	0	—	0
+/curso.html	Sitemap	HTML	87	4	0	54	0	37	31	0	0	—	0
+/curso/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/datos-del-lote/	Sitemap	HTML	97	10	6	52	0	37	31	0	0	—	1
+/descargas/	Sitemap	HTML	79	4	0	51	0	39	33	3	0	—	10
+/ebooks.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/ebooks/	Sitemap	HTML	90	11	8	66	0	47	41	3	3	«abrir la muestra en pdf para ampliar o imprimir» · «pagar con tarjeta» · «ver dos páginas de muestra»	0
+/enfermedades.html	Sitemap	HTML	68	12	1	46	0	33	28	0	0	—	0
+/enfermedades/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/enfermedades/acaro-rojo.html	Sitemap	Ficha manual	75	4	1	37	0	25	20	0	0	—	0
+/enfermedades/bronquitis.html	Noindex	Ficha manual	64	4	1	35	0	23	18	0	0	—	0
+/enfermedades/carencias.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/enfermedades/categoria/carencias.html	Noindex	HTML	64	4	1	36	0	23	18	0	0	—	0
+/enfermedades/categoria/digestivas.html	Noindex	HTML	64	4	1	36	0	23	18	0	0	—	0
+/enfermedades/categoria/parasitarias.html	Noindex	HTML	65	4	1	35	0	22	17	0	0	—	0
+/enfermedades/categoria/patas.html	Noindex	HTML	64	4	1	36	0	23	18	0	0	—	0
+/enfermedades/categoria/pollitos.html	Noindex	HTML	64	4	1	36	0	23	18	0	0	—	0
+/enfermedades/categoria/puesta.html	Noindex	HTML	64	4	1	36	0	23	18	0	0	—	0
+/enfermedades/categoria/respiratorias.html	Noindex	HTML	64	4	1	35	0	22	17	0	0	—	0
+/enfermedades/categoria/viricas.html	Noindex	HTML	64	4	1	36	0	23	18	0	0	—	0
+/enfermedades/coccidiosis.html	Sitemap	Ficha manual	73	4	1	37	0	25	20	0	0	—	0
+/enfermedades/coriza.html	Sitemap	Ficha manual	73	4	1	37	0	25	20	0	0	—	0
+/enfermedades/digestivas.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/enfermedades/gripe-aviar.html	Noindex	Ficha manual	63	4	1	35	0	23	18	0	0	—	0
+/enfermedades/huevo-retenido.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/enfermedades/lombrices.html	Noindex	Ficha manual	64	4	1	35	0	23	18	0	0	—	0
+/enfermedades/marek.html	Noindex	Ficha manual	63	4	1	35	0	23	18	0	0	—	0
+/enfermedades/micoplasma.html	Noindex	Ficha manual	64	4	1	35	0	23	18	0	0	—	0
+/enfermedades/newcastle.html	Noindex	Ficha manual	63	4	1	35	0	23	18	0	0	—	0
+/enfermedades/parte-observacion-lote.html	Noindex	Ficha manual	65	4	1	35	0	23	18	0	0	—	0
+/enfermedades/piojos.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/enfermedades/pododermatitis.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/enfermedades/pollitos.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/enfermedades/prolapso.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/enfermedades/sarna-patas.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/examen-final.html	Noindex	HTML	62	4	0	36	0	24	18	0	0	—	0
+/faq.html	Sitemap	HTML	111	5	20	76	0	44	38	1	1	«enlace a esta respuesta»	1
+/guia-empezar.html	Sitemap	HTML	83	4	0	42	0	30	24	0	0	—	0
+/guia-espacio.html	Sitemap	HTML	68	4	0	37	0	25	19	0	0	—	0
+/guia-incubadora.html	Sitemap	HTML	68	4	0	36	0	24	18	0	0	—	0
+/guias.html	Sitemap	HTML	98	5	0	72	0	60	54	0	0	—	0
+/hoja-registro-puesta.html	Sitemap	HTML	66	9	0	42	0	30	24	0	0	—	0
+/incubadora/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/juegos.html	Noindex	HTML	68	20	0	55	0	51	45	0	0	—	1
+/juegos/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l01/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l02/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l03/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l04a/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l04b/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l05a/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l05b/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l05c/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l06a/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l06b/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/l06c/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/leccion.html	Noindex	HTML	63	4	0	34	0	23	17	0	0	—	0
+/lecciones/l01.html	Sitemap	HTML	77	5	0	40	0	28	22	0	0	—	0
+/lecciones/l02.html	Sitemap	HTML	69	4	0	38	0	26	20	0	0	—	0
+/lecciones/l03.html	Sitemap	HTML	68	4	0	37	0	25	19	0	0	—	0
+/lecciones/l04a.html	Sitemap	HTML	69	4	0	38	0	26	20	0	0	—	0
+/lecciones/l04b.html	Sitemap	HTML	69	4	0	38	0	26	20	0	0	—	0
+/lecciones/l05a.html	Fuera del sitemap	HTML	68	4	0	37	0	25	19	0	0	—	0
+/lecciones/l05b.html	Fuera del sitemap	HTML	68	4	0	37	0	25	19	0	0	—	0
+/lecciones/l05c.html	Noindex	HTML	68	4	0	36	0	24	18	0	0	—	0
+/lecciones/l06a.html	Noindex	HTML	65	4	0	36	0	24	18	0	0	—	0
+/lecciones/l06b.html	Noindex	HTML	65	4	0	36	0	24	18	0	0	—	0
+/lecciones/l06c.html	Noindex	HTML	65	4	0	37	0	25	19	0	0	—	0
+/lista.html	Noindex	HTML	61	5	0	35	0	23	17	0	0	—	0
+/material-profesional/alimentacion-automatica.html	Sitemap	HTML	100	6	0	53	0	41	35	0	0	—	2
+/medir/desperdicio-pienso.html	Noindex	HTML	15	4	0	13	0	11	11	0	0	—	1
+/medir/ventilacion-avicola.html	Noindex	HTML	17	4	0	13	0	11	11	0	0	—	1
+/normativa-avicola/index.html	Sitemap	HTML	136	4	0	68	0	56	50	0	0	—	0
+/noticias/	Sitemap	Índice	113	4	0	68	0	56	50	1	1	Lectura por tarjeta	0
+/noticias/america-328-millones-aves-noviembre.html	Sitemap	Noticia	77	4	0	41	0	29	23	0	0	—	0
+/noticias/ayudas-salmonela-andalucia.html	Sitemap	Noticia	83	4	0	41	0	29	23	0	0	—	0
+/noticias/ecuador-loja-perros-gallinas.html	Sitemap	Noticia	76	4	0	41	0	29	23	0	0	—	0
+/noticias/gripe-aviar-nuevas-zonas.html	Sitemap	Noticia	89	4	0	43	0	31	25	0	0	—	0
+/noticias/gripe-aviar-santona.html	Sitemap	Noticia	78	4	0	41	0	29	23	0	0	—	0
+/noticias/huevo-colombia-carton-barato.html	Sitemap	Noticia	76	4	0	41	0	29	23	0	0	—	0
+/noticias/huevo-mexico-navidad.html	Sitemap	Noticia	76	4	0	41	0	29	23	0	0	—	0
+/noticias/los-angeles-gripe-aviar-mercados.html	Sitemap	Noticia	77	4	0	41	0	29	23	0	0	—	0
+/noticias/mexico-pollo-arancel-pacic.html	Sitemap	Noticia	76	4	0	41	0	29	23	0	0	—	0
+/noticias/navarra-perdices-patos-newcastle.html	Sitemap	Noticia	76	4	0	41	0	29	23	0	0	—	0
+/noticias/peru-ecuador-lluvias-granjas.html	Sitemap	Noticia	77	4	0	41	0	29	23	0	0	—	0
+/noticias/peru-proyecto-muda-forzada.html	Sitemap	Noticia	77	4	0	41	0	29	23	0	0	—	0
+/noticias/pollitas-record-minimo.html	Sitemap	Noticia	77	4	0	41	0	29	23	0	0	—	0
+/noticias/yucatan-fin-cuarentena-gripe-aviar.html	Sitemap	Noticia	77	4	0	41	0	29	23	0	0	—	0
+/panel.html	Noindex	HTML	58	4	0	33	0	21	15	0	0	—	0
+/pollos-engorde.html	Sitemap	HTML	99	5	1	47	0	35	29	2	2	«ver la ficha con vídeo» · «ver la ficha»	0
+/pollos/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/pollos/arbor-acres-plus.html	Sitemap	Ficha de engorde	79	4	0	40	0	28	22	0	0	—	0
+/pollos/cobb-500.html	Sitemap	Ficha de engorde	72	4	0	37	0	25	19	0	0	—	0
+/pollos/hubbard-efficiency-plus.html	Sitemap	Ficha de engorde	73	4	0	37	0	25	19	0	0	—	0
+/pollos/hubbard-redbro-ja57.html	Sitemap	Ficha de engorde	72	4	0	37	0	25	19	0	0	—	0
+/pollos/indian-river.html	Sitemap	Ficha de engorde	75	4	0	38	0	26	20	0	0	—	0
+/pollos/kuroiler.html	Sitemap	Ficha de engorde	68	4	0	36	0	24	18	0	0	—	0
+/pollos/ross-708.html	Sitemap	Ficha de engorde	74	4	0	40	0	28	22	0	0	—	0
+/pollos/sasso.html	Sitemap	Ficha de engorde	76	5	0	39	0	26	20	0	0	—	0
+/precios.html	Sitemap	HTML	81	4	0	44	0	32	26	1	1	«ver la fuente»	0
+/preguntas.html	Noindex	HTML	61	4	0	36	0	24	18	0	0	—	0
+/preguntas/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/premium.html	Sitemap	HTML	66	7	0	41	0	27	21	0	0	—	0
+/privacidad.html	Sitemap	HTML	71	4	0	34	0	22	16	0	0	—	0
+/producto/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/alfombrilla.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/anillas.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/app-pollos-engorde.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/bascula.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/bebedero-campana.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/bombilla.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/comedero-tolva.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/comedero.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/corralito.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/criadora-calor.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/curso-avicultura.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/ebook-guia-avicultura.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/incubadora-24egg-dual.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/incubadora-wonegg-48.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/medidorph.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/suplemento.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/producto/termohigrometro.html	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/quienes-somos.html	Sitemap	HTML	72	4	0	34	0	22	16	0	0	—	0
+/razas.html	Sitemap	HTML	528	7	3	123	0	105	99	2	2	«ver la ficha con vídeo» · «ver la ficha»	0
+/razas/ameraucana.html	Sitemap	Ficha de raza	85	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/ancona.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/andaluza-azul.html	Sitemap	Ficha de raza	89	4	0	47	0	35	29	1	1	Mismo libro, distinta atribución	0
+/razas/araucana.html	Sitemap	Ficha de raza	89	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/australorp.html	Sitemap	Ficha de raza	82	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/ayam-cemani.html	Sitemap	Ficha de raza	84	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/barnevelder.html	Sitemap	Ficha de raza	84	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/bielefelder.html	Sitemap	Ficha de raza	83	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/brahma.html	Sitemap	Ficha de raza	82	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/bresse.html	Sitemap	Ficha de raza	81	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/buckeye.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/canela-preta.html	Sitemap	Ficha de raza	86	4	0	46	0	34	28	1	1	Mismo libro, distinta atribución	0
+/razas/caneluda-do-catole.html	Sitemap	Ficha de raza	81	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/castellana-negra.html	Sitemap	Ficha de raza	85	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/chantecler.html	Sitemap	Ficha de raza	80	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/cochinchina.html	Sitemap	Ficha de raza	82	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/combatiente-espanol.html	Sitemap	Ficha de raza	83	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/cornish.html	Sitemap	Ficha de raza	79	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/cream-legbar.html	Sitemap	Ficha de raza	82	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/cubalaya.html	Sitemap	Ficha de raza	84	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/cuello-desnudo.html	Sitemap	Ficha de raza	81	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/delaware.html	Sitemap	Ficha de raza	82	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/dominique.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/dorking.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/eivissenca.html	Sitemap	Ficha de raza	83	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/espanola-cara-blanca.html	Sitemap	Ficha de raza	81	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/euskal-oiloa.html	Sitemap	Ficha de raza	86	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/faverolles.html	Sitemap	Ficha de raza	82	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/galina-de-mos.html	Sitemap	Ficha de raza	84	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/gallina-del-sobrarbe.html	Sitemap	Ficha de raza	82	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/gallina-empordanesa.html	Sitemap	Ficha de raza	84	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/gallina-extremena-azul.html	Sitemap	Ficha de raza	84	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/gallina-surena.html	Sitemap	Ficha de raza	81	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/hamburgo.html	Sitemap	Ficha de raza	82	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/houdan.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/huevos-por-color.html	Sitemap	HTML	143	4	0	36	0	24	18	0	0	—	0
+/razas/indio-gigante.html	Sitemap	Ficha de raza	82	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/islandesa.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/jersey-giant.html	Sitemap	Ficha de raza	82	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/leghorn.html	Sitemap	Ficha de raza	86	5	0	48	0	35	29	1	1	Mismo libro, distinta atribución	0
+/razas/mallorquina.html	Sitemap	Ficha de raza	82	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/marans.html	Sitemap	Ficha de raza	82	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/mejores-razas-clima-calido.html	Sitemap	HTML	124	4	0	49	0	37	31	0	0	—	0
+/razas/mejores-razas-doble-proposito.html	Sitemap	HTML	99	4	0	45	0	33	27	0	0	—	0
+/razas/mejores-razas-patio-pequeno.html	Sitemap	HTML	90	4	0	43	0	31	25	0	0	—	0
+/razas/menorquina.html	Sitemap	Ficha de raza	86	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/murciana.html	Sitemap	Ficha de raza	82	4	0	46	0	34	28	1	1	Mismo libro, distinta atribución	0
+/razas/new-hampshire.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/orpington.html	Sitemap	Ficha de raza	84	4	0	46	0	34	28	1	1	Mismo libro, distinta atribución	0
+/razas/pedresa.html	Sitemap	Ficha de raza	85	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/peloco.html	Sitemap	Ficha de raza	82	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/penedesenca.html	Sitemap	Ficha de raza	85	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/pita-pinta-asturiana.html	Sitemap	Ficha de raza	82	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/plymouth-rock.html	Sitemap	Ficha de raza	80	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/polaca.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/prat.html	Sitemap	Ficha de raza	86	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/rhode-island-red.html	Sitemap	Ficha de raza	85	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/sebright.html	Sitemap	Ficha de raza	81	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/sedosa-silkie.html	Sitemap	Ficha de raza	81	4	0	43	0	31	25	1	1	Mismo libro, distinta atribución	0
+/razas/serama.html	Sitemap	Ficha de raza	81	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/sussex.html	Sitemap	Ficha de raza	84	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/utrerana.html	Sitemap	Ficha de raza	84	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/valenciana-chulilla.html	Sitemap	Ficha de raza	86	4	0	45	0	33	27	1	1	Mismo libro, distinta atribución	0
+/razas/welsummer.html	Sitemap	Ficha de raza	84	4	0	44	0	32	26	1	1	Mismo libro, distinta atribución	0
+/razas/wyandotte.html	Sitemap	Ficha de raza	83	4	0	46	0	34	28	1	1	Mismo libro, distinta atribución	0
+/recomendados/	Redirección	HTML	1	0	0	0	0	—	—	0	0	—	0
+/registro-codorniz-carne.html	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/registro-codorniz-huevos.html	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/registro.html	Noindex	HTML	65	6	0	38	0	24	18	0	0	—	0
+/registro/	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/test-razas.html	Sitemap	HTML	65	16	0	49	0	37	31	0	0	—	0
+/tienda.html	Noindex	HTML	2	0	0	0	0	0	0	0	0	—	0
+/videos.html	Sitemap	HTML	72	4	0	33	0	21	15	0	0	—	0
+/whatsapp/	Redirección	HTML	1	0	0	1	0	—	—	0	0	—	0
+/youtube/	Sitemap	HTML	66	4	0	38	0	26	20	0	0	—	0
+/youtube/alimentacion.html	Sitemap	HTML	85	4	0	37	0	25	19	0	0	—	0
+/youtube/costes.html	Sitemap	HTML	79	4	1	37	0	25	19	0	0	—	0
+/youtube/incubacion.html	Sitemap	HTML	68	4	4	38	0	26	20	0	0	—	0
+/youtube/puesta.html	Sitemap	HTML	69	4	0	35	0	23	17	0	0	—	0
+/zona-academica-avicola/	Sitemap	HTML	94	11	0	46	0	34	28	1	0	—	4
