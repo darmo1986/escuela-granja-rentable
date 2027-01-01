@@ -32,7 +32,7 @@ Si tu lote viene de un [levante bien llevado](levante-pollitas-0-18-semanas.html
 Los primeros huevos casi siempre son más pequeños que el tamaño normal de la estirpe: el peso del huevo sube semana a semana durante el primer mes o dos de puesta, según recogen esas mismas guías de manejo, hasta estabilizarse en el calibre propio de la línea. Y es frecuente ver alguno de estos casos durante las dos o tres primeras semanas:
 
 - Huevos muy pequeños o "de pullet", que irán creciendo de tamaño poco a poco.
-- Huevos sin yema o con doble yema ocasional, porque el ciclo hormonal aún se está ajustando.
+- Huevos sin yema o con [doble yema](huevos-doble-yema-raros.html) ocasional, porque el ciclo hormonal aún se está ajustando.
 - Cáscaras blandas o rugosas algún día suelto, mientras el aparato reproductor madura.
 - Huevos puestos en el suelo o en rincones, porque la pollita aún no asocia el nido con la puesta.
 

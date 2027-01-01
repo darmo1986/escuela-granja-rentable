@@ -436,7 +436,7 @@ Después de instalarlo, mide el agua utilizada, revisa los puntos de bebida y re
 
 **No basta con tener agua en el depósito: tus gallinas tienen que poder beberla cuando la necesitan.**
 
-[**Ver los ebooks de Granja Rentable**](https://granjarentable.com/ebooks/) para aprender más sobre alimentación, gallineros, manejo de ponedoras y control de costes. El curso está en [granjarentable.com/curso.html](https://granjarentable.com/curso.html).
+[**Ver los ebooks de Granja Rentable**](https://granjarentable.com/ebooks/) para aprender más sobre alimentación, gallineros, manejo de ponedoras y control de costes. Consulta el [curso de avicultura gratis](https://granjarentable.com/curso.html).
 
 ## Fuentes técnicas y referencias
 
