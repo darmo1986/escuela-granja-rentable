@@ -1,6 +1,6 @@
 ---
 titulo: "Perros atacan gallinas de traspatio en Loja, Ecuador"
-descripcion: "Diario Crónica recoge hoy más de 50 casos en Loja en 2026, con más de 100 aves afectadas por ataques de perros a las gallinas de casa."
+descripcion: "El 30 de diciembre de 2026, Diario Crónica informó de más de 50 casos de ataques de perros a aves de corral en Loja, con más de 100 aves afectadas."
 fecha: 2026-12-30
 borrador: false
 imagen: img/blog/noticia-loja-perros-gallinas.webp

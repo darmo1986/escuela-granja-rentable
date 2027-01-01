@@ -372,6 +372,41 @@ class Generador(unittest.TestCase):
         self.assertIn(".nojekyll", errores[0])
         self.assertEqual((self.tmp / "blog" / "index.html").read_text(encoding="utf-8"), "NO-TOCAR")
 
+    def test_descripcion_seo_no_cambia_las_tarjetas_ni_el_buscador(self):
+        nombre = "2026-11-02-resumen.md"
+        resumen = "Resumen para las tarjetas."
+        for valor in ("", "Detalle para la búsqueda externa."):
+            with self.subTest(valor=valor):
+                post(self.tmp, nombre, descripcion=resumen, descripcion_seo=valor)
+                errores, archivos, _ = generar.planificar(self.tmp)
+                self.assertEqual(errores, [])
+                pagina = archivos["blog/resumen.html"]
+                meta = valor or resumen
+                for etiqueta in ('name="description"', 'property="og:description"', 'name="twitter:description"'):
+                    self.assertIn(f'<meta {etiqueta} content="{meta}">', pagina)
+                self.assertIn(f'"description":"{meta}"', pagina)
+                indice = archivos["blog/index.html"]
+                self.assertIn(f"<p>{resumen}</p>", indice)
+                self.assertIn(f'"descripcion":"{resumen}"', indice)
+                if valor:
+                    self.assertNotIn(valor, indice)
+
+    def test_descripcion_seo_valida_longitud_y_marcas(self):
+        for valor in ("D" * 151, "@@RAIZ@@"):
+            with self.subTest(valor=valor[:8]):
+                post(self.tmp, "2026-11-02-resumen.md", descripcion_seo=valor)
+                errores, _, _ = generar.planificar(self.tmp)
+                self.assertTrue(any("descripcion_seo" in e for e in errores), errores)
+
+    def test_resumen_opcional_de_recursos_del_buscador(self):
+        for extra, esperado in (("", "Meta"), (' data-descripcion-buscador=" "', "Meta"),
+                                (' data-descripcion-buscador="Resumen"', "Resumen")):
+            with self.subTest(extra=extra):
+                datos = generar.DatosLectura()
+                datos.feed(f'<meta name="description" content="Meta"{extra}>')
+                datos.close()
+                self.assertEqual(datos.descripcion, esperado)
+
     def test_titulo_y_descripcion_largos(self):
         post(self.tmp, "2026-11-02-largo.md", borrador="false",
              titulo="T" * 61,

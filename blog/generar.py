@@ -66,7 +66,7 @@ BLOQUE_COMUNIDAD = (
 
 
 CLAVES = {
-    "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
+    "titulo", "titulo_seo", "descripcion", "descripcion_seo", "respuesta", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "video_titulo", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
     "noindex", "sin_promociones", "especies", "temas", "nivel",
@@ -800,6 +800,11 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
     exigir_limpio(titulo, origen, "el titulo")
     exigir_limpio(titulo_seo, origen, "el titulo")
     exigir_limpio(descripcion, origen, "la descripcion")
+    descripcion_seo = campo(datos, "descripcion_seo") or descripcion
+    if not isinstance(descripcion_seo, str):
+        raise Fallo(f"{origen}: la descripcion_seo debe ser texto plano.")
+    exigir_largo(descripcion_seo, MAX_DESCRIPCION, origen, "la descripcion_seo")
+    exigir_limpio(descripcion_seo, origen, "la descripcion_seo")
     cat = campo(datos, "categoria")
     if cat not in CATS:
         raise Fallo(f"{origen}: categoria tiene que ser una de estas opciones: {', '.join(CATS)}.")
@@ -928,6 +933,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "titulo": titulo,
         "titulo_seo": titulo_seo,
         "descripcion": descripcion,
+        "descripcion_seo": descripcion_seo,
         "respuesta": respuesta,
         "categoria": cat,
         "fecha": fecha,
@@ -2647,7 +2653,7 @@ def ld_articulo(post, canonical):
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": post["titulo"],
-        "description": post["descripcion"],
+        "description": post["descripcion_seo"],
         "image": SITIO + "/" + post["imagen_og"],
         "datePublished": post["fecha"].isoformat(),
         "dateModified": post["actualizado"].isoformat(),
@@ -2813,7 +2819,8 @@ class DatosLectura(MetadatosSitemap):
         if tag == "meta":
             a = {k: v or "" for k, v in attrs}
             if a.get("name", "").lower() == "description":
-                self.descripcion = a.get("content", "")
+                # El índice de recursos puede conservar su resumen al cambiar la meta.
+                self.descripcion = a.get("data-descripcion-buscador", "").strip() or a.get("content", "")
             if a.get("http-equiv", "").lower() == "refresh":
                 self.redirige = True
 
@@ -3128,7 +3135,7 @@ def planificar(raiz, incluir_borradores=False):
         extra = ld_articulo(post, canonical) + "\n" + ld_faq(post.get("faq") or [])
         robots = "noindex,follow" if post.get("noindex") else "index,follow"
         archivos[rel] = envolver(
-            shell, rel, titulo, post["descripcion"], canonical, robots, "article",
+            shell, rel, titulo, post["descripcion_seo"], canonical, robots, "article",
             SITIO + "/" + post["imagen_og"], post["imagen_alt"], extra,
             html_post(post, publicados, catalogo, raiz, activo), menu_html, pie_html)
     for noticia in noticias:

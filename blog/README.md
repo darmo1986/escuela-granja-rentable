@@ -8,6 +8,8 @@ Mientras no haya ningún artículo publicado, `/blog/` lleva `noindex`, no entra
 
 El título (`titulo` y `titulo_seo`) puede tener como mucho **60 caracteres**. La descripción, **150**. Si te pasas, la acción falla y dice cuántos hay.
 
+En un artículo, `descripcion` es el resumen de las tarjetas y el buscador interno. Si necesitas otro texto para la metadescripción, las redes y los datos estructurados, añade `descripcion_seo` junto a `descripcion`. Es opcional y tiene el mismo límite de 150 caracteres. Si lo omites o lo dejas vacío, se usa `descripcion`.
+
 ## 1. La foto
 
 Hacen falta dos archivos propios, en formato webp:
