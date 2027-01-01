@@ -131,7 +131,7 @@ The Livestock Conservancy señala que las razas patrimoniales muestran buena tol
 
 ### ¿Puedo criar ambos tipos juntos?
 
-No es recomendable alojarlos mezclados en el mismo corral, porque tienen ritmos de crecimiento, necesidades de espacio, niveles de actividad y fechas de salida muy distintos.
+No es recomendable alojar pavos híbridos de pecho ancho y pavos de razas patrimoniales en el mismo corral, porque tienen ritmos de crecimiento, necesidades de espacio, niveles de actividad y fechas de salida muy distintos.
 
 ## Fuentes y referencias
 

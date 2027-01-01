@@ -135,7 +135,7 @@ Mississippi State University Extension indica **17 días** para la codorniz Cotu
 
 ### ¿Qué temperatura se usa en una incubadora de aire forzado?
 
-La misma fuente indica **100 °F** de bulbo seco para la codorniz Coturnix en aire forzado. En aire quieto, indica sumar 2–3 °F.
+Mississippi State University Extension indica **100 °F** de bulbo seco para la codorniz Coturnix en aire forzado. En aire quieto, indica sumar 2–3 °F.
 
 ### ¿Cuándo se deja de voltear?
 

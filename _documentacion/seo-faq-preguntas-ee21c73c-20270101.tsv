@@ -1,0 +1,969 @@
+ruta	orden	línea HTML en main	pregunta en main	caracteres de respuesta visible en main	línea JSON-LD en main	posición en mainEntity	coincidencia en main	coincidencia propuesta	números sin repetición literal fuera de la FAQ en main	seguimiento
+/ayudas/	1	354	¿Cómo busco un tema concreto en el sitio?	321	—	—	Sin marcado	Sin marcado	—	PR anterior
+/ayudas/	2	357	¿El contenido de salud animal sustituye al veterinario?	414	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/ayudas/	3	360	¿Cómo puedo contactar con Granja Rentable?	176	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/ayudas/	4	363	¿Cómo puedo proponer un tema o reportar un error?	351	—	—	Sin marcado	Sin marcado	—	PR anterior
+/ayudas/	5	366	¿Hace falta registrarse para leer el contenido?	357	—	—	Sin marcado	Sin marcado	—	PR anterior
+/blog/agua-gallinas-ponedoras-bebederos.html	1	363	¿Cuántos litros de agua bebe una gallina al día?	179	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/agua-gallinas-ponedoras-bebederos.html	2	365	¿Qué es mejor, un bebedero de tetina o uno de gravedad?	217	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/agua-gallinas-ponedoras-bebederos.html	3	367	¿Cada cuánto hay que limpiar los bebederos?	209	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/agua-gallinas-ponedoras-bebederos.html	4	369	¿Las gallinas necesitan más agua en verano?	134	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/agua-gallinas-ponedoras-bebederos.html	5	371	¿Qué hago si el agua se congela?	153	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/agua-gallinas-ponedoras-bebederos.html	6	373	¿Puedo añadir productos al agua para mejorar la puesta?	252	33	6	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-aves-edades-mezcladas.html	1	168	¿Puedo mezclar los sacos de inicio y puesta?	146	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-aves-edades-mezcladas.html	2	170	¿Un gallo adulto es igual que un pollito a efectos de dieta?	111	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-ponedoras.html	1	180	¿Qué pienso deben comer las gallinas ponedoras?	131	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-ponedoras.html	2	182	¿Cuánto come al día una gallina ponedora?	189	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-ponedoras.html	3	184	¿Hace falta añadir conchilla?	156	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-ponedoras.html	4	186	¿Cómo se calcula el coste de pienso por docena?	236	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-por-etapas.html	1	320	¿Puedo dar pienso de ponedoras a pollitos?	138	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-por-etapas.html	2	322	¿Qué porcentaje de proteína necesita una gallina?	188	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-por-etapas.html	3	324	¿Es mejor el pienso en harina o granulado?	131	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-por-etapas.html	4	326	¿Puedo mezclar varios piensos?	121	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-por-etapas.html	5	328	¿Las gallinas necesitan calcio adicional?	256	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallinas-por-etapas.html	6	330	¿Cómo sé si desperdicio demasiado alimento?	137	33	6	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallos-adultos.html	1	172	¿Necesita maíz para estar fuerte?	163	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-gallos-adultos.html	2	174	¿Le doy calcio extra igual que a una ponedora?	122	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-pollos-engorde-fases.html	1	169	¿Puedo usar pienso de ponedoras para acabar el lote?	143	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-pollos-engorde-fases.html	2	171	¿Una raza de crecimiento lento sigue el calendario de una rápida?	124	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/alimentacion-pollos-engorde-fases.html	3	173	¿Debo restringir comida para ahorrar?	157	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/alimento-casero-vs-balanceado.html	1	187	¿Cuánto alimento completo puedo sustituir por comida casera?	205	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/alimento-casero-vs-balanceado.html	2	189	¿Basta con agregar calcio a una mezcla de granos?	187	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/alimento-casero-vs-balanceado.html	3	191	¿Cuántos huevos voy a conseguir con cada opción?	375	33	3	Literal	Literal	—	Revisar
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	1	272	¿Cuánta proteína necesita un polluelo de avestruz?	123	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	2	274	¿Pueden comer mucha fibra los polluelos de avestruz?	169	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	3	276	¿Cuánto calcio necesitan las avestruces en puesta?	76	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	4	278	¿Cuándo se puede aumentar la fibra en la ración?	171	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-alimentacion-por-fases-proteina-fibra-calcio.html	5	280	¿Qué problema tiene la alimentación de los adultos antes de reproducirse?	179	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	1	201	¿A qué edad se sacrifican los avestruces para carne y piel?	219	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	2	203	¿Qué tipo de carne produce el avestruz?	200	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	3	205	¿Por qué pierden tanto valor algunas pieles de avestruz?	245	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	4	207	¿Se puede sacrificar un avestruz en cualquier matadero de aves?	204	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-carne-piel-plumas-salidas-comerciales.html	5	209	¿Es rentable depender solo de la venta de plumas o huevos?	264	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cercados-altura-materiales-seguridad.html	1	283	¿Qué altura debe tener un cercado para avestruces?	172	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cercados-altura-materiales-seguridad.html	2	285	¿Se puede usar alambre de espino?	122	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cercados-altura-materiales-seguridad.html	3	287	¿Es recomendable el cercado eléctrico?	94	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cercados-altura-materiales-seguridad.html	4	289	¿Por qué dejar un pasillo entre parques de reproductores?	141	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cercados-altura-materiales-seguridad.html	5	291	¿Cuánto espacio necesita un trío reproductor?	142	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	1	193	¿Aguantan bien el frío los avestruces adultos?	201	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	2	195	¿Por qué es tan peligrosa la lluvia fría para los avestruces?	220	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	3	197	¿A partir de qué edad pueden salir al exterior los polluelos de avestruz?	239	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	4	199	¿Cómo debe orientarse el refugio de un parque de avestruces?	212	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-clima-lluvia-barro-frio-refugios.html	5	201	¿Qué hago si mis avestruces no quieren entrar al refugio cuando llueve?	201	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	1	211	¿A qué temperatura se guardan los huevos fértiles de avestruz antes de incubar?	197	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	2	213	¿Cuántos días puedo almacenar huevos de avestruz antes de meterlos en la incubadora?	162	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	3	215	¿Se pueden lavar los huevos de avestruz con agua fría?	288	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	4	217	¿Por qué no debo meter los huevos fríos directamente a la incubadora?	167	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-conservacion-higiene-huevos-fertiles.html	5	219	¿Qué debo anotar en cada huevo recogido?	181	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	1	240	¿A qué temperatura debe empezar la criadora de polluelos de avestruz?	174	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	2	242	¿Cuánto espacio necesita un polluelo de avestruz hasta los 3 meses?	188	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	3	244	¿Por qué es tan importante el ejercicio en los polluelos de avestruz?	199	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	4	246	¿Se pueden criar polluelos de avestruz sobre suelo de hormigón?	167	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-cria-polluelos-primeros-90-dias.html	5	248	¿Cómo ayudo a un polluelo recién nacido a aprender a beber?	221	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	1	216	¿Se puede curar la rotación tibiotarsal avanzada en un polluelo de avestruz?	210	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	2	218	¿Por qué nacen algunos polluelos con más riesgo de patas abiertas?	227	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	3	220	¿Qué diferencia hay entre patas abiertas y dedos doblados?	283	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	4	222	¿Ayuda el ejercicio diario a prevenir las deformidades de patas?	225	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.html	5	224	¿Puedo dar pienso de pollo de engorde a los polluelos de avestruz?	193	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	1	211	¿Qué es la onfalitis en polluelos de avestruz?	195	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	2	213	¿Es normal que un polluelo de avestruz tenga algo de diarrea entre los 8 y 12 días?	234	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	3	215	¿Puedo dar electrolitos todos los días en verano a los polluelos de avestruz?	226	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	4	217	¿Por qué no se deben medicar por cuenta propia las diarreas en polluelos de avestruz?	159	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.html	5	219	¿Cómo se previene de verdad la onfalitis?	254	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	1	310	¿Cuánto espacio necesita un polluelo de avestruz en criadora?	121	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	2	312	¿Cuándo pueden salir los polluelos al exterior?	112	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	3	314	¿Cuánto espacio necesita un trío reproductor?	167	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	4	316	¿Por qué es importante el ejercicio?	126	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-espacio-por-etapa-criadora-engorde-reproductores.html	5	318	¿Qué pasa si hay hacinamiento?	117	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	1	291	¿Se puede ofrecer grit a libre disposición a los avestruces?	156	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	2	293	¿Qué tamaño de grit necesitan los polluelos?	107	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	3	295	¿Cuándo pueden salir los polluelos a pastar alfalfa?	175	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	4	297	¿Cómo se diagnostica una impactación?	139	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-forraje-alfalfa-grit-errores-racion.html	5	299	¿Qué características debe tener el grit?	115	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	1	225	¿Cuál es la causa más frecuente de impactación gástrica en polluelos de avestruz?	205	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	2	227	¿Cómo sé si un polluelo de avestruz puede tener una impactación?	168	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	3	229	¿Por qué no conviene cambiar de golpe de goma a arena o hierba?	191	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	4	231	¿Puedo dar aceite o algún remedio casero si sospecho una impactación?	216	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-impactacion-gastrica-causas-prevencion.html	5	233	¿Ayuda el ejercicio diario a prevenir la impactación?	211	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	1	232	¿Cuántos días tarda en incubar un huevo de avestruz?	113	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	2	234	¿A qué temperatura y humedad se incuban los huevos de avestruz?	213	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	3	236	¿Cuánto peso debe perder el huevo durante la incubación?	189	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	4	238	¿Cuándo se deja de voltear el huevo de avestruz?	161	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-incubacion-42-dias-temperatura-humedad-perdida-peso.html	5	240	¿Por qué es tan importante poner suelo antideslizante en la nacedora?	192	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-inversion-inicial-costes-margen-real.html	1	203	¿Cuánto tiempo se tarda en empezar a cobrar ingresos en una granja de avestruces?	246	33	1	Literal	Literal	8	Revisar
+/blog/avestruces-inversion-inicial-costes-margen-real.html	2	205	¿Cuál es el error financiero más común al montar una granja de avestruces?	207	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-inversion-inicial-costes-margen-real.html	3	207	¿Qué partida pesa más en los gastos anuales de una granja de avestruces?	199	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-inversion-inicial-costes-margen-real.html	4	209	¿Es más seguro empezar con engorde o con reproductores e incubación?	229	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-inversion-inicial-costes-margen-real.html	5	211	¿Debo incluir la venta de piel y plumas para que el proyecto sea rentable?	253	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	1	200	¿Por qué los avestruces tragan clavos, alambres y plásticos?	219	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	2	202	¿Qué tipo de suelo es mejor para limpiar una criadora de polluelos de avestruz?	230	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	3	204	¿Puedo usar viruta o paja en la criadora de polluelos recién nacidos?	167	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	4	206	¿Qué debo hacer después de reparar una valla en un parque de avestruces?	177	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-limpieza-desinfeccion-objetos-extranos.html	5	208	¿Cómo se limpia un parque exterior de tierra en avestruces?	204	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	1	203	¿Hacia dónde patea un avestruz?	178	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	2	205	¿Para qué sirve ponerle una capucha a un avestruz?	191	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	3	207	¿A qué altura debe mantenerse la cabeza de un avestruz encapuchado?	168	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	4	209	¿Por qué hace falta un asistente detrás del avestruz cuando se le sujeta?	159	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-manejo-fisico-seguro-capucha-corral.html	5	211	¿Cómo se debe coger a un polluelo de avestruz sin hacerle daño?	231	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	1	205	¿Pueden contraer gripe aviar y enfermedad de Newcastle los avestruces?	181	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	2	207	¿Qué síntomas hacen sospechar de Newcastle o gripe aviar en avestruces?	201	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	3	209	¿Qué debo hacer primero si sospecho de gripe aviar o Newcastle en mis avestruces?	214	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	4	211	¿Cómo suelen entrar estos virus en una granja de avestruces?	226	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-newcastle-gripe-aviar-protocolo-alerta.html	5	213	¿Se pueden vacunar los avestruces contra Newcastle o gripe aviar?	240	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	1	204	¿Cuál es el parásito interno más peligroso en avestruces?	252	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	2	206	¿Por qué no deben pastar polluelos de avestruz en corrales de adultos?	196	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	3	208	¿Ayuda la rotación de parques a reducir los parásitos?	168	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	4	210	¿Cómo sé si mis avestruces tienen parásitos internos?	186	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-parasitos-internos-libyostrongylus-rotacion.html	5	212	¿Debo desparasitar a los avestruces por mi cuenta de forma rutinaria?	201	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	1	208	¿Cuál es la mejor proporción de machos y hembras en avestruces reproductores?	192	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	2	210	¿Por qué son obligatorios los pasillos tampón entre parques de avestruces reproductores?	192	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	3	212	¿A qué edad empiezan a reproducirse los avestruces?	93	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	4	214	¿Conviene separar machos y hembras fuera de la temporada de puesta?	211	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-reproduccion-trios-celo-temporada-puesta.html	5	216	¿Cómo sé si un macho de avestruz ha entrado en celo?	209	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	1	204	¿Necesito registro ganadero para criar avestruces aunque empiece con pocos animales?	231	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	2	206	¿Puedo sacrificar avestruces en mi finca para vender la carne directamente?	163	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	3	208	¿Cómo se identifican legalmente los avestruces en una granja?	241	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	4	210	¿Qué documentos necesito para trasladar avestruces al matadero?	206	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/avestruces-requisitos-legales-registro-matadero-transporte.html	5	212	¿Cuál es mi obligación legal si sospecho de gripe aviar o enfermedad de Newcastle?	157	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/azolla-aves.html	1	180	¿Y si me regalan la planta en España?	138	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/azolla-aves.html	2	182	¿La etiqueta «seca» resuelve la duda?	157	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/azolla-aves.html	3	184	¿Puedo descontar del pedido de alimento lo que pese la bolsa?	144	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/calcio-grit-gallinas-diferencias.html	1	171	¿Una cáscara fina demuestra falta de calcio?	131	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/calcio-grit-gallinas-diferencias.html	2	173	¿Más calcio siempre mejora la puesta?	89	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	1	219	¿Existe un calendario universal de vacunación para aves?	279	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	2	221	¿Qué hago si el proveedor dice que las pollitas ya fueron vacunadas?	274	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	3	223	¿Puedo usar una tabla de gallinas para codornices?	279	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/calendario-vacunacion-avicola-engorde-ponedoras-codornices.html	4	225	¿Qué hago si hay una alerta sanitaria cerca de mi explotación?	196	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/cascara-huevos-blandos-rotos.html	1	191	¿Por qué aparece un huevo blando o sin cáscara?	253	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/cascara-huevos-blandos-rotos.html	2	193	¿Dar más calcio siempre lo soluciona?	221	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/cascara-huevos-blandos-rotos.html	3	195	¿Cómo distingo un huevo blando de uno sin cáscara?	241	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/cascara-huevos-blandos-rotos.html	4	197	¿Cuánto tarda en corregirse?	247	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-10-errores-principiantes-primer-lote.html	1	181	¿Con cuántas codornices conviene empezar el primer lote?	205	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-10-errores-principiantes-primer-lote.html	2	183	¿Por qué se mueren tantos polluelos de codorniz en las primeras 48 horas?	202	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-10-errores-principiantes-primer-lote.html	3	185	¿Necesito tener machos para que las codornices pongan huevos de consumo?	199	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-10-errores-principiantes-primer-lote.html	4	187	¿Puedo empezar sin incubadora comprando codornices jóvenes?	211	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-10-errores-principiantes-primer-lote.html	5	189	¿Qué hago si noto codornices con respiración ruidosa, diarrea o caída brusca de puesta?	192	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	1	266	¿Qué es la coccidiosis en codornices?	216	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	2	268	¿Qué es la enteritis ulcerativa?	123	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	3	270	¿Por qué importa limpiar las bandejas a menudo?	147	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	4	272	¿La densidad influye?	108	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-coccidiosis-enteritis-ulcerativa-prevencion.html	5	274	¿Puedo tratar a las aves por mi cuenta?	79	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	1	180	¿Qué ave empieza a dar ingresos antes: la codorniz o la gallina?	253	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	2	182	¿Cuál deja más margen neto en una explotación pequeña?	275	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	3	184	¿Se pueden criar codornices y gallinas juntas en el mismo corral?	218	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	4	186	¿Cuánto dura la vida productiva rentable de una codorniz frente a una gallina?	242	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-codorniz-japonesa-vs-gallinas-ponedoras-comparativa.html	5	188	¿Qué especie exige más limpieza diaria por metro cuadrado?	235	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-costes-reales-margen-huevos-estuche.html	1	256	¿Cuánto pesa un huevo de codorniz?	52	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-costes-reales-margen-huevos-estuche.html	2	258	¿Debo usar precios de internet para calcular el margen?	52	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-costes-reales-margen-huevos-estuche.html	3	260	¿El coste por estuche se divide entre los estuches posibles o los vendidos?	115	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-costes-reales-margen-huevos-estuche.html	4	262	¿Los huevos rotos cuentan como venta?	63	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-costes-reales-margen-huevos-estuche.html	5	264	¿Cuándo empiezan a poner las codornices japonesas?	76	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	1	217	¿Por qué el amoniaco provoca problemas respiratorios en codornices?	182	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	2	219	¿La coriza infecciosa de las gallinas afecta igual a las codornices?	242	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	3	221	¿Pueden las codornices padecer aspergilosis por cama húmeda?	193	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	4	223	¿Qué hago si varias codornices respiran con el pico abierto y hay bajas?	220	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-enfermedades-respiratorias-coriza-amoniaco.html	5	225	¿Sirve cerrar la sala en invierno para evitar catarros?	210	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	1	257	¿A qué edad madura la codorniz japonesa?	57	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	2	259	¿Cuánto pesan las líneas Jumbo?	120	33	2	Literal	Literal	—	Corregida en borrador
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	3	261	¿Qué pienso se usa en el engorde?	137	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	4	263	¿Cuántas horas de luz necesitan las codornices de carne?	55	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.html	5	265	¿Puedo sacrificar y vender sin mirar la normativa?	84	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	1	231	¿Cuántas horas de luz necesitan las codornices ponedoras?	91	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	2	233	¿Los machos de carne necesitan el mismo programa?	118	33	2	Literal	Literal	—	Corregida en borrador
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	3	235	¿Hay que dejar luz toda la noche?	103	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	4	237	¿La luz artificial sirve en invierno?	84	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.html	5	239	¿Si baja la puesta siempre es por la luz?	119	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	1	245	¿Por qué salen huevos de codorniz con cáscara blanda?	163	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	2	247	¿Basta con añadir calcio?	142	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	3	249	¿La edad influye en la cáscara?	87	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	4	251	¿El calor afecta a la cáscara?	125	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-huevos-cascara-blanda-calcio-vitamina-d.html	5	253	¿Cuándo debo consultar?	141	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	1	213	¿Cuántos días tarda en nacer un huevo de codorniz japonesa?	149	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	2	215	¿Qué temperatura se usa en una incubadora de aire forzado?	123	33	2	Literal	Literal	—	Corregida en borrador
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	3	217	¿Cuándo se deja de voltear?	102	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	4	219	¿Cómo se controla la humedad?	197	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-incubacion-17-dias-temperatura-humedad-volteo.html	5	221	¿Qué cuidados necesitan los polluelos al salir?	157	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	1	242	¿Por qué se usan jaulas para codornices ponedoras?	177	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	2	244	¿El suelo es peor para la puesta?	137	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	3	246	¿Qué espacio hay que mirar?	121	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	4	248	¿Se puede tener una codorniz sola?	131	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.html	5	250	¿Qué sistema es más barato?	115	33	5	Literal	Literal	—	Contexto
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	1	267	¿Cuánto tiempo producen huevos las codornices japonesas?	95	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	2	269	¿La muda detiene la puesta?	154	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	3	271	¿Debo renovar el lote en cuanto baje la puesta?	94	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	4	273	¿A qué edad empiezan a poner las codornices?	76	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.html	5	275	¿Puedo mezclar ponedoras viejas y jóvenes sin registro?	95	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	1	214	¿Puedo distinguir la gripe aviar del Newcastle solo observando a las codornices?	212	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	2	216	¿Qué debo hacer primero si sospecho un brote?	154	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	3	218	¿Existe un tratamiento curativo para Newcastle o gripe aviar en codornices?	204	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	4	220	¿La gripe aviar puede afectar a las personas?	221	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-newcastle-gripe-aviar-protocolo-alerta.html	5	222	¿Las codornices en nave cerrada también están en riesgo?	152	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	1	199	¿Por qué no veo ácaros en mis codornices de día si están inquietas y baja la puesta?	340	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	2	201	¿Qué diferencia hay entre el ácaro rojo y el ácaro del norte?	246	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	3	203	¿Los baños de arena eliminan una infestación activa de ácaros o piojos?	278	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	4	205	¿Puedo aplicar un antiparasitario comercial o remedio casero a las codornices ponedoras?	275	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-parasitos-externos-acaros-piojos-higiene.html	5	207	¿Cómo evito que vuelvan a entrar parásitos externos tras limpiar la nave?	269	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	1	200	¿Qué diferencia hay entre la codorniz japonesa normal y la Jumbo?	258	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	2	202	¿Qué codornices son autosexables por el color del plumaje?	204	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	3	204	¿Por qué las líneas blancas tipo Texas A&M se usan tanto para carne?	181	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	4	206	¿Pueden cruzarse distintas variedades de color de Coturnix japonica?	201	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-razas-lineas-ponedoras-carne-jumbo.html	5	208	¿Cada cuánto tiempo conviene renovar sangre en un lote reproductor de codornices?	205	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	1	264	¿Las codornices ponedoras necesitan macho para poner?	91	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	2	266	¿Cómo distingo el macho de la hembra?	195	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	3	268	¿Qué proporción de machos debo usar?	156	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	4	270	¿Cuántas horas de luz necesita el lote reproductor?	154	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-reproduccion-proporcion-machos-huevos-fertiles.html	5	272	¿Cuántos días se incuban los huevos de codorniz?	85	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	1	187	¿Puedo vender huevos de codorniz a vecinos o tiendas si solo tengo un lote pequeño?	246	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	2	189	¿Los huevos de codorniz llevan código impreso en la cáscara como los de gallina?	355	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	3	191	¿Se pueden lavar los huevos de codorniz antes de envasarlos para la venta?	244	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	4	193	¿Dónde se sacrifican las codornices si quiero vender carne?	239	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-requisitos-legales-venta-huevos-envasado.html	5	195	¿Qué organismo debo consultar primero antes de montar la granja?	235	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	1	216	¿Cómo se distingue la hembra de codorniz japonesa por el plumaje?	133	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	2	218	¿Cómo se reconoce el macho?	144	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	3	220	¿Se puede sexar apretando la cloaca?	88	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	4	222	¿El peso basta para sexar?	141	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.html	5	224	¿Por qué separar los machos de las ponedoras?	153	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	1	191	¿Cuál es la causa más frecuente del splay leg en polluelos de codorniz?	232	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	2	193	¿La incubadora puede provocar patas abiertas aunque el suelo sea rugoso?	269	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	3	195	¿Qué superficie debo poner en la nacedora y en la criadora los primeros cinco días?	254	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	4	197	¿Cuándo debo preocuparme por toda la tanda y consultar al veterinario avícola?	282	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.html	5	199	¿A qué temperatura inicial deben arrancar los polluelos de codorniz?	265	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	1	184	¿Cuántos días debe durar el vacío sanitario en codornices?	267	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	2	186	¿Basta con lavar las bandejas con agua a presión sin usar detergente?	246	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	3	188	¿Puedo hacer vacío sanitario si tengo codornices de varias edades en la misma nave?	258	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	4	190	¿Cuándo debo volver a montar los comederos y bebederos tras desinfectar?	209	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/codornices-vacio-sanitario-desinfeccion-jaulas-bandejas.html	5	192	¿Qué debo revisar del circuito de agua durante el vacío sanitario?	233	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-10-errores-principiantes-granja-conejos.html	1	181	¿Con cuántas conejas madres conviene empezar una primera granja?	210	33	1	Literal	Literal	20	Revisar
+/blog/conejos-10-errores-principiantes-granja-conejos.html	2	183	¿Cuál es el fallo que más bajas provoca en los primeros meses?	206	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-10-errores-principiantes-granja-conejos.html	3	185	¿Es mejor empezar con conejas de raza pura o híbridas comerciales de carne?	258	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-10-errores-principiantes-granja-conejos.html	4	187	¿Cuánto espacio y ventilación necesita la nave al principio?	254	33	4	Literal	Literal	—	Revisar
+/blog/conejos-10-errores-principiantes-granja-conejos.html	5	189	¿Cuándo debo llamar al veterinario especializado en cunicultura?	215	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	1	214	¿Hay que mirar solo el depósito?	89	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	2	216	¿El chupete desperdicia agua?	127	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	3	218	¿A qué altura va el depósito?	85	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	4	220	¿Los bebederos abiertos son peores?	112	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-agua-bebederos-chupete-higiene-tuberias.html	5	222	¿Qué hago si un conejo no bebe?	150	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	1	197	¿Por qué es tan importante la fibra?	147	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	2	199	¿Qué dice la FAO sobre la fibra en crecimiento?	141	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	3	201	¿Cuándo se destetan los gazapos domésticos?	70	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	4	203	¿Por qué cuidar el almidón cerca del destete?	157	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.html	5	205	¿Puedo cambiar de pienso de un día para otro?	99	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	1	199	¿Por qué la diarrea en conejos aparece tanto tras el destete?	195	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	2	201	¿Puedo saber a simple vista si es coccidiosis o una enteropatía bacteriana?	188	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	3	203	¿Por qué ayuda cepillar los suelos de malla?	119	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	4	205	¿Qué papel tiene la fibra en la prevención?	167	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-coccidiosis-enteropatias-diarrea-prevencion.html	5	207	¿Es seguro dar un antibiótico de otra especie ante una diarrea?	158	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	1	187	¿Cuál es el mayor coste en una granja de conejos?	213	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	2	189	¿Cuántas conejas madres hacen falta para que el proyecto sea rentable?	277	33	2	Literal	Literal	25	Revisar
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	3	191	¿Por qué es mejor calcular el índice de conversión global que solo el del engorde?	261	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	4	193	¿Sale rentable bajar la calidad del pienso para ahorrar dinero?	184	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-costes-reales-margen-granja-cunicultura.html	5	195	¿Cuál es el rendimiento aproximado en canal de un conejo de carne?	250	33	5	Literal	Literal	55	Revisar
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	1	263	¿A qué edad se destetan los gazapos?	229	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	2	265	¿Puedo cambiar el pienso el día del destete?	96	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	3	267	¿La coneja amamanta hasta el destete?	141	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	4	269	¿Qué miro para saber si el destete va mal?	127	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-destete-gazapos-30-35-dias-estres-digestivo.html	5	271	¿Debo medicar si hay diarrea?	73	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	1	262	¿Qué signos tiene la enfermedad hemorrágica?	94	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	2	264	¿Cómo se transmite la mixomatosis?	59	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	3	266	¿Qué hago si sospecho una de estas enfermedades?	111	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	4	268	¿Las personas pueden contagiarse?	150	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-enfermedad-hemorragica-rhdv-mixomatosis-bioseguridad.html	5	270	¿La bioseguridad evita estas enfermedades?	72	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	1	241	¿Cuánto pienso come un conejo de engorde?	83	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	2	243	¿Cuál es una buena conversión?	176	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	3	245	¿A qué peso se sacrifican los conejos?	130	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	4	247	¿A qué edad salen?	113	33	4	Literal	Literal	—	Revisar
+/blog/conejos-engorde-cebo-conversion-peso-sacrificio.html	5	249	¿Qué tamaño de gránulo conviene?	88	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	1	254	¿Por qué los conejos sufren tanto con el calor?	97	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	2	256	¿A qué temperatura dejan de regular su calor?	144	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	3	258	¿La humedad influye?	116	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	4	260	¿Qué velocidad de aire conviene no superar?	105	33	4	Literal	Literal	—	Contexto
+/blog/conejos-estres-calor-verano-ventilacion-enfriamiento.html	5	262	¿Qué hago si un conejo está postrado por calor?	110	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	1	176	¿Por qué suele haber más coccidiosis en sistemas sobre suelo que en jaula?	272	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	2	178	¿Se pueden alojar varias conejas reproductoras adultas juntas en el mismo parque?	272	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	3	180	¿Qué elementos convierten una jaula normal en una jaula enriquecida?	211	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	4	182	¿Los parques elevados con suelo de plástico evitan el mal de patas?	206	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaula-vs-suelo-parque-bienestar-comparativa.html	5	184	¿Cuál sistema es más fácil de manejar para un principiante?	220	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	1	205	¿Qué medidas da la FAO para la jaula de una coneja?	171	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	2	207	¿Por qué se usa suelo de rejilla?	162	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	3	209	¿Qué es un reposapatas?	128	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	4	211	¿Se pueden tener reproductoras juntas?	191	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-jaulas-conejeras-medidas-suelo-reposapatas.html	5	213	¿Qué hago si hay muertes repentinas?	141	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	1	263	¿Qué nivel de amoniaco es perjudicial?	155	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	2	265	¿Basta con ventilar más?	181	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	3	267	¿Qué velocidad de aire conviene no superar?	105	33	3	Literal	Literal	—	Contexto
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	4	269	¿Se desinfecta sin lavar?	83	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-limpieza-fosas-amoniaco-vacio-sanitario-nave.html	5	271	¿Qué es el vacío sanitario?	91	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	1	254	¿Cuánto dura el parto de la coneja?	42	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	2	256	¿La coneja siempre hace nido?	76	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	3	258	¿Cuántas veces al día amamanta la coneja?	66	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	4	260	¿Cuántos gazapos tiene una camada?	127	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-parto-nidal-cuidados-gazapos-primera-semana.html	5	262	¿Debo quedarme con la coneja todo el tiempo?	103	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	1	198	¿Por qué los conejos con rinitis tienen sucias las patas delanteras?	141	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	2	200	¿Influye tanto el amoniaco en la neumonía de los conejos?	170	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	3	202	¿Es malo que haya corriente de aire en el conejar?	146	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	4	204	¿Un conejo sano puede transmitir pasteurelosis?	188	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.html	5	206	¿Puedo tratar la rinitis con medicamentos por mi cuenta?	204	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	1	199	¿Cuál es la mejor raza de conejo para empezar a producir carne?	228	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	2	201	¿Por qué no conviene criar conejos gigantes para vender carne?	224	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	3	203	¿Qué aporta cruzar Neozelandés Blanco con Californiano?	193	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	4	205	¿Cuántas hembras puede cubrir un macho reproductor?	219	33	4	Literal	Literal	10	Revisar
+/blog/conejos-razas-carne-neozelandes-californiano-hibridos.html	5	207	¿Qué debo revisar antes de comprar reproductores nuevos?	228	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	1	215	¿Cuánto dura la gestación de la coneja?	114	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	2	217	¿Cuándo se palpa?	117	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	3	219	¿Cuándo se pone el nidal?	126	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	4	221	¿A qué jaula se lleva la coneja?	55	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-reproduccion-monta-gestacion-31-dias-palpacion.html	5	223	¿Qué hago si la palpación sale negativa?	136	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	1	187	¿Puedo sacrificar conejos en mi finca y vender la carne a vecinos o restaurantes?	273	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	2	189	¿Qué diferencia hay entre una granja de autoconsumo y una comercial?	268	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	3	191	¿Qué debo confirmar primero con el matadero antes de montar el conejar?	237	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	4	193	¿Necesito un veterinario vinculado a la granja para vender carne legalmente?	265	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-requisitos-legales-registro-matadero-venta-carne.html	5	195	¿Cómo se gestionan los residuos y bajas en una granja cunícola legal?	266	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	1	195	¿Debo quitar con pinzas las costras de la sarna auricular antes de llevar el conejo al veterinario?	254	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	2	197	¿La pododermatitis plantar se contagia de un conejo a otro?	240	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	3	199	¿Puede contagiarse la tiña de los conejos a las personas?	255	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	4	201	¿Cómo prevengo el mal de patas en conejas reproductoras pesadas?	207	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sarna-auricular-pododermatitis-tina-higiene.html	5	203	¿Cada cuánto tiempo conviene revisar orejas, hocico y patas en el conejar?	229	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	1	203	¿A qué edad conviene sexar los gazapos para cometer menos errores?	209	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	2	205	¿Por qué nunca se debe levantar a un conejo por las orejas para sexarlo?	219	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	3	207	¿Es mejor tatuar la oreja o poner crotales a los reproductores?	224	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	4	209	¿Qué datos mínimos debe llevar la ficha de cada coneja madre?	232	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/conejos-sexaje-identificacion-tatuaje-registro-madres.html	5	211	¿Para qué sirve anotar el padre y la madre de los reemplazos en un conejar pequeño?	240	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/conversion-alimenticia-pollos-engorde.html	1	171	¿Puedo comparar una raza lenta con otra rápida?	146	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/conversion-alimenticia-pollos-engorde.html	2	173	¿Una conversión mejor garantiza más ganancias?	142	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-codornices-desde-cero.html	1	384	¿Necesito un macho para que las codornices pongan huevos?	122	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-codornices-desde-cero.html	2	386	¿Puedo empezar con pocas codornices?	206	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-codornices-desde-cero.html	3	388	¿Las codornices comen lo mismo que las gallinas?	83	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-codornices-desde-cero.html	4	390	¿Cuánto tardan en nacer los huevos?	105	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-codornices-desde-cero.html	5	392	¿Es rentable vender huevos de codorniz?	123	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-gallinas-ponedoras-primer-huevo.html	1	307	¿Hace falta un gallo para que las gallinas pongan?	194	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-gallinas-ponedoras-primer-huevo.html	2	309	¿Todas empiezan a poner a las 18 semanas?	258	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-gallinas-ponedoras-primer-huevo.html	3	311	¿Puedo usar la tabla de Hy-Line para mis gallinas criollas?	322	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-gallinas-ponedoras-primer-huevo.html	4	313	¿Qué vacunas debo poner y en qué semana?	250	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-gallinas-ponedoras-primer-huevo.html	5	315	¿Cuándo debo llamar al veterinario?	266	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-gallinas-ponedoras-primer-huevo.html	6	317	¿Cuál es el siguiente paso después de leer esta guía?	395	33	6	Bibliografía añadida	Bibliografía añadida	—	Reserva
+/blog/criar-pollitos-30-dias.html	1	198	¿Qué temperatura necesitan los pollitos al principio?	300	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-pollitos-30-dias.html	2	200	¿Cómo sé si los pollitos tienen frío o calor?	171	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-pollitos-30-dias.html	3	202	¿Hay que cambiar el pienso en la cuarta semana?	125	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/criar-pollitos-30-dias.html	4	204	¿A los 30 días hay que sacar a los pollitos fuera o quitar la calefacción?	173	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-montar-granja-gallinas.html	1	230	¿Cuánto cuesta montar una granja de gallinas en España?	291	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-montar-granja-gallinas.html	2	232	¿El presupuesto de 40.000 € sirve como precio actual?	207	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-montar-granja-gallinas.html	3	234	¿Cuánto pienso necesito para seis gallinas durante un mes?	273	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-montar-granja-gallinas.html	4	236	¿Cuánto cuestan las pollitas y los permisos?	253	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-montar-granja-gallinas.html	5	238	¿El precio MAPA del pienso es lo que pago por un saco?	212	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-producir-docena-huevos.html	1	385	¿Cuál es el coste normal de producir una docena de huevos?	195	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-producir-docena-huevos.html	2	387	¿El pienso es el gasto más importante?	125	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-producir-docena-huevos.html	3	389	¿Debo incluir mi propio trabajo?	179	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-producir-docena-huevos.html	4	391	¿Qué pasa si no vendo todos los huevos?	167	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-producir-docena-huevos.html	5	393	¿Puedo calcular el coste usando solo un mes?	177	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-cuesta-producir-docena-huevos.html	6	395	¿El precio de equilibrio es el precio al que debo vender?	198	33	6	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-dura-un-saco-de-pienso.html	1	179	¿Cómo sé cuánto pienso gasta mi lote?	278	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-dura-un-saco-de-pienso.html	2	181	¿Cuántos días dura un saco de pienso?	216	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/cuanto-dura-un-saco-de-pienso.html	3	183	¿Cuándo hago el pedido de pienso?	229	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/cuantos-nidales-para-gallinas.html	1	166	¿Sirve la misma cuenta para un nidal colectivo?	187	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/blog/cuantos-nidales-para-gallinas.html	2	167	¿Una gallina clueca «gasta» un nidal?	199	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/blog/empezar-con-10-gallinas-ponedoras.html	1	378	¿Necesito un gallo para que mis gallinas pongan huevos?	125	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/empezar-con-10-gallinas-ponedoras.html	2	380	¿Es obligatorio tener un gallinero grande?	210	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/empezar-con-10-gallinas-ponedoras.html	3	382	¿Puedo alimentar a mis gallinas con restos de comida?	334	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/empezar-con-10-gallinas-ponedoras.html	4	384	¿Cuándo empezaré a recoger huevos?	151	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/empezar-con-10-gallinas-ponedoras.html	5	386	¿Con diez gallinas puedo ganar dinero?	179	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/empezar-con-10-gallinas-ponedoras.html	6	388	¿Cuál es el primer dato que debo medir?	201	33	6	Literal	Literal	—	Revisar
+/blog/enfermedades-comunes-gallinas.html	1	168	¿Qué digo si una gallina tiene un ojo hinchado?	186	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/enfermedades-comunes-gallinas.html	2	170	¿Puedo descartar coccidiosis por la edad del ave?	171	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/enfermedades-comunes-gallinas.html	3	172	¿Cuándo puedo juntar a las nuevas con las demás?	164	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/enfermedades-comunes-gallinas.html	4	174	¿Necesito saber qué enfermedad es para dar aviso?	295	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gallina-clueca-quitar-cluequez.html	1	195	¿Puede ponerse clueca sin gallo?	146	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gallina-clueca-quitar-cluequez.html	2	197	¿Cuánto tarda en quitarse la cluequez?	158	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gallina-clueca-quitar-cluequez.html	3	199	¿Funciona meterla en agua fría?	185	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gallinas-de-guinea-pintadas.html	1	207	¿Las pintadas ponen huevos todo el año?	182	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gallinas-de-guinea-pintadas.html	2	209	¿Cuántos huevos pone una pintada al año?	242	33	2	Literal	Literal	100 / 50	Revisar
+/blog/gallinas-de-guinea-pintadas.html	3	211	¿Puedo tener pintadas en un patio urbano?	249	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gallinas-de-guinea-pintadas.html	4	213	¿Las pintadas eliminan las garrapatas del corral?	210	33	4	Literal	Literal	—	Revisar
+/blog/gallinas-solo-maiz.html	1	167	¿El maíz hace que pongan más huevos?	107	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gallinas-solo-maiz.html	2	169	¿Puedo arreglarlo añadiendo calcio?	94	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-10-errores-principiantes-primer-lote.html	1	181	¿Cuántos gansos conviene tener como mínimo al empezar?	235	33	1	Literal	Literal	12	Revisar
+/blog/gansos-10-errores-principiantes-primer-lote.html	2	183	¿Cuándo pueden empezar a comer hierba los ansarones?	208	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-10-errores-principiantes-primer-lote.html	3	185	¿Por qué no conviene dar pan a los gansos?	199	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-10-errores-principiantes-primer-lote.html	4	187	¿Es obligatorio tener un estanque grande para criar gansos?	203	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-10-errores-principiantes-primer-lote.html	5	189	¿Cuándo se vuelven más agresivos los gansos?	248	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	1	213	¿Los gansos necesitan un estanque?	148	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	2	215	¿Por qué se forma barro junto al bebedero?	134	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	3	217	¿Qué espacio de bebedero se recomienda?	87	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	4	219	¿Pueden bañarse dentro del bebedero?	98	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-agua-bebederos-estanques-higiene-sin-barro.html	5	221	¿El agua sucia se puede dejar hasta el día siguiente?	76	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	1	201	¿Cuánta proteína necesita el pienso de inicio?	99	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	2	203	¿Y durante el crecimiento?	86	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	3	205	¿El pasto puede sustituir todo el pienso?	149	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	4	207	¿Cuánto grit se recomienda?	92	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-alimentacion-pastoreo-hierba-pienso-por-etapas.html	5	209	¿Qué se hace en las últimas semanas?	130	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	1	217	¿Qué temperatura necesitan los ansarones al llegar?	121	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	2	219	¿Cuándo se puede retirar el calor?	198	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	3	221	¿Por qué se moja tanto la cama?	126	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	4	223	¿Pueden salir al pasto en el arranque?	123	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-arranque-ansarones-primera-semana-temperatura-agua.html	5	225	¿Qué pienso se usa al principio?	179	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	1	204	¿Por qué el botulismo aparece más en verano en gansos?	191	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	2	206	¿Se contagia la aspergilosis de un ganso a otro?	149	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	3	208	¿Puedo usar paja con un poco de olor a humedad si la aireo?	131	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	4	210	¿Qué provoca la pododermatitis en gansos de pradera?	163	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-botulismo-aspergilosis-pododermatitis-prevencion.html	5	212	¿Cuándo debo llamar al veterinario avícola?	181	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	1	175	¿Los gansos necesitan calefacción dentro del refugio en invierno?	302	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	2	177	¿Qué sufre más un ganso adulto: el frío o el calor extremo?	214	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	3	179	¿Qué señales indican estrés por calor en un lote de gansos?	179	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	4	181	¿Pueden salir los gansos a la pradera si hay nieve o helada?	233	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-clima-frio-calor-sombra-proteccion-invierno.html	5	183	¿Cuánta ventilación debe tener el refugio en invierno?	225	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	1	191	¿Se puede vivir solo de vender huevos de ganso?	297	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	2	193	¿Cuándo compensa criar gansos para carne frente a pollos de engorde?	231	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	3	195	¿Qué partida suele comerse el margen si no se controla?	193	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	4	197	¿Es más rentable comprar ansarones de un día o tener reproductores propios?	281	33	4	Literal	Literal	20 / 40	Contexto
+/blog/gansos-costes-reales-margen-carne-huevos-estacionales.html	5	199	¿Qué rendimiento en canal tiene un ganso de carne?	199	33	5	Literal	Literal	65 / 72	Revisar
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	1	243	¿Por qué los ansarones necesitan más niacina?	175	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	2	245	¿Qué signos produce la falta de niacina?	100	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	3	247	¿El ala de ángel se debe a la falta de niacina?	184	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	4	249	¿Puedo dar pan a los ansarones?	84	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.html	5	251	¿Cuándo debo consultar?	126	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	1	249	¿Qué es la enfermedad de Derzsy?	89	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	2	251	¿A qué edad es más grave?	165	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	3	253	¿Tiene tratamiento?	65	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	4	255	¿Cuánto dura la inmunidad que reciben de la madre?	89	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-enfermedad-derzsy-parvovirus-ansarones-bioseguridad.html	5	257	¿Qué hago si sospecho la enfermedad?	115	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	1	190	¿Cuál es la mejor semana para sacrificar gansos de carne sin problemas de cañones?	333	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	2	192	¿Cómo compruebo en la finca si el plumaje está maduro antes de llevar el lote al matadero?	279	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	3	194	¿Cuántas horas de ayuno necesitan los gansos antes del sacrificio?	227	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	4	196	¿Por qué es más difícil desplumar un ganso que un pollo?	294	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-engorde-carne-desplumado-semana-optima-sacrificio.html	5	198	¿Puedo sacrificar gansos en casa si quiero vender la carne?	239	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	1	224	¿Cuántos gansos caben por metro cuadrado en cama profunda?	101	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	2	226	¿Qué carga de pasto indica la FAO?	84	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	3	228	¿Por qué rotar las praderas?	102	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	4	230	¿Hace falta encerrarlos de noche?	93	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-espacio-pradera-refugio-cercados-depredadores.html	5	232	¿Pueden salir los ansarones jóvenes al pasto?	127	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	1	194	¿Los gansos pueden contraer gripe aviar aunque parezcan más resistentes que las gallinas?	199	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	2	196	¿Por qué es tan peligroso dar de comer en el suelo al aire libre?	130	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	3	198	¿Qué hago si encuentro patos o aves silvestres muertas cerca de mi pradera?	147	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	4	200	¿Qué debo hacer si mis gansos presentan cuello torcido o muertes repentinas?	153	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-gripe-aviar-newcastle-aves-silvestres-alerta.html	5	202	¿Puedo mantener a los gansos en exterior durante una alerta oficial?	173	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	1	257	¿Por qué los gansos sirven para desbrozar?	89	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	2	259	¿Cuántos gansos hacen falta por hectárea?	113	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	3	261	¿Qué edad deben tener?	68	33	3	Literal	Literal	—	Corregida en borrador
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	4	263	¿Pueden dañar el cultivo?	157	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-guardianes-desbroce-herbicida-natural-limites.html	5	265	¿Los gansos protegen la finca?	95	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	1	244	¿Cuántos días dura la incubación del huevo de ganso?	22	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	2	246	¿Qué temperatura indica la FAO en la incubadora de aire forzado?	70	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	3	248	¿Hay que enfriar los huevos de ganso?	140	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	4	250	¿Cuándo se pasan a la nacedora?	53	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-incubacion-30-dias-temperatura-humedad-enfriamiento.html	5	252	¿Cuándo empiezan a nacer?	45	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	1	251	¿Por qué se moja tanto la cama de los gansos?	148	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	2	253	¿Basta con añadir cama encima de la mojada?	96	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	3	255	¿Qué es el vacío sanitario?	121	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	4	257	¿Debo dar aquí una dosis de desinfectante?	69	33	4	Literal	Literal	—	Revisar
+/blog/gansos-limpieza-cama-ventilacion-vacio-sanitario.html	5	259	¿La limpieza evita la gripe aviar?	215	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	1	194	¿Cómo se contagian los gansos de Amidostomum anseris?	222	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	2	196	¿Por qué sufren mucho más los ansarones que los gansos adultos?	241	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	3	198	¿Rotar las parcelas de pasto elimina el parásito por completo?	254	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	4	200	¿Cómo se confirma si un lote tiene Amidostomum u otro parásito interno?	254	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-parasitos-internos-amidostomum-rotacion-pastos.html	5	202	¿Debo desparasitar de forma preventiva por mi cuenta cada temporada?	243	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	1	202	¿Qué raza de ganso es mejor para producir carne?	214	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	2	204	¿Qué raza de ganso pone más huevos al año?	175	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	3	206	¿Qué raza de ganso hace menos ruido?	209	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	4	208	¿Por qué importa el color del plumaje si voy a vender gansos para carne?	204	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-razas-toulouse-embden-chino-romano-comparativa.html	5	210	¿Puedo mezclar varias razas de gansos en el mismo corral?	185	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	1	247	¿Cuántos machos necesito por hembra?	67	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	2	249	¿Cuándo se forma el lote reproductor?	168	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	3	251	¿Cuántos huevos pone un ganso al año?	108	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	4	253	¿Qué tamaño deben tener los nidales?	129	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-reproduccion-proporcion-machos-temporada-nidales.html	5	255	¿Cada cuánto se recogen los huevos?	90	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	1	184	¿Cuál gasta menos pienso: un ganso o un pato?	243	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	2	186	¿Qué ave produce más huevos al año?	195	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	3	188	¿Cuál hace menos ruido si tengo vecinos cerca?	213	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	4	190	¿Necesitan estanque obligatorio los gansos o los patos?	221	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/gansos-vs-patos-comparativa-pastoreo-carne-manejo.html	5	192	¿Puedo empezar con las dos especies a la vez?	222	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-codornices-rentabilidad-negocio.html	1	219	¿A qué edad empiezan a poner huevos las codornices japonesas?	175	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-codornices-rentabilidad-negocio.html	2	221	¿Necesito machos para que las codornices pongan huevos de consumo?	188	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-codornices-rentabilidad-negocio.html	3	223	¿Cuánto dura la incubación de un huevo de codorniz?	152	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-codornices-rentabilidad-negocio.html	4	225	¿Cuál es el mayor problema sanitario en una sala pequeña de codornices?	184	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-codornices-rentabilidad-negocio.html	5	227	¿Qué debo hacer si aparece mortalidad súbita o signos respiratorios graves en mis codornices?	251	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-avestruces.html	1	279	¿Cuánto espacio necesita un trío de avestruces reproductores?	276	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-avestruces.html	2	281	¿Cuántos días tarda en incubarse un huevo de avestruz y a qué temperatura?	247	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-avestruces.html	3	283	¿Qué comen los avestruces en cada etapa?	338	33	3	Literal	Literal	17	Contexto
+/blog/guia-completa-cria-avestruces.html	4	285	¿Cuál es la enfermedad o problema más común en polluelos de avestruz?	330	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-avestruces.html	5	287	¿Qué hacer si hay mortalidad súbita o signos neurológicos en la granja?	178	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-conejos-cunicultura.html	1	213	¿Cuántos días dura la gestación de una coneja?	194	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-conejos-cunicultura.html	2	215	¿Cuál es la temperatura ideal para criar conejos sin estrés térmico?	235	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-conejos-cunicultura.html	3	217	¿Por qué es tan importante la fibra en la alimentación del conejo?	219	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-conejos-cunicultura.html	4	219	¿Cómo evito que mis conejos sufran heridas en las patas en jaula de rejilla?	197	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-conejos-cunicultura.html	5	221	¿Qué debo hacer si aparecen muertes repentinas en mi conejar?	249	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-gansos-ocas.html	1	213	¿Pueden vivir los gansos solo comiendo hierba?	266	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-gansos-ocas.html	2	215	¿Necesitan los gansos un estanque para estar sanos?	179	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-gansos-ocas.html	3	217	¿Cuántos huevos pone una oca al año?	261	33	3	Literal	Literal	25 / 60	Revisar
+/blog/guia-completa-cria-gansos-ocas.html	4	219	¿Son agresivos los gansos?	245	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-gansos-ocas.html	5	221	¿Qué debo hacer si aparecen bajas súbitas o signos nerviosos en mis gansos?	248	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-patos.html	1	282	¿Necesitan los patos un estanque para poder criarlos?	292	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-patos.html	2	284	¿Por qué los patitos necesitan más niacina que los pollitos de gallina?	272	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-patos.html	3	286	¿Cuántos días tarda en nacer un huevo de pato?	229	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-patos.html	4	288	¿Cuál es la mejor raza de pato para huevos y cuál para carne?	239	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-patos.html	5	290	¿Qué hago si aparecen muertes súbitas o signos neurológicos en mis patos?	253	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-pavos.html	1	275	¿Se pueden criar pavos junto con gallinas en el mismo patio?	286	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-pavos.html	2	277	¿Qué porcentaje de proteína necesita el pienso de pavos en cada etapa?	269	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-pavos.html	3	279	¿Cuántos metros cuadrados necesita un pavo adulto?	260	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-pavos.html	4	281	¿A qué temperatura deben estar los pavipollos al nacer?	213	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/guia-completa-cria-pavos.html	5	283	¿Qué hago si aparecen bajas repentinas con síntomas respiratorios o neurológicos?	249	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/gusano-de-la-harina.html	1	170	¿En tres meses ya cosecho?	176	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/gusano-de-la-harina.html	2	172	¿Puedo sustituir el pienso de las ponedoras?	75	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/gusano-de-la-harina.html	3	174	¿La larva seca de la tienda y la mía son iguales?	157	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/langosta-migratoria.html	1	170	¿Está autorizada como el grillo para pienso de granja?	264	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/langosta-migratoria.html	2	172	¿Qué cifra de proteína uso?	180	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/langosta-migratoria.html	3	174	¿Puedo cazarlas del cultivo y dárselas a las gallinas?	124	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/lenteja-de-agua-lemna.html	1	180	¿El nombre científico basta para decidir?	140	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/lenteja-de-agua-lemna.html	2	182	¿Puedo comparar una planta fresca y una harina?	238	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/lenteja-de-agua-lemna.html	3	184	¿Un estanque de mi propiedad garantiza un origen seguro?	192	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/moringa-para-aves.html	1	173	¿Con 26 % de proteína ya no compro pienso?	126	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/moringa-para-aves.html	2	175	¿Cada cuántos días cosecho?	146	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/moringa-para-aves.html	3	177	¿Sirve para pollitos?	115	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-gallinas-ornamentales.html	1	176	¿Una descendiente de campeones será campeona?	133	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-gallinas-ornamentales.html	2	178	¿Puedo venderlas también como grandes ponedoras?	219	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-gallinaza-compostada.html	1	177	¿Puedo vender gallinaza fresca como compost?	170	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-gallinaza-compostada.html	2	179	¿Puedo prometer que mejora cualquier cultivo?	156	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-gallos-exposicion.html	1	175	¿Vendo un gallo joven como futuro campeón?	150	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-gallos-exposicion.html	2	177	¿Conviene vender parejas o tríos?	221	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-incubacion-por-encargo.html	1	176	¿Debo garantizar un porcentaje de nacimiento?	162	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-incubacion-por-encargo.html	2	178	¿Sirve cualquier incubadora doméstica?	187	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-kits-gallineros.html	1	176	¿Conviene vender el kit más grande?	156	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-kits-gallineros.html	2	178	¿Puedo garantizar menos desperdicio?	166	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-venta-pollitos-genetica.html	1	174	¿Puedo prometer una cantidad de huevos futura?	187	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/negocio-venta-pollitos-genetica.html	2	176	¿Vendo sin sexar o solo hembras?	155	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	1	290	¿Necesitan los patos una charca para nadar?	215	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	2	292	¿Cómo evito que la cama se moje alrededor del bebedero?	162	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	3	294	¿Qué anchura debe tener el bebedero de los patos?	113	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	4	296	¿Dónde conviene situar el refugio de los patos?	124	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.html	5	298	¿Dónde se colocan los bebederos si los patos salen al exterior?	159	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	1	291	¿Cuánta proteína necesitan los patitos al nacer?	153	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	2	293	¿Por qué es mejor el pellet que la harina para los patos?	192	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	3	295	¿Por qué es importante la niacina en los patos?	187	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	4	297	¿Cuánto tiempo se puede guardar el pienso para patos?	206	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-alimentacion-por-fases-niacina-pellet.html	5	299	¿Cuánto calcio necesitan las patas en puesta?	188	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	1	255	¿A qué temperatura debo poner la criadora para patitos recién nacidos?	262	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	2	257	¿Cuándo pueden bañarse los patitos sin peligro?	312	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	3	259	¿Cómo evito que los patitos empapen toda la cama?	206	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	4	261	¿Cuánto espacio necesitan los patitos en la semana 4?	140	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-arranque-criadora-temperatura-primeras-semanas.html	5	263	¿Qué pienso debo darles desde el primer día?	186	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	1	207	¿El botulismo en patos se contagia de un pato enfermo a otro sano?	273	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	2	209	¿Por qué se llama «cuello blando» al botulismo en patos?	215	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	3	211	¿En qué época del año hay más riesgo de botulismo en patos?	187	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	4	213	¿Puedo dar agua con jeringa a un pato con cuello blando?	244	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-botulismo-aguas-estancadas-prevencion.html	5	215	¿Cuál es la forma más eficaz de prevenir el botulismo en mi corral?	210	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-engorde-carne-desplumado.html	1	192	¿Por qué es más difícil y caro desplumar un pato que un pollo?	219	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-engorde-carne-desplumado.html	2	194	¿A qué semana conviene sacrificar el pato Pekín para evitar cañones en la piel?	165	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-engorde-carne-desplumado.html	3	196	¿Por qué es obligatorio usar pienso en pellet en engorde de patos de carne?	232	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-engorde-carne-desplumado.html	4	198	¿Qué raza deja mejor margen en carne: Pekín o Muscovy?	223	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-engorde-carne-desplumado.html	5	200	¿Qué pasa si crío patos de carne sin haber confirmado antes el matadero?	225	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-venta-huevos-pato.html	1	196	¿A qué precio debe venderse una docena de huevos de pato frente a los de gallina?	216	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-venta-huevos-pato.html	2	198	¿Necesito machos en el corral para que las patas pongan huevos?	190	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-venta-huevos-pato.html	3	200	¿Cómo consigo que los huevos de pato salgan limpios sin tener que fregarlos?	213	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-venta-huevos-pato.html	4	202	¿Por qué dejan de poner las patas en otoño e invierno?	231	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-costes-margen-venta-huevos-pato.html	5	204	¿Sirven los cartones normales de huevo de gallina para huevos de pato?	181	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	1	226	¿Por qué los patitos necesitan más niacina que los pollitos?	286	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	2	228	¿Cuánta niacina necesita la dieta de los patitos según las referencias técnicas?	247	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	3	230	¿Qué síntomas produce la deficiencia de niacina en patitos?	154	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	4	232	¿Se recuperan los patitos si se corrige a tiempo?	229	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-deficiencia-niacina-patitos-prevencion.html	5	234	¿Puedo dar pienso medicado para pollitos a mis patitos?	184	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	1	220	¿Qué causa la enteritis viral del pato o peste del pato?	152	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	2	222	¿Puede contagiar la peste del pato a las gallinas o a los pavos?	130	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	3	224	¿Por qué son tan peligrosas las aves que sobreviven a un brote?	203	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	4	226	¿Tiene tratamiento curativo la enteritis viral del pato?	239	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-enteritis-viral-peste-pato-bioseguridad.html	5	228	¿Cuál es la medida preventiva más importante en una granja pequeña de patos?	191	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-errores-comunes-agua-pienso-cama.html	1	209	¿Cuál es el error más común al criar patos por primera vez?	180	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-errores-comunes-agua-pienso-cama.html	2	211	¿Por qué mis patitos tienen dificultad para caminar en las primeras semanas?	212	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-errores-comunes-agua-pienso-cama.html	3	213	¿Puedo dar pan o pienso en harina a mis patos?	211	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-errores-comunes-agua-pienso-cama.html	4	215	¿Es obligatorio tener un estanque para criar patos?	205	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-errores-comunes-agua-pienso-cama.html	5	217	¿Qué debo hacer si mis patos presentan cuello flácido, signos nerviosos o bajas súbitas?	279	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-espacio-refugio-cercados-depredadores.html	1	222	¿Necesitan perchas los patos dentro del refugio?	197	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-espacio-refugio-cercados-depredadores.html	2	224	¿Qué altura de valla necesito para patos?	297	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-espacio-refugio-cercados-depredadores.html	3	226	¿Cómo consigo que las patas pongan huevos limpios?	201	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-espacio-refugio-cercados-depredadores.html	4	228	¿Cuántos metros cuadrados necesita un pato adulto?	158	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-espacio-refugio-cercados-depredadores.html	5	230	¿Pueden dormir los patos al aire libre junto a un estanque?	244	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	1	207	¿Pueden vivir los patos solo de lo que comen pastando en el campo?	255	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	2	209	¿Qué raza de pato es mejor para controlar babosas y caracoles en frutales o huerta?	184	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	3	211	¿Necesitan los patos un estanque para estar sanos?	260	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	4	213	¿Cuál es el mayor peligro de dejar que los patos naden en una charca estancada en verano?	216	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.html	5	215	¿Cómo evito que los patos destruyan el césped o la orilla del estanque?	197	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	1	197	¿Pueden tener gripe aviar los patos sin parecer gravemente enfermos?	260	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	2	199	¿Por qué las autoridades prohíben a menudo criar patos y gallinas juntos en zonas de riesgo?	196	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	3	201	¿Cómo suele entrar la gripe aviar en una granja pequeña de patos?	252	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	4	203	¿Qué debo hacer si mis patos presentan cuello torcido o mortalidad súbita?	212	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-gripe-aviar-aves-silvestres-bioseguridad.html	5	205	¿Sirve tener un techo o malla antipájaros sobre el parque de patos?	238	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	1	209	¿Cuántos días tarda en nacer un huevo de pato común frente a un Muscovy?	198	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	2	211	¿Cuándo debo dejar de voltear los huevos de pato?	173	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	3	213	¿Es normal que un patito tarde más de 24 horas desde que pica la cáscara hasta que sale?	223	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	4	215	¿Por qué se pudren más huevos en incubadoras de patos que en las de gallinas?	184	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-incubacion-28-dias-vs-35-dias-muscovy.html	5	217	¿Puedo incubar huevos de pato Pekín y Muscovy juntos en la misma máquina?	189	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	1	226	¿Por qué se moja tan rápido la cama de los patos?	250	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	2	228	¿Qué grosor de cama se recomienda en una nave de patos?	228	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	3	230	¿Es mejor poner los bebederos dentro o fuera del refugio?	222	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	4	232	¿Cómo sé si falta ventilación en mi nave de patos?	199	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-limpieza-cama-ventilacion-control-humedad.html	5	234	¿Se puede desinfectar una nave de patos sin lavarla antes con detergente?	233	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	1	206	¿Qué es el bumblefoot en los patos?	201	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	2	208	¿Cómo se previene la pododermatitis en patos pesados como el Pekín?	190	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	3	210	¿Qué provoca el ala de ángel en patitos en crecimiento?	268	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	4	212	¿Cuándo debo bajar la proteína del pienso de los patitos?	183	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-pododermatitis-bumblefoot-ala-de-angel.html	5	214	¿Puedo curar un bumblefoot abriendo el bulto en casa?	188	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	1	344	¿Qué pato crece más rápido, el Pekín o el Muscovy?	155	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	2	346	¿Cuánto pesa un Pekín a las 7 semanas?	112	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	3	348	¿Cuánto tarda en eclosionar un huevo de Muscovy?	71	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	4	350	¿El Muscovy necesita un cercado más alto?	146	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-carne-pekin-vs-muscovy-criollo.html	5	352	¿Qué temperatura necesitan los patitos al nacer?	85	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	1	287	¿Qué raza de pato pone más huevos?	164	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	2	289	¿Cuánto espacio necesita una pata ponedora?	112	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	3	291	¿Los patos necesitan agua para nadar?	162	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	4	293	¿Puedo dar pienso de gallinas a los patos?	150	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-razas-ponedoras-khaki-campbell-corredor-indio.html	5	295	¿Qué hago si baja de golpe la puesta?	120	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	1	207	¿Cuántas hembras debe tener cada pato macho?	177	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	2	209	¿Necesitan los patos un estanque para aparearse y producir huevos fértiles?	216	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	3	211	¿Cómo evito que los patos pongan huevos llenos de barro?	188	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	4	213	¿Qué pasa si tengo demasiados patos machos con pocas hembras?	200	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.html	5	215	¿Se puede alargar la temporada de puesta de los patos reproductores con luz artificial?	197	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	1	199	¿Ponen más huevos los patos o las gallinas?	243	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	2	201	¿Comen más pienso los patos ponedores que las gallinas?	195	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	3	203	¿Son más sucios los patos que las gallinas?	218	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	4	205	¿Por qué buscan los pasteleros los huevos de pato?	176	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/patos-vs-gallinas-ponedoras-comparativa-real.html	5	207	¿Puedo alojar patos ponedores y gallinas ponedoras juntos en el mismo gallinero?	200	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	1	264	¿Cuánta proteína necesita un pavipollo?	166	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	2	266	¿Puedo dar a los pavos pienso de pollos?	125	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	3	268	¿Cuándo paso de iniciación a crecimiento?	96	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	4	270	¿Por qué es importante la lisina?	185	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-alimentacion-por-fases-proteina-aminoacidos.html	5	272	¿El forraje sustituye al pienso?	108	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	1	284	¿A qué temperatura deben estar los pavipollos la primera semana?	174	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	2	286	¿Qué va primero, el agua o el pienso?	147	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	3	288	¿Qué cama es mejor para pavipollos?	153	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	4	290	¿Cuánto espacio necesita un pavipollo en la criadora?	118	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-arranque-primera-semana-temperatura-agua.html	5	292	¿Qué hago si mueren varios pavipollos de forma repentina?	167	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	1	245	¿Cuál es el mejor material de cama para pavos?	197	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	2	247	¿Por qué no se debe usar serrín ni papel de periódico en pavipollos?	207	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	3	249	¿Qué provoca la pododermatitis en los pavos?	202	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	4	251	¿Se puede dejar secar dentro de la nave una zona de cama mojada?	246	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-cama-viruta-humedad-pododermatitis.html	5	253	¿Conviene reutilizar la cama de un lote de pavos para el siguiente?	182	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	1	254	¿Hasta qué edad es más peligrosa la coccidiosis en pavos?	151	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	2	256	¿Puedo dar pienso de iniciación de pollitos a mis pavipollos?	259	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	3	258	¿Por qué no se debe dar pienso medicado a pavipollos vacunados en incubadora?	150	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	4	260	¿Cuánto tardan los ooquistes en volverse infectivos en la cama?	155	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-coccidiosis-sintomas-cama-prevencion.html	5	262	¿La coccidiosis en pavos siempre produce sangre en las heces?	153	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	1	206	¿A qué altura deben estar los comederos y bebederos de los pavos?	199	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	2	208	¿Cómo evito que los pavos desperdicien pienso?	184	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	3	210	¿Con qué frecuencia hay que limpiar los bebederos de los pavos?	193	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	4	212	¿Sirven los comederos de gallina para pavos adultos?	204	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-comederos-bebederos-altura-desperdicio.html	5	214	¿Qué pasa si los pavos no tienen suficiente espacio de comedero?	139	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-costes-reales-margen-lote-navidad.html	1	202	¿Cuál es el gasto más grande al criar un lote de pavos?	195	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-costes-reales-margen-lote-navidad.html	2	204	¿Por qué el coste por kilo de canal sube tanto si pierdo pavos a mitad del engorde?	168	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-costes-reales-margen-lote-navidad.html	3	206	¿Son más rentables los pavos híbridos o las razas patrimoniales?	266	33	3	Literal	Literal	20 / 24 / 28	Revisar
+/blog/pavos-costes-reales-margen-lote-navidad.html	4	208	¿Cómo evito quedarme con pavos sin vender después de Navidad?	184	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-costes-reales-margen-lote-navidad.html	5	210	¿Qué margen de seguridad debo incluir en mis cuentas antes de empezar?	233	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	1	268	¿Qué es la sinusitis infecciosa en pavos?	218	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	2	270	¿La aspergilosis se contagia de un pavo a otro?	238	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	3	272	¿Por qué es tan peligroso dejar secar una zona de cama mojada dentro de la nave?	186	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	4	274	¿Cómo sé si hay demasiado amoniaco en la nave?	183	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-enfermedades-respiratorias-sinusitis-aspergilosis.html	5	276	¿Qué debo hacer si varios pavos boquean o tienen la cara hinchada?	270	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-errores-principiantes-primer-lote.html	1	207	¿Cuál es el error más grave al empezar a criar pavos?	197	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-errores-principiantes-primer-lote.html	2	209	¿Con cuántos pavos conviene empezar el primer lote?	243	33	2	Literal	Literal	20 / 50	Contexto
+/blog/pavos-errores-principiantes-primer-lote.html	3	211	¿Puedo usar el mismo pienso de pollos si solo crío unos pocos pavos?	215	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-errores-principiantes-primer-lote.html	4	213	¿Cómo sé si mis pavos están pasando frío o calor en la criadora?	231	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-errores-principiantes-primer-lote.html	5	215	¿Qué debo hacer si un pavo empieza a decaer o aparecen bajas inesperadas?	256	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	1	288	¿Cuánto espacio necesita un pavipollo en la criadora?	155	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	2	290	¿Cuánto espacio interior necesita un pavo de engorde?	149	33	2	Literal	Literal	—	Corregida en borrador
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	3	292	¿Cuánto parque exterior necesita un pavo?	151	33	3	Literal	Literal	—	Corregida en borrador
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	4	294	¿Puedo criar pavos en el mismo parque que las gallinas?	260	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-espacio-por-ave-nave-parque-cercado.html	5	296	¿Qué cama es mejor para los pavos?	176	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	1	214	¿Por qué sufren tanto los pavos con el calor?	260	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	2	216	¿Cuáles son las primeras señales de estrés por calor en pavos?	169	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	3	218	¿Sirve mojar la cama para refrescar la nave de pavos?	167	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	4	220	¿A qué hora conviene mover o pesar pavos en verano?	195	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-estres-calor-verano-ventilacion-agua.html	5	222	¿Cómo mantengo fresca el agua de los pavos en verano?	175	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	1	205	¿Pueden vivir los pavos solo de pasto e insectos sin pienso?	230	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	2	207	¿A qué edad pueden salir los pavipollos al pasto?	154	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	3	209	¿Por qué necesitan grit los pavos en pastoreo?	194	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	4	211	¿Puedo rotar pavos en un prado donde antes tuve gallinas?	228	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-forraje-pasto-grit-alimentacion-mixta.html	5	213	¿Por qué hay que evitar la hierba muy larga y seca en los parques de pavos?	147	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	1	219	¿Pueden reproducirse de forma natural los pavos de pecho ancho?	194	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	2	221	¿Cuánto tardan en crecer los pavos patrimoniales frente a los de pecho ancho?	227	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	3	223	¿Qué pavo deja más margen de beneficio?	240	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	4	225	¿Son más resistentes a enfermedades los pavos patrimoniales?	288	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-hibridos-pecho-ancho-vs-razas-patrimoniales.html	5	227	¿Puedo criar ambos tipos juntos?	174	33	5	Literal	Literal	—	Corregida en borrador
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	1	274	¿Por qué no se deben criar pavos con gallinas?	174	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	2	276	¿La cabeza negra pone negra la cabeza de los pavos?	113	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	3	278	¿Cuánto tiempo puede persistir el riesgo en el suelo?	182	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	4	280	¿Hay tratamiento o vacuna contra la histomoniasis?	149	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-histomoniasis-cabeza-negra-prevencion.html	5	282	¿Qué signos presentan los pavos con cabeza negra?	155	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	1	225	¿Cuántos días tarda en nacer un huevo de pavo?	135	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	2	227	¿A qué temperatura se incuban los huevos de pavo?	179	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	3	229	¿Cuándo se deja de voltear el huevo de pavo?	175	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	4	231	¿Cuántos días puedo guardar huevos de pavo antes de meterlos en la incubadora?	161	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-incubacion-28-dias-temperatura-humedad.html	5	233	¿Por qué mueren pavipollos ya formados sin lograr salir del huevo?	220	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	1	204	¿Cuántos días debe durar el vacío sanitario entre lotes de pavos?	298	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	2	206	¿Puedo reutilizar la cama de un lote de pavos para el siguiente?	207	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	3	208	¿Por qué es obligatorio limpiar en seco antes de usar agua?	209	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	4	210	¿Qué pasa si extiendo viruta nueva sobre el suelo de hormigón todavía húmedo?	181	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.html	5	212	¿Sirve limpiar la nave si antes hubo gallinas en ese mismo espacio?	253	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	1	203	¿A qué edad se sacrifican los pavos híbridos de pecho ancho?	225	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	2	205	¿Cuánto tardan en llegar a peso de mercado los pavos de razas patrimoniales?	154	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	3	207	¿Cómo sé si estoy manteniendo los pavos demasiado tiempo?	243	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	4	209	¿Es necesario pesar todos los pavos cada semana?	178	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-peso-semanal-conversion-cuando-sacrificar.html	5	211	¿Por qué empeora el índice de conversión si tengo los comederos muy bajos?	214	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	1	200	¿Por qué se pican los pavos entre sí?	242	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	2	202	¿Qué debo hacer primero si encuentro un pavo herido por picaje?	236	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	3	204	¿La falta de proteína puede provocar picaje de plumas en pavos?	220	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	4	206	¿Ayuda bajar la luz de la nave a frenar un brote de picaje?	210	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-picaje-canibalismo-causas-prevencion.html	5	208	¿Conviene separar machos y hembras si hay peleas en el engorde?	162	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	1	200	¿Por qué les salen las patas abiertas (splay leg) a los pavipollos recién nacidos?	195	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	2	202	¿Puedo dar pienso de pollo a mis pavos si ya tienen dos meses?	200	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	3	204	¿Cómo sé si la cojera de un pavo se debe a la cama húmeda?	180	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	4	206	¿Conviene poner perchas altas a los pavos híbridos de pecho ancho?	216	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-problemas-patas-splay-leg-cojeras.html	5	208	¿Qué debo hacer si varios pavos empiezan a cojear a la vez?	201	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	1	214	¿Cuántas hembras debe tener cada macho de pavo patrimonial?	174	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	2	216	¿A qué edad empiezan a poner huevos las pavas patrimoniales?	151	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	3	218	¿Cómo evito que las pavas escondan los huevos fuera del nidal?	199	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	4	220	¿Por qué es mejor no juntar varios machos en el mismo parque de cría?	173	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pavos-reproduccion-natural-proporcion-machos-nidales.html	5	222	¿Qué enfermedades pueden pasar de los pavos reproductores al huevo?	235	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/picaje-ponedoras.html	1	187	¿Todo desplume se debe al picaje?	245	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/picaje-ponedoras.html	2	189	¿Hay una causa que deba revisar primero?	272	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/picaje-ponedoras.html	3	191	¿Conviene subir la proteína si aparecen tirones?	257	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/picaje-ponedoras.html	4	193	¿Cuándo puede volver al grupo una gallina protegida?	263	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pienso-casero-gallinas-ponedoras.html	1	243	¿Puedo dar solo maíz a las ponedoras?	239	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/pienso-casero-gallinas-ponedoras.html	2	245	¿Cuánta proteína debe tener el pienso de puesta?	228	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/pienso-casero-gallinas-ponedoras.html	3	247	¿La cáscara de huevo sustituye al calcio de la fórmula?	199	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/pienso-casero-gallinas-ponedoras.html	4	249	¿Puedo añadir una premezcla a cualquier mezcla de granos?	185	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/pienso-casero-gallinas-ponedoras.html	5	251	¿Cómo sé si el alimento se ha contaminado?	212	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/pienso-casero-gallinas-ponedoras.html	6	253	¿Quién debe revisar una fórmula para una granja?	209	33	6	Literal	Literal	—	Sin incidencia localizada
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	1	308	¿Es normal que las gallinas dejen de poner en invierno?	216	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	2	310	¿Cuántas horas de luz necesitan para poner?	282	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	3	312	¿La muda detiene la puesta?	208	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	4	314	¿Debo dar calcio si las cáscaras son blandas?	232	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	5	316	¿Qué hago si una gallina se come los huevos?	254	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	6	318	¿Cómo sé si son ácaros rojos?	229	33	6	Literal	Literal	—	Sin incidencia localizada
+/blog/por-que-mis-gallinas-no-ponen-huevos.html	7	320	¿Cuándo debo llamar al veterinario?	244	33	7	Literal	Literal	—	Sin incidencia localizada
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	1	335	¿Por qué mis gallinas se arrancan las plumas?	235	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	2	337	¿Por qué aparecen huevos rotos?	147	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	3	339	¿Cómo puedo reducir la humedad del gallinero?	140	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	4	341	¿Una gallina que deja de poner está enferma?	142	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/problemas-gallinero-picaje-huevos-rotos-humedad.html	5	343	¿Puedo medicar a mis gallinas por mi cuenta?	157	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/proteina.html	1	184	¿Puedo usar cualquier ingrediente del índice?	271	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/proteina.html	2	186	¿Me sirve una lista europea de especies publicada hace años?	255	33	2	Literal	Literal	2017 / 893	Contexto
+/blog/proteina.html	3	188	¿Y si dos productos aportan la misma proteína por kilo?	242	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	1	289	¿Puedo vender los huevos a familiares o vecinos sin registrar nada?	297	33	1	Literal	Literal	—	Sin incidencia localizada
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	2	291	¿Puedo vender huevos sin lavar?	401	33	2	Literal	Literal	—	Sin incidencia localizada
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	3	293	¿Necesito un registro sanitario del huevo?	453	33	3	Literal	Literal	—	Sin incidencia localizada
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	4	295	¿Puedo usar cartones reutilizados o imprimir mi propio sello?	399	33	4	Literal	Literal	—	Sin incidencia localizada
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	5	297	¿Hay que vender por docena?	296	33	5	Literal	Literal	—	Sin incidencia localizada
+/blog/puedo-vender-huevos-gallinas-requisitos-paises.html	6	299	¿Qué hago si las oficinas me dan respuestas distintas?	515	33	6	Literal	Literal	—	Revisar
+/contacto.html	1	239	¿Cuánto tarda la respuesta?	444	—	—	Sin marcado	Sin marcado	48	Reserva
+/contacto.html	2	242	¿Se puede enviar una consulta por Instagram o Facebook?	347	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/contacto.html	3	245	¿Atendéis urgencias veterinarias por WhatsApp o correo?	333	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/contacto.html	4	248	¿Podéis recomendar un veterinario en mi ciudad?	393	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades.html	1	247	¿Puedo diagnosticar a mi gallina con una foto?	336	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades.html	2	250	¿Cuándo hay que llamar al veterinario sin esperar?	358	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades.html	3	253	¿Se contagian las enfermedades de las gallinas a las personas?	404	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades.html	4	256	¿Por qué no dais tratamientos en la web?	408	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/acaro-rojo.html	1	300	¿El ácaro rojo salta de gallina en gallina?	354	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/enfermedades/acaro-rojo.html	2	303	¿Los piojos se pueden contagiar a las personas?	468	—	—	Sin marcado	Sin marcado	—	Revisar
+/enfermedades/acaro-rojo.html	3	306	¿Cuánto tiempo tarda en desaparecer una infestación?	582	—	—	Sin marcado	Sin marcado	—	Revisar
+/enfermedades/acaro-rojo.html	4	309	¿Se puede prevenir una infestación sin usar productos químicos?	565	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/bronquitis.html	1	176	¿Es exclusiva de los pollos?	36	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/enfermedades/bronquitis.html	2	176	¿Se contagia fácilmente?	83	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/bronquitis.html	3	176	¿Cuáles son los síntomas más característicos?	201	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/bronquitis.html	4	176	¿Cómo se previene?	202	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/bronquitis.html	5	176	¿Hay tratamiento?	163	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/bronquitis.html	6	176	¿Cuándo debo llamar al veterinario?	92	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/bronquitis.html	7	176	¿Y si veo muertes súbitas, cresta azulada o cuello torcido?	182	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/coccidiosis.html	1	245	La coccidiosis se cura sola o siempre necesita tratamiento veterinario?	500	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/enfermedades/coccidiosis.html	2	248	Las gallinas adultas también se enferman de coccidiosis?	425	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/enfermedades/coccidiosis.html	3	251	Se puede prevenir la coccidiosis sin usar medicamentos ni vacunas?	446	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/enfermedades/coccidiosis.html	4	254	La coccidiosis es contagiosa para las personas?	403	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/enfermedades/gripe-aviar.html	1	189	¿Se puede curar en casa?	52	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/gripe-aviar.html	2	189	¿Qué hago con un ave muerta?	79	—	—	Sin marcado	Sin marcado	—	Revisar
+/enfermedades/gripe-aviar.html	3	189	¿Pasa a las personas?	244	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/gripe-aviar.html	4	189	¿A quién aviso?	175	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	1	176	¿Son todas iguales?	168	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	2	176	¿A quién afectan más?	40	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	3	176	¿Cómo se contagian?	137	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	4	176	¿Qué síntomas se notan?	106	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	5	176	¿Se cura solo con desparasitar una vez?	116	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	6	176	¿Cómo se confirma?	101	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	7	176	¿Qué desparasitante se usa?	145	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	8	176	¿Y la prevención?	119	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/lombrices.html	9	176	¿Quién decide el tratamiento?	75	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/marek.html	1	175	¿A qué edad aparece?	82	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/marek.html	2	175	¿Cómo se transmite?	98	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/marek.html	3	175	¿Se cura?	113	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/marek.html	4	175	¿Sirve vacunar a un ave adulta?	66	—	—	Sin marcado	Sin marcado	—	Revisar
+/enfermedades/marek.html	5	175	¿Qué hago si veo parálisis en aves jóvenes?	92	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/marek.html	6	175	¿Debo preguntar por la vacuna al comprar pollitos?	52	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/micoplasma.html	1	176	¿Qué la causa?	37	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/micoplasma.html	2	176	¿Es pasajera?	77	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/micoplasma.html	3	176	¿Un ave curada sigue siendo contagiosa?	155	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/micoplasma.html	4	176	¿Solo da problemas respiratorios?	208	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/micoplasma.html	5	176	¿Basta con ver la cara hinchada y los estornudos para saber qué es?	98	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/micoplasma.html	6	176	¿Cómo se previene?	182	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/micoplasma.html	7	176	¿Puedo tratarla por mi cuenta?	55	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/micoplasma.html	8	176	¿Qué apoyo puedo dar mientras tanto?	118	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/newcastle.html	1	182	¿Tiene cura?	92	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/newcastle.html	2	182	¿Cuándo llamar al veterinario?	72	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/newcastle.html	3	182	¿Puedo mover los huevos?	41	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/newcastle.html	4	182	¿Es peligrosa para las personas?	169	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/newcastle.html	5	182	¿Basta con vacunar?	137	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/enfermedades/newcastle.html	6	182	¿Debo esperar a confirmarlo?	109	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/faq.html	1	175	¿El curso cuesta algo?	301	—	—	Sin marcado	Sin marcado	10 / 30 / 60	Contexto
+/faq.html	2	176	¿Cómo se pagan los ebooks?	142	—	—	Sin marcado	Sin marcado	3.00	Exclusión
+/faq.html	3	177	¿Cuántos días tarda en nacer?	177	—	—	Sin marcado	Sin marcado	17 / 21 / 28	PR anterior
+/faq.html	4	178	¿Qué parte del coste es el alimento?	219	—	—	Sin marcado	Sin marcado	60 / 80	PR anterior
+/faq.html	5	181	¿Por dónde empiezo si todavía no tengo aves?	238	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/faq.html	6	182	¿Cuántas gallinas caben?	341	—	—	Sin marcado	Sin marcado	0.28 / 0.37 / 0.93 / 15 / 4 / 5 / 7 / 9	Revisar
+/faq.html	7	188	¿Qué hago si no nacen los huevos?	299	—	—	Sin marcado	Sin marcado	17 / 21 / 28	Contexto
+/faq.html	8	212	¿Cuándo llamo al veterinario?	312	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/faq.html	9	213	¿El sitio vende incubadoras o pienso?	150	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/faq.html	10	214	¿Puedo copiar los textos?	207	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/faq.html	11	215	¿Cómo llevo la cuenta sin complicarme?	347	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/faq.html	12	216	¿Qué miro cada mañana?	305	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/faq.html	13	217	¿Las guías sustituyen al curso?	285	—	—	Sin marcado	Sin marcado	—	PR anterior
+/faq.html	14	218	¿Dónde reclamo un ebook que no llega?	197	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/faq.html	15	219	¿Cuándo empieza a poner la codorniz?	162	30	1	Literal	Literal	20 / 200 / 6	Corregida en borrador
+/faq.html	16	220	¿Dónde compro gallinas o huevos fértiles?	163	30	2	Literal	Literal	—	Sin incidencia localizada
+/faq.html	17	221	¿Cómo sé si me deja dinero la docena?	615	30	3	Literal	Literal	—	Sin incidencia localizada
+/faq.html	18	222	¿Qué incubadora compro para empezar?	152	30	4	Literal	Literal	—	Revisar
+/faq.html	19	223	¿La soja es mala para las gallinas?	154	30	5	Literal	Literal	—	PR anterior
+/faq.html	20	224	¿Compro pollita recriada o crío pollitos?	181	30	6	Literal	Literal	0 / 18	Revisar
+/lecciones/l01.html	1	331	¿Puedo hacer engorde y poner huevos al mismo tiempo en el mismo gallinero?	350	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/lecciones/l01.html	2	334	¿Cuánto tiempo tengo que esperar para ver el primer ingreso en ponedoras?	361	—	—	Sin marcado	Sin marcado	—	Revisar
+/lecciones/l01.html	3	337	¿Qué hago si no tengo experiencia con animales?	430	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/lecciones/l01.html	4	340	¿En serio necesito apuntar todo en un cuaderno?	512	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/lecciones/l04b.html	1	230	¿Con qué frecuencia debo limpiar el galpón?	619	—	—	Sin marcado	Sin marcado	—	Revisar
+/lecciones/l04b.html	2	233	¿Se pueden mezclar pollos de diferentes lotes en el mismo galpón?	567	—	—	Sin marcado	Sin marcado	—	Revisar
+/lecciones/l04b.html	3	236	¿Qué hago si encuentro un ave muerta en el galpón?	612	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/lecciones/l04b.html	4	239	¿Es necesario vacunar si los pollos viven en un patio o jardín pequeño?	518	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/noticias/	1	260	¿De dónde sale la información de cada noticia?	197	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/noticias/	2	262	¿Cada cuánto se publican las noticias?	126	—	—	Sin marcado	Sin marcado	—	Revisar
+/noticias/	3	264	¿Una noticia sustituye a una guía práctica?	161	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/arbor-acres-plus.html	1	220	¿Los objetivos oficiales de Aviagen se cumplen en campo?	647	—	—	Sin marcado	Sin marcado	2 / 5	Revisar
+/pollos/arbor-acres-plus.html	2	224	¿Arbor Acres Plus tiene alguna resistencia innata frente a enfermedades?	651	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/arbor-acres-plus.html	3	228	¿Puedo cambiar de Ross 308 a Arbor Acres Plus sin modificar la gestión de mi nave?	606	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/cobb-500.html	1	281	¿Cuánto peso alcanza un Cobb 500 a los 42 días?	464	—	—	Sin marcado	Sin marcado	3.400	Revisar
+/pollos/cobb-500.html	2	285	¿Cobb 500 o Ross 308: cuál es mejor para mi granja?	639	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/cobb-500.html	3	289	¿Se puede criar Cobb 500 en pastoreo o sistema semi-intensivo?	659	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/cobb-500.html	4	293	¿Cuántos pollitos comprar por metro cuadrado de nave?	706	—	—	Sin marcado	Sin marcado	0.06 / 12 / 16 / 2.5	Revisar
+/pollos/cobb-500.html	5	337	¿El Cobb 500 es apto para autoconsumo o solo para producción comercial?	577	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/cobb-500.html	6	341	¿Cuántas veces al año se puede engordar un lote de Cobb 500?	619	—	—	Sin marcado	Sin marcado	9	Revisar
+/pollos/cobb-500.html	7	345	¿A qué temperatura debe estar la nave en cada semana del ciclo?	588	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/pollos/cobb-500.html	8	349	¿Por qué mis pollos Cobb 500 tienen las patas mal?	830	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/hubbard-efficiency-plus.html	1	261	¿Cuánto tiempo tarda un pollo Hubbard Efficiency Plus en estar listo para el sacrificio?	459	—	—	Sin marcado	Sin marcado	2.3 / 3.0 / 4.3	Revisar
+/pollos/hubbard-efficiency-plus.html	2	264	¿Se puede criar Hubbard Efficiency Plus en pastoreo o sistema extensivo?	444	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/hubbard-efficiency-plus.html	3	267	¿Qué mortalidad se considera normal en un lote bien manejado?	544	—	—	Sin marcado	Sin marcado	10	Revisar
+/pollos/hubbard-efficiency-plus.html	4	270	¿Es mejor Hubbard, Ross o Cobb? ¿Cuál conviene elegir?	665	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/hubbard-redbro-ja57.html	1	236	¿Cuánto tiempo necesita un pollo Redbro para llegar al peso de sacrificio?	542	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/hubbard-redbro-ja57.html	2	238	¿Se puede criar Redbro en sistema de pastoreo o acceso exterior?	705	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/hubbard-redbro-ja57.html	3	240	¿En qué se diferencia un Redbro de un pollo de engorde convencional como el Ross 308?	758	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/hubbard-redbro-ja57.html	4	242	¿Qué relación tiene la JA57 con el pollo Redbro de engorde?	817	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/indian-river.html	1	204	¿Indian River es de Cobb?	118	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/indian-river.html	2	205	¿Cuánto pesa y qué conversión da?	136	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/indian-river.html	3	206	¿Cuál es la proteína de la dieta por fases?	137	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/kuroiler.html	1	230	¿El Kuroiler es mejor que una gallina roja o una ponedora híbrida?	534	—	—	Sin marcado	Sin marcado	250 / 300	Revisar
+/pollos/kuroiler.html	2	232	¿Se puede criar Kuroiler en clima frío o templado?	444	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/kuroiler.html	3	234	¿Cuánto espacio necesita cada ave?	459	—	—	Sin marcado	Sin marcado	0.2	Revisar
+/pollos/kuroiler.html	4	236	¿Se reproducen solas o necesito incubadora?	544	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/ross-708.html	1	238	¿El Ross 708 sirve para engorde en pastoreo?	418	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/ross-708.html	2	240	¿Cuánto alimento necesita un Ross 708 por ciclo?	443	—	—	Sin marcado	Sin marcado	4.2	Contexto
+/pollos/ross-708.html	3	242	¿Qué diferencia hay entre Ross 708 y Ross 308?	532	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/ross-708.html	4	244	¿Se puede criar Ross 708 junto a otras líneas de engorde?	539	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/sasso.html	1	253	¿Cuánto tarda un pollo Sasso en estar listo para el sacrificio?	284	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/pollos/sasso.html	2	256	¿Es rentable comparado con un broiler blanco?	456	—	—	Sin marcado	Sin marcado	—	Revisar
+/pollos/sasso.html	3	259	¿Puede criarse Sasso en nave cerrada sin parque exterior?	476	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/preguntas.html	1	142	¿Cuántas preguntas tiene el cuestionario?	62	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/preguntas.html	2	142	¿Hace falta crear una cuenta para practicar?	42	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/preguntas.html	3	142	¿Qué ocurre al responder?	83	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/preguntas.html	4	142	¿Puedo repetirlo?	45	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/premium.html	1	137	¿Cuándo empieza mi mes?	106	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/premium.html	2	138	¿Puedo gastar las 10 consultas en una semana?	313	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/premium.html	3	139	¿Y si mi problema es una enfermedad?	265	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/razas/araucana.html	1	302	¿Para qué se cría la Araucana?	89	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/araucana.html	2	304	¿De qué color es el huevo?	100	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/araucana.html	3	306	¿Cuántos huevos pone?	48	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/araucana.html	4	308	¿Cuánto pesa?	102	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/australorp.html	1	300	¿Para qué se cría la Australorp?	137	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/australorp.html	2	302	¿Cuántos huevos pone?	154	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/australorp.html	3	304	¿De qué color es el huevo?	70	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/australorp.html	4	306	¿Cuánto pesa?	89	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/bielefelder.html	1	279	¿Cuántos huevos pone?	81	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/bielefelder.html	2	281	¿Cuánto pesa?	55	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/brahma.html	1	306	¿Para qué se cría la Brahma?	108	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/brahma.html	2	308	¿Cuántos huevos pone?	170	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/brahma.html	3	310	¿Cuánto pesa?	138	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/brahma.html	4	312	¿Cómo lleva el clima?	118	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/bresse.html	1	258	¿Se puede llamar Bresse fuera de Francia?	128	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/bresse.html	2	260	¿Cuánto pesa y de qué color es el huevo?	164	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/canela-preta.html	1	303	¿La Canela-Preta es una raza oficialmente reconocida?	506	—	—	Sin marcado	Sin marcado	—	Revisar
+/razas/canela-preta.html	2	306	¿Cuántos huevos pone al año una Canela-Preta?	506	—	—	Sin marcado	Sin marcado	250 / 300	Corregida en borrador
+/razas/canela-preta.html	3	309	¿Por qué pone huevos de colores diferentes?	466	—	—	Sin marcado	Sin marcado	—	Revisar
+/razas/canela-preta.html	4	312	¿Son recomendables para quien empieza en avicultura?	466	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/razas/caneluda-do-catole.html	1	290	¿Cuántos huevos pone al año la Caneluda do Catolé?	356	—	—	Sin marcado	Sin marcado	—	Corregida en borrador
+/razas/caneluda-do-catole.html	2	293	¿Dónde puedo conseguir ejemplares de Caneluda do Catolé?	451	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/razas/caneluda-do-catole.html	3	296	¿Es buena raza para principiantes?	369	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/razas/caneluda-do-catole.html	4	299	¿Qué tamaño de corral necesita esta raza?	419	—	—	Sin marcado	Sin marcado	0.8	Revisar
+/razas/castellana-negra.html	1	292	¿Para qué se cría la Castellana negra?	160	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/castellana-negra.html	2	294	¿Cuántos huevos pone?	145	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/castellana-negra.html	3	296	¿De qué color es el huevo?	109	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/castellana-negra.html	4	298	¿Cuánto pesa?	90	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/combatiente-espanol.html	1	276	¿Está en el catálogo del MAPA?	45	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/combatiente-espanol.html	2	278	¿Cuánto pesa?	120	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/espanola-cara-blanca.html	1	255	¿Está en el catálogo del MAPA?	184	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/espanola-cara-blanca.html	2	257	¿De qué color es el huevo?	63	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/espanola-cara-blanca.html	3	259	¿Cuánto pesa?	154	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/gallina-surena.html	1	269	¿Cuánto pesa la Sureña?	73	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/gallina-surena.html	2	271	¿De qué color es el huevo?	45	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/indio-gigante.html	1	273	¿Cuánto mide y pesa?	114	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/indio-gigante.html	2	275	¿De qué color es el huevo?	76	55	2	Literal	Literal	—	Corregida en borrador
+/razas/leghorn.html	1	314	¿Para qué se cría la Leghorn?	193	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/leghorn.html	2	316	¿Cuántos huevos pone?	202	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/leghorn.html	3	318	¿Cuánto pesa?	106	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/leghorn.html	4	320	¿Cómo es su carácter?	146	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/marans.html	1	296	¿Para qué se cría la Marans?	114	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/marans.html	2	298	¿De qué color es el huevo?	131	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/marans.html	3	300	¿Cuántos huevos pone?	110	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/marans.html	4	302	¿Cómo es su carácter?	93	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/orpington.html	1	293	¿Para qué se cría la Orpington?	157	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/orpington.html	2	295	¿Cuántos huevos pone?	130	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/orpington.html	3	297	¿De qué color es el huevo?	36	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/orpington.html	4	299	¿Cuánto pesa?	156	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/peloco.html	1	318	¿Qué tan rústica es la Peloco en comparación con otras razas?	470	—	—	Sin marcado	Sin marcado	—	Revisar
+/razas/peloco.html	2	321	¿Se puede criar Peloco fuera de Brasil?	622	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/razas/peloco.html	3	324	¿A qué edad empiezan a poner huevos las gallinas Peloco?	546	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/razas/peloco.html	4	327	¿Cuánto espacio necesita cada gallina Peloco?	532	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/razas/plymouth-rock.html	1	296	¿Para qué se cría la Plymouth Rock?	114	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/plymouth-rock.html	2	298	¿Cuántos huevos pone?	103	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/plymouth-rock.html	3	300	¿De qué color es el huevo?	16	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/plymouth-rock.html	4	302	¿Cómo es su carácter?	132	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/rhode-island-red.html	1	296	¿Para qué se cría la Rhode Island Red?	144	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/rhode-island-red.html	2	298	¿Cuántos huevos pone?	129	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/rhode-island-red.html	3	300	¿De qué color es el huevo?	32	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/rhode-island-red.html	4	302	¿Cuánto pesa?	153	55	4	Literal	Literal	—	Sin incidencia localizada
+/razas/sebright.html	1	269	¿Cuánto pesa?	60	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/sebright.html	2	271	¿De qué color es el huevo?	15	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/serama.html	1	274	¿Cuánto pesa?	79	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/serama.html	2	276	¿De qué color es el huevo?	60	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/sussex.html	1	297	¿Para qué se cría la Sussex?	172	55	1	Literal	Literal	—	Sin incidencia localizada
+/razas/sussex.html	2	299	¿Cuántos huevos pone?	105	55	2	Literal	Literal	—	Sin incidencia localizada
+/razas/sussex.html	3	301	¿De qué color es el huevo?	28	55	3	Literal	Literal	—	Sin incidencia localizada
+/razas/sussex.html	4	303	¿Cómo lleva el clima?	141	55	4	Literal	Literal	—	Sin incidencia localizada
+/test-razas.html	1	136	¿El resultado es definitivo?	123	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/test-razas.html	2	136	¿Qué hago después del test?	119	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/test-razas.html	3	136	¿Por qué importa el clima si quiero huevos?	110	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/test-razas.html	4	136	¿Y mi experiencia?	111	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/videos.html	1	135	¿Con qué frecuencia se publican videos nuevos?	389	—	—	Sin marcado	Sin marcado	—	Exclusión
+/videos.html	2	137	¿Los videos están disponibles en cualquier dispositivo?	437	—	—	Sin marcado	Sin marcado	16 / 9	Exclusión
+/videos.html	3	139	¿Qué hago si un video no responde mi situación específica?	504	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/videos.html	4	141	¿Puedo usar los videos para enseñar en mi comunidad o escuela?	451	—	—	Sin marcado	Sin marcado	—	Exclusión
+/youtube/	1	163	¿Los recursos de los vídeos son gratis?	218	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/youtube/	2	165	¿Necesito ver el vídeo para entender la página?	246	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/youtube/	3	167	¿Cada cuánto se añade material nuevo?	207	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/youtube/costes.html	1	204	¿Cuál es el gasto que más se descontrola?	79	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/youtube/costes.html	2	207	¿Por qué calcular el coste por docena y no por gallina?	91	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/youtube/costes.html	3	210	¿Cada cuánto hay que rehacer las cuentas?	47	—	—	Sin marcado	Sin marcado	—	Exclusión
+/youtube/incubacion.html	1	158	¿Qué temperatura y humedad uso en una incubadora con aire forzado?	356	—	—	Sin marcado	Sin marcado	37.5 / 50 / 55	Exclusión
+/youtube/incubacion.html	2	162	¿Cuánto tiempo dura la incubación y cuándo se sacan los huevos?	320	—	—	Sin marcado	Sin marcado	—	Exclusión
+/youtube/incubacion.html	3	166	¿Cada cuánto volteo y hasta qué día?	357	—	—	Sin marcado	Sin marcado	18	Exclusión
+/youtube/incubacion.html	4	170	¿Qué hago si algunos huevos no nacen?	474	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/youtube/puesta.html	1	162	¿Cuánto tarda una gallina en volver a poner tras la muda?	264	—	—	Sin marcado	Sin marcado	—	Exclusión
+/youtube/puesta.html	2	165	¿Ponen huevos las gallinas en invierno?	334	—	—	Sin marcado	Sin marcado	—	Sin incidencia localizada
+/youtube/puesta.html	3	167	¿Cómo sé si una gallina vieja ya no va a poner más?	356	—	—	Sin marcado	Sin marcado	—	Exclusión

@@ -186,7 +186,7 @@ Depende del cultivo y de las malas hierbas. La FAO indica 5 a 6 gansos por hect�
 
 ### ¿Qué edad deben tener?
 
-La FAO indica que normalmente se usan gansos jóvenes en crecimiento.
+Según la FAO, para desbrozar se suelen usar gansos jóvenes en crecimiento.
 
 ### ¿Pueden dañar el cultivo?
 
