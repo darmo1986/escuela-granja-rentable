@@ -1003,6 +1003,7 @@ def pagina_colores(fichas, medios, dims, piezas):
     ld = {
         "@context": "https://schema.org", "@type": "ItemList",
         "name": "Huevos por color",
+        "url": url,
         "numberOfItems": len(elementos),
         "itemListElement": elementos,
     }

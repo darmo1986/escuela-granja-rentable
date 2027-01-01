@@ -366,7 +366,8 @@ def indice(html, fichas, medios, razas):
              "itemListElement": [
                  {"@type": "ListItem", "position": i + 1, "name": medios[slug]["nombre"],
                   "url": f"{SITIO}/pollos/{slug}.html"}
-                 for i, slug in enumerate(ORDEN)]}
+                 for i, slug in enumerate(ORDEN)],
+             "url": SITIO + "/pollos-engorde.html"}
     html = sustituir(r'(<script type="application/ld\+json">\n)(?=\{\s*"@context": "https://schema.org",\s*"@type": "ItemList").*?(\n</script>)',
                      json.dumps(lista, ensure_ascii=False, indent=2), "los datos del catálogo")
     return html.replace(razas.bloque_menu(html), razas.menu_comun("pollos").rstrip("\n"), 1)
