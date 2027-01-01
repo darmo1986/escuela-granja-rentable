@@ -249,6 +249,24 @@ class Generador(unittest.TestCase):
         post(self.tmp, nombre, video_titulo="Agua")
         self.assertIn("video_titulo", str(generar.generar(self.tmp)))
 
+    def test_rotulo_de_video_sin_cambiar_el_formato_del_reproductor(self):
+        nombre = "2026-11-02-prueba.md"
+        pagina = self.tmp / "blog/prueba.html"
+        post(self.tmp, nombre, video="B-Ad5BGl2jM", video_rotulo="Agua & alimento")
+        self.assertEqual(generar.generar(self.tmp), [])
+        html = pagina.read_text(encoding="utf-8")
+        self.assertIn('data-yt="B-Ad5BGl2jM" data-yt-label="Agua &amp; alimento"', html)
+        self.assertIn('Ver el vídeo «Agua &amp; alimento» (se carga al pulsar)</button>', html)
+        self.assertNotIn("data-yt-title", html)
+        post(self.tmp, nombre, video="B-Ad5BGl2jM")
+        self.assertEqual(generar.generar(self.tmp), [])
+        self.assertIn('data-yt="B-Ad5BGl2jM">Ver el vídeo (se carga al pulsar)</button>',
+                      pagina.read_text(encoding="utf-8"))
+        post(self.tmp, nombre, video_rotulo="Agua")
+        self.assertIn("video_rotulo", str(generar.generar(self.tmp)))
+        post(self.tmp, nombre, video="B-Ad5BGl2jM", video_rotulo="@@RAIZ@@")
+        self.assertIn("video_rotulo", str(generar.generar(self.tmp)))
+
     def test_articulo_publicado_entra_una_vez_en_sitemap(self):
         slug = "por-que-mis-gallinas-no-ponen-huevos"
         post(self.tmp, f"2026-12-21-{slug}.md", titulo="¿Por qué mis gallinas no ponen huevos?",

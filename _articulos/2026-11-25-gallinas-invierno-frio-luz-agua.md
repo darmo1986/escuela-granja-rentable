@@ -57,4 +57,4 @@ También es el momento de mirar el lote con calma: gallinas que se quedan aparta
 
 ## Vídeo relacionado
 
-Este mismo tema está en vídeo en el canal: [Las gallinas en invierno: frío, luz, agua y la puesta en diciembre](https://www.youtube.com/watch?v=OD3PKpKD4RI) (Granja Rentable, YouTube).
+Este mismo tema está en vídeo en el canal: [Luz, agua y puesta de las gallinas en invierno](https://www.youtube.com/watch?v=OD3PKpKD4RI) (Granja Rentable, YouTube).
