@@ -1,0 +1,120 @@
+Tipo	Propiedad	Nodos del tipo	Nodos con campo en main	Con campo en propuesta	Valores en propuesta	Formas usadas	Dominio compatible por tipo o herencia	Rango indicado por Schema.org	Lectura de cobertura · las ausencias no implican por sí solas error
+AboutPage	description	1	1	1	1	Text × 1	Sí	Text, TextObject	—
+AboutPage	inLanguage	1	0	1	1	Text × 1	Sí	Language, Text	Código del elemento html en Quiénes somos.
+AboutPage	mainEntity	1	1	1	1	Organization × 1	Sí	Thing	—
+AboutPage	name	1	1	1	1	Text × 1	Sí	Text	—
+AboutPage	url	1	1	1	1	URL × 1	Sí	URL	—
+Answer	text	807	807	807	807	Text × 807	Sí	Text	806 correspondencias. Una respuesta incorpora fuentes en la página reservada de Grok.
+Article	articleSection	367	292	292	292	Text × 292	Sí	Text	30 categorías amplias requieren criterio editorial sobre otras especies o comparativas.
+Article	author	367	367	367	367	Organization × 75, Person × 292	Sí	Organization, Person	Contrastar la firma con la edición. El nombre del sitio por sí solo no prueba una firma.
+Article	dateModified	367	366	366	366	Date × 366	Sí	Date, DateTime	La guía de inicio no declara modificación. La revisión visible y lastmod no coinciden.
+Article	datePublished	367	366	366	366	Date × 366	Sí	Date, DateTime	La guía de inicio no declara publicación. No se deduce de la revisión o del sitemap.
+Article	description	367	367	367	367	Text × 367	Sí	Text, TextObject	La descripción de la guía de inicio difiere de meta. Propuesta aparte en #1190.
+Article	headline	367	367	367	367	Text × 367	Sí	Text	El H1 queda recogido en el titular, literalmente o con el tipo de ficha.
+Article	image	367	362	362	362	URL × 362	Sí	ImageObject, URL	Sin imagen en cuatro artículos de Enfermedades y en la guía de inicio. No se toma una promoción como imagen del artículo.
+Article	inLanguage	367	367	367	367	Text × 367	Sí	Language, Text	—
+Article	mainEntityOfPage	367	366	367	367	URL × 367	Sí	CreativeWork, URL	Una guía sin esta referencia en main. El valor añadido es la canónica del artículo.
+Article	name	367	1	1	1	Text × 1	Sí	Text	—
+Article	publisher	367	367	367	367	Organization × 367	Sí	Organization, Person	—
+Article	url	367	1	1	1	URL × 1	Sí	URL	—
+Blog	author	25	25	25	25	Person × 25	Sí	Organization, Person	Nombre presente. Las personas carecen de URL propia y no se infieren perfiles.
+Blog	inLanguage	25	25	25	25	Text × 25	Sí	Language, Text	—
+Blog	name	25	25	25	25	Text × 25	Sí	Text	—
+Blog	publisher	25	25	25	25	Organization × 25	Sí	Organization, Person	—
+Blog	url	25	25	25	25	URL × 25	Sí	URL	Una colección repetida en su portada y 24 páginas. Misma URL y contenido del nodo.
+Brand	name	7	7	7	7	Text × 7	Sí	Text	—
+BreadcrumbList	itemListElement	391	391	391	1471	ListItem × 1471	Sí	ListItem, Text, Thing	391 secuencias con 1.471 pasos, al menos dos por ruta y final en la canónica.
+CollectionPage	description	12	12	12	12	Text × 12	Sí	Text, TextObject	Seis descripciones diferentes de meta. Tres índices se tratan en #1190 y tres resúmenes de Enfermedades describen su contenido.
+CollectionPage	inLanguage	12	9	12	12	Text × 12	Sí	Language, Text	Tres índices toman el código del elemento html.
+CollectionPage	isPartOf	12	12	12	12	WebSite × 12	Sí	CreativeWork, URL	—
+CollectionPage	name	12	12	12	12	Text × 12	Sí	Text	—
+CollectionPage	url	12	12	12	12	URL × 12	Sí	URL	—
+ContactPage	description	1	1	1	1	Text × 1	Sí	Text, TextObject	—
+ContactPage	inLanguage	1	1	1	1	Text × 1	Sí	Language, Text	—
+ContactPage	mainEntity	1	1	1	1	Organization × 1	Sí	Thing	—
+ContactPage	name	1	1	1	1	Text × 1	Sí	Text	—
+ContactPage	url	1	1	1	1	URL × 1	Sí	URL	—
+ContactPoint	availableLanguage	1	1	1	1	Text × 1	Sí	Language, Text	—
+ContactPoint	contactType	1	1	1	1	Text × 1	Sí	Text	—
+ContactPoint	email	1	1	1	1	Text × 1	Sí	Text	—
+ContactPoint	url	1	1	1	1	URL × 1	Sí	URL	—
+Course	description	2	1	1	1	Text × 1	Sí	Text, TextObject	Hay un curso principal y una referencia abreviada desde la primera lección.
+Course	hasPart	2	1	1	5	LearningResource × 5	Sí	CreativeWork	Un curso con cinco partes. No se convierten en cursos separados.
+Course	inLanguage	2	1	1	1	Text × 1	Sí	Language, Text	—
+Course	isAccessibleForFree	2	1	1	1	Boolean × 1	Sí	Boolean	—
+Course	name	2	2	2	2	Text × 2	Sí	Text	—
+Course	offers	2	1	1	1	Offer × 1	Sí	Demand, Offer	—
+Course	provider	2	1	1	1	Organization × 1	Sí	Organization, Person	Proveedor en el curso principal. La otra aparición del curso es una referencia desde L01.
+Course	url	2	2	2	2	URL × 2	Sí	URL	—
+FAQPage	mainEntity	178	178	178	807	Question × 807	Sí	Thing	807 pares entre 178 páginas. En /faq.html se marcan 6 de las 20 preguntas visibles.
+ImageObject	url	304	304	304	304	URL × 304	Sí	URL	—
+ItemList	itemListElement	5	5	5	86	ListItem × 86	Sí	ListItem, Text, Thing	86 fichas en cinco listas. Los enlaces repetidos a una misma ficha se cuentan una vez por lista.
+ItemList	name	5	5	5	5	Text × 5	Sí	Text	—
+ItemList	numberOfItems	5	4	5	5	Integer × 5	Sí	Integer	Cuenta de entradas distintas del índice de pollos, en el mismo orden que las fichas.
+LearningResource	description	6	1	1	1	Text × 1	Sí	Text, TextObject	Un recurso se describe en su propia página. El temario enlaza las cinco lecciones por nombre y URL.
+LearningResource	educationalLevel	6	1	1	1	Text × 1	Sí	DefinedTerm, Text, URL	—
+LearningResource	inLanguage	6	1	1	1	Text × 1	Sí	Language, Text	—
+LearningResource	isPartOf	6	1	1	1	Course × 1	Sí	CreativeWork, URL	—
+LearningResource	learningResourceType	6	1	1	1	Text × 1	Sí	DefinedTerm, Text	—
+LearningResource	name	6	1	6	6	Text × 6	Sí	Text	Cinco nombres del temario y una precisión del recurso principal L01 para usar el mismo H1.
+LearningResource	provider	6	1	1	1	Organization × 1	Sí	Organization, Person	—
+LearningResource	url	6	6	6	6	URL × 6	Sí	URL	—
+ListItem	item	1557	1471	1471	1471	URL × 1471	Sí	Thing	Las migas usan direcciones URL. Google acepta URL en item. Schema.org indica Thing como rango.
+ListItem	name	1557	1557	1557	1557	Text × 1557	Sí	Text	—
+ListItem	position	1557	1557	1557	1557	Integer × 1557	Sí	Integer, Text	Enteros consecutivos desde 1, comprobados por lista.
+ListItem	url	1557	86	86	86	URL × 86	Sí	URL	Los cinco ItemList usan url en sus 86 entradas. Las migas usan item.
+NewsArticle	articleSection	12	12	12	12	Text × 12	Sí	Text	—
+NewsArticle	author	12	12	12	12	Person × 12	Sí	Organization, Person	Nombre presente. Las personas carecen de URL propia y no se infieren perfiles.
+NewsArticle	dateModified	12	12	12	12	Date × 12	Sí	Date, DateTime	—
+NewsArticle	datePublished	12	12	12	12	Date × 12	Sí	Date, DateTime	—
+NewsArticle	description	12	12	12	12	Text × 12	Sí	Text, TextObject	—
+NewsArticle	headline	12	12	12	12	Text × 12	Sí	Text	El H1 queda recogido en el titular, literalmente o con el tipo de ficha.
+NewsArticle	image	12	12	12	12	URL × 12	Sí	ImageObject, URL	—
+NewsArticle	inLanguage	12	12	12	12	Text × 12	Sí	Language, Text	—
+NewsArticle	mainEntityOfPage	12	12	12	12	URL × 12	Sí	CreativeWork, URL	—
+NewsArticle	publisher	12	12	12	12	Organization × 12	Sí	Organization, Person	—
+Offer	availability	9	7	7	7	InStock × 7	Sí	ItemAvailability	Las siete ofertas de libros enlazan a fichas disponibles. Curso y aplicación declaran gratuidad.
+Offer	price	9	9	9	9	Text × 9	Sí	Number, Text	—
+Offer	priceCurrency	9	9	9	9	Text × 9	Sí	Text	Las dos monedas de las ofertas gratuitas no se muestran. No se cambia ninguna oferta.
+Offer	url	9	7	7	7	URL × 7	Sí	URL	—
+Organization	contactPoint	485	1	1	1	ContactPoint × 1	Sí	ContactPoint	—
+Organization	email	485	3	3	3	Text × 3	Sí	Text	Mismo correo en Inicio, Contacto y Quiénes somos.
+Organization	founder	485	1	1	1	Person × 1	Sí	Organization, Person	La función de fundador no se explicita en la página. Confirmar antes de atribuirla.
+Organization	logo	485	330	330	330	ImageObject × 304, URL × 26	Sí	ImageObject, URL	La misma imagen se expresa como URL o como ImageObject.
+Organization	name	485	485	485	485	Text × 485	Sí	Text	—
+Organization	sameAs	485	2	2	10	URL × 10	Sí	URL	Los mismos cinco perfiles en Inicio y Quiénes somos.
+Organization	url	485	154	154	154	URL × 154	Sí	URL	Se mantiene la URL de la organización. Una firma es distinta de una mención de la marca.
+Person	jobTitle	330	1	1	1	Text × 1	Sí	DefinedTerm, Text	Se conserva el papel educativo. El cargo no figura literalmente en Quiénes somos.
+Person	name	330	330	330	330	Text × 330	Sí	Text	62 firmas colectivas como Person. Plantilla tratada en #927. No se asigna a una persona.
+Product	brand	7	7	7	7	Brand × 7	Sí	Brand, Organization	—
+Product	description	7	7	7	7	Text × 7	Sí	Text, TextObject	—
+Product	image	7	7	7	7	URL × 7	Sí	ImageObject, URL	Las siete portadas se comprueban en src o srcset, cuatro mediante igualdad de bytes.
+Product	name	7	7	7	7	Text × 7	Sí	Text	—
+Product	offers	7	7	7	7	Offer × 7	Sí	Demand, Offer	Siete productos distintos en un catálogo común. Las fichas muestran el precio y la moneda.
+Product	url	7	7	7	7	URL × 7	Sí	URL	—
+Question	acceptedAnswer	807	807	807	807	Answer × 807	Sí	Answer, ItemList	—
+Question	name	807	807	807	807	Text × 807	Sí	Text	—
+SoftwareApplication	applicationCategory	1	1	1	1	Text × 1	Sí	Text, URL	—
+SoftwareApplication	author	1	1	1	1	Organization × 1	Sí	Organization, Person	—
+SoftwareApplication	description	1	1	1	1	Text × 1	Sí	Text, TextObject	—
+SoftwareApplication	downloadUrl	1	1	1	1	URL × 1	Sí	URL	—
+SoftwareApplication	fileSize	1	1	1	1	Text × 1	Sí	Text	—
+SoftwareApplication	image	1	1	1	1	URL × 1	Sí	ImageObject, URL	La revisión de la imagen de la aplicación está en #1205.
+SoftwareApplication	inLanguage	1	1	1	1	Text × 1	Sí	Language, Text	—
+SoftwareApplication	installUrl	1	1	1	1	URL × 1	Sí	URL	—
+SoftwareApplication	name	1	1	1	1	Text × 1	Sí	Text	—
+SoftwareApplication	offers	1	1	1	1	Offer × 1	Sí	Demand, Offer	Gratuidad visible. No hay reseñas ni puntuaciones acreditadas para añadir.
+SoftwareApplication	operatingSystem	1	1	1	1	Text × 1	Sí	OperatingSystem, Text	Se conserva el sistema con la versión mínima indicada junto al APK.
+SoftwareApplication	softwareVersion	1	1	1	1	Text × 1	Sí	Text	—
+SoftwareApplication	url	1	0	1	1	URL × 1	Sí	URL	Identifica la sección con la descarga. El enlace de instalación se mantiene separado.
+WebPage	dateModified	2	1	1	1	Date × 1	Sí	Date, DateTime	—
+WebPage	description	2	1	1	1	Text × 1	Sí	Text, TextObject	—
+WebPage	headline	2	1	1	1	Text × 1	Sí	Text	—
+WebPage	inLanguage	2	1	1	1	Text × 1	Sí	Language, Text	—
+WebPage	isPartOf	2	1	1	1	WebSite × 1	Sí	CreativeWork, URL	—
+WebPage	name	2	1	1	1	Text × 1	Sí	Text	—
+WebPage	url	2	2	2	2	URL × 2	Sí	URL	El manual generado por Jekyll conserva la URL HTTP del artefacto.
+WebSite	description	14	1	1	1	Text × 1	Sí	Text, TextObject	—
+WebSite	inLanguage	14	4	4	4	Text × 4	Sí	Language, Text	—
+WebSite	name	14	14	14	14	Text × 14	Sí	Text	—
+WebSite	url	14	14	14	14	URL × 14	Sí	URL	Las referencias identifican la misma web.

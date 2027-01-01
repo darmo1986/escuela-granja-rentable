@@ -1,0 +1,15 @@
+Ruta	Campo JSON-LD · índice desde 0	En main	Propuesta	Respaldo en la página
+/curso.html	Course.hasPart[0].name	—	L01 Cómo empezar: elige a qué dedicarte (carne, huevos o genética)	Temario en la línea 201 y H1 de /lecciones/l01.html
+/curso.html	Course.hasPart[1].name	—	L02 Tipos de explotación y espacio: cómo debe ser tu granja según tu presupuesto	Temario en la línea 202 y H1 de /lecciones/l02.html
+/curso.html	Course.hasPart[2].name	—	L03 La incubadora: qué tipo necesitas según tu presupuesto y tu granja	Temario en la línea 203 y H1 de /lecciones/l03.html
+/curso.html	Course.hasPart[3].name	—	L04A Pollos de engorde (1): preparación, temperatura, alimento y manejo	Temario en la línea 204 y H1 de /lecciones/l04a.html
+/curso.html	Course.hasPart[4].name	—	L04B Pollos de engorde (2): amoníaco, bioseguridad, depredadores, enfermedades y vacunas	Temario en la línea 205 y H1 de /lecciones/l04b.html
+/lecciones/l01.html	LearningResource.name	L01: Elige carne, huevos o genética	L01 Cómo empezar: elige a qué dedicarte (carne, huevos o genética)	H1 y primera entrada del temario de /curso.html. La miga conserva su rótulo.
+/app.html	SoftwareApplication.url	—	https://granjarentable.com/app.html#registro-pollos	Sección única con H2 Registro de pollos para Android y el enlace al APK. Se conserva installUrl.
+/app.html	SoftwareApplication.operatingSystem	Android	Android 8 o superior	Requisito de sistema mostrado en #app-tamano junto a la descarga.
+/guia-empezar.html	Article.mainEntityOfPage	—	https://granjarentable.com/guia-empezar.html	Canónica y URL del artículo. Su titular coincide con el H1.
+/comparativas.html	CollectionPage.inLanguage	—	es	Idioma del elemento html y contenido en español. Se mantiene el idioma propio de las entidades anidadas.
+/guias.html	CollectionPage.inLanguage	—	es	Idioma del elemento html y contenido en español. Se mantiene el idioma propio de las entidades anidadas.
+/razas.html	CollectionPage.inLanguage	—	es	Idioma del elemento html y contenido en español. Se mantiene el idioma propio de las entidades anidadas.
+/quienes-somos.html	AboutPage.inLanguage	—	es	Idioma del elemento html y contenido en español. Se mantiene el idioma propio de las entidades anidadas.
+/pollos-engorde.html	ItemList.numberOfItems	—	8	Ocho tarjetas en #lista-fichas y ocho ListItem en el mismo orden. El generador utiliza len(ORDEN).

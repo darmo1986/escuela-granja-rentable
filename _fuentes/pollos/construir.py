@@ -363,6 +363,7 @@ def indice(html, fichas, medios, razas):
     html = sustituir(r'(<div id="lista-fichas" class="raza-grid" data-fichas-lista>\n).*?(\n</div>\s*</main>)',
                      tarjetas(fichas, medios, razas), "el catálogo")
     lista = {"@context": "https://schema.org", "@type": "ItemList", "name": "Pollos de engorde",
+             "numberOfItems": len(ORDEN),
              "itemListElement": [
                  {"@type": "ListItem", "position": i + 1, "name": medios[slug]["nombre"],
                   "url": f"{SITIO}/pollos/{slug}.html"}
