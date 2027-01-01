@@ -2207,8 +2207,9 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
     if post["video"]:
         titulo = post.get("video_titulo")
         atributo = f' data-yt-title="{esc(titulo)}"' if titulo else ""
+        tema = f"{esc(titulo)} · " if titulo else ""
         video = (f'<h2>Vídeo</h2>\n<button class="yt-facade" type="button" data-yt="{esc(post["video"])}"{atributo}>'
-                 'Ver el vídeo (se carga al pulsar)</button>')
+                 f'{tema}Ver el vídeo (se carga al pulsar)</button>')
     cajas = []
     if post["leccion"]:
         nombre = titulo_leccion(raiz_sitio, post["leccion"]) or post["leccion"].upper()

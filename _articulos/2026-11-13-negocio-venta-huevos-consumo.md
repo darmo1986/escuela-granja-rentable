@@ -59,8 +59,6 @@ Un pedido recurrente necesita una cantidad y un día acordados. Conserva una lis
 
 Describe únicamente características que puedas demostrar. El color de la cáscara no acredita por sí solo un sistema de cría, y no debes atribuir certificaciones a huevos que no las tienen. Muestra el manejo real y explica el origen sin exagerar ventajas nutricionales.
 
-Para preparar tu oferta, mira estas [12 ideas para diferenciar tu docena de huevos](https://www.youtube.com/watch?v=akW7OZj-L6U) (Granja Rentable, 9 min 19 s).
-
 ## Una prueba pequeña antes de crecer
 
 Durante varias semanas registra pedidos recibidos, entregas completas, clientes que repiten, huevos sin salida y horas de reparto. Anota por separado el tiempo de atender mensajes. Esa tarea también forma parte de la venta.
@@ -78,4 +76,4 @@ Prepara la recogida, presentación y anuncio de tus huevos según las condicione
 
 ## Vídeo relacionado
 
-El vídeo citado en «Construye una oferta que facilite repetir» es [Doce cambios para que te paguen más por la misma docena de huevos](https://www.youtube.com/watch?v=akW7OZj-L6U) (Granja Rentable, YouTube).
+Para preparar tu oferta, mira [Doce cambios para que te paguen más por la misma docena de huevos](https://www.youtube.com/watch?v=akW7OZj-L6U) (Granja Rentable, YouTube, 9 min 19 s).
