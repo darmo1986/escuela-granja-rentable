@@ -337,7 +337,7 @@ def tarjetas(fichas, medios, razas):
             f'<article class="raza">\n<div class="raza-media"><figure>\n'
             f'<a href="pollos/{slug}.html" aria-label="Ficha de {razas.esc(m["nombre"])}">'
             f'<img src="{m["foto"]}" width="{m["w"]}" height="{m["h"]}" '
-            f'loading="lazy" alt="{razas.esc(m["alt"])}"></a>\n'
+            f'loading="lazy" decoding="async" alt="{razas.esc(m["alt"])}"></a>\n'
             f"<figcaption>{pie}</figcaption>\n</figure></div>\n"
             f'<div class="raza-body">\n<h2><a href="pollos/{slug}.html">{razas.esc(m["nombre"])}</a></h2>\n'
             f"<p>{razas.esc(extracto(razas.intro(fichas[slug]), razas.meta_desc))}</p>\n"
