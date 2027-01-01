@@ -32,7 +32,11 @@ class Element {
 }
 function fixture(reducedMotion) {
   const panel = new Element(), items = new Element();
-  panel.dataset.ofertas = JSON.stringify(['uno','dos','tres'].map(id => ({id,tipo:'ebook',href:'ebooks/#'+id,imagen:'foto.jpg',alt:'Foto',titulo:id,descripcion:'Guía',precio:'3 USD'})));
+  panel.dataset.ofertas = JSON.stringify([
+    {id:'ebook-pack',tipo:'ebook',href:'ebooks/',imagen:'foto.jpg',alt:'Foto',titulo:'Catálogo',descripcion:'Guías',precio:'3 USD cada una'},
+    {id:'ebook-alimenta',tipo:'ebook',href:'ebooks/#alimenta-ponedoras',imagen:'foto.jpg',alt:'Foto',titulo:'Alimentación',descripcion:'Guía',precio:'3 USD'},
+    {id:'amazon-bebedero',tipo:'amazon',href:'https://www.amazon.com/dp/B089XZVZMP?tag=granjarentabl-20',imagen:'foto.jpg',alt:'Foto',titulo:'Bebedero',descripcion:'Producto',precio:'Ver precio'}
+  ]);
   const controls = Object.fromEntries(['[data-promo-items]','[data-promo-controls]','[data-promo-pause]','[data-promo-prev]','[data-promo-next]','[data-promo-status]'].map(key => [key,key === '[data-promo-items]' ? items : new Element()]));
   panel.controls = controls;
   const events = {}, observers = [], sent = [], timers = new Set();
@@ -74,6 +78,18 @@ function fixture(reducedMotion) {
   pause.onclick();
   assert.equal(f.timers.size,0);
   const cards = f.items.children;
+  const cta = card => card.children[0].children[1].children[4].textContent;
+  assert.equal(cta(cards[0]),'Ver los ebooks →');
+  assert.equal(cta(cards[1]),'Ver la guía →');
+  assert.equal(cta(cards[2]),'Consultar en Amazon.com →');
+  const [catalogo, guia, amazon] = cards.map(card => new URL(card.querySelector('a[href]').href));
+  assert.equal(catalogo.href,'https://granjarentable.com/ebooks/?utm_source=granjarentable&utm_medium=banner&utm_campaign=ebook-pack');
+  assert.equal(guia.pathname,'/ebooks/');
+  assert.equal(guia.hash,'#alimenta-ponedoras');
+  assert.equal(guia.searchParams.get('utm_campaign'),'ebook-alimenta');
+  assert.equal(amazon.origin,'https://www.amazon.com');
+  assert.equal(amazon.pathname,'/dp/B089XZVZMP');
+  assert.equal(amazon.searchParams.get('tag'),'granjarentabl-20');
   const observed = (card,ratio=1) => ({target:card,isIntersecting:ratio>0,intersectionRatio:ratio});
   f.observers[1].callback(cards.map(card=>observed(card)));
   assert.equal(f.sent.length,1,'Only the displayed card counts');
@@ -88,7 +104,7 @@ function fixture(reducedMotion) {
   f.observers[1].callback([observed(cards[2],0.7)]);
   assert.equal(f.sent.length,3);
   const bodies = await Promise.all(f.sent.map(async entry => new URLSearchParams(await entry.body.text())));
-  assert.deepEqual(bodies.map(body=>body.get('banner')),['uno','dos','tres']);
+  assert.deepEqual(bodies.map(body=>body.get('banner')),['ebook-pack','ebook-alimenta','amazon-bebedero']);
   assert(bodies.every(body=>body.get('evento') === 'impresion'));
   const auto = fixture(false);
   assert.equal(auto.controls['[data-promo-pause]'].textContent,'Pausar');
