@@ -1,6 +1,6 @@
 ---
 titulo: "Cuánto cuesta montar una granja: presupuesto avícola"
-titulo_seo: "Cuánto cuesta montar una granja: presupuesto avícola"
+titulo_seo: "Cómo preparar el presupuesto de una granja avícola"
 descripcion: "Prepara tu presupuesto con cotizaciones locales, inversión inicial, gastos, trabajo y ventas. Usa las calculadoras con los datos de tu lote."
 categoria: engorde
 fecha: 2026-10-27

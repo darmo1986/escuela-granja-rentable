@@ -1,6 +1,6 @@
 ---
 titulo: "Cómo construir un gallinero casero paso a paso"
-titulo_seo: "Cómo construir un gallinero casero paso a paso"
+titulo_seo: "Cómo planificar un gallinero casero y revisar el montaje"
 descripcion: "Planifica el gallinero con medidas útiles, una hoja de materiales y comprobaciones de ventilación, limpieza y seguridad."
 categoria: engorde
 fecha: 2026-10-25
