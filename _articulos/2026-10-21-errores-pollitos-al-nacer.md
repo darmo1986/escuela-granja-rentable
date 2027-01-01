@@ -2,6 +2,7 @@
 titulo: "7 errores frecuentes al nacer los pollitos"
 titulo_seo: "7 errores frecuentes al nacer los pollitos"
 descripcion: "Los 7 errores más comunes que matan pollitos en sus primeros días: agua fría, suelo pelado, amontonamiento y cómo evitarlos."
+descripcion_seo: "Siete errores al cuidar pollitos recién nacidos y cómo evitarlos, desde darles agua fría hasta descuidar la temperatura de la criadora."
 categoria: engorde
 fecha: 2026-10-21
 borrador: false

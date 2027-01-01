@@ -2,6 +2,7 @@
 titulo: "Cría de patos: razas, agua, dieta, sanidad y margen"
 titulo_seo: "Cría de patos: razas, agua, alimentación, sanidad y margen"
 descripcion: "Guía técnica para criar patos de puesta y carne: razas, gestión del agua sin encharcar, dieta con niacina, limpieza, enfermedades y margen real."
+descripcion_seo: "Cómo elegir razas de patos para puesta o carne, organizar el agua y la alimentación y calcular los costes de cada sistema de cría."
 categoria: alimentacion
 fecha: 2026-12-20
 actualizado: 2026-12-20

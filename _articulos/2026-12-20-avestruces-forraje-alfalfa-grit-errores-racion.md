@@ -2,6 +2,7 @@
 titulo: "Alfalfa, forraje y grit en avestruces: evitar impactaciones"
 titulo_seo: "Alfalfa, forraje y grit en avestruces: evitar impactaciones"
 descripcion: "Cómo usar alfalfa, forraje y grit en avestruces para reducir costes sin provocar impactaciones: tamaño del grit, fibra por edad y errores de manejo."
+descripcion_seo: "Qué papel tienen la alfalfa y el grit en la dieta del avestruz, cómo varía el aporte de fibra con la edad y qué factores favorecen la impactación."
 categoria: alimentacion
 fecha: 2026-12-20
 actualizado: 2026-12-20

@@ -95,6 +95,16 @@ class Noticias(unittest.TestCase):
     def tearDown(self):
         shutil.rmtree(self.tmp)
 
+    def test_descripcion_seo_no_cambia_el_resumen_de_noticias(self):
+        noticia(self.tmp, "2026-12-19-prueba.md", descripcion="Resumen de portada.",
+                descripcion_seo="Detalle para la búsqueda.")
+        self.assertEqual(generar.generar(self.tmp), [])
+        html = (self.tmp / "noticias/prueba.html").read_text(encoding="utf-8")
+        self.assertEqual(html.count("Detalle para la búsqueda."), 1)
+        self.assertIn('<meta name="description" content="Detalle para la búsqueda.">', html)
+        self.assertIn('"description":"Resumen de portada."', html)
+        self.assertIn("Resumen de portada.", (self.tmp / "noticias/index.html").read_text(encoding="utf-8"))
+
     def test_sin_noticias_indice_honesto_y_portada_con_bloque(self):
         errores = generar.generar(self.tmp)
         self.assertEqual(errores, [])

@@ -2,6 +2,7 @@
 titulo: "Guía completa de cría de gansos y ocas: pastoreo y margen"
 titulo_seo: "Guía completa de cría de gansos y ocas: pastoreo y margen"
 descripcion: "Guía técnica de cría de gansos y ocas domésticas: pastoreo, espacio, razas, agua, alimentación por etapas, sanidad, bioseguridad y margen real."
+descripcion_seo: "Cómo organizar el pastoreo, el agua y la alimentación de gansos y ocas. Qué salidas comerciales valorar antes de empezar la cría."
 categoria: negocios
 fecha: 2026-12-21
 actualizado: 2026-12-21

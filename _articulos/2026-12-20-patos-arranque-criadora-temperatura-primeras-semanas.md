@@ -2,6 +2,7 @@
 titulo: "Cría de patitos (0 a 4 semanas): calor, agua y cama seca"
 titulo_seo: "Cría de patitos (0 a 4 semanas): calor, agua y cama seca"
 descripcion: "Cómo criar patitos de 0 a 4 semanas: curva de temperatura, hidratación segura sin ahogamiento, espacio por semana, cama seca y limpieza."
+descripcion_seo: "Cómo preparar la criadora para patitos de 0 a 4 semanas. Consulta la temperatura, el espacio y cómo disponer los bebederos para mantener la cama seca."
 categoria: engorde
 fecha: 2026-12-20
 actualizado: 2026-12-20

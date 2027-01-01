@@ -2,6 +2,7 @@
 titulo: "Sexaje, identificación y registro de madres en conejos"
 titulo_seo: "Sexaje, identificación y registro de madres en conejos"
 descripcion: "Cómo sexar gazapos al destete sin errores, sistemas de identificación y tatuaje en oreja, y qué datos anotar en la ficha de cada coneja madre."
+descripcion_seo: "Cuándo sexar a los gazapos, cómo identificar a los reproductores y qué datos anotar en la ficha de cada coneja madre."
 categoria: negocios
 fecha: 2026-12-21
 actualizado: 2026-12-21

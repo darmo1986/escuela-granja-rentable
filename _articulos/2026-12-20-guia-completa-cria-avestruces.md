@@ -2,6 +2,7 @@
 titulo: "Cría de avestruces: instalaciones, dieta, sanidad y margen"
 titulo_seo: "Cría de avestruces: instalaciones, dieta, sanidad y margen"
 descripcion: "Guía técnica para criar avestruces: cercados, alimentación por etapas, incubación, limpieza, enfermedades frecuentes y margen real."
+descripcion_seo: "Qué instalaciones y alimentación necesitan los avestruces y qué costes conviene incluir al evaluar la viabilidad de la cría antes de invertir."
 categoria: negocios
 fecha: 2026-12-20
 actualizado: 2026-12-20

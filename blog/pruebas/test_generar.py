@@ -372,6 +372,27 @@ class Generador(unittest.TestCase):
         self.assertIn(".nojekyll", errores[0])
         self.assertEqual((self.tmp / "blog" / "index.html").read_text(encoding="utf-8"), "NO-TOCAR")
 
+    def test_descripcion_seo_solo_cambia_la_meta(self):
+        nombre = "2026-11-02-prueba.md"
+        pagina = self.tmp / "blog/prueba.html"
+        resumen = "Resumen para las tarjetas."
+        meta = f'<meta name="description" content="{resumen}">'
+        post(self.tmp, nombre, descripcion=resumen)
+        self.assertEqual(generar.generar(self.tmp), [])
+        base = pagina.read_text(encoding="utf-8")
+        self.assertEqual(base.count(meta), 1)
+        post(self.tmp, nombre, descripcion=resumen, descripcion_seo="Agua & alimento")
+        self.assertEqual(generar.generar(self.tmp), [])
+        nueva = '<meta name="description" content="Agua &amp; alimento">'
+        self.assertEqual(pagina.read_text(encoding="utf-8"), base.replace(meta, nueva))
+        self.assertIn(resumen, (self.tmp / "blog/index.html").read_text(encoding="utf-8"))
+
+    def test_descripcion_seo_respeta_limite_y_marcas_reservadas(self):
+        for valor in ("D" * 151, "@@RAIZ@@"):
+            with self.subTest(valor=valor):
+                post(self.tmp, "2026-11-02-prueba.md", descripcion_seo=valor)
+                self.assertIn("descripcion_seo", str(generar.generar(self.tmp)))
+
     def test_titulo_y_descripcion_largos(self):
         post(self.tmp, "2026-11-02-largo.md", borrador="false",
              titulo="T" * 61,

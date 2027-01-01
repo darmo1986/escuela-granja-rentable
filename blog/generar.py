@@ -66,7 +66,7 @@ BLOQUE_COMUNIDAD = (
 
 
 CLAVES = {
-    "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
+    "titulo", "titulo_seo", "descripcion", "descripcion_seo", "respuesta", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "video_titulo", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
     "noindex", "sin_promociones", "especies", "temas", "nivel",
@@ -776,6 +776,16 @@ def exigir_limpio(texto, origen, nombre):
         raise Fallo(f"{origen}: escribe «pollos de engorde», no «pollo de carne» ni «broiler».")
 
 
+def descripcion_para_meta(datos, origen, descripcion):
+    """Permite precisar la meta sin cambiar el resumen de tarjetas, redes y buscador."""
+    texto = campo(datos, "descripcion_seo")
+    if not isinstance(texto, str):
+        raise Fallo(f"{origen}: la descripcion_seo debe ser texto plano.")
+    exigir_largo(texto, MAX_DESCRIPCION, origen, "la descripcion_seo")
+    exigir_limpio(texto, origen, "la descripcion_seo")
+    return texto or descripcion
+
+
 def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, anteriores=None):
     nombre = ruta.stem
     coincidencia = re.fullmatch(r"(\d{4}-\d{2}-\d{2})-(.+)", nombre)
@@ -928,6 +938,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "titulo": titulo,
         "titulo_seo": titulo_seo,
         "descripcion": descripcion,
+        "descripcion_seo": descripcion_para_meta(datos, origen, descripcion),
         "respuesta": respuesta,
         "categoria": cat,
         "fecha": fecha,
@@ -2351,6 +2362,7 @@ def normalizar_noticia(raiz, ruta, datos, cuerpo, origen, incluir_borradores):
         "titulo": titulo,
         "titulo_seo": titulo_seo,
         "descripcion": descripcion,
+        "descripcion_seo": descripcion_para_meta(datos, origen, descripcion),
         "fecha": fecha,
         "actualizado": actualizado,
         "borrador": borrador,
@@ -2595,7 +2607,8 @@ def listado(posts, pagina, cortes):
     return html
 
 
-def envolver(shell, rel, titulo, descripcion, canonical, robots, og_type, og_image, og_alt, extra, contenido, menu_html, pie_html):
+def envolver(shell, rel, titulo, descripcion, canonical, robots, og_type, og_image, og_alt, extra, contenido, menu_html, pie_html,
+             *, descripcion_seo=None):
     raiz = raiz_de(rel)
     menu = menu_listo(menu_html, raiz, clave_nav(rel))
     pie = pie_html.replace("@@RAIZ@@", raiz)
@@ -2606,6 +2619,7 @@ def envolver(shell, rel, titulo, descripcion, canonical, robots, og_type, og_ima
         "@@RAIZ@@": raiz,
         "@@TITULO@@": esc(titulo),
         "@@DESCRIPCION@@": esc(descripcion),
+        "@@META_DESCRIPCION@@": esc(descripcion_seo or descripcion),
         "@@CANONICAL@@": esc(canonical),
         "@@ROBOTS@@": robots,
         "@@OG_TYPE@@": og_type,
@@ -3130,7 +3144,8 @@ def planificar(raiz, incluir_borradores=False):
         archivos[rel] = envolver(
             shell, rel, titulo, post["descripcion"], canonical, robots, "article",
             SITIO + "/" + post["imagen_og"], post["imagen_alt"], extra,
-            html_post(post, publicados, catalogo, raiz, activo), menu_html, pie_html)
+            html_post(post, publicados, catalogo, raiz, activo), menu_html, pie_html,
+            descripcion_seo=post["descripcion_seo"])
     for noticia in noticias:
         if not noticia["publicar"] and not incluir_borradores:
             continue
@@ -3140,7 +3155,8 @@ def planificar(raiz, incluir_borradores=False):
             shell, rel, titulo_visible(noticia["titulo_seo"]), noticia["descripcion"],
             canonical, "index,follow", "article",
             SITIO + "/" + noticia["imagen_og"], noticia["imagen_alt"],
-            ld_noticia(noticia, canonical), html_noticia(noticia), menu_html, pie_html)
+            ld_noticia(noticia, canonical), html_noticia(noticia), menu_html, pie_html,
+            descripcion_seo=noticia["descripcion_seo"])
     archivos["noticias/index.html"] = envolver(
         shell, "noticias/index.html", "Noticias de avicultura | Granja Rentable",
         DESCRIPCION_NOTICIAS, SITIO + "/noticias/", "index,follow", "website",

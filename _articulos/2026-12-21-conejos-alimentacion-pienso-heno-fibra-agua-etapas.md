@@ -2,6 +2,7 @@
 titulo: "Alimentación de conejos por etapas: fibra, heno y agua"
 titulo_seo: "Alimentación de conejos por etapas: fibra, heno y agua"
 descripcion: "Alimenta conejos por etapas con fibra suficiente, pienso granulado, heno y agua limpia, y cambia de ración sin provocar problemas digestivos."
+descripcion_seo: "Cómo cambia la alimentación del conejo por etapas y qué tener en cuenta al pasar de un pienso a otro, desde el aporte de fibra hasta el agua."
 categoria: alimentacion
 fecha: 2026-12-21
 actualizado: 2026-12-21
