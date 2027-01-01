@@ -4,7 +4,7 @@ descripcion: "El CENEPRED evalúa el riesgo del 27 al 29 de diciembre, el MTC ci
 fecha: 2026-12-28
 borrador: false
 imagen: img/blog/noticia-peru-ecuador-lluvias-granjas.webp
-imagen_alt: "Gallinas mojadas sobre un suelo empapado durante un episodio de lluvia intensa"
+imagen_alt: "Tres aves de plumaje claro sobre el suelo mojado en Jiaoxi. Foto ilustrativa."
 imagen_og: img/blog/noticia-peru-ecuador-lluvias-granjas-og.webp
 fuentes:
   - "Actualidad Avipecuaria · [El Niño: granjas avícolas ante huaicos e inundaciones](https://actualidadavipecuaria.com/el-nino-granjas-avicolas-huaicos-inundaciones/) (27 de diciembre de 2026): nuevo escenario del CENEPRED para el 27 al 29 de diciembre asociado al aviso 540 del SENAMHI, incremento de caudales en los ríos Piura y Tumbes reportado el 27 y SitRep 169 de Ecuador con corte al 27 de diciembre a las 12:00"
