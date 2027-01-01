@@ -8,6 +8,7 @@ actualizado: 2026-12-17
 borrador: false
 imagen: "img/blog/gallinas-solo-maiz.webp"
 imagen_og: "img/blog/gallinas-solo-maiz-og.webp"
+imagen_og_alt: "Gallina parda frente a dos manos que le ofrecen grano"
 imagen_alt: "Gallinas ponedoras comiendo grano en el comedero del gallinero"
 relacionados:
   - gallinas-solo-maiz

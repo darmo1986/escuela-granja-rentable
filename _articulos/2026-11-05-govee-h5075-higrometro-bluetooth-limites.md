@@ -8,6 +8,7 @@ actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/govee-h5075-engorde-analisis.webp"
 imagen_og: "img/blog/govee-h5075-engorde-analisis-og.webp"
+imagen_og_alt: "Rótulo «Govee H5075 Higrómetro» en letras blancas sobre fondo verde"
 imagen_alt: "Higrómetro y termómetro Bluetooth Govee H5075 para interior"
 relacionados:
 ---

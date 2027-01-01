@@ -67,7 +67,7 @@ BLOQUE_COMUNIDAD = (
 
 CLAVES = {
     "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
-    "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "video_titulo", "red",
+    "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "imagen_og_alt", "video", "video_titulo", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
     "noindex", "sin_promociones", "especies", "temas", "nivel",
 }
@@ -883,6 +883,11 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
     imagen_og = campo(datos, "imagen_og")
     imagen_alt = campo(datos, "imagen_alt")
     exigir_limpio(imagen_alt, origen, "imagen_alt")
+    imagen_og_alt = campo(datos, "imagen_og_alt")
+    if imagen_og_alt:
+        if not isinstance(imagen_og_alt, str) or len(imagen_og_alt) < 20 or re.search(r"\bpendiente\b", imagen_og_alt, re.I):
+            raise Fallo(f"{origen}: imagen_og_alt necesita un texto descriptivo de al menos 20 caracteres.")
+        exigir_limpio(imagen_og_alt, origen, "imagen_og_alt")
     if isinstance(datos.get("imagen_credito"), list):
         raise Fallo(f"{origen}: imagen_credito tiene que ser un texto, no una lista.")
     imagen_credito = campo(datos, "imagen_credito")
@@ -940,6 +945,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "imagen_800": imagen_800,
         "imagen_og": imagen_og,
         "imagen_alt": imagen_alt,
+        "imagen_og_alt": imagen_og_alt,
         "imagen_credito_html": imagen_credito_html,
         "autor": autor,
         "noindex": noindex,
@@ -3126,10 +3132,14 @@ def planificar(raiz, incluir_borradores=False):
         canonical = SITIO + "/blog/" + post["slug"] + ".html"
         titulo = titulo_visible(post["titulo_seo"])
         extra = ld_articulo(post, canonical) + "\n" + ld_faq(post.get("faq") or [])
+        # Solo la cabecera social utiliza el texto del recorte de redes.
+        alt_redes = post["imagen_og_alt"]
+        if alt_redes:
+            extra += f'\n<meta name="twitter:image:alt" content="{esc(alt_redes)}">'
         robots = "noindex,follow" if post.get("noindex") else "index,follow"
         archivos[rel] = envolver(
             shell, rel, titulo, post["descripcion"], canonical, robots, "article",
-            SITIO + "/" + post["imagen_og"], post["imagen_alt"], extra,
+            SITIO + "/" + post["imagen_og"], alt_redes or post["imagen_alt"], extra,
             html_post(post, publicados, catalogo, raiz, activo), menu_html, pie_html)
     for noticia in noticias:
         if not noticia["publicar"] and not incluir_borradores:

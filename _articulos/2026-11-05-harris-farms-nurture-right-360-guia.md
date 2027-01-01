@@ -8,6 +8,7 @@ actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/harris-farms-nurture-right-360-incubadora.webp"
 imagen_og: "img/blog/harris-farms-nurture-right-360-incubadora-og.webp"
+imagen_og_alt: "Rótulo «Harris Farms Nurture Right 360» en letras blancas sobre fondo verde"
 imagen_alt: "Incubadora Harris Farms Nurture Right 360 con ventana de visión panorámica y volteo automático"
 relacionados:
   - por-que-no-nacen-errores-incubacion

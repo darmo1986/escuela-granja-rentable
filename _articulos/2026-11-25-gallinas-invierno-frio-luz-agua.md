@@ -7,6 +7,7 @@ fecha: 2026-11-25
 borrador: false
 imagen: "img/blog/gallinas-invierno-frio-luz-agua.webp"
 imagen_og: "img/blog/gallinas-invierno-frio-luz-agua-og.webp"
+imagen_og_alt: "Gallinas en la nieve junto a un gallinero y una bala de paja"
 imagen_alt: "Gallinas marrones en un corral con nieve al fondo y un bebedero protegido del frío"
 actualizado: 2026-12-18
 fuentes:

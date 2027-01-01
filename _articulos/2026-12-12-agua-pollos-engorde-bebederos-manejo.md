@@ -7,6 +7,7 @@ fecha: 2026-12-12
 borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras.webp"
 imagen_og: "img/blog/agua-gallinas-ponedoras-og.webp"
+imagen_og_alt: "Gallinas en un corral al aire libre junto a un recipiente rojo"
 imagen_alt: "Pollos de engorde bebiendo agua limpia en bebederos dentro del galpón"
 relacionados:
   - peso-pollos-engorde-seguimiento

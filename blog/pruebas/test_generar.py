@@ -89,6 +89,39 @@ def post(tmp, nombre, **cambios):
 
 
 class Generador(unittest.TestCase):
+    def test_alt_redes_solo_en_cabecera_del_articulo(self):
+        fuente = "2026-11-02-ovoscopia.md"
+        ruta = "blog/ovoscopia.html"
+        foto = "Dibujo de un huevo al trasluz con una linterna"
+        post(self.tmp, fuente, imagen_alt=foto)
+        errores, antes, _ = generar.planificar(self.tmp)
+        self.assertEqual(errores, [])
+        og = f'<meta property="og:image:alt" content="{foto}">'
+        self.assertEqual(antes[ruta].count(og), 1)
+        self.assertNotIn("twitter:image:alt", antes[ruta])
+        self.assertIn(f'alt="{foto}"', antes[ruta])
+        post(self.tmp, fuente, imagen_alt=foto, imagen_og_alt="")
+        self.assertEqual(generar.planificar(self.tmp)[1], antes)
+        post(self.tmp, fuente, imagen_alt=foto, imagen_og_alt='Rótulo "Ovoscopia" & huevo al trasluz')
+        errores, despues, _ = generar.planificar(self.tmp)
+        self.assertEqual(errores, [])
+        alt = "Rótulo &quot;Ovoscopia&quot; &amp; huevo al trasluz"
+        twitter = f'<meta name="twitter:image:alt" content="{alt}">'
+        cabecera, cuerpo = despues[ruta].split("</head>", 1)
+        self.assertEqual(cabecera.count(twitter), 1)
+        self.assertEqual(cabecera.count(og.replace(foto, alt)), 1)
+        despues[ruta] = (cabecera.replace(og.replace(foto, alt), og)
+                         .replace("\n" + twitter, "") + "</head>" + cuerpo)
+        self.assertEqual(despues, antes)
+
+    def test_rechaza_alt_redes_invalido(self):
+        for texto in ("Corto", "Imagen pendiente de completar", "Una tarjeta con @@MARCA@@ sin resolver"):
+            with self.subTest(texto=texto):
+                post(self.tmp, "2026-11-02-ovoscopia.md", imagen_og_alt=texto)
+                errores, archivos, _ = generar.planificar(self.tmp)
+                self.assertTrue(any("imagen_og_alt" in e for e in errores))
+                self.assertFalse(archivos)
+
     def test_inicio_canonico_en_logo_y_migas_de_fichas_y_guias(self):
         menu = '<nav id="site-nav" class="nav" aria-label="Principal"></nav>'
         pie = '<!-- pie-sitio:inicio --><!-- pie-sitio:fin -->'

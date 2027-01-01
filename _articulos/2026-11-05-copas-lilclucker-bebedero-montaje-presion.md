@@ -8,6 +8,7 @@ actualizado: 2026-12-19
 borrador: false
 imagen: "img/blog/lilclucker-bebedero-automatico-vasos-ponedoras.webp"
 imagen_og: "img/blog/lilclucker-bebedero-automatico-vasos-ponedoras-og.webp"
+imagen_og_alt: "Rótulo «Lil'Clucker Bebedero» en letras blancas sobre fondo verde"
 imagen_alt: "Copas automáticas naranjas Lil'Clucker para bebedero de gallinas"
 relacionados:
   - empezar-con-10-gallinas-ponedoras
