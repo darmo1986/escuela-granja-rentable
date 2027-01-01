@@ -55,7 +55,7 @@ Doble propósito, con tradición de buena puesta. También aporta carne a escala
 
 ### Ventajas de criarla
 
-La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+Para renovar el lote con tus propias aves, pregunta al criador si sus gallinas Dominique adultas suelen incubar los huevos. Esta tendencia varía entre líneas.
 
 
 ### Desventajas o cuidados

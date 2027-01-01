@@ -55,7 +55,7 @@ Doble propósito: puesta y carne. Encaja mejor en una granja que necesita un ave
 
 ### Ventajas de criarla
 
-La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+The Livestock Conservancy destaca la puesta invernal de la Chantecler. Si buscas huevos en esa época, pregunta al criador por los resultados de su lote durante el invierno.
 
 
 ### Desventajas o cuidados

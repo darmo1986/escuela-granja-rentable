@@ -84,7 +84,7 @@ La Delaware es una raza de doble aptitud, útil tanto para carne como para huevo
 
 ### Ventajas de criarla
 
-La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+La Delaware suele convivir bien con otras aves. Su carácter dócil facilita el manejo a quien empieza con un gallinero familiar.
 
 
 ### Desventajas o cuidados

@@ -55,7 +55,7 @@ Doble propósito, principalmente carne, y también huevo. Su interés para una g
 
 ### Ventajas de criarla
 
-La ficha no enumera ventajas aparte de lo dicho en la aptitud y en el uso de la raza.
+Si quieres criar pollitos, las gallinas Dorking suelen ser buenas madres. Cuando se encluecan, la puesta puede interrumpirse.
 
 
 ### Desventajas o cuidados
