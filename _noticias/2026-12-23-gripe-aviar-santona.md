@@ -15,7 +15,7 @@ fuentes:
 
 El Gobierno de Cantabria confirmó ayer, 22 de diciembre, un caso de gripe aviar de alta patogenicidad en una barnacla recogida por los Agentes del Medio Natural en el municipio de Santoña. El Laboratorio Central de Veterinaria de Algete, en Madrid, ha confirmado el positivo por el virus **H5N1**, y la Consejería de Desarrollo Rural ha hecho un llamamiento expreso a los titulares de explotaciones avícolas y a quienes mantienen aves de corral, **incluidas las de autoconsumo**, para que extremen las medidas de prevención y bioseguridad. El comunicado habla de un positivo en fauna silvestre y no informa de focos en granjas, pero el aviso va dirigido también al gallinero de casa.
 
-## Qué pasó con el ave
+## Qué pasó con la barnacla recogida en Santoña
 
 La barnacla —un ganso silvestre propio de los humedales del norte— presentaba síntomas compatibles con la gripe aviar y fue trasladada directamente a cuarentena la tarde del viernes 4 de diciembre. Ante su estado, el veterinario de guardia le practicó la eutanasia y se recogieron las muestras que han dado el positivo. Desde el primer momento, los servicios de la Dirección General de Montes y Biodiversidad aplicaron las medidas de contingencia previstas: equipos de protección individual para el personal que manipuló el ejemplar y desinfección de la sala de cuarentena y de las zonas que pudieron quedar expuestas al virus.
 
