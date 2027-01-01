@@ -148,7 +148,7 @@ Poultry Extension indica **14 a 18 horas** de luz al día para mantener la produ
 
 ### ¿Los machos de carne necesitan el mismo programa?
 
-No. La misma fuente indica unas **ocho horas** de luz para machos no destinados a reproducción y para codornices de carne.
+No. Poultry Extension indica unas **ocho horas** de luz para machos no destinados a reproducción y para codornices de carne.
 
 ### ¿Hay que dejar luz toda la noche?
 

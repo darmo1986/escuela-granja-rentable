@@ -212,11 +212,11 @@ La University of New Hampshire Cooperative Extension indica alrededor de 1 pie c
 
 ### ¿Cuánto espacio interior necesita un pavo de engorde?
 
-La misma fuente indica unos 6 pies cuadrados por ave, alrededor de 0,55–0,60 m² por pavo, en alojamiento interior sobre suelos que se pueden limpiar.
+La Universidad de Nuevo Hampshire indica unos 6 pies cuadrados por ave, alrededor de 0,55–0,60 m² por pavo, en alojamiento interior sobre suelos que se pueden limpiar.
 
 ### ¿Cuánto parque exterior necesita un pavo?
 
-Si se añade un parque cercado a partir de los dos meses de edad, la referencia es de unos 20 pies cuadrados por ave, alrededor de 1,85–2,0 m² por pavo.
+Si se añade un parque cercado a partir de los dos meses de edad, la Universidad de Nuevo Hampshire indica unos 20 pies cuadrados por ave, alrededor de 1,85–2,0 m² por pavo.
 
 ### ¿Puedo criar pavos en el mismo parque que las gallinas?
 

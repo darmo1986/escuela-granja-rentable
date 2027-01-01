@@ -187,7 +187,7 @@ Poultry Extension indica que madura en unas seis semanas.
 
 ### ¿Cuánto pesan las líneas Jumbo?
 
-La misma fuente indica **250–300 g** para las Jumbo adultas. Pesa tu lote, porque la línea y el manejo cambian el resultado.
+Poultry Extension indica **250–300 g** para las Jumbo adultas. Pesa tu lote, porque la línea y el manejo cambian el resultado.
 
 ### ¿Qué pienso se usa en el engorde?
 
