@@ -104,7 +104,7 @@ Cornell explica que el cruce de Muscovy con patos comunes produce híbridos est�
 
 [Cornell, en *Duck Housing and Management*](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-laboratory/duck-housing-and-management), ofrece estas referencias de espacio:
 
-| Edad | Espacio por pato |
+| Edad o etapa reproductiva | Espacio por pato |
 | --- | --- |
 | 1 día | 289 cm² |
 | 7 días | 2.304 cm² |

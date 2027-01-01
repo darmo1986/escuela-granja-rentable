@@ -80,7 +80,7 @@ El volteo automático debe comprobarse: mira si la bandeja llega a ambos extremo
 
 ## Calendario orientativo de los 17 días
 
-| Día | Qué hacer | Qué vigilar |
+| Día o etapa | Qué hacer | Qué vigilar |
 | --- | --- | --- |
 | Antes del día 1 | Limpiar, estabilizar y cargar | Temperatura estable y huevos bien colocados |
 | Días 1–7 | Volteo regular y registro | Oscilaciones de temperatura y nivel de agua |

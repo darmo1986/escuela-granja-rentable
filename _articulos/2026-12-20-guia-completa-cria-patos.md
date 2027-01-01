@@ -77,7 +77,7 @@ El gran secreto de un patal limpio no es echar más paja cada tarde, sino **sepa
 
 Como explica [Cornell (*Duck Nutrition*)](https://www.vet.cornell.edu/animal-health-diagnostic-center/programs/duck-research-laboratory/duck-nutrition), unos pocos patos en mucho terreno pueden aprovechar hierba, insectos y caracoles, pero para crecer bien o mantener una puesta rentable necesitan una ración completa equilibrada.
 
-| Fase | Edad orientativa | Proteína bruta orientativa (%) | Calcio orientativo (%) | Presentación recomendada | Punto crítico |
+| Fase | Edad o etapa orientativa | Proteína bruta orientativa (%) | Calcio orientativo (%) | Presentación recomendada | Punto crítico |
 | --- | --- | --- | --- | --- | --- |
 | Iniciador (Starter) | 0 a 2 semanas | 20–22 | 0,8–1,0 | Migaja (*crumble*) pequeña | **Niacina suficiente** (mín. ~55–70 mg/kg) y cero pienso medicado para pollitos con coccidiostáticos no aptos |
 | Crecimiento (Grower) | 3 a 7–8 semanas | 16–18 | 0,8–1,0 | Pellet pequeño (3–4 mm) | Evitar exceso de proteína si se crían líneas de puesta (previene *angel wing* o ala de ángel) |

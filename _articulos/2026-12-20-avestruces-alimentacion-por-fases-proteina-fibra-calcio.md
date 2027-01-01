@@ -47,7 +47,7 @@ Por eso es importante no dar dietas con más del 5 % de fibra durante las primer
 
 La tabla «Selected Nutritional Requirements for Ratite Production» del MSD Veterinary Manual recoge valores orientativos de proteína bruta, calcio y fibra para las distintas fases de producción de ratites:
 
-| Fase | Edad (meses) | Peso vivo estimado (kg) | Proteína bruta (%) | Calcio (%) | Fibra (%) |
+| Fase | Edad (meses) o etapa | Peso vivo estimado (kg) | Proteína bruta (%) | Calcio (%) | Fibra (%) |
 | --- | --- | --- | --- | --- | --- |
 | Preiniciador | 0–2 | 0,8–10,5 | 25 | 1,2–1,5 | — |
 | Iniciador | 2–4 | 11–28 | 21,5 | 1,2–1,5 | > 4 |

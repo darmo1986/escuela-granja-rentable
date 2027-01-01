@@ -43,7 +43,7 @@ En este ejemplo B aporta **20 gramos más de proteína bruta por kilo recibido**
 
 Ahora pasemos de las etiquetas inventadas a un estudio en pollos de engorde. [Schiavone y colaboradores analizaron dos harinas de larvas con distinto grado de extracción de grasa](https://link.springer.com/article/10.1186/s40104-017-0181-5). En su tabla 2, todas las cifras que se comparan aquí se expresan por kilo de materia seca.
 
-| Harina del estudio | Proteína bruta | Extracto etéreo |
+| Harina del estudio | Proteína bruta por kg de materia seca | Extracto etéreo por kg de materia seca |
 | --- | --- | --- |
 | Parcialmente desgrasada | 553 g | 180 g |
 | Con mayor extracción de grasa | 655 g | 46 g |

@@ -36,7 +36,7 @@ Esas cifras son objetivos de la empresa en buenas condiciones de manejo, no una 
 
 El Ross 308 es la otra gran línea de referencia. Sus objetivos oficiales de 2022 para lote mixto son unos 2.296 g a los 35 días y unos 2.998 g a los 42 días, con una conversión acumulada de alrededor de 1,53 a esa edad. A los 28 días el objetivo ronda los 1.616 g. Comparado con el Cobb 500 a la misma edad, el Ross 308 pesa algo menos pero convierte un poco mejor el pienso; comparado al mismo peso, la diferencia casi desaparece: para sacar pollos de unos 3 kg, el Cobb 500 necesita unos 40 días y el Ross 308 unos 42, con un consumo acumulado por ave muy parecido.
 
-| Edad | Cobb 500 | Ross 308 |
+| Edad | Peso objetivo Cobb 500 | Peso objetivo Ross 308 |
 | --- | --- | --- |
 | 28 días | 1.783 g | 1.616 g |
 | 35 días | 2.521 g | 2.296 g |
