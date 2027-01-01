@@ -54,7 +54,7 @@ Para 100 pollos, si usaras el objetivo del día 42 y llegaran los 100: 100 × 4,
 
 El ciclo de L01 es un sprint de 5–8 semanas, no una cifra de dinero. Cuando tengas tus precios, ábrelos en la [calculadora de rentabilidad](../calculadora.html). El botón de ejemplo carga un caso en euros para ver la pantalla: no es una tarifa y hay que sustituirlo.
 
-Las guías escritas de pienso están en [Ebooks](../ebooks/). Su precio no entra en esta cuenta. Si vienes de un vídeo de costes, el destino es [desde YouTube: costes](../youtube/costes.html). El curso publicado del engorde empieza en [L01](../lecciones/l01.html) y sigue en [L04A](../lecciones/l04a.html).
+Las guías escritas de pienso están en [Ebooks](../ebooks/). Su precio no entra en esta cuenta. Si vienes de un vídeo de costes, el destino es [desde YouTube: costes](../youtube/costes.html). El curso publicado del engorde empieza en [L01 (carne, huevos o genética)](../lecciones/l01.html) y sigue en [L04A (preparación y manejo de pollos de engorde)](../lecciones/l04a.html).
 
 Incluye en el presupuesto el equipo y el alimento adecuados a cada fase.
 

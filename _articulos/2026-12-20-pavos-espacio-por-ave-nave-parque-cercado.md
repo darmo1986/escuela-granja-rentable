@@ -79,7 +79,7 @@ La cama debe estar seca y limpia. Si se moja alrededor de los bebederos, retira 
 
 ### Cuándo pasar a la nave de crecimiento
 
-La superficie de criadora se queda pequeña a medida que los pavipollos crecen. Observa el comportamiento: si las aves se pisan, si la cama se humedece rápidamente o si hay competencia en comederos y bebederos, es el momento de ampliar el espacio. Los detalles de temperatura y agua de esta etapa están en [arranque de pavos: primera semana, temperatura y agua](pavos-arranque-primera-semana-temperatura-agua.html).
+La superficie de criadora se queda pequeña a medida que los pavipollos crecen. Observa el comportamiento: si las aves se pisan, si la cama se humedece rápidamente o si hay competencia en comederos y bebederos, es el momento de ampliar el espacio. Los detalles de temperatura y agua de esta etapa están en [arranque de pavipollos: primeros 14 días](pavos-arranque-primera-semana-temperatura-agua.html).
 
 ## La nave de engorde
 
