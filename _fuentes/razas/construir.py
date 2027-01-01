@@ -486,7 +486,14 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
     url = f"{SITIO}/razas/{slug}.html"
     titulo = titulo_seo(medio.get("titulo") or f"{h1}: puesta, peso y carácter | Granja Rentable")
     fecha = datos.get("fecha") or FECHA_DEFECTO
-    desc = meta_desc(sin_marcado(intro(cuerpo)))
+    entradilla = sin_marcado(intro(cuerpo))
+    desc = meta_desc(entradilla)
+    # En el Article se puede cerrar la frase que la metadescripción abrevia.
+    desc_articulo = desc
+    if desc.endswith("…") and entradilla.startswith(desc[:-1]):
+        fin = re.compile(r"[.!?](?=\s|$)").search(entradilla, len(desc) - 1)
+        if fin:
+            desc_articulo = entradilla[:fin.end()]
     img_abs = f"{SITIO}/img/razas/{archivo_foto(medio, slug)}"
     w, h = dims
     alt_og = medio["alt"]
@@ -495,7 +502,8 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
             f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>')
     ld = {
         "@context": "https://schema.org", "@type": "Article",
-        "headline": medio.get("headline") or f"{h1}: ficha de raza", "description": desc, "inLanguage": "es",
+        "headline": medio.get("headline") or f"{h1}: ficha de raza",
+        "description": desc_articulo, "inLanguage": "es",
         "image": img_abs, "datePublished": fecha, "dateModified": datos.get("actualizado") or fecha,
         "mainEntityOfPage": url,
         "author": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
