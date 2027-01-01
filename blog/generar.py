@@ -92,6 +92,26 @@ DESCRIPCIONES_CATEGORIA = {
         "Consulta el peso y el consumo semanal de los pollos de engorde. "
         "También encontrarás guías sobre la cría de pavos, patos y gansos."
     ),
+    "alimentacion": (
+        "Guías de alimentación para pollitos y gallinas ponedoras. "
+        "Cómo elegir el pienso iniciador, escoger un comedero y limpiar los bebederos."
+    ),
+    "codornices": (
+        "Cuidados de codornices desde la cría hasta la puesta. "
+        "Cómo distinguir machos y hembras, elegir el alojamiento y alimentar al lote en cada etapa."
+    ),
+    "gallos": (
+        "Por qué canta el gallo y cómo planificar su alojamiento. "
+        "Guías sobre la convivencia de dos gallos y la elección de un gallo reproductor."
+    ),
+    "incubacion": (
+        "Compara la incubación con gallina clueca y con incubadora. "
+        "Consulta las guías de ovoscopia, volteo de huevos y preparación de la eclosión."
+    ),
+    "salud": (
+        "Guías de salud avícola y bioseguridad. "
+        "Cómo limpiar y ventilar el alojamiento de las aves, qué señales observar y cuándo consultar al veterinario."
+    ),
     "negocios": (
         "Costes de montar una granja de gallinas, venta de huevos y margen por docena. "
         "También hay artículos sobre conejos, gansos y avestruces."
