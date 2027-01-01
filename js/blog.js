@@ -15,7 +15,7 @@
       var f = document.createElement("iframe");
       f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(id) + "?rel=0";
       var titulo = (b.getAttribute("data-yt-title") || "").trim();
-      f.title = titulo || "Video del artículo";
+      f.title = titulo || b.getAttribute("data-yt-label") || "Video del artículo";
       if (titulo) {
         f.className = "yt-facade";
         f.width = "720";

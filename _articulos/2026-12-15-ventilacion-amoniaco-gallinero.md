@@ -197,7 +197,7 @@ El enemigo invisible no se vence tapándose la nariz: se vence midiendo donde re
 
 ## Vídeo relacionado
 
-Este tema tiene un vídeo largo para los miembros del canal: [Ventilación y amoniaco en el gallinero: cuánto aire necesitan tus gallinas](https://www.youtube.com/watch?v=_NbsFznfpMQ) (contenido de miembros/suscriptores de YouTube).
+Este tema tiene un vídeo largo para los miembros del canal: Ventilación y amoniaco en el gallinero: cuánto aire necesitan tus gallinas (contenido de miembros/suscriptores de YouTube).
 
 ## Fuentes
 
