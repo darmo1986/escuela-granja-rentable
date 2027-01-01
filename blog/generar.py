@@ -2099,7 +2099,7 @@ CIERRES_TEMA = {
     ),
     "incubacion-dia-a-dia": (
         "La lección que acompaña estos días",
-        "El día a día de la tanda está en la lección L03: qué máquina hace falta y qué revisar antes de cargar los huevos.",
+        "La lección L03 explica cómo elegir la capacidad de la incubadora según la tanda y qué comprobar en la prueba en vacío.",
         "lecciones/l03.html",
         "Ir a la lección de la incubadora",
     ),

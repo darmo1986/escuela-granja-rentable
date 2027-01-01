@@ -506,6 +506,37 @@ class RazasFichas(unittest.TestCase):
             rapida = html.split("<h2>Ficha rápida</h2>", 1)[1].split("</dl>", 1)[0]
             self.assertNotIn("<dd></dd>", rapida)
 
+    def test_extractos_visibles_de_razas_sin_recortes(self):
+        construir = runpy.run_path(str(ROOT / "_fuentes/razas/construir.py"))
+        medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))
+        fichas = []
+        for ruta in sorted((ROOT / "_fuentes/razas/fichas").glob("*.md")):
+            datos, cuerpo = construir["frontmatter"](ruta.read_text(encoding="utf-8"))
+            slug = datos["slug"]
+            fichas.append((slug, datos, cuerpo))
+            rapida = construir["ficha_rapida_html"](cuerpo)
+            self.assertNotIn("…", rapida, slug)
+            publicada = (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8")
+            bloque = publicada.split("<h2>Ficha rápida</h2>", 1)[1].split("</dl>", 1)[0]
+            self.assertNotIn("…", bloque, slug)
+        hub = (ROOT / "razas.html").read_text(encoding="utf-8")
+        for nombre in ("tabla_catalogo", "comparador_html"):
+            bloque = construir[nombre](fichas, medios).split("<aside", 1)[0]
+            self.assertNotIn("…", bloque, nombre)
+            self.assertIn(bloque.strip(), hub, nombre)
+
+    def test_experiencia_conserva_los_matices_de_la_ficha(self):
+        construir = runpy.run_path(str(ROOT / "_fuentes/razas/construir.py"))
+        for slug, matiz in (("new-hampshire", "si se elige una estirpe mansa"),
+                            ("rhode-island-red", "con niños hay que vigilar a los gallos")):
+            ruta = ROOT / "_fuentes/razas/fichas" / f"{slug}.md"
+            _, cuerpo = construir["frontmatter"](ruta.read_text(encoding="utf-8"))
+            rapida = construir["ficha_rapida_html"](cuerpo)
+            dato = re.search(r"<dt>Principiantes</dt><dd>(.*?)</dd>", rapida).group(1)
+            self.assertIn(matiz, dato)
+            self.assertIn(dato, cuerpo)
+            self.assertIn(rapida.strip(), (ROOT / "razas" / f"{slug}.html").read_text(encoding="utf-8"))
+
     def test_la_barra_movil_cabe_en_una_fila(self):
         css = (ROOT / "css/inicio.css").read_text(encoding="utf-8")
         self.assertIn("flex-wrap:nowrap", css)
