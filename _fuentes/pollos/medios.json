@@ -43,6 +43,7 @@
       "credito": {"autor": "Tanvir Khondokar", "licencia": "Licencia Pexels", "licencia_url": "https://www.pexels.com/license/", "fuente": "https://www.pexels.com/photo/chickens-on-a-poultry-farm-26625882/", "nota": "Foto ilustrativa; recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "arbor-acres-plus": {
+      "extracto": "Arbor Acres Plus es un broiler blanco de Aviagen. Compara su peso y conversión alimenticia con los de Ross 308 en ciclos similares.",
       "nombre": "Arbor Acres Plus",
       "h1": "Pollo Arbor Acres Plus",
       "perfil": "blanco",
@@ -55,6 +56,7 @@
       "credito": {"autor": "Earthdirt", "licencia": "CC BY 3.0", "licencia_url": "https://creativecommons.org/licenses/by/3.0/deed.en", "fuente": "https://commons.wikimedia.org/wiki/File:Cornish_Rock_broiler_chicks.JPG", "nota": "Adaptación: recorte, redimensionado a 1600×900 y conversión a WebP"}
     },
     "indian-river": {
+      "extracto": "Consulta los objetivos de peso y conversión a cuatro edades para Indian River, un broiler blanco de Aviagen.",
       "nombre": "Indian River",
       "h1": "Pollo Indian River",
       "perfil": "blanco",
