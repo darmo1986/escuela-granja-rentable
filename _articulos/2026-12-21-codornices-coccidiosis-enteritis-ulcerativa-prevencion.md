@@ -2,6 +2,7 @@
 titulo: "Coccidiosis y enteritis ulcerativa en codornices"
 titulo_seo: "Coccidiosis y enteritis ulcerativa en codornices"
 descripcion: "Cómo reconocer la coccidiosis y la enteritis ulcerativa en codornices, el papel de la higiene de rejillas, la densidad y el agua, y cuándo consultar."
+descripcion_seo: "Qué signos comparten la coccidiosis y la enteritis ulcerativa en codornices, qué datos anotar sobre el lote y cuándo avisar al veterinario."
 categoria: salud
 fecha: 2026-12-21
 actualizado: 2026-12-21

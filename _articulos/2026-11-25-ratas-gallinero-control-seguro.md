@@ -2,6 +2,7 @@
 titulo: "Ratas en el gallinero: control sin riesgos"
 titulo_seo: "Ratas en el gallinero: detección, prevención y control"
 descripcion: "Cómo detectar ratas, cerrarles el paso y controlarlas sin poner en riesgo a tus gallinas ni a otros animales."
+descripcion_seo: "Cómo detectar ratas en el gallinero, cerrar los puntos de entrada y proteger el pienso. Qué precauciones tomar con las trampas y cuándo pedir ayuda."
 categoria: salud
 fecha: 2026-11-25
 borrador: false

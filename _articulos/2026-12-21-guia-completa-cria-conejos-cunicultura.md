@@ -2,6 +2,7 @@
 titulo: "Guía completa de cría de conejos: jaulas, dieta y margen"
 titulo_seo: "Guía completa de cría de conejos: jaulas, dieta y margen"
 descripcion: "Guía técnica de cunicultura: instalaciones, ventilación, alimentación rica en fibra, agua, reproducción, sanidad preventiva y margen real."
+descripcion_seo: "Guía de cría de conejos con recomendaciones sobre jaulas, alimentación y destete. Qué gastos e ingresos tener en cuenta por madre y año."
 categoria: negocios
 fecha: 2026-12-21
 actualizado: 2026-12-21

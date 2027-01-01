@@ -2,6 +2,7 @@
 titulo: "Guía completa de codornices rentables: huevos y carne"
 titulo_seo: "Guía completa de codornices rentables: huevos y carne"
 descripcion: "Guía técnica para criar codornices japonesas con margen real: líneas ponedoras y de carne, espacio, alimentación, limpieza, sanidad y negocio."
+descripcion_seo: "Compara la cría de codornices japonesas para huevos y para carne. Revisa el espacio, la alimentación y cómo calcular el coste por estuche de huevos."
 categoria: codornices
 fecha: 2026-12-21
 actualizado: 2026-12-21

@@ -2,6 +2,7 @@
 titulo: "Deficiencia de niacina en patitos: causas y prevención"
 titulo_seo: "Deficiencia de niacina en patitos: causas y prevención"
 descripcion: "Por qué el pienso de pollitos provoca deficiencia de niacina en patitos: necesidades reales, signos de cojera y prevención práctica."
+descripcion_seo: "Cómo varían las necesidades de niacina de los patitos según la etapa de cría y qué revisar en la etiqueta del pienso."
 categoria: alimentacion
 fecha: 2026-12-20
 actualizado: 2026-12-20
