@@ -26,7 +26,7 @@ Según el Manual Merck:
 - las gallinas adultas son más sensibles que las jóvenes;
 - algunas razas de gallina son más sensibles que otras.
 
-La [FAO](https://www.fao.org/poultry-production-products/production/animal-health/es) señala que, en algunas regiones, el cólera aviar es una de las enfermedades con más mortalidad en pollos y patos. La [OMSA](https://woah.org/es/enfermedad/colera-aviar/) tiene una página informativa sobre él.
+La [FAO](https://www.fao.org/poultry-production-products/production/animal-health/es) señala que, en algunas regiones, el cólera aviar es una de las enfermedades con más mortalidad en pollos y patos. La [OMSA](https://www.woah.org/es/enfermedad/colera-aviar/) tiene una página informativa sobre él.
 
 ## Signos
 
@@ -112,7 +112,7 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 ## Fuentes
 
 - [Manual Merck de Veterinaria: Fowl Cholera](https://www.merckvetmanual.com/poultry/fowl-cholera/fowl-cholera)
-- [OMSA: cólera aviar](https://woah.org/es/enfermedad/colera-aviar/)
+- [OMSA: cólera aviar](https://www.woah.org/es/enfermedad/colera-aviar/)
 - [FAO: sanidad animal en aves de corral](https://www.fao.org/poultry-production-products/production/animal-health/es)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)

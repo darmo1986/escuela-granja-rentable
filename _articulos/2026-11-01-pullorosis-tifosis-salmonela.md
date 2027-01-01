@@ -107,8 +107,8 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 
 - [MAPA: pullorosis y tifosis aviar](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/pullorosis-tifosis-aviar/pullorosis_tifosis_aviar)
 - [MAPA: salmonela (programas nacionales de control)](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/salmonella/salmonella_general)
-- [OMSA: pulorosis aviar](https://woah.org/es/enfermedad/pulorosis-aviar/)
-- [OMSA: tifosis aviar](https://woah.org/es/enfermedad/tifosis-aviar/)
+- [OMSA: pulorosis aviar](https://www.woah.org/es/enfermedad/pulorosis-aviar/)
+- [OMSA: tifosis aviar](https://www.woah.org/es/enfermedad/tifosis-aviar/)
 - [Manual Merck de Veterinaria: Pullorum Disease in Poultry](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/pullorum-disease-in-poultry)
 - [Manual Merck de Veterinaria: Fowl Typhoid](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/fowl-typhoid)
 - [Manual Merck de Veterinaria: Paratyphoid Infections in Poultry](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/paratyphoid-infections-in-poultry)

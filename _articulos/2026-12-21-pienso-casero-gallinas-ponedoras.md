@@ -60,7 +60,7 @@ Las necesidades dependen de la línea genética, la fase de puesta, el consumo y
 | Fósforo disponible | 0,25 % | 0,35–0,50 % |
 | Sodio | 0,15 % | La tabla citada no ofrece un valor comparable |
 
-Los valores de Kentucky proceden de [ASC-233](https://publications.mgcafe.uky.edu/files/ASC233.pdf). Los rangos de UGA aparecen en la [Circular 954, revisada en junio de 2026](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/). UGA también publica referencias para grasa y fibra. La tabla depende de la categoría y la fuente; no se debe escoger un valor aislado y darlo por suficiente para cualquier estirpe o granja.
+Los valores de Kentucky proceden de [ASC-233 (alimentación de ponedoras a pequeña escala)](https://publications.mgcafe.uky.edu/files/ASC233.pdf). Los rangos de UGA aparecen en la [Circular 954, revisada en junio de 2026](https://fieldreport.caes.uga.edu/publications/C954/nutrition-for-the-backyard-flock/). UGA también publica referencias para grasa y fibra. La tabla depende de la categoría y la fuente; no se debe escoger un valor aislado y darlo por suficiente para cualquier estirpe o granja.
 
 La proteína cruda es solo una medida global. Dos mezclas con el mismo porcentaje pueden aportar cantidades distintas de lisina y metionina. Por eso se calculan energía, aminoácidos y minerales por separado, además de la proteína. La guía de Kentucky explica que la composición de los ingredientes cambia las formulaciones.
 
@@ -150,7 +150,7 @@ Las fuentes regionales permiten identificar materias primas con antecedentes de 
 | Argentina | Maíz, trigo y soja desactivada aparecen en material de cría familiar. | INTA advierte que los cereales por sí solos no son alimento completo y que la soja cruda no es adecuada para las aves sin tratamiento. El material no es una matriz actual de formulación ni una receta final analizada. |
 | Perú | No se incorpora una variante de receta. | En las fuentes técnicas consultadas no quedó una matriz regional adecuada de composición e inclusión para formular una ración de ponedoras. Usa análisis local y asesoría de nutrición avícola antes de sustituir ingredientes. |
 
-Las referencias se pueden revisar en [INIFAP](https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/1932/3580/6859), [FENAVI](https://fenavi.org/wp-content/uploads/2026/07/DA-42-Practicas-Alternativas-de-Alimentacion_05.pdf) e [INTA](https://formacion.inta.gob.ar/wp-content/uploads/2024/01/GALLINAS.pdf). Las cifras publicadas describen muestras o valores generales; no sustituyen el análisis de un proveedor local.
+Las referencias se pueden revisar en [INIFAP (sorgo escobero en raciones para aves)](https://cienciaspecuarias.inifap.gob.mx/index.php/Pecuarias/article/download/1932/3580/6859), [FENAVI (prácticas alternativas de alimentación avícola)](https://fenavi.org/wp-content/uploads/2026/07/DA-42-Practicas-Alternativas-de-Alimentacion_05.pdf) e [INTA (cría casera de gallinas)](https://formacion.inta.gob.ar/wp-content/uploads/2024/01/GALLINAS.pdf). Las cifras publicadas describen muestras o valores generales; no sustituyen el análisis de un proveedor local.
 
 ## Cuándo no compensa hacer el pienso en casa
 

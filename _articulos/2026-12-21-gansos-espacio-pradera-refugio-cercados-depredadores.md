@@ -159,7 +159,7 @@ A partir de las dos semanas, si hace calor y no llueve. No conviene exponerlos a
 
 ## Fuentes y referencias
 
-- **FAO:** [Goose Production, capítulo 9](https://www.fao.org/4/y4359e/y4359e0b.htm) — densidades, carga en pasto, refugio, agua y depredadores.
+- **FAO:** [Goose Production, capítulo 9. Geese for meat production](https://www.fao.org/4/y4359e/y4359e0b.htm) — densidades, carga en pasto, refugio, agua y depredadores.
 - **Merck Veterinary Manual:** [Newcastle Disease in Poultry](https://www.merckvetmanual.com/poultry/newcastle-disease-and-other-avian-paramyxovirus-infections/newcastle-disease-in-poultry) — enfermedad de declaración obligatoria.
 - **Merck Veterinary Manual:** [Avian Influenza in Poultry and Wild Birds](https://www.merckvetmanual.com/poultry/avian-influenza-in-poultry-and-wild-birds/avian-influenza-in-poultry-and-wild-birds) — enfermedad de declaración obligatoria.
 - **Crédito fotográfico:** Bjoertvedt, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anser_anser_domesticus_Emden_Goose_IMG_7735_cloppenburg_museumsdorf.JPG), licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0).
