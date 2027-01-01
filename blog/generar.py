@@ -66,7 +66,7 @@ BLOQUE_COMUNIDAD = (
 
 
 CLAVES = {
-    "titulo", "titulo_seo", "descripcion", "respuesta", "categoria", "fecha", "leccion",
+    "titulo", "titulo_seo", "h1", "descripcion", "respuesta", "categoria", "fecha", "leccion",
     "producto", "imagen", "imagen_alt", "imagen_credito", "imagen_og", "video", "video_titulo", "red",
     "fuentes", "borrador", "guia", "actualizado", "relacionados", "autor",
     "noindex", "sin_promociones", "especies", "temas", "nivel",
@@ -83,6 +83,13 @@ CATEGORIAS = (
 )
 CATS = {c[0]: {"nombre": c[1], "slug": c[2], "guia": c[3]} for c in CATEGORIAS}
 SLUGS_CAT = {c[2] for c in CATEGORIAS}
+# Los nombres breves siguen identificando las categorías en filtros, menús y migas.
+H1_CATEGORIA = {
+    "engorde": "Cría de pollos de engorde y otras especies",
+    "incubacion": "Incubación de huevos y reproducción de aves",
+    "salud": "Salud de las aves y los conejos",
+    "alimentacion": "Alimentación de aves y conejos",
+}
 DESCRIPCIONES_CATEGORIA = {
     "ponedoras": (
         "Guías sobre razas de gallinas ponedoras, puesta y manejo del gallinero. "
@@ -776,6 +783,16 @@ def exigir_limpio(texto, origen, nombre):
         raise Fallo(f"{origen}: escribe «pollos de engorde», no «pollo de carne» ni «broiler».")
 
 
+def encabezado_principal(datos, titulo, limite, origen):
+    """El H1 y headline pueden ser más precisos que el título de las tarjetas."""
+    h1 = campo(datos, "h1")
+    if not isinstance(h1, str):
+        raise Fallo(f"{origen}: el h1 debe ser texto plano.")
+    exigir_largo(h1, limite, origen, "el h1")
+    exigir_limpio(h1, origen, "el h1")
+    return h1 or titulo
+
+
 def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, anteriores=None):
     nombre = ruta.stem
     coincidencia = re.fullmatch(r"(\d{4}-\d{2}-\d{2})-(.+)", nombre)
@@ -927,6 +944,7 @@ def normalizar(raiz, ruta, datos, cuerpo, origen, catalogo, incluir_borradores, 
         "slug": slug,
         "titulo": titulo,
         "titulo_seo": titulo_seo,
+        "h1": encabezado_principal(datos, titulo, limite_titulo, origen),
         "descripcion": descripcion,
         "respuesta": respuesta,
         "categoria": cat,
@@ -2190,7 +2208,7 @@ def html_post(post, publicados, catalogo, raiz_sitio, activo):
     entrada = f'<p class="post-respuesta">{esc(respuesta)}</p>\n' if respuesta else ""
     cabeza = (f'<header class="page-hero post-head">\n{migas}\n'
               f'<p class="kicker">{esc(CATS[post["categoria"]]["nombre"])}</p>\n'
-              f'<h1>{esc(post["titulo"])}</h1>\n{entrada}<p class="post-meta">{meta}</p>\n{nota}\n</header>')
+              f'<h1>{esc(post["h1"])}</h1>\n{entrada}<p class="post-meta">{meta}</p>\n{nota}\n</header>')
     credito = ""
     if post.get("imagen_credito_html"):
         credito = f'<figcaption>{post["imagen_credito_html"]}</figcaption>'
@@ -2350,6 +2368,7 @@ def normalizar_noticia(raiz, ruta, datos, cuerpo, origen, incluir_borradores):
         "slug": slug,
         "titulo": titulo,
         "titulo_seo": titulo_seo,
+        "h1": encabezado_principal(datos, titulo, MAX_TITULO, origen),
         "descripcion": descripcion,
         "fecha": fecha,
         "actualizado": actualizado,
@@ -2416,7 +2435,7 @@ def ld_noticia(noticia, canonical):
     articulo = {
         "@context": "https://schema.org",
         "@type": "NewsArticle",
-        "headline": noticia["titulo"],
+        "headline": noticia["h1"],
         "description": noticia["descripcion"],
         "image": SITIO + "/" + noticia["imagen_og"],
         "datePublished": noticia["fecha"].isoformat(),
@@ -2482,7 +2501,7 @@ def html_noticia(noticia):
             'revisa el texto con las fuentes citadas.</p>')
     cabeza = (f'<header class="page-hero post-head">\n{migas}\n'
               f'<p class="kicker">Noticias</p>\n'
-              f'<h1>{esc(noticia["titulo"])}</h1>\n<p class="post-meta">{meta}</p>\n{nota}\n</header>')
+              f'<h1>{esc(noticia["h1"])}</h1>\n<p class="post-meta">{meta}</p>\n{nota}\n</header>')
     foto = (f'<figure class="post-foto"><img src="{esc(raiz + noticia["imagen"])}" alt="{esc(noticia["imagen_alt"])}"'
             f'{attrs_srcset(raiz, noticia)} width="1200" height="675"></figure>')
     fuentes = html_fuentes(noticia["fuentes"])
@@ -2646,7 +2665,7 @@ def ld_articulo(post, canonical):
     articulo = {
         "@context": "https://schema.org",
         "@type": "Article",
-        "headline": post["titulo"],
+        "headline": post["h1"],
         "description": post["descripcion"],
         "image": SITIO + "/" + post["imagen_og"],
         "datePublished": post["fecha"].isoformat(),
@@ -3104,7 +3123,7 @@ def planificar(raiz, incluir_borradores=False):
         descripcion = f"Lecturas de {meta['nombre'].lower()} agrupadas por nivel. Dentro de cada grupo aparecen primero las más recientes."
         hero = (f'<section class="page-hero">\n<nav class="crumbs" aria-label="Ruta de navegación"><a href="/">Inicio</a> › <a href="/blog/">Artículos</a> › '
                 f'<span aria-current="page">{esc(meta["nombre"])}</span></nav>\n'
-                f'<p class="kicker">Artículos</p>\n<h1>{esc(meta["nombre"])}</h1>\n'
+                f'<p class="kicker">Artículos</p>\n<h1>{esc(H1_CATEGORIA.get(clave, meta["nombre"]))}</h1>\n'
                 f'<p>{esc(descripcion)}</p>\n</section>')
         rejilla = secciones_nivel(grupo) + ruta_profesional(recursos, clave)
         for lectura in recursos:

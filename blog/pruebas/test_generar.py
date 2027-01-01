@@ -548,6 +548,22 @@ class Generador(unittest.TestCase):
         self.assertTrue(errores)
         self.assertIn("no-existe", errores[0])
 
+    def test_h1_del_post_solo_alimenta_encabezado_y_headline(self):
+        post(self.tmp, "2026-11-02-tanda.md", titulo="Mi tanda", titulo_seo="Calendario de incubación",
+             h1="Incubación de huevos de gallina")
+        self.assertEqual(generar.generar(self.tmp), [])
+        html = (self.tmp / "blog/tanda.html").read_text(encoding="utf-8")
+        self.assertIn("<h1>Incubación de huevos de gallina</h1>", html)
+        self.assertIn('"headline":"Incubación de huevos de gallina"', html)
+        self.assertEqual(html.count("Incubación de huevos de gallina"), 2)
+        self.assertIn("<title>Calendario de incubación | Granja Rentable</title>", html)
+        categoria = (self.tmp / "blog/incubacion.html").read_text(encoding="utf-8")
+        self.assertIn("<h1>Incubación de huevos y reproducción de aves</h1>", categoria)
+        self.assertIn('aria-current="page">Incubación</span>', categoria)
+        self.assertIn("Mi tanda", categoria)
+        self.assertNotIn("Incubación de huevos de gallina", categoria)
+        self.assertEqual(generar.encabezado_principal({"h1": " "}, "Mi tanda", 60, "prueba"), "Mi tanda")
+
     def test_titulo_aprobado_y_autor_del_post(self):
         titulo = "Agua para gallinas ponedoras: cuánto beben, qué bebedero elegir y cómo mantenerlo limpio"
         self.assertGreater(len(titulo), 60)
