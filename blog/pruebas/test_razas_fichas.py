@@ -3,6 +3,7 @@ import json
 import re
 import runpy
 import unittest
+from html import unescape
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -291,6 +292,16 @@ class RazasFichas(unittest.TestCase):
             [(fila["position"], fila["url"], fila["name"]) for fila in lista["itemListElement"]],
             [(pos, url, nombre) for pos, (url, nombre) in enumerate(visibles.items(), 1)],
         )
+
+    def test_titular_del_articulo_en_las_fichas_de_razas_y_pollos(self):
+        for catalogo in ("razas", "pollos"):
+            for fuente in (ROOT / "_fuentes" / catalogo / "fichas").glob("*.md"):
+                with self.subTest(catalogo=catalogo, ficha=fuente.stem):
+                    pagina = (ROOT / catalogo / fuente.with_suffix(".html").name).read_text(encoding="utf-8")
+                    h1, = re.findall(r"<h1>(.*?)</h1>", pagina, re.S)
+                    bloques = re.findall(r'<script type="application/ld\+json">(.*?)</script>', pagina, re.S)
+                    articulo, = [b for b in map(json.loads, bloques) if b.get("@type") == "Article"]
+                    self.assertEqual(articulo["headline"], unescape(h1))
 
     def test_galerias_solo_con_una_segunda_foto_verificada(self):
         medios = json.loads((ROOT / "_fuentes/razas/medios.json").read_text(encoding="utf-8"))

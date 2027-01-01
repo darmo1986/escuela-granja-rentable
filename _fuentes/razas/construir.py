@@ -495,7 +495,7 @@ def pagina(slug, datos, cuerpo, medio, dims, piezas, etiquetas, parecidas):
             f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>')
     ld = {
         "@context": "https://schema.org", "@type": "Article",
-        "headline": medio.get("headline") or f"{h1}: ficha de raza", "description": desc, "inLanguage": "es",
+        "headline": medio.get("headline") or h1, "description": desc, "inLanguage": "es",
         "image": img_abs, "datePublished": fecha, "dateModified": datos.get("actualizado") or fecha,
         "mainEntityOfPage": url,
         "author": {"@type": "Organization", "name": "Granja Rentable", "url": SITIO + "/"},
