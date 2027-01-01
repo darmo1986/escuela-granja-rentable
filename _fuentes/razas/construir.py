@@ -981,12 +981,13 @@ def pagina_colores(fichas, medios, dims, piezas):
         for slug, _ in filas:
             if slug in fotos_usadas:
                 continue
+            carga = ' loading="lazy"' if fotos_usadas else ""
             fotos_usadas.add(slug)
             w, h = dims[slug]
             medio = medios[slug]
             foto = (
                 f'<figure>\n<img src="../img/razas/{archivo_foto(medio, slug)}" width="{w}" height="{h}" '
-                f'alt="{esc(medio["alt"])}" loading="lazy" decoding="async">\n'
+                f'alt="{esc(medio["alt"])}"{carga} decoding="async">\n'
                 f'<figcaption>{credito_html(medio["credito"])}</figcaption>\n</figure>\n'
             )
             break

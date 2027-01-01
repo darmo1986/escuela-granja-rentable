@@ -672,6 +672,18 @@ class Generador(unittest.TestCase):
                 ancho, alto = generar.medida_webp(RAIZ / ruta)
                 self.assertIn(f'width="{ancho}" height="{alto}"', mini)
 
+    def test_medidas_de_miniatura_en_categorias_y_guias_del_blog(self):
+        rutas = [f"blog/{slug}.html" for slug in sorted(generar.SLUGS_CAT)]
+        rutas.extend(generar.GUIAS_HEREDADAS)
+        for rel in rutas:
+            with self.subTest(rel=rel):
+                original = (RAIZ / rel).read_text(encoding="utf-8")
+                html = generar.colocar_banners(rel, original, RAIZ)
+                mini, = re.findall(r'<img class="banner-ebook-ilustracion"[^>]*>', html)
+                ruta = re.search(r' src="([^"]+)"', mini).group(1)
+                ancho, alto = generar.medida_webp((RAIZ / rel).parent / ruta)
+                self.assertIn(f'width="{ancho}" height="{alto}"', mini)
+
     def test_banners_dos_pasadas_identicas_byte_a_byte(self):
         # insertar_en antepone un salto a cada bloque; quitar_banners tiene
         # que consumir exactamente ese salto, o cada pasada gana una línea

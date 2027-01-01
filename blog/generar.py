@@ -1816,13 +1816,15 @@ def colocar_banners(rel, html, raiz, post=None):
     cortes = []
     arriba = punto_franja(html)
     if arriba is not None:
-        # Conservar el marcado compartido de los artículos y la paginación del blog.
         blog = rel.startswith("blog/")
+        # En las categorías y guías autónomas usamos la altura del WebP.
+        # Conservamos el marcado de los artículos y de la lista paginada.
+        alto_heredado = blog and Path(rel).stem not in SLUGS_CAT and rel not in GUIAS_HEREDADAS
         # Si la portada ya prioriza su foto, la miniatura puede cargar sin competir con ella.
         foto_previa = re.search(r'<img\b[^>]*\bfetchpriority="high"', html[:arriba])
         compacto = html_banner_estatico(
             raiz_url, clave, None, "", puesto="compacto",
-            prioritaria=blog or not foto_previa, alto=469 if blog else None)
+            prioritaria=blog or not foto_previa, alto=469 if alto_heredado else None)
         cortes.append((arriba, grupo(compacto)))
     tercio = punto_tercio(html)
     if tercio is not None:
