@@ -346,9 +346,11 @@ function tarjeta(art, href, nivel) {
   ].join(" ");
   var tags = (art.etiquetas || []).map(function (e) { return '<li>' + esc(etiNombre(e)) + "</li>"; }).join("");
   var estado = art.estado === "borrador" ? " · Próximamente" : "";
+  // El JSON abreviado no contiene el texto de las fichas manuales.
+  var lectura = FICHAS_MANUALES.indexOf(art.id) === -1 ? " · " + minutosDe(art) + " min" : "";
   var obliga = art.declaracion ? " · Declaración obligatoria" : "";
   return '<article class="enf-card panel" data-enf="' + esc(art.id) + '" data-categoria="' + esc(art.categoria) + '" data-etiquetas="' + esc((art.etiquetas || []).join(" ")) + '" data-sintomas="' + esc(sints.map(function (s) { return s.id; }).join(" ")) + '" data-busca="' + esc(busca) + '">\n' +
-    '<p class="enf-meta">' + esc(menuDe(cat)) + " · " + minutosDe(art) + " min" + estado + obliga + "</p>\n" +
+    '<p class="enf-meta">' + esc(menuDe(cat)) + lectura + estado + obliga + "</p>\n" +
     "<" + (nivel || "h3") + ">" + (art.estado === "completo" ? "<a href=\"" + esc(href) + "\">" + esc(art.titulo) + "</a>" : esc(art.titulo)) + "</" + (nivel || "h3") + ">\n" +
     "<p>" + (art.estado === "completo" ? esc(art.resumen) : "Se publicará cuando esté revisada.") + "</p>\n" +
     (tags ? '<ul class="badges">' + tags + "</ul>\n" : "") +
