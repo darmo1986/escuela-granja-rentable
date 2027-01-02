@@ -149,3 +149,23 @@
     }
   } catch (e2) {}
 })();
+
+/* Consentimiento de Google (Privacidad y mensajería / Funding Choices).
+   Este cargador es la pieza web del aviso de consentimiento: descarga el
+   gestor oficial de Google para esta cuenta (pub-5311145772953700, el mismo
+   identificador publicado en ads.txt), que es quien crea window.googlefc,
+   muestra el mensaje de consentimiento del RGPD y da servicio al enlace
+   «Configurar cookies» del pie (js/app.js llama a
+   googlefc.showRevocationMessage). Sin este script, googlefc no existe
+   nunca y el panel de preferencias solo puede decir que el gestor no está
+   disponible. Ojo: el script por sí solo no muestra ningún aviso; si en la
+   cuenta de AdSense no hay un mensaje de consentimiento creado y publicado
+   para granjarentable.com, Google responde sin contenido y no se ve nada. */
+(function () {
+  try {
+    var s = document.createElement("script");
+    s.async = true;
+    s.src = "https://fundingchoicesmessages.google.com/i/pub-5311145772953700?ers=1";
+    (document.head || document.documentElement).appendChild(s);
+  } catch (eFC) { /* La página sigue disponible si el gestor no carga. */ }
+})();
