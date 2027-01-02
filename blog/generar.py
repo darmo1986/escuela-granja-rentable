@@ -1606,8 +1606,9 @@ def quitar_promociones_articulo(html):
         r'<div class="nav-drop">\s*<div class="nav-row">[\s\S]*?data-nav="tienda"[\s\S]*?</div>'
         r'\s*<div class="nav-sub" id="nav-tienda">[\s\S]*?</div>\s*</div>',
         '', html, flags=re.I)
+    # Los saltos del índice pueden contener «registro» o «tienda» en el propio título.
     html = re.sub(
-        r'<a\b(?=[^>]*\bhref=["\'][^"\']*(?:afiliados|registro|tienda|ebooks|amazon|premium|condiciones-venta))[^>]*>[\s\S]*?</a>',
+        r'<a\b(?=[^>]*\bhref=["\'](?!#apartado-)[^"\']*(?:afiliados|registro|tienda|ebooks|amazon|premium|condiciones-venta))[^>]*>[\s\S]*?</a>',
         '', html, flags=re.I)
     html = re.sub(
         r'<section\b(?=[^>]*aria-labelledby=["\']premium-titulo["\'])[^>]*>[\s\S]*?</section>',
@@ -2004,8 +2005,8 @@ RECURSOS_ARTICULO = {
 }
 
 
-def texto_visible(html):
-    return unescape(re.sub(r"<[^>]+>", " ", html))
+def texto_visible(html, *, separador=" "):
+    return unescape(re.sub(r"<[^>]+>", separador, html))
 
 
 def minutos_lectura(html):
@@ -2027,7 +2028,9 @@ def indice_articulo(html, *, abierto=True):
             ancla = f"{base}-{n}"
             n += 1
         usados.add(ancla)
-        entradas.append((nivel, texto, ancla))
+        # Mantener el ID histórico, pero sin añadir espacios al quitar el formato del rótulo.
+        rotulo = " ".join(texto_visible(contenido, separador="").split())
+        entradas.append((nivel, rotulo, ancla))
         return f'<h{nivel} id="{ancla}" tabindex="-1">{contenido}</h{nivel}>'
     cuerpo = re.sub(r"<h([23])>(.*?)</h\1>", encabezado, html, flags=re.S)
     if len(entradas) < 2:
