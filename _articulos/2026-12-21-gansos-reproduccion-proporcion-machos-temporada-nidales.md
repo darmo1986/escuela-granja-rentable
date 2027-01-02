@@ -137,7 +137,7 @@ Algunas hembras ponen fuera del nidal, sobre todo en cama profunda. Esos huevos 
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato del grupo reproductor | Para qué sirve |
 | --- | --- |
 | Identificación y sexo | Saber quién forma el lote |
 | Número de machos y hembras | Comprobar la proporción |

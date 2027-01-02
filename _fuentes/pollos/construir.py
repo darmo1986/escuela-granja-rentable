@@ -13,6 +13,7 @@ import importlib.util
 import json
 import re
 import sys
+from html import escape
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parents[2]
@@ -106,6 +107,7 @@ def omitir_sin_dato(cuerpo):
 def md_a_html(cuerpo, en_linea):
     out, lista, parrafo = [], None, []
     tabla = False
+    es_ficha = False
 
     def cerrar():
         nonlocal lista, tabla
@@ -137,11 +139,18 @@ def md_a_html(cuerpo, en_linea):
             if es_separador(s):
                 continue
             if not tabla:
-                heads = "".join(f"<th>{en_linea(c)}</th>" for c in celdas(s))
-                out.append('<div class="tabla">\n<table>\n<thead>\n<tr>' + heads + "</tr>\n</thead>\n<tbody>")
+                cabecera = celdas(s)
+                es_ficha = len(cabecera) == 2 and cabecera[0] == "Característica"
+                nombre = f' aria-label="Características de {escape(cabecera[1])}"' if es_ficha else ""
+                heads = "".join(f'<th scope="col">{en_linea(c)}</th>' for c in cabecera)
+                out.append(f'<div class="tabla">\n<table{nombre}>\n<thead>\n<tr>{heads}</tr>\n</thead>\n<tbody>')
                 tabla = True
                 continue
-            cols = "".join(f"<td>{en_linea(c)}</td>" for c in celdas(s))
+            fila = celdas(s)
+            cols = "".join(
+                f'<th scope="row">{en_linea(c)}</th>' if es_ficha and i == 0 else f"<td>{en_linea(c)}</td>"
+                for i, c in enumerate(fila)
+            )
             out.append("<tr>" + cols + "</tr>")
             continue
         if s.startswith("### "):

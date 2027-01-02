@@ -31,7 +31,7 @@ Acuerda con tu veterinario la duración, distancia, controles y condiciones para
 
 ## Prepara una hoja de entrada
 
-| Información | Qué guardar |
+| Campo de la hoja de entrada | Qué guardar |
 | --- | --- |
 | Origen | Proveedor y documentación disponible |
 | Identificación | Número de aves, edad y grupo |

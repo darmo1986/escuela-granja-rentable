@@ -87,7 +87,7 @@ La salida comercial debe hacerse en un **matadero autorizado** cuando la normati
 
 ## Registro del ciclo
 
-| Dato | Para qué sirve |
+| Dato del ciclo de engorde | Para qué sirve |
 | --- | --- |
 | Fecha de nacimiento o llegada | Edad del lote |
 | Número inicial | Bajas y aves finales |

@@ -22,7 +22,7 @@ Organizar el alimento de los pollos de engorde consiste en mantener un programa 
 
 ## Qué debes tener por escrito
 
-| Dato | Para qué sirve |
+| Dato del programa de alimentación | Para qué sirve |
 | --- | --- |
 | Tipo de ave y procedencia | Interpretar el programa recomendado |
 | Producto de cada fase | Evitar cambios por sacos parecidos |

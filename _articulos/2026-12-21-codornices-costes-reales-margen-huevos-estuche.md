@@ -59,7 +59,7 @@ El coste por estuche es el coste de los huevos que contiene más el coste del en
 
 ## Plantilla de ingresos
 
-| Dato | Cómo obtenerlo |
+| Dato de producción o venta | Cómo obtenerlo |
 | --- | --- |
 | Estuches vendidos | Registro de ventas del periodo |
 | Precio medio cobrado | Ingresos totales divididos entre estuches vendidos |

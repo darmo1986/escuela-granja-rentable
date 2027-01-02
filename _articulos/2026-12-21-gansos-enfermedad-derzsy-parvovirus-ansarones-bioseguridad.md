@@ -102,7 +102,7 @@ La limpieza entre lotes se trata en [limpieza y vacío sanitario en refugios de 
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato del lote y de su entorno | Para qué sirve |
 | --- | --- |
 | Origen de los ansarones | Rastrear problemas |
 | Fecha de nacimiento | Conocer la edad de riesgo |

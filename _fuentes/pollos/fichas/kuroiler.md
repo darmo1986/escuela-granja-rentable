@@ -4,7 +4,7 @@
 Ave de doble propósito de Keggfarms (India) para aldeas y cría en libertad. Se ha probado en Uganda. [1]
 
 ## Datos rápidos
-| Dato | Valor |
+| Característica | Kuroiler |
 |---|---|
 | Días a sacrificio | Sin edad fija. Se pesó de 11 a 43 semanas [1] |
 | Peso | Machos 2,6 kg a 25 semanas y 3,0 kg a 43 semanas, en libertad en aldeas de Uganda. Gallina local: 1,6 y 2,2 kg [1] |

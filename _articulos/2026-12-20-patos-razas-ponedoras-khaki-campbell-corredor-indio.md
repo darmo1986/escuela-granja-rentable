@@ -55,7 +55,7 @@ Cornell menciona también la Tsaiya entre las razas de alta puesta, y señala qu
 
 ### Producción de huevos: qué dicen las fuentes
 
-| Tipo | Raza o grupo | Referencia de puesta |
+| Aptitud del pato | Raza o grupo | Referencia de puesta |
 | --- | --- | --- |
 | Ponedoras | Khaki Campbell, Tsaiya, Corredora India | Más de 230 huevos al año y, en algunos casos, más de 300 (Cornell) |
 | Carne | Pekín y otras | Generalmente menor puesta; orientadas al crecimiento |

@@ -114,7 +114,7 @@ Separa los huevos rotos por golpes de los que nacen ya blandos. El registro ayud
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato del lote o de la puesta | Para qué sirve |
 | --- | --- |
 | Huevos recogidos | Base del cálculo |
 | Huevos blandos, finos o rotos | Medir el problema |

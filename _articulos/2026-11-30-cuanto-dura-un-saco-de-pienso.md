@@ -40,7 +40,7 @@ En este ejemplo, **1,25 kg de pienso gastado al día entre diez gallinas son 125
 
 Divide los kilos del saco entre los kilos diarios de **todo el lote**. Estos tres ritmos son ejemplos de gasto medido. Para decidir cuánto alimento ofrecer a tus aves, sigue las indicaciones del pienso correspondiente a su etapa.
 
-| Gasto del lote al día | Saco de 20 kg | Saco de 25 kg |
+| Consumo diario de pienso del lote | Duración del saco de 20 kg | Duración del saco de 25 kg |
 | --- | --- | --- |
 | 1 kg | 20 días | 25 días |
 | 1,25 kg | 16 días | 20 días |

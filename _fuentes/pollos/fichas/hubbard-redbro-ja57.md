@@ -4,7 +4,7 @@
 Pollos de color y crecimiento más lento de la gama Premium de Hubbard. El Redbro se usa en programas de bienestar, como el European Chicken Commitment (ECC). La JA57 es una hembra reproductora de esa gama. [1][2][3]
 
 ## Datos rápidos del pollo
-| Dato | Valor |
+| Característica | Hubbard Redbro y JA57 |
 |---|---|
 | Días a sacrificio (Redbro) | 46,0–46,9 días para 2.500 g, en un estudio económico de la Universidad de Wageningen (Países Bajos, 2021) [1] |
 | Peso | 2.500 g de peso vivo medio [1] |

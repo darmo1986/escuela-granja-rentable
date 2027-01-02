@@ -31,7 +31,7 @@ sitemap en la siguiente publicación.
 
 Dos archivos propios, en formato webp:
 
-| Uso | Medida | Dónde |
+| Uso de la imagen | Dimensiones (px) | Ruta del archivo |
 | --- | --- | --- |
 | La ficha y la noticia | 1200×675 | `img/blog/noticia-nombre.webp` |
 | La imagen al compartir (og:image) | 1200×630 | `img/blog/noticia-nombre-og.webp` |

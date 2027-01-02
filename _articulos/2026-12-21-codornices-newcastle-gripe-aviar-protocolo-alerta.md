@@ -75,7 +75,7 @@ Si observas signos compatibles con Newcastle o gripe aviar, **aísla a las aves 
 
 ## Qué datos tener a mano al llamar
 
-| Dato | Por qué lo pedirán |
+| Información para la llamada | Por qué lo pedirán |
 | --- | --- |
 | Ubicación y código de explotación | Localizar la granja y evaluar el radio sanitario |
 | Censo total y lotes afectados | Medir el alcance del brote |

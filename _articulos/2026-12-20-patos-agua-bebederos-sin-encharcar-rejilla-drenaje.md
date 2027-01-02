@@ -72,7 +72,7 @@ Las tetinas también son adecuadas si se ajustan bien a la altura del pato. Corn
 
 Según Cornell:
 
-| Tipo de ave | Espacio lineal de bebida por pato | Tetinas |
+| Tipo de ave | Espacio lineal de bebida por pato | Tetinas por cada 100 patos |
 | --- | --- | --- |
 | Patos en arranque y crecimiento | Al menos ~2,5 cm (1 pulgada) | 15 tetinas por cada 100 patos |
 | Reproductores en desarrollo y puesta | ~5,0 cm (2 pulgadas) | 20 tetinas por cada 100 patos |

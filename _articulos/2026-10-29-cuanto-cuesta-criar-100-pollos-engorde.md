@@ -29,7 +29,7 @@ Montar el gallinero es otra pregunta. No la mezcles con el coste de un ciclo de 
 
 L01 da objetivos orientativos de catálogo, no una garantía de patio:
 
-| Referencia de L01 | Peso | Conversión | Pienso por pollo |
+| Edad de referencia en L01 | Peso por pollo | Conversión alimenticia | Pienso por pollo |
 | --- | --- | --- | --- |
 | Día 35 | Unos 2,2 kg | Unos 1,5 | 2,2 × 1,5 = 3,3 kg |
 | Día 42 | Unos 2,9 kg | Unos 1,7 | 2,9 × 1,7 = 4,93 kg |

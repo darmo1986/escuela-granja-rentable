@@ -4,7 +4,7 @@
 Broiler blanco de Aviagen orientado a más rendimiento de carne, sobre todo en pollo pesado para despiece. [1]
 
 ## Datos rápidos del pollo
-| Dato | Valor |
+| Característica | Ross 708 |
 |---|---|
 | Días a sacrificio | Objetivos publicados de 42 a 56 días [1] |
 | Peso (mixto) | 2.862 g a 42 d · 3.514 g a 49 d · 4.122 g a 56 d [1] |

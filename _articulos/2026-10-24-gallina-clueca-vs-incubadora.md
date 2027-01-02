@@ -46,7 +46,7 @@ comercial, no esperes cluecas: ahí la incubadora es el camino.
 
 ## La comparativa
 
-|  | Gallina clueca | Incubadora |
+| Aspecto comparado | Gallina clueca | Incubadora |
 | --- | --- | --- |
 | Coste | 0 € (come algo más, nada más) | La incubadora + la luz |
 | Capacidad | 10–12 huevos (según su tamaño) | 24, 48 o más según el modelo |

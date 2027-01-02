@@ -133,7 +133,7 @@ Cuando es posible, entra un grupo de la misma edad y sácalo junto. Así la zona
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato de higiene de la nave | Para qué sirve |
 | --- | --- |
 | Fecha de limpieza de fosas | Mantener la frecuencia |
 | Goteos reparados | Reducir la humedad |

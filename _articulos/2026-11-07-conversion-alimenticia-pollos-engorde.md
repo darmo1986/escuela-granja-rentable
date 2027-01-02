@@ -39,7 +39,7 @@ En una granja pequeña puedes llevar dos indicadores claramente nombrados: alime
 
 ## Registro mínimo para interpretar el número
 
-| Dato | Por qué importa |
+| Dato de la conversión alimenticia | Por qué importa |
 | --- | --- |
 | Fechas y edad del lote | Define el periodo |
 | Número de aves | Permite interpretar cambios del grupo |

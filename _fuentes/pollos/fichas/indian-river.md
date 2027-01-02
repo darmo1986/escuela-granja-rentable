@@ -4,7 +4,7 @@
 Broiler blanco de Aviagen con marca Indian River. [1]
 
 ## Datos rápidos del pollo
-| Dato | Valor |
+| Característica | Indian River |
 |---|---|
 | Días a sacrificio | Objetivos de 35 a 56 días [1] |
 | Peso (mixto) | 2.295 g a 35 d · 2.995 g a 42 d · 3.671 g a 49 d · 4.297 g a 56 d [1] |

@@ -42,7 +42,7 @@ Los [CDC recomiendan calzado dedicado, lavado de manos después del contacto con
 
 La [Universidad Estatal de Misisipi, en el apartado sobre antecedentes del lote](https://extension.msstate.edu/publications/poultry-disease-diagnosis), distingue los datos del grupo de la información sobre el problema actual. Puedes preparar los primeros con anticipación y completar los demás durante la llamada.
 
-| Dato | Qué anotar |
+| Dato para la consulta telefónica | Qué anotar |
 | --- | --- |
 | Grupo | Corral, tipo de aves y cuántas viven allí. |
 | Primer aviso | Fecha, hora y quién vio el cambio. |

@@ -31,7 +31,7 @@ La [American Poultry Association](https://www.amerpoultryassn.com/2022/04/breedi
 
 ## Diseña una ficha individual de venta
 
-| Información | Cómo presentarla |
+| Campo de la ficha de venta | Cómo presentarla |
 | --- | --- |
 | Identificación | Código del ejemplar y fecha de nacimiento conocida |
 | Raza y variedad | Nombre preciso y procedencia documentada |

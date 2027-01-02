@@ -120,7 +120,7 @@ Las aves retiradas de la puesta pueden destinarse según la normativa local y la
 
 ## Registro
 
-| Dato | Frecuencia |
+| Dato del seguimiento de la puesta | Frecuencia |
 | --- | --- |
 | Huevos recogidos | Diario |
 | Ponedoras presentes | Diario o semanal |
