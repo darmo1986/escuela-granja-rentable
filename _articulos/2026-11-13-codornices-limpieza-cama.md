@@ -42,7 +42,7 @@ No fijes una periodicidad universal sin observar el resultado. El tamaño del lo
 
 ## Limpia antes de desinfectar
 
-[USDA-APHIS](https://direct.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/biosecurity-basics/build-clean-routine) indica retirar a las aves para una limpieza completa, eliminar restos, lavar, desinfectar siguiendo la etiqueta y dejar secar. La suciedad orgánica reduce la eficacia de la desinfección.
+[La guía de USDA-APHIS sobre rutinas de limpieza](https://direct.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/biosecurity-basics/build-clean-routine) indica retirar a las aves para una limpieza completa, eliminar restos, lavar, desinfectar siguiendo la etiqueta y dejar secar. La suciedad orgánica reduce la eficacia de la desinfección.
 
 Prepara un lugar seguro para el grupo antes de comenzar. Utiliza un producto apropiado para el uso previsto, con las condiciones autorizadas en tu país, y respeta concentración, contacto, aclarado cuando corresponda y tiempo de reentrada. No mezcles productos para intentar hacerlos «más fuertes».
 

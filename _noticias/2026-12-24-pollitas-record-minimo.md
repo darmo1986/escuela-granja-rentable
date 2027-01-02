@@ -8,7 +8,7 @@ imagen: img/blog/noticia-pollitas-record.webp
 imagen_alt: "Pollitos amarillos sobre una rejilla dentro de una criadora, uno de ellos en primer plano"
 imagen_og: img/blog/noticia-pollitas-record-og.webp
 fuentes:
-  - "Ministerio de Agricultura, Pesca y Alimentación · [Encuesta Mensual de Salas de Incubación](https://www.mapa.gob.es/va/estadistica/temas/estadisticas-agrarias/ganaderia/encuestas-mensuales-anual-salas-incubacion/), resultados de noviembre de 2026 publicados el 23 de diciembre de 2026: 1.617.366 pollitas de un día para puesta frente a 3.160.880 en noviembre de 2025"
+  - "Ministerio de Agricultura, Pesca y Alimentación · [Encuesta mensual y anual de salas de incubación](https://www.mapa.gob.es/va/estadistica/temas/estadisticas-agrarias/ganaderia/encuestas-mensuales-anual-salas-incubacion/), resultados de noviembre de 2026 publicados el 23 de diciembre de 2026: 1.617.366 pollitas de un día para puesta frente a 3.160.880 en noviembre de 2025"
   - "Ferias, Mercados y Mataderos · [La cifra de pollitas para puesta cae un 48,8 % en España y marca su mínimo desde 1986](https://www.feriasymercados.net/index.php/noticia/index/11284) (23 de diciembre de 2026): cotejo del dato con las 490 mensualidades que Eurostat recoge desde enero de 1986; el mes más próximo, marzo de 2013, cerró con 1.660.964 pollitas"
   - "Foto: ELTORO.VET · [Pollitos amarillos en la criadora, en Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fuzzy_yellow_chicks_in_a_brooder.jpg), licencia CC0"
 ---

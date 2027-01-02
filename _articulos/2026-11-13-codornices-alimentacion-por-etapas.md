@@ -32,7 +32,7 @@ Si más adelante ofreces insectos o forraje, hazlo aparte del pienso completo. L
 
 ## Distingue codorniz japonesa y otras codornices
 
-[Mississippi State University](https://extension.msstate.edu/agriculture/livestock/poultry/quail-feeding-programs) diferencia los programas de coturnix de los de bobwhite: las primeras maduran antes y requieren un programa adaptado a su destino. Por eso no copies automáticamente un calendario de una especie a otra.
+[La guía de Mississippi State University sobre alimentación de codornices](https://extension.msstate.edu/agriculture/livestock/poultry/quail-feeding-programs) diferencia los programas de coturnix de los de bobwhite: las primeras maduran antes y requieren un programa adaptado a su destino. Por eso no copies automáticamente un calendario de una especie a otra.
 
 La misma fuente distingue dietas de inicio, acabado y reproducción. El alimento de puesta tiene un objetivo diferente al destinado a polluelos. La elección no debe hacerse solo por el porcentaje de proteína ni por una foto en el envase.
 

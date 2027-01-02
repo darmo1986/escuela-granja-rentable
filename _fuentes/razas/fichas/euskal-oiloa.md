@@ -92,5 +92,5 @@ Necesita lo que necesita cualquier gallina de caserío, bien hecho: un gallinero
 ## Fuentes
 
 1. Datos raciales contrastados con la información de la raza: [Euskal Oiloa gorria (Euskal Abereak)](https://www.euskalabereak.eus/euskal-oiloa-gorria/).
-2. [Datos productivos del MAPA](https://www.mapa.gob.es/ca/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/euskal-oiloa/datos_productivos).
+2. [Euskal Oiloa — datos productivos (MAPA)](https://www.mapa.gob.es/ca/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/euskal-oiloa/datos_productivos).
 3. [Euskal Oiloa y sus variedades (Gobierno Vasco)](https://www.euskadi.eus/contenidos/informacion/pnegras/es_def/adjuntos/24.pdf).

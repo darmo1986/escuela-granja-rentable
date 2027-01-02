@@ -57,7 +57,7 @@ Si das prioridad a la carne y también quieres huevos, pregunta por separado por
 
 ## Fuentes
 
-1. [MAPA: catálogo oficial de la raza](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-empordanesa)
-2. [MAPA: datos morfológicos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-empordanesa/datos_morfologicos)
-3. [MAPA: usos y sistema de explotación](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-empordanesa/usos_sistema)
-4. [MAPA: datos productivos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-empordanesa/datos_productivos)
+1. [Gallina Empordanesa — datos generales (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-empordanesa)
+2. [Gallina Empordanesa — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-empordanesa/datos_morfologicos)
+3. [Gallina Empordanesa — usos y sistema de explotación (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-empordanesa/usos_sistema)
+4. [Gallina Empordanesa — datos productivos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-empordanesa/datos_productivos)

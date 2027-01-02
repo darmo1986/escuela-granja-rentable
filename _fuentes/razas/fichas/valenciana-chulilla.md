@@ -53,9 +53,9 @@ La imagen de la ficha es una fotografía de un gallo en exposición, no una mues
 
 ## Fuentes
 
-1. [MAPA: catálogo oficial de la raza](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla)
-2. [MAPA: datos morfológicos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/datos_morfologicos)
-3. [MAPA: usos y sistema de explotación](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/usos_sistema)
-4. [MAPA: datos productivos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/datos_productivos)
+1. [Gallina Valenciana de Chulilla — datos generales (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla)
+2. [Gallina Valenciana de Chulilla — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/datos_morfologicos)
+3. [Gallina Valenciana de Chulilla — usos y sistema de explotación (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/usos_sistema)
+4. [Gallina Valenciana de Chulilla — datos productivos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/valenciana-chulilla/datos_productivos)
 5. [MAPA: Razas de ganado del Catálogo Oficial de España, ficha en la página 208](https://www.mapa.gob.es/dam/mapa/contenido/ganaderia/temas/zootecnia/arca/razas/publicaciones-de-interes/libros/libro_razas_09052022_es.pdf#page=208)
 6. [ARCA: asociación oficial CHULIVAL](https://servicio.mapa.gob.es/arca2/asociacionesCriadores/102626)

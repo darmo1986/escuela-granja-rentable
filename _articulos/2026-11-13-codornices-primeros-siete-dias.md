@@ -33,7 +33,7 @@ Prueba el equipo térmico siguiendo su manual. Mantén una zona cálida y espaci
 
 ## Usa la temperatura junto con la observación
 
-[Mississippi State University](https://extension.msstate.edu/agriculture/livestock/poultry/quail-brooding-temperatures) ofrece como referencia para los días 1–7 un rango de 90–95 °F, aproximadamente 32–35 °C, según condiciones. Es una referencia de criadora, no una orden de calentar toda la habitación a esa temperatura.
+[La guía de Mississippi State University sobre temperaturas de la criadora](https://extension.msstate.edu/agriculture/livestock/poultry/quail-brooding-temperatures) ofrece como referencia para los días 1–7 un rango de 90–95 °F, aproximadamente 32–35 °C, según condiciones. Es una referencia de criadora, no una orden de calentar toda la habitación a esa temperatura.
 
 Mide cerca del nivel que ocupan los polluelos. Contrasta la lectura con su distribución: agrupación intensa bajo el calor, huida de la zona caliente o acumulación a un lado requieren revisar el ambiente. No interpretes una conducta aislada como diagnóstico ni subas el calor automáticamente ante cualquier polluelo decaído.
 

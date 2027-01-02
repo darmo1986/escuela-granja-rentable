@@ -48,7 +48,7 @@ No arranques espolones ni realices recortes profundos sin formación y supervisi
 
 ## Reconoce cuándo hay que actuar con rapidez
 
-[USDA-APHIS](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/how-to-spot-sickness) advierte sobre cambios bruscos de energía, apetito, respiración o movimiento y muertes inesperadas. Ante dificultad respiratoria importante, incapacidad para mantenerse en pie o empeoramiento rápido, solicita atención veterinaria urgente.
+[La guía de USDA-APHIS para reconocer signos de enfermedad](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/how-to-spot-sickness) advierte sobre cambios bruscos de energía, apetito, respiración o movimiento y muertes inesperadas. Ante dificultad respiratoria importante, incapacidad para mantenerse en pie o empeoramiento rápido, solicita atención veterinaria urgente.
 
 Si hay varias aves afectadas o muertes repentinas, comunica el alcance del problema y consulta las instrucciones de sanidad animal de tu zona. No identifiques una enfermedad únicamente por una cresta morada o una deyección diferente.
 

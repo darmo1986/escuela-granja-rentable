@@ -18,7 +18,7 @@ Cuando se habla de salmonela en las aves se mezclan dos problemas distintos. Uno
 
 ## Qué es y a qué aves afecta
 
-Según el [MAPA](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/pullorosis-tifosis-aviar/pullorosis_tifosis_aviar) y el Manual Merck de Veterinaria:
+Según el [MAPA (pullorosis y tifosis)](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/pullorosis-tifosis-aviar/pullorosis_tifosis_aviar) y el Manual Merck de Veterinaria:
 
 | Enfermedad | Bacteria | A quién afecta sobre todo |
 |---|---|---|
@@ -26,7 +26,7 @@ Según el [MAPA](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higie
 | Tifosis aviar | Salmonella Gallinarum | Pollitos, aves en crecimiento y adultas |
 | Salmonelosis "paratifoidea" | Salmonella Enteritidis, Typhimurium y muchas otras | Pollitos; en adultas suele pasar sin signos, pero es un riesgo para las personas |
 
-El MAPA explica que la pullorosis y la tifosis son de las enfermedades bacterianas más importantes de las aves de corral y que están en todo el mundo. Las salmonelas Pullorum y Gallinarum están adaptadas a las aves y se considera que tienen muy poco riesgo para las personas, aunque pueden causar brotes en humanos. Además de gallinas y pavos, el [Manual Merck](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/pullorum-disease-in-poultry) cita pintadas, codornices, faisanes, gorriones, loros y canarios, y advierte de que la pullorosis sigue apareciendo en lotes pequeños de traspatio.
+El MAPA explica que la pullorosis y la tifosis son de las enfermedades bacterianas más importantes de las aves de corral y que están en todo el mundo. Las salmonelas Pullorum y Gallinarum están adaptadas a las aves y se considera que tienen muy poco riesgo para las personas, aunque pueden causar brotes en humanos. Además de gallinas y pavos, el [Manual Merck (pullorosis)](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/pullorum-disease-in-poultry) cita pintadas, codornices, faisanes, gorriones, loros y canarios, y advierte de que la pullorosis sigue apareciendo en lotes pequeños de traspatio.
 
 En cambio, la [salmonela de tipo zoonótico](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/salmonella/salmonella_general), sobre todo Enteritidis y Typhimurium, es una **zoonosis**: pasa de los animales a las personas, sobre todo a través de los alimentos.
 
@@ -41,9 +41,9 @@ En cambio, la [salmonela de tipo zoonótico](https://www.mapa.gob.es/es/ganaderi
 
 Las que sobreviven quedan pequeñas y muchas se convierten en **portadoras**: tienen la infección en el ovario y algunos de sus huevos dan pollitos infectados. En gallinas adultas, a menudo no se ve nada.
 
-**Tifosis aviar** ([Manual Merck](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/fowl-typhoid)): en pollitos es parecida a la pullorosis, pero se extiende mucho más entre aves en crecimiento y adultas, que pueden verse pálidas, deshidratadas y con diarrea. El MAPA indica una incubación de 4 a 6 días.
+**Tifosis aviar** ([Merck, «Fowl Typhoid»](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/fowl-typhoid)): en pollitos es parecida a la pullorosis, pero se extiende mucho más entre aves en crecimiento y adultas, que pueden verse pálidas, deshidratadas y con diarrea. El MAPA indica una incubación de 4 a 6 días.
 
-**Salmonela paratifoidea** ([Manual Merck](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/paratyphoid-infections-in-poultry)): en pollitos causa decaimiento, mal crecimiento, debilidad, diarrea y deshidratación en las primeras semanas. En adultas no suele verse enfermedad, aunque Enteritidis puede bajar el consumo y la puesta.
+**Salmonela paratifoidea** ([Merck, «Paratyphoid Infections in Poultry»](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/paratyphoid-infections-in-poultry)): en pollitos causa decaimiento, mal crecimiento, debilidad, diarrea y deshidratación en las primeras semanas. En adultas no suele verse enfermedad, aunque Enteritidis puede bajar el consumo y la puesta.
 
 ## Cómo se transmite
 
@@ -84,7 +84,7 @@ En la práctica: llama a tu veterinario y a los servicios veterinarios oficiales
 
 **En Latinoamérica**, consulta a tu autoridad sanitaria oficial: SENASA (Argentina y Perú), SENASICA (México), ICA (Colombia), AGROCALIDAD (Ecuador) o el servicio veterinario oficial de tu país. Cada país tiene su propia lista de enfermedades de aviso obligatorio y su propio canal para avisar.
 
-Para la **salmonela zoonótica** (Enteritidis y Typhimurium), España aplica **programas nacionales de control** en gallinas reproductoras y ponedoras, pollos de engorde y pavos, según el Reglamento (CE) 2160/2003, como explica el [MAPA](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/salmonella/salmonella_general). Si produces huevos o carne para la venta, tu veterinario y tu comunidad autónoma te dirán qué controles te tocan.
+Para la **salmonela zoonótica** (Enteritidis y Typhimurium), España aplica **programas nacionales de control** en gallinas reproductoras y ponedoras, pollos de engorde y pavos, según el Reglamento (CE) 2160/2003, como explica el [MAPA (salmonela)](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/salmonella/salmonella_general). Si produces huevos o carne para la venta, tu veterinario y tu comunidad autónoma te dirán qué controles te tocan.
 
 [Ayudas andaluzas para autocontroles (2027)](/noticias/ayudas-salmonela-andalucia.html)
 
@@ -109,9 +109,9 @@ Esta guía es divulgativa y no sustituye la visita de un veterinario. **El diagn
 - [MAPA: salmonela (programas nacionales de control)](https://www.mapa.gob.es/es/ganaderia/temas/sanidad-animal-higiene-ganadera/sanidad-animal/enfermedades/salmonella/salmonella_general)
 - [OMSA: pulorosis aviar](https://woah.org/es/enfermedad/pulorosis-aviar/)
 - [OMSA: tifosis aviar](https://woah.org/es/enfermedad/tifosis-aviar/)
-- [Manual Merck de Veterinaria: Pullorum Disease in Poultry](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/pullorum-disease-in-poultry)
-- [Manual Merck de Veterinaria: Fowl Typhoid](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/fowl-typhoid)
-- [Manual Merck de Veterinaria: Paratyphoid Infections in Poultry](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/paratyphoid-infections-in-poultry)
+- [Merck, «Pullorum Disease in Poultry»](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/pullorum-disease-in-poultry)
+- [Merck, «Fowl Typhoid»](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/fowl-typhoid)
+- [Merck, «Paratyphoid Infections in Poultry»](https://www.merckvetmanual.com/poultry/salmonelloses-in-poultry/paratyphoid-infections-in-poultry)
 - [EFSA: salmonela](https://www.efsa.europa.eu/es/topics/topic/salmonella)
 - [Real Decreto 779/2023, lista de enfermedades de declaración obligatoria (BOE)](https://boe.es/eli/es/rd/2023/10/10/779)
 - [Ley 8/2003, de sanidad animal, artículo 5 (BOE)](https://boe.es/buscar/act.php?id=BOE-A-2003-8510)
