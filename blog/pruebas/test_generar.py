@@ -915,6 +915,20 @@ class Generador(unittest.TestCase):
         self.assertIn("banner-ebook", normal)
         self.assertIn('href="/ebooks/', normal)
 
+    def test_sin_promociones_conserva_el_titulo_del_registro_de_gastos(self):
+        ruta = "/blog/gastos-gallinero-registro-simple.html"
+        titulo = f'<h3><a href="{ruta}">Gastos del gallinero</a></h3>'
+        bloque = '<section class="post-relacionados">'
+        muestra = (
+            '<a href="/registro.html">Registro</a>' + bloque
+            + f'<a class="pcard-media post-media" href="{ruta}"><img alt=""></a>'
+            + titulo + f'<a class="post-more" href="{ruta}">Leer artículo</a>'
+            + '<h3><a href="/registro.html">Registro</a></h3></section>'
+            + titulo
+        )
+        self.assertEqual(generar.quitar_promociones_articulo(muestra),
+                         bloque + titulo + '<h3></h3></section><h3></h3>')
+
     def test_imagen_inline_local_y_sin_promociones(self):
         webp(self.tmp / "img" / "blog" / "inline.webp", 1200, 675)
         post(self.tmp, "2026-11-10-imagen-inline.md", borrador="false", leccion="", producto="",

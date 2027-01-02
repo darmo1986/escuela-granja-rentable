@@ -35,7 +35,7 @@ El estándar describe cresta de guisante, barba y patillas de plumas, además de
 
 Pide fotos de hembras y machos adultos, la variedad que crían y un ejemplo del huevo de esa línea. Si buscas conservar la raza, pregunta también por la procedencia de los reproductores. Cuida el alojamiento, el acceso al agua y el espacio de corral como con otras ponedoras.
 
-Lee también la guía para comparar huevos azules y verdes: https://granjarentable.com/blog/huevos-azules-verdes-razas.html
+Lee también la guía para comparar huevos azules y verdes: [Gallinas que ponen huevos azules y verdes](https://granjarentable.com/blog/huevos-azules-verdes-razas.html)
 
 ## Cómo es la Ameraucana
 

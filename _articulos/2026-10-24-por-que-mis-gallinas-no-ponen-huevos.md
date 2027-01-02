@@ -218,7 +218,7 @@ La guía de [nidos para gallinas ponedoras](nidos-gallinas-ponedoras.html) ayuda
 
 Las razas y las estirpes se seleccionan para características diferentes. Una gallina ornamental, una raza tradicional y un híbrido de puesta no necesariamente tienen la misma curva de producción. La edad, el clima, la alimentación, la salud, la luz y el manejo también cuentan. Las fichas de una raza describen tendencias generales, no una garantía individual.
 
-Si no sabes qué aves tienes, identifica el origen y compara rasgos con cuidado; el color del plumaje por sí solo no siempre basta. Consulta el [directorio de razas](../razas.html), y al elegir aves prioriza información del criador o fuente de origen que puedas verificar. La [calculadora de ponedoras y costes](../calculadoras.html#coste-docena) sirve para ordenar tus propios datos, no para prometer un rendimiento.
+Si no sabes qué aves tienes, identifica el origen y compara rasgos con cuidado; el color del plumaje por sí solo no siempre basta. Consulta el [directorio de razas](../razas.html), y al elegir aves prioriza información del criador o fuente de origen que puedas verificar. La [calculadora de coste de pienso por docena](../calculadoras.html#coste-docena) sirve para ordenar tus propios datos, no para prometer un rendimiento.
 
 ## 12. Época del año: varias causas pueden coincidir
 
@@ -238,7 +238,7 @@ Un registro sencillo no diagnostica por sí solo, pero permite ver cuándo empez
 - Cambios en el grupo, sustos, depredadores, clima extremo o modificaciones del gallinero.
 - Signos de salud y fecha de contacto con el veterinario, si lo hubo.
 
-No hace falta completar cada casilla con una cifra exacta que no puedas medir. Es mejor anotar «bebedero vacío por la tarde» que inventar cuánto bebió cada ave. Usa la [hoja de registro de puesta](../hoja-registro-puesta.html) para estructurar observaciones. Si deseas estimar el coste de tu ración, la [calculadora](../calculadoras.html#coste-docena) depende de los datos que introduzcas y no reemplaza una contabilidad de la granja.
+No hace falta completar cada casilla con una cifra exacta que no puedas medir. Es mejor anotar «bebedero vacío por la tarde» que inventar cuánto bebió cada ave. Usa la [hoja de registro de puesta](../hoja-registro-puesta.html) para estructurar observaciones. Si deseas estimar el coste de tu ración, la [calculadora de coste de pienso por docena](../calculadoras.html#coste-docena) depende de los datos que introduzcas y no reemplaza una contabilidad de la granja.
 
 ## Cuándo no esperar a que vuelva la puesta
 
