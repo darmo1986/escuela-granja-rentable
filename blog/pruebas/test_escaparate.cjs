@@ -263,11 +263,13 @@ assert.equal(foo.value, 'codorniz');
 assert.equal(directoryNodes.get('resultados').textContent, '1 ficha en México');
 
 const notFound = read('404.html');
-const notFoundScript = [...notFound.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]).find(s => s.includes('salto-404'));
-assert.ok(notFoundScript);
-const skip404 = {};
-vm.runInNewContext(notFoundScript,{location:{pathname:'/enlace/antiguo',search:'?ref=guia'},document:{getElementById: () => skip404}});
-assert.equal(skip404.href,'/enlace/antiguo?ref=guia#contenido');
+assert.doesNotMatch(notFound, /<base\b/i);
+assert.match(notFound, /<main id="contenido" tabindex="-1">/);
+const skip404 = notFound.match(/id="salto-404" href="([^"]+)"/)[1];
+for (const path of ['/404.html', '/enlace/antiguo?ref=guia', '/escuela-granja-rentable/ruta/fallida?x=1']) {
+  const page = 'https://granjarentable.com' + path;
+  assert.equal(new URL(skip404, page).href, page + '#contenido');
+}
 assert.ok(notFound.includes('href="app.html">Aplicaciones de Granja Rentable'));
 const merchMarkup = read('tienda/merchandising/index.html');
 assert.match(merchMarkup, /Envíos a México/);
