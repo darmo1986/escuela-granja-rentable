@@ -211,7 +211,7 @@
 <label>Símbolo<input id="c-moneda-custom" data-save maxlength="4" value=""></label>
 </div>
 <label>Raza
-<select id="c-raza" data-save></select></label>
+<select id="c-raza" aria-describedby="nota-raza" data-save></select></label>
 <p id="nota-raza" class="hint"></p>
 <fieldset class="seg-set">
 <legend>Objetivo</legend>
@@ -235,7 +235,7 @@
 </div>
 <div class="row-2">
 <label>Duración del ciclo, meses<input id="c-meses" data-save inputmode="decimal" value="12"></label>
-<label>Días de vacío entre lotes<input id="c-vacio" data-save inputmode="numeric" value="14" title="En engorde, días de limpieza entre un lote y el siguiente."></label>
+<label>Días de vacío entre lotes<input id="c-vacio" data-save inputmode="numeric" value="14" title="Días de limpieza entre lotes de pollos de engorde o de camperos para carne."></label>
 <label><span class="etiq" data-etiq="Precio de la pollita o el pollito">Precio de la pollita o el pollito</span><input id="c-precio-ave" data-save data-c-importe aria-describedby="ayuda-importes" inputmode="decimal" value="0"></label>
 </div>
 
@@ -281,27 +281,27 @@
 </div>
 </details>
 <div id="grp-arranque" hidden>
-<label>Arranque, g/ave/día<input id="c-g-arranque" data-save inputmode="decimal" value="32,5"></label>
+<label>Arranque, g/ave/día<input id="c-g-arranque" aria-describedby="hint-arranque" data-save inputmode="decimal" value="32,5"></label>
 <p class="hint" id="hint-arranque"></p>
 </div>
 <div id="grp-recria" hidden>
-<label>Crecimiento, g/ave/día<input id="c-g-recria" data-save inputmode="decimal" value="75"></label>
+<label>Crecimiento, g/ave/día<input id="c-g-recria" aria-describedby="hint-recria" data-save inputmode="decimal" value="75"></label>
 <p class="hint" id="hint-recria"></p>
 </div>
 <div id="grp-puesta">
-<label>Postura, g/ave/día<input id="c-g-puesta" data-save inputmode="decimal" value="117,5"></label>
+<label>Postura, g/ave/día<input id="c-g-puesta" aria-describedby="hint-puesta" data-save inputmode="decimal" value="117,5"></label>
 <p class="hint" id="hint-puesta"></p>
 </div>
 <div id="grp-einicio" hidden>
-<label>Engorde inicio, g/ave/día<input id="c-g-einicio" data-save inputmode="decimal" value="40"></label>
+<label>Engorde inicio, g/ave/día<input id="c-g-einicio" aria-describedby="hint-engordeInicio" data-save inputmode="decimal" value="40"></label>
 <p class="hint" id="hint-engordeInicio"></p>
 </div>
 <div id="grp-efinal" hidden>
-<label>Engorde final, g/ave/día<input id="c-g-efinal" data-save inputmode="decimal" value="160"></label>
+<label>Engorde final, g/ave/día<input id="c-g-efinal" aria-describedby="hint-engordeFinal" data-save inputmode="decimal" value="160"></label>
 <p class="hint" id="hint-engordeFinal"></p>
 </div>
 <div id="grp-huevos">
-<label>Huevos por ave y año<input id="c-huevos" data-save inputmode="decimal" value="300"></label>
+<label>Huevos por ave y año<input id="c-huevos" aria-describedby="hint-huevos" data-save inputmode="decimal" value="300"></label>
 <p class="hint" id="hint-huevos"></p>
 </div>
 
@@ -378,7 +378,7 @@
 <h2>¿Cuánto pienso pongo en los comederos?</h2>
 <p>Elige la raza, la etapa y las aves. Los gramos salen del tamaño de esa raza. Orientativo: ajusta según la etiqueta de tu pienso.</p>
 <div class="row-2">
-<label>Raza<select id="f-raza" data-save></select></label>
+<label>Raza para la ración de pienso<select id="f-raza" data-save></select></label>
 <label>Etapa
 <select id="f-etapa" data-save>
 <option value="arranque">Pollita / arranque (0–6 sem)</option>
@@ -389,7 +389,7 @@
 <option value="engorde-final">Engorde final</option>
 </select></label>
 </div>
-<label>Número de aves<input id="f-aves" data-save inputmode="numeric" value="10"></label>
+<label>Número de aves para la ración<input id="f-aves" data-save inputmode="numeric" value="10"></label>
 <div id="f-out" class="racion" aria-live="polite"></div>
 </section>
 

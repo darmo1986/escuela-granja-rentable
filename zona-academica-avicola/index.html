@@ -193,7 +193,7 @@
 </nav>
 <aside class="ac-card ac-calc" id="buscar-indicadores" hidden>
 <label for="tema-academico">Buscar una sección o un término</label>
-<input id="tema-academico" type="search" aria-controls="tema-resultados" aria-describedby="tema-estado" autocomplete="off" placeholder="Por ejemplo, conversión">
+<input id="tema-academico" type="search" aria-controls="tema-resultados" aria-describedby="tema-estado" autocomplete="off" placeholder="conversión">
 <p id="tema-estado" role="status" aria-live="polite">Escribe una palabra. La lectura completa queda debajo.</p>
 <ul id="tema-resultados"></ul>
 </aside>
@@ -503,13 +503,13 @@
     conversion:{labels:['Pienso consumido (kg)','Ganancia del lote (kg)'], example:['1600','1000'], unit:'kg/kg', fn:([n,d])=>n/d},
     masa:{labels:['Huevos del período','Suma de hembras-día','Peso medio de huevo (g)'], example:['80','100','60'], unit:'g/hembra-día', fn:([n,d,g])=>g>0?n/d*g:null, whole:2},
     incubacion:{labels:['Peso inicial (g)','Peso posterior (g)'], example:['60','53,4'], unit:'%', fn:([base,end])=>base>0&&end>0&&end<=base?100*(base-end)/base:null},
-    cv:{labels:['Pesos en la misma unidad, separados por ;'], example:['90;100;110'], unit:'%', fn:values=>{
+    cv:{labels:['Al menos dos pesos positivos en la misma unidad, separados por punto y coma'], example:['90;100;110'], unit:'%', fn:values=>{
       if(values.length<2||values.some(x=>x<=0)) return null;
       const mean=values.reduce((sum,v)=>sum+v,0)/values.length;
       const sd=Math.sqrt(values.reduce((sum,v)=>sum+(v-mean)**2,0)/(values.length-1));
       return 100*sd/mean;
     }},
-    consumo:{labels:['Pienso consumido (kg)','Aves presentes cada día (censo fijo o lista)','Días del período'], example:['7','100','1'], unit:'g/ave-día', fn:([kg,dias,...censos])=>{
+    consumo:{labels:['Pienso consumido (kg)','Aves presentes cada día (censo fijo o recuentos diarios separados por punto y coma)','Días del período'], example:['7','100','1'], unit:'g/ave-día', fn:([kg,dias,...censos])=>{
       if(!dias || (censos.length!==1 && censos.length!==dias)) return null;
       const total=censos.length===1 ? dias*censos[0] : censos.reduce((sum,n)=>sum+n,0);
       return Number.isSafeInteger(total) && total>0 ? kg*1000/total : null;

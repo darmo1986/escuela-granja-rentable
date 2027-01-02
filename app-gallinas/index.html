@@ -93,7 +93,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 </div>
 <div class="card"><h3>Líneas de sangre (color de anilla)</h3><div id="listaLineas"></div>
 <div class="row"><div><label for="n-linea">Nueva línea</label><input id="n-linea" placeholder="Ej: Línea camperas 1"></div>
-<div><label for="n-color">Su color</label><input id="n-color" type="color" value="#d32f2f" style="height:44px"></div></div>
+<div><label for="n-color">Color de anilla de la línea</label><input id="n-color" type="color" value="#d32f2f" style="height:44px"></div></div>
 <button class="btn sec" onclick="guardarLinea()">Añadir línea</button></div>
 <div class="card"><h3>💾 Copia de seguridad</h3>
 <p style="font-size:14px">Tus datos se guardan en este navegador. Descarga una copia de vez en cuando por si cambias de móvil.</p>
@@ -110,7 +110,9 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 </section>
 
 <section id="s-puesta" class="sec"><h2>🥚 Puesta de huevos</h2>
-<div class="card"><h3>Apuntar huevos de hoy (<span id="hoy"></span>)</h3><div id="puestaHoy"></div>
+<div class="card"><h3>Apuntar huevos de hoy (<span id="hoy"></span>)</h3>
+<p id="ayuda-puesta">Anota de 0 a 3 huevos por gallina, sin decimales. Escribe 0 si no puso huevos. Si dejas el campo vacío y guardas, se borra el recuento de hoy de esa gallina.</p>
+<div id="puestaHoy"></div>
 <button class="btn" onclick="guardarPuesta()">💾 Guardar huevos de hoy</button></div>
 <div class="card"><h3>Totales del gallinero</h3><div class="kpi" id="kpiGranja"></div></div>
 <div class="card"><h3>Por gallina (este mes y este año)</h3><div id="tablaPuesta"></div></div>
@@ -130,6 +132,7 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <button class="btn sec" onclick="asignarPadres()">Guardar padres</button>
 <button class="btn sec" onclick="hijoDe()">🐣 Añadir un hijo de esta ave</button></div>
 <div class="card"><h3>📝 Notas del árbol genealógico</h3><div id="notasArbol"></div>
+<label for="nuevaNotaArbol">Nueva nota del árbol genealógico</label>
 <textarea id="nuevaNotaArbol" placeholder="Ej: esta familia pone huevos muy grandes…"></textarea>
 <button class="btn sec" onclick="addNotaArbol()">Añadir nota al árbol</button></div>
 </section>
@@ -145,14 +148,14 @@ footer{max-width:900px;margin:20px auto;text-align:center;color:var(--gris);font
 <section id="s-gestion" class="sec"><h2>💰 Pienso, gastos e ingresos</h2>
 <div class="card"><h3>Balance de todos tus apuntes</h3><p>El coste por huevo puesto divide todos los gastos anotados entre todos los huevos anotados en la puesta. No es el coste por huevo vendido. <a href="../blog/negocio-venta-huevos-consumo.html#apartado-calcula-un-coste-por-docena-que-puedas-defender">Cómo calcular el coste por docena vendida</a>.</p><div class="kpi" id="kpiCoste"></div><div id="txtCoste"></div></div>
 <div class="card"><h3>Apuntar pienso</h3>
-<div class="row"><div><label for="p-fecha">Fecha</label><input id="p-fecha" type="date"></div><div><label for="p-kg">Kilos</label><input id="p-kg" type="number" min="0" step="0.5"></div><div><label for="p-coste">Coste (€)</label><input id="p-coste" type="number" min="0" step="0.01"></div></div>
-<label for="p-nota">Nota</label><input id="p-nota" placeholder="Ej: saco de 20 kg mezcla ponedoras">
+<div class="row"><div><label for="p-fecha">Fecha del apunte de pienso</label><input id="p-fecha" type="date"></div><div><label for="p-kg">Kilos de pienso</label><input id="p-kg" type="number" min="0" step="0.5"></div><div><label for="p-coste">Coste (€)</label><input id="p-coste" type="number" min="0" step="0.01"></div></div>
+<label for="p-nota">Nota sobre el pienso</label><input id="p-nota" placeholder="Ej: saco de 20 kg mezcla ponedoras">
 <button class="btn sec" onclick="guardarPienso()">Guardar pienso</button></div>
 <div class="card"><h3>Apuntar gasto o ingreso</h3>
-<div class="row"><div><label for="m-tipo">Tipo</label><select id="m-tipo"><option value="gasto">Gasto</option><option value="ingreso">Ingreso</option></select></div>
-<div><label for="m-fecha">Fecha</label><input id="m-fecha" type="date"></div><div><label for="m-eur">Euros (€)</label><input id="m-eur" type="number" min="0" step="0.01"></div></div>
+<div class="row"><div><label for="m-tipo">Tipo de movimiento</label><select id="m-tipo"><option value="gasto">Gasto</option><option value="ingreso">Ingreso</option></select></div>
+<div><label for="m-fecha">Fecha del gasto o ingreso</label><input id="m-fecha" type="date"></div><div><label for="m-eur">Euros (€)</label><input id="m-eur" type="number" min="0" step="0.01"></div></div>
 <label for="m-con">Concepto</label><input id="m-con" placeholder="Ej: venta de 2 docenas / vacuna">
-<label for="m-nota">Nota</label><input id="m-nota" placeholder="Detalle si quieres">
+<label for="m-nota">Nota sobre el gasto o ingreso</label><input id="m-nota" placeholder="Detalle si quieres">
 <button class="btn sec" onclick="guardarMov()">Guardar apunte</button></div>
 <div class="card"><h3>Resumen</h3><div class="kpi" id="kpiGest"></div><div id="listaMov"></div></div>
 </section>

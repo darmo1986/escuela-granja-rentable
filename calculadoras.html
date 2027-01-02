@@ -192,13 +192,13 @@
 <h2>Espacio</h2>
 <p>Patio y suelo de ponedoras, engorde a 30 kg/m² y campero. L01 y L02.</p>
 <form id="calc-espacio">
-<label>Tipo<select name="tipo">
+<label>Tipo de ave y alojamiento<select name="tipo">
 <option value="ponedora_patio">Ponedora en patio</option>
 <option value="ponedora_suelo">Ponedora en suelo (tope 9/m²)</option>
 <option value="engorde">Pollo de engorde (30 kg/m²)</option>
 <option value="campero">Pollo campero</option>
 </select></label>
-<label>Aves<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
+<label>Número de aves que compartirán el espacio<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
 <label data-kg hidden>Kilos por pollo<input name="kg" type="number" min="0.1" step="0.1" inputmode="decimal" value="2.5"></label>
 <button class="btn gold" type="submit">Calcular espacio</button>
 <p id="calc-espacio-out" class="calc-out" role="status"></p>
@@ -241,9 +241,9 @@
 <p>Números de prueba, no un precio: 1 de precio, 12 kg y 24 huevos. 24 huevos son 2 docenas, así que el pienso por docena sale 6. Bórralos y pon tu saco.</p>
 <form id="calc-alimento">
 <label>Precio por kilo<input name="precio" type="number" min="0" step="0.01" inputmode="decimal" required></label>
-<label>Kilos usados<input name="kg" type="number" min="0" step="0.1" inputmode="decimal" required></label>
+<label>Kilos de pienso usados<input name="kg" type="number" min="0" step="0.1" inputmode="decimal" required></label>
 <label>Huevos enteros<input name="huevos" type="number" min="0" step="1" inputmode="numeric" value="0"></label>
-<label>Kilos producidos<input name="carne" type="number" min="0" step="0.1" inputmode="decimal" value="0"></label>
+<label>Kilos de pollo producidos<input name="carne" type="number" min="0" step="0.1" inputmode="decimal" value="0"></label>
 <p class="split"><button class="btn gold" type="submit">Calcular coste</button> <button class="btn sec" type="button" id="calc-alimento-ejemplo">Cargar números de prueba</button></p>
 <p id="calc-alimento-out" class="calc-out" role="status"></p>
 </form>
@@ -269,7 +269,7 @@
 <p>Usa los kilos que tienes hoy y el gasto diario de todo el lote. Si compras por encargo, cuenta el plazo de entrega y el margen que necesitas.</p>
 <form id="calc-reserva">
 <label>Pienso disponible (kg)<input name="disponible" type="number" min="0" step="any" inputmode="decimal" required></label>
-<label>Gasto diario del lote (kg)<input name="diario" type="number" min="0" step="any" inputmode="decimal" required></label>
+<label>Consumo diario de pienso del lote (kg)<input name="diario" type="number" min="0" step="any" inputmode="decimal" required></label>
 <label>Días que quieres cubrir al hacer el pedido<input name="plazo" type="number" min="1" step="1" inputmode="numeric" required></label>
 <p class="split"><button class="btn gold" type="submit">Calcular cuándo pedir</button></p>
 <p id="calc-reserva-out" class="calc-out" role="status"></p>
@@ -280,7 +280,7 @@
 <h2>Fecha de nacimiento</h2>
 <p>Gallina 21, codorniz 17, pato 28, pato criollo 35, pavo 28 y oca 30. El resultado muestra también el fin de volteo. El día en que pones los huevos cuenta como día 0. Fuentes: Mississippi State University Extension, Texas A&M AgriLife Extension, University of Maryland Extension y la FAO. Las fechas son orientativas y no prometen que nazcan.</p>
 <form id="calc-eclosion">
-<label>Especie<select name="especie">
+<label>Especie para la incubación<select name="especie">
 <option value="gallina">Gallina (21 días)</option>
 <option value="codorniz">Codorniz japonesa (17 días)</option>
 <option value="pato">Pato (28 días)</option>
@@ -288,7 +288,7 @@
 <option value="pavo">Pavo (28 días)</option>
 <option value="oca">Oca o ganso (30 días)</option>
 </select></label>
-<label>Día en que pones los huevos<input name="fecha" type="date" required></label>
+<label>Fecha de inicio de la incubación<input name="fecha" type="date" required></label>
 <button class="btn gold" type="submit">Calcular fecha</button>
 <p id="calc-eclosion-out" class="calc-out" role="status"></p>
 <button class="btn sec" type="button" id="calc-eclosion-calendario" aria-describedby="ayuda-calendario" hidden>Descargar estas fechas en calendario (.ics)</button>
@@ -299,15 +299,16 @@
 <h2>Agua que beben al día</h2>
 <p>Cifras de consumo por ave y día a 21 °C: gallina 250 ml y pollo de engorde de 5 a 8 semanas 400 ml (OMAFRA, Ministerio de Agricultura de Ontario, ficha 23-023); pavo adulto 900 ml (Hybrid Turkeys, guía de consumo de agua del Converter); pato 1 litro (Metzer Farms, con datos del laboratorio de patos de la Universidad Cornell); codorniz japonesa 60 ml (estudios con ponedoras de 17 a 20 semanas). Con calor, el consumo sube un 6,5 % por cada grado por encima de 21 °C (Aviagen, manual Ross). Son estimaciones para planificar el agua y el depósito, no una medición de tu lote.</p>
 <form id="calc-agua">
-<label>Especie<select name="especie">
+<label>Especie para estimar el consumo de agua<select name="especie">
 <option value="gallina">Gallina (250 ml al día)</option>
 <option value="engorde">Pollo de engorde (400 ml al día)</option>
 <option value="pavo">Pavo (900 ml al día)</option>
 <option value="pato">Pato (1 litro al día)</option>
 <option value="codorniz">Codorniz japonesa (60 ml al día)</option>
 </select></label>
-<label>Aves<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
-<label>Temperatura ambiente (°C)<input name="temp" type="number" min="0" max="45" step="0.5" inputmode="decimal" value="21"></label>
+<label>Número de aves para estimar el consumo<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
+<label>Temperatura ambiente para el cálculo del consumo de agua (°C)<input name="temp" aria-describedby="temp-agua-ayuda" type="number" min="0" max="45" step="0.5" inputmode="decimal" value="21"></label>
+<p id="temp-agua-ayuda" class="fine">Intervalo de 0 a 45 °C. Si lo dejas vacío, el cálculo usa 21 °C.</p>
 <button class="btn gold" type="submit">Calcular agua</button>
 <p id="calc-agua-out" class="calc-out" role="status"></p>
 <p class="fine">El depósito recomendado guarda tres días de consumo, por si un día no puedes rellenar. El pato además salpica y ensucia agua junto al bebedero: la cifra es lo que bebe y desperdicia ahí, no el agua de baño.</p>
@@ -318,15 +319,16 @@
 <h2>De cuánto necesitas el depósito</h2>
 <p>Parte del mismo consumo por ave y día que la calculadora de agua: gallina 250 ml y pollo de engorde de 5 a 8 semanas 400 ml (OMAFRA, Ministerio de Agricultura de Ontario, ficha 23-023); pavo adulto 900 ml (Hybrid Turkeys); pato 1 litro (Metzer Farms, con datos del laboratorio de patos de la Universidad Cornell); codorniz japonesa 60 ml (estudios con ponedoras). Con calor, el consumo sube un 6,5 % por cada grado por encima de 21 °C (Aviagen, manual Ross). Multiplica por tres días de reserva (recomendación de esta casa) y redondea hacia arriba a los tamaños que se venden: 25, 50, 100, 200, 300, 500, 750 y 1000 litros. Ver también <a href="contenedores-agua.html">cómo elegir el depósito de agua para tus aves</a>.</p>
 <form id="calc-deposito">
-<label>Especie<select name="especie">
+<label>Especie para el cálculo del depósito<select name="especie">
 <option value="gallina">Gallina (250 ml al día)</option>
 <option value="engorde">Pollo de engorde (400 ml al día)</option>
 <option value="pavo">Pavo (900 ml al día)</option>
 <option value="pato">Pato (1 litro al día)</option>
 <option value="codorniz">Codorniz japonesa (60 ml al día)</option>
 </select></label>
-<label>Aves<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
-<label>Temperatura ambiente (°C)<input name="temp" type="number" min="0" max="45" step="0.5" inputmode="decimal" value="21"></label>
+<label>Número de aves que abastecerá el depósito<input name="n" type="number" min="1" step="1" inputmode="numeric" value="10" required></label>
+<label>Temperatura ambiente para el cálculo del depósito (°C)<input name="temp" aria-describedby="temp-deposito-ayuda" type="number" min="0" max="45" step="0.5" inputmode="decimal" value="21"></label>
+<p id="temp-deposito-ayuda" class="fine">Intervalo de 0 a 45 °C. Si lo dejas vacío, el cálculo usa 21 °C.</p>
 <button class="btn gold" type="submit">Calcular depósito</button>
 <p id="calc-deposito-out" class="calc-out" role="status"></p>
 <p class="fine">El tamaño mostrado es la reserva de tres días ya redondeada al tamaño comercial. Si tu lote bebe más por calor, la calculadora lo tiene en cuenta con la temperatura. La guía explica qué material y qué cuidados mirar antes de comprar.</p>
