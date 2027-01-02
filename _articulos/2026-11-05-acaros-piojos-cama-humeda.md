@@ -31,7 +31,7 @@ Si reparaste una fuga, comprueba que las aves siguen teniendo acceso al agua. En
 
 El [Manual de veterinaria de MSD, apartado sobre el ácaro rojo](https://www.msdvetmanual.com/es/aves-de-corral/artr%C3%B3podos-en-aves-de-corral/%C3%A1caros-en-aves-de-corral) explica que este ácaro se alimenta por la noche y puede refugiarse de día en grietas y uniones de las perchas. Ver las plumas limpias al mediodía no basta para descartarlo.
 
-Si viste algo entre las plumas, anota el aspecto y la zona del cuerpo. Los [piojos de las aves, según MSD](https://www.msdvetmanual.com/es/aves-de-corral/artr%C3%B3podos-en-aves-de-corral/piojos-en-aves-de-corral), pueden permanecer en el ave y alimentarse de plumas o restos de piel. Una mancha en la madera o un ave que se rasca no permiten decidir qué especie hay. La [tabla de observación](piojos-acaro-rojo-tabla.html) ayuda a ordenar las pistas.
+Si viste algo entre las plumas, anota el aspecto y la zona del cuerpo. Los [piojos de las aves, según MSD](https://www.msdvetmanual.com/es/aves-de-corral/artr%C3%B3podos-en-aves-de-corral/piojos-en-aves-de-corral), pueden permanecer en el ave y alimentarse de plumas o restos de piel. Una mancha en la madera o un ave que se rasca no permiten decidir qué especie hay. La [tabla comparativa de piojos y ácaro rojo](piojos-acaro-rojo-tabla.html) ayuda a ordenar las pistas.
 
 ## Ejemplo de una anotación útil
 

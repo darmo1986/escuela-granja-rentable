@@ -32,7 +32,7 @@ Anota también la producción semanal de huevos junto a los gastos. Sin ese dato
 
 Una vez al mes, suma cada grupo de gastos y las entradas, y respóndete tres preguntas. Primera: ¿cuánto gasté en total y en qué grupo se fue más? Segunda: ¿cuánto produjo el gallinero (huevos, ventas, autoconsumo)? Tercera: ¿hay algún gasto que se repite y puedo reducir (desperdicio de pienso, bebederos que gotean, compras pequeñas con transporte caro)?
 
-Si el grupo de alimentación se come casi todo, revisa el desperdicio antes que la marca del pienso: comederos mal regulados y ratas tiran más dinero que la diferencia entre dos sacos. El [coste de mantener unas gallinas](coste-mantener-10-gallinas.html) te da una referencia para comparar tus números con un caso calculado paso a paso.
+Si el grupo de alimentación se come casi todo, revisa el desperdicio antes que la marca del pienso: comederos mal regulados y ratas tiran más dinero que la diferencia entre dos sacos. El [coste mensual de mantener diez gallinas ponedoras](coste-mantener-10-gallinas.html) te da una referencia para comparar tus números con un caso calculado paso a paso.
 
 ## Errores comunes del cuaderno
 
