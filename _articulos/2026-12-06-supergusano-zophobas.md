@@ -30,7 +30,7 @@ El supergusano es la larva de *Zophobas morio*. El [gusano de la harina](gusano-
 
 En el [apartado 3.2 del estudio](https://www.mdpi.com/2076-2615/12/10/1277), los resultados se expresan por cada cien gramos de materia seca. Estas son las diferencias que encontraron.
 
-| Larva | Proteína | Grasa bruta |
+| Larva | Proteína por 100 g de materia seca | Grasa bruta por 100 g de materia seca |
 | --- | --- | --- |
 | Supergusano | 33,94 a 42,82 g | 32,35 a 44,48 g |
 | Gusano de la harina | 37,27 a 42,34 g | 24,83 a 33,54 g |
