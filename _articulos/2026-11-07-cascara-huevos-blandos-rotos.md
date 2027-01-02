@@ -1,6 +1,6 @@
 ---
 titulo: "Cáscara: huevos blandos, finos y rotos"
-titulo_seo: "Cáscara: huevos blandos, finos y rotos"
+titulo_seo: "Huevos rotos, sin cáscara o con cáscara blanda o fina"
 descripcion: "Distingue huevos sin cáscara, blandos, finos y rotos; conoce causas descritas por fuentes universitarias y qué observar sin intentar diagnosticar."
 categoria: ponedoras
 fecha: 2026-10-07

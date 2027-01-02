@@ -47,7 +47,7 @@ Si la eliges por el color de la cesta, compara primero la cáscara: la Extremeñ
 
 Busca la descripción del plumaje en el estándar y el color del huevo en su campo correspondiente. En esta raza son dos características diferentes. [2]
 
-### Antes de elegirla
+### Pesos y edades de las aves de una misma línea
 
 Los intervalos de peso de machos y hembras son amplios. Si la idea es mantener un lote uniforme, pregunta por pesos y edades de la misma línea del criador, no por el máximo de la raza. [2]
 

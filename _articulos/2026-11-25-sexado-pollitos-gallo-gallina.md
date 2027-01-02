@@ -1,6 +1,6 @@
 ---
 titulo: "Cómo saber si un pollito es gallo o gallina"
-titulo_seo: "Cómo saber si un pollito es gallo o gallina"
+titulo_seo: "Sexado de pollitos: qué métodos hay y qué límites tienen"
 descripcion: "Sexado por plumas, por cloaca y por comportamiento: qué métodos existen, su fiabilidad y sus límites."
 categoria: incubacion
 fecha: 2026-11-25
