@@ -58,8 +58,8 @@ Las codornices necesitan un ambiente **seco, sin corrientes frías directas, bie
 
 ### Dos sistemas principales de alojamiento
 
-1. **Jaulas específicas para codornices (en batería):** suelo de malla fina bien diseñada con ligera pendiente para que el huevo ruede limpio hacia la bandeja delantera, bandejas de deyecciones extraíbles debajo y altura interior baja (alrededor de 20–25 cm) para que no puedan coger impulso si se asustan y golpearse la cabeza contra el techo.
-2. **Aviario o corral en suelo con cama seca:** permite conductas naturales (baños de arena y forrajeo), pero exige mucho más trabajo para recoger huevos limpios, más vigilancia frente a coccidiosis y techo blando o red tensada para evitar fracturas cervicales en vuelos de pánico.
+- **Jaulas específicas para codornices (en batería):** suelo de malla fina bien diseñada con ligera pendiente para que el huevo ruede limpio hacia la bandeja delantera, bandejas de deyecciones extraíbles debajo y altura interior baja (alrededor de 20–25 cm) para que no puedan coger impulso si se asustan y golpearse la cabeza contra el techo.
+- **Aviario o corral en suelo con cama seca:** permite conductas naturales (baños de arena y forrajeo), pero exige mucho más trabajo para recoger huevos limpios, más vigilancia frente a coccidiosis y techo blando o red tensada para evitar fracturas cervicales en vuelos de pánico.
 
 En ambos sistemas, la **ventilación sin corrientes directas** es decisiva: cuando se alojan muchas codornices en una sala pequeña, el **amoniaco** de las bandejas se acumula muy rápido y desencadena problemas respiratorios y bajadas bruscas de puesta.
 

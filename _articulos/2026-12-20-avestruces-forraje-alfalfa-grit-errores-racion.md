@@ -66,10 +66,10 @@ La alfalfa (también llamada lucerna) es uno de los forrajes más utilizados en 
 
 En la zona de Oudtshoorn, según la FAO, la alimentación por fases cambia las raciones aproximadamente a estas edades:
 
-- **0–3 semanas:** ración completa de iniciación, sin alfalfa.
-- **3–16 semanas:** ración completa que incluye alfalfa molida.
-- **4–9 meses:** concentrado de crecimiento sin alfalfa.
-- **9 meses hasta el sacrificio (14 meses):** sin alimento adicional.
+1. **0–3 semanas:** ración completa de iniciación, sin alfalfa.
+2. **3–16 semanas:** ración completa que incluye alfalfa molida.
+3. **4–9 meses:** concentrado de crecimiento sin alfalfa.
+4. **9 meses hasta el sacrificio (14 meses):** sin alimento adicional.
 
 La FAO indica que el acceso a la alfalfa en las dos primeras fases sirve sobre todo para ejercicio y estimulación, mientras que en las fases posteriores también aporta nutrientes esenciales.
 

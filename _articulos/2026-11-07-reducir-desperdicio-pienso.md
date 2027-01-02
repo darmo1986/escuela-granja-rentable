@@ -24,10 +24,10 @@ Separa **lo que quedó disponible para las aves** de **lo que tuviste que retira
 
 Elige un corral y un solo tipo de alimento. Incluye todos los comederos del grupo. Si solo puedes medir uno de ellos, identifica el equipo en tu registro y evita atribuir su resultado a todo el lote.
 
-- **Antes de rellenar**, pesa el alimento útil que ya había en los comederos. Pon a cero la báscula con el recipiente vacío antes de cada pesaje.
-- **Durante el día**, apunta cada recarga nueva. Registra cuántas aves hay en el corral.
-- **Para recoger el derrame**, coloca una bandeja limpia donde cae el pienso, siempre que las aves sigan accediendo al comedero sin obstáculos. Pesa por separado lo que debas descartar. No lo devuelvas al depósito.
-- **Al cerrar el día**, pesa el sobrante útil a la misma hora. Si la medición continúa mañana, ese será el saldo de apertura. No lo registres como una nueva recarga.
+1. **Antes de rellenar**, pesa el alimento útil que ya había en los comederos. Pon a cero la báscula con el recipiente vacío antes de cada pesaje.
+2. **Durante el día**, apunta cada recarga nueva. Registra cuántas aves hay en el corral.
+3. **Para recoger el derrame**, coloca una bandeja limpia donde cae el pienso, siempre que las aves sigan accediendo al comedero sin obstáculos. Pesa por separado lo que debas descartar. No lo devuelvas al depósito.
+4. **Al cerrar el día**, pesa el sobrante útil a la misma hora. Si la medición continúa mañana, ese será el saldo de apertura. No lo registres como una nueva recarga.
 
 Si el derrame se mojó o está mezclado con cama y excrementos que no puedes separar, apunta la incidencia y repite la medición. Anotar cero cuando no pudiste pesar la pérdida haría parecer que el problema desapareció.
 

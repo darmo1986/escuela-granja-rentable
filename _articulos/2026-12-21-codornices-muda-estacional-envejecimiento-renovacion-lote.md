@@ -72,12 +72,12 @@ Si la bajada es gradual y el lote ya lleva alrededor de un año de producción e
 
 Revisa en este orden:
 
-- Agua: bebederos vacíos, sucios o fuera de alcance.
-- Pienso: cambio de fórmula, pienso de carne en ponedoras, falta de alimento.
-- Temperatura: calor o frío extremos.
-- Estrés: ruidos, cambios de jaula, depredadores cerca.
-- Densidad y picaje.
-- Enfermedad.
+1. Agua: bebederos vacíos, sucios o fuera de alcance.
+2. Pienso: cambio de fórmula, pienso de carne en ponedoras, falta de alimento.
+3. Temperatura: calor o frío extremos.
+4. Estrés: ruidos, cambios de jaula, depredadores cerca.
+5. Densidad y picaje.
+6. Enfermedad.
 
 Una muda no suele ir acompañada de aves apáticas, diarrea o problemas respiratorios. Si aparecen esos signos, consulta a un **veterinario avícola**.
 

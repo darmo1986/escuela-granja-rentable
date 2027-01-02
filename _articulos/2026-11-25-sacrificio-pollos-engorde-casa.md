@@ -51,11 +51,11 @@ Llevar el lote a un matadero autorizado es la opción que recomendamos en primer
 
 Para organizarlo, sigue estos pasos:
 
-- Busca con antelación qué mataderos de aves hay en tu zona y si aceptan lotes pequeños de particulares, con cita previa.
-- Pregunta por las condiciones: días de recepción, número mínimo de aves, transporte, documentación y coste.
-- Reserva la fecha cuando el lote esté cerca de su peso, no cuando ya lo haya pasado.
-- Prepara el transporte con calma: sigue sus indicaciones sobre el ayuno previo, usa jaulas limpias y ventiladas y no amontones las aves.
-- Guarda la documentación y las facturas del matadero: es tu justificante si alguien pregunta por el origen de la carne.
+1. Busca con antelación qué mataderos de aves hay en tu zona y si aceptan lotes pequeños de particulares, con cita previa.
+2. Pregunta por las condiciones: días de recepción, número mínimo de aves, transporte, documentación y coste.
+3. Reserva la fecha cuando el lote esté cerca de su peso, no cuando ya lo haya pasado.
+4. Prepara el transporte con calma: sigue sus indicaciones sobre el ayuno previo, usa jaulas limpias y ventiladas y no amontones las aves.
+5. Guarda la documentación y las facturas del matadero: es tu justificante si alguien pregunta por el origen de la carne.
 
 ## Si no quieres hacerlo tú, tienes opciones
 

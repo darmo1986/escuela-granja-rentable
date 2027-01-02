@@ -111,11 +111,11 @@ El vacío sanitario es el periodo en que un alojamiento queda vacío, limpio y s
 
 Para organizarlo:
 
-- Planifica las salidas por grupos, de forma que una zona quede vacía.
-- Limpia y desinfecta mientras está vacía.
-- Deja secar.
-- Revisa bebederos y comederos antes de la entrada.
-- Mete solo animales sanos.
+1. Planifica las salidas por grupos, de forma que una zona quede vacía.
+2. Limpia y desinfecta mientras está vacía.
+3. Deja secar.
+4. Revisa bebederos y comederos antes de la entrada.
+5. Mete solo animales sanos.
 
 Si la granja funciona con animales de distintas edades en la misma nave y nunca se vacía, limpia por zonas y evita que el agua de lavado salpique a los animales presentes.
 

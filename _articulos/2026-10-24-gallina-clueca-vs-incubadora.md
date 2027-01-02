@@ -60,17 +60,14 @@ comercial, no esperes cluecas: ahí la incubadora es el camino.
 
 - Quieres **menos de 12 pollitos** y tienes una gallina clueca sana.
 - Es **primavera** y no tienes prisa por la fecha.
-- Prefieres que la madre los críe: les enseña a comer, los abriga y
-  los defiende mejor que cualquier criadora.
+- Prefieres que la madre los críe: les enseña a comer, los abriga y los defiende mejor que cualquier criadora.
 - No quieres gastar en equipo ni depender de la electricidad.
 
 ## Cuándo conviene la incubadora
 
 - Quieres **más de 12 huevos** o varias tandas al año.
-- No tienes ninguna gallina clueca (lo normal con ponedoras
-  comerciales).
-- Necesitas **fechas exactas**: saber qué día nacen para organizar
-  la criadora y la venta.
+- No tienes ninguna gallina clueca (lo normal con ponedoras comerciales).
+- Necesitas **fechas exactas**: saber qué día nacen para organizar la criadora y la venta.
 - Quieres incubar huevos comprados o de varias gallinas a la vez.
 
 Si vas por la incubadora, mira primero [cómo elegir la mejor
@@ -121,13 +118,11 @@ eso es maltrato y además no hace falta.
 
 ## Los errores más comunes con clueca
 
-- **Huevos de fechas distintas:** nacen escalonados y abandona el
-  nido.
+- **Huevos de fechas distintas:** nacen escalonados y abandona el nido.
 - **No apartarla:** las demás ponen encima y se pelean en el nido.
 - **Molestarla cada día:** cada susto es un riesgo de abandono.
 - **Ponerle demasiados huevos:** los de fuera se enfrían y no nacen.
-- **Nido en sitio de paso:** ruido, luz y gallinas entrando y
-  saliendo.
+- **Nido en sitio de paso:** ruido, luz y gallinas entrando y saliendo.
 
 ## Entonces, ¿cuál elijo?
 

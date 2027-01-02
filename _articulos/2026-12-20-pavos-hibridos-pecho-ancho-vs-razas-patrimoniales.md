@@ -46,9 +46,9 @@ El precio biológico de esa conformación extrema es bien conocido: el enorme vo
 
 Según **The Livestock Conservancy**, un pavo patrimonial pertenece a una variedad histórica reconocida (como Bronceado estándar, Bourbon Red, Narragansett, Royal Palm, Beltsville Small White, Black, Slate o White Holland) que cumple tres requisitos fundamentales:
 
-1. **Apareamiento natural:** los machos y las hembras se reproducen de forma natural sin necesidad de inseminación artificial.
-2. **Ciclo de crecimiento lento y vida productiva prolongada:** se desarrollan a un ritmo moderado que permite formar un esqueleto fuerte y mantener aves reproductoras sanas durante varios años.
-3. **Aptitud para el exterior y el forrajeo:** según destaca The Livestock Conservancy, son forrajeadores activos, muestran mayor tolerancia a factores de estrés en condiciones variables de pastoreo y conservan la capacidad de incubar sus propios huevos y criar a sus pavipollos.
+- **Apareamiento natural:** los machos y las hembras se reproducen de forma natural sin necesidad de inseminación artificial.
+- **Ciclo de crecimiento lento y vida productiva prolongada:** se desarrollan a un ritmo moderado que permite formar un esqueleto fuerte y mantener aves reproductoras sanas durante varios años.
+- **Aptitud para el exterior y el forrajeo:** según destaca The Livestock Conservancy, son forrajeadores activos, muestran mayor tolerancia a factores de estrés en condiciones variables de pastoreo y conservan la capacidad de incubar sus propios huevos y criar a sus pavipollos.
 
 ## Comparativa técnica: pecho ancho vs. patrimoniales
 

@@ -49,9 +49,9 @@ Para medir sirven los tubos colorimétricos de aspiración (lectura puntual) o d
 
 Casi todos los errores de ventilación nacen de confundir tres cosas:
 
-1. **Superficie utilizable (m²):** el suelo y las zonas elevadas que las gallinas pueden usar. Dice cuántas aves caben, no cuánto aire pasa.
-2. **Caudal (m³/h):** los metros cúbicos de aire que deben entrar y salir cada hora. Es el número que se compara con la tabla de esta guía.
-3. **Aberturas (m²):** entradas y salidas. Su tamaño depende de si el aire lo mueve el viento y la flotabilidad térmica o un ventilador, de la velocidad efectiva, la presión, las mallas y de que sean regulables.
+- **Superficie utilizable (m²):** el suelo y las zonas elevadas que las gallinas pueden usar. Dice cuántas aves caben, no cuánto aire pasa.
+- **Caudal (m³/h):** los metros cúbicos de aire que deben entrar y salir cada hora. Es el número que se compara con la tabla de esta guía.
+- **Aberturas (m²):** entradas y salidas. Su tamaño depende de si el aire lo mueve el viento y la flotabilidad térmica o un ventilador, de la velocidad efectiva, la presión, las mallas y de que sean regulables.
 
 Confundirlos es como confundir el tamaño de la casa con el agua que sale por la manguera. Una sola «medida de ventana por gallina» válida para todo clima no apareció en ninguna fuente primaria revisada, y desconfía de quien la venda como universal.
 

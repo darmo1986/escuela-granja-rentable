@@ -54,11 +54,11 @@ Un error frecuente es construir cobertizos cerrados, oscuros y con puertas estre
 
 Un buen refugio de parque cumple cinco reglas técnicas:
 
-1. **Abierto por un lado largo** orientado de espaldas al viento dominante y la lluvia (por ejemplo, orientado al sur o sureste en el hemisferio norte), para que sea luminoso y las aves entren sin miedo.
-2. **Cerrado por tres lados** con paredes sólidas lisas y sin aristas ni rendijas que generen corrientes frías a ras de suelo.
-3. **Altura suficiente** (mínimo 2,5–3 m en la parte baja) y techo bien aislado o sin goteras ni condensación que gotee sobre el suelo.
-4. **Suelo ligeramente elevado** respecto al nivel exterior del parque, con drenaje perimetral para que el agua de lluvia nunca entre dentro del refugio.
-5. **Comederos bajo techo:** colocar el comedero dentro o bajo el alero del refugio protege el pienso de la lluvia (evitando mohos), protege frente a aves silvestres y acostumbra a los avestruces a usar el refugio con naturalidad.
+- **Abierto por un lado largo** orientado de espaldas al viento dominante y la lluvia (por ejemplo, orientado al sur o sureste en el hemisferio norte), para que sea luminoso y las aves entren sin miedo.
+- **Cerrado por tres lados** con paredes sólidas lisas y sin aristas ni rendijas que generen corrientes frías a ras de suelo.
+- **Altura suficiente** (mínimo 2,5–3 m en la parte baja) y techo bien aislado o sin goteras ni condensación que gotee sobre el suelo.
+- **Suelo ligeramente elevado** respecto al nivel exterior del parque, con drenaje perimetral para que el agua de lluvia nunca entre dentro del refugio.
+- **Comederos bajo techo:** colocar el comedero dentro o bajo el alero del refugio protege el pienso de la lluvia (evitando mohos), protege frente a aves silvestres y acostumbra a los avestruces a usar el refugio con naturalidad.
 
 ## 3. Cuidados extra en días fríos y húmedos
 
