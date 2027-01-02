@@ -72,9 +72,9 @@ Aquí está el punto que sorprende a casi todos los criadores que prueban patos 
 
 ## ¿Qué elegir para tu granja? Tres escenarios claros
 
-1. **Elige gallinas ponedoras** si buscas **venta rápida y constante** a vecinos, tiendas locales o mercados generales, quieres la máxima eficiencia de pienso por docena y prefieres menos trabajo diario con el agua y la cama.
-2. **Elige patos ponedores** si tienes **compradores de nicho** dispuestos a pagar más por huevo de pato (pastelerías, restaurantes, clientes gourmet o personas alérgicas al huevo de gallina que consultan con su médico), dispones de buen drenaje y puedes resolver bien las rejillas de agua.
-3. **Combina ambos (en parques separados):** muchas granjas pequeñas diversificadas mantienen su base de ingresos estables con gallinas ponedoras y añaden un lote pequeño de 20–40 patos ponedores (en instalaciones independientes) para diferenciar su puesto de venta directa y atraer clientes nuevos.
+- **Elige gallinas ponedoras** si buscas **venta rápida y constante** a vecinos, tiendas locales o mercados generales, quieres la máxima eficiencia de pienso por docena y prefieres menos trabajo diario con el agua y la cama.
+- **Elige patos ponedores** si tienes **compradores de nicho** dispuestos a pagar más por huevo de pato (pastelerías, restaurantes, clientes gourmet o personas alérgicas al huevo de gallina que consultan con su médico), dispones de buen drenaje y puedes resolver bien las rejillas de agua.
+- **Combina ambos (en parques separados):** muchas granjas pequeñas diversificadas mantienen su base de ingresos estables con gallinas ponedoras y añaden un lote pequeño de 20–40 patos ponedores (en instalaciones independientes) para diferenciar su puesto de venta directa y atraer clientes nuevos.
 
 ## Lista de comprobación antes de decidir especie
 

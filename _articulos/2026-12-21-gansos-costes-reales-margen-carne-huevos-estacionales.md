@@ -35,9 +35,9 @@ Para aterrizar los números en tu finca sin inventar precios de otro mercado, es
 
 Antes de hacer cuentas, define cuál será tu producto principal porque cada uno tiene un calendario distinto:
 
-1. **Carne de campaña (principal fuente de ingresos):** tradicionalmente concentrada en otoño e invierno o en fechas festivas locales, con animales criados en extensivo sobre pradera y rematados con grano o pienso en las últimas 3 a 4 semanas.
-2. **Ansarones de un día o recriados:** interesante si mantienes un pequeño lote de reproductores bien seleccionados y vendes crías en primavera a otros finqueros o criadores locales.
-3. **Huevos estacionales (consumo o incubación):** según el manual de la FAO, la mayoría de las razas pesadas y medianas ponen entre **25 y 60 huevos al año**, concentrados sobre todo en primavera (aunque razas ligeras como el ganso Chino pueden superar esa cifra). Por peso y singularidad se venden a un precio unitario alto, pero nunca generan un flujo mensual constante los doce meses del año.
+- **Carne de campaña (principal fuente de ingresos):** tradicionalmente concentrada en otoño e invierno o en fechas festivas locales, con animales criados en extensivo sobre pradera y rematados con grano o pienso en las últimas 3 a 4 semanas.
+- **Ansarones de un día o recriados:** interesante si mantienes un pequeño lote de reproductores bien seleccionados y vendes crías en primavera a otros finqueros o criadores locales.
+- **Huevos estacionales (consumo o incubación):** según el manual de la FAO, la mayoría de las razas pesadas y medianas ponen entre **25 y 60 huevos al año**, concentrados sobre todo en primavera (aunque razas ligeras como el ganso Chino pueden superar esa cifra). Por peso y singularidad se venden a un precio unitario alto, pero nunca generan un flujo mensual constante los doce meses del año.
 
 ## Estructura real de costes por ganso de carne
 

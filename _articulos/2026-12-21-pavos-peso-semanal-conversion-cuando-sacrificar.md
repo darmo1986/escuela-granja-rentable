@@ -74,10 +74,10 @@ No hace falta pesar al 100 % de las aves todas las semanas (eso generaría estr�
 
 Un pesaje semanal no solo sirve para decidir la fecha de sacrificio: es el mejor sistema de alerta temprana de la granja. Si el peso semanal se frena bruscamente o la uniformidad cae, revisa de inmediato en este orden:
 
-- **Agua y temperatura:** un descenso en el consumo de agua (por agua caliente, sucia o bebederos mal regulados) frena el consumo de pienso en horas.
-- **Desperdicio de pienso:** si el IC sube de golpe pero los pavos no ganan peso, comprueba si están tirando pienso a la cama por comederos demasiado bajos o demasiado llenos.
-- **Transición de pienso:** un cambio brusco de formato o proteína puede causar un bache de 3–5 días.
-- **Salud del lote:** diarreas, cojeras, cama húmeda o cuadros respiratorios frenan el crecimiento al instante. Ante cualquier caída de peso acompañada de signos clínicos, consulta a tu **veterinario avícola**. Si observas mortalidad súbita o signos compatibles con **gripe aviar** o **enfermedad de Newcastle**, **aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario avícola**.
+1. **Agua y temperatura:** un descenso en el consumo de agua (por agua caliente, sucia o bebederos mal regulados) frena el consumo de pienso en horas.
+2. **Desperdicio de pienso:** si el IC sube de golpe pero los pavos no ganan peso, comprueba si están tirando pienso a la cama por comederos demasiado bajos o demasiado llenos.
+3. **Transición de pienso:** un cambio brusco de formato o proteína puede causar un bache de 3–5 días.
+4. **Salud del lote:** diarreas, cojeras, cama húmeda o cuadros respiratorios frenan el crecimiento al instante. Ante cualquier caída de peso acompañada de signos clínicos, consulta a tu **veterinario avícola**. Si observas mortalidad súbita o signos compatibles con **gripe aviar** o **enfermedad de Newcastle**, **aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario avícola**.
 
 ## Cómo coordinar la semana de salida con el matadero y tus clientes
 

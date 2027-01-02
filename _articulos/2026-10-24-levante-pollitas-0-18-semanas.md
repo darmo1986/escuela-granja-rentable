@@ -77,14 +77,9 @@ aparte unas semanas.
 
 No vale un solo pienso para todo el levante. Las fases habituales:
 
-- **Inicio (0–6 semanas):** pienso de inicio, alrededor de un
-  20–21 % de proteína. Aquí se construye el esqueleto y la pluma.
-- **Crecimiento (6–12 semanas):** pienso de crecimiento, alrededor
-  de un 17–18 % de proteína.
-- **Desarrollo (12–18 semanas):** pienso de desarrollo, alrededor
-  de un 15–16 % de proteína, y **sin calcio extra**: el pienso de
-  puesta, con mucho calcio, no se da antes de tiempo porque daña
-  los riñones de una pollita que aún no pone.
+1. **Inicio (0–6 semanas):** pienso de inicio, alrededor de un 20–21 % de proteína. Aquí se construye el esqueleto y la pluma.
+2. **Crecimiento (6–12 semanas):** pienso de crecimiento, alrededor de un 17–18 % de proteína.
+3. **Desarrollo (12–18 semanas):** pienso de desarrollo, alrededor de un 15–16 % de proteína, y **sin calcio extra**: el pienso de puesta, con mucho calcio, no se da antes de tiempo porque daña los riñones de una pollita que aún no pone.
 
 Los porcentajes son los rangos habituales de las guías de manejo y
 de las etiquetas de cada fase; la etiqueta de tu pienso manda sobre
@@ -115,17 +110,12 @@ tienen calor. El comportamiento del pollito es el mejor termómetro.
 
 ## Los errores más comunes del levante
 
-- **Mezclar edades:** las mayores comen más y pican a las
-  pequeñas. Un lote, una edad.
-- **Pocos comederos:** todas tienen que comer a la vez. Si no,
-  las débiles se quedan atrás y la uniformidad se rompe.
-- **No pesar nunca:** sin pesar, no sabes si vas bien hasta que
-  la puesta sale mala, y entonces ya es tarde.
+- **Mezclar edades:** las mayores comen más y pican a las pequeñas. Un lote, una edad.
+- **Pocos comederos:** todas tienen que comer a la vez. Si no, las débiles se quedan atrás y la uniformidad se rompe.
+- **No pesar nunca:** sin pesar, no sabes si vas bien hasta que la puesta sale mala, y entonces ya es tarde.
 - **Luz estimulante precoz:** poner antes de tiempo sale caro.
-- **Agua sucia o poca:** un bebedero sucio frena el crecimiento
-  tanto como un mal pienso.
-- **Pienso de puesta antes de tiempo:** calcio de más para
-  riñones que aún no lo necesitan.
+- **Agua sucia o poca:** un bebedero sucio frena el crecimiento tanto como un mal pienso.
+- **Pienso de puesta antes de tiempo:** calcio de más para riñones que aún no lo necesitan.
 
 ## Señales de un buen levante
 

@@ -138,7 +138,5 @@ Sí, las reducen notablemente al consumirlas directamente al pastorear. Pero no 
 ## 12. Fuentes técnicas y referencias
 
 - FAO — *La producción de la pintada* (guinea fowl production): [https://www.fao.org/4/t0690e/t0690e00.htm](https://www.fao.org/4/t0690e/t0690e00.htm)
-
 - FAO — Producción avícola familiar: [https://www.fao.org/animal-production/es](https://www.fao.org/animal-production/es)
-
 - Mississippi State University Extension — Poultry: [https://extension.msstate.edu/agriculture/livestock/poultry](https://extension.msstate.edu/agriculture/livestock/poultry)

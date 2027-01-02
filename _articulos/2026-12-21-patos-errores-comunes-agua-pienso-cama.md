@@ -36,61 +36,61 @@ Esta guía práctica reúne los **10 errores más frecuentes al criar patos** en
 
 Es el error número uno en casi todos los corrales nuevos. Los patos chapotean constantemente al beber y, según el **Cornell Duck Research Laboratory** y **UW-Madison Extension**, beben y excretan mucha más agua que las gallinas. En pocas horas, un bebedero sobre la cama convierte el refugio en un lodazal pestilente.
 
-- **Solución:** coloca siempre los bebederos **sobre una plataforma con rejilla y bandeja o drenaje inferior**, o fuera del refugio nocturno sobre grava drenada.
+**Solución:** coloca siempre los bebederos **sobre una plataforma con rejilla y bandeja o drenaje inferior**, o fuera del refugio nocturno sobre grava drenada.
 
 ## 2. Usar bebederos demasiado planos donde no puedan enjuagar ojos y nariz
 
 Los patos necesitan sumergir el pico hasta los ojos para limpiar sus fosas nasales y evitar costras oculares e infecciones de senos. Usar bebederos de plato muy bajo diseñados solo para pollitos impide esa higiene básica (aunque en patitos de pocos días hay que proteger el recipiente con rejilla o cantos rodados para evitar que se metan enteros y se enfríen o ahoguen).
 
-- **Solución:** ofrece bebederos con profundidad suficiente para enjuagar la cabeza con seguridad, siempre adaptados al tamaño de la edad del lote.
+**Solución:** ofrece bebederos con profundidad suficiente para enjuagar la cabeza con seguridad, siempre adaptados al tamaño de la edad del lote.
 
 ## 3. Dar pienso de pollito estándar sin suficiente niacina
 
 Los patitos en crecimiento necesitan **más niacina (vitamina B3)** que los pollitos de gallina. Alimentarlos con un pienso de pollitos insuficiente en niacina provoca debilidad de patas, corvejones hinchados y dificultad para caminar en las primeras semanas (UW-Madison Extension).
 
-- **Solución:** usa **pienso formulado específicamente para aves acuáticas** o, si tu distribuidor solo tiene arranque avícola compatible sin coccidiostatos no autorizados para patos, asegura un aporte correcto de niacina bajo orientación nutricional o de tu **veterinario avícola**.
+**Solución:** usa **pienso formulado específicamente para aves acuáticas** o, si tu distribuidor solo tiene arranque avícola compatible sin coccidiostatos no autorizados para patos, asegura un aporte correcto de niacina bajo orientación nutricional o de tu **veterinario avícola**.
 
 ## 4. Ofrecer pienso en harina fina o dar demasiado pan y sobras
 
 La harina fina se pega en el pico húmedo del pato, se desperdicia dentro del bebedero y ensucia el agua al instante. Por otro lado, llenarles el buche con pan blanco o restos desequilibrados provoca malnutrición y contribuye a deformidades de alas como el **ala de ángel**.
 
-- **Solución:** utiliza siempre **pienso completo en migaja (arranque) o pellet (crecimiento y puesta)** y reserva los vegetales frescos como complemento moderado.
+**Solución:** utiliza siempre **pienso completo en migaja (arranque) o pellet (crecimiento y puesta)** y reserva los vegetales frescos como complemento moderado.
 
 ## 5. Dejar charcas estancadas y fangosas en verano
 
 Un estanque pequeño, caliente y lleno de lodo y restos orgánicos en verano es el caldo de cultivo perfecto para el **botulismo** (parálisis flácida de cuello) y la **pododermatitis**.
 
-- **Solución:** recuerda que los patos **no necesitan un estanque** para estar sanos; si tienes uno, mantén baja carga animal, agua limpia y renovada, y cierra el acceso de inmediato si en verano se calienta o huele a cieno.
+**Solución:** recuerda que los patos **no necesitan un estanque** para estar sanos; si tienes uno, mantén baja carga animal, agua limpia y renovada, y cierra el acceso de inmediato si en verano se calienta o huele a cieno.
 
 ## 6. Mantener demasiados machos para pocas hembras
 
 Tener 1 macho para 1 o 2 hembras provoca acoso constante, nucas desplumadas y heridas, estrés, bajada de puesta e incluso riesgo de ahogamiento de las hembras durante la monta en el agua.
 
-- **Solución:** si solo quieres huevos de consumo, prescinde de machos; si crías reproductores, respeta **1 macho por cada 6–8 hembras** en razas ligeras y **1:4–6** en razas pesadas o Muscovy.
+**Solución:** si solo quieres huevos de consumo, prescinde de machos; si crías reproductores, respeta **1 macho por cada 6–8 hembras** en razas ligeras y **1:4–6** en razas pesadas o Muscovy.
 
 ## 7. No cerrar a los patos en un refugio seguro por la noche
 
 Al contrario que las gallinas, los patos duermen en el suelo y no suben a perchas altas, lo que los convierte en presa facilísima para zorros, perros, visones y hurones durante la noche.
 
-- **Solución:** acostumbra al lote a entrar cada anochecer en un refugio ventilado y seco cerrado con **malla electrosoldada resistente** (nunca malla hexagonal fina de conejo).
+**Solución:** acostumbra al lote a entrar cada anochecer en un refugio ventilado y seco cerrado con **malla electrosoldada resistente** (nunca malla hexagonal fina de conejo).
 
 ## 8. Mezclar patos con gallinas en el mismo gallinero
 
 En un gallinero compartido, los patos empapan la cama de las gallinas cada día, ensucian los bebederos y actúan como puente epidemiológico frente a aves acuáticas silvestres (riesgo elevado de transmisión de gripe aviar hacia las gallinas).
 
-- **Solución:** aloja a los patos en **instalaciones y parques independientes** de las gallinas y los pavos.
+**Solución:** aloja a los patos en **instalaciones y parques independientes** de las gallinas y los pavos.
 
 ## 9. Alimentar a los patos al descubierto atrayendo aves acuáticas silvestres
 
 Dejar tolvas al aire libre junto a charcas atrae a ánades silvestres, gorriones y gaviotas, que pueden introducir **enteritis viral del pato (peste del pato)** o **gripe aviar**.
 
-- **Solución:** coloca comederos y bebederos siempre **bajo techo**, utiliza agua potable protegida y corta el contacto con fauna acuática silvestre.
+**Solución:** coloca comederos y bebederos siempre **bajo techo**, utiliza agua potable protegida y corta el contacto con fauna acuática silvestre.
 
 ## 10. Empezar sin plan de higiene de huevos ni matadero de aves acuáticas
 
 Quien monta un lote de patos ponedores sin nidales secos ni clientes de nicho —o un lote de patos de carne sin confirmar un matadero autorizado que desplume patos— acaba perdiendo horas y dinero al final del ciclo.
 
-- **Solución:** instala nidales limpios con retención matinal si vendes huevos, confirma matadero autorizado antes de criar carne y apóyate siempre en tu **veterinario avícola** para la sanidad del lote. Ante mortalidad súbita o signos compatibles con **gripe aviar** o **enfermedad de Newcastle**, **aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario avícola**.
+**Solución:** instala nidales limpios con retención matinal si vendes huevos, confirma matadero autorizado antes de criar carne y apóyate siempre en tu **veterinario avícola** para la sanidad del lote. Ante mortalidad súbita o signos compatibles con **gripe aviar** o **enfermedad de Newcastle**, **aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario avícola**.
 
 ## Lista de comprobación para empezar con patos sin errores
 

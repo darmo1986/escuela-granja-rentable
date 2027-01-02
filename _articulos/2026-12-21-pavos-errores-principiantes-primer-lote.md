@@ -36,61 +36,61 @@ Esta guía práctica repasa uno a uno los **10 errores más caros** que cometen 
 
 Es el error sanitario más caro de todos. Las gallinas suelen portar sin síntomas visibles el parásito causante de la **histomoniasis (enfermedad de la cabeza negra)**, que el **Merck Veterinary Manual** describe como altamente letal en pavos.
 
-- **Cómo evitarlo:** aloja a tus pavos en naves y parques **completamente separados de gallinas**, sin compartir calzado, utensilios ni praderas donde hayan pastado gallinas recientemente.
+**Cómo evitarlo:** aloja a tus pavos en naves y parques **completamente separados de gallinas**, sin compartir calzado, utensilios ni praderas donde hayan pastado gallinas recientemente.
 
 ## 2. Recibir pavipollos con la criadora fría o con suelo resbaladizo
 
 Los pavipollos recién nacidos son más lentos para encontrar agua y comida que los pollitos y se enfrían con facilidad. Además, el papel de periódico liso o el plástico les provoca **patas abiertas (*splay leg*)** en cuestión de horas.
 
-- **Cómo evitarlo:** precalienta la criadora con antelación (suelo y cama templados), usa papel rugoso antideslizante los primeros 3–5 días antes de dejarlos sobre viruta gruesa seca y moja suavemente el pico de los pavipollos más rezagados en el agua tibia al llegar.
+**Cómo evitarlo:** precalienta la criadora con antelación (suelo y cama templados), usa papel rugoso antideslizante los primeros 3–5 días antes de dejarlos sobre viruta gruesa seca y moja suavemente el pico de los pavipollos más rezagados en el agua tibia al llegar.
 
 ## 3. Dar pienso de pollo de engorde en lugar de pienso de pavos
 
 Según la **University of New Hampshire Cooperative Extension** (*Raising Turkeys*), los pavos requieren niveles claramente más altos de proteína y aminoácidos en arranque (alrededor del **28 % de proteína** en las primeras semanas) que un pollo estándar. Darles pienso de pollo frena el crecimiento, empeora el emplume y favorece deformidades óseas y cojeras.
 
-- **Cómo evitarlo:** utiliza siempre **pienso completo formulado específicamente para pavos** (arranque, crecimiento y acabado en migaja/pellet) y evita diluirlo con exceso de grano suelto en las etapas de crecimiento.
+**Cómo evitarlo:** utiliza siempre **pienso completo formulado específicamente para pavos** (arranque, crecimiento y acabado en migaja/pellet) y evita diluirlo con exceso de grano suelto en las etapas de crecimiento.
 
 ## 4. Dejar los comederos demasiado bajos y llenos hasta el borde
 
 El pienso es la mayor partida de gasto del lote. Si las tolvas quedan por debajo del dorso del pavo o rebosan de pienso, los pavos escarban con el pico y tiran kilos de alimento caro a la cama todos los días.
 
-- **Cómo evitarlo:** sube los comederos cada semana para que el borde quede **a la altura del dorso del ave**, llena el plato solo a un tercio de su profundidad y ofrece suficiente espacio lineal para todo el lote.
+**Cómo evitarlo:** sube los comederos cada semana para que el borde quede **a la altura del dorso del ave**, llena el plato solo a un tercio de su profundidad y ofrece suficiente espacio lineal para todo el lote.
 
 ## 5. Permitir que la cama se moje alrededor de los bebederos
 
 La cama húmeda y apelmazada dispara el amoniaco, las quemaduras en las plantas de los pies (**pododermatitis**), las ampollas pectorales y el riesgo de **coccidiosis** y **aspergilosis**.
 
-- **Cómo evitarlo:** regula la altura y nivel de agua de los bebederos, colócalos sobre una base estable o rejilla drenada si es posible, ventila sin corrientes frías directas sobre las aves y repón viruta seca todos los días.
+**Cómo evitarlo:** regula la altura y nivel de agua de los bebederos, colócalos sobre una base estable o rejilla drenada si es posible, ventila sin corrientes frías directas sobre las aves y repón viruta seca todos los días.
 
 ## 6. Sobrecargar la nave y descuidar la ventilación en verano
 
 Los pavos crecen muchísimo entre la semana 8 y la 18. Un corral que parecía holgado al principio se queda pequeño de repente, provocando **estrés por calor**, **picaje/canibalismo** y falta de uniformidad.
 
-- **Cómo evitarlo:** dimensiona desde el principio el espacio pensando en el **peso adulto final** del lote, asegura sombra abundante y ventilación cruzada en meses cálidos, y controla la intensidad de la luz interior.
+**Cómo evitarlo:** dimensiona desde el principio el espacio pensando en el **peso adulto final** del lote, asegura sombra abundante y ventilación cruzada en meses cálidos, y controla la intensidad de la luz interior.
 
 ## 7. Elegir mal entre pavos híbridos y razas patrimoniales
 
 Comprar razas patrimoniales esperando venderlas en 16 semanas al mismo peso que un híbrido de pecho ancho —o comprar machos híbridos gigantes cuando tus clientes quieren piezas medianas de horno— descuadra por completo el calendario y el margen.
 
-- **Cómo evitarlo:** define primero qué peso y qué precio busca tu comprador (familias, carnicerías o restaurantes) y elige después genética y sexo en consecuencia.
+**Cómo evitarlo:** define primero qué peso y qué precio busca tu comprador (familias, carnicerías o restaurantes) y elige después genética y sexo en consecuencia.
 
 ## 8. Esperar al último mes para buscar matadero autorizado
 
 Muchos principiantes crían un lote estupendo y en noviembre descubren que el matadero autorizado más cercano no tiene huecos en diciembre o no procesa pavos grandes. Cada semana extra manteniendo pavos terminados devora el beneficio en pienso.
 
-- **Cómo evitarlo:** reserva plaza y pide tarifa escrita al **matadero autorizado** antes incluso de encargar los pavipollos.
+**Cómo evitarlo:** reserva plaza y pide tarifa escrita al **matadero autorizado** antes incluso de encargar los pavipollos.
 
 ## 9. No pesar el lote ni anotar los sacos de pienso
 
 Sin control semanal de peso ni registro de sacos abiertos, no sabes si tu conversión empeoró por desperdicio, por un bache sanitario o porque ya pasaste la semana óptima de salida.
 
-- **Cómo evitarlo:** pesa una muestra representativa semanalmente, anota cada saco de pienso cargado y calcula tu coste real por kilo de canal incluyendo cama, energía, bajas y matadero.
+**Cómo evitarlo:** pesa una muestra representativa semanalmente, anota cada saco de pienso cargado y calcula tu coste real por kilo de canal incluyendo cama, energía, bajas y matadero.
 
 ## 10. Automedicar al primer síntoma o retrasar avisos sanitarios
 
 Administrar productos sin diagnóstico por consejo informal empeora a menudo el problema, genera gastos inútiles y puede dejar residuos ilegales en la carne.
 
-- **Cómo evitarlo:** ante cualquier signo de enfermedad, cojeras múltiples, diarrea persistente o caída de consumo, consulta siempre a tu **veterinario avícola**. Y si observas mortalidad súbita o signos compatibles con **enfermedad de Newcastle** o **gripe aviar**, **aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario avícola** de inmediato.
+**Cómo evitarlo:** ante cualquier signo de enfermedad, cojeras múltiples, diarrea persistente o caída de consumo, consulta siempre a tu **veterinario avícola**. Y si observas mortalidad súbita o signos compatibles con **enfermedad de Newcastle** o **gripe aviar**, **aísla a las aves y avisa a las autoridades de sanidad animal y al veterinario avícola** de inmediato.
 
 ## Resumen rápido: el plan seguro para tu primer lote
 

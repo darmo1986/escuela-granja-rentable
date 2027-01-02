@@ -581,6 +581,24 @@ class Generador(unittest.TestCase):
         self.assertEqual(visible, original)
         self.assertIn("Cuaderno", visible)
 
+    def test_detalle_de_un_paso_no_se_mezcla_con_el_siguiente(self):
+        texto = ("1. Abre el cuaderno\n   por la última página.\n"
+                 "2. Anota los datos:\n   - **Fecha**\n   - Lote\n   - Peso\n"
+                 "3. Guarda el cuaderno.")
+        errores = []
+        salida = generar.markdown_a_html(texto, "lista.md", errores)
+        self.assertEqual(errores, [])
+        self.assertEqual(salida, '<ol class="steps">\n'
+                         '<li>Abre el cuaderno por la última página.</li>\n'
+                         '<li>Anota los datos:<ul><li><strong>Fecha</strong></li>'
+                         '<li>Lote</li><li>Peso</li></ul></li>\n'
+                         '<li>Guarda el cuaderno.</li>\n</ol>')
+
+    def test_punto_suelto_tras_quitar_un_enlace(self):
+        muestra = '<ul><li><a href="/registro.html">Registro</a>.</li><li>Fuente.</li></ul>'
+        self.assertEqual(generar.quitar_promociones_articulo(muestra),
+                         '<ul><li>Fuente.</li></ul>')
+
     def test_lista_numerada_faq_noindex_y_scripts(self):
         post(self.tmp, "2026-11-09-pasos.md", borrador="false", leccion="", producto="",
              noindex=True,

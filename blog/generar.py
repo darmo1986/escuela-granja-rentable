@@ -610,7 +610,14 @@ def markdown_a_html(texto, origen, errores):
                 while i + 1 < len(lineas) and lineas[i + 1].startswith((" ", "\t")) and lineas[i + 1].strip():
                     i += 1
                     partes.append(lineas[i].strip())
-                items.append(en_linea(" ".join(partes), origen, errores))
+                # Una serie de viñetas con sangría pertenece a este paso.
+                if len(partes) > 1 and all(p.startswith(("- ", "* ")) for p in partes[1:]):
+                    detalle = "".join(
+                        f"<li>{en_linea(p[2:].strip(), origen, errores)}</li>" for p in partes[1:]
+                    )
+                    items.append(en_linea(partes[0], origen, errores) + f"<ul>{detalle}</ul>")
+                else:
+                    items.append(en_linea(" ".join(partes), origen, errores))
                 i += 1
             html.append("<ol class=\"steps\">\n" + "".join(f"<li>{item}</li>\n" for item in items) + "</ol>")
             continue
@@ -1620,7 +1627,8 @@ def quitar_promociones_articulo(html):
     html = re.sub(r'<a\b(?=[^>]*\bhref=["\'][^"\']*ebooks/)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
     html = re.sub(r'<a\b(?=[^>]*\bhref=["\'][^"\']*condiciones-venta\.html)[^>]*>[\s\S]*?</a>', '', html, flags=re.I)
     html = re.sub(r'<p>(?:(?!</p>)[\s\S])*ventas@granjarentable\.com(?:(?!</p>)[\s\S])*</p>', '', html, flags=re.I)
-    html = re.sub(r'<li>\s*</li>', '', html, flags=re.I)
+    # Al retirar un enlace que ocupaba toda la viñeta puede quedar el punto final.
+    html = re.sub(r'<li>\s*(?:\.\s*)?</li>', '', html, flags=re.I)
     return html
 
 def parrafos_utiles(html, desde, hasta):

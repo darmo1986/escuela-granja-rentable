@@ -47,10 +47,10 @@ Para 100 pollos, si usaras el objetivo del día 42 y llegaran los 100: 100 × 4,
 
 ## Cómo bajar la incógnita, no el precio inventado
 
-1. Apunta kilos echados, aves vivas y peso del día de pesaje. La conversión se explica en [conversión alimenticia](conversion-alimenticia-pollos-engorde.html).
-2. No interpretes como consumo el pienso que acaba en la cama. El registro está en [reducir el desperdicio](reducir-desperdicio-pienso.html).
-3. Reparte el pienso por fase en vez de usar un solo saco todo el ciclo. Las fases están en [alimentación de pollos de engorde](alimentacion-pollos-engorde-fases.html).
-4. Comprueba el espacio antes de meter los 100. L04A cita, para nave abierta, unos 30 kg/m² (Cobb). Con pollos de 2,5 kg, la lección cuenta 12 por m². Es un tope de esa cita, no un permiso para tu nave si la ventilación es peor.
+- Apunta kilos echados, aves vivas y peso del día de pesaje. La conversión se explica en [conversión alimenticia](conversion-alimenticia-pollos-engorde.html).
+- No interpretes como consumo el pienso que acaba en la cama. El registro está en [reducir el desperdicio](reducir-desperdicio-pienso.html).
+- Reparte el pienso por fase en vez de usar un solo saco todo el ciclo. Las fases están en [alimentación de pollos de engorde](alimentacion-pollos-engorde-fases.html).
+- Comprueba el espacio antes de meter los 100. L04A cita, para nave abierta, unos 30 kg/m² (Cobb). Con pollos de 2,5 kg, la lección cuenta 12 por m². Es un tope de esa cita, no un permiso para tu nave si la ventilación es peor.
 
 El ciclo de L01 es un sprint de 5–8 semanas, no una cifra de dinero. Cuando tengas tus precios, ábrelos en la [calculadora de rentabilidad](../calculadora.html). El botón de ejemplo carga un caso en euros para ver la pantalla: no es una tarifa y hay que sustituirlo.
 
