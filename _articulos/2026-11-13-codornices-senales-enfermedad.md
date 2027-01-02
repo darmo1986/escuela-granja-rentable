@@ -29,7 +29,7 @@ El [Manual Veterinario Merck](https://www.merckvetmanual.com/bird-owners/routine
 
 Solicita atención urgente ante dificultad respiratoria, incapacidad para mantenerse en pie, hemorragia importante o empeoramiento rápido. Si aparecen muertes repentinas o varias aves afectadas, contacta inmediatamente con el veterinario y con los servicios oficiales de sanidad animal de tu zona cuando corresponda.
 
-[USDA-APHIS](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/how-to-spot-sickness) advierte que cambios bruscos de energía, apetito, respiración, movimiento o producción pueden acompañar enfermedades graves. Estos signos no permiten distinguir por sí solos entre sus posibles causas.
+[La guía de USDA-APHIS para reconocer signos de enfermedad](https://www.aphis.usda.gov/livestock-poultry-disease/avian/defend-the-flock/how-to-spot-sickness) advierte que cambios bruscos de energía, apetito, respiración, movimiento o producción pueden acompañar enfermedades graves. Estos signos no permiten distinguir por sí solos entre sus posibles causas.
 
 ## Observa primero sin perseguir al animal
 

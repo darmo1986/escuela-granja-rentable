@@ -53,7 +53,7 @@ Los intervalos de peso de machos y hembras son amplios. Si la idea es mantener u
 
 ## Fuentes
 
-1. [MAPA: catálogo oficial de la raza](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-extremena-azul)
-2. [MAPA: datos morfológicos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-extremena-azul/datos_morfologicos)
-3. [MAPA: usos y sistema de explotación](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-extremena-azul/usos_sistema)
-4. [MAPA: datos productivos](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-extremena-azul/datos_productivos)
+1. [Gallina Extremeña Azul — datos generales (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-extremena-azul)
+2. [Gallina Extremeña Azul — datos morfológicos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-extremena-azul/datos_morfologicos)
+3. [Gallina Extremeña Azul — usos y sistema de explotación (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-extremena-azul/usos_sistema)
+4. [Gallina Extremeña Azul — datos productivos (MAPA)](https://www.mapa.gob.es/es/ganaderia/temas/zootecnia/razas-ganaderas/razas/catalogo-razas/aviar/gallina-extremena-azul/datos_productivos)
