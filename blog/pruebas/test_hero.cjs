@@ -27,6 +27,7 @@ function fixture(reduced = false) {
   return {slides,dots,pause,next,previous,timers,events,observers,document,motion};
 }
 let f = fixture();
+assert.equal(f.pause.attrs['aria-label'],'Pausar el carrusel de destacados');
 assert.equal(f.slides[0].inert,false);
 assert(f.slides.slice(1).every(s=>s.inert));
 assert.equal(f.timers.size,1);
@@ -43,6 +44,7 @@ assert(prevented);
 assert.equal(f.slides[3].inert,false);
 assert.equal(f.document.activeElement,f.dots[3],'Focus must leave a slide before it becomes inert');
 assert.equal(f.pause.textContent,'Reanudar');
+assert.equal(f.pause.attrs['aria-label'],'Reanudar el carrusel de destacados');
 assert.equal(f.timers.size,0,'Keyboard interaction pauses autoplay');
 f.pause.onclick();assert.equal(f.timers.size,1);
 f.events.keydown({key:'ArrowRight',ctrlKey:true,preventDefault(){throw Error('Modified keys must pass through');}});

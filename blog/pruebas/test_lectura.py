@@ -21,6 +21,15 @@ class Lectura(unittest.TestCase):
         self.assertNotIn('&amp;amp;', indice)
         self.assertIn('post-indice-nivel-3', indice)
 
+    def test_indice_distingue_subtitulos_iguales_sin_cambiar_el_texto(self):
+        cuerpo, indice = g.indice_articulo(
+            '<h2>A &amp; B</h2><h3>Qué mirar</h3><h3>Ejemplo</h3>'
+            '<h2>Grupo "C"</h2><h3>Qué mirar</h3>')
+        self.assertIn('href="#apartado-que-mirar" aria-label="Qué mirar — A &amp; B">Qué mirar</a>', indice)
+        self.assertIn('href="#apartado-que-mirar-2" aria-label="Qué mirar — Grupo &quot;C&quot;">Qué mirar</a>', indice)
+        self.assertIn('href="#apartado-ejemplo">Ejemplo</a>', indice)
+        self.assertNotIn('aria-label', cuerpo)
+
     def test_no_colisiona_con_anclas_existentes(self):
         cuerpo, _ = g.indice_articulo('<p id="apartado-agua">X</p><h2>Agua</h2><h2>Pienso</h2>')
         self.assertIn('id="apartado-agua-2"', cuerpo)

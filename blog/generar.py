@@ -2032,11 +2032,27 @@ def indice_articulo(html, *, abierto=True):
     cuerpo = re.sub(r"<h([23])>(.*?)</h\1>", encabezado, html, flags=re.S)
     if len(entradas) < 2:
         return cuerpo, ""
-    enlaces = "".join(f'<li class="post-indice-nivel-{nivel}"><a href="#{ancla}">{esc(texto)}</a></li>'
-                      for nivel, texto, ancla in entradas)
+    # En los H3 repetidos bajo distintos H2, el nombre del enlace incluye su sección.
+    secciones = {}
+    seccion = ""
+    for nivel, texto, _ in entradas:
+        if nivel == "2":
+            seccion = texto
+        elif seccion:
+            secciones.setdefault(texto, set()).add(seccion)
+
+    enlaces = []
+    seccion = ""
+    for nivel, texto, ancla in entradas:
+        etiqueta = ""
+        if nivel == "2":
+            seccion = texto
+        elif seccion and len(secciones[texto]) > 1:
+            etiqueta = f' aria-label="{esc(texto)} — {esc(seccion)}"'
+        enlaces.append(f'<li class="post-indice-nivel-{nivel}"><a href="#{ancla}"{etiqueta}>{esc(texto)}</a></li>')
     estado = " open" if abierto else ""
     indice = (f'<details class="post-indice"{estado}><summary>En este artículo</summary>'
-              '<nav aria-label="Apartados del artículo"><ol>' + enlaces + '</ol></nav></details>')
+              '<nav aria-label="Apartados del artículo"><ol>' + ''.join(enlaces) + '</ol></nav></details>')
     return cuerpo, indice
 
 
