@@ -48,6 +48,13 @@ jobs:
           source: ./
           destination: ./_site
 
+      - name: Conservar el H1 del manual de Noticias y el enlace a Inicio de Jekyll
+        run: |
+          manual=_site/blog/NOTICIAS.html
+          if [ -f "$manual" ] && grep -Fq '<h1 id="cómo-publicar-una-noticia-del-día">Cómo publicar una noticia del día</h1>' "$manual"; then
+            sed -E -i 's|<h1>(<a href="https?://granjarentable\.com/">escuela-granja-rentable</a>)</h1>|<p>\1</p>|' "$manual"
+          fi
+
       - name: Verificar la salida construida
         run: python3 blog/verificar_publicacion.py _site
 

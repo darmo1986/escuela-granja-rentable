@@ -1599,7 +1599,7 @@ def quitar_banners(html):
     return html
 
 
-def quitar_promociones_articulo(html):
+def quitar_promociones_articulo(html, urls_articulos=()):
     """Quita banners, accesos a ebooks y enlaces comerciales de páginas marcadas."""
     html = quitar_banners(html)
     html = re.sub(
@@ -1607,8 +1607,13 @@ def quitar_promociones_articulo(html):
         r'\s*<div class="nav-sub" id="nav-tienda">[\s\S]*?</div>\s*</div>',
         '', html, flags=re.I)
     html = re.sub(
-        r'<a\b(?=[^>]*\bhref=["\'][^"\']*(?:afiliados|registro|tienda|ebooks|amazon|premium|condiciones-venta))[^>]*>[\s\S]*?</a>',
+        r'<a\b(?=[^>]*\bhref=["\'][^"\']*(?:afiliados|tienda|ebooks|amazon|premium|condiciones-venta))[^>]*>[\s\S]*?</a>',
         '', html, flags=re.I)
+    # «registro» también forma parte de títulos y rutas de lecturas relacionadas.
+    # Conservar solo los enlaces exactos a artículos visibles del blog.
+    html = re.sub(
+        r'<a\b(?=[^>]*\bhref=["\']([^"\']*registro[^"\']*)["\'])[^>]*>[\s\S]*?</a>',
+        lambda m: m[0] if m[1] in urls_articulos else '', html, flags=re.I)
     html = re.sub(
         r'<section\b(?=[^>]*aria-labelledby=["\']premium-titulo["\'])[^>]*>[\s\S]*?</section>',
         '', html, flags=re.I)
@@ -1791,7 +1796,7 @@ def asegurar_script_banners(html, rel):
     return poner_version(html)
 
 
-def colocar_banners(rel, html, raiz, post=None):
+def colocar_banners(rel, html, raiz, post=None, urls_articulos=()):
     """Guía compacta tras el título. Adsterra va en el primer tercio, en el flujo.
 
     La franja que seguía al lector no se publica. El hueco data-anuncio-tercio
@@ -1799,7 +1804,7 @@ def colocar_banners(rel, html, raiz, post=None):
     queda al final y también quieto.
     """
     if post and post.get("sin_promociones"):
-        return quitar_promociones_articulo(html)
+        return quitar_promociones_articulo(html, urls_articulos)
     if post and post.get("slug") == "por-que-mis-gallinas-no-ponen-huevos":
         return quitar_banners(html)
     if not pagina_con_banner(rel) or "</main>" not in html:
@@ -3201,11 +3206,12 @@ def planificar(raiz, incluir_borradores=False):
     if errores:
         return errores, {}, []
     por_rel = {f"blog/{p['slug']}.html": p for p in publicados}
+    urls_articulos = {url_post(p["slug"]) for p in visibles}
     for rel, html in list(archivos.items()):
         if not rel.endswith(".html"):
             continue
         html = ajustar_cta_raza(rel, html)
-        html = colocar_banners(rel, html, raiz, por_rel.get(rel))
+        html = colocar_banners(rel, html, raiz, por_rel.get(rel), urls_articulos)
         archivos[rel] = aplicar_pwa(rel, limpiar_tienda(rel, html))
     return errores, archivos, borrar
 
