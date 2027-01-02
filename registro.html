@@ -228,9 +228,9 @@ var SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYm
     }
     promesa.then(function(r){
       btnSubmit.disabled = false;
-      if (r.error) { decir("Revisa tus datos e inténtalo de nuevo."); return; }
+      if (r.error) { decir("No se pudo completar la solicitud. Revisa tus datos e inténtalo de nuevo."); return; }
       if (modo === "signup" && r.data.user && !r.data.session) {
-        decir("¡Listo! Revisa tu correo para confirmar la cuenta y luego entra.");
+        decir("Revisa tu correo para confirmar tu cuenta. Si necesitas iniciar sesión, selecciona «Entrar».");
         return;
       }
       location.href = "cuenta.html";

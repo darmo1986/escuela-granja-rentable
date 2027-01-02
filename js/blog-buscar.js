@@ -100,7 +100,7 @@
     status.textContent = matches.length + (matches.length === 1 ? ' resultado' : ' resultados') + ' en artículos y recursos.';
     if (!matches.length) {
       var empty = document.createElement('p');
-      empty.textContent = 'No hay coincidencias. Quita un filtro, prueba con menos palabras o vuelve al listado.';
+      empty.textContent = 'No hay coincidencias. Prueba con menos palabras o pulsa «Limpiar filtros y búsqueda» para volver al listado.';
       results.appendChild(empty);
       return;
     }

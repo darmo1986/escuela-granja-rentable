@@ -11,7 +11,7 @@
       item.hidden = !terms.every(term => text.includes(term));
       if (!item.hidden) count++;
     }
-    document.getElementById('faq-status').textContent = !terms.length ? '' : count ? count + ' de ' + items.length + ' preguntas' : 'Sin coincidencias. Prueba con menos palabras.';
+    document.getElementById('faq-status').textContent = !terms.length ? '' : count ? count + ' de ' + items.length + ' preguntas' : 'No hay coincidencias en las preguntas y respuestas. Prueba con menos palabras o borra la búsqueda para ver todas las preguntas.';
   }
   function openTarget() {
     const item = document.getElementById(location.hash.slice(1));

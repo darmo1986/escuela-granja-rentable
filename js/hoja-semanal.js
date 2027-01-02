@@ -35,7 +35,7 @@
     try {
       const saved = JSON.parse(localStorage.getItem('gr-puesta-'+monday));
       if (saved && typeof saved.lot === 'string' && Array.isArray(saved.days) && saved.days.length===7 && saved.days.every(row=>Array.isArray(row)&&row.length===7&&row.every(v=>typeof v==='string'))) record=saved;
-    } catch {status='Almacenamiento no disponible. Descarga el CSV para conservar la semana.';}
+    } catch {status='No se pudieron leer los datos de esta semana en este navegador.';}
     lot.value=record.lot;get('estado-registro').textContent=status;showDay();render();
   }
   function showDay(){fields.forEach((field,i)=>{field.value=record.days[Number(dayField.value)][i];});}
@@ -49,7 +49,7 @@
   }
   function persist(){
     try {localStorage.setItem('gr-puesta-'+monday,JSON.stringify(record));get('estado-registro').textContent='Semana guardada en este navegador.';}
-    catch {get('estado-registro').textContent='No se ha podido guardar. Descarga el CSV antes de salir.';}
+    catch {get('estado-registro').textContent='No se pudo guardar la semana. Antes de salir, pulsa «Descargar semana rellenada».';}
     render();
   }
   function moveWeek(offset){
@@ -113,9 +113,9 @@
         const hayDatos=record.lot!==''||record.days.some(r=>r.some(v=>v!==''));
         if(hayDatos&&!confirm('La semana del '+inicio+' ya tiene datos en este navegador y se reemplazarán con los del archivo. Si quieres conservarlos, cancela y descarga primero su copia CSV. ¿Continuar?'))return;
         record=nuevo;lot.value=record.lot;persist();showDay();
-        get('estado-registro').textContent='Semana recuperada desde la copia CSV y guardada en este navegador.';
+        get('estado-registro').textContent='Semana cargada desde el CSV. Conserva el archivo como respaldo.';
       }catch(_){
-        get('estado-registro').textContent='El archivo no es una copia CSV válida de esta hoja. No se ha cambiado nada.';
+        get('estado-registro').textContent='No se pudo importar el archivo. Usa una copia CSV creada con «Descargar semana rellenada».';
       }
     }).catch(()=>{get('estado-registro').textContent='No se ha podido leer el archivo. No se ha cambiado nada.';});
   });

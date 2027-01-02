@@ -488,7 +488,7 @@
       const li=document.createElement('li'), a=document.createElement('a');
       a.textContent=label; a.href='#'+id; li.append(a); list.append(li);
     }
-    status.textContent=terms.length?(matches.length?matches.length+' coincidencias.':'No se encontraron coincidencias.'):'Escribe una palabra. La lectura completa queda debajo.';
+    status.textContent=terms.length?(matches.length?'Coincidencias en el índice ('+matches.length+')':'No hay coincidencias en el índice. Prueba con otro término o consulta la lectura completa más abajo.'):'Escribe una palabra. La lectura completa queda debajo.';
   });
   panel.hidden=false;
   const printButton=document.querySelector('#imprimir-ficha');
