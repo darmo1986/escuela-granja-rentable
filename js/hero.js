@@ -32,6 +32,7 @@
     var tituloCorto = (slides[current].dataset && slides[current].dataset.shortTitle) || '';
     if (status) status.textContent = (current + 1) + ' de ' + slides.length + (tituloCorto ? ' · ' + tituloCorto : '');
     pause.textContent = paused() ? 'Reanudar' : 'Pausar';
+    pause.setAttribute('aria-label', pause.textContent + ' el carrusel de destacados');
     pause.setAttribute('aria-pressed', String(paused()));
     schedule();
   }
