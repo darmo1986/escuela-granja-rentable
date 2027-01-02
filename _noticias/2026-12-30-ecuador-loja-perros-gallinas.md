@@ -13,7 +13,7 @@ fuentes:
 
 La noticia de hoy no viene de un boletín sanitario ni de una granja comercial: viene de los patios de las casas. **Diario Crónica**, el periódico de Loja, en el sur de Ecuador, publica hoy, **30 de diciembre de 2026**, que los ataques de perros a las aves de corral se han convertido en un problema repetido para las familias de los barrios periféricos de la ciudad, que crían gallinas y gallos en casa como fuente de alimentación y de sustento económico. Según el recuento que recoge el diario, en lo que va de 2026 se han registrado **más de 50 casos, con más de 100 aves afectadas** entre muertas, heridas y desaparecidas.
 
-## El caso más reciente: la mañana del 29 de diciembre
+## Ataques a gallinas en Motupe Alto y Carigán
 
 La última denuncia que cuenta Crónica es de ayer mismo. **Valentina Carpio**, vecina de Motupe Alto, al norte de Loja, relata que la mañana del **martes 29 de diciembre** varios perros de vecinos atacaron a más de siete de sus gallinas: el incidente dejó **un gallo herido, una gallina muerta y más de cinco aves desaparecidas**. Los propietarios de los perros, según la afectada, rechazaron cualquier responsabilidad y no aceptaron cubrir las pérdidas, argumentando que sus animales no participaron en el ataque.
 
@@ -25,7 +25,7 @@ Frente a esa negativa, la jurista **Piedad Acaro** explicó en Crónica que el *
 
 La vía práctica que señala la jurista es presentar la denuncia ante la **Comisaría de Ambiente y Minería del Municipio de Loja** y, en las parroquias rurales, acudir a las **tenencias políticas**. Documentar cada ataque con fecha, fotos del corral y de las aves y el recuento de bajas es lo que convierte una queja entre vecinos en un reclamo que se puede tramitar.
 
-## La lectura para cualquier criador de traspatio
+## Cómo revisar el corral y qué registrar tras un ataque
 
 Lo de Loja le puede pasar a cualquier gallinero familiar, en Ecuador o en cualquier otro país: el perro suelto, propio o del vecino, es uno de los depredadores más habituales del corral doméstico, y casi siempre entra por el mismo sitio, un hueco en la malla, una puerta que no cierra bien o aves sueltas sin nadie cerca. La defensa es aburrida pero funciona: **cerrar a las aves al anochecer, revisar la malla y sus esquinas, enterrar o apoyar bien el borde inferior para que no escarben por debajo y no dejar el lote suelto sin vigilancia en las horas de más movimiento de perros**. Y si el ataque ya ocurrió, la segunda parte es la que hoy recuerdan las familias lojanas: contar las bajas, guardar pruebas y reclamar por la vía que corresponda, porque la ley, al menos en Ecuador, está del lado del dueño de las gallinas.
 
