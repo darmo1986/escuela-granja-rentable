@@ -34,7 +34,7 @@ El consumo puede aumentar considerablemente con el calor. Las aves deben dispone
 
 ### Cómo calcular el consumo de tus gallinas
 
-Usa la [guía de medición por lote](agua-gallinas-ponedoras.html) para comparar el contador o las recargas del depósito con las aves presentes cada día. Calcula por separado el agua de limpieza y las fugas medidas. El volumen que sale del depósito puede ser mayor que el que beben las gallinas.
+Usa la [guía para medir el agua que usa tu lote de ponedoras](agua-gallinas-ponedoras.html) para comparar el contador o las recargas del depósito con las aves presentes cada día. Calcula por separado el agua de limpieza y las fugas medidas. El volumen que sale del depósito puede ser mayor que el que beben las gallinas.
 
 ## 2. Por qué el agua influye en la puesta de huevos
 
