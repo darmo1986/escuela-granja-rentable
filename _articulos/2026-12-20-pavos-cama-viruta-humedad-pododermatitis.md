@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/pavos-cama-viruta-humedad-pododermatitis.webp"
 imagen_og: "img/blog/pavos-cama-viruta-humedad-pododermatitis-og.webp"
 imagen_alt: "Bandada de pavos domésticos oscuros sobre terreno abierto supervisados por criadores"
-imagen_credito: "Foto: Helmut Kienzle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2004-Kienzle-Dia_%28291%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Bandada de pavos junto a dos personas en un terreno abierto. Foto: Helmut Kienzle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2004-Kienzle-Dia_%28291%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - pavos
 temas:

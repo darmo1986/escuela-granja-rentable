@@ -13,7 +13,7 @@ imagen_og: "img/blog/agua-gallinas-ponedoras-bebederos-og.webp"
 imagen_alt: "Bebederos de tetina caseros con depósitos y tuberías, y gallinas en un gallinero con paja"
 relacionados:
   - agua-verano-gallinas-calidad-cantidad
-imagen_credito: "Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bebederos01.jpg) Imagen adaptada de tamaño y encuadre."
+imagen_credito: "Bebederos con depósitos y tuberías en el gallinero. Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bebederos01.jpg). Imagen adaptada de tamaño y encuadre."
 ---
 
 Para elegir un bebedero, compara el acceso de las aves, el caudal y el trabajo de limpieza. Si ya tienes un equipo, observa en qué puntos se forman esperas o aparece cama mojada.

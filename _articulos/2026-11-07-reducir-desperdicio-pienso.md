@@ -9,7 +9,7 @@ borrador: false
 imagen: "img/blog/reducir-desperdicio-pienso.webp"
 imagen_og: "img/blog/reducir-desperdicio-pienso-og.webp"
 imagen_alt: "Comedero de pedal antidesperdicio, de chapa con teja y pedal de madera, sobre la paja del gallinero"
-imagen_credito: "Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Comedero_Pedal_01.jpg) Imagen adaptada de tamaño y encuadre."
+imagen_credito: "Comedero de pedal sobre la paja del gallinero. Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Comedero_Pedal_01.jpg). Imagen adaptada de tamaño y encuadre."
 relacionados:
   - comedero-para-pollitos-como-elegir
   - pienso-iniciador-pollitos

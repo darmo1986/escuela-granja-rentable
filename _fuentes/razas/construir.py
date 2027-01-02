@@ -211,8 +211,9 @@ def galeria_html(medio):
 
 def credito_html(c, que="Foto"):
     que = "Ilustración" if c.get("ilustracion") else que
+    pie = esc(c["pie"]) + " " if c.get("pie") else ""
     if c.get("envato"):
-        return f"{que}: Envato Elements (licencia de uso)."
+        return f"{pie}{que}: Envato Elements (licencia de uso)."
     lic = c["licencia"]
     if c.get("licencia_url"):
         lic = f'<a href="{c["licencia_url"]}" rel="license noopener">{esc(lic)}</a>'
@@ -225,7 +226,7 @@ def credito_html(c, que="Foto"):
         origen = "Wikimedia Commons"
     else:
         origen = c["fuente"].split("/")[2].removeprefix("www.")
-    return f'{que}: {esc(c["autor"])}, {lic}, vía <a href="{c["fuente"]}" rel="noopener">{origen}</a>{nota}.'
+    return f'{pie}{que}: {esc(c["autor"])}, {lic}, vía <a href="{c["fuente"]}" rel="noopener">{origen}</a>{nota}.'
 
 
 def intro(cuerpo):

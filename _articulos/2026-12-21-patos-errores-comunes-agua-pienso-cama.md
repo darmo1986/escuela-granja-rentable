@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/patos-errores-comunes-agua-pienso-cama.webp"
 imagen_og: "img/blog/patos-errores-comunes-agua-pienso-cama-og.webp"
 imagen_alt: "Patos blancos domésticos nadando en un estanque junto a una pasarela de madera"
-imagen_credito: "Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_08.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Patos en el agua junto a una pasarela de madera. Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_08.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:

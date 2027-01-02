@@ -9,6 +9,7 @@ borrador: false
 producto: ""
 imagen: img/blog/levante-pollitas.webp
 imagen_alt: "Pollitas marrones jóvenes comiendo en un comedero largo dentro de un gallinero con cama de paja"
+imagen_credito: "Pollitas de plumaje marrón junto a un comedero largo sobre la cama de paja."
 imagen_og: img/blog/levante-pollitas-og.webp
 video: ""
 red: ""

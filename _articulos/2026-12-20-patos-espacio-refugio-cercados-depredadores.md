@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/patos-espacio-refugio-cercados-depredadores.webp"
 imagen_og: "img/blog/patos-espacio-refugio-cercados-depredadores-og.webp"
 imagen_alt: "Grupo de patos blancos domésticos descansando sobre terreno seco en una granja"
-imagen_credito: "Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Grupo de patos blancos tumbados sobre suelo seco. Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:

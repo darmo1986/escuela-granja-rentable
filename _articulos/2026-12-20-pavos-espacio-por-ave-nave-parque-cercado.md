@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/pavos-espacio-por-ave-nave-parque-cercado.webp"
 imagen_og: "img/blog/pavos-espacio-por-ave-nave-parque-cercado-og.webp"
 imagen_alt: "Lote de pavos blancos adultos apiñados dentro de una nave con bebederos de campana rojos"
-imagen_credito: "Foto: Jeff Vanuga, USDA NRCS, dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NRCSAR02022_-_Arkansas_%28227%29%28NRCS_Photo_Gallery%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Pavos blancos de cuello erguido en el interior de la nave. Foto: Jeff Vanuga, USDA NRCS, dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NRCSAR02022_-_Arkansas_%28227%29%28NRCS_Photo_Gallery%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - pavos
 temas:

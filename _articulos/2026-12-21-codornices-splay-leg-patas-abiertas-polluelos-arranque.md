@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque.webp"
 imagen_og: "img/blog/codornices-splay-leg-patas-abiertas-polluelos-arranque-og.webp"
 imagen_alt: "Polluelos recién nacidos de codorniz japonesa junto a huevos moteados sobre malla antideslizante en nacedora"
-imagen_credito: "Foto: Izvora, Dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Litle_coturnix.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Polluelos de codorniz junto a varios huevos moteados. Foto: Izvora, Dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Litle_coturnix.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:

@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/patos-reproduccion-proporcion-machos-huevos-fertiles.webp"
 imagen_og: "img/blog/patos-reproduccion-proporcion-machos-huevos-fertiles-og.webp"
 imagen_alt: "Bandada numerosa de patos blancos domésticos descansando sobre terreno seco en una granja"
-imagen_credito: "Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_05.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Vista general de la bandada de patos en tierra junto al agua. Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_05.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:

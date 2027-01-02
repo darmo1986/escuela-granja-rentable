@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras.webp"
 imagen_og: "img/blog/agua-gallinas-ponedoras-og.webp"
 imagen_alt: "Pollos de engorde bebiendo agua limpia en bebederos dentro del galpón"
+imagen_credito: "Bebedero de plato rojo. Foto: Smoobs, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strange_drinking_position.jpg). Imagen adaptada de tamaño y encuadre."
 relacionados:
   - peso-pollos-engorde-seguimiento
   - densidad-pollos-engorde-metro

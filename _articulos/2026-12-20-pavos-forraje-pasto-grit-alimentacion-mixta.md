@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/pavos-forraje-pasto-grit-alimentacion-mixta.webp"
 imagen_og: "img/blog/pavos-forraje-pasto-grit-alimentacion-mixta-og.webp"
 imagen_alt: "Gran bandada de pavos domésticos oscuros pastoreando juntos sobre un prado abierto"
-imagen_credito: "Foto: Helmut Kienzle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2004-Kienzle-Dia_%28293%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Pavos de plumaje oscuro entre la hierba seca. Foto: Helmut Kienzle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2004-Kienzle-Dia_%28293%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - pavos
 temas:

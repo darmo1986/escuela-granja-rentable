@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas.webp"
 imagen_og: "img/blog/conejos-alimentacion-pienso-heno-fibra-agua-etapas-og.webp"
 imagen_alt: "Varios conejos domésticos dentro de una jaula de rejilla junto a hojas verdes colgadas en un lateral"
-imagen_credito: "Foto: Susanne Bollinger, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SB041_Rabbit_farming_Cuba_2.JPG). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Conejos junto a un manojo de hojas verdes en la jaula. Foto: Susanne Bollinger, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SB041_Rabbit_farming_Cuba_2.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:

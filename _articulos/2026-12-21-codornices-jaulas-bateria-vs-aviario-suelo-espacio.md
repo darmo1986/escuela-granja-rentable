@@ -12,7 +12,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio.webp"
 imagen_og: "img/blog/codornices-jaulas-bateria-vs-aviario-suelo-espacio-og.webp"
 imagen_alt: "Codorniz japonesa (Coturnix japonica) de plumaje pardo moteado caminando sobre el suelo"
-imagen_credito: "Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_2.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Codorniz de perfil entre el sol y la sombra. Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_2.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:

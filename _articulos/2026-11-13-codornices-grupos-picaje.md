@@ -16,7 +16,7 @@ relacionados:
   - codornices-senales-enfermedad
 fuentes:
   - "Fuentes primarias enlazadas en el texto, consultadas el 13 de noviembre de 2026. Tablas de observación y organización: elaboración editorial de Granja Rentable."
-imagen_credito: "Foto: LNAl'ornitho, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cailles_du_japon_isabelle.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
+imagen_credito: "Codornices de plumaje claro junto al comedero. Foto: LNAl'ornitho, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cailles_du_japon_isabelle.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
 ---
 
 Que varias codornices japonesas compartan un recinto no demuestra que el grupo funcione. Puedes tener agua y alimento suficientes en total y, aun así, un ave que no consigue acercarse o que permanece escondida por las persecuciones.

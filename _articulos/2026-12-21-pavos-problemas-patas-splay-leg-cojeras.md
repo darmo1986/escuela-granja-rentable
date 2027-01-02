@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/pavos-problemas-patas-splay-leg-cojeras.webp"
 imagen_og: "img/blog/pavos-problemas-patas-splay-leg-cojeras-og.webp"
 imagen_alt: "Primer plano de un pavo doméstico de plumaje negro con carúnculas rojizas y azuladas"
-imagen_credito: "Foto: MarcoCattaneo, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dindon_a_Lavaux_1.JPG). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Perfil de un pavo de plumaje negro con el pico hacia la izquierda. Foto: MarcoCattaneo, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dindon_a_Lavaux_1.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - pavos
 temas:

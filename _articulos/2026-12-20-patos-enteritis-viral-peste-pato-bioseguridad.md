@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/patos-enteritis-viral-peste-pato-bioseguridad.webp"
 imagen_og: "img/blog/patos-enteritis-viral-peste-pato-bioseguridad-og.webp"
 imagen_alt: "Patos blancos domésticos en la orilla junto al agua con uno agitando las alas en una granja"
-imagen_credito: "Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_03.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Un pato abre las alas junto a otros patos en la orilla. Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_03.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:

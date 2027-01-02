@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/patos-forrajeo-huerta-estanques-sistemas-integrados.webp"
 imagen_og: "img/blog/patos-forrajeo-huerta-estanques-sistemas-integrados-og.webp"
 imagen_alt: "Bandada numerosa de patos blancos domésticos nadando en un estanque de agua con aireadores en una granja"
-imagen_credito: "Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_06.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Bandada de patos blancos nadando en un estanque. Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_06.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:

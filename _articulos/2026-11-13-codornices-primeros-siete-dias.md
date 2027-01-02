@@ -18,7 +18,7 @@ relacionados:
 fuentes:
   - "Poultry Extension. [Cría de codorniz japonesa en lotes pequeños](https://poultry.extension.org/articles/poultry-management/raising-japanese-quail-in-small-and-backyard-flocks/). Polluelos, agua, alojamiento y luz."
   - "Mississippi State University Extension. [Temperaturas de la criadora](https://extension.msstate.edu/agriculture/livestock/poultry/quail-brooding-temperatures). Tabla por edad y distribución de los polluelos."
-imagen_credito: "Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1_week_old_Japanese_quail_chicks_02.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
+imagen_credito: "Polluelos de codorniz sobre una cama de papel. Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1_week_old_Japanese_quail_chicks_02.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
 ---
 
 La primera semana de una codorniz japonesa doméstica empieza antes de recibirla: la criadora debe estar preparada, comprobada y ser fácil de revisar. Si compras polluelos, pregunta su fecha de nacimiento, procedencia y alimento actual. Si nacen en tu incubadora, prepara también el registro de la tanda.

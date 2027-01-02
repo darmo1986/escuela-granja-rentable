@@ -9,6 +9,7 @@ borrador: false
 imagen: "img/blog/gallinas-solo-maiz.webp"
 imagen_og: "img/blog/gallinas-solo-maiz-og.webp"
 imagen_alt: "Gallinas ponedoras comiendo grano en el comedero del gallinero"
+imagen_credito: "Una gallina junto a unos granos de maíz. Foto: Queen Asali, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_girl_feeding_a_hen_with_maize.jpg). Imagen adaptada de tamaño y encuadre."
 relacionados:
   - gallinas-solo-maiz
   - leer-etiqueta-pienso-aves

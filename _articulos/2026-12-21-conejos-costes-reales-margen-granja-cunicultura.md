@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/conejos-costes-reales-margen-granja-cunicultura.webp"
 imagen_og: "img/blog/conejos-costes-reales-margen-granja-cunicultura-og.webp"
 imagen_alt: "Coneja reproductora doméstica blanca y negra descansando sobre cama de paja junto a su comedero"
-imagen_credito: "Foto: Dezidor, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Samice_kr%C3%A1l%C3%ADka.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Conejo de pelaje blanco y negro sobre la paja. Foto: Dezidor, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Samice_kr%C3%A1l%C3%ADka.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:

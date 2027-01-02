@@ -9,6 +9,7 @@ borrador: false
 imagen: "img/blog/nidos-gallinas-ponedoras-envato.webp"
 imagen_og: "img/blog/nidos-gallinas-ponedoras-envato-og.webp"
 imagen_alt: "Mano recogiendo huevos limpios de un nido con cama de paja dentro del gallinero"
+imagen_credito: "Recogida de huevos en una cesta junto a los nidales. Fotografía: Image-Source / Envato Elements."
 fuentes:
   - "AESAN (Agencia Española de Seguridad Alimentaria y Nutrición): pautas de higiene para huevos y ovoproductos."
   - "CDC: guía de salud y seguridad para aves de traspatio."

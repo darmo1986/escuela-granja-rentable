@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion.webp"
 imagen_og: "img/blog/conejos-pasteurelosis-respiratoria-rinitis-ventilacion-og.webp"
 imagen_alt: "Conejos domésticos de color leonado y blanco dentro de una jaula metálica elevada y ventilada en una granja cunícola"
-imagen_credito: "Foto: Susanne Bollinger, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SB055_Rabbit_farming_Cuba_3.JPG). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Conejos en una jaula elevada sobre el suelo. Foto: Susanne Bollinger, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SB055_Rabbit_farming_Cuba_3.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:

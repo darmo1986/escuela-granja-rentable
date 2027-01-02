@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio.webp"
 imagen_og: "img/blog/codornices-engorde-carne-ciclo-6-semanas-sacrificio-og.webp"
 imagen_alt: "Grupo de codornices japonesas de plumaje pardo moteado dentro de una jaula de malla, junto a un comedero de madera"
-imagen_credito: "Foto: Kirill Tsukanov, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_MSU_Faculty_of_Biology,_1.JPG). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Codornices junto al comedero de la jaula. Foto: Kirill Tsukanov, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.es), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_MSU_Faculty_of_Biology,_1.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:

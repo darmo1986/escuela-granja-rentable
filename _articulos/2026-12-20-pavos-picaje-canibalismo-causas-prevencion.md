@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/pavos-picaje-canibalismo-causas-prevencion.webp"
 imagen_og: "img/blog/pavos-picaje-canibalismo-causas-prevencion-og.webp"
 imagen_alt: "Grupo de pavos domésticos oscuros con las colas desplegadas junto a un criador en el campo"
-imagen_credito: "Foto: Helmut Kienzle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2004-Kienzle-Dia_%28292%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Pavos con la cola desplegada junto a una persona en el campo. Foto: Helmut Kienzle, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2004-Kienzle-Dia_%28292%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - pavos
 temas:

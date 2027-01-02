@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/levante-pollitas.webp"
 imagen_og: "img/blog/levante-pollitas-og.webp"
 imagen_alt: "Pollitas marrones en crecimiento comiendo de un comedero metálico sobre cama de paja"
+imagen_credito: "Pollitas de plumaje marrón junto a un comedero largo sobre la cama de paja."
 relacionados:
   - enfermedad-newcastle-gallinas
   - viruela-aviar-gallinas

@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/densidad-pollos-engorde-metro-envato.webp"
 imagen_og: "img/blog/densidad-pollos-engorde-metro-envato-og.webp"
 imagen_alt: "Pollos de engorde sobre cama en el galpón durante días fríos"
+imagen_credito: "Pollos de engorde en el interior de una nave. Fotografía: gpointstudio / Envato Elements. Imagen ilustrativa; no indica una densidad recomendada."
 relacionados:
   - densidad-pollos-engorde-metro
   - criar-pollitos-30-dias

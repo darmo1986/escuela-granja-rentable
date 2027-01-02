@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta.webp"
 imagen_og: "img/blog/codornices-fotoperiodo-iluminacion-14-16-horas-puesta-og.webp"
 imagen_alt: "Codorniz japonesa de plumaje pardo moteado caminando sobre escalones de piedra a la luz del día"
-imagen_credito: "Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_3.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Codorniz al sol con la sombra proyectada sobre la piedra. Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_3.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:

@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave.webp"
 imagen_og: "img/blog/pavos-limpieza-vacio-sanitario-desinfeccion-nave-og.webp"
 imagen_alt: "Pavo doméstico macho de plumaje oscuro desplegando la cola sobre suelo seco frente a un muro de piedra"
-imagen_credito: "Foto: Zeynel Cebeci, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hindi_-_Turkey_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Pavo de plumaje oscuro con la cola en abanico. Foto: Zeynel Cebeci, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hindi_-_Turkey_01.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - pavos
 temas:
