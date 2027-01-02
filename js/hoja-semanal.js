@@ -47,8 +47,8 @@
     get('periodo-semana').textContent=(record.lot?record.lot+' · ':'')+'Semana del '+monday+' al '+sunday.toISOString().slice(0,10);
     get('resumen-semana').textContent='Registrado hasta ahora: '+fmt(total(1))+' huevos aprovechables · '+fmt(total(2))+' rotos o no aptos · '+fmt(total(3))+' kg de pienso añadido · '+fmt(total(1)/12)+' docenas aprovechables. Días con anotaciones: '+record.days.filter(row=>row.some(v=>v!=='')).length+' de 7. Agua revisada: '+record.days.filter(row=>row[5]==='Sí').length+' de 7 días.';
   }
-  function persist(){
-    try {localStorage.setItem('gr-puesta-'+monday,JSON.stringify(record));get('estado-registro').textContent='Semana guardada en este navegador.';}
+  function persist(mensaje='Semana guardada en este navegador.'){
+    try {localStorage.setItem('gr-puesta-'+monday,JSON.stringify(record));get('estado-registro').textContent=mensaje;}
     catch {get('estado-registro').textContent='No se ha podido guardar. Descarga el CSV antes de salir.';}
     render();
   }
@@ -112,8 +112,7 @@
         dateField.value=inicio;load();
         const hayDatos=record.lot!==''||record.days.some(r=>r.some(v=>v!==''));
         if(hayDatos&&!confirm('La semana del '+inicio+' ya tiene datos en este navegador y se reemplazarán con los del archivo. Si quieres conservarlos, cancela y descarga primero su copia CSV. ¿Continuar?'))return;
-        record=nuevo;lot.value=record.lot;persist();showDay();
-        get('estado-registro').textContent='Semana recuperada desde la copia CSV y guardada en este navegador.';
+        record=nuevo;lot.value=record.lot;persist('Semana recuperada desde la copia CSV y guardada en este navegador.');showDay();
       }catch(_){
         get('estado-registro').textContent='El archivo no es una copia CSV válida de esta hoja. No se ha cambiado nada.';
       }

@@ -86,9 +86,9 @@ function validate(raw, mode) {
     if (!b || !profileIds.has(b.id) ||
         typeof health !== "string" || health.length > 300 ||
         (b.weight !== null && (typeof b.weight !== "number" || !Number.isFinite(b.weight) || b.weight < 0.1 || b.weight > MAX)) ||
-        (b.weight === null && !health.trim())) throw Error("Para cada ave, indica su nombre o anilla y un peso o una observación de salud.");
+        (b.weight === null && !health.trim())) throw Error("Selecciona la ficha de cada ave e indica su peso en gramos o una incidencia de salud.");
     const key = b.id;
-    if (seen.has(key)) throw Error("No repitas el nombre o anilla de un ave el mismo día.");
+    if (seen.has(key)) throw Error("No selecciones la misma ficha de ave dos veces para la misma fecha.");
     seen.add(key);
     return {id:b.id,weight:b.weight,health:health.trim()};
    });
@@ -207,7 +207,7 @@ function addBird(data={}) {
   const wrap=element("label",label), control=element(tag); control.dataset.bird=key;
   control.value=data[key] ?? ""; wrap.append(control); row.append(wrap); return control;
  };
- const name=input("select","Ave","id"); name.required=true;
+ const name=input("select","Ficha del ave","id"); name.required=true;
  const placeholder=element("option","Selecciona un ave");placeholder.value="";name.append(placeholder);
  for(const b of lot()?.profiles || []){const o=element("option",displayBird(b));o.value=b.id;name.append(o);}
  name.value=data.id??"";

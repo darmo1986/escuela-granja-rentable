@@ -327,11 +327,11 @@
 <h3>Calculadora de autonomía del silo</h3>
 <p id="datos">Introduce valores positivos sin separador de miles. Para los decimales puedes usar coma o punto. Si tienes el consumo en gramos, divide entre 1.000 antes de anotarlo en kilos. El cálculo supone consumo constante al nivel indicado y silo lleno. No guarda ni envía tus datos.</p>
 <div class="eq-inputs">
-<label>Aves alojadas<input id="aves" type="text" inputmode="numeric" maxlength="16" required aria-describedby="datos"></label>
-<label>Consumo máximo previsto (kg/ave/día)<input id="consumo" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos"></label>
-<label>Días de autonomía deseados<input id="dias" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos"></label>
-<label>Capacidad útil del silo (kg)<input id="util" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos"></label>
-<label>Reserva que quieres conservar (kg)<input id="reserva" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos"></label>
+<label>Aves alojadas<input id="aves" type="text" inputmode="numeric" maxlength="16" required aria-describedby="datos" aria-errormessage="resultado"></label>
+<label>Consumo máximo previsto (kg/ave/día)<input id="consumo" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos" aria-errormessage="resultado"></label>
+<label>Días de autonomía deseados<input id="dias" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos" aria-errormessage="resultado"></label>
+<label>Capacidad útil del silo (kg)<input id="util" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos" aria-errormessage="resultado"></label>
+<label>Reserva que quieres conservar (kg)<input id="reserva" type="text" inputmode="decimal" maxlength="16" required aria-describedby="datos" aria-errormessage="resultado"></label>
 <label class="eq-check"><input id="sin-reserva" type="checkbox">Calcular sin reservar pienso</label>
 </div>
 <div class="eq-buttons"><button class="btn" type="submit">Calcular</button><button type="reset" class="btn sec">Borrar datos</button></div>
@@ -481,9 +481,13 @@
         return error(campo, 'Introduce una cantidad entera de aves mayor que cero, sin separadores.');
       }
       if (!/^(?:\d+(?:\.\d+)?|\.\d+)$/.test(valor) || !(n > 0) || n > Number.MAX_SAFE_INTEGER) {
-        return error(campo, campo.id === 'reserva'
-          ? 'Indica una reserva positiva o marca «Calcular sin reservar pienso».'
-          : 'Revisa el campo señalado. Escribe una cantidad positiva sin separadores de miles.');
+        const mensajes = {
+          consumo: 'Indica el consumo máximo en kg por ave y día. Usa un valor positivo sin separadores de miles.',
+          dias: 'Indica los días de autonomía. Usa un valor positivo sin separadores de miles.',
+          util: 'Indica la capacidad útil del silo en kg. Usa un valor positivo sin separadores de miles.',
+          reserva: 'Indica una reserva positiva o marca «Calcular sin reservar pienso».'
+        };
+        return error(campo, mensajes[campo.id] || 'Revisa el campo señalado. Escribe una cantidad positiva sin separadores de miles.');
       }
       datos.push(n);
     }

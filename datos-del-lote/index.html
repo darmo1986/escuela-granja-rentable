@@ -421,7 +421,7 @@ textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-
 <p>Si un denominador es cero, se desconoce o no se puede asociar al numerador, deja el resultado como <strong>no calculable</strong>. En el estudio de <a href="https://www.pure.ed.ac.uk/ws/portalfiles/portal/202550193/1_s2.0_S0032579121000961_main.pdf">Makanjuola y colaboradores (2021), <em>Poultry Science</em> 100(5), 101062, DOI 10.1016/j.psj.2021.101062</a>, se analizó la incubabilidad sobre fértiles de una línea pura de reproductoras de engorde. Tras depurar los datos se analizaron <strong>188.099 registros semanales de 11.729 gallinas</strong>. El resumen cita además <strong>38.260 registros de pedigrí</strong>. Son datos genealógicos que deben distinguirse del número de gallinas analizadas.</p>
 <h3 id="tanda">Comprobar el cierre de una tanda</h3>
 <p>Usa una tanda cerrada, una especie y un único criterio de nacimiento. Registra cuántos huevos colocaste y cuántos dieron una cría viva al cierre. En este ejercicio se cuenta un nacimiento como máximo por huevo. Aparta cualquier caso que requiera otro criterio.</p>
-<p>Los tres recuentos de clasificación son opcionales. Si falta el vínculo entre el huevo y el nacimiento, deja el último campo vacío. Un cero significa que lo comprobaste. La herramienta conserva las tasas que sí se pueden calcular y explica cuáles faltan.</p>
+<p id="ayuda-clasificacion">Los tres recuentos de clasificación son opcionales. Si falta el vínculo entre el huevo y el nacimiento, deja el último campo vacío. Un cero significa que lo comprobaste. La herramienta conserva las tasas que sí se pueden calcular y explica cuáles faltan.</p>
 <form class="aportes" id="cierre-tanda" hidden autocomplete="off">
 <label>Especie de la tanda
 <select id="especie-tanda" aria-describedby="ayuda-tanda">
@@ -433,9 +433,9 @@ textarea{height:63pt}#ficha input,#ficha textarea{width:100%;margin:1pt 0 0;min-
 <div class="grid">
 <label>Huevos colocados<input id="colocados" inputmode="numeric" aria-describedby="ayuda-tanda" aria-errormessage="informe-tanda"></label>
 <label>Nacimientos de toda la tanda<input id="nacidos" inputmode="numeric" aria-describedby="ayuda-tanda" aria-errormessage="informe-tanda"></label>
-<label>Huevos evaluables<input id="evaluables" inputmode="numeric" aria-describedby="ayuda-tanda" aria-errormessage="informe-tanda"></label>
-<label>Clasificados como fértiles entre los evaluables<input id="clasificados" inputmode="numeric" aria-describedby="ayuda-tanda" aria-errormessage="informe-tanda"></label>
-<label>Nacimientos identificados dentro de esos fértiles aparentes<input id="vinculados" inputmode="numeric" aria-describedby="ayuda-tanda" aria-errormessage="informe-tanda"></label>
+<label>Huevos evaluables<input id="evaluables" inputmode="numeric" aria-describedby="ayuda-tanda ayuda-clasificacion" aria-errormessage="informe-tanda"></label>
+<label>Clasificados como fértiles entre los evaluables<input id="clasificados" inputmode="numeric" aria-describedby="ayuda-tanda ayuda-clasificacion" aria-errormessage="informe-tanda"></label>
+<label>Nacimientos identificados dentro de esos fértiles aparentes<input id="vinculados" inputmode="numeric" aria-describedby="ayuda-tanda ayuda-clasificacion" aria-errormessage="informe-tanda"></label>
 </div>
 <p class="acciones"><button type="submit">Revisar la tanda</button><button type="button" id="ejemplo-tanda" hidden>Probar la muestra parcial de gallinas</button><button type="reset">Limpiar recuentos</button></p>
 <p class="resultado" role="status" aria-live="polite" aria-atomic="true" id="informe-tanda">Elige una especie para empezar.</p>
