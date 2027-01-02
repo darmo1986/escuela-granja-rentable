@@ -32,7 +32,7 @@ De cada 100 huevos de codorniz japonesa (*Coturnix japonica*), la primera tanda 
 
 ## La hoja de entrada cambia la lectura
 
-La granja trabaja con dos lotes de reproductoras, Norte y Sur. Por cómo se organizó la recogida, todos los huevos de Norte pasaron dos días almacenados y todos los de Sur, siete. Las dos tandas tienen un recuento final de nacidos vivos con el mismo criterio de cierre. Cada resultado se divide por todos los huevos colocados de esa fila, incluidos los retirados después.
+La granja trabaja con dos lotes de reproductoras, Norte y Sur. Por cómo se organizó la recogida, todos los huevos de Norte pasaron dos [días almacenados](/blog/huevos-fertiles-guardar-antes-incubar.html) y todos los de Sur, siete. Las dos tandas tienen un recuento final de nacidos vivos con el mismo criterio de cierre. Cada resultado se divide por todos los huevos colocados de esa fila, incluidos los retirados después.
 
 | Origen y días de almacenamiento | Tanda 1, nacidos de colocados | Tanda 2, nacidos de colocados |
 | --- | --- | --- |
