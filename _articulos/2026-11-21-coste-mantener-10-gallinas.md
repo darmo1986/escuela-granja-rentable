@@ -41,7 +41,7 @@ El alimento derramado también costó dinero. Si lo pesas, identifícalo dentro 
 
 ## Cuánto cuesta una docena útil
 
-Suma el costo del pienso usado, la cama, el agua, la electricidad y los demás gastos del lote durante el mismo mes. Si repartes el costo del equipo entre varios meses, incluye solo la parte del mes. Indica si contaste tu trabajo. Puedes anotar cada concepto en la [hoja de finanzas mensuales](../descargas/finanzas-mensuales.pdf).
+Suma el costo del pienso usado, la cama, el agua, la electricidad y los demás gastos del lote durante el mismo mes. Si repartes el costo del equipo entre varios meses, incluye solo la parte del mes. Indica si contaste tu trabajo. Puedes anotar cada concepto en la [hoja de finanzas mensuales en PDF](../descargas/finanzas-mensuales.pdf).
 
 Supón que recogiste 240 huevos y apartaste 12 rotos. Quedan 228 útiles, equivalentes a **19 docenas**. Divide el costo mensual entre 19. Si usas las 20 docenas recogidas, el costo de cada docena aprovechable parecerá menor. Si no hubo huevos útiles, registra el gasto y deja el costo por docena sin calcular.
 
