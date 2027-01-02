@@ -108,7 +108,7 @@ No corrijas la dieta con suplementos sin indicación profesional.
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato del seguimiento de ansarones | Para qué sirve |
 | --- | --- |
 | Pienso y especie de destino | Comprobar si es adecuado |
 | Edad de los ansarones | Relacionar con el crecimiento |

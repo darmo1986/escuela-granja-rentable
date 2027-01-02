@@ -133,7 +133,7 @@ La cuarentena protege al lote reproductor. Observa a las aves nuevas antes de in
 
 ## Registro mínimo
 
-| Dato | Para qué sirve |
+| Dato del lote reproductor | Para qué sirve |
 | --- | --- |
 | Número de machos y hembras | Conocer la proporción |
 | Edad del lote | Interpretar la fertilidad |

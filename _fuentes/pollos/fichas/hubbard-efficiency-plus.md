@@ -4,7 +4,7 @@
 Hembra reproductora convencional de Hubbard (grupo Aviagen). Sus pollos son broilers blancos de crecimiento rápido. [1][2]
 
 ## Datos rápidos del pollo
-| Dato | Valor |
+| Característica | Hubbard Efficiency Plus |
 |---|---|
 | Días a sacrificio | Objetivos de 35 a 56 días [1] |
 | Peso (mixto) | 2,33 kg (5,136 lb) a 35 d · 3,03 kg (6,676 lb) a 42 d · 3,71 kg (8,166 lb) a 49 d · 4,33 kg (9,532 lb) a 56 d [1] |

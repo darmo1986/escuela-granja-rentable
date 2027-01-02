@@ -45,7 +45,7 @@ Para comparar el grano inicial y el forraje cosechado, solicita los resultados d
 
 **Ejemplo ficticio.** Los pesos y los análisis de esta tabla sirven para practicar la cuenta. Cada bandeja necesita sus propios datos.
 
-| Dato | Grano inicial | Tapete escurrido |
+| Medida de la bandeja | Grano inicial | Tapete escurrido |
 | --- | --- | --- |
 | Peso tal cual | 1.000 g | 5.000 g |
 | Materia seca | 88 % | 14 % |

@@ -44,7 +44,7 @@ Un modelo regulable puede ser útil si su mecanismo permite adaptar la posición
 
 Utiliza la misma báscula y anota el alimento al inicio, lo que añades y lo que queda al terminar. Pesa por separado los derrames recuperados y registra cualquier cambio de posición o regulación. Puedes copiar esta tabla para cada lote:
 
-| Día | Al inicio (g) | Añadido (g) | Al final (g) | Derrames recuperados (g) | Cambio de manejo |
+| Día | Alimento inicial (g) | Alimento añadido (g) | Alimento restante (g) | Derrames recuperados (g) | Cambio de manejo |
 | --- | --- | --- | --- | --- | --- |
 | 1 | — | — | — | — | — |
 | 2 | — | — | — | — | — |

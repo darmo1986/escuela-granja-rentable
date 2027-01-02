@@ -38,7 +38,7 @@ Esas cifras son máximos de referencia. Si la cama está mojada, si las aves no 
 
 En cama profunda, los bebederos deben estar sobre una zona de malla o listones para que el agua derramada no moje la cama. La FAO menciona elevar alrededor de un tercio del suelo con malla o listones para colocar los bebederos.
 
-| Sistema | A las 6 semanas | Después de 13 semanas |
+| Sistema de alojamiento | Densidad a las 6 semanas | Densidad después de las 13 semanas |
 | --- | --- | --- |
 | Cama profunda | Hasta 4 gansos/m² | Hasta 3 gansos/m² |
 | Suelo de listones | Hasta 7 gansos/m² | Hasta 5 gansos/m² |

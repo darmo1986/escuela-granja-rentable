@@ -61,7 +61,7 @@ Para ponedoras adultas en suelo, Hy-Line recomienda **7-9 aves por m² de superf
 
 La cuenta es simple: **m² utilizables = número de gallinas ÷ aves por m²**.
 
-| Gallinas | A 9 aves/m² | A 7 aves/m² | Intervalo utilizable |
+| Gallinas | Superficie a 9 aves/m² | Superficie a 7 aves/m² | Intervalo utilizable |
 |---:|---:|---:|---:|
 | 10 | 1,11 m² | 1,43 m² | **1,11-1,43 m²** |
 | 100 | 11,11 m² | 14,29 m² | **11,11-14,29 m²** |
@@ -79,7 +79,7 @@ La tabla principal viene de Hy-Line Brown, ponedoras comerciales de **19 semanas
 
 Fórmula: **caudal = gallinas ÷ 1.000 × caudal de Hy-Line por 1.000**.
 
-| Gallinas | A 10 °C | A 21 °C | A 32 °C |
+| Gallinas | Caudal a 10 °C | Caudal a 21 °C | Caudal a 32 °C |
 |---:|---:|---:|---:|
 | 10 | **30,6-42,5 m³/h** | **51,0-68,0 m³/h** | **93,4-120,0 m³/h** |
 | 100 | **306-425 m³/h** | **510-680 m³/h** | **934-1.200 m³/h** |
@@ -103,7 +103,7 @@ El área que necesita una abertura depende de la velocidad efectiva a la que el 
 
 Con el caudal máximo de Hy-Line a 32 °C, la sensibilidad es esta. Las velocidades son supuestos ilustrativos para mostrar el efecto, no recomendaciones de dimensionado:
 
-| Gallinas | Caudal máximo a 32 °C | Si el aire pasa a 0,5 m/s | Si pasa a 1,0 m/s | Si pasa a 1,5 m/s |
+| Gallinas | Caudal máximo a 32 °C | Área efectiva a 0,5 m/s | Área efectiva a 1,0 m/s | Área efectiva a 1,5 m/s |
 |---:|---:|---:|---:|---:|
 | 10 | 120 m³/h | 0,067 m² | 0,033 m² | 0,022 m² |
 | 100 | 1.200 m³/h | 0,667 m² | 0,333 m² | 0,222 m² |

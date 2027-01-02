@@ -22,7 +22,7 @@ Según la [Organización Mundial de Sanidad Animal (OMSA)](https://www.woah.org/
 
 La OMSA distingue dos grandes grupos según la gravedad en las aves de corral:
 
-| Tipo | Qué suele causar |
+| Tipo de gripe aviar | Qué suele causar |
 |---|---|
 | Baja patogenicidad (IABP) | Pocos signos o ninguno |
 | Alta patogenicidad (IAAP) | Signos graves y mortalidad potencialmente muy alta |

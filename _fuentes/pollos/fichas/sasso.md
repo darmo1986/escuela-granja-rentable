@@ -4,7 +4,7 @@
 Genética francesa de pollos de color y crecimiento lento para Label Rouge, ecológico y campero. Los machos Gris Cendré y T44NI se cruzan con la hembra SA51A. [1][2]
 
 ## Datos rápidos (Gris Cendré × SA51A, pienso label)
-| Dato | Valor |
+| Característica | Sasso |
 |---|---|
 | Días a sacrificio | Tabla de 1 a 84 días [1] |
 | Peso (mixto) | 1.320 g a 56 d · 1.780 g a 70 d · 2.000 g a 77 d · 2.200 g a 84 d [1] |

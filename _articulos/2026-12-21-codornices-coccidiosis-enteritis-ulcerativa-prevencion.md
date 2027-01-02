@@ -127,7 +127,7 @@ Como las esporas pueden persistir meses, la limpieza a fondo entre lotes es espe
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato del seguimiento sanitario | Para qué sirve |
 | --- | --- |
 | Fecha de inicio de los signos | Seguir la evolución |
 | Jaulas afectadas | Localizar el problema |

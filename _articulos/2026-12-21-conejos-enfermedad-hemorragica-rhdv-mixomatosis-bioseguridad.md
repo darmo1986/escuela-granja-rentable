@@ -118,7 +118,7 @@ Estas medidas se aplican tanto a la enfermedad hemorrágica como a la mixomatosi
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato del registro sanitario | Para qué sirve |
 | --- | --- |
 | Fecha de las bajas | Seguir la evolución |
 | Edad de los animales | Valorar la sospecha |

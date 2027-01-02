@@ -806,7 +806,7 @@ def tabla_catalogo(fichas, medios):
         '<div class="razas-tabla-wrap" id="comparar-catalogo">\n'
         '<h2>Comparar todo el catálogo</h2>\n'
         '<p>Color del huevo, peso, carácter, clima y aptitud, copiados de cada ficha. Donde la ficha no lo dice, la celda queda en «—».</p>\n'
-        '<table class="razas-tabla">\n<thead><tr><th>Raza</th><th>Color del huevo</th><th>Peso</th><th>Carácter</th><th>Clima</th><th>Aptitud</th></tr></thead>\n'
+        '<table class="razas-tabla" aria-label="Comparación del catálogo de razas de gallinas">\n<thead><tr><th scope="col">Raza</th><th scope="col">Color del huevo</th><th scope="col">Peso</th><th scope="col">Carácter</th><th scope="col">Clima</th><th scope="col">Aptitud</th></tr></thead>\n'
         "<tbody>\n" + "\n".join(filas) + "\n</tbody>\n</table>\n</div>\n"
         '<aside class="gr-oferta-texto" aria-label="Guías y Premium">\n'
         '<p><strong>Guías en PDF, 3 USD cada una.</strong> Pienso propio, ponedoras y cómo empezar.</p>\n'

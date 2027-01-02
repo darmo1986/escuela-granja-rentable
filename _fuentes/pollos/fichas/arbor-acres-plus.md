@@ -4,7 +4,7 @@
 Broiler blanco de Aviagen con marca Arbor Acres. [1]
 
 ## Datos rápidos del pollo
-| Dato | Valor |
+| Característica | Arbor Acres Plus |
 |---|---|
 | Días a sacrificio | Objetivos de 42 a 56 días [1] |
 | Peso (mixto) | 2.981 g a 42 d · 3.649 g a 49 d · 4.263 g a 56 d [1] |

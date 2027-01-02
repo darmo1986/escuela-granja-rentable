@@ -129,7 +129,7 @@ No mezcles gansos de desbroce con un lote de ansarones jóvenes sin revisar el e
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato del desbroce con gansos | Para qué sirve |
 | --- | --- |
 | Cultivo y superficie | Calcular el número de aves |
 | Número y edad de los gansos | Ajustar la carga |

@@ -62,7 +62,7 @@ Pide que se mida con un instrumento adecuado a la altura de las aves. La [hoja d
 
 Imagina que, después de una lluvia, la cama aparece mojada junto a la pared. Una persona sospecha que se filtró agua por el techo y otra notó un bebedero que gotea. Anota por separado la marca en la pared y el punto de goteo. Si corriges la fuga y la mancha vuelve cuando llueve, tendrás una pista para revisar la cubierta.
 
-| Dato | Qué comparar |
+| Dato de cada recorrido | Qué comparar |
 | --- | --- |
 | Hora y lugar | El mismo punto por la mañana y durante la tarde calurosa. |
 | Ambiente | Temperatura, humedad relativa, sombra y equipos en funcionamiento. |

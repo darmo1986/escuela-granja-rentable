@@ -4,7 +4,7 @@
 Broiler blanco de Cobb-Vantress, el gran rival del Ross 308 en las naves de engorde. [1]
 
 ## Datos rápidos del pollo
-| Dato | Valor |
+| Característica | Cobb 500 |
 |---|---|
 | Días a sacrificio | Objetivos de 35 a 56 días [1] |
 | Peso (mixto) | 2.521 g a 35 d · 3.278 g a 42 d · 4.001 g a 49 d · 4.641 g a 56 d [1] |

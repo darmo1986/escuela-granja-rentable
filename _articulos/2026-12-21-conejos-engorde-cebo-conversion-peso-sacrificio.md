@@ -109,7 +109,7 @@ Mantén grupos de edad parecida para que los más grandes no desplacen a los peq
 
 ## Registro semanal
 
-| Dato | Para qué sirve |
+| Dato semanal del engorde | Para qué sirve |
 | --- | --- |
 | Peso medio | Ver la ganancia |
 | Pienso consumido | Calcular la conversión |

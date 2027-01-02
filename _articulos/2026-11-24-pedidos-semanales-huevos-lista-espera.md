@@ -21,7 +21,7 @@ Si vendes huevos a vecinos cada semana, compromete las docenas a partir de lo qu
 
 Suma por separado los huevos recogidos, los que apartaste y los que destinaste a casa. Calcula cuántos quedaron disponibles para vender cada semana. Usa bloques de siete días comparables, cerrados justo antes del día de entrega.
 
-| Semana | Recogidos | Retirados | Consumo propio | Disponibles para venta |
+| Semana | Huevos recogidos | Huevos retirados | Huevos para consumo propio | Huevos disponibles para la venta |
 | --- | --- | --- | --- | --- |
 | 1 | 114 | 6 | 12 | 96 |
 | 2 | 105 | 9 | 12 | 84 |

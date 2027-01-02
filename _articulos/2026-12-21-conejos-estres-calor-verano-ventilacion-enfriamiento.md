@@ -121,7 +121,7 @@ La FAO explica que los gazapos recién nacidos no regulan igual el calor: no tie
 
 ## Registro
 
-| Dato | Para qué sirve |
+| Dato de seguimiento durante el calor | Para qué sirve |
 | --- | --- |
 | Temperatura máxima diaria | Detectar días de riesgo |
 | Humedad | Valorar el efecto combinado |

@@ -114,7 +114,7 @@ La FAO relaciona el ritmo reproductivo con la edad de destete. No adelantes la s
 
 ## Registro
 
-| Dato | Qué anotar |
+| Dato del destete | Qué anotar |
 | --- | --- |
 | Fecha de nacimiento | Edad real al destete |
 | Número de gazapos | Bajas antes y después |

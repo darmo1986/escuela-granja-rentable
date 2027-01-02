@@ -103,7 +103,7 @@ Son recipientes alargados que permiten beber a varias aves.
 
 ### Comparativa de bebederos
 
-| Tipo | Principal ventaja | Principal limitación | Qué revisar |
+| Tipo de bebedero | Principal ventaja | Principal limitación | Qué revisar |
 |---|---|---|---|
 | Gravedad | Instalación sencilla | Suciedad en la base | Nivel, estabilidad y limpieza |
 | Tetina | Menor exposición del agua | Obstrucción o fallo de válvulas | Caudal, presión y acceso |

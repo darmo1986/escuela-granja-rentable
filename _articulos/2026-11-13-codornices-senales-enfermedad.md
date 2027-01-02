@@ -39,7 +39,7 @@ La imagen que acompaña el artículo muestra una codorniz de referencia. No repr
 
 ## Prepara estos datos para el veterinario
 
-| Dato | Ejemplo de información útil |
+| Dato para la consulta veterinaria | Ejemplo de información útil |
 | --- | --- |
 | Inicio | Cuándo viste el primer cambio y cómo evolucionó |
 | Alcance | Número afectado y total de aves del grupo |

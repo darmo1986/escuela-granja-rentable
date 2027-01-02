@@ -28,7 +28,7 @@ Durante varios días apunta horarios, lugar desde el que escuchas y acontecimien
 
 Si decides cambiar la ubicación de un equipo o la rutina de acceso, deja anotada la fecha. Compara periodos parecidos y registra también los días sin cambios. No elijas solo una mañana tranquila para dar el problema por resuelto.
 
-| Dato | Cómo anotarlo |
+| Dato del registro de canto | Cómo anotarlo |
 | --- | --- |
 | Horario | Inicio y final del periodo observado |
 | Sonido | Canto, alarma u otra llamada sin identificar |
