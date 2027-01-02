@@ -47,6 +47,21 @@ class Enfermedades(unittest.TestCase):
             self.assertNotRegex(pagina, r"Soluciones naturales|entre las 3 y las 6 semanas|una vez al mes")
         self.assertIn('data-oficial="1"', PORTADA)
 
+    def test_miga_y_categoria_de_fichas_manuales(self):
+        categorias = {cat["id"]: cat["menu"] for cat in DATOS["categorias"]}
+        por_ficha = {art["id"]: art["categoria"] for art in DATOS["articulos"]}
+        for ficha in ("acaro-rojo", "coccidiosis", "lombrices", "bronquitis", "coriza", "micoplasma"):
+            with self.subTest(ficha=ficha):
+                categoria = por_ficha[ficha]
+                pagina = (ZONA / (ficha + ".html")).read_text(encoding="utf-8")
+                miga = re.search(r'<nav class="enf-migas"[^>]*>(.*?)</nav>', pagina, re.S)[1]
+                menu = re.search(r'<ul class="enf-sub-lista">(.*?)</ul>', pagina, re.S)[1]
+                self.assertIn(f'<span class="enf-sub-off">{categorias[categoria]}</span>', miga)
+                self.assertNotIn('href="categoria/', miga)
+                self.assertEqual(miga.count('aria-current="page"'), 1)
+                self.assertIn(f'href="categoria/{categoria}.html" aria-current="location"', menu)
+                self.assertNotIn('aria-current="page"', menu)
+
     def test_piojos_en_ficha_publicada(self):
         self.assertIn('id="piojos"', (ZONA / "acaro-rojo.html").read_text(encoding="utf-8"))
         self.assertRegex(PORTADA, r'data-enf="acaro-rojo" [^>]+data-sintomas="[^"]*plumas[^"]*" [^>]*piojos')
