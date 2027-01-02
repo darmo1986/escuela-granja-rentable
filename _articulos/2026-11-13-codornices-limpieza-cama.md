@@ -16,7 +16,7 @@ relacionados:
   - codornices-senales-enfermedad
 fuentes:
   - "Fuentes primarias enlazadas en el texto, consultadas el 13 de noviembre de 2026. Tablas de observación y organización: elaboración editorial de Granja Rentable."
-imagen_credito: "Foto: LNAl'ornitho, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cailles_du_japon.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
+imagen_credito: "Dos codornices de distinto plumaje junto a una zona cubierta. Foto: LNAl'ornitho, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cailles_du_japon.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
 ---
 
 La limpieza de un recinto de codornices no se resuelve solo con un calendario de cambios de cama. Necesitas observar qué se moja, dónde se acumulan restos y qué tareas puedes realizar sin dispersar suciedad por las zonas limpias.

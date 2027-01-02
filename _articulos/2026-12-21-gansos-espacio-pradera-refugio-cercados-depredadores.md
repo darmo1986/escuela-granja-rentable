@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/gansos-espacio-pradera-refugio-cercados-depredadores.webp"
 imagen_og: "img/blog/gansos-espacio-pradera-refugio-cercados-depredadores-og.webp"
 imagen_alt: "Grupo de gansos blancos de raza Emden sobre la hierba de un prado cercado, con árboles y un edificio al fondo"
-imagen_credito: "Foto: Bjoertvedt, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anser_anser_domesticus_Emden_Goose_IMG_7735_cloppenburg_museumsdorf.JPG). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Gansos blancos junto a un árbol en un prado cercado. Foto: Bjoertvedt, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anser_anser_domesticus_Emden_Goose_IMG_7735_cloppenburg_museumsdorf.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:

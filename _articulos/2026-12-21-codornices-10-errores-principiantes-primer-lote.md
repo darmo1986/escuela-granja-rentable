@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-10-errores-principiantes-primer-lote.webp"
 imagen_og: "img/blog/codornices-10-errores-principiantes-primer-lote-og.webp"
 imagen_alt: "Polluelos recién nacidos de codorniz japonesa de seis horas sobre tela limpia en zona de arranque"
-imagen_credito: "Foto: Izvora, Dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_j_j.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Polluelos de codorniz sobre una tela gris. Foto: Izvora, Dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_j_j.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:

@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/codornices-ponedoras-cuidados.webp"
 imagen_og: "img/blog/codornices-ponedoras-cuidados-og.webp"
 imagen_alt: "Codornices ponedoras japonesas comiendo en un alojamiento limpio con bebedero y cama seca"
+imagen_credito: "Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pair_of_Japanese_quail_eggs.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
 relacionados:
   - criar-codornices-desde-cero
   - fotoperiodo-gallinas-ponedoras

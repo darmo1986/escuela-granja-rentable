@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/gallo-revision-salud.webp"
 imagen_og: "img/blog/gallo-revision-salud-og.webp"
 imagen_alt: "Persona observando la pata y los dedos de un ave en un gallinero"
+imagen_credito: "Foto: Julian Lupyan, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rooster_Preening_in_Key_West,_Florida.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. No representa un caso clínico diagnosticado."
 actualizado: 2026-12-25
 autor: "Equipo editorial de Granja Rentable"
 sin_promociones: true

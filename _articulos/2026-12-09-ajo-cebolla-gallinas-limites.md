@@ -9,6 +9,7 @@ borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras.webp"
 imagen_og: "img/blog/agua-gallinas-ponedoras-og.webp"
 imagen_alt: "Gallinas ponedoras en un corral junto a un bebedero de plato rojo con agua limpia"
+imagen_credito: "Gallinas junto al bebedero de plato rojo. Foto: Smoobs, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Strange_drinking_position.jpg). Imagen adaptada de tamaño y encuadre."
 relacionados:
   - sobras-cocina-gallinas
   - vitaminas-suplementos-gallinas

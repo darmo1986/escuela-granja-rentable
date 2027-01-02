@@ -52,6 +52,7 @@
   "nombre": "Australorp",
   "alt": "Gallina Australorp negra con cresta roja sobre tierra seca",
   "credito": {
+   "pie": "Gallina negra de cresta roja sobre tierra seca.",
    "envato": true
   },
   "video": true,
@@ -110,6 +111,7 @@
   "nombre": "Brahma",
   "alt": "Gallo Brahma claro, blanco con esclavina y cola negras y patas emplumadas",
   "credito": {
+   "pie": "Gallo blanco con plumas negras en el cuello y la cola.",
    "envato": true
   },
   "video": true,
@@ -144,6 +146,7 @@
   "nombre": "Cochinchina",
   "alt": "Gallina Cochinchina blanca de patas emplumadas sobre paja",
   "credito": {
+   "pie": "Gallina blanca de patas emplumadas sobre la paja.",
    "autor": "Thomon",
    "licencia": "CC BY-SA 4.0",
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -236,6 +239,7 @@
   "nombre": "Cuello desnudo",
   "alt": "Gallina de cuello desnudo de plumaje rojizo, de perfil sobre fondo blanco",
   "credito": {
+   "pie": "Gallina de cuello desnudo y plumaje rojizo vista de perfil.",
    "envato": true
   },
   "youtube": {
@@ -428,6 +432,7 @@
   "nombre": "Jersey Giant",
   "alt": "Gallo Jersey Giant negro en una exposición avícola",
   "credito": {
+   "pie": "Gallo negro de cresta roja en una jaula de exposición.",
    "autor": "Thomon",
    "licencia": "CC BY-SA 4.0",
    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -474,6 +479,7 @@
   "nombre": "Marans",
   "alt": "Gallina Marans negra con tinte cobrizo en el cuello, sobre la hierba",
   "credito": {
+   "pie": "Gallina negra con tonos cobrizos en el cuello sobre la hierba.",
    "envato": true
   },
   "video": true,
@@ -542,6 +548,7 @@
   "nombre": "Orpington",
   "alt": "Gallina Orpington leonada, grande y de plumaje esponjoso, sobre la hierba",
   "credito": {
+   "pie": "Gallina de plumaje leonado sobre la hierba.",
    "envato": true
   },
   "test": true,
@@ -626,6 +633,7 @@
   "nombre": "Plymouth Rock",
   "alt": "Gallina Plymouth Rock barrada, con rayas blancas y negras, sobre la hierba",
   "credito": {
+   "pie": "Gallina de plumaje barrado en blanco y negro sobre la hierba.",
    "envato": true
   },
   "video": true,
@@ -671,6 +679,7 @@
   "nombre": "Sedosa (Silkie)",
   "alt": "Sedosa (Silkie) de plumaje oscuro y esponjoso junto a un ave más pequeña sobre la hierba",
   "credito": {
+   "pie": "Sedosa de plumaje oscuro junto a un ave más pequeña.",
    "envato": true
   },
   "youtube": {
@@ -755,6 +764,7 @@
   "nombre": "Wyandotte",
   "alt": "Gallinas Wyandotte plateadas ribeteadas buscando comida en el suelo",
   "credito": {
+   "pie": "Gallinas de plumaje ribeteado junto al tronco de un árbol.",
    "envato": true
   },
   "video": true,

@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/avestruces-deformidades-patas-rotacion-tibiotarsal.webp"
 imagen_og: "img/blog/avestruces-deformidades-patas-rotacion-tibiotarsal-og.webp"
 imagen_alt: "Polluelos de avestruz común caminando entre hierba seca mostrando sus patas largas"
-imagen_credito: "Foto: Bernard DUPONT, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostrich_Chicks_%28Struthio_camelus%29_%286526127407%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Polluelos de avestruz entre los tallos de hierba seca. Foto: Bernard DUPONT, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostrich_Chicks_%28Struthio_camelus%29_%286526127407%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:

@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/codornices-limpieza-cama.webp"
 imagen_og: "img/blog/codornices-limpieza-cama-og.webp"
 imagen_alt: "Alojamiento de codornices con cama limpia y seca, base de una recogida de huevos higiénica"
+imagen_credito: "Dos codornices en la entrada de la zona cubierta. Foto: LNAl'ornitho, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cailles_du_japon.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
 relacionados:
   - criar-codornices-desde-cero
   - codornices-alimentacion-por-etapas

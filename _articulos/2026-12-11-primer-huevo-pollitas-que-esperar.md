@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/levante-pollitas.webp"
 imagen_og: "img/blog/levante-pollitas-og.webp"
 imagen_alt: "Pollitas jóvenes en el gallinero a pocas semanas de poner sus primeros huevos"
+imagen_credito: "Pollitas de plumaje marrón junto a un comedero largo sobre la cama de paja."
 actualizado: 2026-12-17
 autor: "Equipo editorial de Granja Rentable"
 fuentes:

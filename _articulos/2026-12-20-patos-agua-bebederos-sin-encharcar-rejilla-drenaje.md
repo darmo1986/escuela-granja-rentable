@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje.webp"
 imagen_og: "img/blog/patos-agua-bebederos-sin-encharcar-rejilla-drenaje-og.webp"
 imagen_alt: "Patos domésticos blancos descansando y bebiendo en la orilla pedregosa de una balsa de una granja"
-imagen_credito: "Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_20.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Patos blancos entre las piedras de la orilla. Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_20.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:

@@ -8,6 +8,7 @@ borrador: false
 imagen: "img/blog/elegir-gallo-reproductor.webp"
 imagen_og: "img/blog/elegir-gallo-reproductor-og.webp"
 imagen_alt: "Gallo reproductor adulto de plumaje multicolor observando el gallinero desde la hierba"
+imagen_credito: "Gallo de plumaje multicolor sobre la hierba. Foto: Žiga, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rooster-1.jpg). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. La imagen no acredita fertilidad ni parentesco."
 relacionados:
   - elegir-gallo-reproductor
   - gallinas-por-gallo

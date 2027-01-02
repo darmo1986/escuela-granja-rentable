@@ -18,7 +18,7 @@ relacionados:
 fuentes:
   - "SPCA Nueva Zelanda. [Cuidados de la codorniz](https://www.spca.nz/advice-and-welfare/article/caring-for-quail). Acceso al agua, alimentación y protección del recinto."
   - "Poultry Extension. [Cría de codorniz japonesa en lotes pequeños](https://poultry.extension.org/articles/poultry-management/raising-japanese-quail-in-small-and-backyard-flocks/). Polluelos, agua, alojamiento y luz."
-imagen_credito: "Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2_week_old_Japanese_quail_chicks_3.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. Imagen de referencia de las aves; el diseño del alojamiento y el equipo se explica en el texto."
+imagen_credito: "Codornices jóvenes dentro de un plato de alimento. Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2_week_old_Japanese_quail_chicks_3.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. Imagen de referencia de las aves; el diseño del alojamiento y el equipo se explica en el texto."
 ---
 
 Un depósito lleno no demuestra que las codornices estén bebiendo. Puede haber una salida bloqueada, una altura inadecuada o un recipiente que el lote todavía no utiliza. El control del agua empieza en el punto al que llega el pico del ave.

@@ -450,9 +450,10 @@ class RazasFichas(unittest.TestCase):
         eti = hub[hub.rfind('data-fichas-etiquetas="', 0, i):i].split('"', 2)[1]
         self.assertEqual(eti, "puesta")
         bresse = (ROOT / "razas/bresse.html").read_text(encoding="utf-8")
-        self.assertIn("Bresse-Gauloise_noire.jpg", bresse)
-        self.assertIn("licenses/by-sa/4.0", bresse)
-        self.assertIn("Uikitireza", bresse)
+        pie = bresse.split("<figcaption>", 1)[1].split("</figcaption>", 1)[0]
+        self.assertIn('href="https://commons.wikimedia.org/wiki/File:Poule_Bresse-Gauloise_blanche_(1.1).jpg"', pie)
+        self.assertIn("licenses/by-sa/4.0", pie)
+        self.assertIn("Uikitireza", pie)
         self.assertNotIn("youtube-nocookie.com", cara)
         self.assertIn("youtube-nocookie.com/embed/5XvIrPlmqIA", bresse)
 

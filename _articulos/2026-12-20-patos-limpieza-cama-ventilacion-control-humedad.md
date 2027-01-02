@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/patos-limpieza-cama-ventilacion-control-humedad.webp"
 imagen_og: "img/blog/patos-limpieza-cama-ventilacion-control-humedad-og.webp"
 imagen_alt: "Patos blancos domésticos acicalándose y descansando en la orilla seca de una granja"
-imagen_credito: "Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_02.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Un pato se acicala junto a otros que descansan en la orilla. Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_02.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:

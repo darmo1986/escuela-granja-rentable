@@ -21,7 +21,7 @@ fuentes:
   - "SPCA Nueva Zelanda. [Cuidados de la codorniz](https://www.spca.nz/advice-and-welfare/article/caring-for-quail). Acceso al agua, alimentación y protección del recinto."
   - "Schmid y Wechsler (1998). [Alojamiento de codornices japonesas](https://www.agrarforschungschweiz.ch/wp-content/uploads/2019/12/1998_06_334.pdf#page=2). Agrarforschung, p. 278, experimento 1 sobre nidos."
   - "Ramankevich y colaboradores (2022). [Enriquecimiento del alojamiento y bienestar de la codorniz japonesa](https://pdfs.semanticscholar.org/62ba/ab06774675ff5f2aa90ab9e1f2e01acc2122.pdf#page=6). Animals, 12, 1963, gráfico 1."
-imagen_credito: "Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3_Japanese_quails_less_than_1_year_old.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. Imagen de referencia de las aves; el diseño del alojamiento y el equipo se explica en el texto."
+imagen_credito: "Tres codornices de plumaje pardo sobre la cama. Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3_Japanese_quails_less_than_1_year_old.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada. Imagen de referencia de las aves; el diseño del alojamiento y el equipo se explica en el texto."
 ---
 
 El alojamiento de codornices japonesas debe resolver cómo viven las aves y cómo las cuidarás. Necesitas observarlas, llegar a recipientes, limpiar y cerrar el recinto sin que una operación sencilla termine en una fuga.

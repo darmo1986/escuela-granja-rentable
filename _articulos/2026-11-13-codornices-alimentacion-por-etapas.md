@@ -21,7 +21,7 @@ fuentes:
   - "Mississippi State University Extension. [Programas de alimentación de codornices](https://extension.msstate.edu/agriculture/livestock/poultry/quail-feeding-programs). Inicio de la puesta y destino del lote de Coturnix."
   - "Alabama Cooperative Extension System. [Alimentación de aves de caza](https://www.aces.edu/blog/topics/farming/feeding-game-birds-pheasant-quail-and-partridge/). Tabla 5 sobre codorniz japonesa."
   - "Vieira y colaboradores (2024). [Densidad, enriquecimiento y producción de la codorniz japonesa](https://www.scielo.br/j/asas/a/CgYvyDBjgvTPSHdVdJvNdrL/?format=pdf&lang=en#page=4). Acta Scientiarum. Animal Sciences, métodos y tabla 2."
-imagen_credito: "Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2_week_old_Japanese_quail_chicks_1.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
+imagen_credito: "Codornices jóvenes junto al borde de un plato con alimento. Foto: BrokenSphere, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2_week_old_Japanese_quail_chicks_1.JPG). Adaptada de tamaño, formato y márgenes; se conserva la licencia indicada."
 ---
 
 Alimentar codornices japonesas no consiste en elegir un saco que diga «aves» y mantenerlo durante toda su vida. Antes de comprar, identifica edad, objetivo del lote y uso previsto del producto: crecimiento, mantenimiento o reproducción y puesta.

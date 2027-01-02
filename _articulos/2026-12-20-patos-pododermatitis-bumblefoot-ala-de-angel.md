@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/patos-pododermatitis-bumblefoot-ala-de-angel.webp"
 imagen_og: "img/blog/patos-pododermatitis-bumblefoot-ala-de-angel-og.webp"
 imagen_alt: "Patos blancos domésticos acicalándose y mostrando sus patas naranjas en una orilla rocosa"
-imagen_credito: "Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_04.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Pato blanco de pie sobre las rocas mientras se acicala. Foto: MiNe, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Duck_farming_at_Huwei_20080520_04.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - patos
 temas:

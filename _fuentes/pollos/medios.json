@@ -102,6 +102,7 @@
       "w": 1200,
       "h": 1600,
       "credito": {
+        "pie": "Pollos de plumaje marrón con cañas al fondo.",
         "autor": "Judgefloro",
         "licencia": "dominio público",
         "fuente": "https://commons.wikimedia.org/wiki/File:04529jfBonga_Menor_Mayor_Farms_Roads_Bustos_Bulacanfvf_18.JPG"
@@ -111,6 +112,7 @@
       "w2": 1600,
       "h2": 1200,
       "credito2": {
+        "pie": "Grupo de pollos en un corral de tierra.",
         "autor": "Judgefloro",
         "licencia": "dominio público",
         "fuente": "https://commons.wikimedia.org/wiki/File:04529jfBonga_Menor_Mayor_Farms_Roads_Bustos_Bulacanfvf_22.JPG"
@@ -124,7 +126,7 @@
       "foto": "img/pollos/kuroiler-poster.webp",
       "w": 1280,
       "h": 720,
-      "credito": {"envato": true},
+      "credito": {"envato": true, "pie": "Dos pollos de distinto plumaje en primer plano sobre la tierra."},
       "video": "img/razas/kuroiler.mp4",
       "poster": "img/pollos/kuroiler-poster.webp",
       "vw": 1280,

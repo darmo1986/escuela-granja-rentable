@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis.webp"
 imagen_og: "img/blog/avestruces-enfermedades-infecciosas-polluelos-diarreas-onfalitis-og.webp"
 imagen_alt: "Avestruz común juvenil de pie entre hierba verde alta en una pradera"
-imagen_credito: "Foto: Bernard DUPONT, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostrich_%28Struthio_camelus%29_juvenile_%287011223935%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Avestruz joven con el cuello erguido entre la hierba alta. Foto: Bernard DUPONT, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ostrich_%28Struthio_camelus%29_juvenile_%287011223935%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:

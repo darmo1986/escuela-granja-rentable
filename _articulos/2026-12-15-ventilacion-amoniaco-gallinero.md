@@ -9,7 +9,7 @@ borrador: false
 imagen: "img/blog/agua-gallinas-ponedoras-bebederos.webp"
 imagen_og: "img/blog/agua-gallinas-ponedoras-bebederos-og.webp"
 imagen_alt: "Gallinas en un gallinero con paja, junto a bebederos de tetina con depósitos y tuberías"
-imagen_credito: "Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bebederos01.jpg) Imagen adaptada de tamaño y encuadre."
+imagen_credito: "Bebederos con depósitos y tuberías en el gallinero. Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bebederos01.jpg). Imagen adaptada de tamaño y encuadre."
 guia: espacio
 relacionados:
   - construir-gallinero-casero

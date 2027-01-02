@@ -9,7 +9,7 @@ actualizado: 2026-12-18
 imagen: "img/blog/leer-etiqueta-pienso-aves.webp"
 imagen_og: "img/blog/leer-etiqueta-pienso-aves-og.webp"
 imagen_alt: "Etiqueta en español de un pienso completo para gallinas ponedoras, con análisis y aditivos"
-imagen_credito: "Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Composicion_pienso_gallinas.jpg) Imagen adaptada de tamaño y encuadre."
+imagen_credito: "Etiqueta de pienso con el análisis y la lista de aditivos. Foto: Hugh1975, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Composicion_pienso_gallinas.jpg). Imagen adaptada de tamaño y encuadre."
 relacionados:
   - alimentacion-gallinas-por-etapas
   - conversion-alimenticia-pollos-engorde

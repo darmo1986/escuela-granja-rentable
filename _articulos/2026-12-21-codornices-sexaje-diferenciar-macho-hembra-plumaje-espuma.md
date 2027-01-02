@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma.webp"
 imagen_og: "img/blog/codornices-sexaje-diferenciar-macho-hembra-plumaje-espuma-og.webp"
 imagen_alt: "Codorniz japonesa de plumaje pardo moteado de pie sobre un suelo con restos vegetales secos"
-imagen_credito: "Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_1.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Codorniz entre restos de vegetación seca. Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_1.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:

@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-parasitos-externos-acaros-piojos-higiene.webp"
 imagen_og: "img/blog/codornices-parasitos-externos-acaros-piojos-higiene-og.webp"
 imagen_alt: "Grupo de codornices japonesas domésticas de plumaje moteado y blanco dentro de una jaula metálica"
-imagen_credito: "Foto: Kirill Tsukanov, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_MSU_Faculty_of_Biology,_2.JPG). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Codornices de plumaje blanco y moteado tras la malla. Foto: Kirill Tsukanov, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_MSU_Faculty_of_Biology,_2.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:

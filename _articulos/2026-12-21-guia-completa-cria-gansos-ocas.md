@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/guia-completa-cria-gansos-ocas.webp"
 imagen_og: "img/blog/guia-completa-cria-gansos-ocas-og.webp"
 imagen_alt: "Bandada de gansos domésticos blancos de raza Embden caminando sobre hierba verde en una granja"
-imagen_credito: "Foto: Bjoertvedt, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anser_anser_domesticus_Emden_Goose_IMG_7724_cloppenburg_museumsdorf.JPG). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Gansos blancos a la sombra de los árboles. Foto: Bjoertvedt, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anser_anser_domesticus_Emden_Goose_IMG_7724_cloppenburg_museumsdorf.JPG). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:

@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/codornices-muda-estacional-envejecimiento-renovacion-lote.webp"
 imagen_og: "img/blog/codornices-muda-estacional-envejecimiento-renovacion-lote-og.webp"
 imagen_alt: "Codorniz japonesa de plumaje pardo moteado, agachada sobre escalones de piedra, vista de perfil"
-imagen_credito: "Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_4.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Codorniz agachada sobre un escalón de piedra. Foto: 孫鋒 林 from Taipei, Taiwan, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coturnix_japonica,_Yehliu,_Taiwan_4.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - codornices
 temas:

@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion.webp"
 imagen_og: "img/blog/gansos-deficiencia-niacina-ala-de-angel-prevencion-og.webp"
 imagen_alt: "Grupo de ansarones domésticos de plumón amarillo y gris descansando juntos sobre la hierba"
-imagen_credito: "Foto: Helge Klaus Rieder, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H-52-2-G%C3%B6ssel.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Ansarones descansando entre la hierba. Foto: Helge Klaus Rieder, [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:H-52-2-G%C3%B6ssel.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - general
 temas:

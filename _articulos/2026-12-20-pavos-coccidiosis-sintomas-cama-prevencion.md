@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/pavos-coccidiosis-sintomas-cama-prevencion.webp"
 imagen_og: "img/blog/pavos-coccidiosis-sintomas-cama-prevencion-og.webp"
 imagen_alt: "Lote de pavipollos blancos sobre cama seca bajo campanas de calor y junto a bebederos de campana rojos"
-imagen_credito: "Foto: Jeff Vanuga, USDA NRCS, dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NRCSAR02021_-_Arkansas_%28225%29%28NRCS_Photo_Gallery%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Pavipollos blancos junto a una fila de bebederos rojos. Foto: Jeff Vanuga, USDA NRCS, dominio público, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NRCSAR02021_-_Arkansas_%28225%29%28NRCS_Photo_Gallery%29.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - pavos
 temas:

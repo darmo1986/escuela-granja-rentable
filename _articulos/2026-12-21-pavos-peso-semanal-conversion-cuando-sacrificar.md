@@ -10,7 +10,7 @@ autor: "Juan Pablo González García"
 imagen: "img/blog/pavos-peso-semanal-conversion-cuando-sacrificar.webp"
 imagen_og: "img/blog/pavos-peso-semanal-conversion-cuando-sacrificar-og.webp"
 imagen_alt: "Cinco pavos domésticos de plumaje oscuro sobre suelo seco frente a una pared de piedra y puerta de madera"
-imagen_credito: "Foto: Zeynel Cebeci, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hindi_-_Turkey_02.jpg). Imagen adaptada de tamaño, formato y márgenes."
+imagen_credito: "Grupo de pavos delante de una puerta de madera. Foto: Zeynel Cebeci, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hindi_-_Turkey_02.jpg). Imagen adaptada de tamaño, formato y márgenes."
 especies:
   - pavos
 temas:
