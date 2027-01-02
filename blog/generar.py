@@ -1606,9 +1606,22 @@ def quitar_promociones_articulo(html):
         r'<div class="nav-drop">\s*<div class="nav-row">[\s\S]*?data-nav="tienda"[\s\S]*?</div>'
         r'\s*<div class="nav-sub" id="nav-tienda">[\s\S]*?</div>\s*</div>',
         '', html, flags=re.I)
+    # Si el filtro quita el enlace de una tarjeta de lectura, conservar
+    # su título como texto. El resto de los enlaces se elimina como antes.
+    inicio = html.find('<section class="post-relacionados">')
+    fin = html.find('</section>', inicio) if inicio >= 0 else -1
+
+    def retirar_enlace(m):
+        if (inicio < m.start() < fin and m.string[m.start() - 4:m.start()] == '<h3>'
+                and m.string.startswith('</h3>', m.end())):
+            titulo = re.fullmatch(r'<a href="/blog/[a-z0-9-]+[.]html">([^<]+)</a>', m[0])
+            if titulo:
+                return titulo[1]
+        return ''
+
     html = re.sub(
         r'<a\b(?=[^>]*\bhref=["\'][^"\']*(?:afiliados|registro|tienda|ebooks|amazon|premium|condiciones-venta))[^>]*>[\s\S]*?</a>',
-        '', html, flags=re.I)
+        retirar_enlace, html, flags=re.I)
     html = re.sub(
         r'<section\b(?=[^>]*aria-labelledby=["\']premium-titulo["\'])[^>]*>[\s\S]*?</section>',
         '', html, flags=re.I)

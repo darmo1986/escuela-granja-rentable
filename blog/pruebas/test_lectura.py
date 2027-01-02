@@ -52,6 +52,25 @@ class Lectura(unittest.TestCase):
         p.update(extra)
         return p
 
+    def test_el_filtro_conserva_solo_el_rotulo_de_la_tarjeta_sin_enlace(self):
+        articulo = self.entrada("gastos-gallinero-registro-simple", leccion="",
+                                titulo="Gastos & registro")
+        ficha = g.tarjeta(articulo, "../")
+        inicio = '<section class="post-relacionados">'
+        pagina = (inicio + ficha + '</section>'
+                  '<h3><a href="/registro.html">Registro</a></h3>'
+                  '<h3><a href="/blog/gastos-gallinero-registro-simple.html">Otro</a></h3>')
+        filtrada = g.quitar_promociones_articulo(pagina)
+        self.assertIn('<h3>Gastos &amp; registro</h3>', filtrada)
+        self.assertIn('<p>Una descripción</p>', filtrada)
+        self.assertNotIn('<a ', filtrada)
+        self.assertNotIn('<img', filtrada)
+        self.assertNotIn('Otro', filtrada)
+        self.assertNotIn('>Registro<', filtrada)
+        normal = g.tarjeta(self.entrada("agua", leccion=""), "../")
+        bloque = inicio + normal + '</section>'
+        self.assertEqual(g.quitar_promociones_articulo(bloque), bloque)
+
     def test_solo_las_tarjetas_de_categoria_usan_el_ancho_de_la_rejilla(self):
         post = self.entrada("foto", leccion="", imagen_800="img/blog/foto-800.webp")
         categoria = g.secciones_nivel([post])

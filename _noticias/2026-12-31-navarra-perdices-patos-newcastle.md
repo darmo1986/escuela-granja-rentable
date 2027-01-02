@@ -13,7 +13,7 @@ fuentes:
 
 La última noticia avícola del año llega hoy, **31 de diciembre de 2026**, desde el **Boletín Oficial de Navarra**. El Gobierno de Navarra ha establecido **excepciones a la vacunación obligatoria preventiva frente a la enfermedad de Newcastle para las explotaciones de producción y reproducción de perdices y patos**, según recoge hoy Animal's Health. La medida está en la **Resolución 534E/2026, de 15 de diciembre**, del director general de Agricultura y Ganadería, publicada este jueves en el boletín oficial foral.
 
-## Por qué se exime a estas dos especies
+## Por qué Navarra exime a las granjas de perdices y patos de vacunar contra Newcastle
 
 En noviembre, Navarra había establecido la vacunación obligatoria frente a Newcastle en **todas las explotaciones avícolas de producción y reproducción** de la comunidad. La nueva resolución llega tras las solicitudes de titulares y representantes de explotaciones de perdices y patos, que señalaron un problema práctico: **en España no existe ninguna vacuna contra Newcastle autorizada para estas especies**.
 
@@ -25,7 +25,7 @@ La excepción no deja a esas granjas fuera del control sanitario. La resolución
 
 Esa obligación es especialmente importante ante **mortalidad anormal, signos clínicos compatibles o descensos injustificados de la producción**, y la resolución precisa que las sospechas deben comunicarse **incluso en las manadas que sí hayan sido vacunadas**. La enfermedad de Newcastle es una patología vírica de elevada contagiosidad, de **declaración obligatoria** según la Organización Mundial de Sanidad Animal (OMSA), y la normativa europea la incluye en la **categoría de enfermedades de la lista A**, lo que permite a las autoridades adoptar medidas específicas de prevención y control ante posibles brotes.
 
-## La lectura para el pequeño criador
+## Qué cambia según la especie que se cría en Navarra
 
 Para quien cría en Navarra, el cambio de hoy es muy concreto: **gallinas y pavos de producción y reproducción siguen dentro de la vacunación obligatoria**, porque para ellos sí hay vacunas autorizadas; **perdices y patos quedan fuera de esa obligación**, porque no la hay. Y para todos, con vacuna o sin ella, queda la misma tarea: mirar el lote cada día y avisar enseguida si aparece una mortalidad rara, signos compatibles o una caída de producción sin explicación.
 
