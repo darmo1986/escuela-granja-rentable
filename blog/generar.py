@@ -1606,9 +1606,20 @@ def quitar_promociones_articulo(html):
         r'<div class="nav-drop">\s*<div class="nav-row">[\s\S]*?data-nav="tienda"[\s\S]*?</div>'
         r'\s*<div class="nav-sub" id="nav-tienda">[\s\S]*?</div>\s*</div>',
         '', html, flags=re.I)
+    # «Registro» aquí es el cuaderno de gastos. Conservar solo el enlace
+    # del título de la lectura, sin recuperar imágenes ni botones.
+    inicio = html.find('<section class="post-relacionados">')
+    fin = html.find('</section>', inicio) if inicio >= 0 else -1
+
+    def filtrar_enlace(m):
+        if (inicio < m.start() < fin and m.string.startswith('<h3>', m.start() - 4)
+                and m[0].startswith('<a href="/blog/gastos-gallinero-registro-simple.html">')):
+            return m[0]
+        return ''
+
     html = re.sub(
         r'<a\b(?=[^>]*\bhref=["\'][^"\']*(?:afiliados|registro|tienda|ebooks|amazon|premium|condiciones-venta))[^>]*>[\s\S]*?</a>',
-        '', html, flags=re.I)
+        filtrar_enlace, html, flags=re.I)
     html = re.sub(
         r'<section\b(?=[^>]*aria-labelledby=["\']premium-titulo["\'])[^>]*>[\s\S]*?</section>',
         '', html, flags=re.I)
