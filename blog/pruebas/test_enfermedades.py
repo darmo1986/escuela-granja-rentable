@@ -30,6 +30,22 @@ class Enfermedades(unittest.TestCase):
                 self.assertIn(f'href="../{ficha}.html"', pagina)
                 self.assertIn("<h1>", (ZONA / f"{ficha}.html").read_text(encoding="utf-8"))
 
+    def test_categoria_actual_en_menu_lateral(self):
+        for ruta in ZONA.rglob("*.html"):
+            pagina = ruta.read_text(encoding="utf-8")
+            menu = re.search(r'<ul class="enf-sub-lista">(.*?)</ul>', pagina, re.S)
+            if not menu:
+                continue
+            with self.subTest(pagina=ruta):
+                enlaces = re.findall(r'<a href="([^"]+)" aria-current="([^"]+)"', menu[1])
+                if ruta.parent == ZONA / "categoria":
+                    esperados = [(ruta.name, "page")] if f'href="{ruta.name}"' in menu[1] else []
+                else:
+                    categoria = re.search(r'<nav class="enf-migas".*?</nav>', pagina, re.S)
+                    rutas = re.findall(r'href="(categoria/[^"]+)"', categoria[0]) if categoria else []
+                    esperados = [(href, "location") for href in rutas]
+                self.assertEqual(enlaces, esperados)
+
     def test_solo_categorias_con_contenido(self):
         for ruta in [RAIZ / "enfermedades.html", *ZONA.rglob("*.html")]:
             with self.subTest(pagina=ruta.name):
