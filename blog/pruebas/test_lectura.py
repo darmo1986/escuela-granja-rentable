@@ -21,6 +21,24 @@ class Lectura(unittest.TestCase):
         self.assertNotIn('&amp;amp;', indice)
         self.assertIn('post-indice-nivel-3', indice)
 
+    def test_indice_respeta_la_puntuacion_sin_cambiar_los_ids(self):
+        cuerpo, indice = g.indice_articulo(
+            '<h2>¿Qué es (<em>ejemplo</em>)?</h2>'
+            '<h3><a href="/guia.html">A &amp; B</a>: datos</h3>'
+            '<h3>Pre<strong>para</strong> el lote</h3>')
+        self.assertIn('href="#apartado-que-es-ejemplo">¿Qué es (ejemplo)?</a>', indice)
+        self.assertIn('href="#apartado-a-b-datos">A &amp; B: datos</a>', indice)
+        self.assertIn('href="#apartado-pre-para-el-lote">Prepara el lote</a>', indice)
+        self.assertIn('id="apartado-pre-para-el-lote"', cuerpo)
+        self.assertIn('<a href="/guia.html">A &amp; B</a>', cuerpo)
+
+    def test_el_filtro_de_promociones_respeta_los_saltos_del_indice(self):
+        _, indice = g.indice_articulo('<h2>Registro del lote</h2><h3>Tienda</h3>')
+        enlaces = ('<a href="/registro.html">Registro</a>'
+                   '<a href="/tienda/#apartado-tienda">Tienda</a>'
+                   '<a href="/ebooks/#apartado-guia">Ebooks</a>')
+        self.assertEqual(g.quitar_promociones_articulo(indice + enlaces), indice)
+
     def test_no_colisiona_con_anclas_existentes(self):
         cuerpo, _ = g.indice_articulo('<p id="apartado-agua">X</p><h2>Agua</h2><h2>Pienso</h2>')
         self.assertIn('id="apartado-agua-2"', cuerpo)
