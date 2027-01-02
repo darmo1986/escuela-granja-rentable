@@ -226,6 +226,13 @@ TITULOS_CORTOS = {
 }
 
 
+DESCRIPCIONES_SEO = {
+    "arbor-acres-plus": "Consulta los cuidados del pollo Arbor Acres Plus y en qué se parece al Ross 308 en peso y conversión alimenticia.",
+    "indian-river": "Compara los objetivos de peso y conversión alimenticia del pollo Indian River a los 35, 42, 49 y 56 días de engorde.",
+    "hubbard-redbro-ja57": "Consulta los datos de engorde del pollo Hubbard Redbro y el objetivo de puesta de la gallina reproductora JA57.",
+}
+
+
 def pagina(slug, cuerpo, medio, piezas, razas):
     head_fijo, cabecera, pie = piezas
     esc = razas.esc
@@ -236,6 +243,8 @@ def pagina(slug, cuerpo, medio, piezas, razas):
     # Títulos acortados a 65 caracteres o menos (Calidad, 15 dic 2026).
     titulo = TITULOS_CORTOS.get(slug, titulo)
     desc = razas.meta_desc(razas.intro(cuerpo))
+    desc_seo = DESCRIPCIONES_SEO.get(slug, desc)
+    buscador = f' data-descripcion-buscador="{esc(desc)}"' if desc_seo != desc else ""
     img_abs = f"{SITIO}/{medio['foto']}"
     ld = {
         "@context": "https://schema.org", "@type": "Article",
@@ -272,13 +281,13 @@ def pagina(slug, cuerpo, medio, piezas, razas):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(titulo)}</title>
-<meta name="description" content="{esc(desc)}">
+<meta name="description" content="{esc(desc_seo)}"{buscador}>
 <link rel="canonical" href="{url}">
 <meta name="robots" content="index,follow">
 <meta property="og:url" content="{url}">
 <meta property="og:type" content="article">
 <meta property="og:title" content="{esc(titulo)}">
-<meta property="og:description" content="{esc(desc)}">
+<meta property="og:description" content="{esc(desc_seo)}">
 <meta property="og:image" content="{img_abs}">
 <meta property="og:image:width" content="{medio["w"]}">
 <meta property="og:image:height" content="{medio["h"]}">
@@ -286,7 +295,7 @@ def pagina(slug, cuerpo, medio, piezas, razas):
 <meta property="og:image:alt" content="{esc(medio["alt"])}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(titulo)}">
-<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:description" content="{esc(desc_seo)}">
 <meta name="twitter:image" content="{img_abs}">
 {head_fijo}<script type="application/ld+json">
 {json.dumps(ld, ensure_ascii=False, indent=2)}

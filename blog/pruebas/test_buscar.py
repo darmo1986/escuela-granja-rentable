@@ -30,6 +30,18 @@ class Buscador(unittest.TestCase):
         self.assertEqual([p["categoria"] for p in self.indice(html)], ["Alimentación", "Incubación"])
         self.assertEqual(self.indice(html)[0]["descripcion"], "Compara etiquetas")
 
+    def test_resumen_de_busqueda_independiente_de_la_metadescripcion(self):
+        for atributo, esperado in (
+            (' data-descripcion-buscador="Resumen de la ficha"', "Resumen de la ficha"),
+            (' data-descripcion-buscador="  "', "Descripción SEO"),
+            ("", "Descripción SEO"),
+        ):
+            with self.subTest(atributo=atributo):
+                datos = g.DatosLectura()
+                datos.feed(f'<meta name="description" content="Descripción SEO"{atributo}>')
+                datos.close()
+                self.assertEqual(datos.descripcion, esperado)
+
     def test_negocios_aparece_en_busqueda_y_navegacion(self):
         html = g.buscador_blog([entrada('venta-pollitos', categoria='negocios')])
         self.assertEqual(self.indice(html)[0]['categoria'], 'Negocios con gallinas')
