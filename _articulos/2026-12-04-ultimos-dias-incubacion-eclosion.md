@@ -33,7 +33,7 @@ A partir de este punto, la regla de oro es no abrir la incubadora salvo que sea 
 
 El primer signo es el picado: un pequeño agujero estrellado en la cáscara, a veces solo un sonido de piar desde dentro. Después puede pasar mucho tiempo sin cambios visibles: el pollito descansa entre esfuerzos y eso es normal. Un nacimiento puede tardar de 12 a 24 horas desde el primer picado hasta salir del todo. No lo cronometres con impaciencia: abrir para "echar un vistazo" retrasa a todos los demás.
 
-Verás cáscaras a medio romper, pausas largas y pollitos mojados y agotados al salir. Todo eso entra dentro de lo esperado. Lo que no debes hacer es ayudar a pelar la cáscara por sistema: un pollito que no logra salir solo suele tener un problema de fondo, y pelarlo a mano con frecuencia provoca sangrados porque los vasos de la membrana aún están activos. Los errores más caros de esta fase están recogidos en la [guía de por qué no nacen](por-que-no-nacen-errores-incubacion.html).
+Verás cáscaras a medio romper, pausas largas y pollitos mojados y agotados al salir. Todo eso entra dentro de lo esperado. Lo que no debes hacer es ayudar a pelar la cáscara por sistema: un pollito que no logra salir solo suele tener un problema de fondo, y pelarlo a mano con frecuencia provoca sangrados porque los vasos de la membrana aún están activos. Los errores más caros de esta fase están recogidos en la [guía sobre por qué no nacen los pollitos](por-que-no-nacen-errores-incubacion.html).
 
 ## Cuándo sacarlos y qué sigue
 
